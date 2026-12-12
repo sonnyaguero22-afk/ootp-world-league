@@ -15,3 +15,9 @@ A wiki-style history site for Sonny's Out of the Park Baseball 27 save, the Stra
 - Award ids in `players_awards`: 4 Cy Young, 5 MVP, 6 Rookie (top 3 each), 7 Great Glove, 11 Silver Slugger, 13 Reliever of the Year, 14 All-Star.
 - Stat splits: 1 regular season, 21 postseason. Levels: 1 SBL, 2 AAA, 3 AA, 4 A.
 - `games.csv` only holds the current season, so per-game history isn't kept.
+
+## Notable names (private)
+
+- Sonny keeps a private Google Sheet, "Names to have in the ootp league (with celebrities)", in his Drive: friends and family, celebrities and sports legends, historical figures, dictators and revolutionaries, and BFL stars. Never commit these names or notes (the repo and site are public); a name reaches the site only once its player exists in OOTP.
+- They have no teams and no set years. With each new season's dump, read the sheet, roll for every name not yet spawned (about a 1 in 60 chance each, so two or three a season), and tell Sonny who spawned so he can create them in OOTP with random ratings. Also check the dump for listed names that already exist as players.
+- Record spawns in the sheet's Spawned column. The Drive connector can't edit a sheet's cells, so this means uploading a new copy and trashing the old one.
