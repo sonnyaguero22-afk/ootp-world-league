@@ -50,5 +50,45 @@
  "indianapolis_racers.png": [
   "#C8102E",
   "#111111"
+ ],
+ "zurich_gnomes.png": [
+  "#111111",
+  "#FFD700"
+ ],
+ "munich_monks.png": [
+  "#111111",
+  "#FFEA01"
+ ],
+ "prague_golems.png": [
+  "#20D0C6",
+  "#0E4F4B"
+ ],
+ "berlin_bears.png": [
+  "#091F40",
+  "#7DC3D9"
+ ],
+ "vienna_emperors.png": [
+  "#FFE300",
+  "#203468"
+ ],
+ "athens_olympians.png": [
+  "#CC202A",
+  "#203468"
+ ],
+ "milan_vipers.png": [
+  "#111111",
+  "#D8C18D"
+ ],
+ "naples_vesuvians.png": [
+  "#1E1E9E",
+  "#F37A03"
+ ],
+ "rome_gladiators.png": [
+  "#791730",
+  "#A1A9AD"
+ ],
+ "marseille_corsairs.png": [
+  "#005087",
+  "#ED2024"
  ]
 }

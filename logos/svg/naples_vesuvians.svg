@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0.4 0.4 499.2 499.2" width="500" height="500"><g id="art"><circle cx="250" cy="250" r="240" fill="#F37A03"></circle><circle cx="250" cy="250" r="230" fill="#1E1E9E"></circle>
+    <circle cx="250" cy="250" r="162" fill="#FFF4E2" stroke="#F37A03" stroke-width="8"></circle>
+    <defs><path id="r8" d="M64,250 A186,186 0 0 1 436,250"></path></defs><text font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="50" fill="#fff" letter-spacing="14" text-anchor="middle" dominant-baseline="auto"><textPath href="#r8" startOffset="50%">NAPLES</textPath></text><defs><path id="r9" d="M64,250 A186,186 0 0 0 436,250"></path></defs><text font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="34" fill="#fff" letter-spacing="7" text-anchor="middle" dominant-baseline="hanging"><textPath href="#r9" startOffset="50%">VESUVIANS</textPath></text>
+    <polygon points="62.0,237.0 65.2,245.6 74.4,246.0 67.2,251.7 69.6,260.5 62.0,255.5 54.4,260.5 56.8,251.7 49.6,246.0 58.8,245.6" fill="#F37A03"></polygon><polygon points="438.0,237.0 441.2,245.6 450.4,246.0 443.2,251.7 445.6,260.5 438.0,255.5 430.4,260.5 432.8,251.7 425.6,246.0 434.8,245.6" fill="#F37A03"></polygon>
+    <clipPath id="nac"><circle cx="250" cy="250" r="158"></circle></clipPath>
+    <g clip-path="url(#nac)">
+      <g fill="#9A9AA8"><circle cx="262" cy="176" r="26"></circle><circle cx="236" cy="148" r="30"></circle><circle cx="270" cy="124" r="28"></circle><circle cx="240" cy="104" r="24"></circle></g>
+      <path d="M80,330 L150,262 L184,246 L210,226 H290 L340,272 L420,330 Z" fill="#3B2A26"></path>
+      <path d="M220,228 C226,212 274,212 280,228 L266,244 L258,236 L250,256 L242,238 L234,246 Z" fill="#F37A03"></path>
+      <path d="M248,252 C244,280 260,296 252,326" fill="none" stroke="#F37A03" stroke-width="7" stroke-linecap="round"></path>
+      <path d="M232,214 C220,196 236,182 248,192 C252,176 274,178 272,196 C286,192 290,208 278,214 Z" fill="#F37A03"></path>
+      <rect x="80" y="322" width="340" height="100" fill="#3A7BD5"></rect>
+      <path d="M100,350 Q120,340 140,350 T180,350 T220,350 T260,350 T300,350 T340,350 T380,350 T420,350" fill="none" stroke="#fff" stroke-width="5"></path>
+      <path d="M120,378 Q140,368 160,378 T200,378 T240,378 T280,378 T320,378 T360,378 T400,378" fill="none" stroke="#fff" stroke-width="5"></path>
+    </g></g></svg>

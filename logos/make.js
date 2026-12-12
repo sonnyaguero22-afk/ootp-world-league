@@ -229,6 +229,201 @@ const LOGOS = {
     <text x="282" y="392" font-family="DejaVu Sans, sans-serif" font-style="italic" font-weight="bold" font-size="88" fill="${R}" text-anchor="middle" stroke="#fff" stroke-width="12" paint-order="stroke">Racers</text>`;
   } },
 
+  // ---------- Central Europe ----------
+  // Zurich Gnomes: the "gnomes of Zurich", a bearded gnome over the city's white and blue bend, in black and gold.
+  'zurich_gnomes.png': { colors: ['#111111', '#FFD700'], svg: () => {
+    const K = '#111', G = '#FFD700', B = '#0F5CA8', R = '#C8102E', SK = '#F2C9A0';
+    return `<circle cx="250" cy="250" r="240" fill="${G}"/><circle cx="250" cy="250" r="230" fill="${K}"/>
+    <clipPath id="zc"><circle cx="250" cy="250" r="158"/></clipPath>
+    <circle cx="250" cy="250" r="162" fill="#fff" stroke="${G}" stroke-width="8"/>
+    <path d="M60,60 L440,440 L60,440 Z" fill="${B}" clip-path="url(#zc)"/>
+    ${ring('ZURICH', 186, { size: 50, spacing: 14, fill: G })}${ring('GNOMES · 1871', 186, { size: 32, bottom: true, spacing: 6, fill: G })}
+    ${star(62, 250, 13, '#fff')}${star(438, 250, 13, '#fff')}
+    <path d="M250,98 C238,146 204,196 186,236 H314 C296,196 262,146 250,98 Z" fill="${R}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
+    <ellipse cx="250" cy="260" rx="50" ry="30" fill="${SK}" stroke="${K}" stroke-width="5"/>
+    <rect x="176" y="226" width="148" height="22" rx="11" fill="${R}" stroke="${K}" stroke-width="5"/>
+    <path d="M198,266 C196,330 226,372 250,396 C274,372 304,330 302,266 C288,290 270,294 250,292 C230,294 212,290 198,266 Z" fill="#fff" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M250,288 C236,300 218,298 210,286 M250,288 C264,300 282,298 290,286" fill="none" stroke="${K}" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="232" cy="258" r="5" fill="${K}"/><circle cx="268" cy="258" r="5" fill="${K}"/>
+    <circle cx="250" cy="276" r="14" fill="#E8A07A" stroke="${K}" stroke-width="4"/>`;
+  } },
+
+  // Munich Monks: the Münchner Kindl, the little monk on the city's arms, oath hand raised and book in hand, in black and gold.
+  'munich_monks.png': { colors: ['#111111', '#FFEA01'], svg: () => {
+    const K = '#111', G = '#FFD200', R = '#C8102E', SK = '#F2C9A0';
+    return `<path d="${SHIELD}" fill="${K}" ${shieldAt(1.06)}/><path d="${SHIELD}" fill="${G}"/>
+    <clipPath id="muc"><path d="${SHIELD}"/></clipPath>
+    <rect x="80" y="40" width="340" height="92" fill="${K}" clip-path="url(#muc)"/>
+    <text x="250" y="110" ${SERIF} font-size="54" fill="${G}" text-anchor="middle" letter-spacing="10">MUNICH</text>
+    <path d="M208,214 C192,270 180,320 174,372 H326 C320,320 308,270 292,214 Z" fill="${K}"/>
+    <rect x="245" y="250" width="10" height="122" fill="${G}"/>
+    <path d="M214,244 L164,196 L182,178 L232,226 Z" fill="${K}"/><circle cx="166" cy="180" r="14" fill="${SK}" stroke="${K}" stroke-width="4"/>
+    <path d="M286,238 L314,286 L292,298 L268,256 Z" fill="${K}"/>
+    <rect x="290" y="270" width="46" height="56" rx="3" fill="${R}" stroke="${K}" stroke-width="4" transform="rotate(-12 313 298)"/>
+    <path d="M204,236 C198,172 224,146 250,146 C276,146 302,172 296,236 Z" fill="${K}"/>
+    <ellipse cx="250" cy="206" rx="28" ry="34" fill="${SK}"/>
+    <circle cx="240" cy="200" r="4" fill="${K}"/><circle cx="260" cy="200" r="4" fill="${K}"/>
+    <text x="250" y="420" ${SANS} font-size="28" fill="${K}" text-anchor="middle" letter-spacing="4">1871</text>`;
+  } },
+
+  // Prague Golems: the clay golem of Prague's old town, emet on its brow, in teal and white.
+  'prague_golems.png': { colors: ['#20D0C6', '#0E4F4B'], svg: () => {
+    const T = '#20B5AC', D = '#0E4F4B', CL = '#9A6B4A', CD = '#5B3A26';
+    return `<circle cx="250" cy="250" r="240" fill="${T}"/><circle cx="250" cy="250" r="230" fill="${D}"/>
+    <circle cx="250" cy="250" r="162" fill="#fff" stroke="${T}" stroke-width="8"/>
+    ${ring('PRAGUE', 186, { size: 50, spacing: 14 })}${ring('GOLEMS · 1871', 186, { size: 32, bottom: true, spacing: 6 })}
+    ${star(62, 250, 13, T)}${star(438, 250, 13, T)}
+    <clipPath id="pgc"><circle cx="250" cy="250" r="158"/></clipPath>
+    <g clip-path="url(#pgc)"><path d="M150,420 L164,318 C168,296 192,284 214,282 H286 C308,284 332,296 336,318 L350,420 Z" fill="${CL}" stroke="${CD}" stroke-width="6"/>
+    <path d="M210,330 L224,352 L216,376 M296,320 L282,346" fill="none" stroke="${CD}" stroke-width="5" stroke-linecap="round"/></g>
+    <rect x="202" y="156" width="96" height="124" rx="20" fill="${CL}" stroke="${CD}" stroke-width="6"/>
+    <text x="250" y="196" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="22" fill="${CD}" text-anchor="middle">אמת</text>
+    <rect x="204" y="208" width="92" height="12" fill="${CD}"/>
+    <rect x="218" y="226" width="22" height="10" rx="3" fill="${T}"/><rect x="260" y="226" width="22" height="10" rx="3" fill="${T}"/>
+    <path d="M226,258 H274" stroke="${CD}" stroke-width="6" stroke-linecap="round"/>
+    <path d="M284,170 L276,186 L284,198" fill="none" stroke="${CD}" stroke-width="4" stroke-linecap="round"/>`;
+  } },
+
+  // Berlin Bears: the bear rampant of Berlin's arms, in navy on light blue.
+  'berlin_bears.png': { colors: ['#091F40', '#7DC3D9'], svg: () => {
+    const N = '#091F40', LB = '#7DC3D9', R = '#C8102E';
+    const limb = (pts, w) => `<path d="M${pts.join(' L')}" fill="none" stroke="${N}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`;
+    return `<path d="${SHIELD}" fill="${N}" ${shieldAt(1.06)}/><path d="${SHIELD}" fill="${LB}"/>
+    <clipPath id="bec"><path d="${SHIELD}"/></clipPath>
+    <rect x="80" y="40" width="340" height="92" fill="${N}" clip-path="url(#bec)"/>
+    <rect x="90" y="132" width="320" height="6" fill="#fff"/>
+    <text x="250" y="110" ${SERIF} font-size="56" fill="#fff" text-anchor="middle" letter-spacing="10">BERLIN</text>
+    <g transform="translate(250 270) scale(0.86) translate(-250 -280)">${limb(['234,236', '206,224', '192,238'], 30)}${limb(['244,276', '214,282', '202,298'], 28)}
+    <ellipse cx="266" cy="282" rx="56" ry="84" fill="${N}" transform="rotate(-14 266 282)"/>
+    ${limb(['290,336', '262,384', '232,392'], 34)}${limb(['312,330', '326,384', '346,392'], 32)}
+    <path d="M318,312 C344,316 352,300 348,290" fill="none" stroke="${N}" stroke-width="14" stroke-linecap="round"/>
+    <circle cx="238" cy="196" r="34" fill="${N}"/><circle cx="254" cy="166" r="12" fill="${N}"/>
+    <ellipse cx="208" cy="208" rx="24" ry="15" fill="${N}" transform="rotate(14 208 208)"/>
+    <path d="M190,216 L178,226 L194,224" fill="${R}"/>
+    <circle cx="232" cy="190" r="4" fill="#fff"/></g>
+    <text x="250" y="428" ${SANS} font-size="26" fill="${N}" text-anchor="middle" letter-spacing="4">1871</text>`;
+  } },
+
+  // Vienna Emperors: the Habsburg double-headed eagle under the imperial crown, a baseball on its breast, in navy and gold.
+  'vienna_emperors.png': { colors: ['#FFE300', '#203468'], svg: () => {
+    const N = '#203468', G = '#F2C200', C = '#FFF6D0';
+    const right = [[0, -30], [20, -66], [26, -100], [42, -120], [62, -124], [76, -114], [92, -106], [72, -100], [58, -98], [46, -82], [42, -58], [72, -76], [148, -116], [170, -94], [176, -64], [150, -58], [168, -32], [140, -26], [154, 0], [124, 0], [132, 26], [100, 20], [64, 26], [58, 64], [84, 86], [52, 80], [34, 104], [16, 94], [0, 110]];
+    const pts = right.concat(right.slice(1, -1).reverse().map(([x, y]) => [-x, y]));
+    const d = 'M' + pts.map(([x, y]) => `${250 + x},${266 + y}`).join(' L') + ' Z';
+    return `<circle cx="250" cy="250" r="240" fill="${G}"/><circle cx="250" cy="250" r="230" fill="${N}"/>
+    <circle cx="250" cy="250" r="162" fill="${C}" stroke="${G}" stroke-width="8"/>
+    ${ring('VIENNA', 186, { size: 50, spacing: 14, fill: G })}${ring('EMPERORS', 186, { size: 36, bottom: true, spacing: 8, fill: G })}
+    ${star(62, 250, 13, '#fff')}${star(438, 250, 13, '#fff')}
+    <g transform="translate(250 262) scale(0.8) translate(-250 -262)"><path d="${d}" fill="${N}" stroke="${N}" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="300" cy="148" r="4" fill="#fff"/><circle cx="200" cy="148" r="4" fill="#fff"/>
+    <path d="M226,128 L226,104 C226,90 240,86 250,96 C260,86 274,90 274,104 L274,128 Z" fill="${G}" stroke="${N}" stroke-width="4"/>
+    <rect x="222" y="124" width="56" height="12" rx="3" fill="${G}" stroke="${N}" stroke-width="4"/>
+    <circle cx="250" cy="84" r="7" fill="${G}" stroke="${N}" stroke-width="3"/>
+    ${baseball(250, 262, 34, G)}</g>`;
+  } },
+
+  // ---------- Mediterranean ----------
+  // Athens Olympians: the Olympic torch inside a laurel wreath, in red, navy and gold.
+  'athens_olympians.png': { colors: ['#CC202A', '#203468'], svg: () => {
+    const R = '#CC202A', N = '#203468', G = '#C9A227', C = '#FFFFFF';
+    let leaves = '';
+    for (const s of [-1, 1]) for (let i = 0; i < 8; i++) for (const io of [-1, 1]) {
+      const deg = 100 + i * 15 + (io > 0 ? 7 : 0), a = deg * Math.PI / 180, r = 116 + io * 13;
+      const x = 250 + s * r * Math.cos(a), y = 244 + r * Math.sin(a);
+      leaves += `<ellipse cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" rx="8" ry="19" fill="${G}" transform="rotate(${s * (deg - io * 28)} ${x.toFixed(1)} ${y.toFixed(1)})"/>`;
+    }
+    for (const s of [-1, 1]) leaves = `<path d="M${Array.from({ length: 19 }, (_, k) => { const a = (96 + k * 6.5) * Math.PI / 180; return `${(250 + s * 116 * Math.cos(a)).toFixed(1)},${(244 + 116 * Math.sin(a)).toFixed(1)}`; }).join(' L')}" fill="none" stroke="${G}" stroke-width="4"/>` + leaves;
+    return `<circle cx="250" cy="250" r="240" fill="${G}"/><circle cx="250" cy="250" r="230" fill="${N}"/>
+    <circle cx="250" cy="250" r="162" fill="${C}" stroke="${G}" stroke-width="8"/>
+    ${ring('ATHENS', 186, { size: 50, spacing: 14 })}${ring('OLYMPIANS', 186, { size: 34, bottom: true, spacing: 7 })}
+    ${star(62, 250, 13, R)}${star(438, 250, 13, R)}
+    ${leaves}
+    <path d="M232,214 H268 L258,372 C256,380 244,380 242,372 Z" fill="${N}"/>
+    <rect x="224" y="204" width="52" height="16" rx="4" fill="${G}"/><rect x="236" y="256" width="28" height="8" fill="${G}"/>
+    <path d="M250,108 C278,142 288,170 272,200 H228 C212,176 220,150 236,132 C238,150 244,158 250,160 C246,140 244,124 250,108 Z" fill="${R}"/>
+    <path d="M250,150 C264,166 268,184 260,200 H240 C234,186 238,170 250,150 Z" fill="#F5A623"/>
+    `;
+  } },
+
+  // Milan Vipers: the crowned serpent of Milan's old arms, in black and tan.
+  'milan_vipers.png': { colors: ['#111111', '#D8C18D'], svg: () => {
+    const K = '#111', T = '#D8C18D', G = '#D4AF37', R = '#C8102E';
+    return `<path d="${SHIELD}" fill="${K}" ${shieldAt(1.06)}/><path d="${SHIELD}" fill="${T}"/>
+    <clipPath id="mic"><path d="${SHIELD}"/></clipPath>
+    <rect x="80" y="40" width="340" height="92" fill="${K}" clip-path="url(#mic)"/>
+    <text x="250" y="110" ${SERIF} font-size="58" fill="${T}" text-anchor="middle" letter-spacing="14">MILAN</text>
+    <path d="M232,204 C326,214 336,262 250,274 C164,286 170,338 250,346 C300,352 316,376 290,398" fill="none" stroke="${K}" stroke-width="36" stroke-linecap="round"/>
+    <path d="M232,204 C326,214 336,262 250,274 C164,286 170,338 250,346 C300,352 316,376 290,398" fill="none" stroke="${G}" stroke-width="6" stroke-dasharray="14 12" stroke-linecap="round"/>
+    <path d="M190,206 L170,200 L160,190 M170,200 L158,206" fill="none" stroke="${R}" stroke-width="4" stroke-linecap="round"/>
+    <ellipse cx="220" cy="198" rx="38" ry="24" fill="${K}"/>
+    <circle cx="212" cy="190" r="5" fill="${G}"/>
+    <path d="M196,170 L200,140 L214,156 L226,134 L238,156 L252,140 L254,170 Z" fill="${G}" stroke="${K}" stroke-width="3"/>
+    <text x="250" y="428" ${SANS} font-size="26" fill="${K}" text-anchor="middle" letter-spacing="4">1871</text>`;
+  } },
+
+  // Naples Vesuvians: Vesuvius smoking over the bay, in Naples blue and orange.
+  'naples_vesuvians.png': { colors: ['#1E1E9E', '#F37A03'], svg: () => {
+    const B = '#1E1E9E', O = '#F37A03', V = '#3B2A26', C = '#FFF4E2', SEA = '#3A7BD5';
+    return `<circle cx="250" cy="250" r="240" fill="${O}"/><circle cx="250" cy="250" r="230" fill="${B}"/>
+    <circle cx="250" cy="250" r="162" fill="${C}" stroke="${O}" stroke-width="8"/>
+    ${ring('NAPLES', 186, { size: 50, spacing: 14 })}${ring('VESUVIANS', 186, { size: 34, bottom: true, spacing: 7 })}
+    ${star(62, 250, 13, O)}${star(438, 250, 13, O)}
+    <clipPath id="nac"><circle cx="250" cy="250" r="158"/></clipPath>
+    <g clip-path="url(#nac)">
+      <g fill="#9A9AA8"><circle cx="262" cy="176" r="26"/><circle cx="236" cy="148" r="30"/><circle cx="270" cy="124" r="28"/><circle cx="240" cy="104" r="24"/></g>
+      <path d="M80,330 L150,262 L184,246 L210,226 H290 L340,272 L420,330 Z" fill="${V}"/>
+      <path d="M220,228 C226,212 274,212 280,228 L266,244 L258,236 L250,256 L242,238 L234,246 Z" fill="${O}"/>
+      <path d="M248,252 C244,280 260,296 252,326" fill="none" stroke="${O}" stroke-width="7" stroke-linecap="round"/>
+      <path d="M232,214 C220,196 236,182 248,192 C252,176 274,178 272,196 C286,192 290,208 278,214 Z" fill="${O}"/>
+      <rect x="80" y="322" width="340" height="100" fill="${SEA}"/>
+      <path d="M100,350 Q120,340 140,350 T180,350 T220,350 T260,350 T300,350 T340,350 T380,350 T420,350" fill="none" stroke="#fff" stroke-width="5"/>
+      <path d="M120,378 Q140,368 160,378 T200,378 T240,378 T280,378 T320,378 T360,378 T400,378" fill="none" stroke="#fff" stroke-width="5"/>
+    </g>`;
+  } },
+
+  // Rome Gladiators: a crested gladiator's helmet with the year in Roman numerals, in maroon and silver.
+  'rome_gladiators.png': { colors: ['#791730', '#A1A9AD'], svg: () => {
+    const M = '#791730', S = '#C9CDD2', SD = '#5A5F66', G = '#D4AF37';
+    let grille = '';
+    for (let x = 206; x <= 246; x += 10) grille += `<path d="M${x},236 V290" stroke="${SD}" stroke-width="3"/>`;
+    for (let y = 246; y <= 286; y += 10) grille += `<path d="M200,${y} H252" stroke="${SD}" stroke-width="3"/>`;
+    return `<path d="${SHIELD}" fill="${S}" ${shieldAt(1.06)}/><path d="${SHIELD}" fill="${M}"/>
+    <clipPath id="roc"><path d="${SHIELD}"/></clipPath>
+    <rect x="80" y="40" width="340" height="92" fill="${S}" clip-path="url(#roc)"/>
+    <text x="250" y="110" ${SERIF} font-size="62" fill="${M}" text-anchor="middle" letter-spacing="16">ROMA</text>
+    <path d="M214,206 C214,150 292,128 358,160 C336,164 312,172 300,200 Z" fill="${G}" stroke="${SD}" stroke-width="4"/>
+    <path d="M232,196 C250,164 300,152 340,162 M250,198 C266,176 298,168 322,172" fill="none" stroke="#A8861F" stroke-width="4"/>
+    <path d="M194,300 C190,228 226,194 268,194 C314,194 338,234 336,300 Z" fill="${S}" stroke="${SD}" stroke-width="5"/>
+    <path d="M198,232 C200,232 252,232 254,232 L254,292 H198 Z" fill="#2A2A2E" stroke="${SD}" stroke-width="4"/>
+    ${grille}
+    <path d="M164,296 H352 L376,326 H146 Z" fill="${S}" stroke="${SD}" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M280,206 C300,230 306,262 304,296" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity="0.6"/>
+    <text x="250" y="378" ${SERIF} font-size="22" fill="${S}" text-anchor="middle" letter-spacing="3">MDCCCLXXI</text>`;
+  } },
+
+  // Marseille Corsairs: a corsair's skull in a red bandana on the blue cross of Marseille's arms.
+  'marseille_corsairs.png': { colors: ['#005087', '#ED2024'], svg: () => {
+    const B = '#005087', R = '#ED2024', K = '#111', G = '#D4AF37';
+    return `<path d="${SHIELD}" fill="${B}" ${shieldAt(1.06)}/><path d="${SHIELD}" fill="#fff"/>
+    <clipPath id="mac"><path d="${SHIELD}"/></clipPath>
+    <g clip-path="url(#mac)"><rect x="80" y="40" width="340" height="92" fill="${B}"/><rect x="222" y="130" width="56" height="340" fill="${B}"/><rect x="80" y="234" width="340" height="56" fill="${B}"/></g>
+    <rect x="90" y="132" width="320" height="6" fill="${R}"/>
+    <text x="250" y="104" ${SERIF} font-size="40" fill="#fff" text-anchor="middle" letter-spacing="5">MARSEILLE</text>
+    <circle cx="250" cy="262" r="80" fill="#fff" stroke="${B}" stroke-width="8"/>
+    <circle cx="250" cy="254" r="50" fill="#fff" stroke="${K}" stroke-width="6"/>
+    <rect x="224" y="284" width="52" height="34" rx="8" fill="#fff" stroke="${K}" stroke-width="6"/>
+    <rect x="216" y="270" width="68" height="20" fill="#fff"/>
+    <ellipse cx="230" cy="260" rx="14" ry="16" fill="${K}"/><ellipse cx="270" cy="260" rx="14" ry="16" fill="${K}"/>
+    <path d="M250,276 L242,292 H258 Z" fill="${K}"/>
+    <path d="M238,302 V318 M250,302 V318 M262,302 V318" stroke="${K}" stroke-width="4"/>
+    <path d="M198,252 C198,204 302,204 302,252 C280,240 220,240 198,252 Z" fill="${R}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
+    <circle cx="236" cy="226" r="4" fill="#fff"/><circle cx="262" cy="220" r="4" fill="#fff"/><circle cx="282" cy="232" r="4" fill="#fff"/>
+    <path d="M300,240 L330,226 L322,248 Z M300,244 L326,262 L304,262 Z" fill="${R}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="200" cy="282" r="8" fill="none" stroke="${G}" stroke-width="4"/>
+    <rect x="198" y="390" width="104" height="34" rx="6" fill="${B}"/>
+    <text x="250" y="417" ${SANS} font-size="26" fill="#fff" text-anchor="middle" letter-spacing="4">1871</text>`;
+  } },
+
 };
 
 async function main() {

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="25.3 29.3 449.3 449.3" width="500" height="500"><g id="art"><path d="M90,50 H410 V230 C410,352 330,420 250,452 C170,420 90,352 90,230 Z" fill="#005087" transform="translate(250 251) scale(1.06) translate(-250 -251)"></path><path d="M90,50 H410 V230 C410,352 330,420 250,452 C170,420 90,352 90,230 Z" fill="#fff"></path>
+    <clipPath id="mac"><path d="M90,50 H410 V230 C410,352 330,420 250,452 C170,420 90,352 90,230 Z"></path></clipPath>
+    <g clip-path="url(#mac)"><rect x="80" y="40" width="340" height="92" fill="#005087"></rect><rect x="222" y="130" width="56" height="340" fill="#005087"></rect><rect x="80" y="234" width="340" height="56" fill="#005087"></rect></g>
+    <rect x="90" y="132" width="320" height="6" fill="#ED2024"></rect>
+    <text x="250" y="104" font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="40" fill="#fff" text-anchor="middle" letter-spacing="5">MARSEILLE</text>
+    <circle cx="250" cy="262" r="80" fill="#fff" stroke="#005087" stroke-width="8"></circle>
+    <circle cx="250" cy="254" r="50" fill="#fff" stroke="#111" stroke-width="6"></circle>
+    <rect x="224" y="284" width="52" height="34" rx="8" fill="#fff" stroke="#111" stroke-width="6"></rect>
+    <rect x="216" y="270" width="68" height="20" fill="#fff"></rect>
+    <ellipse cx="230" cy="260" rx="14" ry="16" fill="#111"></ellipse><ellipse cx="270" cy="260" rx="14" ry="16" fill="#111"></ellipse>
+    <path d="M250,276 L242,292 H258 Z" fill="#111"></path>
+    <path d="M238,302 V318 M250,302 V318 M262,302 V318" stroke="#111" stroke-width="4"></path>
+    <path d="M198,252 C198,204 302,204 302,252 C280,240 220,240 198,252 Z" fill="#ED2024" stroke="#111" stroke-width="5" stroke-linejoin="round"></path>
+    <circle cx="236" cy="226" r="4" fill="#fff"></circle><circle cx="262" cy="220" r="4" fill="#fff"></circle><circle cx="282" cy="232" r="4" fill="#fff"></circle>
+    <path d="M300,240 L330,226 L322,248 Z M300,244 L326,262 L304,262 Z" fill="#ED2024" stroke="#111" stroke-width="4" stroke-linejoin="round"></path>
+    <circle cx="200" cy="282" r="8" fill="none" stroke="#D4AF37" stroke-width="4"></circle>
+    <rect x="198" y="390" width="104" height="34" rx="6" fill="#005087"></rect>
+    <text x="250" y="417" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="26" fill="#fff" text-anchor="middle" letter-spacing="4">1871</text></g></svg>
