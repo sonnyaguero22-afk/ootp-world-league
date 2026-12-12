@@ -277,20 +277,21 @@ const LOGOS = {
     <circle cx="250" cy="276" r="14" fill="#E8A07A" stroke="${K}" stroke-width="4"/>`;
   } },
 
-  // Munich Monks: the Münchner Kindl, the little monk on the city's arms, oath hand raised and book in hand, in black and gold.
+  // Munich Monks: the Münchner Kindl, the little monk on the city's arms, holding his book, in black and gold.
   'munich_monks.png': { colors: ['#111111', '#FFEA01'],
-    about: "Munich takes its name from the monks whose settlement it grew from. The Münchner Kindl, a monk in a black habit with one hand raised in an oath and a book in the other, is on the city's coat of arms. Black and gold are Munich's colors.",
+    about: "Munich takes its name from the monks whose settlement it grew from. The Münchner Kindl, a monk in a black habit holding a book, is on the city's coat of arms. Black and gold are Munich's colors.",
     svg: () => {
-    const K = '#111', G = '#FFD200', R = '#C8102E', SK = '#F2C9A0';
+    const K = '#111', G = '#FFD200', SK = '#F2C9A0';
     return `<path d="${SHIELD}" fill="${K}" ${shieldAt(1.06)}/><path d="${SHIELD}" fill="${G}"/>
     <clipPath id="muc"><path d="${SHIELD}"/></clipPath>
     <rect x="80" y="40" width="340" height="92" fill="${K}" clip-path="url(#muc)"/>
-    <text x="250" y="110" ${SERIF} font-size="54" fill="${G}" text-anchor="middle" letter-spacing="10">MUNICH</text>
+    <text x="250" y="108" ${SERIF} font-size="50" fill="${G}" text-anchor="middle" letter-spacing="8">MUNICH</text>
     <path d="M208,214 C192,270 180,320 174,372 H326 C320,320 308,270 292,214 Z" fill="${K}"/>
     <rect x="245" y="250" width="10" height="122" fill="${G}"/>
-    <path d="M214,244 L164,196 L182,178 L232,226 Z" fill="${K}"/><circle cx="166" cy="180" r="14" fill="${SK}" stroke="${K}" stroke-width="4"/>
-    <path d="M286,238 L314,286 L292,298 L268,256 Z" fill="${K}"/>
-    <rect x="290" y="270" width="46" height="56" rx="3" fill="${R}" stroke="${K}" stroke-width="4" transform="rotate(-12 313 298)"/>
+    <path d="M212,232 C196,262 204,286 226,292 L232,272 C220,268 220,254 226,240 Z M288,232 C304,262 296,286 274,292 L268,272 C280,268 280,254 274,240 Z" fill="${K}"/>
+    <rect x="220" y="252" width="60" height="50" rx="3" fill="#7A4A1E" stroke="${K}" stroke-width="4"/>
+    <path d="M250,256 V298" stroke="${G}" stroke-width="3"/><path d="M226,258 H246 M254,258 H274" stroke="#F3E3C0" stroke-width="3"/>
+    <circle cx="222" cy="290" r="10" fill="${SK}" stroke="${K}" stroke-width="3"/><circle cx="278" cy="290" r="10" fill="${SK}" stroke="${K}" stroke-width="3"/>
     <path d="M204,236 C198,172 224,146 250,146 C276,146 302,172 296,236 Z" fill="${K}"/>
     <ellipse cx="250" cy="206" rx="28" ry="34" fill="${SK}"/>
     <circle cx="240" cy="200" r="4" fill="${K}"/><circle cx="260" cy="200" r="4" fill="${K}"/>
