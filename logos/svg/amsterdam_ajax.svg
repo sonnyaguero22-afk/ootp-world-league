@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20.1 29.1 459.7 459.7" width="500" height="500"><g id="art"><path d="M90,50 H410 V230 C410,352 330,420 250,452 C170,420 90,352 90,230 Z" fill="#111" transform="translate(250 251) scale(1.06) translate(-250 -251)"></path><path d="M90,50 H410 V230 C410,352 330,420 250,452 C170,420 90,352 90,230 Z" fill="#DA1A35"></path>
+    <clipPath id="ac"><path d="M90,50 H410 V230 C410,352 330,420 250,452 C170,420 90,352 90,230 Z"></path></clipPath>
+    <g clip-path="url(#ac)"><rect x="206" y="40" width="88" height="440" fill="#111"></rect><rect x="80" y="40" width="340" height="86" fill="#fff"></rect></g>
+    <rect x="90" y="122" width="320" height="6" fill="#111"></rect>
+    <text x="250" y="102" font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="33" fill="#111" text-anchor="middle" letter-spacing="3">AMSTERDAM</text>
+    <g transform="translate(250 186) rotate(45)" fill="#fff"><rect x="-30" y="-8" width="60" height="16"></rect><rect x="-8" y="-30" width="16" height="60"></rect></g><g transform="translate(250 262) rotate(45)" fill="#fff"><rect x="-30" y="-8" width="60" height="16"></rect><rect x="-8" y="-30" width="16" height="60"></rect></g><g transform="translate(250 338) rotate(45)" fill="#fff"><rect x="-30" y="-8" width="60" height="16"></rect><rect x="-8" y="-30" width="16" height="60"></rect></g>
+    <text x="250" y="420" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="22" fill="#fff" text-anchor="middle" letter-spacing="3">1871</text></g></svg>

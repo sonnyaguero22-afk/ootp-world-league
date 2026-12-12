@@ -106,6 +106,129 @@ const LOGOS = {
     ${seams(250, 272, 98, '#fff')}
     <circle cx="250" cy="174" r="7" fill="${GN}"/>`;
   } },
+  // ---------- Atlantic Europe ----------
+  // London Monarchs: an arched royal crown over the city's name on a navy shield.
+  'london_monarchs.png': { colors: ['#0B1F4B', '#C8102E'], svg: () => {
+    const N = '#0B1F4B', R = '#C8102E', G = '#D4AF37';
+    return `<path d="${SHIELD}" fill="${G}" ${shieldAt(1.06)}/><path d="${SHIELD}" fill="${N}"/>
+    <clipPath id="lnc"><path d="${SHIELD}"/></clipPath>
+    <rect x="80" y="298" width="340" height="62" fill="${R}" clip-path="url(#lnc)"/>
+    <path d="M176,250 C176,180 232,152 250,152 C268,152 324,180 324,250 Z" fill="${G}"/>
+    <path d="M194,248 C196,198 236,176 250,176 C264,176 304,198 306,248 Z" fill="${R}"/>
+    <path d="M250,154 V248 M198,246 C204,206 232,184 250,178 M302,246 C296,206 268,184 250,178" fill="none" stroke="${G}" stroke-width="10"/>
+    <rect x="168" y="244" width="164" height="32" rx="5" fill="${G}"/>
+    <circle cx="206" cy="260" r="6" fill="${R}"/><rect x="243" y="253" width="14" height="14" fill="${N}" transform="rotate(45 250 260)"/><circle cx="294" cy="260" r="6" fill="${R}"/>
+    <circle cx="250" cy="138" r="13" fill="${G}"/><rect x="245" y="96" width="10" height="34" fill="${G}"/><rect x="236" y="104" width="28" height="9" fill="${G}"/>
+    <text x="250" y="347" ${SERIF} font-size="44" fill="#fff" text-anchor="middle" letter-spacing="6">LONDON</text>
+    <text x="250" y="412" ${SANS} font-size="28" fill="${G}" text-anchor="middle" letter-spacing="4">1871</text>`;
+  } },
+
+  // Manchester Bees: the worker bee, the city's symbol since the mills, in black and gold.
+  'manchester_bees.png': { colors: ['#111111', '#FFD100'], svg: () => {
+    const Y = '#FFD100', K = '#111', R = '#DA291C';
+    return `<circle cx="250" cy="250" r="240" fill="${K}"/><circle cx="250" cy="250" r="230" fill="${Y}"/>
+    <circle cx="250" cy="250" r="160" fill="${K}"/>
+    ${ring('MANCHESTER', 186, { size: 40, fill: K, spacing: 5 })}${ring('BEES · 1871', 186, { size: 34, bottom: true, fill: K, spacing: 8 })}
+    ${star(60, 250, 12, R)}${star(440, 250, 12, R)}
+    <ellipse cx="200" cy="214" rx="56" ry="30" fill="#E9EEF2" transform="rotate(-28 200 214)"/>
+    <ellipse cx="300" cy="214" rx="56" ry="30" fill="#E9EEF2" transform="rotate(28 300 214)"/>
+    <clipPath id="mbc"><ellipse cx="250" cy="282" rx="46" ry="64"/></clipPath>
+    <ellipse cx="250" cy="282" rx="46" ry="64" fill="${Y}"/>
+    <g clip-path="url(#mbc)" fill="${K}"><rect x="190" y="262" width="120" height="16"/><rect x="190" y="296" width="120" height="16"/><rect x="190" y="330" width="120" height="16"/></g>
+    <circle cx="250" cy="204" r="28" fill="${Y}"/>
+    <circle cx="240" cy="200" r="5" fill="${K}"/><circle cx="260" cy="200" r="5" fill="${K}"/>
+    <path d="M240,180 C232,160 220,152 208,152 M260,180 C268,160 280,152 292,152" fill="none" stroke="${Y}" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="208" cy="152" r="7" fill="${Y}"/><circle cx="292" cy="152" r="7" fill="${Y}"/>
+    <path d="M240,342 L260,342 L250,362 Z" fill="${Y}"/>`;
+  } },
+
+  // Dublin Shamrocks: a white shamrock on Irish green, edged in orange.
+  'dublin_shamrocks.png': { colors: ['#169B62', '#FF883E'], svg: () => {
+    const GR = '#169B62', O = '#FF883E';
+    const leaf = r => `<path d="M0,0 C-58,-44 -30,-96 0,-66 C30,-96 58,-44 0,0 Z" fill="#fff" transform="translate(250 268) rotate(${r}) scale(1.1)"/>`;
+    return `<path d="${SHIELD}" fill="${O}" ${shieldAt(1.06)}/><path d="${SHIELD}" fill="${GR}"/>
+    <clipPath id="dc"><path d="${SHIELD}"/></clipPath>
+    <rect x="80" y="40" width="340" height="92" fill="#fff" clip-path="url(#dc)"/>
+    <text x="250" y="110" ${SERIF} font-size="56" fill="${GR}" text-anchor="middle" letter-spacing="10">DUBLIN</text>
+    <path d="M252,272 C262,320 286,350 312,368" fill="none" stroke="#fff" stroke-width="14" stroke-linecap="round"/>
+    ${leaf(0)}${leaf(-112)}${leaf(112)}
+    <circle cx="250" cy="268" r="10" fill="${GR}"/>
+    <text x="250" y="414" ${SANS} font-size="28" fill="#fff" text-anchor="middle" letter-spacing="4">1871</text>`;
+  } },
+
+  // Paris Musketeers: crossed rapiers behind a fleur-de-lis, in the blue, white and red of Paris.
+  'paris_musketeers.png': { colors: ['#002654', '#ED2939'], svg: () => {
+    const N = '#002654', R = '#ED2939', G = '#D4AF37';
+    const sword = flip => `<g transform="${flip ? 'translate(500 0) scale(-1 1)' : ''}"><path d="M176,346 L334,150" stroke="${N}" stroke-width="7" stroke-linecap="round"/>
+      <path d="M160,330 L196,364" stroke="${G}" stroke-width="10" stroke-linecap="round"/><path d="M178,348 L150,382" stroke="#7a5a12" stroke-width="12" stroke-linecap="round"/><circle cx="148" cy="384" r="9" fill="${G}"/>
+      <path d="M170,352 C176,330 196,330 198,346" fill="none" stroke="${G}" stroke-width="5"/></g>`;
+    return `<circle cx="250" cy="250" r="240" fill="${G}"/><circle cx="250" cy="250" r="230" fill="${N}"/>
+    <circle cx="250" cy="250" r="162" fill="#fff" stroke="${G}" stroke-width="8"/>
+    ${ring('PARIS', 186, { size: 52, spacing: 20 })}${ring('MUSKETEERS', 186, { size: 32, bottom: true, spacing: 6 })}
+    ${star(62, 250, 13, R)}${star(438, 250, 13, R)}
+    ${sword(false)}${sword(true)}
+    <g fill="${R}">
+      <path d="M250,150 C220,190 218,236 250,286 C282,236 280,190 250,150 Z"/>
+      <path d="M244,268 C204,282 168,254 180,214 C190,184 226,186 230,214 C212,208 200,228 212,244 C220,256 236,258 244,252 Z"/>
+      <path d="M256,268 C296,282 332,254 320,214 C310,184 274,186 270,214 C288,208 300,228 288,244 C280,256 264,258 256,252 Z"/>
+      <rect x="214" y="276" width="72" height="16" rx="3"/>
+      <path d="M234,292 L250,334 L266,292 Z"/>
+    </g>`;
+  } },
+
+  // Amsterdam Ajax: the city's arms, three St Andrew's crosses on a black pale over red.
+  'amsterdam_ajax.png': { colors: ['#DA1A35', '#111111'], svg: () => {
+    const R = '#DA1A35', K = '#111';
+    const x = cy => `<g transform="translate(250 ${cy}) rotate(45)" fill="#fff"><rect x="-30" y="-8" width="60" height="16"/><rect x="-8" y="-30" width="16" height="60"/></g>`;
+    return `<path d="${SHIELD}" fill="${K}" ${shieldAt(1.06)}/><path d="${SHIELD}" fill="${R}"/>
+    <clipPath id="ac"><path d="${SHIELD}"/></clipPath>
+    <g clip-path="url(#ac)"><rect x="206" y="40" width="88" height="440" fill="${K}"/><rect x="80" y="40" width="340" height="86" fill="#fff"/></g>
+    <rect x="90" y="122" width="320" height="6" fill="${K}"/>
+    <text x="250" y="102" ${SERIF} font-size="33" fill="${K}" text-anchor="middle" letter-spacing="3">AMSTERDAM</text>
+    ${x(186)}${x(262)}${x(338)}
+    <text x="250" y="420" ${SANS} font-size="22" fill="#fff" text-anchor="middle" letter-spacing="3">1871</text>`;
+  } },
+
+  // ---------- US: classic American baseball marks ----------
+  // Raleigh Oaks: the City of Oaks' leaf under an italic script wordmark with a tail.
+  'raleigh_oaks.png': { colors: ['#1F4D2B', '#C9A227'], svg: () => {
+    const GN = '#1F4D2B', G = '#C9A227', L = '#2F6B3C';
+    const lobes = [[250, 92, 42], [196, 146, 44], [304, 146, 44], [176, 214, 50], [324, 214, 50], [190, 282, 46], [310, 282, 46], [222, 336, 36], [278, 336, 36]];
+    return `<g fill="${L}">${lobes.map(([x, y, r]) => `<circle cx="${x}" cy="${y}" r="${r}"/>`).join('')}<ellipse cx="250" cy="226" rx="78" ry="146"/></g>
+    <path d="M250,96 V392 M250,170 L204,142 M250,170 L296,142 M250,228 L184,212 M250,228 L316,212 M250,288 L198,282 M250,288 L302,282" fill="none" stroke="#5E9A6A" stroke-width="6" stroke-linecap="round"/>
+    <text x="250" y="168" ${SANS} font-size="30" fill="${G}" text-anchor="middle" letter-spacing="10" stroke="${GN}" stroke-width="8" paint-order="stroke">RALEIGH</text>
+    <text x="246" y="306" font-family="DejaVu Serif, serif" font-style="italic" font-weight="bold" font-size="146" fill="#fff" text-anchor="middle" stroke="${GN}" stroke-width="12" paint-order="stroke" transform="rotate(-8 250 280)">Oaks</text>
+    <path d="M150,330 C220,352 300,344 384,300" fill="none" stroke="${GN}" stroke-width="22" stroke-linecap="round" transform="rotate(-8 250 280)"/>
+    <path d="M150,330 C220,352 300,344 384,300" fill="none" stroke="${G}" stroke-width="12" stroke-linecap="round" transform="rotate(-8 250 280)"/>`;
+  } },
+
+  // Austin Bats: the Congress Avenue bats, one swooping over a baseball under an arched name.
+  'austin_bats.png': { colors: ['#4B2E83', '#A1A9AD'], svg: () => {
+    const P = '#4B2E83', S = '#A1A9AD', K = '#151515';
+    const right = [[0, -44], [12, -70], [22, -40], [44, -34], [196, -80], [168, -4], [126, -22], [96, 18], [56, 2], [26, 44], [0, 64]];
+    const pts = right.concat(right.slice(1, -1).reverse().map(([x, y]) => [-x, y]));
+    const d = 'M' + pts.map(([x, y]) => `${250 + x},${262 + y}`).join(' L') + ' Z';
+    return `${baseball(250, 268, 96, K)}
+    <path d="${d}" fill="${K}" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+    <circle cx="242" cy="226" r="4" fill="#fff"/><circle cx="258" cy="226" r="4" fill="#fff"/>
+    ${ring('AUSTIN', 150, { cy: 268, size: 62, fill: P, spacing: 10 }).replace('<text ', `<text stroke="#fff" stroke-width="10" paint-order="stroke" `)}
+    <text x="250" y="420" ${SANS} font-size="54" fill="${P}" text-anchor="middle" letter-spacing="14" stroke="#fff" stroke-width="10" paint-order="stroke">BATS</text>`;
+  } },
+
+  // Indianapolis Racers: a checkered flag over a baseball, with a racing script wordmark.
+  'indianapolis_racers.png': { colors: ['#C8102E', '#111111'], svg: () => {
+    const R = '#C8102E', K = '#111';
+    let checks = '';
+    for (let i = 0; i < 7; i++) for (let j = 0; j < 5; j++) if ((i + j) % 2) checks += `<rect x="${166 + i * 30}" y="${96 + j * 30}" width="30" height="30" fill="${K}"/>`;
+    return `${baseball(250, 270, 110, K)}
+    <path d="M150,84 L150,330" stroke="${K}" stroke-width="12" stroke-linecap="round"/>
+    <clipPath id="ic"><path d="M156,96 C210,76 260,120 376,94 L376,246 C260,272 210,228 156,248 Z"/></clipPath>
+    <g clip-path="url(#ic)"><rect x="156" y="70" width="230" height="200" fill="#fff"/><g transform="skewY(-4)">${checks}</g></g>
+    <path d="M156,96 C210,76 260,120 376,94 L376,246 C260,272 210,228 156,248 Z" fill="none" stroke="${K}" stroke-width="5"/>
+    <path d="M64,336 H130 M84,360 H140 M104,384 H150" stroke="${R}" stroke-width="9" stroke-linecap="round"/>
+    <text x="282" y="392" font-family="DejaVu Sans, sans-serif" font-style="italic" font-weight="bold" font-size="88" fill="${R}" text-anchor="middle" stroke="#fff" stroke-width="12" paint-order="stroke">Racers</text>`;
+  } },
+
 };
 
 async function main() {

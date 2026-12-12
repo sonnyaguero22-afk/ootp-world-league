@@ -18,5 +18,37 @@
  "sevilla_naranjas.png": [
   "#F28C00",
   "#1E6B3A"
+ ],
+ "london_monarchs.png": [
+  "#0B1F4B",
+  "#C8102E"
+ ],
+ "manchester_bees.png": [
+  "#111111",
+  "#FFD100"
+ ],
+ "dublin_shamrocks.png": [
+  "#169B62",
+  "#FF883E"
+ ],
+ "paris_musketeers.png": [
+  "#002654",
+  "#ED2939"
+ ],
+ "amsterdam_ajax.png": [
+  "#DA1A35",
+  "#111111"
+ ],
+ "raleigh_oaks.png": [
+  "#1F4D2B",
+  "#C9A227"
+ ],
+ "austin_bats.png": [
+  "#4B2E83",
+  "#A1A9AD"
+ ],
+ "indianapolis_racers.png": [
+  "#C8102E",
+  "#111111"
  ]
 }

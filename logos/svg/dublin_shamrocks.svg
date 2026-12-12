@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="28.4 29.4 443.2 443.2" width="500" height="500"><g id="art"><path d="M90,50 H410 V230 C410,352 330,420 250,452 C170,420 90,352 90,230 Z" fill="#FF883E" transform="translate(250 251) scale(1.06) translate(-250 -251)"></path><path d="M90,50 H410 V230 C410,352 330,420 250,452 C170,420 90,352 90,230 Z" fill="#169B62"></path>
+    <clipPath id="dc"><path d="M90,50 H410 V230 C410,352 330,420 250,452 C170,420 90,352 90,230 Z"></path></clipPath>
+    <rect x="80" y="40" width="340" height="92" fill="#fff" clip-path="url(#dc)"></rect>
+    <text x="250" y="110" font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="56" fill="#169B62" text-anchor="middle" letter-spacing="10">DUBLIN</text>
+    <path d="M252,272 C262,320 286,350 312,368" fill="none" stroke="#fff" stroke-width="14" stroke-linecap="round"></path>
+    <path d="M0,0 C-58,-44 -30,-96 0,-66 C30,-96 58,-44 0,0 Z" fill="#fff" transform="translate(250 268) rotate(0) scale(1.1)"></path><path d="M0,0 C-58,-44 -30,-96 0,-66 C30,-96 58,-44 0,0 Z" fill="#fff" transform="translate(250 268) rotate(-112) scale(1.1)"></path><path d="M0,0 C-58,-44 -30,-96 0,-66 C30,-96 58,-44 0,0 Z" fill="#fff" transform="translate(250 268) rotate(112) scale(1.1)"></path>
+    <circle cx="250" cy="268" r="10" fill="#169B62"></circle>
+    <text x="250" y="414" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="28" fill="#fff" text-anchor="middle" letter-spacing="4">1871</text></g></svg>

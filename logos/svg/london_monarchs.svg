@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="28.4 29.4 443.2 443.2" width="500" height="500"><g id="art"><path d="M90,50 H410 V230 C410,352 330,420 250,452 C170,420 90,352 90,230 Z" fill="#D4AF37" transform="translate(250 251) scale(1.06) translate(-250 -251)"></path><path d="M90,50 H410 V230 C410,352 330,420 250,452 C170,420 90,352 90,230 Z" fill="#0B1F4B"></path>
+    <clipPath id="lnc"><path d="M90,50 H410 V230 C410,352 330,420 250,452 C170,420 90,352 90,230 Z"></path></clipPath>
+    <rect x="80" y="298" width="340" height="62" fill="#C8102E" clip-path="url(#lnc)"></rect>
+    <path d="M176,250 C176,180 232,152 250,152 C268,152 324,180 324,250 Z" fill="#D4AF37"></path>
+    <path d="M194,248 C196,198 236,176 250,176 C264,176 304,198 306,248 Z" fill="#C8102E"></path>
+    <path d="M250,154 V248 M198,246 C204,206 232,184 250,178 M302,246 C296,206 268,184 250,178" fill="none" stroke="#D4AF37" stroke-width="10"></path>
+    <rect x="168" y="244" width="164" height="32" rx="5" fill="#D4AF37"></rect>
+    <circle cx="206" cy="260" r="6" fill="#C8102E"></circle><rect x="243" y="253" width="14" height="14" fill="#0B1F4B" transform="rotate(45 250 260)"></rect><circle cx="294" cy="260" r="6" fill="#C8102E"></circle>
+    <circle cx="250" cy="138" r="13" fill="#D4AF37"></circle><rect x="245" y="96" width="10" height="34" fill="#D4AF37"></rect><rect x="236" y="104" width="28" height="9" fill="#D4AF37"></rect>
+    <text x="250" y="347" font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="44" fill="#fff" text-anchor="middle" letter-spacing="6">LONDON</text>
+    <text x="250" y="412" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="28" fill="#D4AF37" text-anchor="middle" letter-spacing="4">1871</text></g></svg>
