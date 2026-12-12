@@ -1,0 +1,202 @@
+// Turns an OOTP CSV dump into the compact data the site is built from.
+// Usage: node import.js <folder with the dump's CSV files>
+// Writes data/sbl.json (rebuilt from each dump, which holds every season so far)
+// and data/playoffs/<year>.json (OOTP keeps only the latest bracket, so each one is saved once).
+const fs = require('fs');
+const path = require('path');
+
+const SRC = process.argv[2];
+if (!SRC) { console.error('usage: node import.js <csv folder>'); process.exit(1); }
+const OUT = path.join(__dirname, 'data');
+const LEAGUE = '200'; // the SBL; 201-203 are its farm leagues
+
+// Small CSV reader: quoted fields, doubled quotes, no newlines inside fields (OOTP writes none).
+function parseLine(line) {
+  const out = []; let cur = '', q = false;
+  for (let i = 0; i < line.length; i++) {
+    const c = line[i];
+    if (q) {
+      if (c === '"') { if (line[i + 1] === '"') { cur += '"'; i++; } else q = false; }
+      else cur += c;
+    } else if (c === '"') q = true;
+    else if (c === ',') { out.push(cur); cur = ''; }
+    else cur += c;
+  }
+  out.push(cur);
+  return out;
+}
+function read(name, keep) {
+  const file = path.join(SRC, name + '.csv');
+  if (!fs.existsSync(file)) { console.warn(`missing ${name}.csv`); return []; }
+  const lines = fs.readFileSync(file, 'utf8').replace(/^﻿/, '').split(/\r?\n/);
+  const head = parseLine(lines[0]);
+  const rows = [];
+  for (let i = 1; i < lines.length; i++) {
+    if (!lines[i]) continue;
+    const v = parseLine(lines[i]), r = {};
+    head.forEach((h, j) => { r[h] = v[j]; });
+    if (!keep || keep(r)) rows.push(r);
+  }
+  return rows;
+}
+const n = x => { const v = +x; return Number.isFinite(v) ? v : 0; };
+const r3 = x => Math.round(x * 1000) / 1000;
+
+// Fixes for names entered before they were corrected in OOTP; applied to every season.
+const fixes = fs.existsSync(path.join(OUT, 'fixes.json')) ? JSON.parse(fs.readFileSync(path.join(OUT, 'fixes.json'), 'utf8')) : { teams: {}, divisions: {} };
+const fixTeam = (id, t) => Object.assign(t, fixes.teams[id] || {});
+
+const league = read('leagues').find(r => r.league_id === LEAGUE);
+const year = n(league.season_year);
+const subs = {}, divs = {};
+read('sub_leagues', r => r.league_id === LEAGUE).forEach(r => { subs[r.sub_league_id] = r.name; });
+read('divisions', r => r.league_id === LEAGUE).forEach(r => {
+  const k = r.sub_league_id + '-' + r.division_id;
+  divs[k] = fixes.divisions[k] || r.name;
+});
+
+// Teams: the 100 SBL clubs, with their farm teams by level.
+const allTeams = read('teams');
+const byId = Object.fromEntries(allTeams.map(t => [t.team_id, t]));
+const parks = Object.fromEntries(read('parks').map(p => [p.park_id, p]));
+const affil = {};
+read('team_affiliations').forEach(r => { (affil[r.team_id] = affil[r.team_id] || []).push(r.affiliated_team_id); });
+const teams = {};
+allTeams.filter(t => t.league_id === LEAGUE).forEach(t => {
+  const p = parks[t.park_id] || {};
+  teams[t.team_id] = fixTeam(t.team_id, {
+    city: t.name, nick: t.nickname, abbr: t.abbr, logo: t.logo_file_name,
+    sub: n(t.sub_league_id), div: n(t.division_id), nation: n(t.nation_id), cityId: n(t.city_id),
+    colors: [t.background_color_id, t.text_color_id, t.jersey_main_color_id, t.jersey_secondary_color_id],
+    park: p.name || '', cap: n(p.capacity),
+    farm: (affil[t.team_id] || []).map(id => byId[id]).filter(Boolean)
+      .map(f => ({ id: n(f.team_id), name: f.name + ' ' + f.nickname, abbr: f.abbr, level: n(f.level) }))
+      .sort((a, b) => a.level - b.level),
+  });
+});
+const farmOf = {}; // farm team id -> parent
+Object.entries(teams).forEach(([id, t]) => t.farm.forEach(f => { farmOf[f.id] = n(id); }));
+const otherTeams = {}; // names for farm teams that show up in stat lines
+allTeams.filter(t => t.league_id !== LEAGUE).forEach(t => { otherTeams[t.team_id] = [t.name + ' ' + t.nickname, t.abbr, n(t.level)]; });
+
+// Team seasons: record, runs, playoff result, manager, best hitter and pitcher.
+const coaches = Object.fromEntries(read('coaches').map(c => [c.coach_id, (c.first_name + ' ' + c.last_name).trim()]));
+const managers = {};
+const rec = Object.fromEntries(read('team_history_record', r => r.league_id === LEAGUE).map(r => [r.team_id + '-' + r.year, r]));
+const tbat = Object.fromEntries(read('team_history_batting_stats', r => r.league_id === LEAGUE && r.split_id === '0').map(r => [r.team_id + '-' + r.year, r]));
+const tpit = Object.fromEntries(read('team_history_pitching_stats', r => r.league_id === LEAGUE && r.split_id === '1').map(r => [r.team_id + '-' + r.year, r]));
+const seasons = {};
+read('team_history', r => r.league_id === LEAGUE).forEach(h => {
+  const k = h.team_id + '-' + h.year, r = rec[k] || {}, b = tbat[k] || {}, p = tpit[k] || {};
+  const y = n(h.year), s = seasons[y] = seasons[y] || { teams: {} };
+  if (n(h.manager_id)) managers[h.manager_id] = coaches[h.manager_id] || '';
+  const fx = fixes.teams[h.team_id] || {};
+  s.teams[h.team_id] = {
+    name: (fx.city || h.name) + ' ' + (fx.nick || h.nickname), abbr: fx.abbr || h.abbr,
+    sub: n(h.sub_league_id), div: n(h.division_id), pos: n(h.position_in_division),
+    w: n(r.w), l: n(r.l), gb: n(r.gb), rs: n(b.r), ra: n(p.r), hr: n(b.hr), avg: r3(n(b.avg)), era: n(p.era),
+    po: n(h.made_playoffs), champ: n(h.won_playoffs), mgr: n(h.manager_id),
+    hitter: n(h.best_hitter_id), pitcher: n(h.best_pitcher_id),
+  };
+});
+
+// League-wide awards per season and sub-league (MVP, Cy Young, Rookie, Great Glove by position).
+read('league_history', r => r.league_id === LEAGUE).forEach(h => {
+  const s = seasons[h.year]; if (!s) return;
+  (s.awards = s.awards || {})[h.sub_league_id] = {
+    mvp: n(h.best_hitter_id), cy: n(h.best_pitcher_id), roy: n(h.best_rookie_id),
+    glove: Array.from({ length: 10 }, (_, i) => n(h['best_fielder_id' + i])),
+  };
+});
+// League totals, for context in season articles.
+read('league_history_batting_stats', r => r.league_id === LEAGUE && r.split_id === '0').forEach(r => {
+  const s = seasons[r.year]; if (!s) return;
+  const t = s.totals = s.totals || { g: 0, r: 0, hr: 0, h: 0, ab: 0, pa: 0, bb: 0, hp: 0, sf: 0, tb: 0, sb: 0 };
+  ['g', 'r', 'hr', 'h', 'ab', 'pa', 'bb', 'hp', 'sf', 'tb', 'sb'].forEach(k => { t[k] += n(r[k]); });
+});
+
+// Award ids in players_awards, checked against league_history: 4 Cy Young, 5 MVP, 6 Rookie (top 3 each),
+// 7 Great Glove, 11 Silver Slugger (by position), 13 Reliever of the Year, 14 All-Star.
+const AWARD = { 4: 'cy', 5: 'mvp', 6: 'roy', 7: 'glove', 11: 'slugger', 13: 'reliever', 14: 'allstar' };
+const awards = read('players_awards', r => r.league_id === LEAGUE && AWARD[r.award_id])
+  .map(r => [n(r.player_id), n(r.year), n(r.sub_league_id), AWARD[r.award_id], n(r.finish), n(r.position), n(r.team_id)]);
+
+// Players: everyone who has played in the SBL. Their farm seasons come along for the career tables.
+const batRows = read('players_career_batting_stats', r => r.split_id === '1' || r.split_id === '21');
+const pitRows = read('players_career_pitching_stats', r => r.split_id === '1' || r.split_id === '21');
+const sbl = new Set();
+batRows.concat(pitRows).forEach(r => { if (r.league_id === LEAGUE) sbl.add(r.player_id); });
+awards.forEach(a => sbl.add(String(a[0])));
+
+const bat = {}, pit = {};
+// [year, team, level, post, g, pa, ab, r, h, 2b, 3b, hr, rbi, sb, cs, bb, k, hbp, sf, war]
+batRows.filter(r => sbl.has(r.player_id) && n(r.pa) > 0).forEach(r => {
+  (bat[r.player_id] = bat[r.player_id] || []).push([n(r.year), n(r.team_id), n(r.level_id), r.split_id === '21' ? 1 : 0,
+    n(r.g), n(r.pa), n(r.ab), n(r.r), n(r.h), n(r.d), n(r.t), n(r.hr), n(r.rbi), n(r.sb), n(r.cs), n(r.bb), n(r.k), n(r.hp), n(r.sf), Math.round(n(r.war) * 10) / 10]);
+});
+// [year, team, level, post, g, gs, w, l, sv, outs, h, r, er, bb, k, hr, cg, sho, war]
+pitRows.filter(r => sbl.has(r.player_id) && n(r.outs) + n(r.g) > 0).forEach(r => {
+  (pit[r.player_id] = pit[r.player_id] || []).push([n(r.year), n(r.team_id), n(r.level_id), r.split_id === '21' ? 1 : 0,
+    n(r.g), n(r.gs), n(r.w), n(r.l), n(r.s), n(r.outs), n(r.ha), n(r.r), n(r.er), n(r.bb), n(r.k), n(r.hra), n(r.cg), n(r.sho), Math.round(n(r.war) * 10) / 10]);
+});
+// Main position each season, from fielding games.
+const fld = {};
+read('players_career_fielding_stats', r => r.league_id === LEAGUE && sbl.has(r.player_id)).forEach(r => {
+  const k = r.player_id + '-' + r.year, g = n(r.g);
+  if (!fld[k] || g > fld[k][1]) fld[k] = [n(r.position), g];
+});
+
+const cityIds = new Set();
+const players = {};
+read('players', r => sbl.has(r.player_id)).forEach(p => {
+  cityIds.add(p.city_of_birth_id);
+  const pos = {};
+  Object.keys(fld).filter(k => k.startsWith(p.player_id + '-')).forEach(k => { pos[k.split('-')[1]] = fld[k][0]; });
+  players[p.player_id] = {
+    n: (p.first_name + ' ' + p.last_name).trim(), nick: p.nick_name || undefined, born: p.date_of_birth, city: n(p.city_of_birth_id),
+    nat: n(p.nation_id), bats: n(p.bats), thr: n(p.throws), pos: n(p.position), role: n(p.role),
+    ht: n(p.height), wt: n(p.weight), ret: n(p.retired), team: n(p.team_id), lg: n(p.league_id), num: n(p.uniform_number),
+    hof: n(p.hall_of_fame), posBy: pos,
+    draft: n(p.draft_year) ? [n(p.draft_year), n(p.draft_round), n(p.draft_overall_pick), n(p.draft_team_id)] : undefined,
+  };
+});
+
+// Places: birth cities and nations of SBL players, plus team cities.
+Object.values(teams).forEach(t => cityIds.add(String(t.cityId)));
+const states = Object.fromEntries(read('states').map(s => [s.state_id, s.abbreviation]));
+const cities = {};
+read('cities', c => cityIds.has(c.city_id)).forEach(c => { cities[c.city_id] = [c.name, states[c.state_id] || '', n(c.nation_id)]; });
+const nations = {};
+read('nations').forEach(r => { nations[r.nation_id] = [r.name, r.abbreviation, r.demonym]; });
+
+// Trades: OOTP's own summaries, with <Name:team#id> and <Name:player#id> links kept for the site.
+const trades = read('trade_history').filter(t => {
+  const teamsIn = (t.summary.match(/team#(\d+)/g) || []).map(s => s.slice(5));
+  return teamsIn.some(id => teams[id] || farmOf[id]);
+}).map(t => [t.date, t.summary]);
+
+// The latest season's bracket: OOTP drops it when the next season starts, so keep one file per year.
+const PO = read('league_playoffs').find(r => r.league_id === LEAGUE);
+const fixtures = read('league_playoff_fixtures', r => r.league_id === LEAGUE);
+fs.mkdirSync(path.join(OUT, 'playoffs'), { recursive: true });
+if (PO && fixtures.length && fixtures.every(f => f.finished === '1') && n(PO.winner)) {
+  const champYear = Object.keys(seasons).find(y => Object.entries(seasons[y].teams).some(([id, t]) => t.champ && id === PO.winner));
+  if (champYear) {
+    const rounds = Array.from({ length: n(PO.max_round) }, (_, i) => PO['round_names' + i].replace(/'/g, ''));
+    const file = path.join(OUT, 'playoffs', champYear + '.json');
+    fs.writeFileSync(file, JSON.stringify({
+      year: n(champYear), rounds, champ: n(PO.winner),
+      series: fixtures.map(f => ({ round: n(f.round), t0: n(f.team_id0), t1: n(f.team_id1), w: n(f.winner), r0: n(f.result0), r1: n(f.result1), bestOf: n(f.best_of) })),
+    }));
+    console.log('saved bracket', file);
+  }
+}
+
+const data = {
+  league: { name: league.name, abbr: league.abbr, logo: league.logo_file_name, year, games: n(league.rules_schedule_games_per_team),
+    awardNames: { mvp: league.mvp_award_name, cy: league.pitcher_award_name, roy: league.rookie_award_name, glove: league.defense_award_name } },
+  subs, divs, teams, otherTeams, seasons, managers, players, bat, pit, awards, cities, nations, trades,
+};
+fs.mkdirSync(OUT, { recursive: true });
+fs.writeFileSync(path.join(OUT, 'sbl.json'), JSON.stringify(data));
+console.log(`season ${year}: ${Object.keys(teams).length} teams, ${Object.keys(seasons).length} seasons, ${Object.keys(players).length} players, ${trades.length} trades`);

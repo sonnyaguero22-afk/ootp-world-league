@@ -1,0 +1,19 @@
+{
+  "teams": {
+    "21": { "city": "Kansas City", "abbr": "KCR" },
+    "5": { "abbr": "STL" },
+    "9": { "abbr": "IND" },
+    "14": { "abbr": "OMA" },
+    "41": { "abbr": "MIN" },
+    "33": { "abbr": "CHA" },
+    "99": { "abbr": "JNB" },
+    "66": { "abbr": "CPT" },
+    "58": { "abbr": "ATH" },
+    "22": { "abbr": "MGA" },
+    "3": { "abbr": "PAN" },
+    "70": { "nick": "Swallows" },
+    "89": { "city": "Sapporo" },
+    "79": { "nick": "Pharaohs" }
+  },
+  "divisions": { "0-6": "Pacific", "0-9": "South America" }
+}
