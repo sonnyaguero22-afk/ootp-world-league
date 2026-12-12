@@ -69,7 +69,7 @@ const LOGOS = {
   'madrid_blancos.png': { colors: ['#FFFFFF', '#3D1F7A'], svg: () => {
     const PU = '#3D1F7A', G = '#D4AF37', cy = 285;
     return `<circle cx="250" cy="${cy}" r="196" fill="${G}"/><circle cx="250" cy="${cy}" r="188" fill="${PU}"/><circle cx="250" cy="${cy}" r="136" fill="#fff" stroke="${G}" stroke-width="6"/>
-    ${ring('MADRID', 162, { cy, size: 40, spacing: 12, bottom: true })}
+    ${ring('MADRID', 142, { cy, size: 36, spacing: 12, bottom: true })}
     ${star(88, cy, 11, G)}${star(412, cy, 11, G)}
     <path d="M168,96 L178,38 L214,74 L250,22 L286,74 L322,38 L332,96 Z" fill="${G}"/>
     <rect x="162" y="92" width="176" height="24" rx="4" fill="${G}"/>

@@ -47,6 +47,7 @@ h3{font-size:16px;margin:18px 0 6px}
 .chip{display:inline-flex;align-items:center;justify-content:center;border-radius:50%;font:700 10px/1 sans-serif;flex:none;overflow:hidden}
 .tm{display:inline-flex;align-items:center;gap:6px;vertical-align:middle}
 .sw{display:inline-block;width:18px;height:18px;border:1px solid var(--line);vertical-align:middle;margin-right:4px}
+.crest{display:inline-flex;flex-direction:column;align-items:center;gap:2px}.stars{color:var(--gold);letter-spacing:2px;line-height:1}
 .muted{color:var(--muted)}.gold{color:var(--gold)}
 .box{border:1px solid var(--line);background:var(--soft);padding:10px 14px;margin:10px 0}
 .mp{display:grid;grid-template-columns:1fr 1fr;gap:16px}
@@ -108,6 +109,13 @@ function logo(id, size = 22) {
   if (!t) return '';
   if (hasLogo(id)) return `<img src="logos/${encodeURIComponent(t.logo)}" width="${size}" height="${size}" alt="" style="object-fit:contain;flex:none">`;
   return `<span class="chip" style="width:${size}px;height:${size}px;background:${t.colors[0]};color:${t.colors[1]};font-size:${Math.max(7, size / 3)}px">${esc(t.abbr)}</span>`;
+}
+// Football-style stars over a crest, one per championship (through a given season).
+const titlesOf = (id, upTo = LAST) => YEARS.filter(y => y <= upTo && tSeason(id, y)?.champ);
+function crest(id, size, upTo) {
+  const n = titlesOf(id, upTo).length;
+  const stars = n ? `<div class="stars" style="font-size:${Math.max(12, size / 7)}px" title="${plural(n, 'championship')}">${'★'.repeat(n)}</div>` : '';
+  return `<div class="crest">${stars}${logo(id, size)}</div>`;
 }
 const tLink = (id, y, short) => T[id] ? `<a class="tm" href="#team-${id}">${logo(id, 18)}${esc(short ? tAbbr(id, y) : tName(id, y))}</a>` : esc(tName(id, y));
 const divName = (s, d) => D.divs[s + '-' + d] || 'Division ' + (d + 1);
@@ -206,7 +214,7 @@ function home() {
   page('Main Page', '', `
   <div class="box lede">Welcome to the encyclopedia of the <b>${esc(D.league.name)}</b> (${LG}), a ${Object.keys(T).length}-team professional baseball league founded in ${FIRST}, with clubs on six continents split between the ${list(Object.values(D.subs).map(esc))}. It covers <a href="#seasons">${plural(YEARS.length, 'season')}</a>, <a href="#teams">${Object.keys(T).length} franchises</a> and <a href="#players">${Object.keys(P).length.toLocaleString()} players</a> from ${nNat} nations.</div>
   <div class="mp">
-    <div class="box"><h2>Reigning champion</h2>${champ ? `<div style="display:flex;gap:14px;align-items:center">${logo(champ, 72)}<div><b>${tLink(champ, LAST)}</b><br>${LAST} ${LG} champions${fin ? `, beating the ${tLink(fin.loser, LAST)} ${fin.wins}–${fin.losses} in the ${esc(fin.name)}` : ''}.<br><a href="#season-${LAST}">${LAST} season »</a></div></div>` : 'To be decided.'}</div>
+    <div class="box"><h2>Reigning champion</h2>${champ ? `<div style="display:flex;gap:14px;align-items:center">${crest(champ, 72)}<div><b>${tLink(champ, LAST)}</b><br>${LAST} ${LG} champions${fin ? `, beating the ${tLink(fin.loser, LAST)} ${fin.wins}–${fin.losses} in the ${esc(fin.name)}` : ''}.<br><a href="#season-${LAST}">${LAST} season »</a></div></div>` : 'To be decided.'}</div>
     <div class="box"><h2>${LAST} at a glance</h2>
       <p>Best record: ${tLink(best, LAST)} (${bs.w}–${bs.l}).<br>MVP: ${list(mvps)}.<br>${top ? `Most valuable season by WAR: ${pLink(top.id)}, ${top.r[top.r.length - 1].toFixed(1)}.` : ''}</p></div>
     <div class="box"><h2>Champions</h2>${YEARS.slice().reverse().slice(0, 10).map(y => { const c = champOf(y); return `<div><a href="#season-${y}">${y}</a> — ${c ? tLink(c, y) : '<span class="muted">—</span>'}</div>`; }).join('')}<p><a href="#champions">All champions »</a></p></div>
@@ -290,7 +298,7 @@ function season(y) {
     + `The ${tLink(b, y)} had the league's best record at ${bs.w}–${bs.l}${b === c ? ' and finished the job' : ''}, while the ${tLink(worst, y)} finished last at ${s.teams[worst].w}–${s.teams[worst].l}. `
     + (Object.keys(aw).length ? `${list(Object.entries(aw).map(([sub, a]) => `${pLink(a.mvp)} (${esc(subName(sub))})`))} won the Most Valuable Player awards. ` : '')
     + (hrL ? `${pLink(hrL.id)} led the league with ${hrL.v} home runs` : '') + (wL ? `${hrL ? ' and ' : ''}${pLink(wL.id)} with ${wL.v} wins` : '') + '.';
-  const ib = infobox(`${y} ${LG} season`, c ? logo(c, 96) : '', [
+  const ib = infobox(`${y} ${LG} season`, c ? crest(c, 96, y) : '', [
     ['League', esc(D.league.name)], ['Teams', nTeams], ['Games', g],
     ['§', 'Postseason'], ['Champions', c ? tLink(c, y) : '—'], f && ['Runner-up', tLink(f.loser, y)], f && ['Result', `${f.wins}–${f.losses}`],
     ['§', 'Regular season'], ['Best record', `${tLink(b, y)} (${bs.w}–${bs.l})`],
@@ -331,10 +339,10 @@ function team(id) {
   const lede = `The <b>${esc(t.city)} ${esc(t.nick)}</b> are a professional baseball team based in ${esc(where)}. They compete in the ${esc(D.league.name)} as a member of the ${esc(divName(t.sub, t.div))} Division of the ${esc(subName(t.sub))}. `
     + `Founded in ${ys[0] || FIRST} as one of the league's original clubs, the ${esc(t.nick)} play their home games at ${esc(t.park || 'their home ballpark')}. `
     + `Through ${LAST}, they have an all-time record of ${W}–${L} (${pct(W / (W + L))}), with ${plural(po, 'postseason appearance')}${divTitles ? `, ${plural(divTitles, 'division title')}` : ''} and ${titles.length ? `${plural(titles.length, 'championship')} (${titles.join(', ')})` : 'no championships yet'}.`;
-  const ib = infobox(`${esc(t.city)} ${esc(t.nick)}`, logo(id, 140), [
+  const ib = infobox(`${esc(t.city)} ${esc(t.nick)}`, crest(id, 140), [
     ['Founded', ys[0] || FIRST], ['League', esc(D.league.name)], ['Division', `${esc(divName(t.sub, t.div))} (${esc(subName(t.sub))})`],
     ['Location', esc(where)], ['Ballpark', esc(t.park) + (t.cap ? `<br><span class="muted">Capacity ${t.cap.toLocaleString()}</span>` : '')],
-    ['Colors', t.colors.filter((c, i, a) => a.indexOf(c) === i).map(c => `<span class="sw" style="background:${c}"></span>`).join('')],
+    ['Colors', (D.logoColors[t.logo] || t.colors).filter((c, i, a) => a.indexOf(c) === i).map(c => `<span class="sw" style="background:${c}"></span>`).join('')],
     ['§', 'Achievements'], ['Championships', titles.length ? titles.map(y => `<a href="#season-${y}">${y}</a>`).join(', ') : '0'],
     ['Division titles', divTitles], ['Postseason', po], ['Record', `${W}–${L} (${pct(W / (W + L))})`],
     ['§', 'Organization'], mgr && ['Manager', esc(mgr)], ...t.farm.map(f => [LEVEL[f.level] || 'Farm', esc(f.name)]),
@@ -346,7 +354,7 @@ function team(id) {
     + h2('ys', 'Season-by-season records') + table(['Season', 'Division', 'W', 'L', 'Pct', 'Finish', 'RS', 'RA', 'Postseason', 'Manager'], ys.map(y => {
       const r = tSeason(id, y);
       return tr([`<a href="#season-${y}">${y}</a>`, esc(divName(r.sub, r.div)), [r.w], [r.l], [pct(r.w / (r.w + r.l))], ORD(r.pos), [r.rs], [r.ra], r.champ ? '<b class="gold">Won championship</b>' : r.po ? 'Reached postseason' : '', esc(D.managers[r.mgr] || '')], r.champ ? 'champ' : r.po ? 'po' : '');
-    }).concat([tr(['Totals', '', [W], [L], [pct(W / (W + L))], '', [sum(rows, r => r.rs)], [sum(rows, r => r.ra)], `${po} appearances`, ''], 'tot')]))
+    }).concat([tr(['Totals', '', [W], [L], [pct(W / (W + L))], '', [sum(rows, r => r.rs)], [sum(rows, r => r.ra)], plural(po, 'appearance'), ''], 'tot')]))
     + h2('ld', 'Franchise leaders') + `<p class="muted" style="font-size:13px">Career totals with the ${esc(t.nick)}, regular season.</p><div class="cols">`
     + box('Games', lead(btot, r => r[B.g]), '') + box('Hits', lead(btot, r => r[B.h]), '') + box('Home runs', lead(btot, r => r[B.hr]), '')
     + box('Runs batted in', lead(btot, r => r[B.rbi]), '') + box('Batting avg (300 PA)', lead(btot, avg, 'rate', r => r[B.pa] >= 300), 'rate') + box('WAR (batting)', lead(btot, r => r[B.war]), 'war')

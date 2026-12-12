@@ -20,6 +20,9 @@ const logoDir = path.join(ROOT, 'logos', 'png');
 D.logos = fs.existsSync(logoDir) ? fs.readdirSync(logoDir).filter(f => f.endsWith('.png')) : [];
 D.logos.forEach(f => fs.copyFileSync(path.join(logoDir, f), path.join(PUB, 'logos', f)));
 
+// Colors the custom logos were drawn in, which the site prefers over OOTP's for those teams.
+const lc = path.join(ROOT, 'logos', 'colors.json');
+D.logoColors = fs.existsSync(lc) ? JSON.parse(fs.readFileSync(lc, 'utf8')) : {};
 D.built = new Date().toISOString();
 fs.writeFileSync(path.join(PUB, 'data.js'), 'window.D=' + JSON.stringify(D) + ';\n');
 fs.copyFileSync(path.join(ROOT, 'site', 'index.html'), path.join(PUB, 'index.html'));
