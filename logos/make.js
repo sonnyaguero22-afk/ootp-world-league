@@ -1,6 +1,7 @@
 // Draws the custom team logos as SVG (logos/svg) and renders them to 500px transparent PNGs (logos/png),
 // named with OOTP's logo file names so they drop straight into the game's logo folder.
 // Each logo is a football-club style crest: one symbol, the club's colors, its name and 1871.
+// `about` says what the logo shows and why it fits the city; the site prints it on the team page.
 // Rendering trims every drawing to its own bounds and centers it, so all logos sit the same in the frame.
 // Usage: node logos/make.js [file name ...]   (needs Playwright's Chromium to render)
 const fs = require('fs');
@@ -37,7 +38,9 @@ const pattee = (x, y, s, fill) => `<path d="M${x - s * 0.18},${y - s * 0.2} L${x
 // ---- the logos ----
 const LOGOS = {
   // Porto Dragões: the dragon of Porto's football tradition, as a sharp-angled head on a blue and white shield.
-  'porto_dragões.png': { colors: ['#0A3A8C', '#FFFFFF'], svg: () => {
+  'porto_dragões.png': { colors: ['#0A3A8C', '#FFFFFF'],
+    about: "A dragon's head in white on a blue shield, under a white band with the city's name. A dragon crowns Porto's old coat of arms and has become the emblem of the city's football tradition. Blue and white are Porto's colors.",
+    svg: () => {
     const B = '#0A3A8C', G = '#C9A227';
     return `<path d="${SHIELD}" fill="${G}" ${shieldAt(1.06)}/>
     <path d="${SHIELD}" fill="${B}"/>
@@ -50,7 +53,9 @@ const LOGOS = {
   } },
 
   // Lisbon Caravels: the caravels that sailed from Lisbon, Order of Christ cross on the sail, in Portugal's green and red.
-  'lisbon_caravels.png': { colors: ['#00613A', '#D21034'], svg: () => {
+  'lisbon_caravels.png': { colors: ['#00613A', '#D21034'],
+    about: "A caravel, the light sailing ship of the Portuguese voyages of discovery that left Lisbon in the 15th century. Its sail carries the red cross of the Order of Christ, as theirs did. Green and red are the colors of Portugal.",
+    svg: () => {
     const GR = '#00613A', R = '#D21034', G = '#E0B43C', C = '#FBF3DF';
     return `<circle cx="250" cy="250" r="240" fill="${G}"/><circle cx="250" cy="250" r="230" fill="${GR}"/>
     <circle cx="250" cy="250" r="162" fill="${C}" stroke="${G}" stroke-width="8"/>
@@ -66,7 +71,9 @@ const LOGOS = {
   } },
 
   // Madrid Blancos: the all-white side with a royal crown, in white, purple and gold.
-  'madrid_blancos.png': { colors: ['#FFFFFF', '#3D1F7A'], svg: () => {
+  'madrid_blancos.png': { colors: ['#FFFFFF', '#3D1F7A'],
+    about: "A royal crown over a white roundel with the club's initials. Madrid is Spain's royal capital, and Blancos (\"the whites\") is the name of the all-white kit. Purple is the color of Castile, and gold the color of the crown.",
+    svg: () => {
     const PU = '#3D1F7A', G = '#D4AF37', cy = 285;
     return `<circle cx="250" cy="${cy}" r="196" fill="${G}"/><circle cx="250" cy="${cy}" r="188" fill="${PU}"/><circle cx="250" cy="${cy}" r="136" fill="#fff" stroke="${G}" stroke-width="6"/>
     ${ring('MADRID', 142, { cy, size: 36, spacing: 12, bottom: true })}
@@ -80,7 +87,9 @@ const LOGOS = {
   } },
 
   // Barcelona Blaugrana: blue and garnet stripes under the Catalan pales, a baseball where the ball sits on a club crest.
-  'barcelona_blaugrana.png': { colors: ['#004D98', '#A50044'], svg: () => {
+  'barcelona_blaugrana.png': { colors: ['#004D98', '#A50044'],
+    about: "Blaugrana is Catalan for blue and garnet, the stripes in the lower field. Above them are the red and gold stripes of the Senyera, the flag of Catalonia. A baseball sits where the ball would be on a football crest, and BCN is the city's usual abbreviation.",
+    svg: () => {
     const BL = '#004D98', GA = '#A50044', G = '#EDBB00', RD = '#DA121A';
     const stripes = Array.from({ length: 7 }, (_, i) => `<rect x="${90 + i * 320 / 7}" y="150" width="${320 / 7 + 0.5}" height="310" fill="${i % 2 ? GA : BL}"/>`).join('');
     const pales = Array.from({ length: 4 }, (_, i) => `<rect x="${90 + (2 * i + 1) * 320 / 9}" y="50" width="${320 / 9}" height="100" fill="${RD}"/>`).join('');
@@ -94,7 +103,9 @@ const LOGOS = {
   } },
 
   // Sevilla Naranjas: a Seville orange stitched like a baseball.
-  'sevilla_naranjas.png': { colors: ['#F28C00', '#1E6B3A'], svg: () => {
+  'sevilla_naranjas.png': { colors: ['#F28C00', '#1E6B3A'],
+    about: "A Seville orange, stitched like a baseball. Bitter orange trees line the streets of Seville, and their fruit is the one used in marmalade.",
+    svg: () => {
     const O = '#F28C00', GN = '#1E6B3A', C = '#FFF6E5';
     return `<circle cx="250" cy="250" r="240" fill="${O}"/><circle cx="250" cy="250" r="230" fill="${GN}"/>
     <circle cx="250" cy="250" r="162" fill="${C}" stroke="${O}" stroke-width="8"/>
@@ -108,7 +119,9 @@ const LOGOS = {
   } },
   // ---------- Atlantic Europe ----------
   // London Monarchs: an arched royal crown over the city's name on a navy shield.
-  'london_monarchs.png': { colors: ['#0B1F4B', '#C8102E'], svg: () => {
+  'london_monarchs.png': { colors: ['#0B1F4B', '#C8102E'],
+    about: "An arched royal crown over a red band with the city's name, on a navy shield. London is the seat of the British monarchy.",
+    svg: () => {
     const N = '#0B1F4B', R = '#C8102E', G = '#D4AF37';
     return `<path d="${SHIELD}" fill="${G}" ${shieldAt(1.06)}/><path d="${SHIELD}" fill="${N}"/>
     <clipPath id="lnc"><path d="${SHIELD}"/></clipPath>
@@ -124,7 +137,9 @@ const LOGOS = {
   } },
 
   // Manchester Bees: the worker bee, the city's symbol since the mills, in black and gold.
-  'manchester_bees.png': { colors: ['#111111', '#FFD100'], svg: () => {
+  'manchester_bees.png': { colors: ['#111111', '#FFD100'],
+    about: "The worker bee has been Manchester's symbol since the 19th century, when it stood for the industry of the city's cotton mills, and it is on the city's coat of arms. The crest is in the bee's own black and gold.",
+    svg: () => {
     const Y = '#FFD100', K = '#111', R = '#DA291C';
     return `<circle cx="250" cy="250" r="240" fill="${K}"/><circle cx="250" cy="250" r="230" fill="${Y}"/>
     <circle cx="250" cy="250" r="160" fill="${K}"/>
@@ -143,7 +158,9 @@ const LOGOS = {
   } },
 
   // Dublin Shamrocks: a white shamrock on Irish green, edged in orange.
-  'dublin_shamrocks.png': { colors: ['#169B62', '#FF883E'], svg: () => {
+  'dublin_shamrocks.png': { colors: ['#169B62', '#FF883E'],
+    about: "A shamrock, the three-leaved clover tied to Saint Patrick and the best-known emblem of Ireland. It is drawn in white on green, edged in orange, the three colors of the Irish flag.",
+    svg: () => {
     const GR = '#169B62', O = '#FF883E';
     const leaf = r => `<path d="M0,0 C-58,-44 -30,-96 0,-66 C30,-96 58,-44 0,0 Z" fill="#fff" transform="translate(250 268) rotate(${r}) scale(1.1)"/>`;
     return `<path d="${SHIELD}" fill="${O}" ${shieldAt(1.06)}/><path d="${SHIELD}" fill="${GR}"/>
@@ -157,7 +174,9 @@ const LOGOS = {
   } },
 
   // Paris Musketeers: crossed rapiers behind a fleur-de-lis, in the blue, white and red of Paris.
-  'paris_musketeers.png': { colors: ['#002654', '#ED2939'], svg: () => {
+  'paris_musketeers.png': { colors: ['#002654', '#ED2939'],
+    about: "Crossed rapiers behind a fleur-de-lis. The musketeers were the guard of the French kings in Paris, made famous by Alexandre Dumas' The Three Musketeers, and the fleur-de-lis was the royal emblem. Blue and red are the colors of Paris.",
+    svg: () => {
     const N = '#002654', R = '#ED2939', G = '#D4AF37';
     const sword = flip => `<g transform="${flip ? 'translate(500 0) scale(-1 1)' : ''}"><path d="M176,346 L334,150" stroke="${N}" stroke-width="7" stroke-linecap="round"/>
       <path d="M160,330 L196,364" stroke="${G}" stroke-width="10" stroke-linecap="round"/><path d="M178,348 L150,382" stroke="#7a5a12" stroke-width="12" stroke-linecap="round"/><circle cx="148" cy="384" r="9" fill="${G}"/>
@@ -177,7 +196,9 @@ const LOGOS = {
   } },
 
   // Amsterdam Ajax: the city's arms, three St Andrew's crosses on a black pale over red.
-  'amsterdam_ajax.png': { colors: ['#DA1A35', '#111111'], svg: () => {
+  'amsterdam_ajax.png': { colors: ['#DA1A35', '#111111'],
+    about: "Taken from Amsterdam's coat of arms: three white Saint Andrew's crosses on a black stripe over red. The same three crosses are seen all over the city, from its flag to the bollards along the streets.",
+    svg: () => {
     const R = '#DA1A35', K = '#111';
     const x = cy => `<g transform="translate(250 ${cy}) rotate(45)" fill="#fff"><rect x="-30" y="-8" width="60" height="16"/><rect x="-8" y="-30" width="16" height="60"/></g>`;
     return `<path d="${SHIELD}" fill="${K}" ${shieldAt(1.06)}/><path d="${SHIELD}" fill="${R}"/>
@@ -191,7 +212,9 @@ const LOGOS = {
 
   // ---------- US: classic American baseball marks ----------
   // Raleigh Oaks: the City of Oaks' leaf under an italic script wordmark with a tail.
-  'raleigh_oaks.png': { colors: ['#1F4D2B', '#C9A227'], svg: () => {
+  'raleigh_oaks.png': { colors: ['#1F4D2B', '#C9A227'],
+    about: "Raleigh is known as the City of Oaks. The logo puts an oak leaf behind a script wordmark with a tail, in the style of classic American baseball.",
+    svg: () => {
     const GN = '#1F4D2B', G = '#C9A227', L = '#2F6B3C';
     const lobes = [[250, 92, 42], [196, 146, 44], [304, 146, 44], [176, 214, 50], [324, 214, 50], [190, 282, 46], [310, 282, 46], [222, 336, 36], [278, 336, 36]];
     return `<g fill="${L}">${lobes.map(([x, y, r]) => `<circle cx="${x}" cy="${y}" r="${r}"/>`).join('')}<ellipse cx="250" cy="226" rx="78" ry="146"/></g>
@@ -203,7 +226,9 @@ const LOGOS = {
   } },
 
   // Austin Bats: the Congress Avenue bats, one swooping over a baseball under an arched name.
-  'austin_bats.png': { colors: ['#4B2E83', '#A1A9AD'], svg: () => {
+  'austin_bats.png': { colors: ['#4B2E83', '#A1A9AD'],
+    about: "Every summer about one and a half million Mexican free-tailed bats live under Austin's Congress Avenue Bridge, the largest urban bat colony in North America. Their flight at dusk is one of the city's best-known sights.",
+    svg: () => {
     const P = '#4B2E83', S = '#A1A9AD', K = '#151515';
     const right = [[0, -44], [12, -70], [22, -40], [44, -34], [196, -80], [168, -4], [126, -22], [96, 18], [56, 2], [26, 44], [0, 64]];
     const pts = right.concat(right.slice(1, -1).reverse().map(([x, y]) => [-x, y]));
@@ -216,7 +241,9 @@ const LOGOS = {
   } },
 
   // Indianapolis Racers: a checkered flag over a baseball, with a racing script wordmark.
-  'indianapolis_racers.png': { colors: ['#C8102E', '#111111'], svg: () => {
+  'indianapolis_racers.png': { colors: ['#C8102E', '#111111'],
+    about: "Indianapolis is home to the Indianapolis Motor Speedway and the Indianapolis 500, first run in 1911. A checkered flag flies over a baseball, with a racing script and speed lines.",
+    svg: () => {
     const R = '#C8102E', K = '#111';
     let checks = '';
     for (let i = 0; i < 7; i++) for (let j = 0; j < 5; j++) if ((i + j) % 2) checks += `<rect x="${166 + i * 30}" y="${96 + j * 30}" width="30" height="30" fill="${K}"/>`;
@@ -231,7 +258,9 @@ const LOGOS = {
 
   // ---------- Central Europe ----------
   // Zurich Gnomes: the "gnomes of Zurich", a bearded gnome over the city's white and blue bend, in black and gold.
-  'zurich_gnomes.png': { colors: ['#111111', '#FFD700'], svg: () => {
+  'zurich_gnomes.png': { colors: ['#111111', '#FFD700'],
+    about: "\"The gnomes of Zurich\" was a nickname British politicians gave the city's Swiss bankers in the 1960s. The gnome stands on the coat of arms of Zurich, which is split diagonally into white and blue.",
+    svg: () => {
     const K = '#111', G = '#FFD700', B = '#0F5CA8', R = '#C8102E', SK = '#F2C9A0';
     return `<circle cx="250" cy="250" r="240" fill="${G}"/><circle cx="250" cy="250" r="230" fill="${K}"/>
     <clipPath id="zc"><circle cx="250" cy="250" r="158"/></clipPath>
@@ -249,7 +278,9 @@ const LOGOS = {
   } },
 
   // Munich Monks: the Münchner Kindl, the little monk on the city's arms, oath hand raised and book in hand, in black and gold.
-  'munich_monks.png': { colors: ['#111111', '#FFEA01'], svg: () => {
+  'munich_monks.png': { colors: ['#111111', '#FFEA01'],
+    about: "Munich takes its name from the monks whose settlement it grew from. The Münchner Kindl, a monk in a black habit with one hand raised in an oath and a book in the other, is on the city's coat of arms. Black and gold are Munich's colors.",
+    svg: () => {
     const K = '#111', G = '#FFD200', R = '#C8102E', SK = '#F2C9A0';
     return `<path d="${SHIELD}" fill="${K}" ${shieldAt(1.06)}/><path d="${SHIELD}" fill="${G}"/>
     <clipPath id="muc"><path d="${SHIELD}"/></clipPath>
@@ -267,7 +298,9 @@ const LOGOS = {
   } },
 
   // Prague Golems: the clay golem of Prague's old town, emet on its brow, in teal and white.
-  'prague_golems.png': { colors: ['#20D0C6', '#0E4F4B'], svg: () => {
+  'prague_golems.png': { colors: ['#20D0C6', '#0E4F4B'],
+    about: "In the legend of Prague's Jewish Quarter, Rabbi Judah Loew shaped a golem from river clay to protect the community and brought it to life with the word emet (אמת, \"truth\") on its forehead.",
+    svg: () => {
     const T = '#20B5AC', D = '#0E4F4B', CL = '#9A6B4A', CD = '#5B3A26';
     return `<circle cx="250" cy="250" r="240" fill="${T}"/><circle cx="250" cy="250" r="230" fill="${D}"/>
     <circle cx="250" cy="250" r="162" fill="#fff" stroke="${T}" stroke-width="8"/>
@@ -285,7 +318,9 @@ const LOGOS = {
   } },
 
   // Berlin Bears: the bear rampant of Berlin's arms, in navy on light blue.
-  'berlin_bears.png': { colors: ['#091F40', '#7DC3D9'], svg: () => {
+  'berlin_bears.png': { colors: ['#091F40', '#7DC3D9'],
+    about: "The bear has been Berlin's emblem since the Middle Ages, and it stands upright on the city's coat of arms and flag.",
+    svg: () => {
     const N = '#091F40', LB = '#7DC3D9', R = '#C8102E';
     const limb = (pts, w) => `<path d="M${pts.join(' L')}" fill="none" stroke="${N}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`;
     return `<path d="${SHIELD}" fill="${N}" ${shieldAt(1.06)}/><path d="${SHIELD}" fill="${LB}"/>
@@ -305,7 +340,9 @@ const LOGOS = {
   } },
 
   // Vienna Emperors: the Habsburg double-headed eagle under the imperial crown, a baseball on its breast, in navy and gold.
-  'vienna_emperors.png': { colors: ['#FFE300', '#203468'], svg: () => {
+  'vienna_emperors.png': { colors: ['#FFE300', '#203468'],
+    about: "Vienna was the seat of the Habsburg emperors. Their emblem was the double-headed eagle, drawn here under an imperial crown with a baseball on its breast.",
+    svg: () => {
     const N = '#203468', G = '#F2C200', C = '#FFF6D0';
     const right = [[0, -30], [20, -66], [26, -100], [42, -120], [62, -124], [76, -114], [92, -106], [72, -100], [58, -98], [46, -82], [42, -58], [72, -76], [148, -116], [170, -94], [176, -64], [150, -58], [168, -32], [140, -26], [154, 0], [124, 0], [132, 26], [100, 20], [64, 26], [58, 64], [84, 86], [52, 80], [34, 104], [16, 94], [0, 110]];
     const pts = right.concat(right.slice(1, -1).reverse().map(([x, y]) => [-x, y]));
@@ -324,7 +361,9 @@ const LOGOS = {
 
   // ---------- Mediterranean ----------
   // Athens Olympians: the Olympic torch inside a laurel wreath, in red, navy and gold.
-  'athens_olympians.png': { colors: ['#CC202A', '#203468'], svg: () => {
+  'athens_olympians.png': { colors: ['#CC202A', '#203468'],
+    about: "Athens hosted the first modern Olympic Games in 1896, and the flame for every Olympics is lit in Greece. The torch stands inside a victor's wreath, the prize of the ancient Greek games.",
+    svg: () => {
     const R = '#CC202A', N = '#203468', G = '#C9A227', C = '#FFFFFF';
     let leaves = '';
     for (const s of [-1, 1]) for (let i = 0; i < 8; i++) for (const io of [-1, 1]) {
@@ -346,7 +385,9 @@ const LOGOS = {
   } },
 
   // Milan Vipers: the crowned serpent of Milan's old arms, in black and tan.
-  'milan_vipers.png': { colors: ['#111111', '#D8C18D'], svg: () => {
+  'milan_vipers.png': { colors: ['#111111', '#D8C18D'],
+    about: "The biscione, a crowned serpent, was the emblem of the Visconti family, who ruled Milan in the 14th and 15th centuries. It is still one of the city's symbols.",
+    svg: () => {
     const K = '#111', T = '#D8C18D', G = '#D4AF37', R = '#C8102E';
     return `<path d="${SHIELD}" fill="${K}" ${shieldAt(1.06)}/><path d="${SHIELD}" fill="${T}"/>
     <clipPath id="mic"><path d="${SHIELD}"/></clipPath>
@@ -362,7 +403,9 @@ const LOGOS = {
   } },
 
   // Naples Vesuvians: Vesuvius smoking over the bay, in Naples blue and orange.
-  'naples_vesuvians.png': { colors: ['#1E1E9E', '#F37A03'], svg: () => {
+  'naples_vesuvians.png': { colors: ['#1E1E9E', '#F37A03'],
+    about: "Mount Vesuvius rises over the Bay of Naples. Its eruption in AD 79 buried Pompeii and Herculaneum, and it is still an active volcano. Blue is the traditional color of Naples' sports teams.",
+    svg: () => {
     const B = '#1E1E9E', O = '#F37A03', V = '#3B2A26', C = '#FFF4E2', SEA = '#3A7BD5';
     return `<circle cx="250" cy="250" r="240" fill="${O}"/><circle cx="250" cy="250" r="230" fill="${B}"/>
     <circle cx="250" cy="250" r="162" fill="${C}" stroke="${O}" stroke-width="8"/>
@@ -382,7 +425,9 @@ const LOGOS = {
   } },
 
   // Rome Gladiators: a crested gladiator's helmet with the year in Roman numerals, in maroon and silver.
-  'rome_gladiators.png': { colors: ['#791730', '#A1A9AD'], svg: () => {
+  'rome_gladiators.png': { colors: ['#791730', '#A1A9AD'],
+    about: "Gladiators fought in Rome's amphitheaters, the Colosseum most famous among them. The crest shows a crested gladiator's helmet with its grilled visor, names the city in Latin as ROMA, and gives the founding year in Roman numerals: MDCCCLXXI is 1871.",
+    svg: () => {
     const M = '#791730', S = '#C9CDD2', SD = '#5A5F66', G = '#D4AF37';
     let grille = '';
     for (let x = 206; x <= 246; x += 10) grille += `<path d="M${x},236 V290" stroke="${SD}" stroke-width="3"/>`;
@@ -402,7 +447,9 @@ const LOGOS = {
   } },
 
   // Marseille Corsairs: a corsair's skull in a red bandana on the blue cross of Marseille's arms.
-  'marseille_corsairs.png': { colors: ['#005087', '#ED2024'], svg: () => {
+  'marseille_corsairs.png': { colors: ['#005087', '#ED2024'],
+    about: "The blue cross on white is Marseille's coat of arms. On it is a corsair's skull in a red bandana, for the privateers of the Mediterranean, the sea Marseille has faced as a port since its founding by Greek sailors around 600 BC.",
+    svg: () => {
     const B = '#005087', R = '#ED2024', K = '#111', G = '#D4AF37';
     return `<path d="${SHIELD}" fill="${B}" ${shieldAt(1.06)}/><path d="${SHIELD}" fill="#fff"/>
     <clipPath id="mac"><path d="${SHIELD}"/></clipPath>
@@ -451,6 +498,8 @@ async function main() {
   await b.close();
   // The colors each logo was drawn in, so the site and OOTP can match them.
   fs.writeFileSync(path.join(DIR, 'colors.json'), JSON.stringify(Object.fromEntries(Object.entries(LOGOS).map(([f, l]) => [f, l.colors])), null, 1));
+  // What each logo shows and why, for the team pages and the logo gallery.
+  fs.writeFileSync(path.join(DIR, 'about.json'), JSON.stringify(Object.fromEntries(Object.entries(LOGOS).map(([f, l]) => [f, l.about])), null, 1));
 }
 if (require.main === module) main();
 module.exports = { LOGOS };

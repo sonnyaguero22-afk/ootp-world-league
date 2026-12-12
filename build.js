@@ -23,6 +23,9 @@ D.logos.forEach(f => fs.copyFileSync(path.join(logoDir, f), path.join(PUB, 'logo
 // Colors the custom logos were drawn in, which the site prefers over OOTP's for those teams.
 const lc = path.join(ROOT, 'logos', 'colors.json');
 D.logoColors = fs.existsSync(lc) ? JSON.parse(fs.readFileSync(lc, 'utf8')) : {};
+// What each custom logo shows and why it fits its city.
+const la = path.join(ROOT, 'logos', 'about.json');
+D.logoAbout = fs.existsSync(la) ? JSON.parse(fs.readFileSync(la, 'utf8')) : {};
 D.built = new Date().toISOString();
 fs.writeFileSync(path.join(PUB, 'data.js'), 'window.D=' + JSON.stringify(D) + ';\n');
 fs.copyFileSync(path.join(ROOT, 'site', 'index.html'), path.join(PUB, 'index.html'));
