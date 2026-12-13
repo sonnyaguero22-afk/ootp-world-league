@@ -22,6 +22,14 @@ A wiki-style history site for Sonny's Out of the Park Baseball 27 save, the Stra
 - Stat splits: 1 regular season, 21 postseason. Levels: 1 SBL, 2 AAA, 3 AA, 4 A.
 - `games.csv` only holds the current season, so per-game history isn't kept.
 
+## Logos so far and next steps (December 2026)
+
+- Drawn (33): Iberia, Atlantic Europe, Central Europe and the Mediterranean as football-club crests; Raleigh, Austin, Indianapolis in the American style; Africa and Arabia in their own styles (see the regional rules above). Sonny approved the clean, centered look: one symbol, the club's colors, its name, 1871. No real club crests (Amsterdam uses the city's arms, not Ajax's badge).
+- Next: Southeast and South Asia (Singapore, Mumbai, Jakarta, Bangkok, Manila), then Pyongyang, Busan, Shanghai, and possibly Dallas. Skipping clubs assumed to have OOTP's real logos (MLB, MiLB, Mexican League, Caribbean, NPB, KBO, CPBL, ABL); the CSV only names each logo file, not whether OOTP has it, so ask Sonny (a screenshot of OOTP's team list shows which have logos).
+- The site puts a gold star over a team's crest per championship (all teams, site only, never in the PNGs).
+- Ideas Sonny liked, not built yet: derby pages (Madrid vs Barcelona, Porto vs Lisbon, Seoul vs Busan...), an Honours section on team pages, family lines for players (a family file, family trees, a Best Bloodline ranking by combined WAR) and Players to Watch, a world-history timeline beside each season (written once, no API), storylines from the numbers (streaks, dynasties, droughts, award races, hometown heroes).
+- Sonny's OOTP setup: player origins and the amateur draft pool are set to a world mix (US 25, Canada 5, Latin America 20, East Asia 17, Europe 18, South and Southeast Asia 5, Africa 4, Middle East 3, Oceania 3). Seasons were 45 games through 1872; suggested growing them the way real baseball did (about 60 in the 1870s, up to 154 and then 162).
+
 ## Notable names (private)
 
 - Sonny keeps a private Google Sheet, "Names to have in the ootp league (1,000+)", in his Drive: about 1,160 names in sections (friends and family, presidents, politicians, dictators, historical figures, business, sports by kind, BFL stars, actors, directors, musicians, comedians and internet). Never commit these names or notes (the repo and site are public); a name reaches the site only once its player exists in OOTP.
