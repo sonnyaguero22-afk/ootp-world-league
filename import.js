@@ -180,7 +180,8 @@ const PO = read('league_playoffs').find(r => r.league_id === LEAGUE);
 const fixtures = read('league_playoff_fixtures', r => r.league_id === LEAGUE);
 fs.mkdirSync(path.join(OUT, 'playoffs'), { recursive: true });
 if (PO && fixtures.length && fixtures.every(f => f.finished === '1') && n(PO.winner)) {
-  const champYear = Object.keys(seasons).find(y => Object.entries(seasons[y].teams).some(([id, t]) => t.champ && id === PO.winner));
+  // The latest season this team won: a repeat champion's earlier title is an older bracket.
+  const champYear = Object.keys(seasons).filter(y => Object.entries(seasons[y].teams).some(([id, t]) => t.champ && id === PO.winner)).pop();
   if (champYear) {
     const rounds = Array.from({ length: n(PO.max_round) }, (_, i) => PO['round_names' + i].replace(/'/g, ''));
     const file = path.join(OUT, 'playoffs', champYear + '.json');
