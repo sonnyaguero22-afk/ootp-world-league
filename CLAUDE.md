@@ -8,7 +8,13 @@ A wiki-style history site for Sonny's Out of the Park Baseball 27 save, the Stra
 - `node import.js <csv folder>` writes `data/sbl.json` (rebuilt from each dump, which holds every season) and `data/playoffs/<year>.json` (OOTP keeps only the latest bracket, so each is saved once and kept). Raw CSVs are never committed.
 - `data/fixes.json` corrects names entered wrong before Sonny fixed them in OOTP (applied to every season).
 - `node build.js` builds `public/` (`site/index.html`, `data.js`, logos); `.github/workflows/deploy.yml` deploys it to GitHub Pages on every push to `main`.
-- Logos: `node logos/make.js [file ...]` draws `logos/svg/*.svg` and renders `logos/png/*.png` (500px, transparent) with Playwright, named with OOTP's logo file names so they drop into the save's logo folder. Style by region: football-club crests and roundels in Europe, and so on. Team logos OOTP already has for real clubs are kept.
+- Logos: `node logos/make.js [file ...]` draws `logos/svg/*.svg` and renders `logos/png/*.png` (500px, transparent) with Playwright, named with OOTP's logo file names so they drop into the save's logo folder. Team logos OOTP already has for real clubs are kept. Every logo is built on a symbol of its own city (its arms, history, or what it is known for), and carries an `about` note that the team page and the Logos page print.
+- Logo style follows the region and its culture:
+  - Europe: football-club crests and roundels, as if the baseball club shared the city's football club.
+  - United States: classic American baseball marks (script wordmark with a tail, arched name, one mascot or symbol), no crests.
+  - Africa: a ring patterned after the city's own craft (kente for Accra, adire for Lagos, Maasai beadwork for Nairobi, Ndebele painting for South Africa), the name on a ribbon.
+  - Arabia and Egypt: round Gulf-club badges, the name in Arabic over the top and English along the bottom, the emblem in an eight-pointed star on a lattice ring.
+  - Still to set when those teams are drawn: East Asia (KBO and CPBL-style mascot marks with English wordmarks), Southeast and South Asia (cricket-style shields for Mumbai, local motifs).
 
 ## Data notes
 
