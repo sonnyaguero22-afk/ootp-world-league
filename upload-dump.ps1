@@ -43,5 +43,6 @@ Compress-Archive -Path (Join-Path $stage '*') -DestinationPath $zip
 
 $title = if ($first -eq $lastYear) { "SBL dump $lastYear" } else { "SBL dumps $first-$lastYear" }
 gh release create "dump-$lastYear" $zip --repo $Repo --title $title --notes "OOTP yearly dumps $first to $lastYear."
+if ($LASTEXITCODE -ne 0) { throw "GitHub refused the release (above). The zip is at $zip; nothing was published." }
 Remove-Item $stage -Recurse -Force
 Write-Host "Published. The import runs on GitHub now: https://github.com/$Repo/actions"
