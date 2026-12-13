@@ -110,6 +110,20 @@ function gulfBadge(main, gold, arabic, english, field, art) {
 `;
 }
 
+// Latin America: a bold winter-league badge, the city arched over the top, the nickname on a slanted banner across it.
+function latBadge(main, accent, light, city, nick, art) {
+  const long = nick.length > 9;
+  return `<circle cx="250" cy="250" r="238" fill="${accent}"/><circle cx="250" cy="250" r="228" fill="${main}"/>
+    <circle cx="250" cy="250" r="162" fill="${light}" stroke="${accent}" stroke-width="8"/>
+    ${ring(city, 190, { size: city.length > 11 ? 32 : 40, spacing: city.length > 11 ? 4 : 10, fill: '#fff' })}
+    ${star(66, 236, 11, accent)}${star(434, 236, 11, accent)}
+    <clipPath id="lb${nick.length}${city.length}"><circle cx="250" cy="250" r="158"/></clipPath>
+    <g clip-path="url(#lb${nick.length}${city.length})">${art}</g>
+    <polygon points="64,330 440,306 436,376 60,400" fill="${accent}" stroke="#111" stroke-width="6" stroke-linejoin="round"/>
+    <text x="250" y="${long ? 372 : 378}" font-family="DejaVu Sans, sans-serif" font-style="italic" font-weight="bold" font-size="${long ? 46 : 58}" fill="#fff" text-anchor="middle" stroke="${main}" stroke-width="9" paint-order="stroke" transform="rotate(-3.7 250 353)"${long ? ' textLength="340" lengthAdjust="spacingAndGlyphs"' : ''}>${nick}</text>
+    <text x="250" y="452" ${SANS} font-size="22" fill="#fff" text-anchor="middle" letter-spacing="6">1871</text>`;
+}
+
 // ---- the logos ----
 const LOGOS = {
   // Porto Dragões: the dragon of Porto's football tradition, as a sharp-angled head on a blue and white shield.
@@ -987,6 +1001,84 @@ const LOGOS = {
     <path d="M100,404 C200,430 316,420 420,376" fill="none" stroke="${GN}" stroke-width="22" stroke-linecap="round" transform="rotate(-6 250 360)"/>
     <path d="M100,404 C200,430 316,420 420,376" fill="none" stroke="${T}" stroke-width="11" stroke-linecap="round" transform="rotate(-6 250 360)"/>
     <text x="250" y="460" ${SANS} font-size="22" fill="${GN}" text-anchor="middle" letter-spacing="8">EST. 1871</text>`;
+  } },
+
+  // ---------- Mexico ----------
+  // Torreón Algodoneros: an open cotton boll, for the cotton fields of the Comarca Lagunera.
+  'torreón_algodoneros.png': { colors: ['#155918', '#FFC001'],
+    about: "Torreón grew up as the capital of the Comarca Lagunera, Mexico's great cotton-growing country, and algodonero means cotton grower. An open cotton boll stands over a baseball, on a badge lettered in Spanish like those of the Mexican League.",
+    svg: () => {
+    const GN = '#155918', Y = '#FFC001', K = '#1a1a1a', LB = '#7A5A3A';
+    const puff = (x, y, r) => `<circle cx="${x}" cy="${y}" r="${r}" fill="#fff" stroke="#C9C2B4" stroke-width="3"/>`;
+    return latBadge(GN, Y, '#FFF8E1', 'TORREÓN', 'Algodoneros', `
+    ${baseball(250, 290, 62, K)}
+        <polygon points="186,232 214,236 222,210 240,232 250,206 260,232 278,210 286,236 314,232 296,252 204,252" fill="${LB}" stroke="${K}" stroke-width="3" stroke-linejoin="round"/>
+    ${puff(250, 160, 34)}${puff(210, 184, 32)}${puff(290, 184, 32)}${puff(226, 212, 30)}${puff(274, 212, 30)}${puff(250, 196, 30)}
+    <path d="M150,150 C164,126 192,124 204,142 C186,146 168,152 150,150 Z M350,150 C336,126 308,124 296,142 C314,146 332,152 350,150 Z" fill="#3F8F3A" stroke="${K}" stroke-width="2"/>`);
+  } },
+
+  // Hermosillo Naranjeros: a sliced Sonoran orange before the saguaros of the desert.
+  'hermosillo_naranjeros.png': { colors: ['#008253', '#FFEA01'],
+    about: "The orange groves irrigated out of the Sonoran Desert around Hermosillo gave the city's ballclub its name: naranjero means orange grower. A cut orange rises like a sun over the desert's saguaro cactus.",
+    svg: () => {
+    const GN = '#008253', Y = '#FFEA01', O = '#F7931E', K = '#1a1a1a', SG = '#2E7D4F';
+    let seg = '';
+    for (let i = 0; i < 10; i++) { const a = i * 36 * Math.PI / 180, b = (i + 1) * 36 * Math.PI / 180; seg += `<path d="M250,214 L${(250 + 66 * Math.cos(a + 0.06)).toFixed(1)},${(214 + 66 * Math.sin(a + 0.06)).toFixed(1)} A66,66 0 0 1 ${(250 + 66 * Math.cos(b - 0.06)).toFixed(1)},${(214 + 66 * Math.sin(b - 0.06)).toFixed(1)} Z" fill="#FDB347"/>`; }
+    const cactus = (x, s) => `<g transform="translate(${x} 310) scale(${s})"><path d="M-10,0 V-90 C-10,-104 10,-104 10,-90 V0 Z M-10,-40 H-28 C-36,-40 -38,-48 -38,-56 V-74 C-38,-84 -24,-84 -24,-74 V-56 H-10 Z M10,-56 H28 V-80 C28,-90 42,-90 42,-80 V-58 C42,-48 38,-42 30,-42 H10 Z" fill="${SG}"/></g>`;
+    return latBadge(GN, Y, '#FFF4D6', 'HERMOSILLO', 'Naranjeros', `
+    <circle cx="250" cy="214" r="80" fill="${O}" stroke="${K}" stroke-width="4"/><circle cx="250" cy="214" r="70" fill="#FFF1D0"/>${seg}<circle cx="250" cy="214" r="8" fill="#FFF1D0"/>
+    <path d="M80,300 C150,280 210,290 250,286 C300,282 360,280 420,300 V420 H80 Z" fill="#E4B977"/>
+    ${cactus(140, 1.1)}${cactus(366, 0.9)}`);
+  } },
+
+  // Guadalajara Mariachis: a charro sombrero over a vihuela, for the city where mariachi was born.
+  'guadalajara_mariachis.png': { colors: ['#1E1E9E', '#FFC001'],
+    about: "Guadalajara and the state of Jalisco are the birthplace of mariachi, the music of violins, trumpets and guitars played in charro suits. A wide charro sombrero tops a vihuela, the mariachi's small round-backed guitar.",
+    svg: () => {
+    const N = '#1E1E9E', Y = '#FFC001', K = '#1a1a1a', WD = '#A0522D', SB = '#2B2B2B';
+    return latBadge(N, Y, '#FFF8E1', 'GUADALAJARA', 'Mariachis', `
+    <g transform="rotate(-28 250 270)">
+    <rect x="242" y="140" width="16" height="96" fill="#5A3418"/>
+    <rect x="236" y="120" width="28" height="26" rx="4" fill="#5A3418"/>
+    <path d="M250,232 C206,232 192,262 204,290 C186,300 182,332 202,350 C222,368 278,368 298,350 C318,332 314,300 296,290 C308,262 294,232 250,232 Z" fill="${WD}" stroke="${K}" stroke-width="4"/>
+    <circle cx="250" cy="300" r="16" fill="${K}"/><rect x="232" y="334" width="36" height="8" fill="${K}"/>
+    <path d="M246,146 V334 M254,146 V334" stroke="#E8E0D0" stroke-width="1.5"/></g>
+    <ellipse cx="250" cy="196" rx="138" ry="30" fill="${SB}" stroke="${Y}" stroke-width="5"/>
+    <path d="M196,192 C196,136 220,110 250,110 C280,110 304,136 304,192 Z" fill="${SB}" stroke="${Y}" stroke-width="5"/>
+    <path d="M200,176 C230,186 270,186 300,176" fill="none" stroke="${Y}" stroke-width="8"/>
+    ${[150, 190, 230, 270, 310, 350].map(x => `<circle cx="${x}" cy="${200 + Math.abs(x - 250) / 12}" r="4" fill="${Y}"/>`).join('')}`);
+  } },
+
+  // Mexico City Diablos Rojos: a grinning red devil.
+  'mexico_city_diablos_rojos.png': { colors: ['#9B0101', '#111111'],
+    about: "A red devil's head, horned and grinning, for the Diablos Rojos (Red Devils) of the capital, on a badge lettered in Spanish in the style of the Mexican League.",
+    svg: () => {
+    const R = '#9B0101', RL = '#D7261E', K = '#111', W = '#fff';
+    return latBadge(K, RL, '#FFF1E6', 'CIUDAD DE MÉXICO', 'Diablos Rojos', `
+    <path d="M186,168 C170,130 176,104 196,86 C196,118 206,140 220,154 Z M314,168 C330,130 324,104 304,86 C304,118 294,140 280,154 Z" fill="#F2E4C9" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M250,146 C308,146 336,186 334,232 C332,278 300,318 250,336 C200,318 168,278 166,232 C164,186 192,146 250,146 Z" fill="${RL}" stroke="${K}" stroke-width="6"/>
+    <path d="M196,206 L238,222 L226,238 C210,238 198,226 196,206 Z M304,206 L262,222 L274,238 C290,238 302,226 304,206 Z" fill="#FFE14D" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="224" cy="228" r="5" fill="${K}"/><circle cx="276" cy="228" r="5" fill="${K}"/>
+    <path d="M190,196 L240,214 M310,196 L260,214" stroke="${K}" stroke-width="8" stroke-linecap="round"/>
+    <path d="M208,268 C232,292 268,292 292,268 C282,296 266,306 250,306 C234,306 218,296 208,268 Z" fill="${K}"/>
+    <path d="M222,276 L230,288 L238,280 L246,292 L254,280 L262,292 L270,280 L278,288" fill="none" stroke="${W}" stroke-width="3"/>
+    <path d="M236,312 L250,348 L264,312 Z" fill="${K}"/>`);
+  } },
+
+  // Monterrey Sultanes: the Cerro de la Silla under a sultan's crown, for the Sultana del Norte.
+  'monterrey_sultanes.png': { colors: ['#155918', '#FFC001'],
+    about: "Monterrey is called La Sultana del Norte, the Sultana of the North, and its ballclub took the name. A sultan's crown hangs over the Cerro de la Silla, the saddle-shaped mountain that rises over the city.",
+    svg: () => {
+    const GN = '#155918', Y = '#FFC001', K = '#1a1a1a', MT = '#4E5D6C';
+    return latBadge(GN, Y, '#EAF4FB', 'MONTERREY', 'Sultanes', `
+    <path d="M80,320 L140,250 L176,214 L204,236 L232,230 L262,250 L290,238 L320,170 L352,214 L420,300 V420 H80 Z" fill="${MT}"/>
+    <path d="M320,170 L336,192 L326,196 L344,214 L352,214 Z M176,214 L190,226 L182,230 Z" fill="#fff" opacity="0.6"/>
+    <rect x="80" y="314" width="340" height="110" fill="#6B8F4E"/>
+<g transform="translate(0 34)">
+    <path d="M190,176 L180,110 L216,138 L250,88 L284,138 L320,110 L310,176 Z" fill="${Y}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
+    <rect x="186" y="170" width="128" height="18" rx="4" fill="${Y}" stroke="${K}" stroke-width="4"/>
+    <path d="M250,72 C264,80 266,96 254,104 C262,92 256,82 246,80 Z" fill="${Y}" stroke="${K}" stroke-width="3"/>
+    <circle cx="250" cy="146" r="9" fill="#C8102E" stroke="${K}" stroke-width="3"/><circle cx="216" cy="160" r="6" fill="#1F6FB2"/><circle cx="284" cy="160" r="6" fill="#1F6FB2"/></g>`);
   } },
 
 };

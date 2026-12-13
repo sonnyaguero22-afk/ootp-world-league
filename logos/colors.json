@@ -174,5 +174,25 @@
  "dallas_rangers.png": [
   "#005933",
   "#D8C18D"
+ ],
+ "torreón_algodoneros.png": [
+  "#155918",
+  "#FFC001"
+ ],
+ "hermosillo_naranjeros.png": [
+  "#008253",
+  "#FFEA01"
+ ],
+ "guadalajara_mariachis.png": [
+  "#1E1E9E",
+  "#FFC001"
+ ],
+ "mexico_city_diablos_rojos.png": [
+  "#9B0101",
+  "#111111"
+ ],
+ "monterrey_sultanes.png": [
+  "#155918",
+  "#FFC001"
  ]
 }

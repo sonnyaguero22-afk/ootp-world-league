@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="2.5 2.5 495.0 495.0" width="500" height="500"><g id="art"><circle cx="250" cy="250" r="238" fill="#D7261E"></circle><circle cx="250" cy="250" r="228" fill="#111"></circle>
+    <circle cx="250" cy="250" r="162" fill="#FFF1E6" stroke="#D7261E" stroke-width="8"></circle>
+    <defs><path id="r3" d="M60,250 A190,190 0 0 1 440,250"></path></defs><text font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="32" fill="#fff" letter-spacing="4" text-anchor="middle" dominant-baseline="auto"><textPath href="#r3" startOffset="50%">CIUDAD DE MÉXICO</textPath></text>
+    <polygon points="66.0,225.0 68.7,232.3 76.5,232.6 70.4,237.4 72.5,244.9 66.0,240.6 59.5,244.9 61.6,237.4 55.5,232.6 63.3,232.3" fill="#D7261E"></polygon><polygon points="434.0,225.0 436.7,232.3 444.5,232.6 438.4,237.4 440.5,244.9 434.0,240.6 427.5,244.9 429.6,237.4 423.5,232.6 431.3,232.3" fill="#D7261E"></polygon>
+    <clipPath id="lb1316"><circle cx="250" cy="250" r="158"></circle></clipPath>
+    <g clip-path="url(#lb1316)">
+    <path d="M186,168 C170,130 176,104 196,86 C196,118 206,140 220,154 Z M314,168 C330,130 324,104 304,86 C304,118 294,140 280,154 Z" fill="#F2E4C9" stroke="#111" stroke-width="5" stroke-linejoin="round"></path>
+    <path d="M250,146 C308,146 336,186 334,232 C332,278 300,318 250,336 C200,318 168,278 166,232 C164,186 192,146 250,146 Z" fill="#D7261E" stroke="#111" stroke-width="6"></path>
+    <path d="M196,206 L238,222 L226,238 C210,238 198,226 196,206 Z M304,206 L262,222 L274,238 C290,238 302,226 304,206 Z" fill="#FFE14D" stroke="#111" stroke-width="4" stroke-linejoin="round"></path>
+    <circle cx="224" cy="228" r="5" fill="#111"></circle><circle cx="276" cy="228" r="5" fill="#111"></circle>
+    <path d="M190,196 L240,214 M310,196 L260,214" stroke="#111" stroke-width="8" stroke-linecap="round"></path>
+    <path d="M208,268 C232,292 268,292 292,268 C282,296 266,306 250,306 C234,306 218,296 208,268 Z" fill="#111"></path>
+    <path d="M222,276 L230,288 L238,280 L246,292 L254,280 L262,292 L270,280 L278,288" fill="none" stroke="#fff" stroke-width="3"></path>
+    <path d="M236,312 L250,348 L264,312 Z" fill="#111"></path></g>
+    <polygon points="64,330 440,306 436,376 60,400" fill="#D7261E" stroke="#111" stroke-width="6" stroke-linejoin="round"></polygon>
+    <text x="250" y="372" font-family="DejaVu Sans, sans-serif" font-style="italic" font-weight="bold" font-size="46" fill="#fff" text-anchor="middle" stroke="#111" stroke-width="9" paint-order="stroke" transform="rotate(-3.7 250 353)" textLength="340" lengthAdjust="spacingAndGlyphs">Diablos Rojos</text>
+    <text x="250" y="452" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="22" fill="#fff" text-anchor="middle" letter-spacing="6">1871</text></g></svg>
