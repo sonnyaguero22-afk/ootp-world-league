@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="23.3 31.3 453.4 453.4" width="500" height="500"><g id="art"><path d="M90,110 C90,70 410,70 410,110 V430 H90 Z" fill="#B5261E" stroke="#1D1D1B" stroke-width="6"></path>
+    <rect x="70" y="96" width="360" height="22" rx="8" fill="#1D1D1B"></rect>
+    <rect x="118" y="126" width="264" height="56" rx="8" fill="#1D1D1B"></rect>
+    <text x="250" y="168" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="42" fill="#EE712A" text-anchor="middle" letter-spacing="6">GIANTS</text>
+    <rect x="110" y="196" width="130" height="110" rx="6" fill="#BFE0F2" stroke="#1D1D1B" stroke-width="5"></rect>
+    <rect x="260" y="196" width="130" height="110" rx="6" fill="#BFE0F2" stroke="#1D1D1B" stroke-width="5"></rect>
+    <path d="M110,252 H240 M260,252 H390" stroke="#1D1D1B" stroke-width="3"></path>
+    <rect x="96" y="318" width="308" height="60" fill="#F3E3C3" stroke="#1D1D1B" stroke-width="4"></rect>
+    <text x="250" y="346" font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="22" fill="#B5261E" text-anchor="middle" letter-spacing="3">SAN FRANCISCO</text>
+    <text x="250" y="370" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="15" fill="#1D1D1B" text-anchor="middle" letter-spacing="5">CLAY ST. · 1871</text>
+    <circle cx="250" cy="404" r="16" fill="#FFF3A0" stroke="#1D1D1B" stroke-width="4"></circle>
+    <rect x="70" y="428" width="360" height="18" rx="6" fill="#1D1D1B"></rect>
+    <circle cx="140" cy="456" r="18" fill="#1D1D1B"></circle><circle cx="360" cy="456" r="18" fill="#1D1D1B"></circle>
+    <path d="M60,476 H440" stroke="#8C8C8C" stroke-width="6"></path>
+    <path d="M250,96 V40" stroke="#1D1D1B" stroke-width="5"></path><path d="M80,40 H420" stroke="#8C8C8C" stroke-width="4"></path></g></svg>

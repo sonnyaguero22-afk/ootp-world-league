@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="31.4 29.4 447.2 447.2" width="500" height="500"><g id="art"><path d="M60,90 L440,60 L460,410 L40,440 Z" fill="#D50032" stroke="#111" stroke-width="6" stroke-linejoin="round"></path>
+    <path d="M80,110 L422,84 L438,392 L60,418 Z" fill="#FFF6E5"></path>
+    <clipPath id="vac"><path d="M80,110 L422,84 L438,392 L60,418 Z"></path></clipPath>
+    <g clip-path="url(#vac)"><rect x="40" y="80" width="420" height="360" fill="#F8D9B6"></rect>
+      <g transform="translate(0 40)"><path d="M40,260 L120,170 L170,210 L230,140 L300,214 L350,170 L460,250 V300 H40 Z" fill="#3E5A6E"></path>
+      <path d="M216,156 L230,140 L246,158 L236,164 Z M110,182 L120,170 L130,180 Z" fill="#fff"></path></g>
+      <rect x="40" y="286" width="420" height="160" fill="#2F6DB5"></rect>
+      <path d="M50,306 Q80,298 110,306 T170,306 T230,306 T290,306 T350,306 T410,306 T470,306" fill="none" stroke="#fff" stroke-width="4"></path></g>
+    <path d="M150,316 C170,250 230,214 300,222 C330,226 350,240 356,258 L392,240 L374,276 L396,300 L350,286 C320,312 270,322 220,316 C196,326 170,330 150,316 Z" fill="#111" stroke="#111" stroke-width="3"></path>
+    <path d="M246,222 L258,184 L280,224 Z" fill="#111"></path>
+    <path d="M196,300 C220,310 270,308 300,294 C280,300 230,302 196,300 Z" fill="#fff"></path>
+    <ellipse cx="200" cy="262" rx="16" ry="8" fill="#fff" transform="rotate(-20 200 262)"></ellipse>
+    <path d="M300,268 C312,262 324,264 332,272" fill="none" stroke="#9AA3AB" stroke-width="6"></path>
+    <text x="250" y="380" font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="40" fill="#fff" text-anchor="middle" letter-spacing="4" transform="rotate(-4 250 370)">VANCOUVER</text>
+    <rect x="150" y="452" width="0" height="0"></rect>
+    <text x="250" y="172" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="24" fill="#D50032" text-anchor="middle" letter-spacing="6" transform="rotate(-4 250 160)">CANADIANS · 1871</text></g></svg>

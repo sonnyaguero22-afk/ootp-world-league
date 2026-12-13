@@ -1894,6 +1894,117 @@ const LOGOS = {
     <text x="250" y="448" ${SANS} font-size="17" fill="${N}" text-anchor="middle" letter-spacing="8">SAN ANTONIO</text>`;
   } },
 
+  // ---------- Pacific ----------
+  // Seattle Mariners: the Space Needle and Mount Rainier seen through a ship's brass porthole.
+  'seattle_mariners.png': { colors: ['#0C2C56', '#005C5C'],
+    about: "Seattle is a port city on Puget Sound, so the badge is a ship's brass porthole, looking out at the Space Needle and Mount Rainier across the water.",
+    svg: () => {
+    const N = '#0C2C56', T = '#005C5C', BR = '#C9A04A', BD = '#8A6A2A', K = '#1a1a1a', W = '#fff', S = '#E8EEF2';
+    let bolts = '';
+    for (let i = 0; i < 10; i++) { const a = i * 36 * Math.PI / 180; bolts += `<circle cx="${(250 + 206 * Math.cos(a)).toFixed(1)}" cy="${(250 + 206 * Math.sin(a)).toFixed(1)}" r="11" fill="${BD}" stroke="${K}" stroke-width="3"/><path d="M${(250 + 206 * Math.cos(a) - 6).toFixed(1)},${(250 + 206 * Math.sin(a)).toFixed(1)} h12" stroke="${K}" stroke-width="2"/>`; }
+    return `<circle cx="250" cy="250" r="238" fill="${BR}" stroke="${K}" stroke-width="6"/>${bolts}
+    <circle cx="250" cy="250" r="176" fill="${BD}" stroke="${K}" stroke-width="5"/>
+    <clipPath id="sec"><circle cx="250" cy="250" r="162"/></clipPath>
+    <g clip-path="url(#sec)"><rect x="80" y="80" width="340" height="340" fill="#BFE0F2"/>
+      <path d="M150,280 L250,170 L290,206 L310,192 L380,280 Z" fill="#8EA4B8"/><path d="M226,196 L250,170 L274,192 L262,200 L250,190 L238,204 Z" fill="${W}"/>
+      <rect x="80" y="276" width="340" height="150" fill="${T}"/>
+      <path d="M90,296 Q110,288 130,296 T170,296 T210,296 T250,296 T290,296 T330,296 T370,296 T410,296" fill="none" stroke="${W}" stroke-width="4"/>
+      <path d="M150,282 V150 M154,282 V150" stroke="${N}" stroke-width="4"/>
+      <path d="M112,140 C112,126 192,126 192,140 C192,150 112,150 112,140 Z" fill="${S}" stroke="${N}" stroke-width="4"/>
+      <path d="M124,146 L140,200 M180,146 L164,200 M144,200 H160" stroke="${N}" stroke-width="4" fill="none"/>
+      <path d="M152,126 V104" stroke="${N}" stroke-width="4"/>
+      <path d="M140,200 L146,282 M164,200 L158,282" stroke="${N}" stroke-width="4"/>
+      <text x="250" y="336" ${SERIF} font-size="30" fill="${W}" text-anchor="middle" letter-spacing="5">MARINERS</text>
+      <text x="250" y="362" ${SANS} font-size="14" fill="${W}" text-anchor="middle" letter-spacing="4">SEATTLE · 1871</text></g>
+    <circle cx="250" cy="250" r="162" fill="none" stroke="${K}" stroke-width="5"/>
+    <path d="M150,130 C176,108 210,96 240,96" fill="none" stroke="${W}" stroke-width="8" stroke-linecap="round" opacity="0.5"/>`;
+  } },
+
+  // Vancouver Canadians: an orca breaching below the North Shore mountains, on a vintage luggage label.
+  'vancouver_canadians.png': { colors: ['#D50032', '#FFFFFF'],
+    about: "Orcas hunt the waters off Vancouver beneath the North Shore mountains. One breaches on a vintage travel label, the kind stuck on steamer trunks bound for the Pacific, in Canada's red and white.",
+    svg: () => {
+    const R = '#D50032', K = '#111', W = '#fff', C = '#FFF6E5', M = '#3E5A6E', SEA = '#2F6DB5';
+    return `<path d="M60,90 L440,60 L460,410 L40,440 Z" fill="${R}" stroke="${K}" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M80,110 L422,84 L438,392 L60,418 Z" fill="${C}"/>
+    <clipPath id="vac"><path d="M80,110 L422,84 L438,392 L60,418 Z"/></clipPath>
+    <g clip-path="url(#vac)"><rect x="40" y="80" width="420" height="360" fill="#F8D9B6"/>
+      <g transform="translate(0 40)"><path d="M40,260 L120,170 L170,210 L230,140 L300,214 L350,170 L460,250 V300 H40 Z" fill="${M}"/>
+      <path d="M216,156 L230,140 L246,158 L236,164 Z M110,182 L120,170 L130,180 Z" fill="${W}"/></g>
+      <rect x="40" y="286" width="420" height="160" fill="${SEA}"/>
+      <path d="M50,306 Q80,298 110,306 T170,306 T230,306 T290,306 T350,306 T410,306 T470,306" fill="none" stroke="${W}" stroke-width="4"/></g>
+    <path d="M150,316 C170,250 230,214 300,222 C330,226 350,240 356,258 L392,240 L374,276 L396,300 L350,286 C320,312 270,322 220,316 C196,326 170,330 150,316 Z" fill="${K}" stroke="${K}" stroke-width="3"/>
+    <path d="M246,222 L258,184 L280,224 Z" fill="${K}"/>
+    <path d="M196,300 C220,310 270,308 300,294 C280,300 230,302 196,300 Z" fill="${W}"/>
+    <ellipse cx="200" cy="262" rx="16" ry="8" fill="${W}" transform="rotate(-20 200 262)"/>
+    <path d="M300,268 C312,262 324,264 332,272" fill="none" stroke="#9AA3AB" stroke-width="6"/>
+    <text x="250" y="380" ${SERIF} font-size="40" fill="${W}" text-anchor="middle" letter-spacing="4" transform="rotate(-4 250 370)">VANCOUVER</text>
+    <rect x="150" y="452" width="0" height="0"/>
+    <text x="250" y="172" ${SANS} font-size="24" fill="${R}" text-anchor="middle" letter-spacing="6" transform="rotate(-4 250 160)">CANADIANS · 1871</text>`;
+  } },
+
+  // Los Angeles Dodgers: a Hollywood theater marquee lit up with the club's name.
+  'los_angeles_dodgers.png': { colors: ['#005A9C', '#FFFFFF'],
+    about: "Los Angeles is the home of the movies, so the club's name goes up in lights on a Hollywood theater marquee, with palm trees on either side.",
+    svg: () => {
+    const B = '#005A9C', K = '#111', W = '#fff', Y = '#FFE14D', G = '#D4AF37', PG = '#2E7D4F', R = '#C8102E';
+    let bulbs = '';
+    for (let x = 96; x <= 404; x += 22) bulbs += `<circle cx="${x}" cy="196" r="6" fill="${Y}" stroke="${G}" stroke-width="2"/><circle cx="${x}" cy="344" r="6" fill="${Y}" stroke="${G}" stroke-width="2"/>`;
+    for (let y = 218; y <= 322; y += 22) bulbs += `<circle cx="84" cy="${y}" r="6" fill="${Y}" stroke="${G}" stroke-width="2"/><circle cx="416" cy="${y}" r="6" fill="${Y}" stroke="${G}" stroke-width="2"/>`;
+    const palm = (x, flip) => `<g transform="translate(${x} 0) ${flip ? 'scale(-1 1)' : ''}"><path d="M0,470 C4,400 2,330 -8,260" fill="none" stroke="#8A6A4A" stroke-width="12" stroke-linecap="round"/>${[-60, -25, 10, 45, 80].map(a => `<path d="M-8,262 q${30 * Math.cos(a * Math.PI / 180)},${-30 + 30 * Math.sin(a * Math.PI / 180)} ${60 * Math.cos(a * Math.PI / 180)},${10 + 50 * Math.sin(a * Math.PI / 180)}" fill="none" stroke="${PG}" stroke-width="10" stroke-linecap="round"/>`).join('')}</g>`;
+    return `${palm(42, false)}${palm(458, true)}
+    <path d="M120,180 L180,60 H320 L380,180 Z" fill="${B}" stroke="${K}" stroke-width="6" stroke-linejoin="round"/>
+    <text x="250" y="132" ${SERIF} font-size="30" fill="${W}" text-anchor="middle" letter-spacing="4">LOS ANGELES</text>
+    <text x="250" y="166" ${SANS} font-size="16" fill="${Y}" text-anchor="middle" letter-spacing="6">NOW PLAYING</text>
+    <rect x="70" y="180" width="360" height="180" rx="12" fill="${K}" stroke="${G}" stroke-width="6"/>${bulbs}
+    <rect x="104" y="214" width="292" height="112" fill="${W}"/>
+    <text x="250" y="290" ${SANS} font-size="54" fill="${B}" text-anchor="middle" letter-spacing="1" textLength="260" lengthAdjust="spacingAndGlyphs">DODGERS</text>
+    <path d="M150,360 H350 L330,410 H170 Z" fill="${R}" stroke="${K}" stroke-width="5"/>
+    <text x="250" y="394" ${SANS} font-size="22" fill="${W}" text-anchor="middle" letter-spacing="8">1871</text>`;
+  } },
+
+  // San Diego Padres: a mission bell on its shepherd's-crook post, as along El Camino Real.
+  'san_diego_padres.png': { colors: ['#2F241D', '#FFC425'],
+    about: "San Diego began in 1769 with the first of California's Spanish missions, founded by the Franciscan padres. The bell hangs from the shepherd's-crook post that marks El Camino Real, the old road linking the missions, under a roof of red clay tiles.",
+    svg: () => {
+    const BR = '#2F241D', Y = '#FFC425', BZ = '#A97B3B', BD = '#6E4F24', K = '#1a1a1a', TL = '#C4532D', ST = '#F2E6CF';
+    let tiles = '';
+    for (let i = 0; i < 9; i++) tiles += `<path d="M${74 + i * 40},120 C${74 + i * 40},92 ${114 + i * 40},92 ${114 + i * 40},120" fill="${TL}" stroke="${K}" stroke-width="3"/>`;
+    return `<path d="M60,120 H440 V420 C440,440 420,460 400,460 H100 C80,460 60,440 60,420 Z" fill="${ST}" stroke="${BR}" stroke-width="8"/>
+    <path d="M50,124 L250,40 L450,124 Z" fill="${TL}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>${tiles}
+    <path d="M190,430 V180 C190,140 220,124 250,124 C290,124 314,148 314,180 V196" fill="none" stroke="${BR}" stroke-width="14" stroke-linecap="round"/>
+    <path d="M314,196 V214" stroke="${BR}" stroke-width="5"/>
+    <path d="M290,214 H338 C338,236 346,250 354,270 H274 C282,250 290,236 290,214 Z" fill="${BZ}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    <rect x="268" y="268" width="92" height="10" rx="3" fill="${BD}" stroke="${K}" stroke-width="3"/>
+    <circle cx="314" cy="286" r="8" fill="${BD}" stroke="${K}" stroke-width="3"/>
+    <rect x="160" y="420" width="60" height="16" rx="4" fill="${BR}"/>
+    <text x="320" y="336" ${SERIF} font-size="40" fill="${BR}" text-anchor="middle" letter-spacing="3">PADRES</text>
+    <text x="320" y="370" ${SANS} font-size="17" fill="${BR}" text-anchor="middle" letter-spacing="3">SAN DIEGO</text>
+    <text x="320" y="398" ${SANS} font-size="16" fill="${BZ}" text-anchor="middle" letter-spacing="6">1871</text>`;
+  } },
+
+  // San Francisco Giants: the front of a cable car with the club's name on its destination sign.
+  'san_francisco_giants.png': { colors: ['#EE712A', '#1D1D1B'],
+    about: "San Francisco's cable cars first climbed Clay Street in 1873, two years after the league began, and still ride the city's hills. The badge is the front of a cable car, the club's name on its destination sign.",
+    svg: () => {
+    const O = '#EE712A', K = '#1D1D1B', W = '#fff', R = '#B5261E', C = '#F3E3C3', G = '#D4AF37';
+    return `<path d="M90,110 C90,70 410,70 410,110 V430 H90 Z" fill="${R}" stroke="${K}" stroke-width="6"/>
+    <rect x="70" y="96" width="360" height="22" rx="8" fill="${K}"/>
+    <rect x="118" y="126" width="264" height="56" rx="8" fill="${K}"/>
+    <text x="250" y="168" ${SANS} font-size="42" fill="${O}" text-anchor="middle" letter-spacing="6">GIANTS</text>
+    <rect x="110" y="196" width="130" height="110" rx="6" fill="#BFE0F2" stroke="${K}" stroke-width="5"/>
+    <rect x="260" y="196" width="130" height="110" rx="6" fill="#BFE0F2" stroke="${K}" stroke-width="5"/>
+    <path d="M110,252 H240 M260,252 H390" stroke="${K}" stroke-width="3"/>
+    <rect x="96" y="318" width="308" height="60" fill="${C}" stroke="${K}" stroke-width="4"/>
+    <text x="250" y="346" ${SERIF} font-size="22" fill="${R}" text-anchor="middle" letter-spacing="3">SAN FRANCISCO</text>
+    <text x="250" y="370" ${SANS} font-size="15" fill="${K}" text-anchor="middle" letter-spacing="5">CLAY ST. · 1871</text>
+    <circle cx="250" cy="404" r="16" fill="#FFF3A0" stroke="${K}" stroke-width="4"/>
+    <rect x="70" y="428" width="360" height="18" rx="6" fill="${K}"/>
+    <circle cx="140" cy="456" r="18" fill="${K}"/><circle cx="360" cy="456" r="18" fill="${K}"/>
+    <path d="M60,476 H440" stroke="#8C8C8C" stroke-width="6"/>
+    <path d="M250,96 V40" stroke="${K}" stroke-width="5"/><path d="M80,40 H420" stroke="#8C8C8C" stroke-width="4"/>`;
+  } },
+
 };
 
 async function main() {
