@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0.4 0.4 499.2 499.2" width="500" height="500"><g id="art"><circle cx="250" cy="250" r="240" fill="#F37A03"></circle><circle cx="250" cy="250" r="230" fill="#111"></circle>
+    <circle cx="250" cy="250" r="162" fill="#FFF6E5" stroke="#F37A03" stroke-width="8"></circle>
+    <defs><path id="r4" d="M64,250 A186,186 0 0 1 436,250"></path></defs><text font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="50" fill="#fff" letter-spacing="14" text-anchor="middle" dominant-baseline="auto"><textPath href="#r4" startOffset="50%">NAIROBI</textPath></text><defs><path id="r5" d="M64,250 A186,186 0 0 0 436,250"></path></defs><text font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="38" fill="#fff" letter-spacing="10" text-anchor="middle" dominant-baseline="hanging"><textPath href="#r5" startOffset="50%">RUNNERS</textPath></text>
+    <polygon points="62.0,237.0 65.2,245.6 74.4,246.0 67.2,251.7 69.6,260.5 62.0,255.5 54.4,260.5 56.8,251.7 49.6,246.0 58.8,245.6" fill="#F37A03"></polygon><polygon points="438.0,237.0 441.2,245.6 450.4,246.0 443.2,251.7 445.6,260.5 438.0,255.5 430.4,260.5 432.8,251.7 425.6,246.0 434.8,245.6" fill="#F37A03"></polygon>
+    <g stroke="#111" stroke-width="8" stroke-linecap="round"><path d="M160,128 L340,372"></path><path d="M340,128 L160,372"></path></g>
+    <path d="M160,128 L148,104 L176,118 Z M340,128 L352,104 L324,118 Z" fill="#111"></path>
+    <path d="M250,110 C300,150 312,210 312,250 C312,290 300,350 250,390 C200,350 188,290 188,250 C188,210 200,150 250,110 Z" fill="#BB0000" stroke="#111" stroke-width="8"></path>
+    <path d="M250,128 C286,164 294,214 294,250 C294,286 286,336 250,372 C214,336 206,286 206,250 C206,214 214,164 250,128 Z" fill="#111"></path>
+    <path d="M250,150 C270,180 276,216 276,250 C276,284 270,320 250,350 C230,320 224,284 224,250 C224,216 230,180 250,150 Z" fill="#F37A03"></path>
+    <path d="M234,200 C242,208 258,208 266,200 M234,300 C242,292 258,292 266,300" fill="none" stroke="#fff" stroke-width="6"></path>
+    <ellipse cx="250" cy="250" rx="14" ry="22" fill="#fff"></ellipse></g></svg>

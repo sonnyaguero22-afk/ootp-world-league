@@ -472,6 +472,202 @@ const LOGOS = {
     <text x="250" y="417" ${SANS} font-size="26" fill="#fff" text-anchor="middle" letter-spacing="4">1871</text>`;
   } },
 
+  // ---------- Africa ----------
+  // Cape Town Penguins: an African penguin under Table Mountain, in orange and black.
+  'cape_town_penguins.png': { colors: ['#EE9C21', '#111111'],
+    about: "An African penguin standing before the flat top of Table Mountain. The colony at Boulders Beach, just outside Cape Town, is one of the few places in the world where these penguins nest on the mainland.",
+    svg: () => {
+    const O = '#EE9C21', K = '#111', C = '#FFF6E5', SKY = '#8EC9E8';
+    return `<circle cx="250" cy="250" r="240" fill="${O}"/><circle cx="250" cy="250" r="230" fill="${K}"/>
+    <circle cx="250" cy="250" r="162" fill="${C}" stroke="${O}" stroke-width="8"/>
+    ${ring('CAPE TOWN', 186, { size: 44, spacing: 8 })}${ring('PENGUINS', 186, { size: 36, bottom: true, spacing: 8 })}
+    ${star(62, 250, 13, O)}${star(438, 250, 13, O)}
+    <clipPath id="ctc"><circle cx="250" cy="250" r="158"/></clipPath>
+    <g clip-path="url(#ctc)"><rect x="80" y="80" width="340" height="200" fill="${SKY}"/>
+      <path d="M80,250 L120,214 L150,170 H330 L356,200 L420,236 V300 H80 Z" fill="#5B6B78"/>
+      <rect x="80" y="296" width="340" height="140" fill="#E9D7B0"/></g>
+    <path d="M250,146 C214,146 200,186 200,236 C200,300 210,360 250,378 C290,360 300,300 300,236 C300,186 286,146 250,146 Z" fill="${K}"/>
+    <path d="M250,200 C226,200 220,236 220,270 C220,320 230,352 250,362 C270,352 280,320 280,270 C280,236 274,200 250,200 Z" fill="#fff"/>
+    <path d="M222,262 C232,272 268,272 278,262" fill="none" stroke="${K}" stroke-width="8"/>
+    <path d="M226,176 C236,190 264,190 274,176" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="238" cy="172" r="4" fill="#fff"/><circle cx="262" cy="172" r="4" fill="#fff"/>
+    <path d="M240,186 L250,204 L260,186 Z" fill="${K}"/><path d="M243,190 L257,190" stroke="#E79B9B" stroke-width="3"/>
+    <path d="M204,240 C186,270 184,306 196,330 C206,300 212,270 212,250 Z M296,240 C314,270 316,306 304,330 C294,300 288,270 288,250 Z" fill="${K}"/>
+    <path d="M230,376 L218,386 H246 Z M270,376 L282,386 H254 Z" fill="${O}"/>`;
+  } },
+
+  // Accra Black Stars: the black star of Ghana's flag over its red, gold and green.
+  'accra_black_stars.png': { colors: ['#111111', '#FCD116'],
+    about: "The black star at the center of Ghana's flag, the first flag in sub-Saharan Africa to carry it, stands for African freedom. It sits over the flag's red, gold and green, with the city's name above.",
+    svg: () => {
+    const K = '#111', Y = '#FCD116', R = '#CE1126', GN = '#006B3F';
+    return `<path d="${SHIELD}" fill="${K}" ${shieldAt(1.06)}/><path d="${SHIELD}" fill="${Y}"/>
+    <clipPath id="acc"><path d="${SHIELD}"/></clipPath>
+    <g clip-path="url(#acc)"><rect x="80" y="40" width="340" height="92" fill="${K}"/><rect x="80" y="330" width="340" height="40" fill="${R}"/><rect x="80" y="370" width="340" height="40" fill="${Y}"/><rect x="80" y="410" width="340" height="60" fill="${GN}"/></g>
+    <text x="250" y="110" ${SERIF} font-size="58" fill="${Y}" text-anchor="middle" letter-spacing="14">ACCRA</text>
+    ${star(250, 236, 92, K)}
+    <text x="250" y="398" ${SANS} font-size="24" fill="${K}" text-anchor="middle" letter-spacing="4">1871</text>`;
+  } },
+
+  // Lagos Lions: a lion's head in Lagos blue and tan.
+  'lagos_lions.png': { colors: ['#233F94', '#D8C18D'],
+    about: "A lion's head in Lagos blue and tan. The lion stands for strength across Africa and names some of its best-known national teams, like Cameroon's Indomitable Lions and Senegal's Lions of Teranga.",
+    svg: () => {
+    const B = '#233F94', T = '#D8C18D', M = '#A9772E', F = '#E2B66A', K = '#1a1a1a';
+    let mane = '';
+    for (let i = 0; i < 18; i++) { const a = i * 20 * Math.PI / 180; const x = 250 + 104 * Math.cos(a), y = 262 + 104 * Math.sin(a); mane += `${x.toFixed(1)},${y.toFixed(1)} `; const a2 = (i * 20 + 10) * Math.PI / 180; mane += `${(250 + 78 * Math.cos(a2)).toFixed(1)},${(262 + 78 * Math.sin(a2)).toFixed(1)} `; }
+    return `<circle cx="250" cy="250" r="240" fill="${T}"/><circle cx="250" cy="250" r="230" fill="${B}"/>
+    <circle cx="250" cy="250" r="162" fill="#fff" stroke="${T}" stroke-width="8"/>
+    ${ring('LAGOS', 186, { size: 52, spacing: 18 })}${ring('LIONS · 1871', 186, { size: 32, bottom: true, spacing: 6 })}
+    ${star(62, 250, 13, T)}${star(438, 250, 13, T)}
+    <polygon points="${mane}" fill="${M}"/><circle cx="250" cy="262" r="84" fill="${M}"/>
+    <circle cx="200" cy="200" r="16" fill="${F}"/><circle cx="300" cy="200" r="16" fill="${F}"/>
+    <path d="M250,198 C206,198 190,236 194,272 C198,310 224,336 250,338 C276,336 302,310 306,272 C310,236 294,198 250,198 Z" fill="${F}"/>
+    <path d="M222,246 L238,252 M278,246 L262,252" stroke="${K}" stroke-width="6" stroke-linecap="round"/>
+    <path d="M232,270 C240,264 260,264 268,270 L250,292 Z" fill="${K}"/>
+    <ellipse cx="250" cy="304" rx="30" ry="18" fill="#F4D9A3"/>
+    <path d="M250,292 V306 M250,306 C242,314 232,312 228,306 M250,306 C258,314 268,312 272,306" fill="none" stroke="${K}" stroke-width="4" stroke-linecap="round"/>`;
+  } },
+
+  // Nairobi Runners: a Maasai shield and crossed spears, as on Kenya's flag, in black and orange.
+  'nairobi_runners.png': { colors: ['#111111', '#F37A03'],
+    about: "Kenya's distance runners are the best in the world, and the crest takes its shape from the country's flag: a Maasai shield over two crossed spears. The shield's pattern is drawn in the club's black and orange.",
+    svg: () => {
+    const K = '#111', O = '#F37A03', R = '#BB0000', W = '#fff';
+    return `<circle cx="250" cy="250" r="240" fill="${O}"/><circle cx="250" cy="250" r="230" fill="${K}"/>
+    <circle cx="250" cy="250" r="162" fill="#FFF6E5" stroke="${O}" stroke-width="8"/>
+    ${ring('NAIROBI', 186, { size: 50, spacing: 14 })}${ring('RUNNERS', 186, { size: 38, bottom: true, spacing: 10 })}
+    ${star(62, 250, 13, O)}${star(438, 250, 13, O)}
+    <g stroke="${K}" stroke-width="8" stroke-linecap="round"><path d="M160,128 L340,372"/><path d="M340,128 L160,372"/></g>
+    <path d="M160,128 L148,104 L176,118 Z M340,128 L352,104 L324,118 Z" fill="${K}"/>
+    <path d="M250,110 C300,150 312,210 312,250 C312,290 300,350 250,390 C200,350 188,290 188,250 C188,210 200,150 250,110 Z" fill="${R}" stroke="${K}" stroke-width="8"/>
+    <path d="M250,128 C286,164 294,214 294,250 C294,286 286,336 250,372 C214,336 206,286 206,250 C206,214 214,164 250,128 Z" fill="${K}"/>
+    <path d="M250,150 C270,180 276,216 276,250 C276,284 270,320 250,350 C230,320 224,284 224,250 C224,216 230,180 250,150 Z" fill="${O}"/>
+    <path d="M234,200 C242,208 258,208 266,200 M234,300 C242,292 258,292 266,300" fill="none" stroke="${W}" stroke-width="6"/>
+    <ellipse cx="250" cy="250" rx="14" ry="22" fill="${W}"/>`;
+  } },
+
+  // Johannesburg Goldminers: crossed pickaxes over a gold nugget, for the city of gold.
+  'johannesburg_goldminers.png': { colors: ['#FFD700', '#9B0101'],
+    about: "Johannesburg grew out of the Witwatersrand gold rush and is still called eGoli, the place of gold. Crossed miners' pickaxes stand over a gold nugget on a maroon shield.",
+    svg: () => {
+    const G = '#FFD700', M = '#9B0101', GD = '#C9A227', WD = '#6B3E1F', S = '#B8BEC4';
+    const pick = flip => `<g transform="${flip ? 'translate(500 0) scale(-1 1)' : ''}"><path d="M172,350 L320,190" stroke="${WD}" stroke-width="16" stroke-linecap="round"/>
+      <path d="M268,150 C300,160 336,192 350,228 L334,236 C320,206 296,184 264,170 Z" fill="${S}" stroke="#555" stroke-width="3"/></g>`;
+    return `<path d="${SHIELD}" fill="${G}" ${shieldAt(1.06)}/><path d="${SHIELD}" fill="${M}"/>
+    <clipPath id="jhc"><path d="${SHIELD}"/></clipPath>
+    <rect x="80" y="40" width="340" height="92" fill="${G}" clip-path="url(#jhc)"/>
+    <text x="250" y="100" ${SERIF} font-size="26" fill="${M}" text-anchor="middle" letter-spacing="1">JOHANNESBURG</text>
+    ${pick(false)}${pick(true)}
+    <path d="M206,330 L224,290 L262,278 L298,298 L306,334 L276,358 L228,356 Z" fill="${G}" stroke="${GD}" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M228,300 L248,312 L262,290 M248,312 L246,346 M276,320 L298,330" fill="none" stroke="${GD}" stroke-width="4"/>
+    <path d="M232,302 L242,296" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+    <text x="250" y="414" ${SANS} font-size="26" fill="${G}" text-anchor="middle" letter-spacing="4">1871</text>`;
+  } },
+
+  // ---------- Arabia ----------
+  // Doha Pearls: a pearl in an open oyster, inside the serrated edge of Qatar's flag.
+  'doha_pearls.png': { colors: ['#1E1E9E', '#FFFFFF'],
+    about: "Before oil, Qatar lived from the sea: pearl divers worked the waters off Doha for centuries. A pearl sits in an open oyster, ringed by the nine-pointed serrated edge of the Qatari flag.",
+    svg: () => {
+    const B = '#1E1E9E', SH = '#C9CDD8', SD = '#7C8396';
+    let zig = 'M';
+    for (let i = 0; i <= 36; i++) { const a = (i * 10 - 90) * Math.PI / 180, r = i % 2 ? 150 : 166; zig += `${(250 + r * Math.cos(a)).toFixed(1)},${(250 + r * Math.sin(a)).toFixed(1)} `; }
+    return `<circle cx="250" cy="250" r="240" fill="#fff"/><circle cx="250" cy="250" r="232" fill="${B}"/>
+    <path d="${zig}Z" fill="#fff"/>
+    ${ring('DOHA', 192, { size: 52, spacing: 22 })}${ring('PEARLS · 1871', 192, { size: 30, bottom: true, spacing: 6 })}
+    ${star(60, 250, 12, '#fff')}${star(440, 250, 12, '#fff')}
+    <path d="M160,270 C160,210 200,176 250,176 C300,176 340,210 340,270 Z" fill="${SH}" stroke="${SD}" stroke-width="6"/>
+    <path d="M184,266 C190,226 212,200 250,196 M316,266 C310,226 288,200 250,196 M220,266 C222,236 234,214 250,206 M280,266 C278,236 266,214 250,206 M250,196 V266" fill="none" stroke="${SD}" stroke-width="4"/>
+    <path d="M154,276 C170,330 210,350 250,350 C290,350 330,330 346,276 Z" fill="${SH}" stroke="${SD}" stroke-width="6"/>
+    <path d="M176,282 C196,318 224,332 250,332 C276,332 304,318 324,282 Z" fill="#F0E6EE"/>
+    <circle cx="250" cy="296" r="28" fill="#fff" stroke="${SD}" stroke-width="3"/><circle cx="240" cy="286" r="8" fill="#F4F4FF"/>`;
+  } },
+
+  // Abu Dhabi Oryx: the Arabian oryx in profile, its long horns straight back, in teal and gold.
+  'abu_dhabi_oryx.png': { colors: ['#32939C', '#FFC001'],
+    about: "The Arabian oryx, the white desert antelope of the Arabian Peninsula, is the national animal of the United Arab Emirates. Hunted out of the wild by the 1970s, it was bred back in Abu Dhabi and returned to the desert.",
+    svg: () => {
+    const T = '#32939C', G = '#FFC001', K = '#1a1a1a', W = '#F7F3EA';
+    return `<path d="${SHIELD}" fill="${G}" ${shieldAt(1.06)}/><path d="${SHIELD}" fill="${T}"/>
+    <clipPath id="adc"><path d="${SHIELD}"/></clipPath>
+    <g clip-path="url(#adc)"><rect x="80" y="40" width="340" height="92" fill="#fff"/><path d="M80,380 C160,340 220,360 260,350 C320,336 380,350 420,370 V470 H80 Z" fill="#E3C27A"/></g>
+    <text x="250" y="104" ${SERIF} font-size="40" fill="${T}" text-anchor="middle" letter-spacing="5">ABU DHABI</text>
+    <path d="M258,196 L352,104 M274,200 L370,116" stroke="${K}" stroke-width="10" stroke-linecap="round"/>
+    <path d="M178,282 C172,270 176,256 190,246 L250,196 C266,184 288,188 296,204 L304,236 C312,270 318,320 324,376 H240 C242,346 248,320 252,300 C236,302 210,300 190,296 C182,294 180,288 178,282 Z" fill="${W}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M290,204 L326,196 L304,222 Z" fill="${W}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M254,202 L222,262 L238,270 L270,208 Z" fill="${K}"/>
+    <path d="M179,281 C186,268 200,262 214,266 L206,292 C196,294 186,292 179,281 Z" fill="${K}"/>
+    <circle cx="242" cy="230" r="5" fill="#fff"/>
+    <text x="250" y="420" ${SANS} font-size="26" fill="${T}" text-anchor="middle" letter-spacing="4">1871</text>`;
+  } },
+
+  // Cairo Pharaohs: a pharaoh's striped nemes headdress and false beard, in gold, blue and orange.
+  'cairo_pharohs.png': { colors: ['#F37A03', '#1F3A8A'],
+    about: "The striped nemes headdress and braided beard of the pharaohs, as on Tutankhamun's gold mask in Cairo's Egyptian Museum. The pyramids of Giza stand at the city's western edge.",
+    svg: () => {
+    const O = '#F37A03', B = '#1F3A8A', G = '#E8B03A', SK = '#C98A4B', K = '#1a1a1a';
+    let stripes = '';
+    for (let i = 0; i < 9; i++) stripes += `<path d="M${150 + i * 25},170 L${120 + i * 32.5},380" stroke="${B}" stroke-width="10"/>`;
+    return `<circle cx="250" cy="250" r="240" fill="${O}"/><circle cx="250" cy="250" r="230" fill="${B}"/>
+    <circle cx="250" cy="250" r="162" fill="#FFF6E5" stroke="${O}" stroke-width="8"/>
+    ${ring('CAIRO', 186, { size: 52, spacing: 18 })}${ring('PHARAOHS', 186, { size: 36, bottom: true, spacing: 8 })}
+    ${star(62, 250, 13, O)}${star(438, 250, 13, O)}
+    <clipPath id="cpc"><path d="M250,104 C300,104 330,130 338,178 L372,372 H128 L162,178 C170,130 200,104 250,104 Z"/></clipPath>
+    <path d="M250,104 C300,104 330,130 338,178 L372,372 H128 L162,178 C170,130 200,104 250,104 Z" fill="${G}"/>
+    <g clip-path="url(#cpc)">${stripes}</g>
+    <path d="M250,104 C300,104 330,130 338,178 L372,372 H128 L162,178 C170,130 200,104 250,104 Z" fill="none" stroke="${K}" stroke-width="5"/>
+    <path d="M196,170 H304 V280 C304,318 280,338 250,338 C220,338 196,318 196,280 Z" fill="${SK}" stroke="${K}" stroke-width="5"/>
+    <rect x="190" y="160" width="120" height="18" fill="${G}" stroke="${K}" stroke-width="4"/>
+    <path d="M244,160 C240,140 246,128 256,126 C262,136 258,150 256,160 Z" fill="${G}" stroke="${K}" stroke-width="3"/>
+    <path d="M212,220 H238 M262,220 H288" stroke="${K}" stroke-width="7" stroke-linecap="round"/>
+    <path d="M206,226 C214,232 232,232 240,226 M260,226 C268,232 286,232 294,226" fill="none" stroke="${B}" stroke-width="4"/>
+    <path d="M250,234 L242,276 H258 Z" fill="#B07438"/><path d="M234,298 H266" stroke="${K}" stroke-width="5" stroke-linecap="round"/>
+    <path d="M238,336 H262 L258,384 H242 Z" fill="${G}" stroke="${K}" stroke-width="4"/>
+    <path d="M240,350 H260 M240,364 H260" stroke="${B}" stroke-width="4"/>`;
+  } },
+
+  // Dubai Falcons: a falcon's head in profile, the bird of Emirati falconry, in tan and navy.
+  'dubai_falcons.png': { colors: ['#D8C18D', '#233F94'],
+    about: "Falconry is one of the oldest traditions of the Arabian desert, and the falcon is the national bird of the United Arab Emirates. A falcon's head in profile, in sand and navy.",
+    svg: () => {
+    const T = '#D8C18D', N = '#233F94', K = '#1a1a1a', Y = '#F2C200';
+    return `<circle cx="250" cy="250" r="240" fill="${T}"/><circle cx="250" cy="250" r="230" fill="${N}"/>
+    <circle cx="250" cy="250" r="162" fill="#FBF6EA" stroke="${T}" stroke-width="8"/>
+    ${ring('DUBAI', 186, { size: 52, spacing: 18 })}${ring('FALCONS · 1871', 186, { size: 30, bottom: true, spacing: 6 })}
+    ${star(62, 250, 13, T)}${star(438, 250, 13, T)}
+    <clipPath id="dfc"><circle cx="250" cy="250" r="158"/></clipPath>
+    <g clip-path="url(#dfc)">
+    <path d="M330,180 C300,130 230,120 190,150 C162,170 152,200 156,222 L124,240 L160,244 C176,262 196,270 214,274 C200,310 196,350 210,420 H360 C360,330 350,240 330,180 Z" fill="${N}"/>
+    <path d="M214,274 C236,262 256,262 270,276 C262,320 262,370 272,420 H210 C196,350 200,310 214,274 Z" fill="#E9E2CF"/>
+    <path d="M226,300 L240,304 M222,330 L238,334 M224,360 L240,364 M248,320 L260,322 M246,350 L258,352" stroke="${N}" stroke-width="5" stroke-linecap="round"/>
+    <path d="M232,176 C244,196 246,220 236,244 C226,226 212,214 196,210 Z" fill="${K}" opacity="0.85"/>
+    </g>
+    <path d="M156,222 L124,240 L160,244 C152,236 152,228 156,222 Z" fill="${Y}" stroke="${K}" stroke-width="3"/>
+    <path d="M124,240 L132,252 L146,246" fill="${K}"/>
+    <circle cx="214" cy="190" r="16" fill="${Y}" stroke="${K}" stroke-width="4"/><circle cx="216" cy="190" r="8" fill="${K}"/><circle cx="219" cy="187" r="3" fill="#fff"/>`;
+  } },
+
+  // Riyadh Stallions: an Arabian horse's head beneath a date palm, after the palm of Saudi Arabia's emblem, in black and tan.
+  'riyadh_stallions.png': { colors: ['#111111', '#D8C18D'],
+    about: "The Arabian horse was bred in the deserts of the Arabian Peninsula and is famous for its dished face and arched neck. A stallion's head stands beneath the date palm from Saudi Arabia's national emblem.",
+    svg: () => {
+    const K = '#111', T = '#D8C18D', GN = '#2E7D4F', G = '#C9A227';
+    const fronds = [-70, -40, -12, 12, 40, 70].map(a => `<path d="M250,150 C${250 + Math.sin(a * Math.PI / 180) * 50},${150 - Math.cos(a * Math.PI / 180) * 40} ${250 + Math.sin(a * Math.PI / 180) * 90},${150 - Math.cos(a * Math.PI / 180) * 20} ${250 + Math.sin(a * Math.PI / 180) * 100},${150 + 24}" fill="none" stroke="${GN}" stroke-width="12" stroke-linecap="round"/>`).join('');
+    return `<path d="${SHIELD}" fill="${G}" ${shieldAt(1.06)}/><path d="${SHIELD}" fill="${T}"/>
+    <clipPath id="rhc"><path d="${SHIELD}"/></clipPath>
+    <rect x="80" y="40" width="340" height="80" fill="${K}" clip-path="url(#rhc)"/>
+    <text x="250" y="98" ${SERIF} font-size="52" fill="${T}" text-anchor="middle" letter-spacing="12">RIYADH</text>
+    <g transform="translate(336 214) scale(0.7) translate(-250 -150)"><rect x="244" y="150" width="12" height="190" fill="#7A5A3A"/>${fronds}</g>
+    <g transform="translate(-10 20)">
+    <path d="M262,176 L268,150 L280,184 C310,200 332,236 340,280 C346,320 346,360 344,384 H232 C238,350 246,320 250,296 C238,300 222,306 208,308 C192,312 178,308 172,298 C166,286 168,272 176,262 C190,240 206,218 222,200 C232,188 246,180 262,176 Z" fill="${K}"/>
+    <path d="M248,184 L250,156 L264,180 Z" fill="${K}"/>
+    <path d="M276,190 C296,204 312,224 324,248 M284,196 C300,214 316,236 330,268 M292,206 C308,228 322,256 336,292" fill="none" stroke="${T}" stroke-width="4" stroke-linecap="round" opacity="0.7"/>
+    <circle cx="230" cy="214" r="6" fill="${T}"/><ellipse cx="184" cy="284" rx="5" ry="7" fill="${T}"/>
+    <path d="M176,300 C186,304 196,302 204,298" stroke="${T}" stroke-width="3" fill="none"/></g>
+    <text x="250" y="420" ${SANS} font-size="26" fill="${K}" text-anchor="middle" letter-spacing="4">1871</text>`;
+  } },
+
 };
 
 async function main() {

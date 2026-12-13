@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0.4 0.4 499.2 499.2" width="500" height="500"><g id="art"><circle cx="250" cy="250" r="240" fill="#D8C18D"></circle><circle cx="250" cy="250" r="230" fill="#233F94"></circle>
+    <circle cx="250" cy="250" r="162" fill="#FBF6EA" stroke="#D8C18D" stroke-width="8"></circle>
+    <defs><path id="r10" d="M64,250 A186,186 0 0 1 436,250"></path></defs><text font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="52" fill="#fff" letter-spacing="18" text-anchor="middle" dominant-baseline="auto"><textPath href="#r10" startOffset="50%">DUBAI</textPath></text><defs><path id="r11" d="M64,250 A186,186 0 0 0 436,250"></path></defs><text font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="30" fill="#fff" letter-spacing="6" text-anchor="middle" dominant-baseline="hanging"><textPath href="#r11" startOffset="50%">FALCONS · 1871</textPath></text>
+    <polygon points="62.0,237.0 65.2,245.6 74.4,246.0 67.2,251.7 69.6,260.5 62.0,255.5 54.4,260.5 56.8,251.7 49.6,246.0 58.8,245.6" fill="#D8C18D"></polygon><polygon points="438.0,237.0 441.2,245.6 450.4,246.0 443.2,251.7 445.6,260.5 438.0,255.5 430.4,260.5 432.8,251.7 425.6,246.0 434.8,245.6" fill="#D8C18D"></polygon>
+    <clipPath id="dfc"><circle cx="250" cy="250" r="158"></circle></clipPath>
+    <g clip-path="url(#dfc)">
+    <path d="M330,180 C300,130 230,120 190,150 C162,170 152,200 156,222 L124,240 L160,244 C176,262 196,270 214,274 C200,310 196,350 210,420 H360 C360,330 350,240 330,180 Z" fill="#233F94"></path>
+    <path d="M214,274 C236,262 256,262 270,276 C262,320 262,370 272,420 H210 C196,350 200,310 214,274 Z" fill="#E9E2CF"></path>
+    <path d="M226,300 L240,304 M222,330 L238,334 M224,360 L240,364 M248,320 L260,322 M246,350 L258,352" stroke="#233F94" stroke-width="5" stroke-linecap="round"></path>
+    <path d="M232,176 C244,196 246,220 236,244 C226,226 212,214 196,210 Z" fill="#1a1a1a" opacity="0.85"></path>
+    </g>
+    <path d="M156,222 L124,240 L160,244 C152,236 152,228 156,222 Z" fill="#F2C200" stroke="#1a1a1a" stroke-width="3"></path>
+    <path d="M124,240 L132,252 L146,246" fill="#1a1a1a"></path>
+    <circle cx="214" cy="190" r="16" fill="#F2C200" stroke="#1a1a1a" stroke-width="4"></circle><circle cx="216" cy="190" r="8" fill="#1a1a1a"></circle><circle cx="219" cy="187" r="3" fill="#fff"></circle></g></svg>

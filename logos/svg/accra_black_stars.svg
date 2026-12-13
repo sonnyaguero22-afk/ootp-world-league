@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="25.3 29.3 449.3 449.3" width="500" height="500"><g id="art"><path d="M90,50 H410 V230 C410,352 330,420 250,452 C170,420 90,352 90,230 Z" fill="#111" transform="translate(250 251) scale(1.06) translate(-250 -251)"></path><path d="M90,50 H410 V230 C410,352 330,420 250,452 C170,420 90,352 90,230 Z" fill="#FCD116"></path>
+    <clipPath id="acc"><path d="M90,50 H410 V230 C410,352 330,420 250,452 C170,420 90,352 90,230 Z"></path></clipPath>
+    <g clip-path="url(#acc)"><rect x="80" y="40" width="340" height="92" fill="#111"></rect><rect x="80" y="330" width="340" height="40" fill="#CE1126"></rect><rect x="80" y="370" width="340" height="40" fill="#FCD116"></rect><rect x="80" y="410" width="340" height="60" fill="#006B3F"></rect></g>
+    <text x="250" y="110" font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="58" fill="#FCD116" text-anchor="middle" letter-spacing="14">ACCRA</text>
+    <polygon points="250.0,144.0 272.7,204.7 337.5,207.6 286.7,247.9 304.1,310.4 250.0,274.6 195.9,310.4 213.3,247.9 162.5,207.6 227.3,204.7" fill="#111"></polygon>
+    <text x="250" y="398" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="24" fill="#111" text-anchor="middle" letter-spacing="4">1871</text></g></svg>

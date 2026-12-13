@@ -90,5 +90,45 @@
  "marseille_corsairs.png": [
   "#005087",
   "#ED2024"
+ ],
+ "cape_town_penguins.png": [
+  "#EE9C21",
+  "#111111"
+ ],
+ "accra_black_stars.png": [
+  "#111111",
+  "#FCD116"
+ ],
+ "lagos_lions.png": [
+  "#233F94",
+  "#D8C18D"
+ ],
+ "nairobi_runners.png": [
+  "#111111",
+  "#F37A03"
+ ],
+ "johannesburg_goldminers.png": [
+  "#FFD700",
+  "#9B0101"
+ ],
+ "doha_pearls.png": [
+  "#1E1E9E",
+  "#FFFFFF"
+ ],
+ "abu_dhabi_oryx.png": [
+  "#32939C",
+  "#FFC001"
+ ],
+ "cairo_pharohs.png": [
+  "#F37A03",
+  "#1F3A8A"
+ ],
+ "dubai_falcons.png": [
+  "#D8C18D",
+  "#233F94"
+ ],
+ "riyadh_stallions.png": [
+  "#111111",
+  "#D8C18D"
  ]
 }

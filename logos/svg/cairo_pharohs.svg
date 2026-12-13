@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0.4 0.4 499.2 499.2" width="500" height="500"><g id="art"><circle cx="250" cy="250" r="240" fill="#F37A03"></circle><circle cx="250" cy="250" r="230" fill="#1F3A8A"></circle>
+    <circle cx="250" cy="250" r="162" fill="#FFF6E5" stroke="#F37A03" stroke-width="8"></circle>
+    <defs><path id="r8" d="M64,250 A186,186 0 0 1 436,250"></path></defs><text font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="52" fill="#fff" letter-spacing="18" text-anchor="middle" dominant-baseline="auto"><textPath href="#r8" startOffset="50%">CAIRO</textPath></text><defs><path id="r9" d="M64,250 A186,186 0 0 0 436,250"></path></defs><text font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="36" fill="#fff" letter-spacing="8" text-anchor="middle" dominant-baseline="hanging"><textPath href="#r9" startOffset="50%">PHARAOHS</textPath></text>
+    <polygon points="62.0,237.0 65.2,245.6 74.4,246.0 67.2,251.7 69.6,260.5 62.0,255.5 54.4,260.5 56.8,251.7 49.6,246.0 58.8,245.6" fill="#F37A03"></polygon><polygon points="438.0,237.0 441.2,245.6 450.4,246.0 443.2,251.7 445.6,260.5 438.0,255.5 430.4,260.5 432.8,251.7 425.6,246.0 434.8,245.6" fill="#F37A03"></polygon>
+    <clipPath id="cpc"><path d="M250,104 C300,104 330,130 338,178 L372,372 H128 L162,178 C170,130 200,104 250,104 Z"></path></clipPath>
+    <path d="M250,104 C300,104 330,130 338,178 L372,372 H128 L162,178 C170,130 200,104 250,104 Z" fill="#E8B03A"></path>
+    <g clip-path="url(#cpc)"><path d="M150,170 L120,380" stroke="#1F3A8A" stroke-width="10"></path><path d="M175,170 L152.5,380" stroke="#1F3A8A" stroke-width="10"></path><path d="M200,170 L185,380" stroke="#1F3A8A" stroke-width="10"></path><path d="M225,170 L217.5,380" stroke="#1F3A8A" stroke-width="10"></path><path d="M250,170 L250,380" stroke="#1F3A8A" stroke-width="10"></path><path d="M275,170 L282.5,380" stroke="#1F3A8A" stroke-width="10"></path><path d="M300,170 L315,380" stroke="#1F3A8A" stroke-width="10"></path><path d="M325,170 L347.5,380" stroke="#1F3A8A" stroke-width="10"></path><path d="M350,170 L380,380" stroke="#1F3A8A" stroke-width="10"></path></g>
+    <path d="M250,104 C300,104 330,130 338,178 L372,372 H128 L162,178 C170,130 200,104 250,104 Z" fill="none" stroke="#1a1a1a" stroke-width="5"></path>
+    <path d="M196,170 H304 V280 C304,318 280,338 250,338 C220,338 196,318 196,280 Z" fill="#C98A4B" stroke="#1a1a1a" stroke-width="5"></path>
+    <rect x="190" y="160" width="120" height="18" fill="#E8B03A" stroke="#1a1a1a" stroke-width="4"></rect>
+    <path d="M244,160 C240,140 246,128 256,126 C262,136 258,150 256,160 Z" fill="#E8B03A" stroke="#1a1a1a" stroke-width="3"></path>
+    <path d="M212,220 H238 M262,220 H288" stroke="#1a1a1a" stroke-width="7" stroke-linecap="round"></path>
+    <path d="M206,226 C214,232 232,232 240,226 M260,226 C268,232 286,232 294,226" fill="none" stroke="#1F3A8A" stroke-width="4"></path>
+    <path d="M250,234 L242,276 H258 Z" fill="#B07438"></path><path d="M234,298 H266" stroke="#1a1a1a" stroke-width="5" stroke-linecap="round"></path>
+    <path d="M238,336 H262 L258,384 H242 Z" fill="#E8B03A" stroke="#1a1a1a" stroke-width="4"></path>
+    <path d="M240,350 H260 M240,364 H260" stroke="#1F3A8A" stroke-width="4"></path></g></svg>

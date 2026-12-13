@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="25.3 29.3 449.3 449.3" width="500" height="500"><g id="art"><path d="M90,50 H410 V230 C410,352 330,420 250,452 C170,420 90,352 90,230 Z" fill="#FFC001" transform="translate(250 251) scale(1.06) translate(-250 -251)"></path><path d="M90,50 H410 V230 C410,352 330,420 250,452 C170,420 90,352 90,230 Z" fill="#32939C"></path>
+    <clipPath id="adc"><path d="M90,50 H410 V230 C410,352 330,420 250,452 C170,420 90,352 90,230 Z"></path></clipPath>
+    <g clip-path="url(#adc)"><rect x="80" y="40" width="340" height="92" fill="#fff"></rect><path d="M80,380 C160,340 220,360 260,350 C320,336 380,350 420,370 V470 H80 Z" fill="#E3C27A"></path></g>
+    <text x="250" y="104" font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="40" fill="#32939C" text-anchor="middle" letter-spacing="5">ABU DHABI</text>
+    <path d="M258,196 L352,104 M274,200 L370,116" stroke="#1a1a1a" stroke-width="10" stroke-linecap="round"></path>
+    <path d="M178,282 C172,270 176,256 190,246 L250,196 C266,184 288,188 296,204 L304,236 C312,270 318,320 324,376 H240 C242,346 248,320 252,300 C236,302 210,300 190,296 C182,294 180,288 178,282 Z" fill="#F7F3EA" stroke="#1a1a1a" stroke-width="5" stroke-linejoin="round"></path>
+    <path d="M290,204 L326,196 L304,222 Z" fill="#F7F3EA" stroke="#1a1a1a" stroke-width="4" stroke-linejoin="round"></path>
+    <path d="M254,202 L222,262 L238,270 L270,208 Z" fill="#1a1a1a"></path>
+    <path d="M179,281 C186,268 200,262 214,266 L206,292 C196,294 186,292 179,281 Z" fill="#1a1a1a"></path>
+    <circle cx="242" cy="230" r="5" fill="#fff"></circle>
+    <text x="250" y="420" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="26" fill="#32939C" text-anchor="middle" letter-spacing="4">1871</text></g></svg>

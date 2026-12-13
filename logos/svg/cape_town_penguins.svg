@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0.4 0.4 499.2 499.2" width="500" height="500"><g id="art"><circle cx="250" cy="250" r="240" fill="#EE9C21"></circle><circle cx="250" cy="250" r="230" fill="#111"></circle>
+    <circle cx="250" cy="250" r="162" fill="#FFF6E5" stroke="#EE9C21" stroke-width="8"></circle>
+    <defs><path id="r0" d="M64,250 A186,186 0 0 1 436,250"></path></defs><text font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="44" fill="#fff" letter-spacing="8" text-anchor="middle" dominant-baseline="auto"><textPath href="#r0" startOffset="50%">CAPE TOWN</textPath></text><defs><path id="r1" d="M64,250 A186,186 0 0 0 436,250"></path></defs><text font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="36" fill="#fff" letter-spacing="8" text-anchor="middle" dominant-baseline="hanging"><textPath href="#r1" startOffset="50%">PENGUINS</textPath></text>
+    <polygon points="62.0,237.0 65.2,245.6 74.4,246.0 67.2,251.7 69.6,260.5 62.0,255.5 54.4,260.5 56.8,251.7 49.6,246.0 58.8,245.6" fill="#EE9C21"></polygon><polygon points="438.0,237.0 441.2,245.6 450.4,246.0 443.2,251.7 445.6,260.5 438.0,255.5 430.4,260.5 432.8,251.7 425.6,246.0 434.8,245.6" fill="#EE9C21"></polygon>
+    <clipPath id="ctc"><circle cx="250" cy="250" r="158"></circle></clipPath>
+    <g clip-path="url(#ctc)"><rect x="80" y="80" width="340" height="200" fill="#8EC9E8"></rect>
+      <path d="M80,250 L120,214 L150,170 H330 L356,200 L420,236 V300 H80 Z" fill="#5B6B78"></path>
+      <rect x="80" y="296" width="340" height="140" fill="#E9D7B0"></rect></g>
+    <path d="M250,146 C214,146 200,186 200,236 C200,300 210,360 250,378 C290,360 300,300 300,236 C300,186 286,146 250,146 Z" fill="#111"></path>
+    <path d="M250,200 C226,200 220,236 220,270 C220,320 230,352 250,362 C270,352 280,320 280,270 C280,236 274,200 250,200 Z" fill="#fff"></path>
+    <path d="M222,262 C232,272 268,272 278,262" fill="none" stroke="#111" stroke-width="8"></path>
+    <path d="M226,176 C236,190 264,190 274,176" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"></path>
+    <circle cx="238" cy="172" r="4" fill="#fff"></circle><circle cx="262" cy="172" r="4" fill="#fff"></circle>
+    <path d="M240,186 L250,204 L260,186 Z" fill="#111"></path><path d="M243,190 L257,190" stroke="#E79B9B" stroke-width="3"></path>
+    <path d="M204,240 C186,270 184,306 196,330 C206,300 212,270 212,250 Z M296,240 C314,270 316,306 304,330 C294,300 288,270 288,250 Z" fill="#111"></path>
+    <path d="M230,376 L218,386 H246 Z M270,376 L282,386 H254 Z" fill="#EE9C21"></path></g></svg>
