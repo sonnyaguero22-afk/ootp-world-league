@@ -1,4 +1,5 @@
-# Publish a GitHub release with the OOTP CSV dump zipped as its asset, and this imports it and redeploys.
+# Publish a GitHub release with the OOTP CSV dumps zipped as its asset (one or more dump_<year>_yearly
+# folders), and this imports each, oldest first, and redeploys.
 # (Releases take files up to 2 GB, unlike the web uploader's 25 MB.)
 name: Import OOTP dump
 on:
@@ -31,9 +32,11 @@ jobs:
           mkdir -p /tmp/dump && cd /tmp/dump
           gh release download $TAG --repo "$GITHUB_REPOSITORY" --pattern '*.zip'
           unzip -o -q '*.zip'
-          dir=$(dirname "$(find . -name teams.csv | head -1)")
-          echo "DUMP=/tmp/dump/$dir" >> "$GITHUB_ENV"
-      - run: node import.js "$DUMP"
+          # Every yearly dump in the zip, oldest first: each one holds its own season's bracket.
+          find "$PWD" -name teams.csv -printf '%h\n' | sort -V > /tmp/dumps.txt
+          cat /tmp/dumps.txt; test -s /tmp/dumps.txt || { echo "no teams.csv in the zip"; exit 1; }
+      - name: Import each dump, oldest first
+        run: while read -r dir; do node import.js "$dir"; done < /tmp/dumps.txt
       - name: Commit the imported data
         run: |
           git config user.name "github-actions[bot]"
