@@ -1,7 +1,8 @@
 // Turns an OOTP CSV dump into the compact data the site is built from.
 // Usage: node import.js <folder with the dump's CSV files>
 // Writes data/sbl.json (rebuilt from each dump, which holds every season so far)
-// and data/playoffs/<year>.json (OOTP keeps only the latest bracket, so each one is saved once).
+// data/playoffs/<year>.json (OOTP keeps only the latest bracket, so each one is saved once)
+// and data/games/<year>.json (the season's results and postseason box scores, via games.js).
 const fs = require('fs');
 const path = require('path');
 
@@ -202,4 +203,7 @@ const data = {
 };
 fs.mkdirSync(OUT, { recursive: true });
 fs.writeFileSync(path.join(OUT, 'sbl.json'), JSON.stringify(data));
+// The season's games: every result, and a box score for each postseason game (saved once per season).
+const saved = require('./games').saveGames(SRC, OUT);
+if (saved) console.log(`saved games ${saved.year}: ${saved.reg} regular season, ${saved.post} postseason`);
 console.log(`season ${year}: ${Object.keys(teams).length} teams, ${Object.keys(seasons).length} seasons, ${Object.keys(players).length} players, ${trades.length} trades`);

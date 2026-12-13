@@ -26,6 +26,23 @@ D.logoColors = fs.existsSync(lc) ? JSON.parse(fs.readFileSync(lc, 'utf8')) : {};
 // What each custom logo shows and why it fits its city.
 const la = path.join(ROOT, 'logos', 'about.json');
 D.logoAbout = fs.existsSync(la) ? JSON.parse(fs.readFileSync(la, 'utf8')) : {};
+// Games: each season's file (results and postseason box scores) is copied for the pages to load when
+// opened; head-to-head records are summed here for the rivalry pages. Key "a-b" with a < b, value [a's wins, b's wins].
+const gDir = path.join(ROOT, 'data', 'games');
+D.h2h = {}; D.gameYears = [];
+fs.mkdirSync(path.join(PUB, 'games'), { recursive: true });
+if (fs.existsSync(gDir)) fs.readdirSync(gDir).filter(f => f.endsWith('.json')).forEach(f => {
+  const g = JSON.parse(fs.readFileSync(path.join(gDir, f), 'utf8'));
+  fs.copyFileSync(path.join(gDir, f), path.join(PUB, 'games', f));
+  const h = D.h2h[g.year] = {};
+  g.reg.forEach(([, , a, b, ra, rb]) => {
+    if (ra === rb) return;
+    const [lo, hi] = a < b ? [a, b] : [b, a], k = lo + '-' + hi, w = (ra > rb ? a : b) === lo ? 0 : 1;
+    (h[k] = h[k] || [0, 0])[w]++;
+  });
+  D.gameYears.push(g.year);
+});
+D.gameYears.sort((a, b) => a - b);
 D.built = new Date().toISOString();
 fs.writeFileSync(path.join(PUB, 'data.js'), 'window.D=' + JSON.stringify(D) + ';\n');
 fs.copyFileSync(path.join(ROOT, 'site', 'index.html'), path.join(PUB, 'index.html'));
