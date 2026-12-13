@@ -4,6 +4,7 @@
 # Usage, in PowerShell from this folder:  .\upload-dump.ps1
 #   -DumpDir <path>   the save's dump folder, if it isn't at the default path below
 #   -From <year>      send every year from this one on, instead of the years after the last release
+# Safe to run on a schedule (Task Scheduler, hourly): it sends nothing when there's no new year.
 param(
   [string]$DumpDir = "$([Environment]::GetFolderPath('MyDocuments'))\Out of the Park Developments\OOTP Baseball 27\saved_games\Strawhat Baseball League.lg\dump",
   [int]$From = 0
@@ -15,14 +16,22 @@ if (-not (Test-Path $DumpDir)) { throw "No dump folder at $DumpDir; pass -DumpDi
 
 # Releases are tagged dump-<last year in them>; start after the newest one.
 if ($From -eq 0) {
-  $last = gh release list --repo $Repo --limit 100 --json tagName --jq '.[].tagName' |
-    Where-Object { $_ -match '^dump-(\d{4})$' } | ForEach-Object { [int]$Matches[1] } |
+  $tags = gh release list --repo $Repo --limit 100 --json tagName --jq '.[].tagName'
+  # Offline or signed out: stop rather than resend every year from 1871.
+  if ($LASTEXITCODE -ne 0) { throw "Couldn't list the releases on GitHub; nothing was sent." }
+  $last = $tags | Where-Object { $_ -match '^dump-(\d{4})$' } | ForEach-Object { [int]$Matches[1] } |
     Sort-Object | Select-Object -Last 1
   $From = if ($last) { $last + 1 } else { 0 }
 }
 
+# Skips a dump OOTP may still be writing: its newest file must be 10 minutes old.
+function Settled($dir) {
+  $newest = Get-ChildItem $dir -Recurse -File | Sort-Object LastWriteTime | Select-Object -Last 1
+  $newest -and $newest.LastWriteTime -lt (Get-Date).AddMinutes(-10)
+}
 $folders = Get-ChildItem $DumpDir -Directory | Where-Object { $_.Name -match '^dump_(\d{4})_yearly$' } |
-  Where-Object { [int]($_.Name -replace '\D', '') -ge $From } | Sort-Object Name
+  Where-Object { [int]($_.Name -replace '\D', '') -ge $From } | Where-Object { Settled $_.FullName } |
+  Sort-Object Name
 if (-not $folders) { Write-Host "Nothing new to send (looking for years from $From on)."; exit }
 
 $first = $folders[0].Name -replace '\D', ''
