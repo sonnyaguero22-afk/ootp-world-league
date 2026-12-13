@@ -174,6 +174,54 @@ function latBadge(main, accent, light, city, nick, art, shape = 'round', bstyle 
     <text x="250" y="452" ${SANS} font-size="22" fill="#fff" text-anchor="middle" letter-spacing="6">1871</text>`;
 }
 
+// League marks: the sub-league globes and the division shields share one look, like real league marks.
+function subMark(name, main, accent, land) {
+  let grid = '';
+  for (const r of [40, 80]) grid += `<ellipse cx="250" cy="236" rx="${r}" ry="118" fill="none" stroke="#9FC5E8" stroke-width="2"/>`;
+  for (const y of [176, 236, 296]) grid += `<path d="M${250 - Math.sqrt(118 * 118 - (y - 236) ** 2)},${y} H${250 + Math.sqrt(118 * 118 - (y - 236) ** 2)}" stroke="#9FC5E8" stroke-width="2"/>`;
+  return `<circle cx="250" cy="250" r="240" fill="${accent}"/><circle cx="250" cy="250" r="230" fill="${main}"/>
+    <clipPath id="sg${name}"><circle cx="250" cy="236" r="118"/></clipPath>
+    <circle cx="250" cy="236" r="118" fill="#DCEBF7"/><g clip-path="url(#sg${name})">${grid}${land}</g>
+    <circle cx="250" cy="236" r="118" fill="none" stroke="${accent}" stroke-width="8"/>
+    ${ring(name, 186, { size: 44, spacing: 14 })}
+    <text x="250" y="410" ${SANS} font-size="22" fill="${accent}" text-anchor="middle" letter-spacing="6">SBL · 1871</text>`;
+}
+const DIVICON = {
+  lighthouse: c => `<path d="M236,250 L242,170 H258 L264,250 Z" fill="#fff" stroke="#111" stroke-width="3"/><rect x="241" y="190" width="18" height="10" fill="${c}"/><rect x="239" y="222" width="22" height="10" fill="${c}"/><rect x="238" y="150" width="24" height="20" fill="#FFE14D" stroke="#111" stroke-width="3"/><path d="M234,152 L250,136 L266,152 Z" fill="${c}"/><path d="M262,158 L320,140 V176 Z" fill="#FFF3A0" opacity="0.8"/>`,
+  sail: c => `<path d="M250,140 V244" stroke="#111" stroke-width="4"/><path d="M254,146 C290,170 300,210 296,236 H254 Z" fill="#fff" stroke="#111" stroke-width="3"/><path d="M246,160 C220,180 214,214 216,236 H246 Z" fill="#fff" stroke="#111" stroke-width="3"/><path d="M200,244 H300 L288,262 H212 Z" fill="${c}" stroke="#111" stroke-width="3"/><path d="M190,272 Q210,264 230,272 T270,272 T310,272" fill="none" stroke="#2F6DB5" stroke-width="4"/>`,
+  wheat: c => `${[-24, -8, 8, 24].map(dx => `<path d="M${250 + dx * 0.3},264 Q${250 + dx},210 ${250 + dx * 1.6},150" fill="none" stroke="#C9A24A" stroke-width="4"/>${[0, 1, 2, 3].map(k => `<ellipse cx="${250 + dx * (1.2 + k * 0.1)}" cy="${196 - k * 14}" rx="5" ry="10" fill="#E3C878" stroke="#111" stroke-width="1.5"/>`).join('')}`).join('')}<rect x="230" y="232" width="40" height="10" fill="${c}"/>`,
+  dome: c => `<rect x="200" y="236" width="100" height="22" fill="#fff" stroke="#111" stroke-width="3"/>${[212, 228, 244, 260, 276, 290].map(x => `<path d="M${x},238 V256" stroke="#111" stroke-width="2"/>`).join('')}<rect x="216" y="212" width="68" height="24" fill="#fff" stroke="#111" stroke-width="3"/><path d="M212,214 C212,160 288,160 288,214 Z" fill="#fff" stroke="#111" stroke-width="3"/><rect x="244" y="150" width="12" height="18" fill="#fff" stroke="#111" stroke-width="3"/><path d="M246,150 L250,136 L254,150 Z" fill="${c}"/>`,
+  magnolia: c => `${[0, 72, 144, 216, 288].map(a => `<ellipse cx="250" cy="170" rx="22" ry="42" fill="#fff" stroke="#111" stroke-width="3" transform="rotate(${a} 250 206)"/>`).join('')}<circle cx="250" cy="206" r="14" fill="#E3C878" stroke="#111" stroke-width="2"/><path d="M200,250 C220,240 230,236 240,230" stroke="#2E7D4F" stroke-width="6" fill="none"/>`,
+  lonestar: c => `${star(250, 206, 62, '#fff').replace('/>', ' stroke="#111" stroke-width="4" stroke-linejoin="round"/>')}${star(250, 210, 30, c)}`,
+  redwood: c => `<path d="M170,262 L210,190 L232,214 L262,150 L330,262 Z" fill="#8EA4B8"/><path d="M262,150 L276,172 L270,176 L262,166 L254,178 L248,172 Z" fill="#fff"/><path d="M232,262 V230" stroke="#6B3E1F" stroke-width="10"/><path d="M232,234 L206,234 L232,196 L212,198 L232,160 L252,198 L232,196 L258,234 Z" fill="#2E7D4F" stroke="#111" stroke-width="2"/>`,
+  sunstone: c => `<circle cx="250" cy="206" r="62" fill="#E3C878" stroke="#111" stroke-width="4"/><circle cx="250" cy="206" r="44" fill="none" stroke="#111" stroke-width="3"/>${Array.from({ length: 16 }, (_, k) => { const a = k * 22.5 * Math.PI / 180; return `<path d="M${(250 + 46 * Math.cos(a)).toFixed(1)},${(206 + 46 * Math.sin(a)).toFixed(1)} L${(250 + 60 * Math.cos(a)).toFixed(1)},${(206 + 60 * Math.sin(a)).toFixed(1)}" stroke="#111" stroke-width="3"/>`; }).join('')}<circle cx="250" cy="206" r="20" fill="${c}" stroke="#111" stroke-width="3"/><circle cx="243" cy="202" r="3" fill="#111"/><circle cx="257" cy="202" r="3" fill="#111"/>`,
+  palm: c => `<circle cx="292" cy="176" r="26" fill="#FFD166"/><rect x="180" y="236" width="140" height="28" fill="#2F6DB5"/><path d="M236,248 C240,210 238,186 248,160" fill="none" stroke="#8A6A4A" stroke-width="9" stroke-linecap="round"/>${[-70, -30, 10, 50, 90].map(a => `<path d="M248,162 q${30 * Math.cos(a * Math.PI / 180)},${-26 + 26 * Math.sin(a * Math.PI / 180)} ${56 * Math.cos(a * Math.PI / 180)},${8 + 46 * Math.sin(a * Math.PI / 180)}" fill="none" stroke="#2E7D4F" stroke-width="9" stroke-linecap="round"/>`).join('')}`,
+  andes: c => `<path d="M170,262 L214,180 L234,206 L262,146 L292,200 L306,184 L330,262 Z" fill="#7C8C9A" stroke="#111" stroke-width="3"/><path d="M262,146 L276,172 L268,170 L260,180 L252,168 Z M214,180 L222,196 L208,192 Z" fill="#fff"/><path d="M200,150 C220,140 236,146 250,154 C264,146 280,140 300,150" fill="none" stroke="#111" stroke-width="5" stroke-linecap="round"/>`,
+  castle: c => `<rect x="214" y="170" width="72" height="92" fill="#E3D3A8" stroke="#111" stroke-width="3"/>${[214, 238, 262].map(x => `<rect x="${x}" y="156" width="14" height="16" fill="#E3D3A8" stroke="#111" stroke-width="3"/>`).join('')}<rect x="276" y="156" width="10" height="16" fill="#E3D3A8" stroke="#111" stroke-width="3"/><path d="M238,262 V230 C238,214 262,214 262,230 V262 Z" fill="#111"/><rect x="230" y="186" width="10" height="16" fill="#111"/><rect x="260" y="186" width="10" height="16" fill="#111"/><path d="M250,156 V128 L272,136 L250,144" fill="${c}" stroke="#111" stroke-width="2"/>`,
+  anchor: c => `<circle cx="250" cy="150" r="14" fill="none" stroke="#111" stroke-width="8"/><path d="M250,164 V258" stroke="#111" stroke-width="10"/><path d="M222,182 H278" stroke="#111" stroke-width="9" stroke-linecap="round"/><path d="M196,222 C200,250 228,262 250,262 C272,262 300,250 304,222" fill="none" stroke="#111" stroke-width="10" stroke-linecap="round"/><path d="M188,230 L196,210 L208,228 Z M312,230 L304,210 L292,228 Z" fill="#111"/>`,
+  alps: c => `<path d="M170,262 L230,150 L254,190 L272,168 L330,262 Z" fill="#7C8C9A" stroke="#111" stroke-width="3"/><path d="M230,150 L248,182 L238,178 L230,190 L220,174 Z M272,168 L284,188 L272,184 Z" fill="#fff"/><path d="M180,262 C210,244 240,250 260,240 C280,232 300,240 320,262 Z" fill="#4C8F4A"/>`,
+  column: c => `<rect x="208" y="148" width="84" height="14" fill="#F2ECDD" stroke="#111" stroke-width="3"/><path d="M204,162 C214,150 222,150 226,162 M296,162 C286,150 278,150 274,162" fill="none" stroke="#111" stroke-width="3"/><rect x="226" y="164" width="48" height="84" fill="#F2ECDD" stroke="#111" stroke-width="3"/>${[236, 246, 256, 266].map(x => `<path d="M${x},168 V244" stroke="#B8AE96" stroke-width="2.5"/>`).join('')}<rect x="214" y="248" width="72" height="14" fill="#F2ECDD" stroke="#111" stroke-width="3"/>`,
+  torii: c => `<path d="M184,156 C220,166 280,166 316,156 L312,174 C280,182 220,182 188,174 Z" fill="${c === '#D4AF37' ? '#C8102E' : '#C8102E'}" stroke="#111" stroke-width="3"/><rect x="200" y="186" width="100" height="12" fill="#C8102E" stroke="#111" stroke-width="3"/><rect x="212" y="176" width="14" height="88" fill="#C8102E" stroke="#111" stroke-width="3"/><rect x="274" y="176" width="14" height="88" fill="#C8102E" stroke="#111" stroke-width="3"/>`,
+  pagoda: c => `${[0, 1, 2, 3].map(k => { const y = 250 - k * 30, w = 64 - k * 10; return `<rect x="${250 - w * 0.6}" y="${y - 18}" width="${w * 1.2}" height="18" fill="#F2ECDD" stroke="#111" stroke-width="2.5"/><path d="M${250 - w},${y - 16} Q250,${y - 30} ${250 + w},${y - 16} L${250 + w - 8},${y - 22} Q250,${y - 36} ${250 - w + 8},${y - 22} Z" fill="${c === '#D4AF37' ? '#2E7D4F' : '#2E7D4F'}" stroke="#111" stroke-width="2.5"/>`; }).join('')}<path d="M250,136 V116" stroke="#111" stroke-width="4"/>`,
+  lotus: c => `${[-60, -30, 0, 30, 60].map(a => `<path d="M250,252 C226,224 230,186 250,160 C270,186 274,224 250,252 Z" fill="#F4A6C0" stroke="#111" stroke-width="2.5" transform="rotate(${a} 250 252)"/>`).join('')}<path d="M190,258 Q250,276 310,258" fill="none" stroke="#2E7D4F" stroke-width="8" stroke-linecap="round"/>`,
+  baobab: c => `<path d="M170,262 H330" stroke="#C98A4B" stroke-width="8"/><path d="M232,262 C236,226 230,200 222,184 H278 C270,200 264,226 268,262 Z" fill="#8A6A4A" stroke="#111" stroke-width="3"/><path d="M222,186 L196,160 M234,184 L226,150 M250,184 V146 M266,184 L274,150 M278,186 L304,160" stroke="#8A6A4A" stroke-width="7" stroke-linecap="round"/>${[[196, 156], [226, 144], [250, 140], [274, 144], [304, 156]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="14" fill="#4C8F4A"/>`).join('')}`,
+  dhow: c => `<path d="M196,234 H304 C298,252 280,262 250,262 C220,262 204,252 196,234 Z" fill="#8A6A4A" stroke="#111" stroke-width="3"/><path d="M250,234 V146" stroke="#111" stroke-width="4"/><path d="M254,148 C300,176 312,214 302,232 L254,228 Z" fill="#fff" stroke="#111" stroke-width="3"/><path d="M236,140 L290,232" stroke="#111" stroke-width="3"/><path d="M180,270 Q200,262 220,270 T260,270 T300,270 T320,270" fill="none" stroke="#2F6DB5" stroke-width="4"/>`,
+  southcross: c => `${[[250, 150, 18], [214, 196, 15], [290, 186, 15], [250, 250, 18], [272, 218, 9]].map(([x, y, r]) => star(x, y, r, '#1C2A44')).join('')}`,
+};
+function divMark(sub, name, icon) {
+  const [main, accent, field] = sub === 0 ? ['#14213D', '#C8102E', '#EAF1F8'] : ['#0F4D3A', '#D4AF37', '#F3EFE2'];
+  const long = name.length > 10;
+  return `<path d="${SHIELD}" fill="${accent}" ${shieldAt(1.06)}/><path d="${SHIELD}" fill="${main}"/>
+    <clipPath id="dv${name.replace(/\W/g, '')}"><path d="${SHIELD}"/></clipPath>
+    <path d="M110,126 H390 V232 C390,322 330,382 250,410 C170,382 110,322 110,232 Z" fill="${field}"/>
+    <text x="250" y="104" ${SANS} font-size="30" fill="#fff" text-anchor="middle" letter-spacing="8">${sub === 0 ? 'AMERICAS' : 'WORLD'}</text>
+    <g transform="translate(250 230) scale(1.15) translate(-250 -206)">${DIVICON[icon](accent)}</g>
+    <path d="M70,318 L104,298 V360 L70,380 L90,350 Z M430,318 L396,298 V360 L430,380 L410,350 Z" fill="${main}" stroke="#111" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M100,296 Q250,322 400,296 V358 Q250,384 100,358 Z" fill="${accent}" stroke="#111" stroke-width="5" stroke-linejoin="round"/>
+    <text x="250" y="352" ${SERIF} font-size="${long ? 30 : 36}" fill="${sub === 0 ? '#fff' : main}" text-anchor="middle" letter-spacing="2"${long ? ' textLength="270" lengthAdjust="spacingAndGlyphs"' : ''}>${name}</text>
+    <text x="250" y="432" ${SANS} font-size="18" fill="#fff" text-anchor="middle" letter-spacing="6">SBL</text>`;
+}
+
 // ---- the logos ----
 const LOGOS = {
   // Porto Dragões: the dragon of Porto's football tradition, as a sharp-angled head on a blue and white shield.
@@ -2145,6 +2193,121 @@ const LOGOS = {
     <text x="250" y="342" ${SERIF} font-size="32" fill="${K}" text-anchor="middle" letter-spacing="8">HEAT</text>
     <text x="250" y="364" ${SANS} font-size="13" fill="${K}" text-anchor="middle" letter-spacing="4">PERTH · 1871</text>`;
   } },
+
+  // ---------- League, sub-league and division marks ----------
+  // The league: a straw boater on a baseball, for the Strawhat Baseball League.
+  'strawhat_baseball_league.png': { colors: ['#14213D', '#C8102E'],
+    about: "A straw boater hat, the summer hat of the ballparks of the 1870s and the league's namesake, sits on a baseball inside the league's roundel.",
+    svg: () => {
+    const N = '#14213D', R = '#C8102E', S = '#E8C872', SD = '#B8913A', K = '#1a1a1a', W = '#fff';
+    let weave = '';
+    for (let i = 0; i < 7; i++) weave += `<path d="M${142 + i * 36},236 l12,-8 l12,8" fill="none" stroke="${SD}" stroke-width="3"/>`;
+    return `<circle cx="250" cy="250" r="240" fill="${S}"/><circle cx="250" cy="250" r="230" fill="${N}"/>
+    <circle cx="250" cy="250" r="162" fill="#FBF6EA" stroke="${S}" stroke-width="8"/>
+    ${ring('STRAWHAT BASEBALL', 188, { size: 34, spacing: 5 })}${ring('LEAGUE · EST. 1871', 188, { size: 30, bottom: true, spacing: 6 })}
+    ${star(62, 250, 12, R)}${star(438, 250, 12, R)}
+    ${baseball(250, 300, 92, K)}
+    <ellipse cx="250" cy="246" rx="140" ry="30" fill="${S}" stroke="${K}" stroke-width="5"/>
+    <path d="M168,242 V176 C168,166 332,166 332,176 V242 Z" fill="${S}" stroke="${K}" stroke-width="5"/>
+    <ellipse cx="250" cy="176" rx="82" ry="12" fill="#F2D88E" stroke="${K}" stroke-width="4"/>
+    ${weave}
+    <rect x="168" y="208" width="164" height="22" fill="${R}" stroke="${K}" stroke-width="4"/>
+    <rect x="168" y="214" width="164" height="5" fill="${N}"/>`;
+  } },
+
+  // The Americas: a globe showing the western hemisphere.
+  'sub_americas.png': { colors: ['#14213D', '#C8102E'],
+    about: "The Americas, from Montreal to Buenos Aires: a globe turned to the western hemisphere, in navy and red.",
+    svg: () => subMark('AMERICAS', '#14213D', '#C8102E', `<path d="M196,150 C176,160 166,186 176,206 C186,222 204,220 214,232 C226,246 222,262 232,278 C244,296 252,322 262,350 C270,330 278,306 290,290 C300,276 312,266 304,250 C296,236 278,238 270,226 C262,212 270,196 262,182 C252,166 230,146 196,150 Z M210,118 C226,108 260,112 274,126 C258,132 236,130 222,138 C214,132 208,126 210,118 Z" fill="#4C8F4A" stroke="#1a1a1a" stroke-width="3"/>`),
+  },
+
+  // The World: a globe showing Europe, Africa and Asia.
+  'sub_world.png': { colors: ['#0F4D3A', '#D4AF37'],
+    about: "The World, from Lisbon to Auckland: a globe turned to Europe, Africa and Asia, in green and gold.",
+    svg: () => subMark('WORLD', '#0F4D3A', '#D4AF37', `<path d="M196,140 C214,128 240,132 252,144 C268,132 300,132 322,146 C340,158 350,178 336,192 C322,204 300,196 290,208 C282,220 296,236 284,246 C274,254 260,246 252,236 C244,226 232,232 226,222 C220,212 206,214 198,204 C188,190 182,160 196,140 Z M214,226 C230,224 250,236 258,256 C266,276 262,304 248,326 C238,342 230,350 224,336 C216,318 220,296 212,280 C204,264 196,250 200,238 C204,230 208,226 214,226 Z M314,300 C330,294 350,302 350,316 C342,328 322,328 314,316 Z" fill="#C9A24A" stroke="#1a1a1a" stroke-width="3"/>`),
+  },
+
+  // The twenty divisions: one family of shields, the sub-league on top, a regional emblem, the name on a ribbon.
+  'div_northeast.png': { colors: ['#14213D', '#C8102E'],
+    about: 'A lighthouse for the harbors of the Northeast, from Boston to Montreal.',
+    svg: () => divMark(0, 'NORTHEAST', 'lighthouse'),
+  },
+  'div_great_lakes.png': { colors: ['#14213D', '#C8102E'],
+    about: 'A schooner on the water for the five Great Lakes.',
+    svg: () => divMark(0, 'GREAT LAKES', 'sail'),
+  },
+  'div_heartland.png': { colors: ['#14213D', '#C8102E'],
+    about: 'A sheaf of wheat for the farm country of the Heartland.',
+    svg: () => divMark(0, 'HEARTLAND', 'wheat'),
+  },
+  'div_mid_atlantic.png': { colors: ['#14213D', '#C8102E'],
+    about: 'A capitol dome for the Mid-Atlantic, the seat of the nation.',
+    svg: () => divMark(0, 'MID-ATLANTIC', 'dome'),
+  },
+  'div_southeast.png': { colors: ['#14213D', '#C8102E'],
+    about: 'A magnolia blossom for the Southeast.',
+    svg: () => divMark(0, 'SOUTHEAST', 'magnolia'),
+  },
+  'div_texas.png': { colors: ['#14213D', '#C8102E'],
+    about: 'The lone star of Texas.',
+    svg: () => divMark(0, 'TEXAS', 'lonestar'),
+  },
+  'div_pacific.png': { colors: ['#14213D', '#C8102E'],
+    about: 'A redwood before the mountains of the Pacific coast.',
+    svg: () => divMark(0, 'PACIFIC', 'redwood'),
+  },
+  'div_mexico.png': { colors: ['#14213D', '#C8102E'],
+    about: 'A sun stone after the Aztec calendar stone of Mexico.',
+    svg: () => divMark(0, 'MEXICO', 'sunstone'),
+  },
+  'div_caribbean.png': { colors: ['#14213D', '#C8102E'],
+    about: 'A palm by the sea for the islands of the Caribbean.',
+    svg: () => divMark(0, 'CARIBBEAN', 'palm'),
+  },
+  'div_south_america.png': { colors: ['#14213D', '#C8102E'],
+    about: 'The peaks of the Andes, the spine of South America.',
+    svg: () => divMark(0, 'SOUTH AMERICA', 'andes'),
+  },
+  'div_iberia.png': { colors: ['#0F4D3A', '#D4AF37'],
+    about: 'A castle tower for Iberia, the land of castles that named Castile.',
+    svg: () => divMark(1, 'IBERIA', 'castle'),
+  },
+  'div_atlantic_europe.png': { colors: ['#0F4D3A', '#D4AF37'],
+    about: 'An anchor for the seafaring nations of Atlantic Europe.',
+    svg: () => divMark(1, 'ATLANTIC EUROPE', 'anchor'),
+  },
+  'div_central_europe.png': { colors: ['#0F4D3A', '#D4AF37'],
+    about: 'A snowy Alpine peak for Central Europe.',
+    svg: () => divMark(1, 'CENTRAL EUROPE', 'alps'),
+  },
+  'div_mediterranean.png': { colors: ['#0F4D3A', '#D4AF37'],
+    about: 'A classical column for the Mediterranean, cradle of Greece and Rome.',
+    svg: () => divMark(1, 'MEDITERRANEAN', 'column'),
+  },
+  'div_japan.png': { colors: ['#0F4D3A', '#D4AF37'],
+    about: 'A torii gate, the entrance to a Shinto shrine, for Japan.',
+    svg: () => divMark(1, 'JAPAN', 'torii'),
+  },
+  'div_east_asia.png': { colors: ['#0F4D3A', '#D4AF37'],
+    about: 'A pagoda for East Asia.',
+    svg: () => divMark(1, 'EAST ASIA', 'pagoda'),
+  },
+  'div_southeast_asia.png': { colors: ['#0F4D3A', '#D4AF37'],
+    about: 'A lotus flower for Southeast and South Asia.',
+    svg: () => divMark(1, 'SOUTHEAST ASIA', 'lotus'),
+  },
+  'div_africa.png': { colors: ['#0F4D3A', '#D4AF37'],
+    about: 'A baobab, the great tree of the African savanna.',
+    svg: () => divMark(1, 'AFRICA', 'baobab'),
+  },
+  'div_arabia.png': { colors: ['#0F4D3A', '#D4AF37'],
+    about: 'A dhow under sail, the trading ship of the Arabian seas.',
+    svg: () => divMark(1, 'ARABIA', 'dhow'),
+  },
+  'div_oceania.png': { colors: ['#0F4D3A', '#D4AF37'],
+    about: 'The Southern Cross, the constellation of Oceania.',
+    svg: () => divMark(1, 'OCEANIA', 'southcross'),
+  },
 
 };
 

@@ -398,5 +398,97 @@
  "perth_heat.png": [
   "#E41E2D",
   "#E6E6E6"
+ ],
+ "strawhat_baseball_league.png": [
+  "#14213D",
+  "#C8102E"
+ ],
+ "sub_americas.png": [
+  "#14213D",
+  "#C8102E"
+ ],
+ "sub_world.png": [
+  "#0F4D3A",
+  "#D4AF37"
+ ],
+ "div_northeast.png": [
+  "#14213D",
+  "#C8102E"
+ ],
+ "div_great_lakes.png": [
+  "#14213D",
+  "#C8102E"
+ ],
+ "div_heartland.png": [
+  "#14213D",
+  "#C8102E"
+ ],
+ "div_mid_atlantic.png": [
+  "#14213D",
+  "#C8102E"
+ ],
+ "div_southeast.png": [
+  "#14213D",
+  "#C8102E"
+ ],
+ "div_texas.png": [
+  "#14213D",
+  "#C8102E"
+ ],
+ "div_pacific.png": [
+  "#14213D",
+  "#C8102E"
+ ],
+ "div_mexico.png": [
+  "#14213D",
+  "#C8102E"
+ ],
+ "div_caribbean.png": [
+  "#14213D",
+  "#C8102E"
+ ],
+ "div_south_america.png": [
+  "#14213D",
+  "#C8102E"
+ ],
+ "div_iberia.png": [
+  "#0F4D3A",
+  "#D4AF37"
+ ],
+ "div_atlantic_europe.png": [
+  "#0F4D3A",
+  "#D4AF37"
+ ],
+ "div_central_europe.png": [
+  "#0F4D3A",
+  "#D4AF37"
+ ],
+ "div_mediterranean.png": [
+  "#0F4D3A",
+  "#D4AF37"
+ ],
+ "div_japan.png": [
+  "#0F4D3A",
+  "#D4AF37"
+ ],
+ "div_east_asia.png": [
+  "#0F4D3A",
+  "#D4AF37"
+ ],
+ "div_southeast_asia.png": [
+  "#0F4D3A",
+  "#D4AF37"
+ ],
+ "div_africa.png": [
+  "#0F4D3A",
+  "#D4AF37"
+ ],
+ "div_arabia.png": [
+  "#0F4D3A",
+  "#D4AF37"
+ ],
+ "div_oceania.png": [
+  "#0F4D3A",
+  "#D4AF37"
  ]
 }

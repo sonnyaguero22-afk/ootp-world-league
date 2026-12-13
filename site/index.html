@@ -127,6 +127,10 @@ function crest(id, size, upTo) {
 }
 const tLink = (id, y, short) => T[id] ? `<a class="tm" href="#team-${id}">${logo(id, 18)}${esc(short ? tAbbr(id, y) : tName(id, y))}</a>` : esc(tName(id, y));
 const divName = (s, d) => D.divs[s + '-' + d] || 'Division ' + (d + 1);
+// League marks: div_<name>.png and sub_<name>.png, drawn with the team logos.
+const markImg = (f, size, alt = '') => D.logos.includes(f) ? `<img src="logos/${f}" width="${size}" height="${size}" alt="${esc(alt)}" style="object-fit:contain;vertical-align:middle;flex:none">` : '';
+const divLogo = (s, d, size = 22) => markImg(`div_${divName(s, d).toLowerCase().replace(/[^a-z]+/g, '_')}.png`, size, divName(s, d));
+const subLogo = (s, size = 26) => markImg(`sub_${(D.subs[s] || '').toLowerCase().replace(/[^a-z]+/g, '_')}.png`, size, D.subs[s]);
 const subName = s => D.subs[s] || 'League ' + s;
 
 // ---------- players ----------
@@ -250,9 +254,9 @@ function standings(y) {
   const s = D.seasons[y].teams;
   return Object.entries(D.subs).map(([sub, name]) => {
     const divs = [...new Set(Object.values(s).filter(t => t.sub === +sub).map(t => t.div))].sort((a, b) => a - b);
-    return `<h3>${esc(name)}</h3><div class="cols" style="grid-template-columns:repeat(auto-fill,minmax(360px,1fr))">${divs.map(d => {
+    return `<h3>${subLogo(sub, 30)} ${esc(name)}</h3><div class="cols" style="grid-template-columns:repeat(auto-fill,minmax(360px,1fr))">${divs.map(d => {
       const ids = Object.keys(s).filter(id => s[id].sub === +sub && s[id].div === d).sort((a, b) => s[a].pos - s[b].pos);
-      return table([esc(divName(+sub, d)), 'W', 'L', 'Pct', 'GB', 'RS', 'RA'], ids.map(id => {
+      return table([`${divLogo(+sub, d, 24)} ${esc(divName(+sub, d))}`, 'W', 'L', 'Pct', 'GB', 'RS', 'RA'], ids.map(id => {
         const t = s[id];
         return tr([tsLink(id, y), [t.w], [t.l], [pct(t.w / (t.w + t.l))], [t.gb ? t.gb.toFixed(1).replace('.0', '') : '—'], [t.rs], [t.ra]], t.champ ? 'champ' : t.po ? 'po' : '');
       }));
@@ -307,7 +311,7 @@ function season(y) {
     + (Object.keys(aw).length ? `${list(Object.entries(aw).map(([sub, a]) => `${pLink(a.mvp)} (${esc(subName(sub))})`))} won the Most Valuable Player awards. ` : '')
     + (hrL ? `${pLink(hrL.id)} led the league with ${hrL.v} home runs` : '') + (wL ? `${hrL ? ' and ' : ''}${pLink(wL.id)} with ${wL.v} wins` : '') + '.';
   const ib = infobox(`${y} ${LG} season`, c ? crest(c, 96, y) : '', [
-    ['League', esc(D.league.name)], ['Teams', nTeams], ['Games', g],
+    ['League', esc(D.league.name)], ['Teams', nTeams], ['Games', g], s.divShare != null && ['Division games', `${Math.round(s.divShare * 100)}% of the schedule`],
     ['§', 'Postseason'], ['Champions', c ? tLink(c, y) : '—'], f && ['Runner-up', tLink(f.loser, y)], f && ['Result', `${f.wins}–${f.losses}`],
     ['§', 'Regular season'], ['Best record', `${tLink(b, y)} (${bs.w}–${bs.l})`],
     ...Object.entries(aw).flatMap(([sub, a]) => [['§', esc(subName(sub))], ['MVP', pLink(a.mvp)], [esc(awardName('cy')), pLink(a.cy)], ['Rookie', a.roy ? pLink(a.roy) : '—']]),
@@ -335,6 +339,8 @@ function logosIndex() {
   const order = id => T[id].sub * 100 + T[id].div;
   const bySub = Object.entries(D.subs).map(([s, name]) => [name, ids.filter(id => T[id].sub === +s).sort((a, b) => order(a) - order(b))]).filter(x => x[1].length);
   page('Team logos', `${ids.length} club crests and marks, and what they stand for`, `<p class="lede">Each logo is built on a symbol of its city: its coat of arms, its history, or something it is known for. Click a logo for its team.</p>`
+    + `<h2>The league</h2><div class="lgrid">${[D.league.logo, 'sub_americas.png', 'sub_world.png'].filter(f => D.logos.includes(f)).map(f => `<div class="lcard"><img src="logos/${f}" width="120" height="120" alt=""><b>${f === D.league.logo ? esc(D.league.name) : esc(subName(f.includes('americas') ? 0 : 1))}</b><span>${esc(D.logoAbout[f] || '')}</span></div>`).join('')}</div>`
+    + `<h2>Divisions</h2><div class="lgrid">${Object.keys(D.divs).map(k => { const [sb, dv] = k.split('-').map(Number), f = `div_${divName(sb, dv).toLowerCase().replace(/[^a-z]+/g, '_')}.png`; return D.logos.includes(f) ? `<div class="lcard"><img src="logos/${f}" width="120" height="120" alt=""><b>${esc(divName(sb, dv))}</b><i>${esc(subName(sb))}</i><span>${esc(D.logoAbout[f] || '')}</span></div>` : ''; }).join('')}</div>`
     + bySub.map(([name, xs]) => `<h2>${esc(name)}</h2><div class="lgrid">${xs.map(id => `<a class="lcard" href="#team-${id}-logo"><img src="logos/${encodeURIComponent(T[id].logo)}" width="120" height="120" alt=""><b>${esc(T[id].city)} ${esc(T[id].nick)}</b><i>${esc(divName(T[id].sub, T[id].div))}</i><span>${esc(D.logoAbout[T[id].logo])}</span></a>`).join('')}</div>`).join(''));
 }
 function team(id) {
@@ -358,7 +364,7 @@ function team(id) {
     + `Through ${LAST}, they have an all-time record of ${W}–${L} (${pct(W / (W + L))}), with ${plural(po, 'postseason appearance')}${divTitles ? `, ${plural(divTitles, 'division title')}` : ''} and ${titles.length ? `${plural(titles.length, 'championship')} (${titles.join(', ')})` : 'no championships yet'}.`;
   const about = hasLogo(id) && D.logoAbout[t.logo];
   const ib = infobox(`${esc(t.city)} ${esc(t.nick)}`, about ? `<a href="javascript:void(0)" title="About the logo" onclick="document.getElementById('lg').scrollIntoView()">${crest(id, 140)}</a>` : crest(id, 140), [
-    ['Founded', ys[0] || FIRST], ['League', esc(D.league.name)], ['Division', `${esc(divName(t.sub, t.div))} (${esc(subName(t.sub))})`],
+    ['Founded', ys[0] || FIRST], ['League', esc(D.league.name)], ['Division', `${divLogo(t.sub, t.div, 26)} ${esc(divName(t.sub, t.div))} (${esc(subName(t.sub))})`],
     ['Location', esc(where)], ['Ballpark', esc(t.park) + (t.cap ? `<br><span class="muted">Capacity ${t.cap.toLocaleString()}</span>` : '')],
     ['Colors', (D.logoColors[t.logo] || t.colors).filter((c, i, a) => a.indexOf(c) === i).map(c => `<span class="sw" style="background:${c}"></span>`).join('')],
     ['§', 'Achievements'], ['Championships', titles.length ? titles.map(y => `<a href="#season-${y}">${y}</a>`).join(', ') : '0'],
@@ -586,7 +592,7 @@ function teamSeason(id, y) {
   const nav = `<p class="muted">${i > 0 ? `← <a href="#team-${id}-${ys[i - 1]}">${ys[i - 1]} season</a>` : ''}${i < ys.length - 1 ? `${i > 0 ? ' · ' : ''}<a href="#team-${id}-${ys[i + 1]}">${ys[i + 1]} season</a> →` : ''} · <a href="#team-${id}">${esc(t.city)} ${esc(t.nick)} franchise</a> · <a href="#season-${y}">${y} ${LG} season</a></p>`;
   const batT = rows => table(['Player', 'Pos', 'G', 'PA', 'AB', 'R', 'H', '2B', '3B', 'HR', 'RBI', 'SB', 'BB', 'SO', 'AVG', 'OBP', 'SLG', 'WAR'], rows.sort((a, b) => b[1][B.pa] - a[1][B.pa]).map(([pid, x]) => tr([pLink(pid), pPos(pid, y), [x[B.g]], [x[B.pa]], [x[B.ab]], [x[B.r]], [x[B.h]], [x[B.d]], [x[B.tr]], [x[B.hr]], [x[B.rbi]], [x[B.sb]], [x[B.bb]], [x[B.k]], [pct(avg(x))], [pct(obp(x))], [pct(slg(x))], [(x[B.war] || 0).toFixed(1)]])));
   const pitT = rows => table(['Player', 'G', 'GS', 'W', 'L', 'SV', 'IP', 'H', 'R', 'ER', 'BB', 'SO', 'HR', 'ERA', 'WHIP', 'WAR'], rows.sort((a, b) => b[1][Q.outs] - a[1][Q.outs]).map(([pid, x]) => tr([pLink(pid), [x[Q.g]], [x[Q.gs]], [x[Q.w]], [x[Q.l]], [x[Q.sv]], [ip(x[Q.outs])], [x[Q.h]], [x[Q.r]], [x[Q.er]], [x[Q.bb]], [x[Q.k]], [x[Q.hr]], [x[Q.outs] ? f2(era(x)) : '—'], [x[Q.outs] ? f2(whip(x)) : '—'], [(x[Q.war] || 0).toFixed(1)]])));
-  const divTable = table([esc(divName(r.sub, r.div)), 'W', 'L', 'Pct', 'GB'], divIds.map(k => tr([k === id ? `<b>${tsLink(k, y)}</b>` : tsLink(k, y), [s[k].w], [s[k].l], [pct(s[k].w / (s[k].w + s[k].l))], [s[k].gb ? String(s[k].gb).replace('.0', '') : '—']], k === id ? 'po' : '')));
+  const divTable = table([`${divLogo(r.sub, r.div, 24)} ${esc(divName(r.sub, r.div))}`, 'W', 'L', 'Pct', 'GB'], divIds.map(k => tr([k === id ? `<b>${tsLink(k, y)}</b>` : tsLink(k, y), [s[k].w], [s[k].l], [pct(s[k].w / (s[k].w + s[k].l))], [s[k].gb ? String(s[k].gb).replace('.0', '') : '—']], k === id ? 'po' : '')));
   page(`${y} ${esc(name)} season`, `From the ${LG} encyclopedia`, ib + `<p class="lede">${lede}</p>` + nav
     + toc([['st', 'Standings'], ['rs', 'Regular season'], ['ps', 'Postseason'], ['ro', 'Roster and statistics'], aw.length && ['aw', 'Awards'], trades.length && ['tr', 'Transactions']].filter(Boolean))
     + h2('st', 'Standings') + divTable

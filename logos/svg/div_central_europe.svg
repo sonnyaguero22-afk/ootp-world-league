@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="28.4 29.4 443.2 443.2" width="500" height="500"><g id="art"><path d="M90,50 H410 V230 C410,352 330,420 250,452 C170,420 90,352 90,230 Z" fill="#D4AF37" transform="translate(250 251) scale(1.06) translate(-250 -251)"></path><path d="M90,50 H410 V230 C410,352 330,420 250,452 C170,420 90,352 90,230 Z" fill="#0F4D3A"></path>
+    <clipPath id="dvCENTRALEUROPE"><path d="M90,50 H410 V230 C410,352 330,420 250,452 C170,420 90,352 90,230 Z"></path></clipPath>
+    <path d="M110,126 H390 V232 C390,322 330,382 250,410 C170,382 110,322 110,232 Z" fill="#F3EFE2"></path>
+    <text x="250" y="104" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="30" fill="#fff" text-anchor="middle" letter-spacing="8">WORLD</text>
+    <g transform="translate(250 230) scale(1.15) translate(-250 -206)"><path d="M170,262 L230,150 L254,190 L272,168 L330,262 Z" fill="#7C8C9A" stroke="#111" stroke-width="3"></path><path d="M230,150 L248,182 L238,178 L230,190 L220,174 Z M272,168 L284,188 L272,184 Z" fill="#fff"></path><path d="M180,262 C210,244 240,250 260,240 C280,232 300,240 320,262 Z" fill="#4C8F4A"></path></g>
+    <path d="M70,318 L104,298 V360 L70,380 L90,350 Z M430,318 L396,298 V360 L430,380 L410,350 Z" fill="#0F4D3A" stroke="#111" stroke-width="4" stroke-linejoin="round"></path>
+    <path d="M100,296 Q250,322 400,296 V358 Q250,384 100,358 Z" fill="#D4AF37" stroke="#111" stroke-width="5" stroke-linejoin="round"></path>
+    <text x="250" y="352" font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="30" fill="#0F4D3A" text-anchor="middle" letter-spacing="2" textLength="270" lengthAdjust="spacingAndGlyphs">CENTRAL EUROPE</text>
+    <text x="250" y="432" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="18" fill="#fff" text-anchor="middle" letter-spacing="6">SBL</text></g></svg>

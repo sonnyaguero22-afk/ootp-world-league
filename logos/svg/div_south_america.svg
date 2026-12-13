@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="28.4 29.4 443.2 443.2" width="500" height="500"><g id="art"><path d="M90,50 H410 V230 C410,352 330,420 250,452 C170,420 90,352 90,230 Z" fill="#C8102E" transform="translate(250 251) scale(1.06) translate(-250 -251)"></path><path d="M90,50 H410 V230 C410,352 330,420 250,452 C170,420 90,352 90,230 Z" fill="#14213D"></path>
+    <clipPath id="dvSOUTHAMERICA"><path d="M90,50 H410 V230 C410,352 330,420 250,452 C170,420 90,352 90,230 Z"></path></clipPath>
+    <path d="M110,126 H390 V232 C390,322 330,382 250,410 C170,382 110,322 110,232 Z" fill="#EAF1F8"></path>
+    <text x="250" y="104" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="30" fill="#fff" text-anchor="middle" letter-spacing="8">AMERICAS</text>
+    <g transform="translate(250 230) scale(1.15) translate(-250 -206)"><path d="M170,262 L214,180 L234,206 L262,146 L292,200 L306,184 L330,262 Z" fill="#7C8C9A" stroke="#111" stroke-width="3"></path><path d="M262,146 L276,172 L268,170 L260,180 L252,168 Z M214,180 L222,196 L208,192 Z" fill="#fff"></path><path d="M200,150 C220,140 236,146 250,154 C264,146 280,140 300,150" fill="none" stroke="#111" stroke-width="5" stroke-linecap="round"></path></g>
+    <path d="M70,318 L104,298 V360 L70,380 L90,350 Z M430,318 L396,298 V360 L430,380 L410,350 Z" fill="#14213D" stroke="#111" stroke-width="4" stroke-linejoin="round"></path>
+    <path d="M100,296 Q250,322 400,296 V358 Q250,384 100,358 Z" fill="#C8102E" stroke="#111" stroke-width="5" stroke-linejoin="round"></path>
+    <text x="250" y="352" font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="30" fill="#fff" text-anchor="middle" letter-spacing="2" textLength="270" lengthAdjust="spacingAndGlyphs">SOUTH AMERICA</text>
+    <text x="250" y="432" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="18" fill="#fff" text-anchor="middle" letter-spacing="6">SBL</text></g></svg>

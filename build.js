@@ -40,6 +40,10 @@ if (fs.existsSync(gDir)) fs.readdirSync(gDir).filter(f => f.endsWith('.json')).f
     const [lo, hi] = a < b ? [a, b] : [b, a], k = lo + '-' + hi, w = (ra > rb ? a : b) === lo ? 0 : 1;
     (h[k] = h[k] || [0, 0])[w]++;
   });
+  // Share of the season's games played within a division: the touring era shows up as a low share.
+  const ts = (D.seasons[g.year] || {}).teams || {};
+  const inDiv = g.reg.filter(([, , a, b]) => ts[a] && ts[b] && ts[a].sub === ts[b].sub && ts[a].div === ts[b].div).length;
+  D.seasons[g.year] && (D.seasons[g.year].divShare = g.reg.length ? inDiv / g.reg.length : null);
   D.gameYears.push(g.year);
 });
 D.gameYears.sort((a, b) => a - b);
