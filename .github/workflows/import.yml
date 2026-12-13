@@ -31,7 +31,14 @@ jobs:
         run: |
           mkdir -p /tmp/dump && cd /tmp/dump
           gh release download $TAG --repo "$GITHUB_REPOSITORY" --pattern '*.zip'
-          unzip -o -q '*.zip'
+          # Windows PowerShell's Compress-Archive writes backslashes in paths, which unzip keeps as part of the name.
+          python3 -c "import glob, os, zipfile
+          for z in glob.glob('*.zip'):
+              for m in zipfile.ZipFile(z).infolist():
+                  name = m.filename.replace(chr(92), '/')
+                  if name.endswith('/'): continue
+                  os.makedirs(os.path.dirname(name) or '.', exist_ok=True)
+                  open(name, 'wb').write(zipfile.ZipFile(z).read(m))"
           # Every yearly dump in the zip, oldest first: each one holds its own season's bracket.
           find "$PWD" -name teams.csv -printf '%h\n' | sort -V > /tmp/dumps.txt
           cat /tmp/dumps.txt; test -s /tmp/dumps.txt || { echo "no teams.csv in the zip"; exit 1; }
