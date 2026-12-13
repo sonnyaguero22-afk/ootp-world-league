@@ -742,20 +742,22 @@ const LOGOS = {
 
   // Mumbai Monsoon: monsoon rain over the Gateway of India, on a cricket-club shield.
   'mumbai_monsoon.png': { colors: ['#008253', '#FFFFFF'],
-    about: "Mumbai's year turns on the monsoon, which brings most of its rain between June and September. Storm clouds pour over the Gateway of India by the harbour, inside a shield in the style of Indian cricket clubs, with the city's name in Marathi, मुंबई.",
+    about: "Mumbai's year turns on the monsoon, which arrives every June with gales and huge seas that break over the city's sea walls. A monsoon wave curls over the Gateway of India by the harbour, with wind and lightning behind it, inside a shield in the style of Indian cricket clubs, with the city's name in Marathi, मुंबई.",
     svg: () => {
     const GN = '#008253', G = '#D4AF37', K = '#1a1a1a', ST = '#E9D8B4', SEA = '#2B6CB0';
     const shield = 'M70,70 L150,54 L250,40 L350,54 L430,70 L420,250 C410,350 340,420 250,462 C160,420 90,350 80,250 Z';
-    let rain = '';
-    for (let i = 0; i < 9; i++) rain += `<path d="M${160 + i * 22},${206 + (i % 3) * 6} l-8,20" stroke="#9FD3F2" stroke-width="4" stroke-linecap="round"/>`;
     return `<path d="${shield}" fill="${G}" transform="translate(250 251) scale(1.07) translate(-250 -251)"/>
     <path d="${shield}" fill="${GN}"/>
     <clipPath id="mmc"><path d="${shield}"/></clipPath>
     <text x="250" y="104" ${SERIF} font-size="44" fill="${G}" text-anchor="middle" letter-spacing="10">MUMBAI</text>
     <text x="250" y="138" font-family="FreeSans, FreeSerif, sans-serif" font-size="26" fill="#fff" text-anchor="middle">मुंबई</text>
     <g clip-path="url(#mmc)">
-      <g fill="#C9D2DA"><circle cx="200" cy="182" r="20"/><circle cx="236" cy="174" r="26"/><circle cx="274" cy="178" r="23"/><circle cx="304" cy="186" r="17"/><rect x="182" y="182" width="140" height="20" rx="10"/></g>
-      ${rain}
+      <path d="M60,372 C70,280 130,190 222,168 C262,158 300,170 316,196 C286,184 254,190 236,214 C220,236 226,262 248,272 C214,272 190,292 186,330 L184,372 Z" fill="${SEA}"/>
+      <path d="M100,372 C110,300 150,230 214,206 C190,226 180,260 190,290 C168,300 156,330 156,372 Z" fill="#4C8FD6"/>
+      <path d="M222,168 C262,158 300,170 316,196 C300,190 286,190 272,196 C290,198 300,206 306,218 C284,206 256,208 240,222" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+      <circle cx="300" cy="214" r="5" fill="#fff"/><circle cx="318" cy="226" r="4" fill="#fff"/><circle cx="284" cy="232" r="3.5" fill="#fff"/>
+      <path d="M330,160 C360,154 384,160 404,172 M338,182 C366,178 388,186 406,198 M344,204 C368,202 386,208 400,218" fill="none" stroke="#CFE6F7" stroke-width="5" stroke-linecap="round"/>
+      <path d="M372,128 L344,186 L364,186 L342,234 L392,168 L370,168 L390,128 Z" fill="${G}" stroke="${K}" stroke-width="3" stroke-linejoin="round"/>
       <rect x="80" y="352" width="340" height="120" fill="${SEA}"/>
       <path d="M90,360 Q110,350 130,360 T170,360 T210,360 T250,360 T290,360 T330,360 T370,360 T410,360" fill="none" stroke="#fff" stroke-width="4"/>
     </g>

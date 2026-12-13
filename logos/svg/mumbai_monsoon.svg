@@ -4,8 +4,12 @@
     <text x="250" y="104" font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="44" fill="#D4AF37" text-anchor="middle" letter-spacing="10">MUMBAI</text>
     <text x="250" y="138" font-family="FreeSans, FreeSerif, sans-serif" font-size="26" fill="#fff" text-anchor="middle">मुंबई</text>
     <g clip-path="url(#mmc)">
-      <g fill="#C9D2DA"><circle cx="200" cy="182" r="20"></circle><circle cx="236" cy="174" r="26"></circle><circle cx="274" cy="178" r="23"></circle><circle cx="304" cy="186" r="17"></circle><rect x="182" y="182" width="140" height="20" rx="10"></rect></g>
-      <path d="M160,206 l-8,20" stroke="#9FD3F2" stroke-width="4" stroke-linecap="round"></path><path d="M182,212 l-8,20" stroke="#9FD3F2" stroke-width="4" stroke-linecap="round"></path><path d="M204,218 l-8,20" stroke="#9FD3F2" stroke-width="4" stroke-linecap="round"></path><path d="M226,206 l-8,20" stroke="#9FD3F2" stroke-width="4" stroke-linecap="round"></path><path d="M248,212 l-8,20" stroke="#9FD3F2" stroke-width="4" stroke-linecap="round"></path><path d="M270,218 l-8,20" stroke="#9FD3F2" stroke-width="4" stroke-linecap="round"></path><path d="M292,206 l-8,20" stroke="#9FD3F2" stroke-width="4" stroke-linecap="round"></path><path d="M314,212 l-8,20" stroke="#9FD3F2" stroke-width="4" stroke-linecap="round"></path><path d="M336,218 l-8,20" stroke="#9FD3F2" stroke-width="4" stroke-linecap="round"></path>
+      <path d="M60,372 C70,280 130,190 222,168 C262,158 300,170 316,196 C286,184 254,190 236,214 C220,236 226,262 248,272 C214,272 190,292 186,330 L184,372 Z" fill="#2B6CB0"></path>
+      <path d="M100,372 C110,300 150,230 214,206 C190,226 180,260 190,290 C168,300 156,330 156,372 Z" fill="#4C8FD6"></path>
+      <path d="M222,168 C262,158 300,170 316,196 C300,190 286,190 272,196 C290,198 300,206 306,218 C284,206 256,208 240,222" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"></path>
+      <circle cx="300" cy="214" r="5" fill="#fff"></circle><circle cx="318" cy="226" r="4" fill="#fff"></circle><circle cx="284" cy="232" r="3.5" fill="#fff"></circle>
+      <path d="M330,160 C360,154 384,160 404,172 M338,182 C366,178 388,186 406,198 M344,204 C368,202 386,208 400,218" fill="none" stroke="#CFE6F7" stroke-width="5" stroke-linecap="round"></path>
+      <path d="M372,128 L344,186 L364,186 L342,234 L392,168 L370,168 L390,128 Z" fill="#D4AF37" stroke="#1a1a1a" stroke-width="3" stroke-linejoin="round"></path>
       <rect x="80" y="352" width="340" height="120" fill="#2B6CB0"></rect>
       <path d="M90,360 Q110,350 130,360 T170,360 T210,360 T250,360 T290,360 T330,360 T370,360 T410,360" fill="none" stroke="#fff" stroke-width="4"></path>
     </g>
