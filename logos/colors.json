@@ -246,5 +246,45 @@
  "auckland_tuatara.png": [
   "#FFC001",
   "#171775"
+ ],
+ "new_york_yankees.png": [
+  "#132448",
+  "#FFFFFF"
+ ],
+ "philadelphia_phillies.png": [
+  "#E81828",
+  "#003278"
+ ],
+ "montreal_expos.png": [
+  "#003087",
+  "#E4002B"
+ ],
+ "boston_red_sox.png": [
+  "#BD3039",
+  "#0D2B56"
+ ],
+ "toronto_blue_jays.png": [
+  "#134A8E",
+  "#D50032"
+ ],
+ "detroit_tigers.png": [
+  "#0C2C56",
+  "#FF6600"
+ ],
+ "chicago_white_sox.png": [
+  "#1D1D1B",
+  "#FFFFFF"
+ ],
+ "pittsburgh_pirates.png": [
+  "#FDB827",
+  "#000000"
+ ],
+ "milwaukee_brewers.png": [
+  "#0A2351",
+  "#B6922E"
+ ],
+ "cleveland_guardians.png": [
+  "#E31937",
+  "#002B5C"
  ]
 }

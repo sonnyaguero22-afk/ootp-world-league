@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="25.3 23.3 453.4 453.4" width="500" height="500"><g id="art"><rect x="34" y="90" width="22" height="320" rx="6" fill="#7A5A3A" stroke="#1a1a1a" stroke-width="4"></rect>
+    <path d="M56,96 L470,250 L56,404 Z" fill="#BD3039" stroke="#1a1a1a" stroke-width="6" stroke-linejoin="round"></path>
+    <path d="M56,96 L470,250 L56,404" fill="none" stroke="#fff" stroke-width="4" stroke-dasharray="10 8" transform="translate(10 0) scale(0.96 1)"></path>
+    <g transform="translate(0 56) scale(0.8) translate(30 0)"><g transform="translate(96 0)"><path d="M0,120 V140" stroke="#1a1a1a" stroke-width="4"></path><path d="M-22,140 H22 L16,152 H-16 Z" fill="#0D2B56" stroke="#1a1a1a" stroke-width="3"></path>
+      <rect x="-18" y="152" width="36" height="54" fill="#F2B705" stroke="#1a1a1a" stroke-width="4"></rect><path d="M-6,152 V206 M6,152 V206" stroke="#1a1a1a" stroke-width="2"></path>
+      <path d="M0,170 C-8,182 -6,192 0,196 C6,192 8,182 0,170 Z" fill="#fff6c8"></path>
+      <path d="M-22,206 H22 L14,218 H-14 Z" fill="#0D2B56" stroke="#1a1a1a" stroke-width="3"></path></g><g transform="translate(150 0)"><path d="M0,120 V140" stroke="#1a1a1a" stroke-width="4"></path><path d="M-22,140 H22 L16,152 H-16 Z" fill="#0D2B56" stroke="#1a1a1a" stroke-width="3"></path>
+      <rect x="-18" y="152" width="36" height="54" fill="#F2B705" stroke="#1a1a1a" stroke-width="4"></rect><path d="M-6,152 V206 M6,152 V206" stroke="#1a1a1a" stroke-width="2"></path>
+      <path d="M0,170 C-8,182 -6,192 0,196 C6,192 8,182 0,170 Z" fill="#fff6c8"></path>
+      <path d="M-22,206 H22 L14,218 H-14 Z" fill="#0D2B56" stroke="#1a1a1a" stroke-width="3"></path></g></g>
+    <text x="258" y="254" font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="40" fill="#fff" text-anchor="middle" letter-spacing="2">BOSTON</text>
+    <text x="250" y="290" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="24" fill="#0D2B56" text-anchor="middle" letter-spacing="3" stroke="#fff" stroke-width="6" paint-order="stroke">RED SOX</text>
+    <text x="128" y="296" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="14" fill="#fff" text-anchor="middle" letter-spacing="4">1871</text></g></svg>

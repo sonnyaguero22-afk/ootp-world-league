@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="14.1 25.1 471.9 471.9" width="500" height="500"><g id="art"><path d="M80,272 C160,256 260,254 420,236" fill="none" stroke="#6B4A2A" stroke-width="12" stroke-linecap="round"></path>
+    <path d="M0,-30 L6,-14 L18,-20 L14,-4 L28,-2 L18,8 L22,22 L6,16 L2,30 H-2 L-6,16 L-22,22 L-18,8 L-28,-2 L-14,-4 L-18,-20 L-6,-14 Z" fill="#D50032" stroke="#1a1a1a" stroke-width="2" transform="translate(108 254) rotate(-20) scale(1.2)"></path><path d="M0,-30 L6,-14 L18,-20 L14,-4 L28,-2 L18,8 L22,22 L6,16 L2,30 H-2 L-6,16 L-22,22 L-18,8 L-28,-2 L-14,-4 L-18,-20 L-6,-14 Z" fill="#D50032" stroke="#1a1a1a" stroke-width="2" transform="translate(392 222) rotate(18) scale(1.3)"></path><path d="M0,-30 L6,-14 L18,-20 L14,-4 L28,-2 L18,8 L22,22 L6,16 L2,30 H-2 L-6,16 L-22,22 L-18,8 L-28,-2 L-14,-4 L-18,-20 L-6,-14 Z" fill="#D50032" stroke="#1a1a1a" stroke-width="2" transform="translate(344 262) rotate(160) scale(0.9)"></path>
+    <path d="M300,236 L420,174 L396,206 L430,206 L330,248 Z" fill="#134A8E" stroke="#1a1a1a" stroke-width="4" stroke-linejoin="round"></path>
+    <path d="M178,170 C176,130 210,104 250,112 C286,120 304,150 306,190 C308,226 290,252 256,258 C214,264 180,240 178,206 Z" fill="#4A90D9" stroke="#1a1a1a" stroke-width="5"></path>
+    <path d="M200,150 C220,128 270,126 296,156 L300,190 C278,170 232,170 204,186 Z" fill="#134A8E"></path>
+    <path d="M214,98 L232,72 L240,108 L262,84 L262,118 Z" fill="#134A8E" stroke="#1a1a1a" stroke-width="4" stroke-linejoin="round"></path>
+    <path d="M196,210 C220,236 262,244 288,226 C276,256 232,264 204,244 Z" fill="#fff"></path>
+    <path d="M178,170 L146,182 L180,192 Z" fill="#1a1a1a"></path>
+    <circle cx="206" cy="158" r="7" fill="#fff"></circle><circle cx="206" cy="158" r="3.5" fill="#1a1a1a"></circle>
+    <path d="M190,176 C210,196 250,200 282,186" fill="none" stroke="#1a1a1a" stroke-width="6"></path>
+    <path d="M236,256 L230,276 M258,256 L262,276" stroke="#1a1a1a" stroke-width="5" stroke-linecap="round"></path>
+    <text x="250" y="366" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="78" fill="#134A8E" text-anchor="middle" letter-spacing="1">BLUE JAYS</text>
+    <text x="250" y="414" font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="34" fill="#D50032" text-anchor="middle" letter-spacing="16">TORONTO</text>
+    <text x="250" y="446" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="18" fill="#134A8E" text-anchor="middle" letter-spacing="8">1871</text></g></svg>
