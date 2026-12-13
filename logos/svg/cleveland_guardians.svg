@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="26.4 31.4 447.2 447.2" width="500" height="500"><g id="art"><path d="M70,40 H430 V300 L250,470 L70,300 Z" fill="#002B5C" stroke="#1a1a1a" stroke-width="6" stroke-linejoin="round"></path>
+    <path d="M90,60 H410 V292 L250,442 L90,292 Z" fill="#DCEBF7"></path>
+    <clipPath id="clc"><path d="M90,60 H410 V292 L250,442 L90,292 Z"></path></clipPath>
+    <g clip-path="url(#clc)"><rect x="80" y="300" width="340" height="160" fill="#3A7BD5"></rect>
+      <path d="M90,312 Q110,304 130,312 T170,312 T210,312 T250,312 T290,312 T330,312 T370,312 T410,312" fill="none" stroke="#fff" stroke-width="4"></path>
+      <path d="M262,150 L410,110 V200 Z" fill="#FFF3A0" opacity="0.8"></path>
+      <path d="M196,300 H304 L296,318 H204 Z" fill="#8C8C8C" stroke="#1a1a1a" stroke-width="3"></path></g>
+    <path d="M226,300 L232,170 H268 L274,300 Z" fill="#fff" stroke="#1a1a1a" stroke-width="4"></path>
+    <rect x="229" y="206" width="42" height="18" fill="#E31937"></rect><rect x="227" y="252" width="46" height="18" fill="#E31937"></rect>
+    <rect x="220" y="158" width="60" height="14" fill="#002B5C"></rect>
+    <rect x="232" y="128" width="36" height="30" fill="#FFE14D" stroke="#1a1a1a" stroke-width="4"></rect>
+    <path d="M226,130 L250,106 L274,130 Z" fill="#E31937" stroke="#1a1a1a" stroke-width="3"></path>
+    <rect x="70" y="40" width="360" height="56" fill="#E31937"></rect>
+    <text x="250" y="82" font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="40" fill="#fff" text-anchor="middle" letter-spacing="8">CLEVELAND</text>
+    <text x="250" y="372" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="36" fill="#002B5C" text-anchor="middle" letter-spacing="4" stroke="#fff" stroke-width="6" paint-order="stroke">GUARDIANS</text>
+    <text x="250" y="404" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="16" fill="#002B5C" text-anchor="middle" letter-spacing="6">1871</text></g></svg>

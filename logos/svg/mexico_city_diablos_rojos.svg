@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="46.7 78.2 406.6 406.6" width="500" height="500"><g id="art">
+    <path d="M186,168 C170,130 176,104 196,86 C196,118 206,140 220,154 Z M314,168 C330,130 324,104 304,86 C304,118 294,140 280,154 Z" fill="#F2E4C9" stroke="#111" stroke-width="5" stroke-linejoin="round"></path>
+    <path d="M250,146 C308,146 336,186 334,232 C332,278 300,318 250,336 C200,318 168,278 166,232 C164,186 192,146 250,146 Z" fill="#D7261E" stroke="#111" stroke-width="6"></path>
+    <path d="M196,206 L238,222 L226,238 C210,238 198,226 196,206 Z M304,206 L262,222 L274,238 C290,238 302,226 304,206 Z" fill="#FFE14D" stroke="#111" stroke-width="4" stroke-linejoin="round"></path>
+    <circle cx="224" cy="228" r="5" fill="#111"></circle><circle cx="276" cy="228" r="5" fill="#111"></circle>
+    <path d="M190,196 L240,214 M310,196 L260,214" stroke="#111" stroke-width="8" stroke-linecap="round"></path>
+    <path d="M208,268 C232,292 268,292 292,268 C282,296 266,306 250,306 C234,306 218,296 208,268 Z" fill="#111"></path>
+    <path d="M222,276 L230,288 L238,280 L246,292 L254,280 L262,292 L270,280 L278,288" fill="none" stroke="#fff" stroke-width="3"></path>
+    <path d="M236,312 L250,348 L264,312 Z" fill="#111"></path><defs><path id="lb1316freea" d="M86,340 Q250,410 414,340"></path></defs>
+    <text font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="46" fill="#fff" text-anchor="middle" stroke="#111" stroke-width="10" paint-order="stroke" letter-spacing="1"><textPath href="#lb1316freea" startOffset="50%" textLength="320" lengthAdjust="spacingAndGlyphs">Diablos Rojos</textPath></text>
+    <text font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="46" fill="#fff" text-anchor="middle" stroke="#D7261E" stroke-width="4" paint-order="stroke" letter-spacing="1"><textPath href="#lb1316freea" startOffset="50%" textLength="320" lengthAdjust="spacingAndGlyphs">Diablos Rojos</textPath></text>
+    <text x="250" y="470" font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="30" fill="#111" text-anchor="middle" letter-spacing="4" stroke="#fff" stroke-width="6" paint-order="stroke" textLength="330" lengthAdjust="spacingAndGlyphs">CIUDAD DE MÉXICO</text></g></svg>

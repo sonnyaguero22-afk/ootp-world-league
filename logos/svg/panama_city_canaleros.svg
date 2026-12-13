@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="45.8 78.9 408.4 408.4" width="500" height="500"><g id="art"><path d="M70,96 H430 V260 C430,366 350,432 250,470 C150,432 70,366 70,260 Z" fill="#F2C200" transform="translate(250 280) scale(1.05) translate(-250 -280)"></path><path d="M70,96 H430 V260 C430,366 350,432 250,470 C150,432 70,366 70,260 Z" fill="#008253"></path>
+    <clipPath id="lb96shield"><path d="M92,170 H408 V262 C408,352 340,410 250,444 C160,410 92,352 92,262 Z"></path></clipPath>
+    <path d="M92,170 H408 V262 C408,352 340,410 250,444 C160,410 92,352 92,262 Z" fill="#EAF4FB"></path>
+    <g clip-path="url(#lb96shield)"><g transform="translate(250 300) scale(0.92) translate(-250 -262)">
+    <rect x="60" y="230" width="380" height="200" fill="#B9C2CC"></rect>
+    <rect x="120" y="236" width="260" height="200" fill="#2B6CB0"></rect>
+    <path d="M120,236 L178,300 L120,330 Z M380,236 L322,300 L380,330 Z" fill="#7C858C" stroke="#1a1a1a" stroke-width="4" stroke-linejoin="round"></path>
+    <path d="M176,250 H328 L314,290 H190 Z" fill="#C8102E" stroke="#1a1a1a" stroke-width="4" stroke-linejoin="round"></path>
+    <rect x="214" y="214" width="64" height="38" fill="#fff" stroke="#1a1a1a" stroke-width="4"></rect><rect x="226" y="222" width="10" height="10" fill="#2B6CB0"></rect><rect x="244" y="222" width="10" height="10" fill="#2B6CB0"></rect><rect x="262" y="222" width="10" height="10" fill="#2B6CB0"></rect>
+    <rect x="240" y="186" width="14" height="30" fill="#1a1a1a"></rect>
+    <path d="M120,300 Q140,292 160,300 T200,300 T240,300 T280,300 T320,300 T360,300 T380,300" fill="none" stroke="#fff" stroke-width="4"></path></g></g>
+    <text x="250" y="150" font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="38" fill="#fff" text-anchor="middle" letter-spacing="4">PANAMÁ</text><path d="M58,366 L98,346 L98,408 L58,428 L78,396 Z M442,366 L402,346 L402,408 L442,428 L422,396 Z" fill="#008253" stroke="#111" stroke-width="5" stroke-linejoin="round"></path>
+    <path d="M94,340 Q250,370 406,340 L406,404 Q250,434 94,404 Z" fill="#F2C200" stroke="#111" stroke-width="6" stroke-linejoin="round"></path>
+    <text x="250" y="396" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="48" fill="#fff" text-anchor="middle" stroke="#008253" stroke-width="8" paint-order="stroke">Canaleros</text></g></svg>

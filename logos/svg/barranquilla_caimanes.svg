@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="2.5 2.5 495.0 495.0" width="500" height="500"><g id="art"><circle cx="250" cy="250" r="238" fill="#F2C200"></circle><circle cx="250" cy="250" r="228" fill="#008253"></circle>
+    <circle cx="250" cy="250" r="162" fill="#EAF4FB" stroke="#F2C200" stroke-width="8"></circle>
+    <defs><path id="r5" d="M60,250 A190,190 0 0 1 440,250"></path></defs><text font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="32" fill="#fff" letter-spacing="4" text-anchor="middle" dominant-baseline="auto"><textPath href="#r5" startOffset="50%">BARRANQUILLA</textPath></text>
+    <polygon points="66.0,225.0 68.7,232.3 76.5,232.6 70.4,237.4 72.5,244.9 66.0,240.6 59.5,244.9 61.6,237.4 55.5,232.6 63.3,232.3" fill="#F2C200"></polygon><polygon points="434.0,225.0 436.7,232.3 444.5,232.6 438.4,237.4 440.5,244.9 434.0,240.6 427.5,244.9 429.6,237.4 423.5,232.6 431.3,232.3" fill="#F2C200"></polygon>
+    <clipPath id="lb812round"><circle cx="250" cy="250" r="158"></circle></clipPath>
+    <g clip-path="url(#lb812round)">
+    <rect x="80" y="250" width="340" height="180" fill="#3A7BD5"></rect>
+    <path d="M118,250 C150,226 196,210 246,206 L360,198 C384,198 396,212 392,226 L370,230 L392,240 C384,252 366,256 346,254 L250,262 C200,266 160,268 118,262 Z" fill="#5E8C3A" stroke="#1a1a1a" stroke-width="5" stroke-linejoin="round"></path>
+    <path d="M250,262 L346,254 C366,256 384,252 392,240" fill="none" stroke="#1a1a1a" stroke-width="4"></path>
+    <path d="M262,232 l6,14 l6,-14" fill="#fff" stroke="#1a1a1a" stroke-width="2"></path><path d="M284,229.8 l6,14 l6,-14" fill="#fff" stroke="#1a1a1a" stroke-width="2"></path><path d="M306,227.6 l6,14 l6,-14" fill="#fff" stroke="#1a1a1a" stroke-width="2"></path><path d="M328,225.4 l6,14 l6,-14" fill="#fff" stroke="#1a1a1a" stroke-width="2"></path><path d="M350,223.2 l6,14 l6,-14" fill="#fff" stroke="#1a1a1a" stroke-width="2"></path>
+    <circle cx="232" cy="210" r="16" fill="#5E8C3A" stroke="#1a1a1a" stroke-width="4"></circle><circle cx="236" cy="208" r="7" fill="#F2C200"></circle><circle cx="237" cy="208" r="3" fill="#1a1a1a"></circle>
+    <path d="M140,252 l8,-14 l8,14" fill="#3D6B26"></path><path d="M170,252 l8,-14 l8,14" fill="#3D6B26"></path><path d="M200,252 l8,-14 l8,14" fill="#3D6B26"></path>
+    <path d="M90,270 Q110,262 130,270 T170,270 T210,270 T250,270 T290,270 T330,270 T370,270 T410,270" fill="none" stroke="#fff" stroke-width="4"></path>
+    <path d="M100,300 Q120,292 140,300 T180,300 T220,300 T260,300 T300,300 T340,300 T380,300" fill="none" stroke="#fff" stroke-width="3" opacity="0.7"></path></g>
+    <path d="M58,350 L98,330 L98,392 L58,412 L78,380 Z M442,350 L402,330 L402,392 L442,412 L422,380 Z" fill="#008253" stroke="#111" stroke-width="5" stroke-linejoin="round"></path>
+    <path d="M94,324 Q250,354 406,324 L406,388 Q250,418 94,388 Z" fill="#F2C200" stroke="#111" stroke-width="6" stroke-linejoin="round"></path>
+    <text x="250" y="380" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="48" fill="#fff" text-anchor="middle" stroke="#008253" stroke-width="8" paint-order="stroke">Caimanes</text>
+    <text x="250" y="452" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="22" fill="#fff" text-anchor="middle" letter-spacing="6">1871</text></g></svg>

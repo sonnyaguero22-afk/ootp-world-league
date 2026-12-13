@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="6.6 6.6 486.7 486.7" width="500" height="500"><g id="art"><polygon points="250,16 484,250 250,484 16,250" fill="#FFC001" stroke="#111" stroke-width="6" stroke-linejoin="round"></polygon>
+    <polygon points="250,34 466,250 250,466 34,250" fill="#1E1E9E"></polygon>
+    <clipPath id="lb911diamond"><polygon points="250,92 408,250 250,408 92,250"></polygon></clipPath>
+    <polygon points="250,92 408,250 250,408 92,250" fill="#FFF8E1" stroke="#FFC001" stroke-width="6"></polygon>
+    <g clip-path="url(#lb911diamond)"><g transform="translate(250 262) scale(0.9) translate(-250 -262)">
+    <g transform="rotate(-28 250 270)">
+    <rect x="242" y="140" width="16" height="96" fill="#5A3418"></rect>
+    <rect x="236" y="120" width="28" height="26" rx="4" fill="#5A3418"></rect>
+    <path d="M250,232 C206,232 192,262 204,290 C186,300 182,332 202,350 C222,368 278,368 298,350 C318,332 314,300 296,290 C308,262 294,232 250,232 Z" fill="#A0522D" stroke="#1a1a1a" stroke-width="4"></path>
+    <circle cx="250" cy="300" r="16" fill="#1a1a1a"></circle><rect x="232" y="334" width="36" height="8" fill="#1a1a1a"></rect>
+    <path d="M246,146 V334 M254,146 V334" stroke="#E8E0D0" stroke-width="1.5"></path></g>
+    <ellipse cx="250" cy="196" rx="138" ry="30" fill="#2B2B2B" stroke="#FFC001" stroke-width="5"></ellipse>
+    <path d="M196,192 C196,136 220,110 250,110 C280,110 304,136 304,192 Z" fill="#2B2B2B" stroke="#FFC001" stroke-width="5"></path>
+    <path d="M200,176 C230,186 270,186 300,176" fill="none" stroke="#FFC001" stroke-width="8"></path>
+    <circle cx="150" cy="208.33333333333334" r="4" fill="#FFC001"></circle><circle cx="190" cy="205" r="4" fill="#FFC001"></circle><circle cx="230" cy="201.66666666666666" r="4" fill="#FFC001"></circle><circle cx="270" cy="201.66666666666666" r="4" fill="#FFC001"></circle><circle cx="310" cy="205" r="4" fill="#FFC001"></circle><circle cx="350" cy="208.33333333333334" r="4" fill="#FFC001"></circle></g></g>
+    <text x="250" y="80" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="18" fill="#fff" text-anchor="middle" letter-spacing="4">1871</text>
+    <path d="M58,310 L98,290 L98,352 L58,372 L78,340 Z M442,310 L402,290 L402,352 L442,372 L422,340 Z" fill="#1E1E9E" stroke="#111" stroke-width="5" stroke-linejoin="round"></path>
+    <path d="M94,284 Q250,314 406,284 L406,348 Q250,378 94,348 Z" fill="#FFC001" stroke="#111" stroke-width="6" stroke-linejoin="round"></path>
+    <text x="250" y="340" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="48" fill="#fff" text-anchor="middle" stroke="#1E1E9E" stroke-width="8" paint-order="stroke">Mariachis</text><text x="250" y="414" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="17" fill="#fff" text-anchor="middle" letter-spacing="1">GUADALAJARA</text></g></svg>

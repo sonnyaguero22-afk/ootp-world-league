@@ -162,5 +162,129 @@
  "pyongyang_supreme_leaders.png": [
   "#560F73",
   "#FFEA01"
+ ],
+ "buenos_aires_gauchos.png": [
+  "#791730",
+  "#FFE300"
+ ],
+ "são_paulo_jaguares.png": [
+  "#B50514",
+  "#111111"
+ ],
+ "dallas_rangers.png": [
+  "#005933",
+  "#D8C18D"
+ ],
+ "torreón_algodoneros.png": [
+  "#155918",
+  "#FFC001"
+ ],
+ "hermosillo_naranjeros.png": [
+  "#008253",
+  "#FFEA01"
+ ],
+ "guadalajara_mariachis.png": [
+  "#1E1E9E",
+  "#FFC001"
+ ],
+ "mexico_city_diablos_rojos.png": [
+  "#9B0101",
+  "#111111"
+ ],
+ "monterrey_sultanes.png": [
+  "#155918",
+  "#FFC001"
+ ],
+ "panama_city_canaleros.png": [
+  "#008253",
+  "#FFFFFF"
+ ],
+ "san_juan_senadores.png": [
+  "#1E1E9E",
+  "#C0C0C0"
+ ],
+ "havana_industriales.png": [
+  "#111111",
+  "#FFFFFF"
+ ],
+ "managua_volcanes.png": [
+  "#A10D0D",
+  "#111111"
+ ],
+ "santo_domingo_tigres.png": [
+  "#111111",
+  "#FFC001"
+ ],
+ "caracas_leones.png": [
+  "#1A347E",
+  "#FFFFFF"
+ ],
+ "barranquilla_caimanes.png": [
+  "#008253",
+  "#FFFFFF"
+ ],
+ "maracaibo_águilas.png": [
+  "#111111",
+  "#20D0C6"
+ ],
+ "yokohama_baystars.png": [
+  "#560F73",
+  "#FFC001"
+ ],
+ "tokyo_swallos.png": [
+  "#155918",
+  "#FFEA01"
+ ],
+ "taipei_brothers.png": [
+  "#1A347E",
+  "#32939C"
+ ],
+ "melbourne_aces.png": [
+  "#111111",
+  "#E6E6E6"
+ ],
+ "auckland_tuatara.png": [
+  "#FFC001",
+  "#171775"
+ ],
+ "new_york_yankees.png": [
+  "#132448",
+  "#FFFFFF"
+ ],
+ "philadelphia_phillies.png": [
+  "#E81828",
+  "#003278"
+ ],
+ "montreal_expos.png": [
+  "#003087",
+  "#E4002B"
+ ],
+ "boston_red_sox.png": [
+  "#BD3039",
+  "#0D2B56"
+ ],
+ "toronto_blue_jays.png": [
+  "#134A8E",
+  "#D50032"
+ ],
+ "detroit_tigers.png": [
+  "#0C2C56",
+  "#FF6600"
+ ],
+ "chicago_white_sox.png": [
+  "#1D1D1B",
+  "#FFFFFF"
+ ],
+ "pittsburgh_pirates.png": [
+  "#FDB827",
+  "#000000"
+ ],
+ "milwaukee_brewers.png": [
+  "#0A2351",
+  "#B6922E"
+ ],
+ "cleveland_guardians.png": [
+  "#E31937",
+  "#002B5C"
  ]
 }

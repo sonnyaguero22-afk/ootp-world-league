@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="17.5 19.0 463.9 463.9" width="500" height="500"><g id="art"><path d="M250,40 C228,70 222,94 236,116 C226,100 236,82 250,72 C258,92 270,100 264,118 C280,100 276,70 250,40 Z" fill="#F2B705" stroke="#1a1a1a" stroke-width="4"></path>
+    <path d="M222,120 H278 L268,150 H232 Z" fill="#5FA594" stroke="#1a1a1a" stroke-width="4" stroke-linejoin="round"></path>
+    <path d="M232,150 H268 L262,250 H238 Z" fill="#5FA594" stroke="#1a1a1a" stroke-width="4"></path>
+    <path d="M240,170 H260 M240,196 H260 M241,222 H259" stroke="#3E7F70" stroke-width="4"></path>
+    <path d="M200,250 H300 L292,270 H208 Z" fill="#3E7F70" stroke="#1a1a1a" stroke-width="4"></path>
+    <text x="250" y="352" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="90" fill="#132448" text-anchor="middle" letter-spacing="-2" stroke="#fff" stroke-width="2">YANKEES</text>
+    <rect x="70" y="370" width="360" height="12" fill="#132448"></rect>
+    <text x="250" y="426" font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="34" fill="#132448" text-anchor="middle" letter-spacing="14">NEW YORK</text>
+    <text x="250" y="458" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="18" fill="#132448" text-anchor="middle" letter-spacing="8">1871</text></g></svg>
