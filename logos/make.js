@@ -1389,40 +1389,47 @@ const LOGOS = {
 
   // Montreal Expos: the Biosphère of Expo 67 on a round patch, lettered in French.
   'montreal_expos.png': { colors: ['#003087', '#E4002B'],
-    about: "The Expos are named for Expo 67, the world's fair whose geodesic dome, the Biosphère, still stands on Île Sainte-Hélène in the St. Lawrence. It sits on a round sewn patch lettered in French, Montréal's own language.",
+    about: "The Expos are named for Expo 67, the world's fair whose geodesic dome, the Biosphère, still stands on Île Sainte-Hélène in the St. Lawrence. It rises over the river on a round sewn patch lettered in French, Montréal's own language.",
     svg: () => {
-    const B = '#003087', R = '#E4002B', W = '#fff', K = '#1a1a1a';
-    let geo = '';
-    for (let i = -4; i <= 4; i++) geo += `<path d="M${250 + i * 22},${152} L${250 + i * 22 + 40},${312}" stroke="${B}" stroke-width="3"/><path d="M${250 + i * 22},${152} L${250 + i * 22 - 40},${312}" stroke="${B}" stroke-width="3"/>`;
-    for (let j = 0; j < 6; j++) geo += `<path d="M80,${170 + j * 28} H420" stroke="${B}" stroke-width="3"/>`;
+    const B = '#003087', R = '#E4002B', W = '#fff';
+    let lat = '';
+    for (const ang of [0, 60, 120]) { let g = ''; for (let k = -6; k <= 6; k++) g += `<path d="M${150},${232 + k * 22} H350" stroke="${B}" stroke-width="2.5"/>`; lat += `<g transform="rotate(${ang} 250 232)">${g}</g>`; }
     return `<circle cx="250" cy="250" r="236" fill="${W}" stroke="${B}" stroke-width="12" stroke-dasharray="6 6"/>
     <circle cx="250" cy="250" r="222" fill="${B}"/>
-    <circle cx="250" cy="250" r="158" fill="${W}"/>
-    ${ring('MONTRÉAL', 188, { size: 44, spacing: 12 })}${ring('LES EXPOS · 1871', 188, { size: 30, bottom: true, spacing: 6 })}
-    ${star(62, 250, 12, R)}${star(438, 250, 12, R)}
-    <clipPath id="mtc"><circle cx="250" cy="234" r="110"/></clipPath>
-    <circle cx="250" cy="234" r="110" fill="#D9ECF8" stroke="${B}" stroke-width="6"/>
-    <g clip-path="url(#mtc)">${geo}</g>
-    <path d="M104,320 Q250,300 396,320 L390,356 Q250,340 110,356 Z" fill="${R}"/>
-    <path d="M130,330 Q250,314 370,330" fill="none" stroke="${W}" stroke-width="3"/>`;
+    <circle cx="250" cy="250" r="158" fill="#EAF4FB"/>
+    ${ring('MONTRÉAL', 186, { size: 38, spacing: 12 })}${ring('LES EXPOS · 1871', 186, { size: 28, bottom: true, spacing: 6 })}
+    ${star(64, 250, 12, R)}${star(436, 250, 12, R)}
+    <clipPath id="mtc"><circle cx="250" cy="232" r="98"/></clipPath>
+    <circle cx="250" cy="232" r="98" fill="#CFE6F7"/>
+    <g clip-path="url(#mtc)">${lat}<path d="M150,300 H350 V340 H150 Z" fill="#CFE6F7"/></g>
+    <circle cx="250" cy="232" r="98" fill="none" stroke="${B}" stroke-width="6"/>
+    <path d="M206,166 C226,152 252,148 274,154" fill="none" stroke="${W}" stroke-width="7" stroke-linecap="round" opacity="0.8"/>
+    <clipPath id="mtw"><circle cx="250" cy="250" r="156"/></clipPath>
+    <g clip-path="url(#mtw)"><rect x="80" y="300" width="340" height="120" fill="#2F6DB5"/>
+      <path d="M90,316 Q110,308 130,316 T170,316 T210,316 T250,316 T290,316 T330,316 T370,316 T410,316" fill="none" stroke="${W}" stroke-width="4"/>
+      <path d="M110,346 Q130,338 150,346 T190,346 T230,346 T270,346 T310,346 T350,346 T390,346" fill="none" stroke="${W}" stroke-width="3" opacity="0.7"/></g>`;
   } },
 
   // Boston Red Sox: the two lanterns of the Old North Church on a felt pennant.
   'boston_red_sox.png': { colors: ['#BD3039', '#0D2B56'],
-    about: "On the night of April 18, 1775, two lanterns hung in the steeple of Boston's Old North Church warned that the British were coming by sea, and sent Paul Revere riding. The two lanterns hang on a felt pennant, the old ballpark souvenir.",
+    about: "On December 16, 1773, Boston's Sons of Liberty dumped 342 chests of British tea into the harbor rather than pay the tax on it. A chest of tea tumbles into the splash on a round sewn patch, in red and navy.",
     svg: () => {
-    const R = '#BD3039', N = '#0D2B56', G = '#F2B705', K = '#1a1a1a', W = '#fff';
-    const lantern = x => `<g transform="translate(${x} 0)"><path d="M0,120 V140" stroke="${K}" stroke-width="4"/><path d="M-22,140 H22 L16,152 H-16 Z" fill="${N}" stroke="${K}" stroke-width="3"/>
-      <rect x="-18" y="152" width="36" height="54" fill="${G}" stroke="${K}" stroke-width="4"/><path d="M-6,152 V206 M6,152 V206" stroke="${K}" stroke-width="2"/>
-      <path d="M0,170 C-8,182 -6,192 0,196 C6,192 8,182 0,170 Z" fill="#fff6c8"/>
-      <path d="M-22,206 H22 L14,218 H-14 Z" fill="${N}" stroke="${K}" stroke-width="3"/></g>`;
-    return `<rect x="34" y="90" width="22" height="320" rx="6" fill="#7A5A3A" stroke="${K}" stroke-width="4"/>
-    <path d="M56,96 L470,250 L56,404 Z" fill="${R}" stroke="${K}" stroke-width="6" stroke-linejoin="round"/>
-    <path d="M56,96 L470,250 L56,404" fill="none" stroke="${W}" stroke-width="4" stroke-dasharray="10 8" transform="translate(10 0) scale(0.96 1)"/>
-    <g transform="translate(0 56) scale(0.8) translate(30 0)">${lantern(96)}${lantern(150)}</g>
-    <text x="258" y="254" ${SERIF} font-size="40" fill="${W}" text-anchor="middle" letter-spacing="2">BOSTON</text>
-    <text x="250" y="290" ${SANS} font-size="24" fill="${N}" text-anchor="middle" letter-spacing="3" stroke="${W}" stroke-width="6" paint-order="stroke">RED SOX</text>
-    <text x="128" y="296" ${SANS} font-size="14" fill="${W}" text-anchor="middle" letter-spacing="4">1871</text>`;
+    const R = '#BD3039', N = '#0D2B56', W = '#fff', WD = '#A0703A', WDD = '#6E4A22', K = '#1a1a1a', SEA = '#2F6DB5';
+    return `<circle cx="250" cy="250" r="236" fill="${N}"/><circle cx="250" cy="250" r="224" fill="none" stroke="${W}" stroke-width="4" stroke-dasharray="8 7"/>
+    <circle cx="250" cy="250" r="160" fill="${R}"/>
+    ${ring('BOSTON', 190, { size: 50, spacing: 16 })}${ring('RED SOX · 1871', 190, { size: 32, bottom: true, spacing: 8 })}
+    ${star(62, 250, 12, R)}${star(438, 250, 12, R)}
+    <clipPath id="bsc"><circle cx="250" cy="250" r="156"/></clipPath>
+    <g clip-path="url(#bsc)"><rect x="80" y="296" width="340" height="130" fill="${SEA}"/>
+      <path d="M90,306 Q110,298 130,306 T170,306 T210,306 T250,306 T290,306 T330,306 T370,306 T410,306" fill="none" stroke="${W}" stroke-width="4"/></g>
+    <path d="M170,300 C160,262 176,236 196,250 C192,222 214,206 226,232 C236,204 266,204 274,232 C286,206 308,222 304,250 C324,236 340,262 330,300 Z" fill="${W}" opacity="0.95"/>
+    <g transform="rotate(-18 250 220)">
+    <rect x="180" y="150" width="140" height="110" fill="${WD}" stroke="${K}" stroke-width="5"/>
+    <path d="M180,186 H320 M180,224 H320" stroke="${WDD}" stroke-width="4"/>
+    <path d="M180,150 L320,260 M320,150 L180,260" stroke="${WDD}" stroke-width="5" opacity="0.5"/>
+    <rect x="212" y="186" width="76" height="38" fill="${WD}"/>
+    <text x="250" y="218" ${SANS} font-size="34" fill="${K}" text-anchor="middle" letter-spacing="4">TEA</text></g>
+    <circle cx="160" cy="226" r="7" fill="${W}"/><circle cx="342" cy="216" r="6" fill="${W}"/><circle cx="326" cy="186" r="4" fill="${W}"/>`;
   } },
 
   // Toronto Blue Jays: a blue jay on a maple branch over a block wordmark.
@@ -1431,57 +1438,66 @@ const LOGOS = {
     svg: () => {
     const B = '#134A8E', LB = '#4A90D9', R = '#D50032', K = '#1a1a1a', W = '#fff';
     const leaf = (x, y, r, s) => `<path d="M0,-30 L6,-14 L18,-20 L14,-4 L28,-2 L18,8 L22,22 L6,16 L2,30 H-2 L-6,16 L-22,22 L-18,8 L-28,-2 L-14,-4 L-18,-20 L-6,-14 Z" fill="${R}" stroke="${K}" stroke-width="2" transform="translate(${x} ${y}) rotate(${r}) scale(${s})"/>`;
-    return `<path d="M80,272 C160,256 260,254 420,236" fill="none" stroke="#6B4A2A" stroke-width="12" stroke-linecap="round"/>
-    ${leaf(108, 254, -20, 1.2)}${leaf(392, 222, 18, 1.3)}${leaf(344, 262, 160, 0.9)}
-    <path d="M300,236 L420,174 L396,206 L430,206 L330,248 Z" fill="${B}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
-    <path d="M178,170 C176,130 210,104 250,112 C286,120 304,150 306,190 C308,226 290,252 256,258 C214,264 180,240 178,206 Z" fill="${LB}" stroke="${K}" stroke-width="5"/>
-    <path d="M200,150 C220,128 270,126 296,156 L300,190 C278,170 232,170 204,186 Z" fill="${B}"/>
-    <path d="M214,98 L232,72 L240,108 L262,84 L262,118 Z" fill="${B}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
-    <path d="M196,210 C220,236 262,244 288,226 C276,256 232,264 204,244 Z" fill="${W}"/>
-    <path d="M178,170 L146,182 L180,192 Z" fill="${K}"/>
-    <circle cx="206" cy="158" r="7" fill="${W}"/><circle cx="206" cy="158" r="3.5" fill="${K}"/>
-    <path d="M190,176 C210,196 250,200 282,186" fill="none" stroke="${K}" stroke-width="6"/>
-    <path d="M236,256 L230,276 M258,256 L262,276" stroke="${K}" stroke-width="5" stroke-linecap="round"/>
-    <text x="250" y="366" ${SANS} font-size="78" fill="${B}" text-anchor="middle" letter-spacing="1">BLUE JAYS</text>
-    <text x="250" y="414" ${SERIF} font-size="34" fill="${R}" text-anchor="middle" letter-spacing="16">TORONTO</text>
-    <text x="250" y="446" ${SANS} font-size="18" fill="${B}" text-anchor="middle" letter-spacing="8">1871</text>`;
+    return `<path d="M70,290 C200,282 300,288 440,276" fill="none" stroke="#6B4A2A" stroke-width="12" stroke-linecap="round"/>
+    ${leaf(96, 270, -20, 1.2)}${leaf(410, 258, 18, 1.2)}
+    <path d="M318,236 L420,296 L408,306 L404,300 L396,312 L388,304 L380,314 L312,262 Z" fill="${LB}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M352,256 L344,268 M370,268 L362,280 M388,280 L380,292" stroke="${K}" stroke-width="4"/>
+    <path d="M186,196 C186,156 214,136 250,140 C296,146 326,182 334,230 C338,256 318,276 286,280 L256,282 C216,280 188,250 186,196 Z" fill="${LB}" stroke="${K}" stroke-width="5"/>
+    <path d="M214,150 L202,98 L230,128 L240,90 L254,138 Z" fill="${LB}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M248,178 C290,172 318,196 330,232 C304,234 276,226 254,212 C244,204 242,190 248,178 Z" fill="${B}" stroke="${K}" stroke-width="4"/>
+    <path d="M266,196 L278,214 M286,194 L298,214 M306,200 L316,220" stroke="${W}" stroke-width="5" stroke-linecap="round"/>
+    <path d="M190,200 C192,236 218,262 256,268 C244,246 236,224 238,204 Z" fill="${W}"/>
+    <path d="M194,212 C210,240 244,252 270,246" fill="none" stroke="${K}" stroke-width="7" stroke-linecap="round"/>
+    <path d="M188,180 L154,190 L190,200 Z" fill="${K}"/>
+    <circle cx="208" cy="172" r="8" fill="${K}"/><circle cx="211" cy="169" r="3" fill="${W}"/>
+    <path d="M196,160 C204,154 216,154 224,160" fill="none" stroke="${K}" stroke-width="4"/>
+    <path d="M238,280 L232,294 M266,280 L270,294" stroke="${K}" stroke-width="5" stroke-linecap="round"/>
+    <text x="250" y="372" ${SANS} font-size="78" fill="${B}" text-anchor="middle" letter-spacing="1">BLUE JAYS</text>
+    <text x="250" y="418" ${SERIF} font-size="34" fill="${R}" text-anchor="middle" letter-spacing="16">TORONTO</text>
+    <text x="250" y="450" ${SANS} font-size="18" fill="${B}" text-anchor="middle" letter-spacing="8">1871</text>`;
   } },
 
   // ---------- Great Lakes ----------
   // Detroit Tigers: a tiger's head inside a steering wheel, for the Motor City.
   'detroit_tigers.png': { colors: ['#0C2C56', '#FF6600'],
-    about: "Detroit became the Motor City when Henry Ford and the automakers built there, so the tiger's head sits inside a steering wheel, in navy and orange.",
+    about: "Detroit became the Motor City when Henry Ford and the automakers built there, so the tiger's head rides on a chrome hood emblem with swept-back wings, like a 1950s Detroit car, in navy and orange.",
     svg: () => {
-    const N = '#0C2C56', O = '#FF6600', K = '#111', W = '#fff', OL = '#F8A35A';
-    return `<circle cx="250" cy="250" r="236" fill="${N}"/><circle cx="250" cy="250" r="236" fill="none" stroke="${K}" stroke-width="6"/>
-    <circle cx="250" cy="250" r="196" fill="#EEF2F6"/>
-    ${[0, 120, 240].map(a => `<rect x="238" y="250" width="24" height="196" rx="10" fill="${N}" transform="rotate(${a + 180} 250 250)"/>`).join('')}
-    ${Array.from({ length: 24 }, (_, i) => `<circle cx="${(250 + 216 * Math.cos(i * Math.PI / 12)).toFixed(1)}" cy="${(250 + 216 * Math.sin(i * Math.PI / 12)).toFixed(1)}" r="5" fill="#2A4D7A"/>`).join('')}
-    <circle cx="250" cy="250" r="112" fill="${N}"/>
-    <path d="M176,170 L190,134 L220,160 Z M324,170 L310,134 L280,160 Z" fill="${O}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
-    <path d="M250,150 C310,150 340,190 338,236 C336,288 300,322 250,332 C200,322 164,288 162,236 C160,190 190,150 250,150 Z" fill="${O}" stroke="${K}" stroke-width="6"/>
-    <path d="M250,154 L242,182 L250,194 L258,182 Z M168,206 L200,214 L168,224 Z M332,206 L300,214 L332,224 Z M166,250 L196,252 L170,266 Z M334,250 L304,252 L330,266 Z" fill="${K}"/>
-    <path d="M206,258 C220,240 240,242 246,262 C244,282 226,290 206,258 Z M294,258 C280,240 260,242 254,262 C256,282 274,290 294,258 Z" fill="${OL}"/>
-    <path d="M198,226 L238,238 L230,254 C214,254 202,242 198,226 Z M302,226 L262,238 L270,254 C286,254 298,242 302,226 Z" fill="#FFE14D" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
-    <circle cx="224" cy="242" r="4" fill="${K}"/><circle cx="276" cy="242" r="4" fill="${K}"/>
-    <path d="M236,266 H264 L250,282 Z" fill="${K}"/><path d="M250,282 V294 M250,294 C240,304 226,302 222,294 M250,294 C260,304 274,302 278,294" fill="none" stroke="${K}" stroke-width="4" stroke-linecap="round"/>
-    <path d="M200,412 L300,412" stroke="${O}" stroke-width="0"/>
-    <text x="250" y="96" ${SANS} font-size="34" fill="${O}" text-anchor="middle" letter-spacing="10">DETROIT</text>
-    <text x="250" y="428" ${SANS} font-size="34" fill="${O}" text-anchor="middle" letter-spacing="10">TIGERS</text>`;
+    const N = '#0C2C56', O = '#FF6600', K = '#111', CH = '#D9DEE3', CD = '#8C96A0', OL = '#F8A35A';
+    const wing = flip => `<g transform="${flip ? 'translate(500 0) scale(-1 1)' : ''}">${[0, 1, 2, 3].map(i => `<path d="M${170 - i * 6},${190 + i * 26} L${40 + i * 26},${178 + i * 30} L${52 + i * 26},${196 + i * 30} L${170 - i * 6},${206 + i * 26} Z" fill="${CH}" stroke="${CD}" stroke-width="3" stroke-linejoin="round"/>`).join('')}</g>`;
+    return `${wing(false)}${wing(true)}
+    <circle cx="250" cy="230" r="112" fill="${CH}" stroke="${CD}" stroke-width="6"/>
+    <circle cx="250" cy="230" r="96" fill="${N}"/>
+    <path d="M186,166 L196,134 L224,156 Z M314,166 L304,134 L276,156 Z" fill="${O}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M250,146 C302,146 328,182 326,222 C324,268 292,298 250,306 C208,298 176,268 174,222 C172,182 198,146 250,146 Z" fill="${O}" stroke="${K}" stroke-width="5"/>
+    <path d="M250,150 L243,174 L250,184 L257,174 Z M180,196 L208,203 L180,212 Z M320,196 L292,203 L320,212 Z M178,236 L204,238 L182,250 Z M322,236 L296,238 L318,250 Z" fill="${K}"/>
+    <path d="M210,242 C222,226 240,228 245,246 C243,264 228,270 210,242 Z M290,242 C278,226 260,228 255,246 C257,264 272,270 290,242 Z" fill="${OL}"/>
+    <path d="M202,214 L238,224 L230,238 C216,238 205,228 202,214 Z M298,214 L262,224 L270,238 C284,238 295,228 298,214 Z" fill="#FFE14D" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="226" cy="228" r="4" fill="${K}"/><circle cx="274" cy="228" r="4" fill="${K}"/>
+    <path d="M238,250 H262 L250,264 Z" fill="${K}"/><path d="M250,264 V274 M250,274 C241,283 228,281 224,274 M250,274 C259,283 272,281 276,274" fill="none" stroke="${K}" stroke-width="4" stroke-linecap="round"/>
+    <rect x="96" y="352" width="308" height="70" rx="35" fill="${CH}" stroke="${CD}" stroke-width="5"/>
+    <text x="250" y="402" font-family="DejaVu Sans, sans-serif" font-style="italic" font-weight="bold" font-size="50" fill="${N}" text-anchor="middle" stroke="${O}" stroke-width="3" letter-spacing="2">TIGERS</text>
+    <text x="250" y="456" ${SANS} font-size="22" fill="${N}" text-anchor="middle" letter-spacing="10">DETROIT · 1871</text>`;
   } },
 
   // Chicago White Sox: the four stars and two blue bars of the Chicago flag.
   'chicago_white_sox.png': { colors: ['#1D1D1B', '#FFFFFF'],
-    about: "Laid out like the Chicago flag: two light-blue bars for Lake Michigan and the river, and red six-pointed stars for the city's great events, among them the Great Fire of 1871, the year the league began. The club's name runs between the bars in black.",
+    about: "The Chicago Water Tower, a castle of yellow limestone finished in 1869, was one of the few buildings to survive the Great Fire of 1871, the year the league began. It stands under the red six-pointed stars of the city flag, above a script wordmark on the flag's light blue.",
     svg: () => {
-    const K = '#1D1D1B', LB = '#41B6E6', R = '#E4002B', W = '#fff';
-    const star6 = (x, y, r) => { const p = []; for (let i = 0; i < 12; i++) { const a = -Math.PI / 2 + i * Math.PI / 6, rr = i % 2 ? r * 0.55 : r; p.push(`${(x + rr * Math.cos(a)).toFixed(1)},${(y + rr * Math.sin(a)).toFixed(1)}`); } return `<polygon points="${p.join(' ')}" fill="${R}"/>`; };
-    return `<rect x="30" y="100" width="440" height="300" rx="14" fill="${W}" stroke="${K}" stroke-width="10"/>
-    <rect x="40" y="148" width="420" height="40" fill="${LB}"/><rect x="40" y="312" width="420" height="40" fill="${LB}"/>
-    ${star6(110, 250, 30)}${star6(190, 250, 30)}${star6(310, 250, 30)}${star6(390, 250, 30)}
-    <text x="250" y="80" ${SANS} font-size="40" fill="${K}" text-anchor="middle" letter-spacing="16">CHICAGO</text>
-    <text x="250" y="462" ${SANS} font-size="54" fill="${K}" text-anchor="middle" letter-spacing="2">WHITE SOX</text>
-    <text x="250" y="492" ${SANS} font-size="18" fill="${K}" text-anchor="middle" letter-spacing="10">1871</text>`;
+    const K = '#1D1D1B', LB = '#41B6E6', R = '#E4002B', ST = '#E8D9A8', SD = '#A8946A', W = '#fff';
+    const star6 = (x, y, r) => { const p = []; for (let i = 0; i < 12; i++) { const a = -Math.PI / 2 + i * Math.PI / 6, rr = i % 2 ? r * 0.55 : r; p.push(`${(x + rr * Math.cos(a)).toFixed(1)},${(y + rr * Math.sin(a)).toFixed(1)}`); } return `<polygon points="${p.join(' ')}" fill="${R}" stroke="${K}" stroke-width="2"/>`; };
+    const turret = (x, y, h) => `<rect x="${x - 9}" y="${y}" width="18" height="${h}" fill="${ST}" stroke="${K}" stroke-width="3"/><path d="M${x - 11},${y} L${x},${y - 18} L${x + 11},${y} Z" fill="${SD}" stroke="${K}" stroke-width="3"/>`;
+    return `${star6(110, 92, 22)}${star6(190, 64, 22)}${star6(310, 64, 22)}${star6(390, 92, 22)}
+    <rect x="176" y="226" width="148" height="84" fill="${ST}" stroke="${K}" stroke-width="4"/>
+    ${turret(176, 214, 96)}${turret(324, 214, 96)}${turret(212, 198, 28)}${turret(288, 198, 28)}
+    <rect x="222" y="104" width="56" height="124" fill="${ST}" stroke="${K}" stroke-width="4"/>
+    ${turret(222, 112, 40)}${turret(278, 112, 40)}
+    <rect x="236" y="70" width="28" height="36" fill="${ST}" stroke="${K}" stroke-width="4"/>
+    <path d="M232,70 L250,34 L268,70 Z" fill="${SD}" stroke="${K}" stroke-width="4"/>
+    <path d="M244,150 V128 C244,120 256,120 256,128 V150 Z M244,196 V174 C244,166 256,166 256,174 V196 Z M234,310 V270 C234,252 266,252 266,270 V310 Z" fill="${K}"/>
+    <path d="M196,260 V244 C196,238 204,238 204,244 V260 Z M296,260 V244 C296,238 304,238 304,244 V260 Z" fill="${K}"/>
+    <rect x="60" y="316" width="380" height="88" rx="10" fill="${LB}" stroke="${K}" stroke-width="5"/>
+    <text x="250" y="382" font-family="DejaVu Serif, serif" font-style="italic" font-weight="bold" font-size="70" fill="${W}" text-anchor="middle" stroke="${K}" stroke-width="9" paint-order="stroke">White Sox</text>
+    <text x="250" y="450" ${SANS} font-size="26" fill="${K}" text-anchor="middle" letter-spacing="12">CHICAGO · 1871</text>`;
   } },
 
   // Pittsburgh Pirates: a skull over crossed bats on a pirate flag.
@@ -1503,22 +1519,26 @@ const LOGOS = {
 
   // Milwaukee Brewers: hops and wheat inside a bottle cap.
   'milwaukee_brewers.png': { colors: ['#0A2351', '#B6922E'],
-    about: "Milwaukee became America's beer capital in the 1800s, when German brewers set up along its rivers. A cone of hops and two ears of wheat sit inside a crimped bottle cap, in navy and gold.",
+    about: "Milwaukee became America's beer capital in the 1800s, when German brewers set up along its rivers. A cone of hops between two ears of barley sits inside a crimped bottle cap, in navy and gold.",
     svg: () => {
     const N = '#0A2351', G = '#B6922E', GL = '#E3C878', HG = '#7FB23A', HD = '#4E7A1E', K = '#1a1a1a';
     let crimp = '';
     for (let i = 0; i < 21; i++) { const a0 = i * 2 * Math.PI / 21, a1 = (i + 0.5) * 2 * Math.PI / 21; crimp += `${(250 + 236 * Math.cos(a0)).toFixed(1)},${(250 + 236 * Math.sin(a0)).toFixed(1)} ${(250 + 212 * Math.cos(a1)).toFixed(1)},${(250 + 212 * Math.sin(a1)).toFixed(1)} `; }
-    const wheat = flip => `<g transform="${flip ? 'translate(500 0) scale(-1 1)' : ''}"><path d="M232,330 C220,280 196,230 166,190" fill="none" stroke="${G}" stroke-width="6"/>${[0, 1, 2, 3, 4].map(i => `<ellipse cx="${178 + i * 12}" cy="${206 + i * 26}" rx="9" ry="16" fill="${GL}" stroke="${K}" stroke-width="2" transform="rotate(-35 ${178 + i * 12} ${206 + i * 26})"/>`).join('')}</g>`;
+    const barley = flip => { let g = `<path d="M228,300 Q190,250 178,170" fill="none" stroke="${GL}" stroke-width="5" stroke-linecap="round"/>`;
+      for (let i = 0; i < 6; i++) { const t = 0.35 + i * 0.12, x = (1 - t) * (1 - t) * 228 + 2 * (1 - t) * t * 190 + t * t * 178, y = (1 - t) * (1 - t) * 300 + 2 * (1 - t) * t * 250 + t * t * 170;
+        for (const sd of [-1, 1]) g += `<ellipse cx="${(x + sd * 9).toFixed(1)}" cy="${y.toFixed(1)}" rx="6" ry="12" fill="${GL}" stroke="${K}" stroke-width="1.5" transform="rotate(${sd * 28 - 12} ${(x + sd * 9).toFixed(1)} ${y.toFixed(1)})"/><path d="M${(x + sd * 12).toFixed(1)},${(y - 10).toFixed(1)} l${sd * 10},-22" stroke="${GL}" stroke-width="1.5"/>`; }
+      return `<g transform="${flip ? 'translate(500 0) scale(-1 1)' : ''}">${g}</g>`; };
     let hop = '';
     const rows = [3, 4, 4, 3, 2, 1];
-    rows.forEach((n, r) => { for (let c = 0; c < n; c++) { const x = 250 + (c - (n - 1) / 2) * 24, y = 160 + r * 22; hop += `<path d="M${x - 15},${y - 8} C${x - 14},${y + 8} ${x - 6},${y + 16} ${x},${y + 20} C${x + 6},${y + 16} ${x + 14},${y + 8} ${x + 15},${y - 8} C${x + 6},${y - 2} ${x - 6},${y - 2} ${x - 15},${y - 8} Z" fill="${HG}" stroke="${HD}" stroke-width="3" stroke-linejoin="round"/>`; } });
+    rows.forEach((n, r) => { for (let c = 0; c < n; c++) { const x = 250 + (c - (n - 1) / 2) * 24, y = 150 + r * 22; hop += `<path d="M${x - 15},${y - 8} C${x - 14},${y + 8} ${x - 6},${y + 16} ${x},${y + 20} C${x + 6},${y + 16} ${x + 14},${y + 8} ${x + 15},${y - 8} C${x + 6},${y - 2} ${x - 6},${y - 2} ${x - 15},${y - 8} Z" fill="${HG}" stroke="${HD}" stroke-width="3" stroke-linejoin="round"/>`; } });
     return `<polygon points="${crimp}" fill="${G}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
     <circle cx="250" cy="250" r="200" fill="${N}"/><circle cx="250" cy="250" r="186" fill="none" stroke="${GL}" stroke-width="3"/>
-    ${wheat(false)}${wheat(true)}
+    ${barley(false)}${barley(true)}
+    <path d="M250,140 C240,122 250,108 266,106" fill="none" stroke="${HD}" stroke-width="5" stroke-linecap="round"/>
+    <path d="M262,128 C284,118 300,126 304,140 C288,144 272,140 262,128 Z" fill="${HG}" stroke="${HD}" stroke-width="3"/>
     ${hop}
-    <path d="M250,150 C240,132 250,118 266,116" fill="none" stroke="${HD}" stroke-width="5" stroke-linecap="round"/>
-    <text x="250" y="352" ${SERIF} font-size="56" fill="${GL}" text-anchor="middle" letter-spacing="4">BREWERS</text>
-    <text x="250" y="392" ${SANS} font-size="22" fill="#fff" text-anchor="middle" letter-spacing="8">MILWAUKEE · 1871</text>`;
+    <text x="250" y="352" ${SERIF} font-size="54" fill="${GL}" text-anchor="middle" letter-spacing="4">BREWERS</text>
+    <text x="250" y="388" ${SANS} font-size="18" fill="#fff" text-anchor="middle" letter-spacing="4">MILWAUKEE · 1871</text>`;
   } },
 
   // Cleveland Guardians: the harbor lighthouse, guardian of the lake, on a home-plate badge.
