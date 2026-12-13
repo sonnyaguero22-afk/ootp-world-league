@@ -5,7 +5,7 @@
 #   -DumpDir <path>   the save's dump folder, if it isn't at the default path below
 #   -From <year>      send every year from this one on, instead of the years after the last release
 param(
-  [string]$DumpDir = "$env:USERPROFILE\Documents\Out of the Park Developments\OOTP Baseball 27\saved_games\Strawhat Baseball League.lg\dump",
+  [string]$DumpDir = "$([Environment]::GetFolderPath('MyDocuments'))\Out of the Park Developments\OOTP Baseball 27\saved_games\Strawhat Baseball League.lg\dump",
   [int]$From = 0
 )
 $ErrorActionPreference = 'Stop'
