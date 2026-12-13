@@ -150,5 +150,17 @@
  "manila_typhoons.png": [
   "#32939C",
   "#1E1E9E"
+ ],
+ "busan_seagulls.png": [
+  "#FF6600",
+  "#0B2D5B"
+ ],
+ "shanghai_dragons.png": [
+  "#008CC1",
+  "#BE1E2D"
+ ],
+ "pyongyang_supreme_leaders.png": [
+  "#560F73",
+  "#FFEA01"
  ]
 }

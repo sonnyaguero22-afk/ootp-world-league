@@ -850,6 +850,78 @@ const LOGOS = {
     ${baseball(250, 250, 36, K)}`;
   } },
 
+  // ---------- East Asia: KBO and CPBL-style marks, a mascot over a baseball with a bold English wordmark ----------
+  // Busan Seagulls: Busan's city bird swooping over a baseball.
+  'busan_seagulls.png': { colors: ['#FF6600', '#0B2D5B'],
+    about: "The seagull is Busan's official city bird, and Busan Galmaegi (Busan Seagull) is the song the city's baseball fans have sung in the stands for decades. A gull swoops over a baseball under a script wordmark, in the style of Korean baseball marks, with the city's name in Hangul.",
+    svg: () => {
+    const O = '#FF6600', N = '#0B2D5B', GR = '#B9C2CC', K = '#1a1a1a';
+    const KO = `font-family="WenQuanYi Zen Hei, sans-serif" font-weight="bold"`;
+    return `${baseball(250, 230, 108, N)}
+    ${ring('BUSAN', 126, { cy: 230, size: 44, fill: N, spacing: 12 }).replace('<text ', '<text stroke="#fff" stroke-width="8" paint-order="stroke" ')}
+    <path d="M104,206 C150,140 214,152 250,208 C286,152 350,140 396,206 C356,190 316,200 282,240 L250,232 L218,240 C184,200 144,190 104,206 Z" fill="${GR}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M104,206 C120,186 136,176 152,172 L158,196 C140,196 120,200 104,206 Z M396,206 C380,186 364,176 348,172 L342,196 C360,196 380,200 396,206 Z" fill="${K}"/>
+    <ellipse cx="250" cy="246" rx="30" ry="40" fill="#fff" stroke="${K}" stroke-width="5"/>
+    <circle cx="250" cy="200" r="26" fill="#fff" stroke="${K}" stroke-width="5"/>
+    <path d="M232,206 L204,216 L230,218 Z" fill="${O}" stroke="${K}" stroke-width="3" stroke-linejoin="round"/>
+    <circle cx="246" cy="194" r="5" fill="${K}"/><path d="M236,186 L256,190" stroke="${K}" stroke-width="4" stroke-linecap="round"/>
+    <path d="M238,284 L232,300 M262,284 L268,300" stroke="${O}" stroke-width="6" stroke-linecap="round"/>
+    <text x="246" y="378" font-family="DejaVu Serif, serif" font-style="italic" font-weight="bold" font-size="104" fill="${O}" text-anchor="middle" stroke="${N}" stroke-width="12" paint-order="stroke" transform="rotate(-6 250 360)">Seagulls</text>
+    <path d="M86,402 C190,428 310,420 420,372" fill="none" stroke="${N}" stroke-width="20" stroke-linecap="round" transform="rotate(-6 250 360)"/>
+    <path d="M86,402 C190,428 310,420 420,372" fill="none" stroke="${O}" stroke-width="10" stroke-linecap="round" transform="rotate(-6 250 360)"/>
+    <text x="250" y="456" ${KO} font-size="24" fill="${N}" text-anchor="middle" letter-spacing="4">부산 · 1871</text>`;
+  } },
+
+  // Shanghai Dragons: a Chinese dragon coiled around a baseball.
+  'shanghai_dragons.png': { colors: ['#008CC1', '#BE1E2D'],
+    about: "The long dragon of Chinese tradition brings rain, luck and power rather than fire, and dances through Shanghai's streets every New Year. It coils around a baseball under a bold wordmark, in the style of Asian baseball marks, with the city's name in Chinese.",
+    svg: () => {
+    const B = '#008CC1', R = '#BE1E2D', G = '#F2C200', K = '#1a1a1a', DB = '#0A4F7A';
+    const ZH = `font-family="WenQuanYi Zen Hei, sans-serif" font-weight="bold"`;
+    const body = 'M182,176 C262,110 372,150 366,240 C360,322 262,352 196,316 C150,290 150,236 196,226 C230,218 262,240 300,232';
+    let spines = '';
+    for (let t = 0; t < 1; t += 0.07) spines += '';
+    return `${baseball(250, 250, 92, K)}
+    <path d="${body}" fill="none" stroke="${K}" stroke-width="40" stroke-linecap="round"/>
+    <path d="${body}" fill="none" stroke="${R}" stroke-width="32" stroke-linecap="round"/>
+    <path d="${body}" fill="none" stroke="${G}" stroke-width="10" stroke-linecap="round" stroke-dasharray="10 8"/>
+    <path d="M300,232 L346,214 L332,240 L352,252 Z" fill="${R}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M214,170 L232,132 L238,164 L262,140 L250,178 Z M196,206 L214,238 L222,208 L246,226 L228,190 Z" fill="${B}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M222,192 C206,148 166,136 132,148 L96,142 L114,164 L86,178 L122,184 L108,206 L146,202 C164,220 200,220 222,208 Z" fill="${R}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M114,164 L122,170 L128,162 L134,170 L140,162 M122,184 L128,178 L134,186 L140,178" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M182,146 C186,118 206,100 232,98 M198,150 C208,128 228,118 250,122" fill="none" stroke="${G}" stroke-width="7" stroke-linecap="round"/>
+    <path d="M100,160 C78,150 62,160 60,178 M110,200 C90,212 84,232 94,248" fill="none" stroke="${G}" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="164" cy="166" r="8" fill="${G}" stroke="${K}" stroke-width="3"/><circle cx="166" cy="166" r="3" fill="${K}"/>
+    <text x="250" y="420" ${SANS} font-style="italic" font-size="80" fill="${B}" text-anchor="middle" stroke="${DB}" stroke-width="10" paint-order="stroke" letter-spacing="2">DRAGONS</text>
+    <text x="250" y="96" ${SANS} font-size="34" fill="${DB}" text-anchor="middle" letter-spacing="10">SHANGHAI</text>
+    <text x="250" y="462" ${ZH} font-size="28" fill="${R}" text-anchor="middle" letter-spacing="6">上海 · 1871</text>`;
+  } },
+
+  // Pyongyang Supreme Leaders: the Chollima, the winged horse of Korean legend, leaping over a baseball.
+  'pyongyang_supreme_leaders.png': { colors: ['#560F73', '#FFEA01'],
+    about: "The Chollima, a winged horse of Korean legend said to cover a thousand li in a day, stands on the city's most famous monument. Its head and wing fill a baseball under a heavy block wordmark, with the city's name in Hangul.",
+    svg: () => {
+    const P = '#560F73', Y = '#FFEA01', K = '#1a1a1a', R = '#C8102E';
+    const KO = `font-family="WenQuanYi Zen Hei, sans-serif" font-weight="bold"`;
+    return `${baseball(250, 250, 118, K)}
+    <circle cx="250" cy="250" r="104" fill="${P}" stroke="${K}" stroke-width="6"/>
+    <clipPath id="pyc"><circle cx="250" cy="250" r="101"/></clipPath>
+    <g clip-path="url(#pyc)"><g transform="translate(250 262) scale(0.86) translate(-262 -262)">
+    <path d="M262,176 L268,150 L280,184 C310,200 332,236 340,280 C346,320 346,360 344,384 H232 C238,350 246,320 250,296 C238,300 222,306 208,308 C192,312 178,308 172,298 C166,286 168,272 176,262 C190,240 206,218 222,200 C232,188 246,180 262,176 Z" fill="${Y}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M248,184 L250,156 L264,180 Z" fill="${Y}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M270,182 C296,196 316,222 330,256 C340,280 344,312 344,340" fill="none" stroke="${R}" stroke-width="12" stroke-linecap="round"/>
+    <circle cx="230" cy="214" r="6" fill="${K}"/><ellipse cx="184" cy="284" rx="5" ry="7" fill="${K}"/>
+    <path d="M176,300 C186,304 196,302 204,298" stroke="${K}" stroke-width="3" fill="none"/></g></g>
+    <g transform="translate(250 262) scale(0.86) translate(-262 -262)">
+    <path d="M272,206 C300,150 352,116 412,112 C388,130 374,146 368,162 C394,156 416,160 432,172 C402,174 382,182 370,194 C388,196 402,204 410,216 C376,214 340,222 314,240 Z" fill="${Y}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M300,152 L334,166 M318,140 L346,158 M342,170 L370,178 M340,192 L366,198" stroke="${K}" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    ${star(250, 110, 22, R)}
+    <text x="250" y="414" ${SANS} font-size="78" fill="${Y}" text-anchor="middle" stroke="${P}" stroke-width="14" paint-order="stroke" letter-spacing="2">LEADERS</text>
+    <text x="250" y="446" ${SANS} font-size="22" fill="${P}" text-anchor="middle" letter-spacing="8">PYONGYANG</text>
+    <text x="250" y="476" ${KO} font-size="22" fill="${P}" text-anchor="middle" letter-spacing="6">평양 · 1871</text>`;
+  } },
+
 };
 
 async function main() {
