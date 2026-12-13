@@ -20,6 +20,7 @@ A wiki-style history site for Sonny's Out of the Park Baseball 27 save, the Stra
   - Japan: NPB-style marks, a clean emblem over a script English wordmark with the city in kanji (Yokohama's star over the bay, Tokyo's swallow). Taiwan: a CPBL-style mark with a bold wordmark and the city in Chinese (Taipei 101 between crossed bats).
   - Oceania: modern badges on a local motif: the Southern Cross for Australia (Melbourne's ace of spades), a ring of Māori koru for New Zealand (Auckland's tuatara).
   - Vary the frame between teams in the same division (Sonny noticed when all of Mexico shared one); a region shares a style, not a template.
+  - Vary the lettering too: `latBadge`'s last argument picks the nickname treatment (slant, plate, ribbon, arch, swoosh), and wordmarks sit level by default. Sonny found too many left-to-right slanted banners and tilted wordmarks; only Torreón, Santo Domingo and Raleigh keep a slant.
   - Keep every name and script inside its frame: check each render for text running into edges.
 
 ## Data notes

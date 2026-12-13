@@ -6,6 +6,7 @@
     <path d="M190,196 L240,214 M310,196 L260,214" stroke="#111" stroke-width="8" stroke-linecap="round"></path>
     <path d="M208,268 C232,292 268,292 292,268 C282,296 266,306 250,306 C234,306 218,296 208,268 Z" fill="#111"></path>
     <path d="M222,276 L230,288 L238,280 L246,292 L254,280 L262,292 L270,280 L278,288" fill="none" stroke="#fff" stroke-width="3"></path>
-    <path d="M236,312 L250,348 L264,312 Z" fill="#111"></path><polygon points="64,340 440,316 436,386 60,410" fill="#D7261E" stroke="#111" stroke-width="6" stroke-linejoin="round"></polygon>
-    <text x="250" y="382" font-family="DejaVu Sans, sans-serif" font-style="italic" font-weight="bold" font-size="46" fill="#fff" text-anchor="middle" stroke="#111" stroke-width="9" paint-order="stroke" transform="rotate(-3.7 250 363)" textLength="340" lengthAdjust="spacingAndGlyphs">Diablos Rojos</text>
+    <path d="M236,312 L250,348 L264,312 Z" fill="#111"></path><defs><path id="lb1316freea" d="M86,340 Q250,410 414,340"></path></defs>
+    <text font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="46" fill="#fff" text-anchor="middle" stroke="#111" stroke-width="10" paint-order="stroke" letter-spacing="1"><textPath href="#lb1316freea" startOffset="50%" textLength="320" lengthAdjust="spacingAndGlyphs">Diablos Rojos</textPath></text>
+    <text font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="46" fill="#fff" text-anchor="middle" stroke="#D7261E" stroke-width="4" paint-order="stroke" letter-spacing="1"><textPath href="#lb1316freea" startOffset="50%" textLength="320" lengthAdjust="spacingAndGlyphs">Diablos Rojos</textPath></text>
     <text x="250" y="470" font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="30" fill="#111" text-anchor="middle" letter-spacing="4" stroke="#fff" stroke-width="6" paint-order="stroke" textLength="330" lengthAdjust="spacingAndGlyphs">CIUDAD DE MÉXICO</text></g></svg>

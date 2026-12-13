@@ -8,5 +8,5 @@
     <path d="M234,282 C242,276 258,276 266,282 L250,300 Z" fill="#1a1a1a"></path>
     <path d="M250,300 V310 C240,320 228,318 224,310 M250,310 C260,320 272,318 276,310" fill="none" stroke="#1a1a1a" stroke-width="4" stroke-linecap="round"></path>
     <path d="M212,196 L206,166 L230,184 L250,156 L270,184 L294,166 L288,196 Z" fill="#F2C200" stroke="#1a1a1a" stroke-width="4" stroke-linejoin="round"></path></g></g></g>
-    <text x="250" y="150" font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="38" fill="#fff" text-anchor="middle" letter-spacing="4">CARACAS</text><polygon points="64,346 440,322 436,392 60,416" fill="#C8102E" stroke="#111" stroke-width="6" stroke-linejoin="round"></polygon>
-    <text x="250" y="394" font-family="DejaVu Sans, sans-serif" font-style="italic" font-weight="bold" font-size="58" fill="#fff" text-anchor="middle" stroke="#1A347E" stroke-width="9" paint-order="stroke" transform="rotate(-3.7 250 369)">Leones</text></g></svg>
+    <text x="250" y="150" font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="38" fill="#fff" text-anchor="middle" letter-spacing="4">CARACAS</text><rect x="86" y="340" width="328" height="64" rx="10" fill="#C8102E" stroke="#111" stroke-width="6"></rect>
+    <text x="250" y="388" font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="46" fill="#1A347E" text-anchor="middle" letter-spacing="3">LEONES</text></g></svg>

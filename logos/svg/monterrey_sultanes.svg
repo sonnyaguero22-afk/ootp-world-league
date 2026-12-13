@@ -6,5 +6,6 @@
     <path d="M320,170 L336,192 L326,196 L344,214 L352,214 Z M176,214 L190,226 L182,230 Z" fill="#fff" opacity="0.6"></path>
     <rect x="80" y="314" width="340" height="110" fill="#6B8F4E"></rect>
 </g></g>
-    <text x="250" y="150" font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="38" fill="#fff" text-anchor="middle" letter-spacing="4">MONTERREY</text><polygon points="64,346 440,322 436,392 60,416" fill="#FFC001" stroke="#111" stroke-width="6" stroke-linejoin="round"></polygon>
-    <text x="250" y="394" font-family="DejaVu Sans, sans-serif" font-style="italic" font-weight="bold" font-size="58" fill="#fff" text-anchor="middle" stroke="#155918" stroke-width="9" paint-order="stroke" transform="rotate(-3.7 250 369)">Sultanes</text></g></svg>
+    <text x="250" y="150" font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="38" fill="#fff" text-anchor="middle" letter-spacing="4">MONTERREY</text><defs><path id="lb89crowna" d="M86,346 Q250,416 414,346"></path></defs>
+    <text font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="56" fill="#fff" text-anchor="middle" stroke="#155918" stroke-width="10" paint-order="stroke" letter-spacing="1"><textPath href="#lb89crowna" startOffset="50%">Sultanes</textPath></text>
+    <text font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="56" fill="#fff" text-anchor="middle" stroke="#FFC001" stroke-width="4" paint-order="stroke" letter-spacing="1"><textPath href="#lb89crowna" startOffset="50%">Sultanes</textPath></text></g></svg>

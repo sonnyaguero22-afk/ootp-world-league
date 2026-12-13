@@ -111,9 +111,22 @@ function gulfBadge(main, gold, arabic, english, field, art) {
 }
 
 // Latin America: a bold winter-league badge, the city arched over the top, the nickname on a slanted banner across it.
-function latBadge(main, accent, light, city, nick, art, shape = 'round') {
+function latBadge(main, accent, light, city, nick, art, shape = 'round', bstyle = 'slant') {
   const long = nick.length > 9, id = 'lb' + nick.length + city.length + shape;
-  const banner = (y = 330) => `<polygon points="64,${y} 440,${y - 24} 436,${y + 46} 60,${y + 70}" fill="${accent}" stroke="#111" stroke-width="6" stroke-linejoin="round"/>
+  const fit = long ? ' textLength="300" lengthAdjust="spacingAndGlyphs"' : '';
+  const styles = {
+    plate: y => `<rect x="86" y="${y - 6}" width="328" height="64" rx="10" fill="${accent}" stroke="#111" stroke-width="6"/>
+    <text x="250" y="${y + 42}" ${SERIF} font-size="${long ? 40 : 46}" fill="${main}" text-anchor="middle" letter-spacing="3"${fit}>${nick.toUpperCase()}</text>`,
+    ribbon: y => `<path d="M58,${y + 20} L98,${y} L98,${y + 62} L58,${y + 82} L78,${y + 50} Z M442,${y + 20} L402,${y} L402,${y + 62} L442,${y + 82} L422,${y + 50} Z" fill="${main}" stroke="#111" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M94,${y - 6} Q250,${y + 24} 406,${y - 6} L406,${y + 58} Q250,${y + 88} 94,${y + 58} Z" fill="${accent}" stroke="#111" stroke-width="6" stroke-linejoin="round"/>
+    <text x="250" y="${y + 50}" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="${long ? 40 : 48}" fill="#fff" text-anchor="middle" stroke="${main}" stroke-width="8" paint-order="stroke"${fit}>${nick}</text>`,
+    arch: y => `<defs><path id="${id}a" d="M86,${y} Q250,${y + 70} 414,${y}"/></defs>
+    <text font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="${long ? 46 : 56}" fill="#fff" text-anchor="middle" stroke="${main}" stroke-width="10" paint-order="stroke" letter-spacing="1"><textPath href="#${id}a" startOffset="50%"${long ? ' textLength="320" lengthAdjust="spacingAndGlyphs"' : ''}>${nick}</textPath></text>
+    <text font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="${long ? 46 : 56}" fill="#fff" text-anchor="middle" stroke="${accent}" stroke-width="4" paint-order="stroke" letter-spacing="1"><textPath href="#${id}a" startOffset="50%"${long ? ' textLength="320" lengthAdjust="spacingAndGlyphs"' : ''}>${nick}</textPath></text>`,
+    swoosh: y => `<text x="250" y="${y + 44}" font-family="DejaVu Serif, serif" font-style="italic" font-weight="bold" font-size="${long ? 54 : 66}" fill="${accent}" text-anchor="middle" stroke="${main}" stroke-width="10" paint-order="stroke"${long ? ' textLength="330" lengthAdjust="spacingAndGlyphs"' : ''}>${nick}</text>
+    <path d="M96,${y + 62} Q250,${y + 92} 404,${y + 62}" fill="none" stroke="${main}" stroke-width="16" stroke-linecap="round"/><path d="M96,${y + 62} Q250,${y + 92} 404,${y + 62}" fill="none" stroke="${accent}" stroke-width="7" stroke-linecap="round"/>`,
+  };
+  const banner = (y = 330) => styles[bstyle] ? styles[bstyle](y) : `<polygon points="64,${y} 440,${y - 24} 436,${y + 46} 60,${y + 70}" fill="${accent}" stroke="#111" stroke-width="6" stroke-linejoin="round"/>
     <text x="250" y="${y + (long ? 42 : 48)}" font-family="DejaVu Sans, sans-serif" font-style="italic" font-weight="bold" font-size="${long ? 46 : 58}" fill="#fff" text-anchor="middle" stroke="${main}" stroke-width="9" paint-order="stroke" transform="rotate(-3.7 250 ${y + 23})"${long ? ' textLength="340" lengthAdjust="spacingAndGlyphs"' : ''}>${nick}</text>`;
   const straight = (y, size, fill) => `<text x="250" y="${y}" ${SERIF} font-size="${size}" fill="${fill}" text-anchor="middle" letter-spacing="4"${city.length > 10 ? ` textLength="${Math.min(300, city.length * size * 0.72)}" lengthAdjust="spacingAndGlyphs"` : ''}>${city}</text>`;
   if (shape === 'shield' || shape === 'crown') {
@@ -917,9 +930,9 @@ const LOGOS = {
     <path d="M232,206 L204,216 L230,218 Z" fill="${O}" stroke="${K}" stroke-width="3" stroke-linejoin="round"/>
     <circle cx="246" cy="194" r="5" fill="${K}"/><path d="M236,186 L256,190" stroke="${K}" stroke-width="4" stroke-linecap="round"/>
     <path d="M238,284 L232,300 M262,284 L268,300" stroke="${O}" stroke-width="6" stroke-linecap="round"/>
-    <text x="246" y="378" font-family="DejaVu Serif, serif" font-style="italic" font-weight="bold" font-size="104" fill="${O}" text-anchor="middle" stroke="${N}" stroke-width="12" paint-order="stroke" transform="rotate(-6 250 360)">Seagulls</text>
-    <path d="M86,402 C190,428 310,420 420,372" fill="none" stroke="${N}" stroke-width="20" stroke-linecap="round" transform="rotate(-6 250 360)"/>
-    <path d="M86,402 C190,428 310,420 420,372" fill="none" stroke="${O}" stroke-width="10" stroke-linecap="round" transform="rotate(-6 250 360)"/>
+    <text x="246" y="378" font-family="DejaVu Serif, serif" font-style="italic" font-weight="bold" font-size="104" fill="${O}" text-anchor="middle" stroke="${N}" stroke-width="12" paint-order="stroke">Seagulls</text>
+    <path d="M90,400 Q250,436 410,400" fill="none" stroke="${N}" stroke-width="20" stroke-linecap="round"/>
+    <path d="M90,400 Q250,436 410,400" fill="none" stroke="${O}" stroke-width="10" stroke-linecap="round"/>
     <text x="250" y="456" ${KO} font-size="24" fill="${N}" text-anchor="middle" letter-spacing="4">부산 · 1871</text>`;
   } },
 
@@ -1034,9 +1047,9 @@ const LOGOS = {
     ${star(250, 200, 84, S).replace('/>', ` stroke="${K}" stroke-width="5" stroke-linejoin="round"/>`)}
     ${star(250, 200, 60, '#E4E7EA')}
     ${ring('DALLAS', 128, { cy: 196, size: 40, fill: GN, spacing: 14 })}
-    <text x="246" y="384" font-family="DejaVu Serif, serif" font-style="italic" font-weight="bold" font-size="112" fill="${T}" text-anchor="middle" stroke="${GN}" stroke-width="14" paint-order="stroke" transform="rotate(-6 250 360)">Rangers</text>
-    <path d="M100,404 C200,430 316,420 420,376" fill="none" stroke="${GN}" stroke-width="22" stroke-linecap="round" transform="rotate(-6 250 360)"/>
-    <path d="M100,404 C200,430 316,420 420,376" fill="none" stroke="${T}" stroke-width="11" stroke-linecap="round" transform="rotate(-6 250 360)"/>
+    <text x="246" y="384" font-family="DejaVu Serif, serif" font-style="italic" font-weight="bold" font-size="112" fill="${T}" text-anchor="middle" stroke="${GN}" stroke-width="14" paint-order="stroke">Rangers</text>
+    <path d="M96,404 Q250,440 404,404" fill="none" stroke="${GN}" stroke-width="22" stroke-linecap="round"/>
+    <path d="M96,404 Q250,440 404,404" fill="none" stroke="${T}" stroke-width="11" stroke-linecap="round"/>
     <text x="250" y="460" ${SANS} font-size="22" fill="${GN}" text-anchor="middle" letter-spacing="8">EST. 1871</text>`;
   } },
 
@@ -1065,7 +1078,7 @@ const LOGOS = {
     return latBadge(GN, Y, '#FFF4D6', 'HERMOSILLO', 'Naranjeros', `
     <circle cx="250" cy="214" r="80" fill="${O}" stroke="${K}" stroke-width="4"/><circle cx="250" cy="214" r="70" fill="#FFF1D0"/>${seg}<circle cx="250" cy="214" r="8" fill="#FFF1D0"/>
     <path d="M80,300 C150,280 210,290 250,286 C300,282 360,280 420,300 V420 H80 Z" fill="#E4B977"/>
-    ${cactus(140, 1.1)}${cactus(366, 0.9)}`, 'shield');
+    ${cactus(140, 1.1)}${cactus(366, 0.9)}`, 'shield', 'plate');
   } },
 
   // Guadalajara Mariachis: a charro sombrero over a vihuela, for the city where mariachi was born.
@@ -1083,7 +1096,7 @@ const LOGOS = {
     <ellipse cx="250" cy="196" rx="138" ry="30" fill="${SB}" stroke="${Y}" stroke-width="5"/>
     <path d="M196,192 C196,136 220,110 250,110 C280,110 304,136 304,192 Z" fill="${SB}" stroke="${Y}" stroke-width="5"/>
     <path d="M200,176 C230,186 270,186 300,176" fill="none" stroke="${Y}" stroke-width="8"/>
-    ${[150, 190, 230, 270, 310, 350].map(x => `<circle cx="${x}" cy="${200 + Math.abs(x - 250) / 12}" r="4" fill="${Y}"/>`).join('')}`, 'diamond');
+    ${[150, 190, 230, 270, 310, 350].map(x => `<circle cx="${x}" cy="${200 + Math.abs(x - 250) / 12}" r="4" fill="${Y}"/>`).join('')}`, 'diamond', 'ribbon');
   } },
 
   // Mexico City Diablos Rojos: a grinning red devil.
@@ -1099,7 +1112,7 @@ const LOGOS = {
     <path d="M190,196 L240,214 M310,196 L260,214" stroke="${K}" stroke-width="8" stroke-linecap="round"/>
     <path d="M208,268 C232,292 268,292 292,268 C282,296 266,306 250,306 C234,306 218,296 208,268 Z" fill="${K}"/>
     <path d="M222,276 L230,288 L238,280 L246,292 L254,280 L262,292 L270,280 L278,288" fill="none" stroke="${W}" stroke-width="3"/>
-    <path d="M236,312 L250,348 L264,312 Z" fill="${K}"/>`, 'free');
+    <path d="M236,312 L250,348 L264,312 Z" fill="${K}"/>`, 'free', 'arch');
   } },
 
   // Monterrey Sultanes: the Cerro de la Silla under a sultan's crown, for the Sultana del Norte.
@@ -1111,7 +1124,7 @@ const LOGOS = {
     <path d="M80,320 L140,250 L176,214 L204,236 L232,230 L262,250 L290,238 L320,170 L352,214 L420,300 V420 H80 Z" fill="${MT}"/>
     <path d="M320,170 L336,192 L326,196 L344,214 L352,214 Z M176,214 L190,226 L182,230 Z" fill="#fff" opacity="0.6"/>
     <rect x="80" y="314" width="340" height="110" fill="#6B8F4E"/>
-`, 'crown');
+`, 'crown', 'arch');
   } },
 
   // ---------- Caribbean ----------
@@ -1127,7 +1140,7 @@ const LOGOS = {
     <path d="M176,250 H328 L314,290 H190 Z" fill="#C8102E" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
     <rect x="214" y="214" width="64" height="38" fill="${W}" stroke="${K}" stroke-width="4"/><rect x="226" y="222" width="10" height="10" fill="${WT}"/><rect x="244" y="222" width="10" height="10" fill="${WT}"/><rect x="262" y="222" width="10" height="10" fill="${WT}"/>
     <rect x="240" y="186" width="14" height="30" fill="${K}"/>
-    <path d="M120,300 Q140,292 160,300 T200,300 T240,300 T280,300 T320,300 T360,300 T380,300" fill="none" stroke="${W}" stroke-width="4"/>`, 'shield');
+    <path d="M120,300 Q140,292 160,300 T200,300 T240,300 T280,300 T320,300 T360,300 T380,300" fill="none" stroke="${W}" stroke-width="4"/>`, 'shield', 'ribbon');
   } },
 
   // San Juan Senadores: a garita, the round sentry box on the walls of Old San Juan.
@@ -1144,7 +1157,7 @@ const LOGOS = {
     <path d="M210,190 C210,140 290,140 290,190 Z" fill="${ST}" stroke="${K}" stroke-width="4"/>
     <circle cx="250" cy="134" r="8" fill="${SD}" stroke="${K}" stroke-width="3"/>
     <rect x="236" y="222" width="28" height="48" rx="14" fill="${K}"/>
-    <path d="M206,330 L294,330 L320,360 H180 Z" fill="${SD}" stroke="${K}" stroke-width="3"/>`);
+    <path d="M206,330 L294,330 L320,360 H180 Z" fill="${SD}" stroke="${K}" stroke-width="3"/>`, 'round', 'arch');
   } },
 
   // Havana Industriales: the Morro lighthouse inside a factory cog.
@@ -1161,7 +1174,7 @@ const LOGOS = {
     <rect x="238" y="196" width="38" height="14" fill="${R}"/><rect x="238" y="232" width="38" height="14" fill="${R}"/><rect x="238" y="268" width="38" height="14" fill="${R}"/>
     <rect x="232" y="146" width="50" height="16" fill="${K}"/>
     <rect x="240" y="120" width="34" height="28" fill="#FFE14D" stroke="${K}" stroke-width="4"/>
-    <path d="M236,122 L257,100 L278,122 Z" fill="${K}"/>`, 'gear');
+    <path d="M236,122 L257,100 L278,122 Z" fill="${K}"/>`, 'gear', 'plate');
   } },
 
   // Managua Volcanes: Momotombo smoking over Lake Managua.
@@ -1175,7 +1188,7 @@ const LOGOS = {
     <path d="M236,162 H266 L262,186 L252,176 L246,192 L238,180 Z" fill="${O}"/>
     <path d="M250,184 C246,220 262,246 254,286" fill="none" stroke="${O}" stroke-width="7" stroke-linecap="round"/>
     <rect x="60" y="310" width="380" height="140" fill="#3A7BD5"/>
-    <path d="M70,330 Q90,322 110,330 T150,330 T190,330 T230,330 T270,330 T310,330 T350,330 T390,330 T430,330" fill="none" stroke="#fff" stroke-width="4"/>`, 'diamond');
+    <path d="M70,330 Q90,322 110,330 T150,330 T190,330 T230,330 T270,330 T310,330 T350,330 T390,330 T430,330" fill="none" stroke="#fff" stroke-width="4"/>`, 'diamond', 'arch');
   } },
 
   // Santo Domingo Tigres: a roaring tiger's head.
@@ -1210,7 +1223,7 @@ const LOGOS = {
     <path d="M220,256 L240,262 M280,256 L260,262" stroke="${K}" stroke-width="6" stroke-linecap="round"/>
     <path d="M234,282 C242,276 258,276 266,282 L250,300 Z" fill="${K}"/>
     <path d="M250,300 V310 C240,320 228,318 224,310 M250,310 C260,320 272,318 276,310" fill="none" stroke="${K}" stroke-width="4" stroke-linecap="round"/>
-    <path d="M212,196 L206,166 L230,184 L250,156 L270,184 L294,166 L288,196 Z" fill="#F2C200" stroke="${K}" stroke-width="4" stroke-linejoin="round"/></g>`, 'shield');
+    <path d="M212,196 L206,166 L230,184 L250,156 L270,184 L294,166 L288,196 Z" fill="#F2C200" stroke="${K}" stroke-width="4" stroke-linejoin="round"/></g>`, 'shield', 'plate');
   } },
 
   // Barranquilla Caimanes: a caiman rising from the Magdalena River.
@@ -1226,7 +1239,7 @@ const LOGOS = {
     <circle cx="232" cy="210" r="16" fill="${C}" stroke="${K}" stroke-width="4"/><circle cx="236" cy="208" r="7" fill="#F2C200"/><circle cx="237" cy="208" r="3" fill="${K}"/>
     ${[140, 170, 200].map(x => `<path d="M${x},252 l8,-14 l8,14" fill="${CD}"/>`).join('')}
     <path d="M90,270 Q110,262 130,270 T170,270 T210,270 T250,270 T290,270 T330,270 T370,270 T410,270" fill="none" stroke="${W}" stroke-width="4"/>
-    <path d="M100,300 Q120,292 140,300 T180,300 T220,300 T260,300 T300,300 T340,300 T380,300" fill="none" stroke="${W}" stroke-width="3" opacity="0.7"/>`);
+    <path d="M100,300 Q120,292 140,300 T180,300 T220,300 T260,300 T300,300 T340,300 T380,300" fill="none" stroke="${W}" stroke-width="3" opacity="0.7"/>`, 'round', 'ribbon');
   } },
 
   // Maracaibo Águilas: an eagle with the Catatumbo lightning of Lake Maracaibo.
@@ -1241,7 +1254,7 @@ const LOGOS = {
     <path d="M170,212 C186,190 220,184 250,196 C262,202 272,212 278,226 C256,218 230,220 214,232 C200,242 184,244 170,236 Z" fill="${W}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
     <path d="M166,262 L150,272 L176,276 C170,270 168,266 166,262 Z M166,248 C160,256 160,262 166,262 L184,256 Z" fill="${Y}" stroke="${K}" stroke-width="3"/>
     <circle cx="200" cy="222" r="7" fill="${Y}" stroke="${K}" stroke-width="2"/><circle cx="201" cy="222" r="3" fill="${K}"/>
-    <path d="M190,212 L214,216" stroke="${K}" stroke-width="5" stroke-linecap="round"/>`, 'diamond');
+    <path d="M190,212 L214,216" stroke="${K}" stroke-width="5" stroke-linecap="round"/>`, 'diamond', 'swoosh');
   } },
 
   // ---------- Japan (NPB-style marks: a clean emblem, an English wordmark, the city in kanji) ----------
@@ -1257,7 +1270,8 @@ const LOGOS = {
       <path d="M110,232 C140,212 170,212 196,232 C222,212 252,212 278,232 C304,212 334,212 360,232 C386,212 400,216 410,226" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
       <path d="M120,270 C150,252 176,252 200,270 C226,252 254,252 280,270 C306,252 336,252 362,270" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity="0.8"/></g>
     ${star(250, 160, 70, Y).replace('/>', ` stroke="${K}" stroke-width="5" stroke-linejoin="round"/>`)}
-    <text x="246" y="394" font-family="DejaVu Serif, serif" font-style="italic" font-weight="bold" font-size="96" fill="${Y}" text-anchor="middle" stroke="${P}" stroke-width="12" paint-order="stroke" transform="rotate(-5 250 370)">BayStars</text>
+    <text x="246" y="394" font-family="DejaVu Serif, serif" font-style="italic" font-weight="bold" font-size="96" fill="${Y}" text-anchor="middle" stroke="${P}" stroke-width="12" paint-order="stroke">BayStars</text>
+    <rect x="120" y="412" width="260" height="10" rx="5" fill="${Y}" stroke="${P}" stroke-width="4"/>
     <text x="250" y="460" ${JA} font-size="30" fill="${P}" text-anchor="middle" letter-spacing="8">横浜 · 1871</text>`;
   } },
 
@@ -1276,9 +1290,9 @@ const LOGOS = {
     <circle cx="176" cy="194" r="18" fill="${N}" stroke="#fff" stroke-width="5"/>
     <path d="M162,202 C168,210 178,212 186,206" fill="${R}"/>
     <path d="M160,192 L144,196 L160,200 Z" fill="${K}"/><circle cx="174" cy="190" r="3.5" fill="#fff"/>
-    <text x="246" y="392" font-family="DejaVu Serif, serif" font-style="italic" font-weight="bold" font-size="98" fill="${Y}" text-anchor="middle" stroke="${GN}" stroke-width="13" paint-order="stroke" transform="rotate(-5 250 370)">Swallows</text>
-    <path d="M80,410 C190,436 316,426 424,380" fill="none" stroke="${GN}" stroke-width="18" stroke-linecap="round" transform="rotate(-5 250 370)"/>
-    <path d="M80,410 C190,436 316,426 424,380" fill="none" stroke="${Y}" stroke-width="8" stroke-linecap="round" transform="rotate(-5 250 370)"/>
+    <text x="246" y="392" font-family="DejaVu Serif, serif" font-style="italic" font-weight="bold" font-size="98" fill="${Y}" text-anchor="middle" stroke="${GN}" stroke-width="13" paint-order="stroke">Swallows</text>
+    <path d="M84,410 Q250,446 416,410" fill="none" stroke="${GN}" stroke-width="18" stroke-linecap="round"/>
+    <path d="M84,410 Q250,446 416,410" fill="none" stroke="${Y}" stroke-width="8" stroke-linecap="round"/>
     <text x="250" y="470" ${JA} font-size="30" fill="${GN}" text-anchor="middle" letter-spacing="8">東京 · 1871</text>`;
   } },
 
