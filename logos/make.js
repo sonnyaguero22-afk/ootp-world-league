@@ -1196,6 +1196,150 @@ const LOGOS = {
     <path d="M214,284 L222,302 L230,284 M286,284 L278,302 L270,284" fill="${W}" stroke="${K}" stroke-width="2"/>`, 'free');
   } },
 
+  // ---------- South America (Latin American banner badges) ----------
+  // Caracas Leones: the lion from the city's coat of arms.
+  'caracas_leones.png': { colors: ['#1A347E', '#FFFFFF'],
+    about: "A lion has stood on the coat of arms of Caracas since the Spanish granted it in 1591, holding the scallop shell of Saint James, the city's patron. A crowned lion's head fills a shield lettered in Spanish.",
+    svg: () => {
+    const B = '#1A347E', M = '#C58A2C', F = '#E9B85A', K = '#1a1a1a', R = '#C8102E';
+    let mane = '';
+    for (let i = 0; i < 18; i++) { const a = i * 20 * Math.PI / 180; mane += `${(250 + 100 * Math.cos(a)).toFixed(1)},${(270 + 100 * Math.sin(a)).toFixed(1)} `; const a2 = (i * 20 + 10) * Math.PI / 180; mane += `${(250 + 76 * Math.cos(a2)).toFixed(1)},${(270 + 76 * Math.sin(a2)).toFixed(1)} `; }
+    return latBadge(B, R, '#F6EEDC', 'CARACAS', 'Leones', `<g transform="translate(0 -44)">
+    <polygon points="${mane}" fill="${M}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M250,206 C210,206 194,240 198,276 C202,312 226,336 250,338 C274,336 298,312 302,276 C306,240 290,206 250,206 Z" fill="${F}" stroke="${K}" stroke-width="4"/>
+    <path d="M220,256 L240,262 M280,256 L260,262" stroke="${K}" stroke-width="6" stroke-linecap="round"/>
+    <path d="M234,282 C242,276 258,276 266,282 L250,300 Z" fill="${K}"/>
+    <path d="M250,300 V310 C240,320 228,318 224,310 M250,310 C260,320 272,318 276,310" fill="none" stroke="${K}" stroke-width="4" stroke-linecap="round"/>
+    <path d="M212,196 L206,166 L230,184 L250,156 L270,184 L294,166 L288,196 Z" fill="#F2C200" stroke="${K}" stroke-width="4" stroke-linejoin="round"/></g>`, 'shield');
+  } },
+
+  // Barranquilla Caimanes: a caiman rising from the Magdalena River.
+  'barranquilla_caimanes.png': { colors: ['#008253', '#FFFFFF'],
+    about: "Barranquilla sits where the Magdalena River meets the Caribbean, and the caiman of the river is the city's emblem: El Caimán Cienaguero is a famous Colombian cumbia, and a caiman parades at the city's great Carnival. A caiman rises from the river on a badge lettered in Spanish.",
+    svg: () => {
+    const GN = '#008253', C = '#5E8C3A', CD = '#3D6B26', K = '#1a1a1a', W = '#fff';
+    return latBadge(GN, '#F2C200', '#EAF4FB', 'BARRANQUILLA', 'Caimanes', `
+    <rect x="80" y="250" width="340" height="180" fill="#3A7BD5"/>
+    <path d="M118,250 C150,226 196,210 246,206 L360,198 C384,198 396,212 392,226 L370,230 L392,240 C384,252 366,256 346,254 L250,262 C200,266 160,268 118,262 Z" fill="${C}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M250,262 L346,254 C366,256 384,252 392,240" fill="none" stroke="${K}" stroke-width="4"/>
+    ${[262, 284, 306, 328, 350].map(x => `<path d="M${x},${232 - (x - 262) / 10} l6,14 l6,-14" fill="${W}" stroke="${K}" stroke-width="2"/>`).join('')}
+    <circle cx="232" cy="210" r="16" fill="${C}" stroke="${K}" stroke-width="4"/><circle cx="236" cy="208" r="7" fill="#F2C200"/><circle cx="237" cy="208" r="3" fill="${K}"/>
+    ${[140, 170, 200].map(x => `<path d="M${x},252 l8,-14 l8,14" fill="${CD}"/>`).join('')}
+    <path d="M90,270 Q110,262 130,270 T170,270 T210,270 T250,270 T290,270 T330,270 T370,270 T410,270" fill="none" stroke="${W}" stroke-width="4"/>
+    <path d="M100,300 Q120,292 140,300 T180,300 T220,300 T260,300 T300,300 T340,300 T380,300" fill="none" stroke="${W}" stroke-width="3" opacity="0.7"/>`);
+  } },
+
+  // Maracaibo Águilas: an eagle with the Catatumbo lightning of Lake Maracaibo.
+  'maracaibo_águilas.png': { colors: ['#111111', '#20D0C6'],
+    about: "Over the mouth of the Catatumbo River at Lake Maracaibo, lightning flashes on as many as 260 nights a year, the most lightning-struck place on earth. An eagle's head stands against the storm, in a diamond lettered in Spanish.",
+    svg: () => {
+    const K = '#111', T = '#20D0C6', BR = '#5A3A22', W = '#fff', Y = '#F2C200';
+    return latBadge(K, T, '#1E2B3A', 'MARACAIBO', 'Águilas', `
+    <path d="M330,96 L300,170 L326,170 L294,246 L360,150 L334,150 L356,96 Z" fill="${Y}" stroke="${K}" stroke-width="3"/>
+    <path d="M164,108 L152,150 L166,150 L150,196" fill="none" stroke="${Y}" stroke-width="5" opacity="0.7"/>
+    <path d="M300,330 C300,260 286,212 250,196 C220,184 186,190 170,212 C158,228 156,250 166,262 L150,272 L176,276 C190,288 210,290 228,286 C224,300 220,318 212,330 Z" fill="${BR}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M170,212 C186,190 220,184 250,196 C262,202 272,212 278,226 C256,218 230,220 214,232 C200,242 184,244 170,236 Z" fill="${W}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M166,262 L150,272 L176,276 C170,270 168,266 166,262 Z M166,248 C160,256 160,262 166,262 L184,256 Z" fill="${Y}" stroke="${K}" stroke-width="3"/>
+    <circle cx="200" cy="222" r="7" fill="${Y}" stroke="${K}" stroke-width="2"/><circle cx="201" cy="222" r="3" fill="${K}"/>
+    <path d="M190,212 L214,216" stroke="${K}" stroke-width="5" stroke-linecap="round"/>`, 'diamond');
+  } },
+
+  // ---------- Japan (NPB-style marks: a clean emblem, an English wordmark, the city in kanji) ----------
+  // Yokohama BayStars: a star rising over the waves of Yokohama Bay.
+  'yokohama_baystars.png': { colors: ['#560F73', '#FFC001'],
+    about: "Yokohama was a small fishing village until it opened to foreign ships in 1859, a dozen years before the league began, and grew into Japan's great port on Tokyo Bay. A star rises over the waves of the bay, in the clean style of Japanese baseball marks, with the city's name in kanji.",
+    svg: () => {
+    const P = '#560F73', Y = '#FFC001', B = '#2B6CB0', K = '#1a1a1a';
+    const JA = `font-family="WenQuanYi Zen Hei, sans-serif" font-weight="bold"`;
+    return `<circle cx="250" cy="190" r="128" fill="${P}" stroke="${Y}" stroke-width="8"/>
+    <clipPath id="ybc"><circle cx="250" cy="190" r="122"/></clipPath>
+    <g clip-path="url(#ybc)"><rect x="100" y="220" width="300" height="120" fill="${B}"/>
+      <path d="M110,232 C140,212 170,212 196,232 C222,212 252,212 278,232 C304,212 334,212 360,232 C386,212 400,216 410,226" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+      <path d="M120,270 C150,252 176,252 200,270 C226,252 254,252 280,270 C306,252 336,252 362,270" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity="0.8"/></g>
+    ${star(250, 160, 70, Y).replace('/>', ` stroke="${K}" stroke-width="5" stroke-linejoin="round"/>`)}
+    <text x="246" y="394" font-family="DejaVu Serif, serif" font-style="italic" font-weight="bold" font-size="96" fill="${Y}" text-anchor="middle" stroke="${P}" stroke-width="12" paint-order="stroke" transform="rotate(-5 250 370)">BayStars</text>
+    <text x="250" y="460" ${JA} font-size="30" fill="${P}" text-anchor="middle" letter-spacing="8">横浜 · 1871</text>`;
+  } },
+
+  // Tokyo Swallows: a swallow in flight over a baseball.
+  'tokyo_swallos.png': { colors: ['#155918', '#FFEA01'],
+    about: "The swallow, tsubame, returns to Tokyo every spring and nests under the eaves of houses and stations, a sign of good luck in Japan. A swallow sweeps over a baseball under a script wordmark, with the city's name in kanji.",
+    svg: () => {
+    const GN = '#155918', Y = '#FFEA01', N = '#14213D', K = '#1a1a1a', R = '#C8102E';
+    const JA = `font-family="WenQuanYi Zen Hei, sans-serif" font-weight="bold"`;
+    return `${baseball(250, 196, 112, GN)}
+    <path d="M232,190 C268,150 300,118 352,96 C320,128 296,160 270,196 Z" fill="${N}" stroke="#fff" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M240,204 C282,222 322,240 370,250 C330,252 290,240 256,222 Z" fill="${N}" stroke="#fff" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M272,196 L360,170 L310,204 L366,226 L272,212 Z" fill="${N}" stroke="#fff" stroke-width="5" stroke-linejoin="round"/>
+    <ellipse cx="226" cy="200" rx="54" ry="20" fill="${N}" stroke="#fff" stroke-width="5" transform="rotate(-6 226 200)"/>
+    <path d="M186,206 C206,216 240,216 264,206 C244,220 210,222 186,206 Z" fill="#fff"/>
+    <circle cx="176" cy="194" r="18" fill="${N}" stroke="#fff" stroke-width="5"/>
+    <path d="M162,202 C168,210 178,212 186,206" fill="${R}"/>
+    <path d="M160,192 L144,196 L160,200 Z" fill="${K}"/><circle cx="174" cy="190" r="3.5" fill="#fff"/>
+    <text x="246" y="392" font-family="DejaVu Serif, serif" font-style="italic" font-weight="bold" font-size="98" fill="${Y}" text-anchor="middle" stroke="${GN}" stroke-width="13" paint-order="stroke" transform="rotate(-5 250 370)">Swallows</text>
+    <path d="M80,410 C190,436 316,426 424,380" fill="none" stroke="${GN}" stroke-width="18" stroke-linecap="round" transform="rotate(-5 250 370)"/>
+    <path d="M80,410 C190,436 316,426 424,380" fill="none" stroke="${Y}" stroke-width="8" stroke-linecap="round" transform="rotate(-5 250 370)"/>
+    <text x="250" y="470" ${JA} font-size="30" fill="${GN}" text-anchor="middle" letter-spacing="8">東京 · 1871</text>`;
+  } },
+
+  // ---------- Taiwan (CPBL style) ----------
+  // Taipei Brothers: Taipei 101 between two crossed bats.
+  'taipei_brothers.png': { colors: ['#1A347E', '#32939C'],
+    about: "Taipei 101, built like a stalk of bamboo in eight-storey segments, rises over the city that was then the capital of Qing Taiwan. Two crossed bats, one for each brother, stand behind it under a bold wordmark in the style of Taiwanese baseball, with the city's name in Chinese.",
+    svg: () => {
+    const B = '#1A347E', T = '#32939C', K = '#1a1a1a', G = '#B8D8D8', WD = '#C8954E';
+    const ZH = `font-family="WenQuanYi Zen Hei, sans-serif" font-weight="bold"`;
+    let tower = '';
+    for (let i = 0; i < 6; i++) { const y = 300 - i * 28; tower += `<path d="M${226 - 2},${y} L${222},${y - 26} H${278} L${276},${y} Z" fill="${G}" stroke="${K}" stroke-width="3"/>`; }
+    return `<circle cx="250" cy="200" r="150" fill="${T}" stroke="${B}" stroke-width="10"/>
+    <g stroke="${K}" stroke-width="3"><path d="M150,310 L330,110 L342,120 L162,320 Z" fill="${WD}"/><path d="M350,310 L170,110 L158,120 L338,320 Z" fill="${WD}"/></g>
+    <rect x="232" y="300" width="36" height="40" fill="${G}" stroke="${K}" stroke-width="3"/>
+    ${tower}
+    <path d="M236,132 H264 L258,104 H242 Z" fill="${G}" stroke="${K}" stroke-width="3"/>
+    <path d="M250,104 V60" stroke="${K}" stroke-width="4"/>
+    <text x="250" y="414" ${SANS} font-style="italic" font-size="74" fill="#fff" text-anchor="middle" stroke="${B}" stroke-width="14" paint-order="stroke" letter-spacing="1">BROTHERS</text>
+    <text x="250" y="466" ${ZH} font-size="32" fill="${B}" text-anchor="middle" letter-spacing="8">台北 · 1871</text>`;
+  } },
+
+  // ---------- Oceania: modern badges on a local motif (the Southern Cross, the koru) ----------
+  // Melbourne Aces: the ace of spades under the Southern Cross.
+  'melbourne_aces.png': { colors: ['#111111', '#E6E6E6'],
+    about: "An ace of spades, a baseball for its pip, under the five stars of the Southern Cross from Australia's flag, on a dark badge in silver and black.",
+    svg: () => {
+    const K = '#111', S = '#C9CDD2', W = '#fff', R = '#C8102E';
+    const cross = [[250, 76, 12], [214, 112, 10], [286, 104, 10], [250, 146, 12], [270, 124, 6]];
+    return `<path d="M250,22 L440,92 V260 C440,370 360,440 250,478 C140,440 60,370 60,260 V92 Z" fill="${S}"/>
+    <path d="M250,36 L426,102 V260 C426,362 352,428 250,462 C148,428 74,362 74,260 V102 Z" fill="${K}"/>
+    ${cross.map(([x, y, r]) => star(x, y, r, W)).join('')}
+    <g transform="translate(250 270) scale(0.82) translate(-250 -285)"><rect x="166" y="170" width="168" height="230" rx="16" fill="${W}" stroke="${S}" stroke-width="6" transform="rotate(-8 250 285)"/>
+    <g transform="rotate(-8 250 285)"><text x="186" y="212" ${SERIF} font-size="34" fill="${K}">A</text>
+    <path d="M250,232 C228,262 196,272 196,298 C196,318 218,328 240,314 L232,346 H268 L260,314 C282,328 304,318 304,298 C304,272 272,262 250,232 Z" fill="${K}"/>
+    <circle cx="250" cy="296" r="18" fill="${W}"/><path d="M240,284 C246,292 246,300 240,308 M260,284 C254,292 254,300 260,308" fill="none" stroke="${R}" stroke-width="2.5"/></g></g>
+    <text x="250" y="396" ${SANS} font-size="28" fill="${S}" text-anchor="middle" letter-spacing="4">MELBOURNE</text>
+    <text x="250" y="420" ${SANS} font-size="15" fill="${S}" text-anchor="middle" letter-spacing="5">ACES · 1871</text>`;
+  } },
+
+  // Auckland Tuatara: a tuatara framed by koru spirals.
+  'auckland_tuatara.png': { colors: ['#FFC001', '#171775'],
+    about: "The tuatara, found only in New Zealand, is the last survivor of a line of reptiles that lived alongside the dinosaurs. It sits in a ring of koru, the unfurling fern frond of Māori carving and design that stands for new life.",
+    svg: () => {
+    const Y = '#FFC001', N = '#171775', GN = '#5E7F3A', GD = '#3E5A24', K = '#1a1a1a';
+    const koru = (x, y, r, rot) => { const pts = []; for (let t = 0; t <= 1; t += 0.04) { const th = t * 4.2, rr = r * (1 - t * 0.8); pts.push(`${(rr * Math.cos(th)).toFixed(1)},${(rr * Math.sin(th)).toFixed(1)}`); } return `<g transform="translate(${x} ${y}) rotate(${rot})"><path d="M${pts.join(' L')}" fill="none" stroke="${Y}" stroke-width="7" stroke-linecap="round"/><circle cx="${(r * 0.2 * Math.cos(4.2)).toFixed(1)}" cy="${(r * 0.2 * Math.sin(4.2)).toFixed(1)}" r="5" fill="${Y}"/></g>`; };
+    let ring8 = '';
+    for (let i = 0; i < 12; i++) { const a = i * 30 * Math.PI / 180; ring8 += koru(250 + 196 * Math.cos(a), 250 + 196 * Math.sin(a), 22, i * 30); }
+    return `<circle cx="250" cy="250" r="236" fill="${N}"/>${ring8}
+    <circle cx="250" cy="250" r="168" fill="#F4EEDC" stroke="${Y}" stroke-width="8"/>
+    <path d="M130,292 C150,270 190,262 226,264 L296,262 C330,262 356,272 380,290 C398,304 404,318 394,322 C380,312 362,306 344,306 L300,308 C270,310 238,312 206,310 C176,308 150,304 130,292 Z" fill="${GN}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M136,288 C128,280 128,268 140,264 C152,260 168,264 176,272" fill="${GN}" stroke="${K}" stroke-width="4"/>
+    ${[196, 222, 248, 274, 300, 326].map((x, i) => `<path d="M${x},${264 - (i < 4 ? 0 : 2)} l7,-16 l7,16" fill="#F2E27A" stroke="${K}" stroke-width="2"/>`).join('')}
+    ${[['206,306', '196,334', '182,338'], ['230,310', '242,336', '256,338'], ['306,306', '296,334', '282,338'], ['330,304', '344,330', '358,332']].map(p => `<path d="M${p.join(' L')}" fill="none" stroke="${GN}" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>`).join('')}
+    <path d="M160,290 C180,284 220,286 240,290 M260,292 C290,288 320,288 344,294" fill="none" stroke="${GD}" stroke-width="3" stroke-dasharray="4 6"/>
+    <circle cx="150" cy="276" r="5" fill="${K}"/>
+    <text x="250" y="190" ${SERIF} font-size="40" fill="${N}" text-anchor="middle" letter-spacing="6">AUCKLAND</text>
+    <text x="250" y="390" ${SANS} font-size="26" fill="${N}" text-anchor="middle" letter-spacing="6">TUATARA</text>
+    <text x="250" y="414" ${SANS} font-size="16" fill="${N}" text-anchor="middle" letter-spacing="6">1871</text>`;
+  } },
+
 };
 
 async function main() {

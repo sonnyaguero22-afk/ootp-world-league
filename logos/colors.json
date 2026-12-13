@@ -214,5 +214,37 @@
  "santo_domingo_tigres.png": [
   "#111111",
   "#FFC001"
+ ],
+ "caracas_leones.png": [
+  "#1A347E",
+  "#FFFFFF"
+ ],
+ "barranquilla_caimanes.png": [
+  "#008253",
+  "#FFFFFF"
+ ],
+ "maracaibo_águilas.png": [
+  "#111111",
+  "#20D0C6"
+ ],
+ "yokohama_baystars.png": [
+  "#560F73",
+  "#FFC001"
+ ],
+ "tokyo_swallos.png": [
+  "#155918",
+  "#FFEA01"
+ ],
+ "taipei_brothers.png": [
+  "#1A347E",
+  "#32939C"
+ ],
+ "melbourne_aces.png": [
+  "#111111",
+  "#E6E6E6"
+ ],
+ "auckland_tuatara.png": [
+  "#FFC001",
+  "#171775"
  ]
 }

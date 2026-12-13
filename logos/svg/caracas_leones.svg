@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="45.8 78.9 408.4 408.4" width="500" height="500"><g id="art"><path d="M70,96 H430 V260 C430,366 350,432 250,470 C150,432 70,366 70,260 Z" fill="#C8102E" transform="translate(250 280) scale(1.05) translate(-250 -280)"></path><path d="M70,96 H430 V260 C430,366 350,432 250,470 C150,432 70,366 70,260 Z" fill="#1A347E"></path>
+    <clipPath id="lb67shield"><path d="M92,170 H408 V262 C408,352 340,410 250,444 C160,410 92,352 92,262 Z"></path></clipPath>
+    <path d="M92,170 H408 V262 C408,352 340,410 250,444 C160,410 92,352 92,262 Z" fill="#F6EEDC"></path>
+    <g clip-path="url(#lb67shield)"><g transform="translate(250 300) scale(0.92) translate(-250 -262)"><g transform="translate(0 -44)">
+    <polygon points="350.0,270.0 324.8,283.2 344.0,304.2 315.8,308.0 326.6,334.3 298.9,328.2 300.0,356.6 276.0,341.4 267.4,368.5 250.0,346.0 232.6,368.5 224.0,341.4 200.0,356.6 201.1,328.2 173.4,334.3 184.2,308.0 156.0,304.2 175.2,283.2 150.0,270.0 175.2,256.8 156.0,235.8 184.2,232.0 173.4,205.7 201.1,211.8 200.0,183.4 224.0,198.6 232.6,171.5 250.0,194.0 267.4,171.5 276.0,198.6 300.0,183.4 298.9,211.8 326.6,205.7 315.8,232.0 344.0,235.8 324.8,256.8 " fill="#C58A2C" stroke="#1a1a1a" stroke-width="4" stroke-linejoin="round"></polygon>
+    <path d="M250,206 C210,206 194,240 198,276 C202,312 226,336 250,338 C274,336 298,312 302,276 C306,240 290,206 250,206 Z" fill="#E9B85A" stroke="#1a1a1a" stroke-width="4"></path>
+    <path d="M220,256 L240,262 M280,256 L260,262" stroke="#1a1a1a" stroke-width="6" stroke-linecap="round"></path>
+    <path d="M234,282 C242,276 258,276 266,282 L250,300 Z" fill="#1a1a1a"></path>
+    <path d="M250,300 V310 C240,320 228,318 224,310 M250,310 C260,320 272,318 276,310" fill="none" stroke="#1a1a1a" stroke-width="4" stroke-linecap="round"></path>
+    <path d="M212,196 L206,166 L230,184 L250,156 L270,184 L294,166 L288,196 Z" fill="#F2C200" stroke="#1a1a1a" stroke-width="4" stroke-linejoin="round"></path></g></g></g>
+    <text x="250" y="150" font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="38" fill="#fff" text-anchor="middle" letter-spacing="4">CARACAS</text><polygon points="64,346 440,322 436,392 60,416" fill="#C8102E" stroke="#111" stroke-width="6" stroke-linejoin="round"></polygon>
+    <text x="250" y="394" font-family="DejaVu Sans, sans-serif" font-style="italic" font-weight="bold" font-size="58" fill="#fff" text-anchor="middle" stroke="#1A347E" stroke-width="9" paint-order="stroke" transform="rotate(-3.7 250 369)">Leones</text></g></svg>

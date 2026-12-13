@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-18.4 15.3 532.4 532.4" width="500" height="500"><g id="art"><circle cx="250" cy="196" r="112" fill="#fff" stroke="#155918" stroke-width="9.333333333333334"></circle><path d="M176.07999999999998,112 C218.64,162.4 218.64,229.6 176.07999999999998,280 M323.92,112 C281.36,162.4 281.36,229.6 323.92,280" fill="none" stroke="#C8102E" stroke-width="6.222222222222222"></path><path d="M176.07999999999998,112 C218.64,162.4 218.64,229.6 176.07999999999998,280 M323.92,112 C281.36,162.4 281.36,229.6 323.92,280" fill="none" stroke="#C8102E" stroke-width="18.666666666666668" stroke-dasharray="3.7333333333333334 14"></path>
+    <path d="M232,190 C268,150 300,118 352,96 C320,128 296,160 270,196 Z" fill="#14213D" stroke="#fff" stroke-width="5" stroke-linejoin="round"></path>
+    <path d="M240,204 C282,222 322,240 370,250 C330,252 290,240 256,222 Z" fill="#14213D" stroke="#fff" stroke-width="5" stroke-linejoin="round"></path>
+    <path d="M272,196 L360,170 L310,204 L366,226 L272,212 Z" fill="#14213D" stroke="#fff" stroke-width="5" stroke-linejoin="round"></path>
+    <ellipse cx="226" cy="200" rx="54" ry="20" fill="#14213D" stroke="#fff" stroke-width="5" transform="rotate(-6 226 200)"></ellipse>
+    <path d="M186,206 C206,216 240,216 264,206 C244,220 210,222 186,206 Z" fill="#fff"></path>
+    <circle cx="176" cy="194" r="18" fill="#14213D" stroke="#fff" stroke-width="5"></circle>
+    <path d="M162,202 C168,210 178,212 186,206" fill="#C8102E"></path>
+    <path d="M160,192 L144,196 L160,200 Z" fill="#1a1a1a"></path><circle cx="174" cy="190" r="3.5" fill="#fff"></circle>
+    <text x="246" y="392" font-family="DejaVu Serif, serif" font-style="italic" font-weight="bold" font-size="98" fill="#FFEA01" text-anchor="middle" stroke="#155918" stroke-width="13" paint-order="stroke" transform="rotate(-5 250 370)">Swallows</text>
+    <path d="M80,410 C190,436 316,426 424,380" fill="none" stroke="#155918" stroke-width="18" stroke-linecap="round" transform="rotate(-5 250 370)"></path>
+    <path d="M80,410 C190,436 316,426 424,380" fill="none" stroke="#FFEA01" stroke-width="8" stroke-linecap="round" transform="rotate(-5 250 370)"></path>
+    <text x="250" y="470" font-family="WenQuanYi Zen Hei, sans-serif" font-weight="bold" font-size="30" fill="#155918" text-anchor="middle" letter-spacing="8">東京 · 1871</text></g></svg>
