@@ -53,9 +53,26 @@ if (fs.existsSync(gDir)) fs.readdirSync(gDir).filter(f => f.endsWith('.json')).f
   const ts = (D.seasons[g.year] || {}).teams || {};
   const inDiv = g.reg.filter(([, , a, b]) => ts[a] && ts[b] && ts[a].sub === ts[b].sub && ts[a].div === ts[b].div).length;
   D.seasons[g.year] && (D.seasons[g.year].divShare = g.reg.length ? inDiv / g.reg.length : null);
+  // Each club's longest winning and losing streaks: [wins, from, to, losses, from, to] (dates MM-DD).
+  const runs = {};
+  g.reg.slice().sort((x, z) => x[1].localeCompare(z[1]) || x[0] - z[0]).forEach(([, d, a, b, ra, rb]) => {
+    if (ra === rb) return;
+    [[a, ra > rb], [b, rb > ra]].forEach(([t, won]) => {
+      const r = runs[t] = runs[t] || { cur: 0, from: d, best: [0, '', '', 0, '', ''] };
+      if (won ? r.cur > 0 : r.cur < 0) r.cur += won ? 1 : -1; else { r.cur = won ? 1 : -1; r.from = d; }
+      if (r.cur > r.best[0]) r.best.splice(0, 3, r.cur, r.from, d);
+      if (-r.cur > r.best[3]) r.best.splice(3, 3, -r.cur, r.from, d);
+    });
+  });
+  D.streaks = D.streaks || {};
+  D.streaks[g.year] = Object.fromEntries(Object.entries(runs).map(([t, r]) => [t, r.best]));
   D.gameYears.push(g.year);
 });
 D.gameYears.sort((a, b) => a - b);
+// Families (data/family.json, kept by hand from OOTP's player screens, since the dump has no relatives):
+// links [a, relation, b] read "a is b's <relation>".
+const fam = path.join(ROOT, 'data', 'family.json');
+D.family = fs.existsSync(fam) ? JSON.parse(fs.readFileSync(fam, 'utf8')).links || [] : [];
 D.built = new Date().toISOString();
 fs.writeFileSync(path.join(PUB, 'data.js'), 'window.D=' + JSON.stringify(D) + ';\n');
 fs.copyFileSync(path.join(ROOT, 'site', 'index.html'), path.join(PUB, 'index.html'));

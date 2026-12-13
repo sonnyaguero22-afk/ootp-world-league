@@ -1,0 +1,4 @@
+{
+  "_how": "OOTP shows relatives on a player's profile but leaves them out of the CSV dump, so they are kept here. Each link is [player id, relation, player id] and reads 'the first is the second's <relation>': father, son, brother, grandfather, grandson, uncle, nephew, cousin. Add one direction only; the site fills in the other.",
+  "links": []
+}

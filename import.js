@@ -147,6 +147,9 @@ read('players_career_fielding_stats', r => r.league_id === LEAGUE && sbl.has(r.p
   if (!fld[k] || g > fld[k][1]) fld[k] = [n(r.position), g];
 });
 
+// Current and potential ratings (OOTP's 20-80 scale) for active players, for Players to Watch.
+const value = {};
+read('players_value').forEach(r => { value[r.player_id] = [n(r.oa), n(r.pot)]; });
 const cityIds = new Set();
 const players = {};
 read('players', r => sbl.has(r.player_id)).forEach(p => {
@@ -158,6 +161,7 @@ read('players', r => sbl.has(r.player_id)).forEach(p => {
     nat: n(p.nation_id), bats: n(p.bats), thr: n(p.throws), pos: n(p.position), role: n(p.role),
     ht: n(p.height), wt: n(p.weight), ret: n(p.retired), team: n(p.team_id), lg: n(p.league_id), num: n(p.uniform_number),
     hof: n(p.hall_of_fame), posBy: pos,
+    oa: !n(p.retired) && value[p.player_id] ? value[p.player_id][0] : undefined, pot: !n(p.retired) && value[p.player_id] ? value[p.player_id][1] : undefined,
     draft: n(p.draft_year) ? [n(p.draft_year), n(p.draft_round), n(p.draft_overall_pick), n(p.draft_team_id)] : undefined,
   };
 });
