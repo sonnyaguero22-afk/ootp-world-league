@@ -1,6 +1,7 @@
 // Draws the custom team logos as SVG (logos/svg) and renders them to 500px transparent PNGs (logos/png),
 // named with OOTP's logo file names so they drop straight into the game's logo folder.
 // Each logo is a football-club style crest: one symbol, the club's colors, its name and 1871.
+// `about` says what the logo shows and why it fits the city; the site prints it on the team page.
 // Rendering trims every drawing to its own bounds and centers it, so all logos sit the same in the frame.
 // Usage: node logos/make.js [file name ...]   (needs Playwright's Chromium to render)
 const fs = require('fs');
@@ -34,10 +35,87 @@ const star = (cx, cy, r, fill) => {
 // Cross pattée, the Order of Christ cross on Portuguese sails.
 const pattee = (x, y, s, fill) => `<path d="M${x - s * 0.18},${y - s * 0.2} L${x - s * 0.5},${y - s} H${x + s * 0.5} L${x + s * 0.18},${y - s * 0.2} L${x + s},${y - s * 0.5} V${y + s * 0.5} L${x + s * 0.18},${y + s * 0.18} L${x + s * 0.5},${y + s} H${x - s * 0.5} L${x - s * 0.18},${y + s * 0.18} L${x - s},${y + s * 0.5} V${y - s * 0.5} Z" fill="${fill}"/>`;
 
+// Africa: a ring patterned after the city's own craft (kente, adire, Maasai beadwork, Ndebele painting),
+// the art in the middle, and the name on a ribbon across the bottom.
+const annulus = (r1, r2) => `M${250 - r2},250 A${r2},${r2} 0 1 0 ${250 + r2},250 A${r2},${r2} 0 1 0 ${250 - r2},250 Z M${250 - r1},250 A${r1},${r1} 0 1 1 ${250 + r1},250 A${r1},${r1} 0 1 1 ${250 - r1},250 Z`;
+const wedge = (a0, a1, r1, r2) => { const p = (a, r) => `${(250 + r * Math.cos(a)).toFixed(1)},${(250 + r * Math.sin(a)).toFixed(1)}`; return `M${p(a0, r1)} L${p(a0, r2)} A${r2},${r2} 0 0 1 ${p(a1, r2)} L${p(a1, r1)} A${r1},${r1} 0 0 0 ${p(a0, r1)} Z`; };
+function afroRing(kind, pal) {
+  const R1 = 172, R2 = 236, K = '#111';
+  let g = '';
+  if (kind === 'kente') {
+    const n = 28;
+    for (let i = 0; i < n; i++) {
+      const a0 = i * 2 * Math.PI / n, a1 = (i + 1) * 2 * Math.PI / n;
+      g += `<path d="${wedge(a0, a1, R1, R2)}" fill="${pal[i % pal.length]}" stroke="${K}" stroke-width="3"/>`;
+      if (i % 2 === 0) { const am = (a0 + a1) / 2; for (const r of [188, 204, 220]) g += `<rect x="${(250 + r * Math.cos(am) - 6).toFixed(1)}" y="${(250 + r * Math.sin(am) - 3).toFixed(1)}" width="12" height="6" fill="${K}" transform="rotate(${(am * 180 / Math.PI + 90).toFixed(1)} ${(250 + r * Math.cos(am)).toFixed(1)} ${(250 + r * Math.sin(am)).toFixed(1)})"/>`; }
+    }
+  } else if (kind === 'ndebele') {
+    const n = 16;
+    for (let i = 0; i < n; i++) {
+      const a0 = i * 2 * Math.PI / n, a1 = (i + 1) * 2 * Math.PI / n, am = (a0 + a1) / 2;
+      const p = (a, r) => `${(250 + r * Math.cos(a)).toFixed(1)},${(250 + r * Math.sin(a)).toFixed(1)}`;
+      g += `<path d="${wedge(a0, a1, R1, R2)}" fill="#fff" stroke="${K}" stroke-width="6"/>`;
+      g += `<path d="M${p(a0 + 0.04, R1 + 8)} L${p(am, R2 - 8)} L${p(a1 - 0.04, R1 + 8)} Z" fill="${pal[i % (pal.length - 1)]}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>`;
+      g += `<path d="M${p(am - 0.05, R1 + 10)} L${p(am, R1 + 30)} L${p(am + 0.05, R1 + 10)} Z" fill="${K}"/>`;
+    }
+  } else if (kind === 'adire') {
+    g += `<path d="${annulus(R1, R2)}" fill="${pal[0]}" fill-rule="evenodd"/>`;
+    const n = 24;
+    for (let i = 0; i < n; i++) {
+      const a = i * 2 * Math.PI / n, b = a + Math.PI / n;
+      const at = (a, r) => [250 + r * Math.cos(a), 250 + r * Math.sin(a)];
+      const [x, y] = at(a, 204); g += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="13" fill="none" stroke="#fff" stroke-width="3"/><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="4" fill="#fff"/>`;
+      const [x1, y1] = at(b, 184), [x2, y2] = at(b, 224); g += `<path d="M${x1.toFixed(1)},${y1.toFixed(1)} L${x2.toFixed(1)},${y2.toFixed(1)}" stroke="#fff" stroke-width="3" stroke-dasharray="4 5"/>`;
+    }
+  } else if (kind === 'beads') {
+    g += `<path d="${annulus(R1, R2)}" fill="#fff" fill-rule="evenodd"/>`;
+    const rows = [180, 193, 206, 219, 230];
+    rows.forEach((r, k) => { const c = 2 * Math.PI * r, n = Math.round(c / 12.5); g += `<circle cx="250" cy="250" r="${r}" fill="none" stroke="${pal[k % pal.length]}" stroke-width="10" stroke-linecap="round" stroke-dasharray="0.1 ${(c / n - 0.1).toFixed(3)}"/>`; });
+  }
+  return `<g>${g}</g><circle cx="250" cy="250" r="${R2}" fill="none" stroke="${K}" stroke-width="6"/><circle cx="250" cy="250" r="${R1}" fill="none" stroke="${K}" stroke-width="5"/>`;
+}
+function afroBadge(kind, pal, accent, dark, city, nick, art, citySize = 32) {
+  const ribbon = `<path d="M66,404 L104,384 L104,446 L66,466 L88,436 Z M434,404 L396,384 L396,446 L434,466 L412,436 Z" fill="${dark}" stroke="#111" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M100,380 Q250,404 400,380 L400,442 Q250,466 100,442 Z" fill="${accent}" stroke="#111" stroke-width="5" stroke-linejoin="round"/>`;
+  return `${afroRing(kind, pal)}${art}
+    <rect x="206" y="66" width="88" height="34" rx="6" fill="${dark}" stroke="#111" stroke-width="4"/>
+    <text x="250" y="92" ${SANS} font-size="22" fill="#fff" text-anchor="middle" letter-spacing="3">1871</text>
+    ${ribbon}
+    <text x="250" y="420" ${SERIF} font-size="${citySize}" fill="${dark}" text-anchor="middle" letter-spacing="2"${city.length > 8 ? ' textLength="250" lengthAdjust="spacingAndGlyphs"' : ''}>${city}</text>
+    <text x="250" y="440" ${SANS} font-size="15" fill="${dark}" text-anchor="middle" letter-spacing="6">${nick}</text>`;
+}
+
+// Arabia: the round badge of Gulf and Egyptian football clubs, the name in Arabic over the top and English along the
+// bottom, the emblem inside the eight-pointed star (the Rub el Hizb), on a lattice-patterned ring.
+const rubElHizb = (cx, cy, r, fill, stroke = 'none', sw = 0) => {
+  const sq = rot => { const p = []; for (let i = 0; i < 4; i++) { const a = rot + i * Math.PI / 2; p.push(`${(cx + r * Math.cos(a)).toFixed(1)},${(cy + r * Math.sin(a)).toFixed(1)}`); } return p.join(' '); };
+  return `<polygon points="${sq(Math.PI / 4)}" fill="${fill}" stroke="${stroke}" stroke-width="${sw}" stroke-linejoin="round"/><polygon points="${sq(0)}" fill="${fill}" stroke="${stroke}" stroke-width="${sw}" stroke-linejoin="round"/>`;
+};
+const starPath = (cx, cy, R) => { const p = []; for (let i = 0; i < 16; i++) { const a = -Math.PI / 2 + i * Math.PI / 8, r = i % 2 ? R * 0.8 : R; p.push(`${(cx + r * Math.cos(a)).toFixed(1)},${(cy + r * Math.sin(a)).toFixed(1)}`); } return p.join(' '); };
+let gulfN = 0;
+function gulfBadge(main, gold, arabic, english, field, art) {
+  const id = 'gb' + gulfN++;
+  let lattice = '';
+  for (let i = 0; i < 40; i++) { const a = i * 2 * Math.PI / 40; lattice += rubElHizb(250 + 222 * Math.cos(a), 250 + 222 * Math.sin(a), 7, 'none', gold, 2); }
+  return `<circle cx="250" cy="250" r="244" fill="${gold}"/><circle cx="250" cy="250" r="236" fill="${main}"/>${lattice}
+    <circle cx="250" cy="250" r="208" fill="${main}" stroke="${gold}" stroke-width="3"/>
+    <defs><path id="${id}t" d="M${250 - 170},250 A170,170 0 0 1 ${250 + 170},250"/><path id="${id}b" d="M${250 - 178},250 A178,178 0 0 0 ${250 + 178},250"/></defs>
+    <text font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="32" fill="#fff" text-anchor="middle"><textPath href="#${id}t" startOffset="50%">${arabic}</textPath></text>
+    <text ${SANS} font-size="${english.length > 13 ? 21 : 24}" fill="#fff" text-anchor="middle" letter-spacing="4" dominant-baseline="hanging"><textPath href="#${id}b" startOffset="50%">${english} · 1871</textPath></text>
+    ${rubElHizb(70, 250, 13, gold)}${rubElHizb(430, 250, 13, gold)}
+    <polygon points="${starPath(250, 254, 156)}" fill="${gold}"/>
+    <clipPath id="${id}c"><polygon points="${starPath(250, 254, 146)}"/></clipPath>
+    <polygon points="${starPath(250, 254, 146)}" fill="${field}"/>
+    <g clip-path="url(#${id}c)">${art}</g>
+`;
+}
+
 // ---- the logos ----
 const LOGOS = {
   // Porto Dragões: the dragon of Porto's football tradition, as a sharp-angled head on a blue and white shield.
-  'porto_dragões.png': { colors: ['#0A3A8C', '#FFFFFF'], svg: () => {
+  'porto_dragões.png': { colors: ['#0A3A8C', '#FFFFFF'],
+    about: "A dragon's head in white on a blue shield, under a white band with the city's name. A dragon crowns Porto's old coat of arms and has become the emblem of the city's football tradition. Blue and white are Porto's colors.",
+    svg: () => {
     const B = '#0A3A8C', G = '#C9A227';
     return `<path d="${SHIELD}" fill="${G}" ${shieldAt(1.06)}/>
     <path d="${SHIELD}" fill="${B}"/>
@@ -50,7 +128,9 @@ const LOGOS = {
   } },
 
   // Lisbon Caravels: the caravels that sailed from Lisbon, Order of Christ cross on the sail, in Portugal's green and red.
-  'lisbon_caravels.png': { colors: ['#00613A', '#D21034'], svg: () => {
+  'lisbon_caravels.png': { colors: ['#00613A', '#D21034'],
+    about: "A caravel, the light sailing ship of the Portuguese voyages of discovery that left Lisbon in the 15th century. Its sail carries the red cross of the Order of Christ, as theirs did. Green and red are the colors of Portugal.",
+    svg: () => {
     const GR = '#00613A', R = '#D21034', G = '#E0B43C', C = '#FBF3DF';
     return `<circle cx="250" cy="250" r="240" fill="${G}"/><circle cx="250" cy="250" r="230" fill="${GR}"/>
     <circle cx="250" cy="250" r="162" fill="${C}" stroke="${G}" stroke-width="8"/>
@@ -66,7 +146,9 @@ const LOGOS = {
   } },
 
   // Madrid Blancos: the all-white side with a royal crown, in white, purple and gold.
-  'madrid_blancos.png': { colors: ['#FFFFFF', '#3D1F7A'], svg: () => {
+  'madrid_blancos.png': { colors: ['#FFFFFF', '#3D1F7A'],
+    about: "A royal crown over a white roundel with the club's initials. Madrid is Spain's royal capital, and Blancos (\"the whites\") is the name of the all-white kit. Purple is the color of Castile, and gold the color of the crown.",
+    svg: () => {
     const PU = '#3D1F7A', G = '#D4AF37', cy = 285;
     return `<circle cx="250" cy="${cy}" r="196" fill="${G}"/><circle cx="250" cy="${cy}" r="188" fill="${PU}"/><circle cx="250" cy="${cy}" r="136" fill="#fff" stroke="${G}" stroke-width="6"/>
     ${ring('MADRID', 142, { cy, size: 36, spacing: 12, bottom: true })}
@@ -80,7 +162,9 @@ const LOGOS = {
   } },
 
   // Barcelona Blaugrana: blue and garnet stripes under the Catalan pales, a baseball where the ball sits on a club crest.
-  'barcelona_blaugrana.png': { colors: ['#004D98', '#A50044'], svg: () => {
+  'barcelona_blaugrana.png': { colors: ['#004D98', '#A50044'],
+    about: "Blaugrana is Catalan for blue and garnet, the stripes in the lower field. Above them are the red and gold stripes of the Senyera, the flag of Catalonia. A baseball sits where the ball would be on a football crest, and BCN is the city's usual abbreviation.",
+    svg: () => {
     const BL = '#004D98', GA = '#A50044', G = '#EDBB00', RD = '#DA121A';
     const stripes = Array.from({ length: 7 }, (_, i) => `<rect x="${90 + i * 320 / 7}" y="150" width="${320 / 7 + 0.5}" height="310" fill="${i % 2 ? GA : BL}"/>`).join('');
     const pales = Array.from({ length: 4 }, (_, i) => `<rect x="${90 + (2 * i + 1) * 320 / 9}" y="50" width="${320 / 9}" height="100" fill="${RD}"/>`).join('');
@@ -94,7 +178,9 @@ const LOGOS = {
   } },
 
   // Sevilla Naranjas: a Seville orange stitched like a baseball.
-  'sevilla_naranjas.png': { colors: ['#F28C00', '#1E6B3A'], svg: () => {
+  'sevilla_naranjas.png': { colors: ['#F28C00', '#1E6B3A'],
+    about: "A Seville orange, stitched like a baseball. Bitter orange trees line the streets of Seville, and their fruit is the one used in marmalade.",
+    svg: () => {
     const O = '#F28C00', GN = '#1E6B3A', C = '#FFF6E5';
     return `<circle cx="250" cy="250" r="240" fill="${O}"/><circle cx="250" cy="250" r="230" fill="${GN}"/>
     <circle cx="250" cy="250" r="162" fill="${C}" stroke="${O}" stroke-width="8"/>
@@ -108,7 +194,9 @@ const LOGOS = {
   } },
   // ---------- Atlantic Europe ----------
   // London Monarchs: an arched royal crown over the city's name on a navy shield.
-  'london_monarchs.png': { colors: ['#0B1F4B', '#C8102E'], svg: () => {
+  'london_monarchs.png': { colors: ['#0B1F4B', '#C8102E'],
+    about: "An arched royal crown over a red band with the city's name, on a navy shield. London is the seat of the British monarchy.",
+    svg: () => {
     const N = '#0B1F4B', R = '#C8102E', G = '#D4AF37';
     return `<path d="${SHIELD}" fill="${G}" ${shieldAt(1.06)}/><path d="${SHIELD}" fill="${N}"/>
     <clipPath id="lnc"><path d="${SHIELD}"/></clipPath>
@@ -124,7 +212,9 @@ const LOGOS = {
   } },
 
   // Manchester Bees: the worker bee, the city's symbol since the mills, in black and gold.
-  'manchester_bees.png': { colors: ['#111111', '#FFD100'], svg: () => {
+  'manchester_bees.png': { colors: ['#111111', '#FFD100'],
+    about: "The worker bee has been Manchester's symbol since the 19th century, when it stood for the industry of the city's cotton mills, and it is on the city's coat of arms. The crest is in the bee's own black and gold.",
+    svg: () => {
     const Y = '#FFD100', K = '#111', R = '#DA291C';
     return `<circle cx="250" cy="250" r="240" fill="${K}"/><circle cx="250" cy="250" r="230" fill="${Y}"/>
     <circle cx="250" cy="250" r="160" fill="${K}"/>
@@ -143,7 +233,9 @@ const LOGOS = {
   } },
 
   // Dublin Shamrocks: a white shamrock on Irish green, edged in orange.
-  'dublin_shamrocks.png': { colors: ['#169B62', '#FF883E'], svg: () => {
+  'dublin_shamrocks.png': { colors: ['#169B62', '#FF883E'],
+    about: "A shamrock, the three-leaved clover tied to Saint Patrick and the best-known emblem of Ireland. It is drawn in white on green, edged in orange, the three colors of the Irish flag.",
+    svg: () => {
     const GR = '#169B62', O = '#FF883E';
     const leaf = r => `<path d="M0,0 C-58,-44 -30,-96 0,-66 C30,-96 58,-44 0,0 Z" fill="#fff" transform="translate(250 268) rotate(${r}) scale(1.1)"/>`;
     return `<path d="${SHIELD}" fill="${O}" ${shieldAt(1.06)}/><path d="${SHIELD}" fill="${GR}"/>
@@ -157,7 +249,9 @@ const LOGOS = {
   } },
 
   // Paris Musketeers: crossed rapiers behind a fleur-de-lis, in the blue, white and red of Paris.
-  'paris_musketeers.png': { colors: ['#002654', '#ED2939'], svg: () => {
+  'paris_musketeers.png': { colors: ['#002654', '#ED2939'],
+    about: "Crossed rapiers behind a fleur-de-lis. The musketeers were the guard of the French kings in Paris, made famous by Alexandre Dumas' The Three Musketeers, and the fleur-de-lis was the royal emblem. Blue and red are the colors of Paris.",
+    svg: () => {
     const N = '#002654', R = '#ED2939', G = '#D4AF37';
     const sword = flip => `<g transform="${flip ? 'translate(500 0) scale(-1 1)' : ''}"><path d="M176,346 L334,150" stroke="${N}" stroke-width="7" stroke-linecap="round"/>
       <path d="M160,330 L196,364" stroke="${G}" stroke-width="10" stroke-linecap="round"/><path d="M178,348 L150,382" stroke="#7a5a12" stroke-width="12" stroke-linecap="round"/><circle cx="148" cy="384" r="9" fill="${G}"/>
@@ -177,7 +271,9 @@ const LOGOS = {
   } },
 
   // Amsterdam Ajax: the city's arms, three St Andrew's crosses on a black pale over red.
-  'amsterdam_ajax.png': { colors: ['#DA1A35', '#111111'], svg: () => {
+  'amsterdam_ajax.png': { colors: ['#DA1A35', '#111111'],
+    about: "Taken from Amsterdam's coat of arms: three white Saint Andrew's crosses on a black stripe over red. The same three crosses are seen all over the city, from its flag to the bollards along the streets.",
+    svg: () => {
     const R = '#DA1A35', K = '#111';
     const x = cy => `<g transform="translate(250 ${cy}) rotate(45)" fill="#fff"><rect x="-30" y="-8" width="60" height="16"/><rect x="-8" y="-30" width="16" height="60"/></g>`;
     return `<path d="${SHIELD}" fill="${K}" ${shieldAt(1.06)}/><path d="${SHIELD}" fill="${R}"/>
@@ -191,7 +287,9 @@ const LOGOS = {
 
   // ---------- US: classic American baseball marks ----------
   // Raleigh Oaks: the City of Oaks' leaf under an italic script wordmark with a tail.
-  'raleigh_oaks.png': { colors: ['#1F4D2B', '#C9A227'], svg: () => {
+  'raleigh_oaks.png': { colors: ['#1F4D2B', '#C9A227'],
+    about: "Raleigh is known as the City of Oaks. The logo puts an oak leaf behind a script wordmark with a tail, in the style of classic American baseball.",
+    svg: () => {
     const GN = '#1F4D2B', G = '#C9A227', L = '#2F6B3C';
     const lobes = [[250, 92, 42], [196, 146, 44], [304, 146, 44], [176, 214, 50], [324, 214, 50], [190, 282, 46], [310, 282, 46], [222, 336, 36], [278, 336, 36]];
     return `<g fill="${L}">${lobes.map(([x, y, r]) => `<circle cx="${x}" cy="${y}" r="${r}"/>`).join('')}<ellipse cx="250" cy="226" rx="78" ry="146"/></g>
@@ -203,7 +301,9 @@ const LOGOS = {
   } },
 
   // Austin Bats: the Congress Avenue bats, one swooping over a baseball under an arched name.
-  'austin_bats.png': { colors: ['#4B2E83', '#A1A9AD'], svg: () => {
+  'austin_bats.png': { colors: ['#4B2E83', '#A1A9AD'],
+    about: "Every summer about one and a half million Mexican free-tailed bats live under Austin's Congress Avenue Bridge, the largest urban bat colony in North America. Their flight at dusk is one of the city's best-known sights.",
+    svg: () => {
     const P = '#4B2E83', S = '#A1A9AD', K = '#151515';
     const right = [[0, -44], [12, -70], [22, -40], [44, -34], [196, -80], [168, -4], [126, -22], [96, 18], [56, 2], [26, 44], [0, 64]];
     const pts = right.concat(right.slice(1, -1).reverse().map(([x, y]) => [-x, y]));
@@ -216,7 +316,9 @@ const LOGOS = {
   } },
 
   // Indianapolis Racers: a checkered flag over a baseball, with a racing script wordmark.
-  'indianapolis_racers.png': { colors: ['#C8102E', '#111111'], svg: () => {
+  'indianapolis_racers.png': { colors: ['#C8102E', '#111111'],
+    about: "Indianapolis is home to the Indianapolis Motor Speedway and the Indianapolis 500, first run in 1911. A checkered flag flies over a baseball, with a racing script and speed lines.",
+    svg: () => {
     const R = '#C8102E', K = '#111';
     let checks = '';
     for (let i = 0; i < 7; i++) for (let j = 0; j < 5; j++) if ((i + j) % 2) checks += `<rect x="${166 + i * 30}" y="${96 + j * 30}" width="30" height="30" fill="${K}"/>`;
@@ -227,6 +329,597 @@ const LOGOS = {
     <path d="M156,96 C210,76 260,120 376,94 L376,246 C260,272 210,228 156,248 Z" fill="none" stroke="${K}" stroke-width="5"/>
     <path d="M64,336 H130 M84,360 H140 M104,384 H150" stroke="${R}" stroke-width="9" stroke-linecap="round"/>
     <text x="282" y="392" font-family="DejaVu Sans, sans-serif" font-style="italic" font-weight="bold" font-size="88" fill="${R}" text-anchor="middle" stroke="#fff" stroke-width="12" paint-order="stroke">Racers</text>`;
+  } },
+
+  // ---------- Central Europe ----------
+  // Zurich Gnomes: the "gnomes of Zurich", a bearded gnome over the city's white and blue bend, in black and gold.
+  'zurich_gnomes.png': { colors: ['#111111', '#FFD700'],
+    about: "\"The gnomes of Zurich\" was a nickname British politicians gave the city's Swiss bankers in the 1960s. The gnome stands on the coat of arms of Zurich, which is split diagonally into white and blue.",
+    svg: () => {
+    const K = '#111', G = '#FFD700', B = '#0F5CA8', R = '#C8102E', SK = '#F2C9A0';
+    return `<circle cx="250" cy="250" r="240" fill="${G}"/><circle cx="250" cy="250" r="230" fill="${K}"/>
+    <clipPath id="zc"><circle cx="250" cy="250" r="158"/></clipPath>
+    <circle cx="250" cy="250" r="162" fill="#fff" stroke="${G}" stroke-width="8"/>
+    <path d="M60,60 L440,440 L60,440 Z" fill="${B}" clip-path="url(#zc)"/>
+    ${ring('ZURICH', 186, { size: 50, spacing: 14, fill: G })}${ring('GNOMES · 1871', 186, { size: 32, bottom: true, spacing: 6, fill: G })}
+    ${star(62, 250, 13, '#fff')}${star(438, 250, 13, '#fff')}
+    <path d="M250,98 C238,146 204,196 186,236 H314 C296,196 262,146 250,98 Z" fill="${R}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
+    <ellipse cx="250" cy="260" rx="50" ry="30" fill="${SK}" stroke="${K}" stroke-width="5"/>
+    <rect x="176" y="226" width="148" height="22" rx="11" fill="${R}" stroke="${K}" stroke-width="5"/>
+    <path d="M198,266 C196,330 226,372 250,396 C274,372 304,330 302,266 C288,290 270,294 250,292 C230,294 212,290 198,266 Z" fill="#fff" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M250,288 C236,300 218,298 210,286 M250,288 C264,300 282,298 290,286" fill="none" stroke="${K}" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="232" cy="258" r="5" fill="${K}"/><circle cx="268" cy="258" r="5" fill="${K}"/>
+    <circle cx="250" cy="276" r="14" fill="#E8A07A" stroke="${K}" stroke-width="4"/>`;
+  } },
+
+  // Munich Monks: the Münchner Kindl, the little monk on the city's arms, holding his book, in black and gold.
+  'munich_monks.png': { colors: ['#111111', '#FFEA01'],
+    about: "Munich takes its name from the monks whose settlement it grew from. The Münchner Kindl, a monk in a black habit holding a book, is on the city's coat of arms. Black and gold are Munich's colors.",
+    svg: () => {
+    const K = '#111', G = '#FFD200', SK = '#F2C9A0';
+    return `<path d="${SHIELD}" fill="${K}" ${shieldAt(1.06)}/><path d="${SHIELD}" fill="${G}"/>
+    <clipPath id="muc"><path d="${SHIELD}"/></clipPath>
+    <rect x="80" y="40" width="340" height="92" fill="${K}" clip-path="url(#muc)"/>
+    <text x="250" y="108" ${SERIF} font-size="50" fill="${G}" text-anchor="middle" letter-spacing="8">MUNICH</text>
+    <path d="M208,214 C192,270 180,320 174,372 H326 C320,320 308,270 292,214 Z" fill="${K}"/>
+    <rect x="245" y="250" width="10" height="122" fill="${G}"/>
+    <path d="M212,232 C196,262 204,286 226,292 L232,272 C220,268 220,254 226,240 Z M288,232 C304,262 296,286 274,292 L268,272 C280,268 280,254 274,240 Z" fill="${K}"/>
+    <rect x="220" y="252" width="60" height="50" rx="3" fill="#7A4A1E" stroke="${K}" stroke-width="4"/>
+    <path d="M250,256 V298" stroke="${G}" stroke-width="3"/><path d="M226,258 H246 M254,258 H274" stroke="#F3E3C0" stroke-width="3"/>
+    <circle cx="222" cy="290" r="10" fill="${SK}" stroke="${K}" stroke-width="3"/><circle cx="278" cy="290" r="10" fill="${SK}" stroke="${K}" stroke-width="3"/>
+    <path d="M204,236 C198,172 224,146 250,146 C276,146 302,172 296,236 Z" fill="${K}"/>
+    <ellipse cx="250" cy="206" rx="28" ry="34" fill="${SK}"/>
+    <circle cx="240" cy="200" r="4" fill="${K}"/><circle cx="260" cy="200" r="4" fill="${K}"/>
+    <text x="250" y="420" ${SANS} font-size="28" fill="${K}" text-anchor="middle" letter-spacing="4">1871</text>`;
+  } },
+
+  // Prague Golems: the clay golem of Prague's old town, emet on its brow, in teal and white.
+  'prague_golems.png': { colors: ['#20D0C6', '#0E4F4B'],
+    about: "In the legend of Prague's Jewish Quarter, Rabbi Judah Loew shaped a golem from river clay to protect the community and brought it to life with the word emet (אמת, \"truth\") on its forehead.",
+    svg: () => {
+    const T = '#20B5AC', D = '#0E4F4B', CL = '#9A6B4A', CD = '#5B3A26';
+    return `<circle cx="250" cy="250" r="240" fill="${T}"/><circle cx="250" cy="250" r="230" fill="${D}"/>
+    <circle cx="250" cy="250" r="162" fill="#fff" stroke="${T}" stroke-width="8"/>
+    ${ring('PRAGUE', 186, { size: 50, spacing: 14 })}${ring('GOLEMS · 1871', 186, { size: 32, bottom: true, spacing: 6 })}
+    ${star(62, 250, 13, T)}${star(438, 250, 13, T)}
+    <clipPath id="pgc"><circle cx="250" cy="250" r="158"/></clipPath>
+    <g clip-path="url(#pgc)"><path d="M150,420 L164,318 C168,296 192,284 214,282 H286 C308,284 332,296 336,318 L350,420 Z" fill="${CL}" stroke="${CD}" stroke-width="6"/>
+    <path d="M210,330 L224,352 L216,376 M296,320 L282,346" fill="none" stroke="${CD}" stroke-width="5" stroke-linecap="round"/></g>
+    <rect x="202" y="156" width="96" height="124" rx="20" fill="${CL}" stroke="${CD}" stroke-width="6"/>
+    <text x="250" y="196" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="22" fill="${CD}" text-anchor="middle">אמת</text>
+    <rect x="204" y="208" width="92" height="12" fill="${CD}"/>
+    <rect x="218" y="226" width="22" height="10" rx="3" fill="${T}"/><rect x="260" y="226" width="22" height="10" rx="3" fill="${T}"/>
+    <path d="M226,258 H274" stroke="${CD}" stroke-width="6" stroke-linecap="round"/>
+    <path d="M284,170 L276,186 L284,198" fill="none" stroke="${CD}" stroke-width="4" stroke-linecap="round"/>`;
+  } },
+
+  // Berlin Bears: the bear rampant of Berlin's arms, in navy on light blue.
+  'berlin_bears.png': { colors: ['#091F40', '#7DC3D9'],
+    about: "The bear has been Berlin's emblem since the Middle Ages, and it stands upright on the city's coat of arms and flag.",
+    svg: () => {
+    const N = '#091F40', LB = '#7DC3D9', R = '#C8102E';
+    const limb = (pts, w) => `<path d="M${pts.join(' L')}" fill="none" stroke="${N}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`;
+    return `<path d="${SHIELD}" fill="${N}" ${shieldAt(1.06)}/><path d="${SHIELD}" fill="${LB}"/>
+    <clipPath id="bec"><path d="${SHIELD}"/></clipPath>
+    <rect x="80" y="40" width="340" height="92" fill="${N}" clip-path="url(#bec)"/>
+    <rect x="90" y="132" width="320" height="6" fill="#fff"/>
+    <text x="250" y="110" ${SERIF} font-size="56" fill="#fff" text-anchor="middle" letter-spacing="10">BERLIN</text>
+    <g transform="translate(250 270) scale(0.86) translate(-250 -280)">${limb(['234,236', '206,224', '192,238'], 30)}${limb(['244,276', '214,282', '202,298'], 28)}
+    <ellipse cx="266" cy="282" rx="56" ry="84" fill="${N}" transform="rotate(-14 266 282)"/>
+    ${limb(['290,336', '262,384', '232,392'], 34)}${limb(['312,330', '326,384', '346,392'], 32)}
+    <path d="M318,312 C344,316 352,300 348,290" fill="none" stroke="${N}" stroke-width="14" stroke-linecap="round"/>
+    <circle cx="238" cy="196" r="34" fill="${N}"/><circle cx="254" cy="166" r="12" fill="${N}"/>
+    <ellipse cx="208" cy="208" rx="24" ry="15" fill="${N}" transform="rotate(14 208 208)"/>
+    <path d="M190,216 L178,226 L194,224" fill="${R}"/>
+    <circle cx="232" cy="190" r="4" fill="#fff"/></g>
+    <text x="250" y="428" ${SANS} font-size="26" fill="${N}" text-anchor="middle" letter-spacing="4">1871</text>`;
+  } },
+
+  // Vienna Emperors: the Habsburg double-headed eagle under the imperial crown, a baseball on its breast, in navy and gold.
+  'vienna_emperors.png': { colors: ['#FFE300', '#203468'],
+    about: "Vienna was the seat of the Habsburg emperors. Their emblem was the double-headed eagle, drawn here under an imperial crown with a baseball on its breast.",
+    svg: () => {
+    const N = '#203468', G = '#F2C200', C = '#FFF6D0';
+    const right = [[0, -30], [20, -66], [26, -100], [42, -120], [62, -124], [76, -114], [92, -106], [72, -100], [58, -98], [46, -82], [42, -58], [72, -76], [148, -116], [170, -94], [176, -64], [150, -58], [168, -32], [140, -26], [154, 0], [124, 0], [132, 26], [100, 20], [64, 26], [58, 64], [84, 86], [52, 80], [34, 104], [16, 94], [0, 110]];
+    const pts = right.concat(right.slice(1, -1).reverse().map(([x, y]) => [-x, y]));
+    const d = 'M' + pts.map(([x, y]) => `${250 + x},${266 + y}`).join(' L') + ' Z';
+    return `<circle cx="250" cy="250" r="240" fill="${G}"/><circle cx="250" cy="250" r="230" fill="${N}"/>
+    <circle cx="250" cy="250" r="162" fill="${C}" stroke="${G}" stroke-width="8"/>
+    ${ring('VIENNA', 186, { size: 50, spacing: 14, fill: G })}${ring('EMPERORS', 186, { size: 36, bottom: true, spacing: 8, fill: G })}
+    ${star(62, 250, 13, '#fff')}${star(438, 250, 13, '#fff')}
+    <g transform="translate(250 262) scale(0.8) translate(-250 -262)"><path d="${d}" fill="${N}" stroke="${N}" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="300" cy="148" r="4" fill="#fff"/><circle cx="200" cy="148" r="4" fill="#fff"/>
+    <path d="M226,128 L226,104 C226,90 240,86 250,96 C260,86 274,90 274,104 L274,128 Z" fill="${G}" stroke="${N}" stroke-width="4"/>
+    <rect x="222" y="124" width="56" height="12" rx="3" fill="${G}" stroke="${N}" stroke-width="4"/>
+    <circle cx="250" cy="84" r="7" fill="${G}" stroke="${N}" stroke-width="3"/>
+    ${baseball(250, 262, 34, G)}</g>`;
+  } },
+
+  // ---------- Mediterranean ----------
+  // Athens Olympians: the Olympic torch inside a laurel wreath, in red, navy and gold.
+  'athens_olympians.png': { colors: ['#CC202A', '#203468'],
+    about: "Athens hosted the first modern Olympic Games in 1896, and the flame for every Olympics is lit in Greece. The torch stands inside a victor's wreath, the prize of the ancient Greek games.",
+    svg: () => {
+    const R = '#CC202A', N = '#203468', G = '#C9A227', C = '#FFFFFF';
+    let leaves = '';
+    for (const s of [-1, 1]) for (let i = 0; i < 8; i++) for (const io of [-1, 1]) {
+      const deg = 100 + i * 15 + (io > 0 ? 7 : 0), a = deg * Math.PI / 180, r = 116 + io * 13;
+      const x = 250 + s * r * Math.cos(a), y = 244 + r * Math.sin(a);
+      leaves += `<ellipse cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" rx="8" ry="19" fill="${G}" transform="rotate(${s * (deg - io * 28)} ${x.toFixed(1)} ${y.toFixed(1)})"/>`;
+    }
+    for (const s of [-1, 1]) leaves = `<path d="M${Array.from({ length: 19 }, (_, k) => { const a = (96 + k * 6.5) * Math.PI / 180; return `${(250 + s * 116 * Math.cos(a)).toFixed(1)},${(244 + 116 * Math.sin(a)).toFixed(1)}`; }).join(' L')}" fill="none" stroke="${G}" stroke-width="4"/>` + leaves;
+    return `<circle cx="250" cy="250" r="240" fill="${G}"/><circle cx="250" cy="250" r="230" fill="${N}"/>
+    <circle cx="250" cy="250" r="162" fill="${C}" stroke="${G}" stroke-width="8"/>
+    ${ring('ATHENS', 186, { size: 50, spacing: 14 })}${ring('OLYMPIANS', 186, { size: 34, bottom: true, spacing: 7 })}
+    ${star(62, 250, 13, R)}${star(438, 250, 13, R)}
+    ${leaves}
+    <path d="M232,214 H268 L258,372 C256,380 244,380 242,372 Z" fill="${N}"/>
+    <rect x="224" y="204" width="52" height="16" rx="4" fill="${G}"/><rect x="236" y="256" width="28" height="8" fill="${G}"/>
+    <path d="M250,108 C278,142 288,170 272,200 H228 C212,176 220,150 236,132 C238,150 244,158 250,160 C246,140 244,124 250,108 Z" fill="${R}"/>
+    <path d="M250,150 C264,166 268,184 260,200 H240 C234,186 238,170 250,150 Z" fill="#F5A623"/>
+    `;
+  } },
+
+  // Milan Vipers: the crowned serpent of Milan's old arms, in black and tan.
+  'milan_vipers.png': { colors: ['#111111', '#D8C18D'],
+    about: "The biscione, a crowned serpent, was the emblem of the Visconti family, who ruled Milan in the 14th and 15th centuries. It is still one of the city's symbols.",
+    svg: () => {
+    const K = '#111', T = '#D8C18D', G = '#D4AF37', R = '#C8102E';
+    return `<path d="${SHIELD}" fill="${K}" ${shieldAt(1.06)}/><path d="${SHIELD}" fill="${T}"/>
+    <clipPath id="mic"><path d="${SHIELD}"/></clipPath>
+    <rect x="80" y="40" width="340" height="92" fill="${K}" clip-path="url(#mic)"/>
+    <text x="250" y="110" ${SERIF} font-size="58" fill="${T}" text-anchor="middle" letter-spacing="14">MILAN</text>
+    <path d="M232,204 C326,214 336,262 250,274 C164,286 170,338 250,346 C300,352 316,376 290,398" fill="none" stroke="${K}" stroke-width="36" stroke-linecap="round"/>
+    <path d="M232,204 C326,214 336,262 250,274 C164,286 170,338 250,346 C300,352 316,376 290,398" fill="none" stroke="${G}" stroke-width="6" stroke-dasharray="14 12" stroke-linecap="round"/>
+    <path d="M190,206 L170,200 L160,190 M170,200 L158,206" fill="none" stroke="${R}" stroke-width="4" stroke-linecap="round"/>
+    <ellipse cx="220" cy="198" rx="38" ry="24" fill="${K}"/>
+    <circle cx="212" cy="190" r="5" fill="${G}"/>
+    <path d="M196,170 L200,140 L214,156 L226,134 L238,156 L252,140 L254,170 Z" fill="${G}" stroke="${K}" stroke-width="3"/>
+    <text x="250" y="428" ${SANS} font-size="26" fill="${K}" text-anchor="middle" letter-spacing="4">1871</text>`;
+  } },
+
+  // Naples Vesuvians: Vesuvius smoking over the bay, in Naples blue and orange.
+  'naples_vesuvians.png': { colors: ['#1E1E9E', '#F37A03'],
+    about: "Mount Vesuvius rises over the Bay of Naples. Its eruption in AD 79 buried Pompeii and Herculaneum, and it is still an active volcano. Blue is the traditional color of Naples' sports teams.",
+    svg: () => {
+    const B = '#1E1E9E', O = '#F37A03', V = '#3B2A26', C = '#FFF4E2', SEA = '#3A7BD5';
+    return `<circle cx="250" cy="250" r="240" fill="${O}"/><circle cx="250" cy="250" r="230" fill="${B}"/>
+    <circle cx="250" cy="250" r="162" fill="${C}" stroke="${O}" stroke-width="8"/>
+    ${ring('NAPLES', 186, { size: 50, spacing: 14 })}${ring('VESUVIANS', 186, { size: 34, bottom: true, spacing: 7 })}
+    ${star(62, 250, 13, O)}${star(438, 250, 13, O)}
+    <clipPath id="nac"><circle cx="250" cy="250" r="158"/></clipPath>
+    <g clip-path="url(#nac)">
+      <g fill="#9A9AA8"><circle cx="262" cy="176" r="26"/><circle cx="236" cy="148" r="30"/><circle cx="270" cy="124" r="28"/><circle cx="240" cy="104" r="24"/></g>
+      <path d="M80,330 L150,262 L184,246 L210,226 H290 L340,272 L420,330 Z" fill="${V}"/>
+      <path d="M220,228 C226,212 274,212 280,228 L266,244 L258,236 L250,256 L242,238 L234,246 Z" fill="${O}"/>
+      <path d="M248,252 C244,280 260,296 252,326" fill="none" stroke="${O}" stroke-width="7" stroke-linecap="round"/>
+      <path d="M232,214 C220,196 236,182 248,192 C252,176 274,178 272,196 C286,192 290,208 278,214 Z" fill="${O}"/>
+      <rect x="80" y="322" width="340" height="100" fill="${SEA}"/>
+      <path d="M100,350 Q120,340 140,350 T180,350 T220,350 T260,350 T300,350 T340,350 T380,350 T420,350" fill="none" stroke="#fff" stroke-width="5"/>
+      <path d="M120,378 Q140,368 160,378 T200,378 T240,378 T280,378 T320,378 T360,378 T400,378" fill="none" stroke="#fff" stroke-width="5"/>
+    </g>`;
+  } },
+
+  // Rome Gladiators: a crested gladiator's helmet with the year in Roman numerals, in maroon and silver.
+  'rome_gladiators.png': { colors: ['#791730', '#A1A9AD'],
+    about: "Gladiators fought in Rome's amphitheaters, the Colosseum most famous among them. The crest shows a crested gladiator's helmet with its grilled visor, names the city in Latin as ROMA, and gives the founding year in Roman numerals: MDCCCLXXI is 1871.",
+    svg: () => {
+    const M = '#791730', S = '#C9CDD2', SD = '#5A5F66', G = '#D4AF37';
+    let grille = '';
+    for (let x = 206; x <= 246; x += 10) grille += `<path d="M${x},236 V290" stroke="${SD}" stroke-width="3"/>`;
+    for (let y = 246; y <= 286; y += 10) grille += `<path d="M200,${y} H252" stroke="${SD}" stroke-width="3"/>`;
+    return `<path d="${SHIELD}" fill="${S}" ${shieldAt(1.06)}/><path d="${SHIELD}" fill="${M}"/>
+    <clipPath id="roc"><path d="${SHIELD}"/></clipPath>
+    <rect x="80" y="40" width="340" height="92" fill="${S}" clip-path="url(#roc)"/>
+    <text x="250" y="110" ${SERIF} font-size="62" fill="${M}" text-anchor="middle" letter-spacing="16">ROMA</text>
+    <path d="M214,206 C214,150 292,128 358,160 C336,164 312,172 300,200 Z" fill="${G}" stroke="${SD}" stroke-width="4"/>
+    <path d="M232,196 C250,164 300,152 340,162 M250,198 C266,176 298,168 322,172" fill="none" stroke="#A8861F" stroke-width="4"/>
+    <path d="M194,300 C190,228 226,194 268,194 C314,194 338,234 336,300 Z" fill="${S}" stroke="${SD}" stroke-width="5"/>
+    <path d="M198,232 C200,232 252,232 254,232 L254,292 H198 Z" fill="#2A2A2E" stroke="${SD}" stroke-width="4"/>
+    ${grille}
+    <path d="M164,296 H352 L376,326 H146 Z" fill="${S}" stroke="${SD}" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M280,206 C300,230 306,262 304,296" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity="0.6"/>
+    <text x="250" y="378" ${SERIF} font-size="22" fill="${S}" text-anchor="middle" letter-spacing="3">MDCCCLXXI</text>`;
+  } },
+
+  // Marseille Corsairs: a corsair's skull in a red bandana on the blue cross of Marseille's arms.
+  'marseille_corsairs.png': { colors: ['#005087', '#ED2024'],
+    about: "The blue cross on white is Marseille's coat of arms. On it is a corsair's skull in a red bandana, for the privateers of the Mediterranean, the sea Marseille has faced as a port since its founding by Greek sailors around 600 BC.",
+    svg: () => {
+    const B = '#005087', R = '#ED2024', K = '#111', G = '#D4AF37';
+    return `<path d="${SHIELD}" fill="${B}" ${shieldAt(1.06)}/><path d="${SHIELD}" fill="#fff"/>
+    <clipPath id="mac"><path d="${SHIELD}"/></clipPath>
+    <g clip-path="url(#mac)"><rect x="80" y="40" width="340" height="92" fill="${B}"/><rect x="222" y="130" width="56" height="340" fill="${B}"/><rect x="80" y="234" width="340" height="56" fill="${B}"/></g>
+    <rect x="90" y="132" width="320" height="6" fill="${R}"/>
+    <text x="250" y="104" ${SERIF} font-size="40" fill="#fff" text-anchor="middle" letter-spacing="5">MARSEILLE</text>
+    <circle cx="250" cy="262" r="80" fill="#fff" stroke="${B}" stroke-width="8"/>
+    <circle cx="250" cy="254" r="50" fill="#fff" stroke="${K}" stroke-width="6"/>
+    <rect x="224" y="284" width="52" height="34" rx="8" fill="#fff" stroke="${K}" stroke-width="6"/>
+    <rect x="216" y="270" width="68" height="20" fill="#fff"/>
+    <ellipse cx="230" cy="260" rx="14" ry="16" fill="${K}"/><ellipse cx="270" cy="260" rx="14" ry="16" fill="${K}"/>
+    <path d="M250,276 L242,292 H258 Z" fill="${K}"/>
+    <path d="M238,302 V318 M250,302 V318 M262,302 V318" stroke="${K}" stroke-width="4"/>
+    <path d="M198,252 C198,204 302,204 302,252 C280,240 220,240 198,252 Z" fill="${R}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
+    <circle cx="236" cy="226" r="4" fill="#fff"/><circle cx="262" cy="220" r="4" fill="#fff"/><circle cx="282" cy="232" r="4" fill="#fff"/>
+    <path d="M300,240 L330,226 L322,248 Z M300,244 L326,262 L304,262 Z" fill="${R}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="200" cy="282" r="8" fill="none" stroke="${G}" stroke-width="4"/>
+    <rect x="198" y="390" width="104" height="34" rx="6" fill="${B}"/>
+    <text x="250" y="417" ${SANS} font-size="26" fill="#fff" text-anchor="middle" letter-spacing="4">1871</text>`;
+  } },
+
+  // ---------- Africa: a patterned ring from the city's own craft, the name on a ribbon ----------
+  // Cape Town Penguins: an African penguin under Table Mountain, in an Ndebele-painted ring.
+  'cape_town_penguins.png': { colors: ['#EE9C21', '#111111'],
+    about: "An African penguin standing before the flat top of Table Mountain. The colony at Boulders Beach, just outside Cape Town, is one of the few places in the world where these penguins nest on the mainland. The ring is painted in the bold, black-outlined geometry of Ndebele house painting.",
+    svg: () => {
+    const O = '#EE9C21', K = '#111', C = '#FFF6E5', SKY = '#8EC9E8';
+    return afroBadge('ndebele', [O, '#1F6FB2', '#2E9A4E', '#D7263D', '#fff'], O, K, 'CAPE TOWN', 'PENGUINS', `
+    <clipPath id="ctc"><circle cx="250" cy="250" r="170"/></clipPath>
+    <g clip-path="url(#ctc)"><rect x="60" y="60" width="380" height="220" fill="${SKY}"/>
+      <path d="M60,250 L120,214 L150,170 H330 L356,200 L440,240 V300 H60 Z" fill="#5B6B78"/>
+      <rect x="60" y="296" width="380" height="160" fill="#E9D7B0"/></g>
+    <path d="M250,146 C214,146 200,186 200,236 C200,300 210,360 250,378 C290,360 300,300 300,236 C300,186 286,146 250,146 Z" fill="${K}"/>
+    <path d="M250,200 C226,200 220,236 220,270 C220,320 230,352 250,362 C270,352 280,320 280,270 C280,236 274,200 250,200 Z" fill="#fff"/>
+    <path d="M222,262 C232,272 268,272 278,262" fill="none" stroke="${K}" stroke-width="8"/>
+    <path d="M226,176 C236,190 264,190 274,176" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="238" cy="172" r="4" fill="#fff"/><circle cx="262" cy="172" r="4" fill="#fff"/>
+    <path d="M240,186 L250,204 L260,186 Z" fill="${K}"/><path d="M243,190 L257,190" stroke="#E79B9B" stroke-width="3"/>
+    <path d="M204,240 C186,270 184,306 196,330 C206,300 212,270 212,250 Z M296,240 C314,270 316,306 304,330 C294,300 288,270 288,250 Z" fill="${K}"/>
+    <path d="M230,376 L218,386 H246 Z M270,376 L282,386 H254 Z" fill="${O}"/>`);
+  } },
+
+  // Accra Black Stars: the black star on Ghana's red, gold and green, in a ring of kente cloth.
+  'accra_black_stars.png': { colors: ['#111111', '#FCD116'],
+    about: "The black star at the center of Ghana's flag stands for African freedom; Ghana was the first colony in sub-Saharan Africa to win its independence. It sits on the flag's red, gold and green, ringed by kente, the woven cloth of the Ashanti and Ewe peoples.",
+    svg: () => {
+    const K = '#111', Y = '#FCD116', R = '#CE1126', GN = '#006B3F';
+    return afroBadge('kente', [Y, GN, R, Y], Y, K, 'ACCRA', 'BLACK STARS', `
+    <clipPath id="acc"><circle cx="250" cy="250" r="170"/></clipPath>
+    <g clip-path="url(#acc)"><rect x="60" y="60" width="380" height="140" fill="${R}"/><rect x="60" y="200" width="380" height="100" fill="${Y}"/><rect x="60" y="300" width="380" height="160" fill="${GN}"/></g>
+    ${star(250, 252, 96, K)}`);
+  } },
+
+  // Lagos Lions: a lion's head in a ring of adire, the indigo-dyed cloth of the Yoruba.
+  'lagos_lions.png': { colors: ['#233F94', '#D8C18D'],
+    about: "A lion's head in Lagos blue and tan. The lion stands for strength across Africa and names some of its best-known national teams, like Cameroon's Indomitable Lions and Senegal's Lions of Teranga. The ring is adire, the indigo resist-dyed cloth of the Yoruba of southwestern Nigeria.",
+    svg: () => {
+    const B = '#233F94', T = '#D8C18D', M = '#A9772E', F = '#E2B66A', K = '#1a1a1a';
+    let mane = '';
+    for (let i = 0; i < 18; i++) { const a = i * 20 * Math.PI / 180; mane += `${(250 + 104 * Math.cos(a)).toFixed(1)},${(256 + 104 * Math.sin(a)).toFixed(1)} `; const a2 = (i * 20 + 10) * Math.PI / 180; mane += `${(250 + 78 * Math.cos(a2)).toFixed(1)},${(256 + 78 * Math.sin(a2)).toFixed(1)} `; }
+    return afroBadge('adire', ['#1E2F6E', '#fff'], T, B, 'LAGOS', 'LIONS', `
+    <circle cx="250" cy="250" r="170" fill="#FBF6EA"/>
+    <g transform="translate(0 -6)"><polygon points="${mane}" fill="${M}"/><circle cx="250" cy="256" r="84" fill="${M}"/>
+    <circle cx="200" cy="194" r="16" fill="${F}"/><circle cx="300" cy="194" r="16" fill="${F}"/>
+    <path d="M250,192 C206,192 190,230 194,266 C198,304 224,330 250,332 C276,330 302,304 306,266 C310,230 294,192 250,192 Z" fill="${F}"/>
+    <path d="M222,240 L238,246 M278,240 L262,246" stroke="${K}" stroke-width="6" stroke-linecap="round"/>
+    <path d="M232,264 C240,258 260,258 268,264 L250,286 Z" fill="${K}"/>
+    <ellipse cx="250" cy="298" rx="30" ry="18" fill="#F4D9A3"/>
+    <path d="M250,286 V300 M250,300 C242,308 232,306 228,300 M250,300 C258,308 268,306 272,300" fill="none" stroke="${K}" stroke-width="4" stroke-linecap="round"/></g>`);
+  } },
+
+  // Nairobi Runners: a Maasai shield and crossed spears, as on Kenya's flag, in a ring of Maasai beadwork.
+  'nairobi_runners.png': { colors: ['#111111', '#F37A03'],
+    about: "Kenya's distance runners are the best in the world, and the crest takes its shape from the country's flag: a Maasai shield over two crossed spears. The ring is Maasai beadwork, rows of red, white, blue and orange beads.",
+    svg: () => {
+    const K = '#111', O = '#F37A03', R = '#BB0000', W = '#fff';
+    return afroBadge('beads', [R, W, '#1F5FBF', O, '#2E9A4E'], O, K, 'NAIROBI', 'RUNNERS', `
+    <circle cx="250" cy="250" r="170" fill="#FFF6E5"/>
+    <g stroke="${K}" stroke-width="8" stroke-linecap="round"><path d="M164,132 L336,368"/><path d="M336,132 L164,368"/></g>
+    <path d="M164,132 L152,108 L180,122 Z M336,132 L348,108 L320,122 Z" fill="${K}"/>
+    <path d="M250,110 C300,150 312,210 312,250 C312,290 300,350 250,390 C200,350 188,290 188,250 C188,210 200,150 250,110 Z" fill="${R}" stroke="${K}" stroke-width="8"/>
+    <path d="M250,128 C286,164 294,214 294,250 C294,286 286,336 250,372 C214,336 206,286 206,250 C206,214 214,164 250,128 Z" fill="${K}"/>
+    <path d="M250,150 C270,180 276,216 276,250 C276,284 270,320 250,350 C230,320 224,284 224,250 C224,216 230,180 250,150 Z" fill="${O}"/>
+    <path d="M234,200 C242,208 258,208 266,200 M234,300 C242,292 258,292 266,300" fill="none" stroke="${W}" stroke-width="6"/>
+    <ellipse cx="250" cy="250" rx="14" ry="22" fill="${W}"/>`);
+  } },
+
+  // Johannesburg Goldminers: crossed pickaxes over a gold nugget, in an Ndebele-painted ring.
+  'johannesburg_goldminers.png': { colors: ['#FFD700', '#9B0101'],
+    about: "Johannesburg grew out of the Witwatersrand gold rush and is still called eGoli, the place of gold. Crossed miners' pickaxes stand over a gold nugget, ringed by the bold geometry of Ndebele house painting from the country around the city.",
+    svg: () => {
+    const G = '#FFD700', M = '#9B0101', GD = '#C9A227', WD = '#6B3E1F', S = '#B8BEC4';
+    const pick = flip => `<g transform="${flip ? 'translate(500 0) scale(-1 1)' : ''}"><path d="M176,346 L320,190" stroke="${WD}" stroke-width="16" stroke-linecap="round"/>
+      <path d="M268,150 C300,160 336,192 350,228 L334,236 C320,206 296,184 264,170 Z" fill="${S}" stroke="#555" stroke-width="3"/></g>`;
+    return afroBadge('ndebele', [G, '#1F6FB2', M, '#2E9A4E', '#fff'], G, M, 'JOHANNESBURG', 'GOLDMINERS', `
+    <circle cx="250" cy="250" r="170" fill="${M}"/>
+    ${pick(false)}${pick(true)}
+    <path d="M206,326 L224,286 L262,274 L298,294 L306,330 L276,354 L228,352 Z" fill="${G}" stroke="${GD}" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M228,296 L248,308 L262,286 M248,308 L246,342 M276,316 L298,326" fill="none" stroke="${GD}" stroke-width="4"/>
+    <path d="M232,298 L242,292" stroke="#fff" stroke-width="5" stroke-linecap="round"/>`);
+  } },
+
+  // ---------- Arabia: a round Gulf-club badge, Arabic name above and English below, the emblem in an eight-pointed star ----------
+  // Doha Pearls: a pearl in an open oyster.
+  'doha_pearls.png': { colors: ['#1E1E9E', '#FFFFFF'],
+    about: "Before oil, Qatar lived from the sea: pearl divers worked the waters off Doha for centuries. A pearl sits in an open oyster inside an eight-pointed star, with the city's name in Arabic above and English below, as on the badges of Gulf football clubs.",
+    svg: () => {
+    const B = '#1E1E9E', SH = '#C9CDD8', SD = '#7C8396';
+    return gulfBadge(B, '#C9A227', 'الدوحة', 'DOHA PEARLS', '#EEF1FA', `
+    <path d="M160,262 C160,202 200,168 250,168 C300,168 340,202 340,262 Z" fill="${SH}" stroke="${SD}" stroke-width="6"/>
+    <path d="M184,258 C190,218 212,192 250,188 M316,258 C310,218 288,192 250,188 M220,258 C222,228 234,206 250,198 M280,258 C278,228 266,206 250,198 M250,188 V258" fill="none" stroke="${SD}" stroke-width="4"/>
+    <path d="M154,268 C170,322 210,342 250,342 C290,342 330,322 346,268 Z" fill="${SH}" stroke="${SD}" stroke-width="6"/>
+    <path d="M176,274 C196,310 224,324 250,324 C276,324 304,310 324,274 Z" fill="#F0E6EE"/>
+    <circle cx="250" cy="288" r="28" fill="#fff" stroke="${SD}" stroke-width="3"/><circle cx="240" cy="278" r="8" fill="#F4F4FF"/>`);
+  } },
+
+  // Abu Dhabi Oryx: the Arabian oryx in profile.
+  'abu_dhabi_oryx.png': { colors: ['#32939C', '#FFC001'],
+    about: "The Arabian oryx, the white desert antelope of the Arabian Peninsula, is the national animal of the United Arab Emirates. Hunted out of the wild by the 1970s, it was bred back in Abu Dhabi and returned to the desert.",
+    svg: () => {
+    const T = '#32939C', K = '#1a1a1a', W = '#F7F3EA';
+    return gulfBadge(T, '#FFC001', 'أبوظبي', 'ABU DHABI ORYX', '#E9F4F4', `
+    <g transform="translate(250 262) scale(0.82) translate(-262 -250)">
+    <path d="M80,360 C160,330 220,350 260,342 C320,330 380,342 440,360 V460 H80 Z" fill="#E3C27A"/>
+    <path d="M258,196 L352,104 M274,200 L370,116" stroke="${K}" stroke-width="10" stroke-linecap="round"/>
+    <path d="M178,282 C172,270 176,256 190,246 L250,196 C266,184 288,188 296,204 L304,236 C312,270 318,320 324,376 H240 C242,346 248,320 252,300 C236,302 210,300 190,296 C182,294 180,288 178,282 Z" fill="${W}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M290,204 L326,196 L304,222 Z" fill="${W}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M254,202 L222,262 L238,270 L270,208 Z" fill="${K}"/>
+    <path d="M179,281 C186,268 200,262 214,266 L206,292 C196,294 186,292 179,281 Z" fill="${K}"/>
+    <circle cx="242" cy="230" r="5" fill="#fff"/></g>`);
+  } },
+
+  // Cairo Pharaohs: a pharaoh's striped nemes headdress and false beard.
+  'cairo_pharohs.png': { colors: ['#F37A03', '#1F3A8A'],
+    about: "The striped nemes headdress and braided beard of the pharaohs, as on Tutankhamun's gold mask in Cairo's Egyptian Museum; the pyramids of Giza stand at the city's western edge. The badge is round with the name in Arabic and English, like those of Cairo's great football clubs.",
+    svg: () => {
+    const B = '#1F3A8A', G = '#E8B03A', SK = '#C98A4B', K = '#1a1a1a';
+    let stripes = '';
+    for (let i = 0; i < 9; i++) stripes += `<path d="M${150 + i * 25},170 L${120 + i * 32.5},380" stroke="${B}" stroke-width="10"/>`;
+    const nemes = 'M250,104 C300,104 330,130 338,178 L372,372 H128 L162,178 C170,130 200,104 250,104 Z';
+    return gulfBadge(B, '#F37A03', 'القاهرة', 'CAIRO PHARAOHS', '#FFF6E5', `
+    <g transform="translate(250 252) scale(0.78) translate(-250 -244)">
+    <clipPath id="cpc"><path d="${nemes}"/></clipPath>
+    <path d="${nemes}" fill="${G}"/><g clip-path="url(#cpc)">${stripes}</g><path d="${nemes}" fill="none" stroke="${K}" stroke-width="5"/>
+    <path d="M196,170 H304 V280 C304,318 280,338 250,338 C220,338 196,318 196,280 Z" fill="${SK}" stroke="${K}" stroke-width="5"/>
+    <rect x="190" y="160" width="120" height="18" fill="${G}" stroke="${K}" stroke-width="4"/>
+    <path d="M244,160 C240,140 246,128 256,126 C262,136 258,150 256,160 Z" fill="${G}" stroke="${K}" stroke-width="3"/>
+    <path d="M212,220 H238 M262,220 H288" stroke="${K}" stroke-width="7" stroke-linecap="round"/>
+    <path d="M206,226 C214,232 232,232 240,226 M260,226 C268,232 286,232 294,226" fill="none" stroke="${B}" stroke-width="4"/>
+    <path d="M250,234 L242,276 H258 Z" fill="#B07438"/><path d="M234,298 H266" stroke="${K}" stroke-width="5" stroke-linecap="round"/>
+    <path d="M238,336 H262 L258,384 H242 Z" fill="${G}" stroke="${K}" stroke-width="4"/>
+    <path d="M240,350 H260 M240,364 H260" stroke="${B}" stroke-width="4"/></g>`);
+  } },
+
+  // Dubai Falcons: a falcon's head in profile, the bird of Emirati falconry.
+  'dubai_falcons.png': { colors: ['#D8C18D', '#233F94'],
+    about: "Falconry is one of the oldest traditions of the Arabian desert, and the falcon is the national bird of the United Arab Emirates. A falcon's head in profile, in sand and navy.",
+    svg: () => {
+    const N = '#233F94', K = '#1a1a1a', Y = '#F2C200';
+    return gulfBadge(N, '#D8C18D', 'دبي', 'DUBAI FALCONS', '#FBF6EA', `
+    <g transform="translate(250 258) scale(0.86) translate(-240 -250)">
+    <path d="M330,180 C300,130 230,120 190,150 C162,170 152,200 156,222 L124,240 L160,244 C176,262 196,270 214,274 C200,310 196,350 204,380 H352 C356,310 350,240 330,180 Z" fill="${N}"/>
+    <path d="M214,274 C236,262 256,262 270,276 C262,320 262,350 266,380 H204 C196,350 200,310 214,274 Z" fill="#E9E2CF"/>
+    <path d="M226,300 L240,304 M222,330 L238,334 M228,358 L242,362 M248,320 L260,322 M246,348 L258,350" stroke="${N}" stroke-width="5" stroke-linecap="round"/>
+    <path d="M232,176 C244,196 246,220 236,244 C226,226 212,214 196,210 Z" fill="${K}" opacity="0.85"/>
+    <path d="M156,222 L124,240 L160,244 C152,236 152,228 156,222 Z" fill="${Y}" stroke="${K}" stroke-width="3"/>
+    <path d="M124,240 L132,252 L146,246" fill="${K}"/>
+    <circle cx="214" cy="190" r="16" fill="${Y}" stroke="${K}" stroke-width="4"/><circle cx="216" cy="190" r="8" fill="${K}"/><circle cx="219" cy="187" r="3" fill="#fff"/></g>`);
+  } },
+
+  // Riyadh Stallions: an Arabian horse's head beside a date palm.
+  'riyadh_stallions.png': { colors: ['#111111', '#D8C18D'],
+    about: "The Arabian horse was bred in the deserts of the Arabian Peninsula and is famous for its dished face and arched neck. A stallion's head stands beside the date palm from Saudi Arabia's national emblem.",
+    svg: () => {
+    const K = '#111', T = '#D8C18D', GN = '#2E7D4F';
+    const fronds = [-70, -40, -12, 12, 40, 70].map(a => `<path d="M250,150 C${250 + Math.sin(a * Math.PI / 180) * 50},${150 - Math.cos(a * Math.PI / 180) * 40} ${250 + Math.sin(a * Math.PI / 180) * 90},${150 - Math.cos(a * Math.PI / 180) * 20} ${250 + Math.sin(a * Math.PI / 180) * 100},${150 + 24}" fill="none" stroke="${GN}" stroke-width="12" stroke-linecap="round"/>`).join('');
+    return gulfBadge(K, '#C9A227', 'الرياض', 'RIYADH STALLIONS', '#F3EAD3', `
+    <g transform="translate(250 256) scale(0.8) translate(-256 -270)">
+    <g transform="translate(336 214) scale(0.7) translate(-250 -150)"><rect x="244" y="150" width="12" height="190" fill="#7A5A3A"/>${fronds}</g>
+    <g transform="translate(-10 20)">
+    <path d="M262,176 L268,150 L280,184 C310,200 332,236 340,280 C346,320 346,360 344,384 H232 C238,350 246,320 250,296 C238,300 222,306 208,308 C192,312 178,308 172,298 C166,286 168,272 176,262 C190,240 206,218 222,200 C232,188 246,180 262,176 Z" fill="${K}"/>
+    <path d="M248,184 L250,156 L264,180 Z" fill="${K}"/>
+    <path d="M276,190 C296,204 312,224 324,248 M284,196 C300,214 316,236 330,268 M292,206 C308,228 322,256 336,292" fill="none" stroke="${T}" stroke-width="4" stroke-linecap="round" opacity="0.7"/>
+    <circle cx="230" cy="214" r="6" fill="${T}"/><ellipse cx="184" cy="284" rx="5" ry="7" fill="${T}"/>
+    <path d="M176,300 C186,304 196,302 204,298" stroke="${T}" stroke-width="3" fill="none"/></g></g>`);
+  } },
+
+  // ---------- Southeast and South Asia: each badge takes a shape from local craft ----------
+  // Singapore Merlions: the Merlion, framed as a Peranakan tile.
+  'singapore_merlions.png': { colors: ['#560F73', '#111111'],
+    about: "The Merlion, half lion and half fish, is Singapore's emblem: the lion for Singapura, the lion city, and the fish for its beginnings as a fishing village. The frame is a Peranakan tile, like the bright glazed tiles on the shophouses of Singapore's Straits Chinese families.",
+    svg: () => {
+    const P = '#560F73', K = '#111', C = '#FFF8EC', TL = '#2E9C9A', PK = '#E86F8C', Y = '#F2C200', GN = '#5BAA5B';
+    const corner = (x, y, rot) => `<g transform="translate(${x} ${y}) rotate(${rot})">${[0, 30, 60, 90].map(a => `<ellipse cx="0" cy="-40" rx="13" ry="34" fill="${PK}" stroke="${K}" stroke-width="2" transform="rotate(${a + 90} 0 0)"/>`).join('')}<circle r="22" fill="${Y}" stroke="${K}" stroke-width="2"/></g>`;
+    let mane = '';
+    for (let i = 0; i < 16; i++) { const a = i * 22.5 * Math.PI / 180, r = i % 2 ? 46 : 62; mane += `${(212 + r * Math.cos(a)).toFixed(1)},${(220 + r * Math.sin(a)).toFixed(1)} `; }
+    return `<rect x="40" y="40" width="420" height="420" rx="26" fill="${P}"/>
+    <rect x="58" y="58" width="384" height="384" rx="14" fill="${TL}"/>
+    <rect x="74" y="74" width="352" height="352" rx="8" fill="${C}" stroke="${K}" stroke-width="3"/>
+    <clipPath id="sgc"><rect x="74" y="74" width="352" height="352" rx="8"/></clipPath>
+    <g clip-path="url(#sgc)">${corner(74, 74, 90)}${corner(426, 74, 180)}${corner(426, 426, 270)}${corner(74, 426, 0)}</g>
+    <path d="M120,92 H380" stroke="${GN}" stroke-width="3"/><path d="M120,408 H380" stroke="${GN}" stroke-width="3"/>
+    <text x="250" y="126" ${SERIF} font-size="34" fill="${P}" text-anchor="middle" letter-spacing="5">SINGAPORE</text>
+    <path d="M202,262 C200,330 246,362 296,350 C326,342 342,322 346,296" fill="none" stroke="${K}" stroke-width="62" stroke-linecap="round"/>
+    <path d="M202,262 C200,330 246,362 296,350 C326,342 342,322 346,296" fill="none" stroke="#F1F1EC" stroke-width="54" stroke-linecap="round"/>
+    <path d="M202,280 C204,326 246,350 292,340 C318,334 332,316 336,300" fill="none" stroke="#B9C6CF" stroke-width="22" stroke-dasharray="3 12" stroke-linecap="round"/>
+    <path d="M342,286 L360,236 L370,282 L402,254 L376,300 Z" fill="#F1F1EC" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    ${Array.from({ length: 12 }, (_, i) => { const t = i * 30 * Math.PI / 180; return `<circle cx="${(212 + 42 * Math.cos(t)).toFixed(1)}" cy="${(220 + 42 * Math.sin(t)).toFixed(1)}" r="18" fill="#E6E2D6" stroke="${K}" stroke-width="4"/>`; }).join('')}<circle cx="212" cy="220" r="44" fill="#E6E2D6"/>
+    <circle cx="212" cy="220" r="32" fill="#FAFAF6" stroke="${K}" stroke-width="4"/>
+    <circle cx="200" cy="212" r="4.5" fill="${K}"/><path d="M180,228 C188,240 202,240 210,232" fill="${K}"/>
+    <path d="M182,230 C150,214 132,186 136,156" fill="none" stroke="#5DB7E6" stroke-width="9" stroke-linecap="round" stroke-dasharray="16 9"/>
+    <text x="250" y="398" ${SANS} font-size="20" fill="${P}" text-anchor="middle" letter-spacing="6">MERLIONS · 1871</text>`;
+  } },
+
+  // Mumbai Monsoon: monsoon rain over the Gateway of India, on a cricket-club shield.
+  'mumbai_monsoon.png': { colors: ['#008253', '#FFFFFF'],
+    about: "Mumbai's year turns on the monsoon, which arrives every June with gales and huge seas that break over the city's sea walls. A monsoon wave curls over the Gateway of India by the harbour, with wind and lightning behind it, inside a shield in the style of Indian cricket clubs, with the city's name in Marathi, मुंबई.",
+    svg: () => {
+    const GN = '#008253', G = '#D4AF37', K = '#1a1a1a', ST = '#E9D8B4', SEA = '#2B6CB0';
+    const shield = 'M70,70 L150,54 L250,40 L350,54 L430,70 L420,250 C410,350 340,420 250,462 C160,420 90,350 80,250 Z';
+    return `<path d="${shield}" fill="${G}" transform="translate(250 251) scale(1.07) translate(-250 -251)"/>
+    <path d="${shield}" fill="${GN}"/>
+    <clipPath id="mmc"><path d="${shield}"/></clipPath>
+    <text x="250" y="104" ${SERIF} font-size="44" fill="${G}" text-anchor="middle" letter-spacing="10">MUMBAI</text>
+    <text x="250" y="138" font-family="FreeSans, FreeSerif, sans-serif" font-size="26" fill="#fff" text-anchor="middle">मुंबई</text>
+    <g clip-path="url(#mmc)">
+      <path d="M60,372 C70,280 130,190 222,168 C262,158 300,170 316,196 C286,184 254,190 236,214 C220,236 226,262 248,272 C214,272 190,292 186,330 L184,372 Z" fill="${SEA}"/>
+      <path d="M100,372 C110,300 150,230 214,206 C190,226 180,260 190,290 C168,300 156,330 156,372 Z" fill="#4C8FD6"/>
+      <path d="M222,168 C262,158 300,170 316,196 C300,190 286,190 272,196 C290,198 300,206 306,218 C284,206 256,208 240,222" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+      <circle cx="300" cy="214" r="5" fill="#fff"/><circle cx="318" cy="226" r="4" fill="#fff"/><circle cx="284" cy="232" r="3.5" fill="#fff"/>
+      <path d="M330,160 C360,154 384,160 404,172 M338,182 C366,178 388,186 406,198 M344,204 C368,202 386,208 400,218" fill="none" stroke="#CFE6F7" stroke-width="5" stroke-linecap="round"/>
+      <path d="M372,128 L344,186 L364,186 L342,234 L392,168 L370,168 L390,128 Z" fill="${G}" stroke="${K}" stroke-width="3" stroke-linejoin="round"/>
+      <rect x="80" y="352" width="340" height="120" fill="${SEA}"/>
+      <path d="M90,360 Q110,350 130,360 T170,360 T210,360 T250,360 T290,360 T330,360 T370,360 T410,360" fill="none" stroke="#fff" stroke-width="4"/>
+    </g>
+    <path d="M178,350 V262 H322 V350 H276 V306 C276,286 264,276 250,276 C236,276 224,286 224,306 V350 Z" fill="${ST}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    <rect x="172" y="250" width="156" height="14" fill="${ST}" stroke="${K}" stroke-width="4"/>
+    ${[184, 216, 284, 316].map(x => `<rect x="${x - 8}" y="222" width="16" height="30" fill="${ST}" stroke="${K}" stroke-width="3"/><path d="M${x - 9},224 C${x - 9},208 ${x + 9},208 ${x + 9},224 Z" fill="${ST}" stroke="${K}" stroke-width="3"/>`).join('')}
+    <path d="M190,280 v54 M310,280 v54" stroke="${K}" stroke-width="3"/>
+    <path d="M128,392 Q250,420 372,392 L364,430 Q250,456 136,430 Z" fill="${G}" stroke="${K}" stroke-width="3"/>
+    <text x="250" y="427" ${SANS} font-size="18" fill="${GN}" text-anchor="middle" letter-spacing="3">MONSOON · 1871</text>`;
+  } },
+
+  // Jakarta Komodos: a Komodo dragon inside a gunungan, the mountain figure of the wayang shadow play.
+  'jakarta_komodos.png': { colors: ['#1D556C', '#FFC001'],
+    about: "The Komodo dragon, the largest lizard on earth, lives only on a few islands of Indonesia. The badge takes the shape of the gunungan, the mountain-shaped figure that opens and closes a Javanese wayang shadow play, edged with kawung, one of the oldest batik patterns.",
+    svg: () => {
+    const T = '#1D556C', G = '#FFC001', K = '#1a1a1a', BR = '#7A6A4F', BD = '#5B4E3A';
+    const gun = 'M250,30 C320,110 420,230 420,350 C420,420 360,446 250,446 C140,446 80,420 80,350 C80,230 180,110 250,30 Z';
+    let kawung = '';
+    const pts = [];
+    for (let t = 0; t <= 1.0001; t += 1 / 26) pts.push(t);
+    const along = t => { const a = Math.PI * (1.08 + 0.84 * t); return null; };
+    for (let i = 0; i < 22; i++) {
+      const a = Math.PI * (0.62 + i * 1.76 / 21), x = 250 + 150 * Math.cos(a) * 1.05, y = 280 + 190 * Math.sin(a) * -1;
+      kawung += `<g transform="translate(${x.toFixed(1)} ${y.toFixed(1)})">${[0, 90, 180, 270].map(r => `<ellipse cx="0" cy="-8" rx="5" ry="8" fill="${G}" transform="rotate(${r + 45})"/>`).join('')}<circle r="2.5" fill="${T}"/></g>`;
+    }
+    return `<path d="${gun}" fill="${G}" transform="translate(250 240) scale(1.07) translate(-250 -240)"/>
+    <path d="${gun}" fill="${T}"/>
+    <clipPath id="jkc"><path d="${gun}"/></clipPath>
+    <g clip-path="url(#jkc)">${kawung}</g>
+    <path d="M250,92 C300,150 360,240 360,320 H140 C140,240 200,150 250,92 Z" fill="#E7F0EF"/>
+    <text x="250" y="190" ${SANS} font-size="18" fill="${T}" text-anchor="middle" letter-spacing="4">1871</text>
+    <g transform="translate(250 278) scale(1.08) translate(-280 -318)">
+    <path d="M140,300 C150,286 176,280 200,284 L250,288 C290,290 330,296 360,310 C390,324 410,320 424,302 C420,332 394,344 360,338 C330,332 300,328 270,328 L220,324 C200,324 180,322 160,318 C148,316 138,310 140,300 Z" fill="${BR}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    ${[['200,320', '190,348', '174,354'], ['224,322', '236,348', '252,352'], ['300,326', '290,352', '274,358'], ['322,328', '336,354', '352,356']].map(p => `<path d="M${p.join(' L')}" fill="none" stroke="${BR}" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>`).join('')}
+    <path d="M170,300 c6,-4 12,-4 18,0 M200,298 c6,-4 12,-4 18,0 M232,300 c6,-4 12,-4 18,0 M266,302 c6,-4 12,-4 18,0 M300,306 c6,-4 12,-4 18,0 M334,314 c6,-4 12,-4 18,0" fill="none" stroke="${BD}" stroke-width="3"/>
+    <circle cx="160" cy="294" r="4" fill="${G}"/>
+    <path d="M140,302 L118,300 M118,300 L110,294 M118,300 L110,306" stroke="#D64545" stroke-width="3" stroke-linecap="round"/></g>
+    <path d="M140,330 H360 L372,350 H128 Z" fill="${G}"/>
+    <rect x="150" y="350" width="200" height="56" fill="${G}"/>
+    <text x="250" y="382" ${SERIF} font-size="28" fill="${T}" text-anchor="middle" letter-spacing="3">JAKARTA</text>
+    <text x="250" y="400" ${SANS} font-size="14" fill="${T}" text-anchor="middle" letter-spacing="6">KOMODOS</text>`;
+  } },
+
+  // Bangkok Elephants: a white elephant, as on the flag of Siam, under the gable of a Thai temple.
+  'bangkok_elephants.png': { colors: ['#233F94', '#E6E6E6'],
+    about: "Elephants are Thailand's national animal, and a white elephant on red was the flag of Siam when the league was founded. The badge is shaped like the gable of a Thai temple, with chofa finials at its peaks, and carries the city's Thai name, Krung Thep.",
+    svg: () => {
+    const B = '#233F94', G = '#D4AF37', R = '#B3192C', W = '#F4F4F0', K = '#1a1a1a';
+    const gable = 'M250,56 C228,100 160,176 88,226 L104,234 V430 Q104,452 126,452 H374 Q396,452 396,430 V234 L412,226 C340,176 272,100 250,56 Z';
+    const chofa = (x, y, s) => `<path d="M${x},${y} c${-6 * s},-14 ${-2 * s},-30 ${10 * s},-34 c${-4 * s},8 ${-2 * s},16 ${4 * s},18" fill="none" stroke="${G}" stroke-width="7" stroke-linecap="round"/>`;
+    return `<path d="${gable}" fill="${G}" transform="translate(250 254) scale(1.06) translate(-250 -254)"/>
+    <path d="${gable}" fill="${B}"/>
+    ${chofa(250, 56, 1)}${chofa(88, 226, -1)}${chofa(412, 226, 1)}
+    <path d="M250,96 C236,124 192,170 150,200 H350 C308,170 264,124 250,96 Z" fill="${R}" stroke="${G}" stroke-width="4"/>
+    <text x="250" y="186" font-family="Loma, sans-serif" font-weight="bold" font-size="24" fill="${G}" text-anchor="middle">กรุงเทพฯ</text>
+    <path d="M120,214 H380" stroke="${G}" stroke-width="5"/>
+    <ellipse cx="276" cy="306" rx="84" ry="54" fill="${W}"/>
+    <rect x="214" y="330" width="28" height="56" rx="8" fill="${W}"/><rect x="248" y="334" width="28" height="52" rx="8" fill="${W}"/>
+    <rect x="300" y="330" width="28" height="56" rx="8" fill="${W}"/><rect x="330" y="326" width="26" height="58" rx="8" fill="${W}"/>
+    <path d="M356,296 C374,300 378,318 372,330" fill="none" stroke="${W}" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="196" cy="276" r="44" fill="${W}"/>
+    <path d="M162,288 C146,316 152,350 132,366 C124,372 116,368 118,360" fill="none" stroke="${W}" stroke-width="22" stroke-linecap="round"/>
+    <ellipse cx="220" cy="282" rx="26" ry="36" fill="#E3E3DE" stroke="#BDBDB6" stroke-width="3"/>
+    <path d="M170,304 C160,316 150,320 140,318" fill="none" stroke="#FFF4D6" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="184" cy="266" r="4" fill="${K}"/>
+    <path d="M250,256 H318 L326,300 H244 Z" fill="${R}" stroke="${G}" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M254,268 H316 M252,288 H322" stroke="${G}" stroke-width="3"/>
+    <rect x="104" y="392" width="292" height="44" fill="${G}"/>
+    <text x="250" y="422" ${SERIF} font-size="24" fill="${B}" text-anchor="middle" letter-spacing="4">BANGKOK · 1871</text>`;
+  } },
+
+  // Manila Typhoons: a typhoon turning around a baseball, inside the eight-rayed sun of the Philippine flag.
+  'manila_typhoons.png': { colors: ['#32939C', '#1E1E9E'],
+    about: "Manila sits in the typhoon belt of the western Pacific, where storms come in each summer and autumn. A typhoon turns around a baseball inside the eight-rayed sun of the Philippine flag, whose rays stand for the first provinces to rise against Spanish rule.",
+    svg: () => {
+    const T = '#32939C', N = '#1E1E9E', G = '#FCD116', K = '#1a1a1a';
+    let rays = '';
+    for (let i = 0; i < 8; i++) for (const d of [-9, 0, 9]) {
+      const a = (i * 45 - 90 + d) * Math.PI / 180, len = d ? 220 : 242, w = d ? 5 : 8;
+      const p = (r, o) => `${(250 + r * Math.cos(a) + o * Math.cos(a + Math.PI / 2)).toFixed(1)},${(250 + r * Math.sin(a) + o * Math.sin(a + Math.PI / 2)).toFixed(1)}`;
+      rays += `<polygon points="${p(150, -w * 1.6)} ${p(len, 0)} ${p(150, w * 1.6)}" fill="${G}" stroke="${K}" stroke-width="2"/>`;
+    }
+    const arm = rot => { const pts = []; for (let t = 0; t <= 1; t += 0.04) { const th = rot + t * 3.4, r = 46 + 52 * t; pts.push(`${(250 + r * Math.cos(th)).toFixed(1)},${(250 + r * Math.sin(th)).toFixed(1)}`); } return `<path d="M${pts.join(' L')}" fill="none" stroke="#fff" stroke-width="${16}" stroke-linecap="round"/>`; };
+    return `${rays}
+    <circle cx="250" cy="250" r="156" fill="${G}" stroke="${K}" stroke-width="3"/>
+    <circle cx="250" cy="250" r="146" fill="${N}"/>
+    <circle cx="250" cy="250" r="110" fill="${T}"/>
+    ${ring('MANILA', 128, { size: 30, spacing: 10 })}${ring('TYPHOONS · 1871', 128, { size: 18, bottom: true, spacing: 4 })}
+    ${arm(0)}${arm(Math.PI)}
+    ${baseball(250, 250, 36, K)}`;
+  } },
+
+  // ---------- East Asia: KBO and CPBL-style marks, a mascot over a baseball with a bold English wordmark ----------
+  // Busan Seagulls: Busan's city bird swooping over a baseball.
+  'busan_seagulls.png': { colors: ['#FF6600', '#0B2D5B'],
+    about: "The seagull is Busan's official city bird, and Busan Galmaegi (Busan Seagull) is the song the city's baseball fans have sung in the stands for decades. A gull swoops over a baseball under a script wordmark, in the style of Korean baseball marks, with the city's name in Hangul.",
+    svg: () => {
+    const O = '#FF6600', N = '#0B2D5B', GR = '#B9C2CC', K = '#1a1a1a';
+    const KO = `font-family="WenQuanYi Zen Hei, sans-serif" font-weight="bold"`;
+    return `${baseball(250, 230, 108, N)}
+    ${ring('BUSAN', 126, { cy: 230, size: 44, fill: N, spacing: 12 }).replace('<text ', '<text stroke="#fff" stroke-width="8" paint-order="stroke" ')}
+    <path d="M104,206 C150,140 214,152 250,208 C286,152 350,140 396,206 C356,190 316,200 282,240 L250,232 L218,240 C184,200 144,190 104,206 Z" fill="${GR}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M104,206 C120,186 136,176 152,172 L158,196 C140,196 120,200 104,206 Z M396,206 C380,186 364,176 348,172 L342,196 C360,196 380,200 396,206 Z" fill="${K}"/>
+    <ellipse cx="250" cy="246" rx="30" ry="40" fill="#fff" stroke="${K}" stroke-width="5"/>
+    <circle cx="250" cy="200" r="26" fill="#fff" stroke="${K}" stroke-width="5"/>
+    <path d="M232,206 L204,216 L230,218 Z" fill="${O}" stroke="${K}" stroke-width="3" stroke-linejoin="round"/>
+    <circle cx="246" cy="194" r="5" fill="${K}"/><path d="M236,186 L256,190" stroke="${K}" stroke-width="4" stroke-linecap="round"/>
+    <path d="M238,284 L232,300 M262,284 L268,300" stroke="${O}" stroke-width="6" stroke-linecap="round"/>
+    <text x="246" y="378" font-family="DejaVu Serif, serif" font-style="italic" font-weight="bold" font-size="104" fill="${O}" text-anchor="middle" stroke="${N}" stroke-width="12" paint-order="stroke" transform="rotate(-6 250 360)">Seagulls</text>
+    <path d="M86,402 C190,428 310,420 420,372" fill="none" stroke="${N}" stroke-width="20" stroke-linecap="round" transform="rotate(-6 250 360)"/>
+    <path d="M86,402 C190,428 310,420 420,372" fill="none" stroke="${O}" stroke-width="10" stroke-linecap="round" transform="rotate(-6 250 360)"/>
+    <text x="250" y="456" ${KO} font-size="24" fill="${N}" text-anchor="middle" letter-spacing="4">부산 · 1871</text>`;
+  } },
+
+  // Shanghai Dragons: a Chinese dragon coiled around a baseball.
+  'shanghai_dragons.png': { colors: ['#008CC1', '#BE1E2D'],
+    about: "The long dragon of Chinese tradition brings rain, luck and power rather than fire, and dances through Shanghai's streets every New Year. It coils around a baseball under a bold wordmark, in the style of Asian baseball marks, with the city's name in Chinese.",
+    svg: () => {
+    const B = '#008CC1', R = '#BE1E2D', G = '#F2C200', K = '#1a1a1a', DB = '#0A4F7A';
+    const ZH = `font-family="WenQuanYi Zen Hei, sans-serif" font-weight="bold"`;
+    const body = 'M182,176 C262,110 372,150 366,240 C360,322 262,352 196,316 C150,290 150,236 196,226 C230,218 262,240 300,232';
+    let spines = '';
+    for (let t = 0; t < 1; t += 0.07) spines += '';
+    return `${baseball(250, 250, 92, K)}
+    <path d="${body}" fill="none" stroke="${K}" stroke-width="40" stroke-linecap="round"/>
+    <path d="${body}" fill="none" stroke="${R}" stroke-width="32" stroke-linecap="round"/>
+    <path d="${body}" fill="none" stroke="${G}" stroke-width="10" stroke-linecap="round" stroke-dasharray="10 8"/>
+    <path d="M300,232 L346,214 L332,240 L352,252 Z" fill="${R}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M214,170 L232,132 L238,164 L262,140 L250,178 Z M196,206 L214,238 L222,208 L246,226 L228,190 Z" fill="${B}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M222,192 C206,148 166,136 132,148 L96,142 L114,164 L86,178 L122,184 L108,206 L146,202 C164,220 200,220 222,208 Z" fill="${R}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M114,164 L122,170 L128,162 L134,170 L140,162 M122,184 L128,178 L134,186 L140,178" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M182,146 C186,118 206,100 232,98 M198,150 C208,128 228,118 250,122" fill="none" stroke="${G}" stroke-width="7" stroke-linecap="round"/>
+    <path d="M100,160 C78,150 62,160 60,178 M110,200 C90,212 84,232 94,248" fill="none" stroke="${G}" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="164" cy="166" r="8" fill="${G}" stroke="${K}" stroke-width="3"/><circle cx="166" cy="166" r="3" fill="${K}"/>
+    <text x="250" y="420" ${SANS} font-style="italic" font-size="80" fill="${B}" text-anchor="middle" stroke="${DB}" stroke-width="10" paint-order="stroke" letter-spacing="2">DRAGONS</text>
+    <text x="250" y="96" ${SANS} font-size="34" fill="${DB}" text-anchor="middle" letter-spacing="10">SHANGHAI</text>
+    <text x="250" y="462" ${ZH} font-size="28" fill="${R}" text-anchor="middle" letter-spacing="6">上海 · 1871</text>`;
+  } },
+
+  // Pyongyang Supreme Leaders: the Chollima, the winged horse of Korean legend, leaping over a baseball.
+  'pyongyang_supreme_leaders.png': { colors: ['#560F73', '#FFEA01'],
+    about: "The Chollima, a winged horse of Korean legend said to cover a thousand li in a day, stands on the city's most famous monument. Its head and wing fill a baseball under a heavy block wordmark, with the city's name in Hangul.",
+    svg: () => {
+    const P = '#560F73', Y = '#FFEA01', K = '#1a1a1a', R = '#C8102E';
+    const KO = `font-family="WenQuanYi Zen Hei, sans-serif" font-weight="bold"`;
+    return `${baseball(250, 250, 118, K)}
+    <circle cx="250" cy="250" r="104" fill="${P}" stroke="${K}" stroke-width="6"/>
+    <clipPath id="pyc"><circle cx="250" cy="250" r="101"/></clipPath>
+    <g clip-path="url(#pyc)"><g transform="translate(250 262) scale(0.86) translate(-262 -262)">
+    <path d="M262,176 L268,150 L280,184 C310,200 332,236 340,280 C346,320 346,360 344,384 H232 C238,350 246,320 250,296 C238,300 222,306 208,308 C192,312 178,308 172,298 C166,286 168,272 176,262 C190,240 206,218 222,200 C232,188 246,180 262,176 Z" fill="${Y}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M248,184 L250,156 L264,180 Z" fill="${Y}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M270,182 C296,196 316,222 330,256 C340,280 344,312 344,340" fill="none" stroke="${R}" stroke-width="12" stroke-linecap="round"/>
+    <circle cx="230" cy="214" r="6" fill="${K}"/><ellipse cx="184" cy="284" rx="5" ry="7" fill="${K}"/>
+    <path d="M176,300 C186,304 196,302 204,298" stroke="${K}" stroke-width="3" fill="none"/></g></g>
+    <g transform="translate(250 262) scale(0.86) translate(-262 -262)">
+    <path d="M272,206 C300,150 352,116 412,112 C388,130 374,146 368,162 C394,156 416,160 432,172 C402,174 382,182 370,194 C388,196 402,204 410,216 C376,214 340,222 314,240 Z" fill="${Y}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M300,152 L334,166 M318,140 L346,158 M342,170 L370,178 M340,192 L366,198" stroke="${K}" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    ${star(250, 110, 22, R)}
+    <text x="250" y="414" ${SANS} font-size="78" fill="${Y}" text-anchor="middle" stroke="${P}" stroke-width="14" paint-order="stroke" letter-spacing="2">LEADERS</text>
+    <text x="250" y="446" ${SANS} font-size="22" fill="${P}" text-anchor="middle" letter-spacing="8">PYONGYANG</text>
+    <text x="250" y="476" ${KO} font-size="22" fill="${P}" text-anchor="middle" letter-spacing="6">평양 · 1871</text>`;
   } },
 
 };
@@ -256,6 +949,8 @@ async function main() {
   await b.close();
   // The colors each logo was drawn in, so the site and OOTP can match them.
   fs.writeFileSync(path.join(DIR, 'colors.json'), JSON.stringify(Object.fromEntries(Object.entries(LOGOS).map(([f, l]) => [f, l.colors])), null, 1));
+  // What each logo shows and why, for the team pages and the logo gallery.
+  fs.writeFileSync(path.join(DIR, 'about.json'), JSON.stringify(Object.fromEntries(Object.entries(LOGOS).map(([f, l]) => [f, l.about])), null, 1));
 }
 if (require.main === module) main();
 module.exports = { LOGOS };

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="28.4 29.4 443.2 443.2" width="500" height="500"><g id="art"><path d="M90,50 H410 V230 C410,352 330,420 250,452 C170,420 90,352 90,230 Z" fill="#091F40" transform="translate(250 251) scale(1.06) translate(-250 -251)"></path><path d="M90,50 H410 V230 C410,352 330,420 250,452 C170,420 90,352 90,230 Z" fill="#7DC3D9"></path>
+    <clipPath id="bec"><path d="M90,50 H410 V230 C410,352 330,420 250,452 C170,420 90,352 90,230 Z"></path></clipPath>
+    <rect x="80" y="40" width="340" height="92" fill="#091F40" clip-path="url(#bec)"></rect>
+    <rect x="90" y="132" width="320" height="6" fill="#fff"></rect>
+    <text x="250" y="110" font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="56" fill="#fff" text-anchor="middle" letter-spacing="10">BERLIN</text>
+    <g transform="translate(250 270) scale(0.86) translate(-250 -280)"><path d="M234,236 L206,224 L192,238" fill="none" stroke="#091F40" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"></path><path d="M244,276 L214,282 L202,298" fill="none" stroke="#091F40" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"></path>
+    <ellipse cx="266" cy="282" rx="56" ry="84" fill="#091F40" transform="rotate(-14 266 282)"></ellipse>
+    <path d="M290,336 L262,384 L232,392" fill="none" stroke="#091F40" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"></path><path d="M312,330 L326,384 L346,392" fill="none" stroke="#091F40" stroke-width="32" stroke-linecap="round" stroke-linejoin="round"></path>
+    <path d="M318,312 C344,316 352,300 348,290" fill="none" stroke="#091F40" stroke-width="14" stroke-linecap="round"></path>
+    <circle cx="238" cy="196" r="34" fill="#091F40"></circle><circle cx="254" cy="166" r="12" fill="#091F40"></circle>
+    <ellipse cx="208" cy="208" rx="24" ry="15" fill="#091F40" transform="rotate(14 208 208)"></ellipse>
+    <path d="M190,216 L178,226 L194,224" fill="#C8102E"></path>
+    <circle cx="232" cy="190" r="4" fill="#fff"></circle></g>
+    <text x="250" y="428" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="26" fill="#091F40" text-anchor="middle" letter-spacing="4">1871</text></g></svg>

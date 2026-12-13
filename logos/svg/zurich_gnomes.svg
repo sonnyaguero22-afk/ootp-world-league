@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0.4 0.4 499.2 499.2" width="500" height="500"><g id="art"><circle cx="250" cy="250" r="240" fill="#FFD700"></circle><circle cx="250" cy="250" r="230" fill="#111"></circle>
+    <clipPath id="zc"><circle cx="250" cy="250" r="158"></circle></clipPath>
+    <circle cx="250" cy="250" r="162" fill="#fff" stroke="#FFD700" stroke-width="8"></circle>
+    <path d="M60,60 L440,440 L60,440 Z" fill="#0F5CA8" clip-path="url(#zc)"></path>
+    <defs><path id="r0" d="M64,250 A186,186 0 0 1 436,250"></path></defs><text font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="50" fill="#FFD700" letter-spacing="14" text-anchor="middle" dominant-baseline="auto"><textPath href="#r0" startOffset="50%">ZURICH</textPath></text><defs><path id="r1" d="M64,250 A186,186 0 0 0 436,250"></path></defs><text font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="32" fill="#FFD700" letter-spacing="6" text-anchor="middle" dominant-baseline="hanging"><textPath href="#r1" startOffset="50%">GNOMES · 1871</textPath></text>
+    <polygon points="62.0,237.0 65.2,245.6 74.4,246.0 67.2,251.7 69.6,260.5 62.0,255.5 54.4,260.5 56.8,251.7 49.6,246.0 58.8,245.6" fill="#fff"></polygon><polygon points="438.0,237.0 441.2,245.6 450.4,246.0 443.2,251.7 445.6,260.5 438.0,255.5 430.4,260.5 432.8,251.7 425.6,246.0 434.8,245.6" fill="#fff"></polygon>
+    <path d="M250,98 C238,146 204,196 186,236 H314 C296,196 262,146 250,98 Z" fill="#C8102E" stroke="#111" stroke-width="5" stroke-linejoin="round"></path>
+    <ellipse cx="250" cy="260" rx="50" ry="30" fill="#F2C9A0" stroke="#111" stroke-width="5"></ellipse>
+    <rect x="176" y="226" width="148" height="22" rx="11" fill="#C8102E" stroke="#111" stroke-width="5"></rect>
+    <path d="M198,266 C196,330 226,372 250,396 C274,372 304,330 302,266 C288,290 270,294 250,292 C230,294 212,290 198,266 Z" fill="#fff" stroke="#111" stroke-width="5" stroke-linejoin="round"></path>
+    <path d="M250,288 C236,300 218,298 210,286 M250,288 C264,300 282,298 290,286" fill="none" stroke="#111" stroke-width="5" stroke-linecap="round"></path>
+    <circle cx="232" cy="258" r="5" fill="#111"></circle><circle cx="268" cy="258" r="5" fill="#111"></circle>
+    <circle cx="250" cy="276" r="14" fill="#E8A07A" stroke="#111" stroke-width="4"></circle></g></svg>

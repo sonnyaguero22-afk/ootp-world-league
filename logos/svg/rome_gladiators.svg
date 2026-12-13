@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="28.4 29.4 443.2 443.2" width="500" height="500"><g id="art"><path d="M90,50 H410 V230 C410,352 330,420 250,452 C170,420 90,352 90,230 Z" fill="#C9CDD2" transform="translate(250 251) scale(1.06) translate(-250 -251)"></path><path d="M90,50 H410 V230 C410,352 330,420 250,452 C170,420 90,352 90,230 Z" fill="#791730"></path>
+    <clipPath id="roc"><path d="M90,50 H410 V230 C410,352 330,420 250,452 C170,420 90,352 90,230 Z"></path></clipPath>
+    <rect x="80" y="40" width="340" height="92" fill="#C9CDD2" clip-path="url(#roc)"></rect>
+    <text x="250" y="110" font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="62" fill="#791730" text-anchor="middle" letter-spacing="16">ROMA</text>
+    <path d="M214,206 C214,150 292,128 358,160 C336,164 312,172 300,200 Z" fill="#D4AF37" stroke="#5A5F66" stroke-width="4"></path>
+    <path d="M232,196 C250,164 300,152 340,162 M250,198 C266,176 298,168 322,172" fill="none" stroke="#A8861F" stroke-width="4"></path>
+    <path d="M194,300 C190,228 226,194 268,194 C314,194 338,234 336,300 Z" fill="#C9CDD2" stroke="#5A5F66" stroke-width="5"></path>
+    <path d="M198,232 C200,232 252,232 254,232 L254,292 H198 Z" fill="#2A2A2E" stroke="#5A5F66" stroke-width="4"></path>
+    <path d="M206,236 V290" stroke="#5A5F66" stroke-width="3"></path><path d="M216,236 V290" stroke="#5A5F66" stroke-width="3"></path><path d="M226,236 V290" stroke="#5A5F66" stroke-width="3"></path><path d="M236,236 V290" stroke="#5A5F66" stroke-width="3"></path><path d="M246,236 V290" stroke="#5A5F66" stroke-width="3"></path><path d="M200,246 H252" stroke="#5A5F66" stroke-width="3"></path><path d="M200,256 H252" stroke="#5A5F66" stroke-width="3"></path><path d="M200,266 H252" stroke="#5A5F66" stroke-width="3"></path><path d="M200,276 H252" stroke="#5A5F66" stroke-width="3"></path><path d="M200,286 H252" stroke="#5A5F66" stroke-width="3"></path>
+    <path d="M164,296 H352 L376,326 H146 Z" fill="#C9CDD2" stroke="#5A5F66" stroke-width="5" stroke-linejoin="round"></path>
+    <path d="M280,206 C300,230 306,262 304,296" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity="0.6"></path>
+    <text x="250" y="378" font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="22" fill="#C9CDD2" text-anchor="middle" letter-spacing="3">MDCCCLXXI</text></g></svg>

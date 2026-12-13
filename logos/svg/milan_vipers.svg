@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="28.4 29.4 443.2 443.2" width="500" height="500"><g id="art"><path d="M90,50 H410 V230 C410,352 330,420 250,452 C170,420 90,352 90,230 Z" fill="#111" transform="translate(250 251) scale(1.06) translate(-250 -251)"></path><path d="M90,50 H410 V230 C410,352 330,420 250,452 C170,420 90,352 90,230 Z" fill="#D8C18D"></path>
+    <clipPath id="mic"><path d="M90,50 H410 V230 C410,352 330,420 250,452 C170,420 90,352 90,230 Z"></path></clipPath>
+    <rect x="80" y="40" width="340" height="92" fill="#111" clip-path="url(#mic)"></rect>
+    <text x="250" y="110" font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="58" fill="#D8C18D" text-anchor="middle" letter-spacing="14">MILAN</text>
+    <path d="M232,204 C326,214 336,262 250,274 C164,286 170,338 250,346 C300,352 316,376 290,398" fill="none" stroke="#111" stroke-width="36" stroke-linecap="round"></path>
+    <path d="M232,204 C326,214 336,262 250,274 C164,286 170,338 250,346 C300,352 316,376 290,398" fill="none" stroke="#D4AF37" stroke-width="6" stroke-dasharray="14 12" stroke-linecap="round"></path>
+    <path d="M190,206 L170,200 L160,190 M170,200 L158,206" fill="none" stroke="#C8102E" stroke-width="4" stroke-linecap="round"></path>
+    <ellipse cx="220" cy="198" rx="38" ry="24" fill="#111"></ellipse>
+    <circle cx="212" cy="190" r="5" fill="#D4AF37"></circle>
+    <path d="M196,170 L200,140 L214,156 L226,134 L238,156 L252,140 L254,170 Z" fill="#D4AF37" stroke="#111" stroke-width="3"></path>
+    <text x="250" y="428" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="26" fill="#111" text-anchor="middle" letter-spacing="4">1871</text></g></svg>

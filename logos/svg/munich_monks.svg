@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="28.4 29.4 443.2 443.2" width="500" height="500"><g id="art"><path d="M90,50 H410 V230 C410,352 330,420 250,452 C170,420 90,352 90,230 Z" fill="#111" transform="translate(250 251) scale(1.06) translate(-250 -251)"></path><path d="M90,50 H410 V230 C410,352 330,420 250,452 C170,420 90,352 90,230 Z" fill="#FFD200"></path>
+    <clipPath id="muc"><path d="M90,50 H410 V230 C410,352 330,420 250,452 C170,420 90,352 90,230 Z"></path></clipPath>
+    <rect x="80" y="40" width="340" height="92" fill="#111" clip-path="url(#muc)"></rect>
+    <text x="250" y="108" font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="50" fill="#FFD200" text-anchor="middle" letter-spacing="8">MUNICH</text>
+    <path d="M208,214 C192,270 180,320 174,372 H326 C320,320 308,270 292,214 Z" fill="#111"></path>
+    <rect x="245" y="250" width="10" height="122" fill="#FFD200"></rect>
+    <path d="M212,232 C196,262 204,286 226,292 L232,272 C220,268 220,254 226,240 Z M288,232 C304,262 296,286 274,292 L268,272 C280,268 280,254 274,240 Z" fill="#111"></path>
+    <rect x="220" y="252" width="60" height="50" rx="3" fill="#7A4A1E" stroke="#111" stroke-width="4"></rect>
+    <path d="M250,256 V298" stroke="#FFD200" stroke-width="3"></path><path d="M226,258 H246 M254,258 H274" stroke="#F3E3C0" stroke-width="3"></path>
+    <circle cx="222" cy="290" r="10" fill="#F2C9A0" stroke="#111" stroke-width="3"></circle><circle cx="278" cy="290" r="10" fill="#F2C9A0" stroke="#111" stroke-width="3"></circle>
+    <path d="M204,236 C198,172 224,146 250,146 C276,146 302,172 296,236 Z" fill="#111"></path>
+    <ellipse cx="250" cy="206" rx="28" ry="34" fill="#F2C9A0"></ellipse>
+    <circle cx="240" cy="200" r="4" fill="#111"></circle><circle cx="260" cy="200" r="4" fill="#111"></circle>
+    <text x="250" y="420" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="28" fill="#111" text-anchor="middle" letter-spacing="4">1871</text></g></svg>

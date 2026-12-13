@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0.4 0.4 499.2 499.2" width="500" height="500"><g id="art"><circle cx="250" cy="250" r="240" fill="#20B5AC"></circle><circle cx="250" cy="250" r="230" fill="#0E4F4B"></circle>
+    <circle cx="250" cy="250" r="162" fill="#fff" stroke="#20B5AC" stroke-width="8"></circle>
+    <defs><path id="r2" d="M64,250 A186,186 0 0 1 436,250"></path></defs><text font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="50" fill="#fff" letter-spacing="14" text-anchor="middle" dominant-baseline="auto"><textPath href="#r2" startOffset="50%">PRAGUE</textPath></text><defs><path id="r3" d="M64,250 A186,186 0 0 0 436,250"></path></defs><text font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="32" fill="#fff" letter-spacing="6" text-anchor="middle" dominant-baseline="hanging"><textPath href="#r3" startOffset="50%">GOLEMS · 1871</textPath></text>
+    <polygon points="62.0,237.0 65.2,245.6 74.4,246.0 67.2,251.7 69.6,260.5 62.0,255.5 54.4,260.5 56.8,251.7 49.6,246.0 58.8,245.6" fill="#20B5AC"></polygon><polygon points="438.0,237.0 441.2,245.6 450.4,246.0 443.2,251.7 445.6,260.5 438.0,255.5 430.4,260.5 432.8,251.7 425.6,246.0 434.8,245.6" fill="#20B5AC"></polygon>
+    <clipPath id="pgc"><circle cx="250" cy="250" r="158"></circle></clipPath>
+    <g clip-path="url(#pgc)"><path d="M150,420 L164,318 C168,296 192,284 214,282 H286 C308,284 332,296 336,318 L350,420 Z" fill="#9A6B4A" stroke="#5B3A26" stroke-width="6"></path>
+    <path d="M210,330 L224,352 L216,376 M296,320 L282,346" fill="none" stroke="#5B3A26" stroke-width="5" stroke-linecap="round"></path></g>
+    <rect x="202" y="156" width="96" height="124" rx="20" fill="#9A6B4A" stroke="#5B3A26" stroke-width="6"></rect>
+    <text x="250" y="196" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="22" fill="#5B3A26" text-anchor="middle">אמת</text>
+    <rect x="204" y="208" width="92" height="12" fill="#5B3A26"></rect>
+    <rect x="218" y="226" width="22" height="10" rx="3" fill="#20B5AC"></rect><rect x="260" y="226" width="22" height="10" rx="3" fill="#20B5AC"></rect>
+    <path d="M226,258 H274" stroke="#5B3A26" stroke-width="6" stroke-linecap="round"></path>
+    <path d="M284,170 L276,186 L284,198" fill="none" stroke="#5B3A26" stroke-width="4" stroke-linecap="round"></path></g></svg>

@@ -50,5 +50,117 @@
  "indianapolis_racers.png": [
   "#C8102E",
   "#111111"
+ ],
+ "zurich_gnomes.png": [
+  "#111111",
+  "#FFD700"
+ ],
+ "munich_monks.png": [
+  "#111111",
+  "#FFEA01"
+ ],
+ "prague_golems.png": [
+  "#20D0C6",
+  "#0E4F4B"
+ ],
+ "berlin_bears.png": [
+  "#091F40",
+  "#7DC3D9"
+ ],
+ "vienna_emperors.png": [
+  "#FFE300",
+  "#203468"
+ ],
+ "athens_olympians.png": [
+  "#CC202A",
+  "#203468"
+ ],
+ "milan_vipers.png": [
+  "#111111",
+  "#D8C18D"
+ ],
+ "naples_vesuvians.png": [
+  "#1E1E9E",
+  "#F37A03"
+ ],
+ "rome_gladiators.png": [
+  "#791730",
+  "#A1A9AD"
+ ],
+ "marseille_corsairs.png": [
+  "#005087",
+  "#ED2024"
+ ],
+ "cape_town_penguins.png": [
+  "#EE9C21",
+  "#111111"
+ ],
+ "accra_black_stars.png": [
+  "#111111",
+  "#FCD116"
+ ],
+ "lagos_lions.png": [
+  "#233F94",
+  "#D8C18D"
+ ],
+ "nairobi_runners.png": [
+  "#111111",
+  "#F37A03"
+ ],
+ "johannesburg_goldminers.png": [
+  "#FFD700",
+  "#9B0101"
+ ],
+ "doha_pearls.png": [
+  "#1E1E9E",
+  "#FFFFFF"
+ ],
+ "abu_dhabi_oryx.png": [
+  "#32939C",
+  "#FFC001"
+ ],
+ "cairo_pharohs.png": [
+  "#F37A03",
+  "#1F3A8A"
+ ],
+ "dubai_falcons.png": [
+  "#D8C18D",
+  "#233F94"
+ ],
+ "riyadh_stallions.png": [
+  "#111111",
+  "#D8C18D"
+ ],
+ "singapore_merlions.png": [
+  "#560F73",
+  "#111111"
+ ],
+ "mumbai_monsoon.png": [
+  "#008253",
+  "#FFFFFF"
+ ],
+ "jakarta_komodos.png": [
+  "#1D556C",
+  "#FFC001"
+ ],
+ "bangkok_elephants.png": [
+  "#233F94",
+  "#E6E6E6"
+ ],
+ "manila_typhoons.png": [
+  "#32939C",
+  "#1E1E9E"
+ ],
+ "busan_seagulls.png": [
+  "#FF6600",
+  "#0B2D5B"
+ ],
+ "shanghai_dragons.png": [
+  "#008CC1",
+  "#BE1E2D"
+ ],
+ "pyongyang_supreme_leaders.png": [
+  "#560F73",
+  "#FFEA01"
  ]
 }

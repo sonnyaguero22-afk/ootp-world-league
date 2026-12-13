@@ -41,6 +41,10 @@ h3{font-size:16px;margin:18px 0 6px}
 .wt tr.champ td{background:color-mix(in srgb,var(--gold) 22%,var(--soft))}
 .scroll{overflow-x:auto;max-width:100%}
 .lede{font-size:15.5px}
+.logobox{display:flex;gap:22px;align-items:flex-start;flex-wrap:wrap}.logobox p{max-width:560px;margin-top:0}
+.lgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+.lcard{display:flex;flex-direction:column;align-items:center;gap:6px;padding:12px;border:1px solid var(--line);background:var(--soft);text-decoration:none;color:inherit;font-size:13px;text-align:center}
+.lcard:hover{border-color:var(--gold)}.lcard span{color:var(--muted);line-height:1.4}.lcard i{color:var(--muted);font-size:12px;margin-top:-4px}
 .toc{display:inline-block;border:1px solid var(--line);background:var(--soft);padding:8px 14px;font-size:13.5px;margin:8px 0}
 .toc ol{margin:4px 0;padding-left:20px}
 .cols{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:4px 22px}
@@ -66,7 +70,7 @@ footer{color:var(--muted);font-size:12px;text-align:center;padding:20px}
 <body>
 <header><div class="top">
   <a class="brand" href="#home"><span id="lglogo"></span><span>Strawhat Baseball League<small>The league encyclopedia</small></span></a>
-  <nav><a href="#home">Main page</a><a href="#seasons">Seasons</a><a href="#teams">Teams</a><a href="#players">Players</a><a href="#awards">Awards</a><a href="#champions">Champions</a><a href="#records">Records</a></nav>
+  <nav><a href="#home">Main page</a><a href="#seasons">Seasons</a><a href="#teams">Teams</a><a href="#logos">Logos</a><a href="#players">Players</a><a href="#awards">Awards</a><a href="#champions">Champions</a><a href="#records">Records</a></nav>
   <div class="search"><input id="q" placeholder="Search players and teams" autocomplete="off"><div class="sugg" id="sugg" hidden></div></div>
 </div></header>
 <main id="main"></main>
@@ -319,7 +323,15 @@ function tradeText(s) {
 const tradeList = (ts, open) => ts.length ? `<details${open ? ' open' : ''}><summary>Show ${plural(ts.length, 'trade')}</summary><ul>${ts.map(t => `<li><span class="muted">${dateStr(t[0])}:</span> ${tradeText(t[1])}</li>`).join('')}</ul></details>` : '';
 
 // ---------- teams ----------
-function teamsIndex() { page('Teams', `${Object.keys(T).length} franchises`, teamGrid()); }
+function teamsIndex() { page('Teams', `${Object.keys(T).length} franchises`, teamGrid() + `<p>See also: <a href="#logos">the story behind each team logo</a>.</p>`); }
+// Every custom logo with what it shows, by division; each links to its team's Logo section.
+function logosIndex() {
+  const ids = Object.keys(T).filter(id => D.logoAbout[T[id].logo] && hasLogo(id));
+  const order = id => T[id].sub * 100 + T[id].div;
+  const bySub = Object.entries(D.subs).map(([s, name]) => [name, ids.filter(id => T[id].sub === +s).sort((a, b) => order(a) - order(b))]).filter(x => x[1].length);
+  page('Team logos', `${ids.length} club crests and marks, and what they stand for`, `<p class="lede">Each logo is built on a symbol of its city: its coat of arms, its history, or something it is known for. Click a logo for its team.</p>`
+    + bySub.map(([name, xs]) => `<h2>${esc(name)}</h2><div class="lgrid">${xs.map(id => `<a class="lcard" href="#team-${id}-logo"><img src="logos/${encodeURIComponent(T[id].logo)}" width="120" height="120" alt=""><b>${esc(T[id].city)} ${esc(T[id].nick)}</b><i>${esc(divName(T[id].sub, T[id].div))}</i><span>${esc(D.logoAbout[T[id].logo])}</span></a>`).join('')}</div>`).join(''));
+}
 function team(id) {
   const t = T[id]; if (!t) return notFound();
   const ys = YEARS.filter(y => tSeason(id, y));
@@ -339,7 +351,8 @@ function team(id) {
   const lede = `The <b>${esc(t.city)} ${esc(t.nick)}</b> are a professional baseball team based in ${esc(where)}. They compete in the ${esc(D.league.name)} as a member of the ${esc(divName(t.sub, t.div))} Division of the ${esc(subName(t.sub))}. `
     + `Founded in ${ys[0] || FIRST} as one of the league's original clubs, the ${esc(t.nick)} play their home games at ${esc(t.park || 'their home ballpark')}. `
     + `Through ${LAST}, they have an all-time record of ${W}–${L} (${pct(W / (W + L))}), with ${plural(po, 'postseason appearance')}${divTitles ? `, ${plural(divTitles, 'division title')}` : ''} and ${titles.length ? `${plural(titles.length, 'championship')} (${titles.join(', ')})` : 'no championships yet'}.`;
-  const ib = infobox(`${esc(t.city)} ${esc(t.nick)}`, crest(id, 140), [
+  const about = hasLogo(id) && D.logoAbout[t.logo];
+  const ib = infobox(`${esc(t.city)} ${esc(t.nick)}`, about ? `<a href="javascript:void(0)" title="About the logo" onclick="document.getElementById('lg').scrollIntoView()">${crest(id, 140)}</a>` : crest(id, 140), [
     ['Founded', ys[0] || FIRST], ['League', esc(D.league.name)], ['Division', `${esc(divName(t.sub, t.div))} (${esc(subName(t.sub))})`],
     ['Location', esc(where)], ['Ballpark', esc(t.park) + (t.cap ? `<br><span class="muted">Capacity ${t.cap.toLocaleString()}</span>` : '')],
     ['Colors', (D.logoColors[t.logo] || t.colors).filter((c, i, a) => a.indexOf(c) === i).map(c => `<span class="sw" style="background:${c}"></span>`).join('')],
@@ -350,7 +363,7 @@ function team(id) {
   const stars = D.awards.filter(a => a[6] === +id && ['mvp', 'cy', 'roy', 'reliever'].includes(a[3]) && a[4] === 1);
   const trades = D.trades.filter(x => x[1].includes(`team#${id}>`));
   page(`${esc(t.city)} ${esc(t.nick)}`, `From the ${LG} encyclopedia`, ib + `<p class="lede">${lede}</p>`
-    + toc([['ys', 'Season-by-season records'], ['ld', 'Franchise leaders'], ['aw', 'Award winners'], ['tr', 'Trades']])
+    + toc([['ys', 'Season-by-season records'], ['ld', 'Franchise leaders'], ['aw', 'Award winners'], ['tr', 'Trades'], about && ['lg', 'Logo']].filter(Boolean))
     + h2('ys', 'Season-by-season records') + table(['Season', 'Division', 'W', 'L', 'Pct', 'Finish', 'RS', 'RA', 'Postseason', 'Manager'], ys.map(y => {
       const r = tSeason(id, y);
       return tr([`<a href="#season-${y}">${y}</a>`, esc(divName(r.sub, r.div)), [r.w], [r.l], [pct(r.w / (r.w + r.l))], ORD(r.pos), [r.rs], [r.ra], r.champ ? '<b class="gold">Won championship</b>' : r.po ? 'Reached postseason' : '', esc(D.managers[r.mgr] || '')], r.champ ? 'champ' : r.po ? 'po' : '');
@@ -362,6 +375,7 @@ function team(id) {
     + box('ERA (150 IP)', lead(ptot, era, 'era', r => r[Q.outs] >= 450), 'era') + box('WAR (pitching)', lead(ptot, r => r[Q.war]), 'war') + `</div>`
     + h2('aw', 'Award winners') + (stars.length ? `<ul>${stars.sort((a, b) => a[1] - b[1]).map(a => `<li>${a[1]} — ${pLink(a[0])}, ${esc(awardName(a[3]))}</li>`).join('')}</ul>` : '<p>None yet.</p>')
     + h2('tr', 'Trades') + tradeList(trades)
+    + (about ? h2('lg', 'Logo') + `<div class="logobox"><img src="logos/${encodeURIComponent(t.logo)}" width="220" height="220" alt="${esc(t.city)} ${esc(t.nick)} logo"><div><p>${esc(about)}</p><p>${(D.logoColors[t.logo] || []).map(c => `<span class="sw" style="background:${c}"></span>`).join('')}</p><p class="muted" style="font-size:13px"><a href="#logos">All team logos</a></p></div></div>` : '')
     + h2('sa', 'See also') + `<ul><li><a href="#season-${LAST}">${LAST} ${LG} season</a></li><li><a href="#teams">List of ${LG} teams</a></li></ul>`);
 }
 
@@ -498,8 +512,9 @@ function route() {
   const h = location.hash.slice(1) || 'home';
   const [k, ...rest] = h.split('-'), v = rest.join('-');
   try {
-    ({ home, seasons: seasonsIndex, teams: teamsIndex, players: playersIndex, awards: awardsIndex, champions, records }[h] || (() => {
+    ({ home, seasons: seasonsIndex, teams: teamsIndex, logos: logosIndex, players: playersIndex, awards: awardsIndex, champions, records }[h] || (() => {
       if (k === 'season') return season(+v);
+      if (k === 'team' && v.endsWith('-logo')) { team(v.slice(0, -5)); const el = document.getElementById('lg'); if (el) el.scrollIntoView(); return; }
       if (k === 'team') return team(v);
       if (k === 'p') return player(v);
       if (k === 'award') return award(v);

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="4.6 4.6 490.9 490.9" width="500" height="500"><g id="art"><g><path d="M14,250 A236,236 0 1 0 486,250 A236,236 0 1 0 14,250 Z M78,250 A172,172 0 1 1 422,250 A172,172 0 1 1 78,250 Z" fill="#fff" fill-rule="evenodd"></path><circle cx="250" cy="250" r="180" fill="none" stroke="#BB0000" stroke-width="10" stroke-linecap="round" stroke-dasharray="0.1 12.466"></circle><circle cx="250" cy="250" r="193" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-dasharray="0.1 12.402"></circle><circle cx="250" cy="250" r="206" fill="none" stroke="#1F5FBF" stroke-width="10" stroke-linecap="round" stroke-dasharray="0.1 12.346"></circle><circle cx="250" cy="250" r="219" fill="none" stroke="#F37A03" stroke-width="10" stroke-linecap="round" stroke-dasharray="0.1 12.409"></circle><circle cx="250" cy="250" r="230" fill="none" stroke="#2E9A4E" stroke-width="10" stroke-linecap="round" stroke-dasharray="0.1 12.358"></circle></g><circle cx="250" cy="250" r="236" fill="none" stroke="#111" stroke-width="6"></circle><circle cx="250" cy="250" r="172" fill="none" stroke="#111" stroke-width="5"></circle>
+    <circle cx="250" cy="250" r="170" fill="#FFF6E5"></circle>
+    <g stroke="#111" stroke-width="8" stroke-linecap="round"><path d="M164,132 L336,368"></path><path d="M336,132 L164,368"></path></g>
+    <path d="M164,132 L152,108 L180,122 Z M336,132 L348,108 L320,122 Z" fill="#111"></path>
+    <path d="M250,110 C300,150 312,210 312,250 C312,290 300,350 250,390 C200,350 188,290 188,250 C188,210 200,150 250,110 Z" fill="#BB0000" stroke="#111" stroke-width="8"></path>
+    <path d="M250,128 C286,164 294,214 294,250 C294,286 286,336 250,372 C214,336 206,286 206,250 C206,214 214,164 250,128 Z" fill="#111"></path>
+    <path d="M250,150 C270,180 276,216 276,250 C276,284 270,320 250,350 C230,320 224,284 224,250 C224,216 230,180 250,150 Z" fill="#F37A03"></path>
+    <path d="M234,200 C242,208 258,208 266,200 M234,300 C242,292 258,292 266,300" fill="none" stroke="#fff" stroke-width="6"></path>
+    <ellipse cx="250" cy="250" rx="14" ry="22" fill="#fff"></ellipse>
+    <rect x="206" y="66" width="88" height="34" rx="6" fill="#111" stroke="#111" stroke-width="4"></rect>
+    <text x="250" y="92" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="22" fill="#fff" text-anchor="middle" letter-spacing="3">1871</text>
+    <path d="M66,404 L104,384 L104,446 L66,466 L88,436 Z M434,404 L396,384 L396,446 L434,466 L412,436 Z" fill="#111" stroke="#111" stroke-width="4" stroke-linejoin="round"></path>
+    <path d="M100,380 Q250,404 400,380 L400,442 Q250,466 100,442 Z" fill="#F37A03" stroke="#111" stroke-width="5" stroke-linejoin="round"></path>
+    <text x="250" y="420" font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="32" fill="#111" text-anchor="middle" letter-spacing="2">NAIROBI</text>
+    <text x="250" y="440" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="15" fill="#111" text-anchor="middle" letter-spacing="6">RUNNERS</text></g></svg>
