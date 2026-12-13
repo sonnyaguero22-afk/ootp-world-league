@@ -19,6 +19,15 @@ fs.mkdirSync(path.join(PUB, 'logos'), { recursive: true });
 const logoDir = path.join(ROOT, 'logos', 'png');
 D.logos = fs.existsSync(logoDir) ? fs.readdirSync(logoDir).filter(f => f.endsWith('.png')) : [];
 D.logos.forEach(f => fs.copyFileSync(path.join(logoDir, f), path.join(PUB, 'logos', f)));
+// Small copies (logos/thumbs.py) for icons and crests, so a page of logos doesn't pull 500px PNGs; the page falls back to the full file.
+D.thumbs = {};
+['sm', 'md'].forEach(sz => {
+  const dir = path.join(ROOT, 'logos', 'thumb', sz);
+  if (!fs.existsSync(dir)) return;
+  fs.mkdirSync(path.join(PUB, 'logos', sz), { recursive: true });
+  D.thumbs[sz] = fs.readdirSync(dir).filter(f => D.logos.includes(f));
+  D.thumbs[sz].forEach(f => fs.copyFileSync(path.join(dir, f), path.join(PUB, 'logos', sz, f)));
+});
 
 // Colors the custom logos were drawn in, which the site prefers over OOTP's for those teams.
 const lc = path.join(ROOT, 'logos', 'colors.json');
