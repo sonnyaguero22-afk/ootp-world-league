@@ -66,6 +66,9 @@ table.linescore td.n,table.linescore th{min-width:22px;text-align:center}.boxcol
 .series div{display:flex;justify-content:space-between;gap:8px;padding:3px 7px}
 .series .w{font-weight:700}
 .see{columns:2;font-size:14px}
+.honours li,.stories li{margin-bottom:4px}
+.cols.wide{grid-template-columns:repeat(auto-fill,minmax(480px,1fr))}@media (max-width:760px){.cols.wide{grid-template-columns:1fr}}
+.tree{display:flex;flex-direction:column;gap:14px;align-items:center;margin:8px 0}.gen{display:flex;gap:14px;flex-wrap:wrap;justify-content:center}.node{border:1px solid var(--line,#ccc);border-radius:6px;padding:6px 12px;text-align:center;background:var(--soft,#f8f9fa)}.node small{display:block;color:#666}
 details summary{cursor:pointer;color:var(--link);margin:6px 0}
 footer{color:var(--muted);font-size:12px;text-align:center;padding:20px}
 @media (max-width:760px){.infobox{float:none;width:auto;margin:0 0 14px}.mp{grid-template-columns:1fr}.search{margin-left:0;width:100%}.search input{width:100%;max-width:none}.see{columns:1}h1{font-size:25px}}
@@ -74,7 +77,7 @@ footer{color:var(--muted);font-size:12px;text-align:center;padding:20px}
 <body>
 <header><div class="top">
   <a class="brand" href="#home"><span id="lglogo"></span><span>Strawhat Baseball League<small>The league encyclopedia</small></span></a>
-  <nav><a href="#home">Main page</a><a href="#seasons">Seasons</a><a href="#teams">Teams</a><a href="#divisions">Divisions</a><a href="#logos">Logos</a><a href="#rivalries">Rivalries</a><a href="#players">Players</a><a href="#awards">Awards</a><a href="#champions">Champions</a><a href="#records">Records</a></nav>
+  <nav><a href="#home">Main page</a><a href="#seasons">Seasons</a><a href="#teams">Teams</a><a href="#divisions">Divisions</a><a href="#logos">Logos</a><a href="#rivalries">Rivalries</a><a href="#storylines">Storylines</a><a href="#players">Players</a><a href="#awards">Awards</a><a href="#champions">Champions</a><a href="#records">Records</a></nav>
   <div class="search"><input id="q" placeholder="Search players and teams" autocomplete="off"><div class="sugg" id="sugg" hidden></div></div>
 </div></header>
 <main id="main"></main>
@@ -250,6 +253,7 @@ function home() {
     <div class="box"><h2>Champions</h2>${YEARS.slice().reverse().slice(0, 10).map(y => { const c = champOf(y); return `<div><a href="#season-${y}">${y}</a> — ${c ? tLink(c, y) : '<span class="muted">—</span>'}</div>`; }).join('')}<p><a href="#champions">All champions »</a></p></div>
     <div class="box"><h2>Most titles</h2>${Object.entries(titles).sort((a, b) => b[1] - a[1]).slice(0, 8).map(([id, n]) => `<div>${tLink(id)} — ${n}</div>`).join('') || '—'}<p><a href="#champions">Titles by franchise »</a></p></div>
   </div>
+  <div class="mp"><div class="box"><h2>Players to watch</h2>${prospects(null, 5).map(id => `<div>${pLink(id)} <span class="muted">${POS[P[id].pos] || ''}, ${ageOf(id)}, ${tLink(orgOf(id)[0], null, true)} · potential ${P[id].pot}</span></div>`).join('')}<p><a href="#watch">More prospects »</a></p></div><div class="box"><h2>${LAST} storylines</h2>${seasonStories(LAST).replace(/<li>/g, '<li style="margin-bottom:3px">')}<p><a href="#storylines">All storylines »</a></p></div></div>
   <h2>Teams</h2>${teamGrid()}`);
 }
 function teamGrid() {
@@ -336,7 +340,8 @@ function season(y) {
   ]);
   const nav = `<p class="muted">${idx > 0 ? `← <a href="#season-${YEARS[idx - 1]}">${YEARS[idx - 1]} season</a>` : ''}${idx < YEARS.length - 1 ? ` · <a href="#season-${YEARS[idx + 1]}">${YEARS[idx + 1]} season</a> →` : ''}</p>`;
   page(`${y} ${D.league.name} season`, `From the ${LG} encyclopedia`, ib + `<p class="lede">${lede}</p>` + nav
-    + toc([['st', 'Standings'], ['ps', 'Postseason'], ['aw', 'Awards'], ['ld', 'League leaders'], ['tr', 'Trades']])
+    + toc([['sl', 'Storylines'], ['st', 'Standings'], ['ps', 'Postseason'], ['aw', 'Awards'], ['ld', 'League leaders'], ['tr', 'Trades']])
+    + h2('sl', 'Storylines') + seasonStories(y) + `<p class="muted" style="font-size:12.5px"><a href="#storylines">All-time storylines</a></p>`
     + h2('st', 'Standings') + standings(y)
     + h2('ps', 'Postseason') + bracket(y) + `<h3>Games</h3><div id="psg"><p class="muted">${D.gameYears.includes(y) ? 'Loading box scores…' : 'Box scores are kept from ' + (D.gameYears[0] || 'the next season') + ' on.'}</p></div>`
     + h2('aw', 'Awards') + awardTable(y)
@@ -392,7 +397,7 @@ function team(id) {
   const stars = D.awards.filter(a => a[6] === +id && ['mvp', 'cy', 'roy', 'reliever'].includes(a[3]) && a[4] === 1);
   const trades = D.trades.filter(x => x[1].includes(`team#${id}>`));
   page(`${esc(t.city)} ${esc(t.nick)}`, `From the ${LG} encyclopedia`, ib + `<p class="lede">${lede}</p>`
-    + toc([['ys', 'Season-by-season records'], ['ld', 'Franchise leaders'], ['aw', 'Award winners'], ['tr', 'Trades'], about && ['lg', 'Logo']].filter(Boolean))
+    + toc([['ys', 'Season-by-season records'], ['ld', 'Franchise leaders'], ['hn', 'Honours'], ['aw', 'Award winners'], ['tr', 'Trades'], about && ['lg', 'Logo']].filter(Boolean))
     + h2('ys', 'Season-by-season records') + table(['', 'Season', 'Division', 'W', 'L', 'Pct', 'Finish', 'RS', 'RA', 'Postseason', 'Manager'], ys.map(y => {
       const r = tSeason(id, y);
       return tr([`<a href="#team-${id}-${y}" class="mini">${crest(id, 34, y)}</a>`, `<a href="#team-${id}-${y}">${y}</a>`, dLink(r.sub, r.div, 18), [r.w], [r.l], [pct(r.w / (r.w + r.l))], ORD(r.pos), [r.rs], [r.ra], poResult(id, y), mLink(r.mgr)], r.champ ? 'champ' : r.po ? 'po' : '');
@@ -402,11 +407,13 @@ function team(id) {
     + box('Runs batted in', lead(btot, r => r[B.rbi]), '') + box('Batting avg (300 PA)', lead(btot, avg, 'rate', r => r[B.pa] >= 300), 'rate') + box('WAR (batting)', lead(btot, r => r[B.war]), 'war')
     + box('Wins', lead(ptot, r => r[Q.w]), '') + box('Strikeouts', lead(ptot, r => r[Q.k]), '') + box('Saves', lead(ptot, r => r[Q.sv]), '')
     + box('ERA (150 IP)', lead(ptot, era, 'era', r => r[Q.outs] >= 450), 'era') + box('WAR (pitching)', lead(ptot, r => r[Q.war]), 'war') + `</div>`
+    + h2('hn', 'Honours') + honours(id)
+    + (prospects(id, 1).length ? h2('pw', 'Players to watch') + `<p class="muted" style="font-size:13px">The organization's best prospects aged 23 and under, on the 20–80 scouting scale. <a href="#watch">League-wide list</a>.</p>` + table(PROSPECT_HEAD, prospectRows(prospects(id, 5))) : '')
     + h2('aw', 'Award winners') + (stars.length ? `<ul>${stars.sort((a, b) => a[1] - b[1]).map(a => `<li>${yLink(a[1])} — ${pLink(a[0])}, ${aLink(a[3])}</li>`).join('')}</ul>` : '<p>None yet.</p>')
     + h2('tr', 'Trades') + tradeList(trades)
     + (RIVALRIES.some(q => q.a === +id || q.b === +id) ? h2('rv', 'Rivalries') + `<ul>${RIVALRIES.filter(q => q.a === +id || q.b === +id).map(q => `<li><a href="#rivalry-${q.slug}">${esc(q.name)}</a> with the ${tLink(q.a === +id ? q.b : q.a)}</li>`).join('')}</ul>` : '')
     + (about ? h2('lg', 'Logo') + `<div class="logobox"><img src="${logoSrc(t.logo, 220)}" width="220" height="220" alt="${esc(t.city)} ${esc(t.nick)} logo"><div><p>${esc(about)}</p><p>${(D.logoColors[t.logo] || []).map(c => `<span class="sw" style="background:${c}"></span>`).join('')}</p><p class="muted" style="font-size:13px"><a href="#logos">All team logos</a></p></div></div>` : '')
-    + h2('sa', 'See also') + `<ul><li><a href="#season-${LAST}">${LAST} ${LG} season</a></li><li>${dLink(t.sub, t.div, 18)} Division</li><li><a href="#teams">List of ${LG} teams</a></li></ul>`);
+    + h2('sa', 'See also') + `<ul><li><a href="#season-${LAST}">${LAST} ${LG} season</a></li><li>${dLink(t.sub, t.div, 18)} Division</li>${DERBY_NATIONS.includes(t.nation) ? `<li>${derbyLink(t.nation)}</li>` : ''}<li><a href="#teams">List of ${LG} teams</a></li></ul>`);
 }
 
 // ---------- players ----------
@@ -436,6 +443,8 @@ function player(id) {
     draft && ['Draft', draft], ys.length && ['§', `${LG} debut`], ys.length && ['Debut', `<a href="#season-${ys[0]}">${ys[0]}</a>`],
     ['§', 'Career statistics'],
     ...(pitcher && qt ? [['W–L', `${qt[Q.w]}–${qt[Q.l]}`], ['ERA', f2(era(qt))], ['Strikeouts', qt[Q.k]], ['WAR', qt[Q.war].toFixed(1)]] : bt ? [['Batting avg', pct(avg(bt))], ['Home runs', bt[B.hr]], ['RBI', bt[B.rbi]], ['WAR', bt[B.war].toFixed(1)]] : [['—', 'No ' + LG + ' games yet']]),
+    relativesOf(id).length && ['§', 'Relatives'], relativesOf(id).length && ['', relativesOf(id).map(([o, r]) => `${pLink(o)} (${r})`).join('<br>') + (familyOf(id) ? `<br><a href="#family-${familyOf(id).slug}">The ${esc(familyOf(id).name)} family</a>` : '')],
+    !p.ret && p.pot && ageOf(id) <= 25 && ['Scouting', `Now ${p.oa}, potential ${p.pot} <span class="muted">(20–80)</span>`],
     teamsPlayed.length && ['§', 'Teams'], teamsPlayed.length && ['', teamsPlayed.map(t => tLink(t)).join('<br>')],
     honor.length && ['§', 'Career highlights'], honor.length && ['', honor.map(([k, xs]) => `${xs.length > 1 ? xs.length + '× ' : ''}${aLink(k)} (${xs.map(x => yLink(x[1])).join(', ')})`).join('<br>')],
   ]);
@@ -466,7 +475,7 @@ function playersIndex() {
   page('Players', `${Object.keys(P).length.toLocaleString()} players have appeared in the ${LG}. Use the search box to find one.`,
     `<h2>${LAST} leaders</h2><div class="cols">${[BATSTATS[0], BATSTATS[5], BATSTATS[8]].map(st => table([st[1], st[0]], ws(BATSEASONS, st, qualB).map(l => tr([`${pLink(l.id)} <span class="muted">${tsLink(l.t, LAST, true)}</span>`, [fmtStat(l.v, st[3])]])))).join('')}
     ${[PITSTATS[0], PITSTATS[3], PITSTATS[6]].map(st => table([st[1], st[0]], ws(PITSEASONS, st, qualP).map(l => tr([`${pLink(l.id)} <span class="muted">${tsLink(l.t, LAST, true)}</span>`, [fmtStat(l.v, st[3])]])))).join('')}</div>
-    <h2>Players by nation</h2>${nationsTable()}<p>See also: <a href="#managers">${LG} managers</a>.</p>`);
+    <h2>Players to watch</h2>${table(PROSPECT_HEAD, prospectRows(prospects(null, 10)))}<p><a href="#watch">The top 50 prospects »</a></p><h2>Players by nation</h2>${nationsTable()}<p>See also: <a href="#managers">${LG} managers</a> · <a href="#families">${LG} families</a>.</p>`);
 }
 function nationsTable() {
   const by = {};
@@ -519,7 +528,7 @@ function notFound() { page('Not found', '', '<p>There is no page here. <a href="
 
 // ---------- search ----------
 const INDEX = [...Object.entries(T).map(([id, t]) => [`${t.city} ${t.nick}`, `#team-${id}`, 'Team']), ...Object.keys(D.divs).map(k => [D.divs[k] + ' Division', `#division-${k}`, 'Division']), ...Object.entries(D.managers).map(([id, n]) => [n, `#m-${id}`, 'Manager', 1]), ...[...new Set(Object.values(P).map(p => p.nat))].filter(n => D.nations[n]).map(n => [natName(n), `#nation-${n}`, 'Nation']), ...Object.entries(P).map(([id, p]) => [p.n, `#p-${id}`, `${POS[p.pos] || ''} · ${natName(p.nat)}${yearsIn(id).length ? '' : ' · farm'}`, yearsIn(id).length])];
-const TOP = ['Team', 'Division', 'Nation'];
+const TOP = ['Team', 'Division', 'Nation', 'Derby', 'Family'];
 const norm = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 INDEX.forEach(x => { x.k = norm(x[0]); });
 let sel = -1;
@@ -744,7 +753,7 @@ function rivalriesIndex() {
   };
   page(`${LG} rivalries`, `${RIVALRIES.length} rivalries`, `<p class="lede">The great rivalries of the ${esc(D.league.name)}: division rivals, cities and nations with a rivalry of their own, and the clubs that keep meeting in October. Records are regular-season head to head${D.gameYears.length ? ` since ${D.gameYears[0]}` : ''}, and postseason series in every season.</p>`
     + h2('rv', 'Rivalries') + table(['Rivalry', 'Club', 'Club', 'Head to head', 'Postseason meetings'], RIVALRIES.map(row))
-    + h2('pp', 'Postseason rivalries') + `<p>Clubs that have met more than once in the postseason, by number of series.</p>` + (top.length ? table(['Rivalry', 'Club', 'Club', 'Series', 'Won–lost', 'Finals', 'Last meeting'], top.map(prow)) : '<p>No pair has met twice yet.</p>'));
+    + `<p>Countries with several clubs also play a <a href="#derbies">national derby</a>.</p>` + h2('pp', 'Postseason rivalries') + `<p>Clubs that have met more than once in the postseason, by number of series.</p>` + (top.length ? table(['Rivalry', 'Club', 'Club', 'Series', 'Won–lost', 'Finals', 'Last meeting'], top.map(prow)) : '<p>No pair has met twice yet.</p>'));
 }
 
 // ---------- divisions ----------
@@ -805,11 +814,7 @@ function division(v) {
   const grid = table(['Club', ...ys.map(y => `<a href="#season-${y}">${String(y).slice(2)}</a>`)], order.map(id => tr([tLink(id, LAST, true), ...ys.map(y => { const r = tSeason(id, y); return r && r.sub === s && r.div === d ? [`<a href="#team-${id}-${y}" title="${y}: ${r.w}–${r.l}">${r.pos === 1 ? `<b>${r.pos}</b>` : r.pos}${r.champ ? '<b class="gold">★</b>' : ''}</a>`] : ['<span class="muted">·</span>']; })])), 'grid');
   // Head to head inside the division.
   const cur5 = divTeams(s, d, LAST).length ? divTeams(s, d, LAST) : order;
-  const hh = D.gameYears.length ? table(['', ...cur5.map(id => `<span title="${esc(tName(id))}">${logo(id, 22)}</span>`), 'Total'], cur5.map(a => {
-    let tw = 0, tl = 0;
-    const cells = cur5.map(b => { if (a === b) return ['<span class="muted">—</span>']; const [w, l] = h2hTot(a, b); tw += w; tl += l; return [`<a href="#rivalry-${Math.min(a, b)}-${Math.max(a, b)}" title="${esc(tName(a))} vs. ${esc(tName(b))}">${w}–${l}</a>`]; });
-    return tr([tLink(a), ...cells, [`<b>${tw}–${tl}</b>`]]);
-  })) + `<p class="muted" style="font-size:12.5px">Regular-season games since ${D.gameYears[0]}, read across: the row club's wins and losses against each column club. Each cell links to the rivalry page.</p>` : '<p>Head-to-head records start with the first season of game data.</p>';
+  const hh = h2hMatrix(cur5);
   const rv = RIVALRIES.filter(q => mem.includes(String(q.a)) || mem.includes(String(q.b)));
   const aw = D.awards.filter(a => ['mvp', 'cy', 'roy', 'reliever'].includes(a[3]) && a[4] === 1 && mem.includes(String(a[6])) && tSeason(a[6], a[1])?.sub === s && tSeason(a[6], a[1])?.div === d).sort((a, b) => a[1] - b[1]);
   const others = divKeys(s).filter(x => x !== d);
@@ -897,16 +902,198 @@ function nation(n) {
     + (clubs.length ? h2('cl', 'Clubs') + table(['', 'Club', 'Division', 'Record', 'Championships'], clubs.map(id => { const rs = YEARS.map(y => tSeason(id, y)).filter(Boolean), w = sum(rs, r => r.w), l = sum(rs, r => r.l); return tr([`<a href="#team-${id}" class="mini">${crest(id, 34)}</a>`, tLink(id), dLink(T[id].sub, T[id].div, 18), [`${w}–${l}`], [titlesOf(id).length || '']]); })) : '')
     + h2('pl', 'Players') + (played.length ? table(['Player', 'Pos', 'Seasons', 'Teams', 'WAR'], played.slice(0, 100).map(id => { const ys = yearsIn(id), ts = [...new Set([...sblBat(id), ...sblPit(id)].map(r => r[1]))]; return tr([pLink(id), POS[P[id].pos] || '', ys.length > 1 ? `${ys[0]}–${ys[ys.length - 1]}` : ys[0], ts.map(t => tLink(t, null, true)).join(', '), [careerWar(id).toFixed(1)]]); })) + (played.length > 100 ? `<p class="muted">The top 100 of ${played.length} by career WAR.</p>` : '') : '<p>None yet.</p>')
     + h2('aw', 'Award winners') + (aw.length ? `<ul>${aw.map(a => `<li>${yLink(a[1])} — ${pLink(a[0])} (${tsLink(a[6], a[1], true)}), ${aLink(a[3])}</li>`).join('')}</ul>` : '<p>None yet.</p>')
-    + h2('sa', 'See also') + `<ul><li><a href="#nations">${LG} players by nation</a></li></ul>`);
+    + h2('sa', 'See also') + `<ul>${DERBY_NATIONS.includes(+n) ? `<li>${derbyLink(n)}</li>` : ''}<li><a href="#nations">${LG} players by nation</a></li></ul>`);
 }
 function nationsIndex() { page(`${LG} players by nation`, '', `<p class="lede">Where the players of the ${esc(D.league.name)} come from, counting those who have played an ${LG} game.</p>` + nationsTable()); }
+
+// ---------- head-to-head grid, shared by division and derby pages ----------
+function h2hMatrix(ids) {
+  if (!D.gameYears.length) return '<p>Head-to-head records start with the first season of game data.</p>';
+  return table(['', ...ids.map(id => `<a href="#team-${id}" title="${esc(tName(id))}">${logo(id, 22)}</a>`), 'Total'], ids.map(a => {
+    let tw = 0, tl = 0;
+    const cells = ids.map(b => { if (a === b) return ['<span class="muted">—</span>']; const [w, l] = h2hTot(a, b); tw += w; tl += l; return [`<a href="#rivalry-${Math.min(a, b)}-${Math.max(a, b)}" title="${esc(tName(a))} vs. ${esc(tName(b))}">${w}–${l}</a>`]; });
+    return tr([tLink(a), ...cells, [`<b>${tw}–${tl}</b>`]]);
+  })) + `<p class="muted" style="font-size:12.5px">Regular-season games since ${D.gameYears[0]}, read across: the row club's wins and losses against each column club. Each cell links to the rivalry page.</p>`;
+}
+
+// ---------- national derbies: the clubs of one country, in the games they play each other ----------
+const clubsOf = n => Object.keys(T).filter(id => T[id].nation === +n);
+// Countries with two to eight clubs; the United States, with a quarter of the league, has its divisions instead.
+const DERBY_NATIONS = [...new Set(Object.values(T).map(t => t.nation))].filter(n => clubsOf(n).length > 1 && clubsOf(n).length <= 8 && D.nations[n]);
+// One season's table among a nation's clubs: [{ id, w, l }], best first; empty before game data.
+function derbyTable(n, y) {
+  const ids = clubsOf(n).filter(id => tSeason(id, y)), h = D.h2h[y]; if (!h) return [];
+  const rows = ids.map(a => { let w = 0, l = 0; ids.forEach(b => { if (a === b) return; const k = `${Math.min(a, b)}-${Math.max(a, b)}`, x = h[k]; if (!x) return; const lo = +a < +b; w += lo ? x[0] : x[1]; l += lo ? x[1] : x[0]; }); return { id: a, w, l }; });
+  if (!rows.some(r => r.w + r.l)) return [];
+  const pc = r => r.w + r.l ? r.w / (r.w + r.l) : 0;
+  return rows.sort((a, b) => pc(b) - pc(a) || b.w - a.w || (tSeason(b.id, y).w / (tSeason(b.id, y).w + tSeason(b.id, y).l)) - (tSeason(a.id, y).w / (tSeason(a.id, y).w + tSeason(a.id, y).l)));
+}
+// Derby winner each season: the club with the best record against its compatriots (ties go to the better overall record).
+const derbyWinner = (n, y) => derbyTable(n, y)[0]?.id;
+const derbyTitles = (id, n = T[id]?.nation) => DERBY_NATIONS.includes(n) ? D.gameYears.filter(y => derbyWinner(n, y) === String(id)) : [];
+const derbyName = n => `${natName(n)} derby`;
+const derbyLink = n => `<a href="#derby-${n}">${esc(derbyName(n))}</a>`;
+function derby(n) {
+  n = +n; if (!DERBY_NATIONS.includes(n)) return notFound();
+  const ids = clubsOf(n), ys = D.gameYears.filter(y => derbyTable(n, y).length);
+  const tot = ids.map(id => { const rs = ys.map(y => derbyTable(n, y).find(r => r.id === id)).filter(Boolean); return { id, w: sum(rs, r => r.w), l: sum(rs, r => r.l), t: derbyTitles(id, n).length }; }).sort((a, b) => b.t - a.t || b.w / (b.w + b.l || 1) - a.w / (a.w + a.l || 1));
+  const top = tot[0], last = ys[ys.length - 1];
+  const rv = RIVALRIES.filter(q => ids.includes(String(q.a)) && ids.includes(String(q.b)));
+  const lede = `The <b>${esc(derbyName(n))}</b> is the contest between the ${plural(ids.length, 'club')} of ${nLink(n)} in the ${esc(D.league.name)}: ${list(ids.map(id => `the ${tLink(id)}`))}. Each season it goes to the club with the best record in the games they play each other. `
+    + (ys.length ? `It has been counted since ${yLink(ys[0])}; ${top.t ? `the ${tLink(top.id)} have won it most often, ${plural(top.t, 'time')}` : 'no club has won it yet'}${derbyWinner(n, last) === top.id ? `, most recently in ${yLink(last)}` : `, and the ${tLink(derbyWinner(n, last), last)} won it in ${yLink(last)}`}.` : 'It is counted from the first season of game data.');
+  page(esc(derbyName(n)), `${esc(natName(n))} · ${LG} derbies`, `<div class="vs">${ids.map(id => crest(id, 100)).join('')}</div><p class="lede">${lede}</p>`
+    + toc([['dt', 'All-time table'], ['dw', 'Winners by season'], ['hh', 'Head to head'], rv.length && ['rv', 'Rivalries']].filter(Boolean))
+    + h2('dt', 'All-time table') + table(['Club', 'W', 'L', 'Pct', 'Derby titles'], tot.map(r => tr([tLink(r.id), [r.w], [r.l], [r.w + r.l ? pct(r.w / (r.w + r.l)) : '—'], [r.t || '']])))
+    + h2('dw', 'Winners by season') + (ys.length ? table(['Season', 'Winner', 'Derby record', 'Table'], ys.slice().reverse().map(y => { const t = derbyTable(n, y); return tr([yLink(y), tsLink(t[0].id, y), [`${t[0].w}–${t[0].l}`], t.map(r => `${tsLink(r.id, y, true)} ${r.w}–${r.l}`).join(' · ')]); })) + `<p class="muted" style="font-size:12.5px">A season is missing when the clubs did not meet: in the touring era a club played each other club only once or twice a season, if at all.</p>` : '<p>None yet.</p>')
+    + h2('hh', 'Head to head') + h2hMatrix(ids)
+    + (rv.length ? h2('rv', 'Rivalries') + `<ul>${rv.map(q => `<li><a href="#rivalry-${q.slug}">${esc(q.name)}</a>: ${tLink(q.a)} vs. ${tLink(q.b)}</li>`).join('')}</ul>` : '')
+    + h2('sa', 'See also') + `<ul><li><a href="#derbies">All ${LG} derbies</a></li><li>${nLink(n)}</li><li><a href="#rivalries">${LG} rivalries</a></li></ul>`);
+}
+function derbiesIndex() {
+  const last = D.gameYears[D.gameYears.length - 1];
+  page(`${LG} derbies`, `${DERBY_NATIONS.length} nations with two to eight clubs`, `<p class="lede">Where a country has more than one club, its clubs play a derby: the one with the best record in the games they play each other takes the season's derby title. Counted from ${D.gameYears[0] ? yLink(D.gameYears[0]) : 'the first season of game data'}. For single matchups, see the <a href="#rivalries">rivalries</a>.</p>`
+    + table(['Derby', 'Clubs', 'Most titles', last ? `${last} winner` : 'Last winner'], DERBY_NATIONS.sort((a, b) => clubsOf(b).length - clubsOf(a).length || natName(a).localeCompare(natName(b))).map(n => {
+      const ids = clubsOf(n), cnt = ids.map(id => [id, derbyTitles(id, n).length]).sort((a, b) => b[1] - a[1]), w = last && derbyWinner(n, last);
+      return tr([derbyLink(n), `<span style="display:inline-flex;gap:4px">${ids.map(id => `<a href="#team-${id}" title="${esc(tName(id))}">${logo(id, 24)}</a>`).join('')}</span>`, cnt[0][1] ? `${tLink(cnt[0][0], null, true)} (${cnt[0][1]})` : '—', w ? tsLink(w, last, true) : '—']);
+    })));
+}
+
+// ---------- honours: a team's trophy cabinet, as on a football club's page ----------
+function honours(id) {
+  const ys = YEARS.filter(y => tSeason(id, y)), yl = xs => xs.map(yLink).join(', ');
+  const champ = ys.filter(y => tSeason(id, y).champ), runner = ys.filter(y => finalOf(y)?.loser == id);
+  const div = ys.filter(y => tSeason(id, y).pos === 1), po = ys.filter(y => tSeason(id, y).po), dby = derbyTitles(id);
+  const aw = k => D.awards.filter(a => a[6] === +id && a[3] === k && (a[4] === 1 || ['glove', 'slugger', 'allstar'].includes(a[3])));
+  const item = (label, xs, note = '') => `<li><b>${label}</b>${note}: ${xs.length ? `${xs.length} — ${yl(xs)}` : '<span class="muted">none yet</span>'}</li>`;
+  const team = `<ul class="honours">${item(`${LG} championships`, champ)}${item('Runners-up', runner, ' <span class="muted">(lost the final)</span>')}${item(`${dLink(T[id].sub, T[id].div, 0)} Division titles`, div)}${item('Postseason appearances', po)}${DERBY_NATIONS.includes(T[id].nation) ? item(derbyLink(T[id].nation) + ' titles', dby) : ''}</ul>`;
+  const ind = ['mvp', 'cy', 'roy', 'reliever', 'glove', 'slugger', 'allstar'].map(k => [k, aw(k)]).filter(x => x[1].length);
+  return team + (ind.length ? `<h3>Individual honours</h3><ul class="honours">${ind.map(([k, xs]) => `<li><b>${aLink(k)}</b>: ${xs.length} — ${xs.sort((a, b) => a[1] - b[1]).map(a => `${pLink(a[0])} (${yLink(a[1])})`).join(', ')}</li>`).join('')}</ul>` : '');
+}
+
+// ---------- players to watch: the best prospects by OOTP's potential rating ----------
+const FARM = {}; Object.entries(T).forEach(([id, t]) => t.farm.forEach(f => { FARM[f.id] = [+id, f.level]; }));
+const orgOf = pid => { const t = P[pid]?.team; return T[t] ? [+t, 1] : FARM[t] || null; };
+const ageOf = pid => P[pid]?.born ? D.league.year - +P[pid].born.slice(0, 4) : 99;
+function prospects(org, n = 50) {
+  return Object.keys(P).filter(id => !P[id].ret && P[id].pot && ageOf(id) <= 23 && orgOf(id) && (!org || orgOf(id)[0] === +org))
+    .sort((a, b) => P[b].pot - P[a].pot || P[b].oa - P[a].oa || ageOf(a) - ageOf(b)).slice(0, n);
+}
+const prospectRows = ids => ids.map((id, i) => { const [t, lv] = orgOf(id); return tr([[i + 1], pLink(id), POS[P[id].pos] || '', [ageOf(id)], tLink(t, null, true), LEVEL[lv] || '', nLink(P[id].nat), [P[id].oa], [`<b>${P[id].pot}</b>`]]); });
+const PROSPECT_HEAD = ['#', 'Player', 'Pos', 'Age', 'Org', 'Level', 'Nation', 'Now', 'Potential'];
+function watchIndex() {
+  page('Players to watch', `The best prospects in the ${LG}, ${LAST}`, `<p class="lede">The fifty best players aged 23 and under in the ${esc(D.league.name)} and its farm systems, ranked by OOTP's scouting: <b>Now</b> is the current overall rating and <b>Potential</b> the rating the player could grow into, both on the 20–80 scouting scale (50 is an average ${LG} regular, 80 a superstar).</p>`
+    + table(PROSPECT_HEAD, prospectRows(prospects())));
+}
+
+// ---------- families ----------
+const REL_BACK = { father: 'son', son: 'father', brother: 'brother', grandfather: 'grandson', grandson: 'grandfather', uncle: 'nephew', nephew: 'uncle', cousin: 'cousin' };
+const relativesOf = pid => D.family.flatMap(([a, r, b]) => a === +pid ? [[b, REL_BACK[r] || r]] : b === +pid ? [[a, r]] : []);
+// Families: players joined by any link, named after their most common last name.
+const FAMILIES = (() => {
+  const adj = {}; D.family.forEach(([a, , b]) => { (adj[a] = adj[a] || []).push(b); (adj[b] = adj[b] || []).push(a); });
+  const seen = new Set(), out = [];
+  Object.keys(adj).forEach(s => { if (seen.has(+s)) return; const ids = [], q = [+s]; seen.add(+s); while (q.length) { const x = q.pop(); ids.push(x); (adj[x] || []).forEach(y => { if (!seen.has(y)) { seen.add(y); q.push(y); } }); }
+    const last = {}; ids.forEach(id => { const ln = (P[id]?.n || '').split(' ').pop(); last[ln] = (last[ln] || 0) + 1; });
+    const name = Object.entries(last).sort((a, b) => b[1] - a[1])[0][0];
+    out.push({ name, ids, war: sum(ids, careerWar), slug: name.toLowerCase().replace(/[^a-z]+/g, '-') + '-' + Math.min(...ids) }); });
+  return out.sort((a, b) => b.war - a.war);
+})();
+const familyOf = pid => FAMILIES.find(f => f.ids.includes(+pid));
+function family(slug) {
+  const f = FAMILIES.find(x => x.slug === slug); if (!f) return notFound();
+  const rank = FAMILIES.indexOf(f) + 1;
+  // Generations: fathers and grandfathers sit above their sons.
+  const gen = {}; f.ids.forEach(id => { gen[id] = 0; });
+  for (let k = 0; k < f.ids.length; k++) D.family.forEach(([a, r, b]) => { if (gen[a] === undefined) return; const up = { father: 1, grandfather: 2, uncle: 1, son: -1, grandson: -2, nephew: -1 }[r] || 0; if (gen[b] < gen[a] + up) gen[b] = gen[a] + up; });
+  const lv = [...new Set(Object.values(gen))].sort((a, b) => a - b);
+  const tree = `<div class="tree">${lv.map(g => `<div class="gen">${f.ids.filter(id => gen[id] === g).map(id => `<div class="node">${pLink(id)}<small>${POS[P[id]?.pos] || ''} · ${yearsIn(id).length ? `${yearsIn(id)[0]}–${yearsIn(id).slice(-1)[0]}` : 'no ' + LG + ' games'} · ${careerWar(id).toFixed(1)} WAR</small></div>`).join('')}</div>`).join('')}</div>`;
+  page(`The ${esc(f.name)} family`, `${LG} families`, `<p class="lede">The <b>${esc(f.name)} family</b> has sent ${plural(f.ids.length, 'player')} to the ${esc(D.league.name)}, with ${f.war.toFixed(1)} wins above replacement between them, ${ORD(rank)} among the league's families.</p>`
+    + h2('tr', 'Family tree') + tree
+    + h2('mb', 'Members') + table(['Player', 'Relatives', 'Pos', 'Seasons', 'Teams', 'WAR'], f.ids.sort((a, b) => careerWar(b) - careerWar(a)).map(id => { const ts = [...new Set([...sblBat(id), ...sblPit(id)].map(r => r[1]))]; return tr([pLink(id), relativesOf(id).map(([o, r]) => `${r} of ${pLink(o)}`).join('<br>'), POS[P[id]?.pos] || '', [yearsIn(id).length], ts.map(t => tLink(t, null, true)).join(', '), [careerWar(id).toFixed(1)]]); }))
+    + h2('sa', 'See also') + `<ul><li><a href="#families">${LG} families and the Best Bloodline ranking</a></li></ul>`);
+}
+function familiesIndex() {
+  page(`${LG} families`, 'Fathers, sons, brothers and cousins', `<p class="lede">Baseball runs in families. These are the families that have sent more than one player to the ${esc(D.league.name)}, ranked as the <b>Best Bloodline</b>: the combined career wins above replacement of every member.</p>`
+    + (FAMILIES.length ? table(['#', 'Family', 'Players', 'Combined WAR', 'Best player'], FAMILIES.map((f, i) => { const best = f.ids.slice().sort((a, b) => careerWar(b) - careerWar(a))[0]; return tr([[i + 1], `<a href="#family-${f.slug}">The ${esc(f.name)} family</a>`, [f.ids.length], [f.war.toFixed(1)], `${pLink(best)} (${careerWar(best).toFixed(1)})`]); }))
+      : `<p>No families recorded yet. The league is young: the first sons of its 1870s players won't arrive until the 1890s. OOTP shows relatives on a player's profile, and each family is added here as it appears.</p>`));
+}
+
+// ---------- storylines: what the numbers say ----------
+const winPct = (id, y) => { const r = tSeason(id, y); return r ? r.w / (r.w + r.l) : null; };
+// Runs of consecutive seasons where test(id, y) holds, at least min long: [{ id, from, to, n, live }].
+function runsOf(test, min) {
+  const out = [];
+  Object.keys(T).forEach(id => { let st = null; YEARS.forEach((y, i) => { if (tSeason(id, y) && test(id, y)) { st = st ?? y; } else { if (st !== null && YEARS.indexOf(YEARS[i - 1]) - YEARS.indexOf(st) + 1 >= min) out.push({ id, from: st, to: YEARS[i - 1], n: YEARS.indexOf(YEARS[i - 1]) - YEARS.indexOf(st) + 1 }); st = null; } });
+    if (st !== null && YEARS.length - YEARS.indexOf(st) >= min) out.push({ id, from: st, to: LAST, n: YEARS.length - YEARS.indexOf(st), live: true }); });
+  return out.sort((a, b) => b.n - a.n || a.from - b.from);
+}
+const streakList = (y, kind) => Object.entries(D.streaks?.[y] || {}).map(([id, s]) => ({ id, y, n: kind ? s[3] : s[0], from: kind ? s[4] : s[1], to: kind ? s[5] : s[2] })).sort((a, b) => b.n - a.n);
+// 'May 12–27' or 'Apr 26 – May 13'.
+const mdRange = (a, b) => a.slice(0, 2) === b.slice(0, 2) ? `${mdStr(a)}–${+b.split('-')[1]}` : `${mdStr(a)} – ${mdStr(b)}`;
+const streakRow = s => tr([tsLink(s.id, s.y), [s.n], `<span style="white-space:nowrap">${mdRange(s.from, s.to)}, ${yLink(s.y)}</span>`]);
+function turnarounds(y) {
+  const i = YEARS.indexOf(y); if (i < 1) return [];
+  return Object.keys(D.seasons[y].teams).filter(id => tSeason(id, YEARS[i - 1])).map(id => ({ id, y, d: winPct(id, y) - winPct(id, YEARS[i - 1]), a: tSeason(id, YEARS[i - 1]), b: tSeason(id, y) })).sort((a, b) => b.d - a.d);
+}
+const turnRow = t => tr([tsLink(t.id, t.y), `<span style="white-space:nowrap">${t.a.w}–${t.a.l} → ${t.b.w}–${t.b.l}</span>`, [(t.d > 0 ? '+' : '') + (t.d * 1000).toFixed(0)]]);
+// Hometown heroes: players born in a club's own city, by WAR with that club.
+function hometown() {
+  const out = [];
+  Object.entries(T).forEach(([tid, t]) => {
+    const c = {}; ALLBAT.filter(([, r]) => r[B.t] === +tid).forEach(([p, r]) => { c[p] = (c[p] || 0) + r[B.war]; }); ALLPIT.filter(([, r]) => r[Q.t] === +tid).forEach(([p, r]) => { c[p] = (c[p] || 0) + r[Q.war]; });
+    Object.entries(c).forEach(([p, w]) => { const bc = D.cities[P[p]?.city]; if (bc && bc[0] === t.city && bc[2] === t.nation) out.push({ p, tid, w }); });
+  });
+  return out.sort((a, b) => b.w - a.w);
+}
+function seasonStories(y) {
+  const i = YEARS.indexOf(y), prev = YEARS[i - 1], s = D.seasons[y].teams, items = [];
+  const ws = streakList(y, 0)[0], ls = streakList(y, 1)[0];
+  if (ws) items.push(`<b>Hot streak:</b> the ${tsLink(ws.id, y)} won ${ws.n} straight (${mdRange(ws.from, ws.to)}).`);
+  if (ls) items.push(`<b>Cold streak:</b> the ${tsLink(ls.id, y)} lost ${ls.n} in a row (${mdRange(ls.from, ls.to)}).`);
+  const tu = turnarounds(y);
+  if (tu.length) { items.push(`<b>Turnaround:</b> the ${tsLink(tu[0].id, y)} went from ${tu[0].a.w}–${tu[0].a.l} to ${tu[0].b.w}–${tu[0].b.l}.`); const c = tu[tu.length - 1]; items.push(`<b>Collapse:</b> the ${tsLink(c.id, y)} fell from ${c.a.w}–${c.a.l} to ${c.b.w}–${c.b.l}.`); }
+  const c = champOf(y);
+  if (c) { const before = titlesOf(c, y).length; items.push(before === 1 ? `<b>First title:</b> the ${tsLink(c, y)} won their first championship.` : `<b>Title No. ${before}:</b> the ${tsLink(c, y)} won their ${ORD(before)} championship${tSeason(c, prev)?.champ ? ', back to back' : ''}.`); }
+  Object.keys(s).filter(id => s[id].pos === 1).forEach(id => { const r = runsOf((t, x) => tSeason(t, x)?.pos === 1, 3).find(q => q.id === id && q.from <= y && q.to >= y); if (r && YEARS.indexOf(y) - YEARS.indexOf(r.from) + 1 >= 3) items.push(`<b>Dynasty:</b> the ${tsLink(id, y)} won the ${dLink(s[id].sub, s[id].div, 0)} Division for the ${ORD(YEARS.indexOf(y) - YEARS.indexOf(r.from) + 1)} straight season.`); });
+  Object.keys(s).filter(id => s[id].po).forEach(id => { const back = YEARS.slice(0, i).filter(x => tSeason(id, x)); const lastPo = back.filter(x => tSeason(id, x).po).pop(); if (!lastPo && back.length) items.push(`<b>First postseason:</b> the ${tsLink(id, y)} made it for the first time, in their ${ORD(back.length + 1)} season.`); else if (lastPo && YEARS.indexOf(y) - YEARS.indexOf(lastPo) > 3) items.push(`<b>Drought over:</b> the ${tsLink(id, y)} reached the postseason for the first time since ${yLink(lastPo)}.`); });
+  const mv = D.awards.filter(a => a[1] === y && a[3] === 'mvp' && a[4] === 1);
+  mv.forEach(a => { const n = D.awards.filter(x => x[0] === a[0] && x[3] === 'mvp' && x[4] === 1 && x[1] <= y).length; if (n > 1) items.push(`<b>Again:</b> ${pLink(a[0])} won the ${aLink('mvp', 'MVP')} award for the ${ORD(n)} time.`); if (tSeason(a[6], y)?.champ) items.push(`<b>MVP and champion:</b> ${pLink(a[0])} won the ${aLink('mvp', 'MVP')} and the title with the ${tsLink(a[6], y)}.`); });
+  return items.length ? `<ul class="stories">${items.map(x => `<li>${x}</li>`).join('')}</ul>` : '<p>No storylines yet.</p>';
+}
+function storylines() {
+  const dyn = runsOf((id, y) => tSeason(id, y)?.pos === 1, 3), pos = runsOf((id, y) => tSeason(id, y)?.po, 4);
+  const repeat = runsOf((id, y) => tSeason(id, y)?.champ, 2);
+  const drought = Object.keys(T).map(id => { const ys = YEARS.filter(y => tSeason(id, y)), lp = ys.filter(y => tSeason(id, y).po).pop(); return { id, n: lp ? ys.length - 1 - ys.indexOf(lp) : ys.length, lp }; }).filter(d => d.n >= 3).sort((a, b) => b.n - a.n);
+  const never = Object.keys(T).filter(id => !titlesOf(id).length).length;
+  const allW = D.gameYears.flatMap(y => streakList(y, 0)).sort((a, b) => b.n - a.n).slice(0, 10), allL = D.gameYears.flatMap(y => streakList(y, 1)).sort((a, b) => b.n - a.n).slice(0, 10);
+  const turns = YEARS.flatMap(turnarounds), up = turns.slice().sort((a, b) => b.d - a.d).slice(0, 10), down = turns.slice().sort((a, b) => a.d - b.d).slice(0, 10);
+  // Award races: most top-three finishes without a win, and repeat winners.
+  const races = {}; D.awards.filter(a => ['mvp', 'cy'].includes(a[3])).forEach(a => { const k = a[0] + '-' + a[3]; (races[k] = races[k] || { p: a[0], k: a[3], top: 0, won: 0 }); races[k].top++; if (a[4] === 1) races[k].won++; });
+  const close = Object.values(races).filter(r => !r.won && r.top > 1).sort((a, b) => b.top - a.top).slice(0, 10);
+  const multi = Object.values(races).filter(r => r.won > 1).sort((a, b) => b.won - a.won);
+  const hh = hometown().slice(0, 15);
+  const runRow = r => tr([tLink(r.id), [r.n], `${yLink(r.from)}–${yLink(r.to)}${r.live ? ' <b>(active)</b>' : ''}`]);
+  page('Storylines', `What the numbers say, ${FIRST}–${LAST}`, `<p class="lede">The stories of the ${esc(D.league.name)}, read from its numbers alone: the dynasties and the droughts, the streaks, the turnarounds, the award races and the players who starred for their hometown club. Each <a href="#seasons">season page</a> has its own storylines.</p>`
+    + toc([['dy', 'Dynasties'], ['dr', 'Droughts'], ['sk', 'Streaks'], ['tu', 'Turnarounds and collapses'], ['ar', 'Award races'], ['ht', 'Hometown heroes']])
+    + h2('dy', 'Dynasties') + `<h3>Consecutive division titles</h3>` + (dyn.length ? table(['Club', 'Titles', 'Seasons'], dyn.map(runRow)) : '<p>No club has won three in a row yet.</p>')
+    + `<h3>Consecutive postseasons</h3>` + (pos.length ? table(['Club', 'Postseasons', 'Seasons'], pos.map(runRow)) : '<p>None of four or more yet.</p>')
+    + `<h3>Repeat champions</h3>` + (repeat.length ? table(['Club', 'Titles in a row', 'Seasons'], repeat.map(runRow)) : '<p>No club has won back-to-back titles yet.</p>')
+    + h2('dr', 'Droughts') + `<p>${plural(never, 'club')} of ${Object.keys(T).length} have never won the championship. The longest current runs without a postseason appearance:</p>` + table(['Club', 'Seasons', 'Last postseason'], drought.slice(0, 15).map(d => tr([tLink(d.id), [d.n], d.lp ? yLink(d.lp) : '<b>never</b>'])))
+    + h2('sk', 'Streaks') + (D.gameYears.length ? `<div class="cols wide">${table(['Longest winning streaks', 'W', 'When'], allW.map(streakRow))}${table(['Longest losing streaks', 'L', 'When'], allL.map(streakRow))}</div><p class="muted" style="font-size:12.5px">Regular season, from ${D.gameYears[0]} on.</p>` : '<p>Streaks are counted from the first season of game data.</p>')
+    + h2('tu', 'Turnarounds and collapses') + `<div class="cols wide">${table(['Biggest turnarounds', 'Records', 'Pct'], up.map(turnRow))}${table(['Biggest collapses', 'Records', 'Pct'], down.map(turnRow))}</div><p class="muted" style="font-size:12.5px">Change in winning percentage from one season to the next, in points (.001).</p>`
+    + h2('ar', 'Award races') + `<div class="cols wide">${table(['Repeat winners', 'Award', 'Wins'], multi.map(r => tr([pLink(r.p), aLink(r.k), [r.won]])))}${table(['Always a finalist', 'Award', 'Top 3, no win'], close.map(r => tr([pLink(r.p), aLink(r.k), [r.top]])))}</div>`
+    + h2('ht', 'Hometown heroes') + `<p>Players born in the city of the club they played for, by wins above replacement with that club.</p>` + (hh.length ? table(['Player', 'Hometown club', 'Born', 'WAR with the club'], hh.map(h => tr([pLink(h.p), tLink(h.tid), placeHtml(P[h.p].city), [h.w.toFixed(1)]]))) : '<p>None yet.</p>'));
+}
+
+// Derbies and families in the search box.
+INDEX.push(...[...DERBY_NATIONS.map(n => [derbyName(n), `#derby-${n}`, 'Derby']), ...FAMILIES.map(f => [`${f.name} family`, `#family-${f.slug}`, 'Family'])].map(x => Object.assign(x, { k: norm(x[0]) })));
 
 // ---------- router ----------
 function route() {
   const h = location.hash.slice(1) || 'home';
   const [k, ...rest] = h.split('-'), v = rest.join('-');
   try {
-    ({ home, seasons: seasonsIndex, teams: teamsIndex, logos: logosIndex, rivalries: rivalriesIndex, divisions: () => divisionsIndex(), managers: managersIndex, nations: nationsIndex, players: playersIndex, awards: awardsIndex, champions, records }[h] || (() => {
+    ({ home, seasons: seasonsIndex, teams: teamsIndex, logos: logosIndex, rivalries: rivalriesIndex, divisions: () => divisionsIndex(), managers: managersIndex, nations: nationsIndex, derbies: derbiesIndex, watch: watchIndex, families: familiesIndex, storylines, players: playersIndex, awards: awardsIndex, champions, records }[h] || (() => {
       if (k === 'season') return season(+v);
       if (k === 'team' && v.endsWith('-logo')) { team(v.slice(0, -5)); const el = document.getElementById('lg'); if (el) el.scrollIntoView(); return; }
       if (k === 'team' && /^\d+-\d{4}$/.test(v)) { const [tid, yy] = v.split('-'); return teamSeason(tid, +yy); }
@@ -915,6 +1102,8 @@ function route() {
       if (k === 'rivalry') return rivalry(v);
       if (k === 'division') return division(v);
       if (k === 'm') return manager(v);
+      if (k === 'derby') return derby(v);
+      if (k === 'family') return family(v);
       if (k === 'nation') return nation(v);
       if (k === 'divisions' && /^\d+$/.test(v)) return divisionsIndex(+v);
       if (k === 'award') return award(v);
