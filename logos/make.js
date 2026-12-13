@@ -922,6 +922,73 @@ const LOGOS = {
     <text x="250" y="476" ${KO} font-size="22" fill="${P}" text-anchor="middle" letter-spacing="6">평양 · 1871</text>`;
   } },
 
+  // ---------- Latin America: bold winter-league roundels, a mascot in the middle and Spanish or Portuguese lettering ----------
+  // Buenos Aires Gauchos: a gaucho's hat and neckerchief on a baseball, before the Sun of May.
+  'buenos_aires_gauchos.png': { colors: ['#791730', '#FFE300'],
+    about: "The gaucho, the horseman of the Argentine pampas, is the country's folk hero. His flat-brimmed hat and neckerchief sit on a baseball with his boleadoras behind, before the Sun of May from Argentina's flag, in a roundel lettered in Spanish like those of Latin American winter-league clubs.",
+    svg: () => {
+    const M = '#791730', Y = '#FFE300', G = '#F2B705', K = '#1a1a1a', R = '#C8102E';
+    let sun = '';
+    for (let i = 0; i < 32; i++) {
+      const a = i * 11.25 * Math.PI / 180, wavy = i % 2;
+      const p = (r, o) => `${(250 + r * Math.cos(a) + o * Math.cos(a + Math.PI / 2)).toFixed(1)},${(262 + r * Math.sin(a) + o * Math.sin(a + Math.PI / 2)).toFixed(1)}`;
+      sun += wavy ? `<path d="M${p(100, 0)} Q${p(118, 8)} ${p(130, 0)} T${p(152, 0)}" fill="none" stroke="${G}" stroke-width="5" stroke-linecap="round"/>` : `<polygon points="${p(100, -7)} ${p(158, 0)} ${p(100, 7)}" fill="${G}"/>`;
+    }
+    return `<circle cx="250" cy="250" r="240" fill="${Y}"/><circle cx="250" cy="250" r="230" fill="${M}"/>
+    <circle cx="250" cy="250" r="166" fill="#FFF8E1" stroke="${Y}" stroke-width="8"/>
+    ${ring('BUENOS AIRES', 190, { size: 38, spacing: 6, fill: Y })}${ring('GAUCHOS', 190, { size: 40, bottom: true, spacing: 12, fill: Y })}
+    ${star(60, 250, 12, '#fff')}${star(440, 250, 12, '#fff')}
+    <clipPath id="bac"><circle cx="250" cy="250" r="160"/></clipPath><g clip-path="url(#bac)">${sun}</g>
+    <path d="M150,330 C176,300 214,320 222,350 M350,330 C324,300 286,320 278,350" fill="none" stroke="#7A5A3A" stroke-width="5"/>
+    <circle cx="146" cy="336" r="13" fill="#7A5A3A" stroke="${K}" stroke-width="3"/><circle cx="354" cy="336" r="13" fill="#7A5A3A" stroke="${K}" stroke-width="3"/>
+    ${baseball(250, 280, 78, K)}
+    <path d="M214,350 C232,370 268,370 286,350 L276,384 L250,372 L224,384 Z" fill="${R}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    <ellipse cx="250" cy="214" rx="122" ry="24" fill="${K}"/>
+    <path d="M196,212 C198,176 214,160 250,160 C286,160 302,176 304,212 Z" fill="${K}"/>
+    <path d="M198,200 C230,208 270,208 302,200" fill="none" stroke="${M}" stroke-width="8"/>`;
+  } },
+
+  // São Paulo Jaguares: a jaguar's head, the big cat of Brazil's forests.
+  'são_paulo_jaguares.png': { colors: ['#B50514', '#111111'],
+    about: "The jaguar, the onça-pintada, is the largest cat in the Americas and the king of Brazil's forests. Its spotted head fills a roundel lettered in Portuguese, in the São Paulo club's red and black.",
+    svg: () => {
+    const R = '#B50514', K = '#111', F = '#E8A33D', L = '#F6D9A0', W = '#fff';
+    const ros = (x, y, s = 1) => `<g transform="translate(${x} ${y}) scale(${s})">${[20, 110, 200, 290].map(d => `<ellipse cx="${(9 * Math.cos(d * Math.PI / 180)).toFixed(1)}" cy="${(9 * Math.sin(d * Math.PI / 180)).toFixed(1)}" rx="5" ry="3.2" fill="${K}" transform="rotate(${d + 90} ${(9 * Math.cos(d * Math.PI / 180)).toFixed(1)} ${(9 * Math.sin(d * Math.PI / 180)).toFixed(1)})"/>`).join('')}<circle r="4" fill="#C97A28"/></g>`;
+    return `<circle cx="250" cy="250" r="240" fill="${K}"/><circle cx="250" cy="250" r="230" fill="${R}"/>
+    <circle cx="250" cy="250" r="166" fill="#FFF3E2" stroke="${K}" stroke-width="8"/>
+    ${ring('SÃO PAULO', 190, { size: 42, spacing: 10 })}${ring('JAGUARES · 1871', 190, { size: 32, bottom: true, spacing: 6 })}
+    ${star(60, 250, 12, K)}${star(440, 250, 12, K)}
+    <circle cx="186" cy="178" r="22" fill="${F}" stroke="${K}" stroke-width="5"/><circle cx="186" cy="178" r="10" fill="${K}"/>
+    <circle cx="314" cy="178" r="22" fill="${F}" stroke="${K}" stroke-width="5"/><circle cx="314" cy="178" r="10" fill="${K}"/>
+    <path d="M250,160 C326,160 356,210 352,262 C348,318 304,362 250,368 C196,362 152,318 148,262 C144,210 174,160 250,160 Z" fill="${F}" stroke="${K}" stroke-width="6"/>
+    <path d="M250,262 C226,262 200,282 200,312 C200,340 222,356 250,358 C278,356 300,340 300,312 C300,282 274,262 250,262 Z" fill="${L}"/>
+    ${ros(196, 206)}${ros(250, 192)}${ros(304, 206)}${ros(178, 248, 0.9)}${ros(322, 248, 0.9)}${ros(222, 222, 0.7)}${ros(278, 222, 0.7)}${ros(182, 296, 0.8)}${ros(318, 296, 0.8)}
+    <path d="M204,246 L236,254 L228,266 C218,266 208,258 204,246 Z M296,246 L264,254 L272,266 C282,266 292,258 296,246 Z" fill="#F2B233" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="226" cy="257" r="4" fill="${K}"/><circle cx="274" cy="257" r="4" fill="${K}"/>
+    <path d="M232,286 H268 L250,306 Z" fill="${K}"/>
+    <path d="M250,306 V318 M250,318 C240,330 222,330 214,320 M250,318 C260,330 278,330 286,320" fill="none" stroke="${K}" stroke-width="5" stroke-linecap="round"/>
+    <path d="M226,326 L230,342 L236,328 M274,326 L270,342 L264,328" fill="${W}" stroke="${K}" stroke-width="2"/>
+    ${[[214, 300], [206, 310], [218, 312], [286, 300], [294, 310], [282, 312]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="2.5" fill="${K}"/>`).join('')}`;
+  } },
+
+  // Dallas Rangers: the star-in-a-circle badge of the Texas Rangers lawmen, with a script wordmark.
+  'dallas_rangers.png': { colors: ['#005933', '#D8C18D'],
+    about: "The Texas Rangers, the oldest state law-enforcement agency in North America, wore a five-pointed star cut into a silver circle, the cinco peso badge. It hangs above a script wordmark with a tail, in the style of classic American baseball marks.",
+    svg: () => {
+    const GN = '#005933', T = '#D8C18D', S = '#C8CDD2', SD = '#7C858C', K = '#1a1a1a';
+    let rim = '';
+    for (let i = 0; i < 36; i++) { const a = i * 10 * Math.PI / 180; rim += `<circle cx="${(250 + 104 * Math.cos(a)).toFixed(1)}" cy="${(196 + 104 * Math.sin(a)).toFixed(1)}" r="4" fill="${SD}"/>`; }
+    return `<circle cx="250" cy="196" r="114" fill="${S}" stroke="${K}" stroke-width="6"/>${rim}
+    <circle cx="250" cy="196" r="92" fill="${GN}" stroke="${K}" stroke-width="4"/>
+    ${star(250, 200, 84, S).replace('/>', ` stroke="${K}" stroke-width="5" stroke-linejoin="round"/>`)}
+    ${star(250, 200, 60, '#E4E7EA')}
+    ${ring('DALLAS', 128, { cy: 196, size: 40, fill: GN, spacing: 14 })}
+    <text x="246" y="384" font-family="DejaVu Serif, serif" font-style="italic" font-weight="bold" font-size="112" fill="${T}" text-anchor="middle" stroke="${GN}" stroke-width="14" paint-order="stroke" transform="rotate(-6 250 360)">Rangers</text>
+    <path d="M100,404 C200,430 316,420 420,376" fill="none" stroke="${GN}" stroke-width="22" stroke-linecap="round" transform="rotate(-6 250 360)"/>
+    <path d="M100,404 C200,430 316,420 420,376" fill="none" stroke="${T}" stroke-width="11" stroke-linecap="round" transform="rotate(-6 250 360)"/>
+    <text x="250" y="460" ${SANS} font-size="22" fill="${GN}" text-anchor="middle" letter-spacing="8">EST. 1871</text>`;
+  } },
+
 };
 
 async function main() {
