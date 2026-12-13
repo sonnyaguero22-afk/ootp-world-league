@@ -193,6 +193,8 @@ if (PO && fixtures.length && fixtures.every(f => f.finished === '1') && n(PO.win
   }
 }
 
+// OOTP lists its All-Star squads as teams of the league; keep only clubs that played a season.
+Object.keys(teams).forEach(id => { if (!Object.values(seasons).some(s => s.teams[id])) delete teams[id]; });
 const data = {
   league: { name: league.name, abbr: league.abbr, logo: league.logo_file_name, year, games: n(league.rules_schedule_games_per_team),
     awardNames: { mvp: league.mvp_award_name, cy: league.pitcher_award_name, roy: league.rookie_award_name, glove: league.defense_award_name } },
