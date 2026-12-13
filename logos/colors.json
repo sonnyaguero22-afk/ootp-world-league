@@ -194,5 +194,25 @@
  "monterrey_sultanes.png": [
   "#155918",
   "#FFC001"
+ ],
+ "panama_city_canaleros.png": [
+  "#008253",
+  "#FFFFFF"
+ ],
+ "san_juan_senadores.png": [
+  "#1E1E9E",
+  "#C0C0C0"
+ ],
+ "havana_industriales.png": [
+  "#111111",
+  "#FFFFFF"
+ ],
+ "managua_volcanes.png": [
+  "#A10D0D",
+  "#111111"
+ ],
+ "santo_domingo_tigres.png": [
+  "#111111",
+  "#FFC001"
  ]
 }

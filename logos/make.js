@@ -135,6 +135,18 @@ function latBadge(main, accent, light, city, nick, art, shape = 'round') {
     <text x="250" y="80" ${SANS} font-size="18" fill="#fff" text-anchor="middle" letter-spacing="4">1871</text>
     ${banner(290)}<text x="250" y="414" ${SANS} font-size="17" fill="#fff" text-anchor="middle" letter-spacing="1">${city}</text>`;
   }
+  if (shape === 'gear') {
+    let g = '';
+    for (let i = 0; i < 24; i++) { const a0 = (i * 15 - 4) * Math.PI / 180, a1 = (i * 15 + 4) * Math.PI / 180, b0 = (i * 15 + 7.5 - 4) * Math.PI / 180, b1 = (i * 15 + 7.5 + 4) * Math.PI / 180;
+      const p = (a, r) => `${(250 + r * Math.cos(a)).toFixed(1)},${(250 + r * Math.sin(a)).toFixed(1)}`; g += `${p(a0, 240)} ${p(a1, 240)} ${p(b0, 214)} ${p(b1, 214)} `; }
+    return `<polygon points="${g}" fill="${accent}" stroke="#111" stroke-width="5" stroke-linejoin="round"/>
+    <circle cx="250" cy="250" r="204" fill="${main}"/>
+    <circle cx="250" cy="250" r="150" fill="${light}" stroke="${accent}" stroke-width="7"/>
+    ${ring(city, 172, { size: 34, spacing: 10, fill: '#fff' })}
+    <clipPath id="${id}"><circle cx="250" cy="250" r="146"/></clipPath>
+    <g clip-path="url(#${id})"><g transform="translate(250 250) scale(0.92) translate(-250 -250)">${art}</g></g>
+    ${banner()}`;
+  }
   if (shape === 'free') {
     return `${art}${banner(340)}
     <text x="250" y="470" ${SERIF} font-size="30" fill="${main}" text-anchor="middle" letter-spacing="4" stroke="#fff" stroke-width="6" paint-order="stroke"${city.length > 10 ? ' textLength="330" lengthAdjust="spacingAndGlyphs"' : ''}>${city}</text>`;
@@ -1100,6 +1112,88 @@ const LOGOS = {
     <path d="M320,170 L336,192 L326,196 L344,214 L352,214 Z M176,214 L190,226 L182,230 Z" fill="#fff" opacity="0.6"/>
     <rect x="80" y="314" width="340" height="110" fill="#6B8F4E"/>
 `, 'crown');
+  } },
+
+  // ---------- Caribbean ----------
+  // Panama City Canaleros: a ship in the locks of the Panama Canal.
+  'panama_city_canaleros.png': { colors: ['#008253', '#FFFFFF'],
+    about: "Canalero means canal man, for the Panama Canal that joins the Atlantic and the Pacific. A ship rides between the great steel gates of a canal lock.",
+    svg: () => {
+    const GN = '#008253', K = '#1a1a1a', W = '#fff', WT = '#2B6CB0', C = '#7C858C';
+    return latBadge(GN, '#F2C200', '#EAF4FB', 'PANAMÁ', 'Canaleros', `
+    <rect x="60" y="230" width="380" height="200" fill="#B9C2CC"/>
+    <rect x="120" y="236" width="260" height="200" fill="${WT}"/>
+    <path d="M120,236 L178,300 L120,330 Z M380,236 L322,300 L380,330 Z" fill="${C}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M176,250 H328 L314,290 H190 Z" fill="#C8102E" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    <rect x="214" y="214" width="64" height="38" fill="${W}" stroke="${K}" stroke-width="4"/><rect x="226" y="222" width="10" height="10" fill="${WT}"/><rect x="244" y="222" width="10" height="10" fill="${WT}"/><rect x="262" y="222" width="10" height="10" fill="${WT}"/>
+    <rect x="240" y="186" width="14" height="30" fill="${K}"/>
+    <path d="M120,300 Q140,292 160,300 T200,300 T240,300 T280,300 T320,300 T360,300 T380,300" fill="none" stroke="${W}" stroke-width="4"/>`, 'shield');
+  } },
+
+  // San Juan Senadores: a garita, the round sentry box on the walls of Old San Juan.
+  'san_juan_senadores.png': { colors: ['#1E1E9E', '#C0C0C0'],
+    about: "The garita, a round stone sentry box with a domed roof, stands on the Spanish walls of Old San Juan and is the symbol of Puerto Rico. One looks out to sea from the city wall.",
+    svg: () => {
+    const N = '#1E1E9E', ST = '#E8D9B8', SD = '#B89B6A', K = '#1a1a1a';
+    return latBadge(N, '#C0C0C0', '#EAF4FB', 'SAN JUAN', 'Senadores', `
+    <rect x="80" y="250" width="340" height="180" fill="#3A7BD5"/>
+    <path d="M80,300 H420 V430 H80 Z" fill="${ST}" stroke="${K}" stroke-width="4"/>
+    ${[100, 150, 200, 300, 350, 400].map(x => `<rect x="${x - 14}" y="284" width="28" height="20" fill="${ST}" stroke="${K}" stroke-width="3"/>`).join('')}
+    <path d="M206,300 V200 H294 V300 Z" fill="${ST}" stroke="${K}" stroke-width="4"/>
+    <path d="M198,204 H302 L294,190 H206 Z" fill="${SD}" stroke="${K}" stroke-width="3"/>
+    <path d="M210,190 C210,140 290,140 290,190 Z" fill="${ST}" stroke="${K}" stroke-width="4"/>
+    <circle cx="250" cy="134" r="8" fill="${SD}" stroke="${K}" stroke-width="3"/>
+    <rect x="236" y="222" width="28" height="48" rx="14" fill="${K}"/>
+    <path d="M206,330 L294,330 L320,360 H180 Z" fill="${SD}" stroke="${K}" stroke-width="3"/>`);
+  } },
+
+  // Havana Industriales: the Morro lighthouse inside a factory cog.
+  'havana_industriales.png': { colors: ['#111111', '#FFFFFF'],
+    about: "Industriales means the industrial workers, and the badge is a factory cog. Inside it stands the lighthouse of the Morro Castle, which has guarded the entrance to Havana's harbour since the Spanish built the fortress in the 1590s.",
+    svg: () => {
+    const K = '#111', R = '#C8102E', ST = '#E6D3A8', W = '#fff';
+    return latBadge(K, '#1F5FBF', '#EAF4FB', 'LA HABANA', 'Industriales', `
+    <path d="M140,170 L180,100 M140,200 L120,150" stroke="#F2E27A" stroke-width="10" stroke-linecap="round" opacity="0"/>
+    <path d="M330,180 L420,140 L420,220 Z" fill="#FFF3A0" opacity="0.8"/>
+    <rect x="80" y="300" width="340" height="130" fill="#3A7BD5"/>
+    <path d="M90,320 L130,268 H210 L232,300 L268,300 L290,268 H380 L410,320 Z" fill="${ST}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M238,300 V160 H276 V300 Z" fill="${W}" stroke="${K}" stroke-width="4"/>
+    <rect x="238" y="196" width="38" height="14" fill="${R}"/><rect x="238" y="232" width="38" height="14" fill="${R}"/><rect x="238" y="268" width="38" height="14" fill="${R}"/>
+    <rect x="232" y="146" width="50" height="16" fill="${K}"/>
+    <rect x="240" y="120" width="34" height="28" fill="#FFE14D" stroke="${K}" stroke-width="4"/>
+    <path d="M236,122 L257,100 L278,122 Z" fill="${K}"/>`, 'gear');
+  } },
+
+  // Managua Volcanes: Momotombo smoking over Lake Managua.
+  'managua_volcanes.png': { colors: ['#A10D0D', '#111111'],
+    about: "Momotombo, the perfect cone of a volcano that still smokes, rises over the northern shore of Lake Managua and is the best-known sight of Nicaragua's volcano country.",
+    svg: () => {
+    const R = '#A10D0D', K = '#111', V = '#3B2A26', O = '#F37A03';
+    return latBadge(K, R, '#FFE9D6', 'MANAGUA', 'Volcanes', `
+    <g fill="#8D8D99"><circle cx="252" cy="136" r="20"/><circle cx="234" cy="114" r="22"/><circle cx="262" cy="94" r="18"/></g>
+    <path d="M70,320 L196,190 C210,176 230,168 236,162 H266 C272,168 290,176 304,190 L430,320 Z" fill="${V}"/>
+    <path d="M236,162 H266 L262,186 L252,176 L246,192 L238,180 Z" fill="${O}"/>
+    <path d="M250,184 C246,220 262,246 254,286" fill="none" stroke="${O}" stroke-width="7" stroke-linecap="round"/>
+    <rect x="60" y="310" width="380" height="140" fill="#3A7BD5"/>
+    <path d="M70,330 Q90,322 110,330 T150,330 T190,330 T230,330 T270,330 T310,330 T350,330 T390,330 T430,330" fill="none" stroke="#fff" stroke-width="4"/>`, 'diamond');
+  } },
+
+  // Santo Domingo Tigres: a roaring tiger's head.
+  'santo_domingo_tigres.png': { colors: ['#111111', '#FFC001'],
+    about: "A roaring tiger's head in black and gold for the Tigres of Santo Domingo, the oldest city founded by Europeans in the Americas, on a frameless mark lettered in Spanish like the clubs of Dominican winter ball.",
+    svg: () => {
+    const K = '#111', O = '#F28C1B', W = '#fff', Y = '#FFC001';
+    const stripe = (d) => `<path d="${d}" fill="${K}"/>`;
+    return latBadge(K, Y, '#fff', 'SANTO DOMINGO', 'Tigres', `
+    <path d="M150,120 L176,70 L214,110 Z M350,120 L324,70 L286,110 Z" fill="${O}" stroke="${K}" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M250,84 C330,84 372,138 370,206 C368,270 330,318 250,334 C170,318 132,270 130,206 C128,138 170,84 250,84 Z" fill="${O}" stroke="${K}" stroke-width="7"/>
+    ${stripe('M250,90 L240,130 L250,146 L260,130 Z')}${stripe('M150,170 L196,186 L150,196 Z')}${stripe('M350,170 L304,186 L350,196 Z')}${stripe('M140,226 L184,232 L146,250 Z')}${stripe('M360,226 L316,232 L354,250 Z')}
+    <path d="M196,234 C210,214 232,214 240,234 C240,258 220,272 196,234 Z M304,234 C290,214 268,214 260,234 C260,258 280,272 304,234 Z" fill="${W}"/>
+    <path d="M186,212 L238,226 L228,246 C210,246 194,232 186,212 Z M314,212 L262,226 L272,246 C290,246 306,232 314,212 Z" fill="#FFE14D" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="222" cy="232" r="5" fill="${K}"/><circle cx="278" cy="232" r="5" fill="${K}"/>
+    <path d="M232,254 H268 L250,272 Z" fill="${K}"/>
+    <path d="M206,282 C220,276 280,276 294,282 C292,316 274,330 250,330 C226,330 208,316 206,282 Z" fill="#8B1A1A" stroke="${K}" stroke-width="5"/>
+    <path d="M214,284 L222,302 L230,284 M286,284 L278,302 L270,284" fill="${W}" stroke="${K}" stroke-width="2"/>`, 'free');
   } },
 
 };
