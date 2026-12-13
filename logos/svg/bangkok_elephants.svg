@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20.2 13.2 459.6 459.6" width="500" height="500"><g id="art"><path d="M250,56 C228,100 160,176 88,226 L104,234 V430 Q104,452 126,452 H374 Q396,452 396,430 V234 L412,226 C340,176 272,100 250,56 Z" fill="#D4AF37" transform="translate(250 254) scale(1.06) translate(-250 -254)"></path>
+    <path d="M250,56 C228,100 160,176 88,226 L104,234 V430 Q104,452 126,452 H374 Q396,452 396,430 V234 L412,226 C340,176 272,100 250,56 Z" fill="#233F94"></path>
+    <path d="M250,56 c-6,-14 -2,-30 10,-34 c-4,8 -2,16 4,18" fill="none" stroke="#D4AF37" stroke-width="7" stroke-linecap="round"></path><path d="M88,226 c6,-14 2,-30 -10,-34 c4,8 2,16 -4,18" fill="none" stroke="#D4AF37" stroke-width="7" stroke-linecap="round"></path><path d="M412,226 c-6,-14 -2,-30 10,-34 c-4,8 -2,16 4,18" fill="none" stroke="#D4AF37" stroke-width="7" stroke-linecap="round"></path>
+    <path d="M250,96 C236,124 192,170 150,200 H350 C308,170 264,124 250,96 Z" fill="#B3192C" stroke="#D4AF37" stroke-width="4"></path>
+    <text x="250" y="186" font-family="Loma, sans-serif" font-weight="bold" font-size="24" fill="#D4AF37" text-anchor="middle">กรุงเทพฯ</text>
+    <path d="M120,214 H380" stroke="#D4AF37" stroke-width="5"></path>
+    <ellipse cx="276" cy="306" rx="84" ry="54" fill="#F4F4F0"></ellipse>
+    <rect x="214" y="330" width="28" height="56" rx="8" fill="#F4F4F0"></rect><rect x="248" y="334" width="28" height="52" rx="8" fill="#F4F4F0"></rect>
+    <rect x="300" y="330" width="28" height="56" rx="8" fill="#F4F4F0"></rect><rect x="330" y="326" width="26" height="58" rx="8" fill="#F4F4F0"></rect>
+    <path d="M356,296 C374,300 378,318 372,330" fill="none" stroke="#F4F4F0" stroke-width="6" stroke-linecap="round"></path>
+    <circle cx="196" cy="276" r="44" fill="#F4F4F0"></circle>
+    <path d="M162,288 C146,316 152,350 132,366 C124,372 116,368 118,360" fill="none" stroke="#F4F4F0" stroke-width="22" stroke-linecap="round"></path>
+    <ellipse cx="220" cy="282" rx="26" ry="36" fill="#E3E3DE" stroke="#BDBDB6" stroke-width="3"></ellipse>
+    <path d="M170,304 C160,316 150,320 140,318" fill="none" stroke="#FFF4D6" stroke-width="7" stroke-linecap="round"></path>
+    <circle cx="184" cy="266" r="4" fill="#1a1a1a"></circle>
+    <path d="M250,256 H318 L326,300 H244 Z" fill="#B3192C" stroke="#D4AF37" stroke-width="4" stroke-linejoin="round"></path>
+    <path d="M254,268 H316 M252,288 H322" stroke="#D4AF37" stroke-width="3"></path>
+    <rect x="104" y="392" width="292" height="44" fill="#D4AF37"></rect>
+    <text x="250" y="422" font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="24" fill="#233F94" text-anchor="middle" letter-spacing="4">BANGKOK · 1871</text></g></svg>

@@ -130,5 +130,25 @@
  "riyadh_stallions.png": [
   "#111111",
   "#D8C18D"
+ ],
+ "singapore_merlions.png": [
+  "#560F73",
+  "#111111"
+ ],
+ "mumbai_monsoon.png": [
+  "#008253",
+  "#FFFFFF"
+ ],
+ "jakarta_komodos.png": [
+  "#1D556C",
+  "#FFC001"
+ ],
+ "bangkok_elephants.png": [
+  "#233F94",
+  "#E6E6E6"
+ ],
+ "manila_typhoons.png": [
+  "#32939C",
+  "#1E1E9E"
  ]
 }

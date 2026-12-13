@@ -99,8 +99,8 @@ function gulfBadge(main, gold, arabic, english, field, art) {
   for (let i = 0; i < 40; i++) { const a = i * 2 * Math.PI / 40; lattice += rubElHizb(250 + 222 * Math.cos(a), 250 + 222 * Math.sin(a), 7, 'none', gold, 2); }
   return `<circle cx="250" cy="250" r="244" fill="${gold}"/><circle cx="250" cy="250" r="236" fill="${main}"/>${lattice}
     <circle cx="250" cy="250" r="208" fill="${main}" stroke="${gold}" stroke-width="3"/>
-    <defs><path id="${id}t" d="M${250 - 178},250 A178,178 0 0 1 ${250 + 178},250"/><path id="${id}b" d="M${250 - 178},250 A178,178 0 0 0 ${250 + 178},250"/></defs>
-    <text font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="44" fill="#fff" text-anchor="middle"><textPath href="#${id}t" startOffset="50%">${arabic}</textPath></text>
+    <defs><path id="${id}t" d="M${250 - 170},250 A170,170 0 0 1 ${250 + 170},250"/><path id="${id}b" d="M${250 - 178},250 A178,178 0 0 0 ${250 + 178},250"/></defs>
+    <text font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="32" fill="#fff" text-anchor="middle"><textPath href="#${id}t" startOffset="50%">${arabic}</textPath></text>
     <text ${SANS} font-size="${english.length > 13 ? 21 : 24}" fill="#fff" text-anchor="middle" letter-spacing="4" dominant-baseline="hanging"><textPath href="#${id}b" startOffset="50%">${english} · 1871</textPath></text>
     ${rubElHizb(70, 250, 13, gold)}${rubElHizb(430, 250, 13, gold)}
     <polygon points="${starPath(250, 254, 156)}" fill="${gold}"/>
@@ -711,6 +711,141 @@ const LOGOS = {
     <path d="M276,190 C296,204 312,224 324,248 M284,196 C300,214 316,236 330,268 M292,206 C308,228 322,256 336,292" fill="none" stroke="${T}" stroke-width="4" stroke-linecap="round" opacity="0.7"/>
     <circle cx="230" cy="214" r="6" fill="${T}"/><ellipse cx="184" cy="284" rx="5" ry="7" fill="${T}"/>
     <path d="M176,300 C186,304 196,302 204,298" stroke="${T}" stroke-width="3" fill="none"/></g></g>`);
+  } },
+
+  // ---------- Southeast and South Asia: each badge takes a shape from local craft ----------
+  // Singapore Merlions: the Merlion, framed as a Peranakan tile.
+  'singapore_merlions.png': { colors: ['#560F73', '#111111'],
+    about: "The Merlion, half lion and half fish, is Singapore's emblem: the lion for Singapura, the lion city, and the fish for its beginnings as a fishing village. The frame is a Peranakan tile, like the bright glazed tiles on the shophouses of Singapore's Straits Chinese families.",
+    svg: () => {
+    const P = '#560F73', K = '#111', C = '#FFF8EC', TL = '#2E9C9A', PK = '#E86F8C', Y = '#F2C200', GN = '#5BAA5B';
+    const corner = (x, y, rot) => `<g transform="translate(${x} ${y}) rotate(${rot})">${[0, 30, 60, 90].map(a => `<ellipse cx="0" cy="-40" rx="13" ry="34" fill="${PK}" stroke="${K}" stroke-width="2" transform="rotate(${a + 90} 0 0)"/>`).join('')}<circle r="22" fill="${Y}" stroke="${K}" stroke-width="2"/></g>`;
+    let mane = '';
+    for (let i = 0; i < 16; i++) { const a = i * 22.5 * Math.PI / 180, r = i % 2 ? 46 : 62; mane += `${(212 + r * Math.cos(a)).toFixed(1)},${(220 + r * Math.sin(a)).toFixed(1)} `; }
+    return `<rect x="40" y="40" width="420" height="420" rx="26" fill="${P}"/>
+    <rect x="58" y="58" width="384" height="384" rx="14" fill="${TL}"/>
+    <rect x="74" y="74" width="352" height="352" rx="8" fill="${C}" stroke="${K}" stroke-width="3"/>
+    <clipPath id="sgc"><rect x="74" y="74" width="352" height="352" rx="8"/></clipPath>
+    <g clip-path="url(#sgc)">${corner(74, 74, 90)}${corner(426, 74, 180)}${corner(426, 426, 270)}${corner(74, 426, 0)}</g>
+    <path d="M120,92 H380" stroke="${GN}" stroke-width="3"/><path d="M120,408 H380" stroke="${GN}" stroke-width="3"/>
+    <text x="250" y="126" ${SERIF} font-size="34" fill="${P}" text-anchor="middle" letter-spacing="5">SINGAPORE</text>
+    <path d="M202,262 C200,330 246,362 296,350 C326,342 342,322 346,296" fill="none" stroke="${K}" stroke-width="62" stroke-linecap="round"/>
+    <path d="M202,262 C200,330 246,362 296,350 C326,342 342,322 346,296" fill="none" stroke="#F1F1EC" stroke-width="54" stroke-linecap="round"/>
+    <path d="M202,280 C204,326 246,350 292,340 C318,334 332,316 336,300" fill="none" stroke="#B9C6CF" stroke-width="22" stroke-dasharray="3 12" stroke-linecap="round"/>
+    <path d="M342,286 L360,236 L370,282 L402,254 L376,300 Z" fill="#F1F1EC" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    ${Array.from({ length: 12 }, (_, i) => { const t = i * 30 * Math.PI / 180; return `<circle cx="${(212 + 42 * Math.cos(t)).toFixed(1)}" cy="${(220 + 42 * Math.sin(t)).toFixed(1)}" r="18" fill="#E6E2D6" stroke="${K}" stroke-width="4"/>`; }).join('')}<circle cx="212" cy="220" r="44" fill="#E6E2D6"/>
+    <circle cx="212" cy="220" r="32" fill="#FAFAF6" stroke="${K}" stroke-width="4"/>
+    <circle cx="200" cy="212" r="4.5" fill="${K}"/><path d="M180,228 C188,240 202,240 210,232" fill="${K}"/>
+    <path d="M182,230 C150,214 132,186 136,156" fill="none" stroke="#5DB7E6" stroke-width="9" stroke-linecap="round" stroke-dasharray="16 9"/>
+    <text x="250" y="398" ${SANS} font-size="20" fill="${P}" text-anchor="middle" letter-spacing="6">MERLIONS · 1871</text>`;
+  } },
+
+  // Mumbai Monsoon: monsoon rain over the Gateway of India, on a cricket-club shield.
+  'mumbai_monsoon.png': { colors: ['#008253', '#FFFFFF'],
+    about: "Mumbai's year turns on the monsoon, which brings most of its rain between June and September. Storm clouds pour over the Gateway of India by the harbour, inside a shield in the style of Indian cricket clubs, with the city's name in Marathi, मुंबई.",
+    svg: () => {
+    const GN = '#008253', G = '#D4AF37', K = '#1a1a1a', ST = '#E9D8B4', SEA = '#2B6CB0';
+    const shield = 'M70,70 L150,54 L250,40 L350,54 L430,70 L420,250 C410,350 340,420 250,462 C160,420 90,350 80,250 Z';
+    let rain = '';
+    for (let i = 0; i < 9; i++) rain += `<path d="M${160 + i * 22},${206 + (i % 3) * 6} l-8,20" stroke="#9FD3F2" stroke-width="4" stroke-linecap="round"/>`;
+    return `<path d="${shield}" fill="${G}" transform="translate(250 251) scale(1.07) translate(-250 -251)"/>
+    <path d="${shield}" fill="${GN}"/>
+    <clipPath id="mmc"><path d="${shield}"/></clipPath>
+    <text x="250" y="104" ${SERIF} font-size="44" fill="${G}" text-anchor="middle" letter-spacing="10">MUMBAI</text>
+    <text x="250" y="138" font-family="FreeSans, FreeSerif, sans-serif" font-size="26" fill="#fff" text-anchor="middle">मुंबई</text>
+    <g clip-path="url(#mmc)">
+      <g fill="#C9D2DA"><circle cx="200" cy="182" r="20"/><circle cx="236" cy="174" r="26"/><circle cx="274" cy="178" r="23"/><circle cx="304" cy="186" r="17"/><rect x="182" y="182" width="140" height="20" rx="10"/></g>
+      ${rain}
+      <rect x="80" y="352" width="340" height="120" fill="${SEA}"/>
+      <path d="M90,360 Q110,350 130,360 T170,360 T210,360 T250,360 T290,360 T330,360 T370,360 T410,360" fill="none" stroke="#fff" stroke-width="4"/>
+    </g>
+    <path d="M178,350 V262 H322 V350 H276 V306 C276,286 264,276 250,276 C236,276 224,286 224,306 V350 Z" fill="${ST}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    <rect x="172" y="250" width="156" height="14" fill="${ST}" stroke="${K}" stroke-width="4"/>
+    ${[184, 216, 284, 316].map(x => `<rect x="${x - 8}" y="222" width="16" height="30" fill="${ST}" stroke="${K}" stroke-width="3"/><path d="M${x - 9},224 C${x - 9},208 ${x + 9},208 ${x + 9},224 Z" fill="${ST}" stroke="${K}" stroke-width="3"/>`).join('')}
+    <path d="M190,280 v54 M310,280 v54" stroke="${K}" stroke-width="3"/>
+    <path d="M128,392 Q250,420 372,392 L364,430 Q250,456 136,430 Z" fill="${G}" stroke="${K}" stroke-width="3"/>
+    <text x="250" y="427" ${SANS} font-size="18" fill="${GN}" text-anchor="middle" letter-spacing="3">MONSOON · 1871</text>`;
+  } },
+
+  // Jakarta Komodos: a Komodo dragon inside a gunungan, the mountain figure of the wayang shadow play.
+  'jakarta_komodos.png': { colors: ['#1D556C', '#FFC001'],
+    about: "The Komodo dragon, the largest lizard on earth, lives only on a few islands of Indonesia. The badge takes the shape of the gunungan, the mountain-shaped figure that opens and closes a Javanese wayang shadow play, edged with kawung, one of the oldest batik patterns.",
+    svg: () => {
+    const T = '#1D556C', G = '#FFC001', K = '#1a1a1a', BR = '#7A6A4F', BD = '#5B4E3A';
+    const gun = 'M250,30 C320,110 420,230 420,350 C420,420 360,446 250,446 C140,446 80,420 80,350 C80,230 180,110 250,30 Z';
+    let kawung = '';
+    const pts = [];
+    for (let t = 0; t <= 1.0001; t += 1 / 26) pts.push(t);
+    const along = t => { const a = Math.PI * (1.08 + 0.84 * t); return null; };
+    for (let i = 0; i < 22; i++) {
+      const a = Math.PI * (0.62 + i * 1.76 / 21), x = 250 + 150 * Math.cos(a) * 1.05, y = 280 + 190 * Math.sin(a) * -1;
+      kawung += `<g transform="translate(${x.toFixed(1)} ${y.toFixed(1)})">${[0, 90, 180, 270].map(r => `<ellipse cx="0" cy="-8" rx="5" ry="8" fill="${G}" transform="rotate(${r + 45})"/>`).join('')}<circle r="2.5" fill="${T}"/></g>`;
+    }
+    return `<path d="${gun}" fill="${G}" transform="translate(250 240) scale(1.07) translate(-250 -240)"/>
+    <path d="${gun}" fill="${T}"/>
+    <clipPath id="jkc"><path d="${gun}"/></clipPath>
+    <g clip-path="url(#jkc)">${kawung}</g>
+    <path d="M250,92 C300,150 360,240 360,320 H140 C140,240 200,150 250,92 Z" fill="#E7F0EF"/>
+    <text x="250" y="190" ${SANS} font-size="18" fill="${T}" text-anchor="middle" letter-spacing="4">1871</text>
+    <g transform="translate(250 278) scale(1.08) translate(-280 -318)">
+    <path d="M140,300 C150,286 176,280 200,284 L250,288 C290,290 330,296 360,310 C390,324 410,320 424,302 C420,332 394,344 360,338 C330,332 300,328 270,328 L220,324 C200,324 180,322 160,318 C148,316 138,310 140,300 Z" fill="${BR}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    ${[['200,320', '190,348', '174,354'], ['224,322', '236,348', '252,352'], ['300,326', '290,352', '274,358'], ['322,328', '336,354', '352,356']].map(p => `<path d="M${p.join(' L')}" fill="none" stroke="${BR}" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>`).join('')}
+    <path d="M170,300 c6,-4 12,-4 18,0 M200,298 c6,-4 12,-4 18,0 M232,300 c6,-4 12,-4 18,0 M266,302 c6,-4 12,-4 18,0 M300,306 c6,-4 12,-4 18,0 M334,314 c6,-4 12,-4 18,0" fill="none" stroke="${BD}" stroke-width="3"/>
+    <circle cx="160" cy="294" r="4" fill="${G}"/>
+    <path d="M140,302 L118,300 M118,300 L110,294 M118,300 L110,306" stroke="#D64545" stroke-width="3" stroke-linecap="round"/></g>
+    <path d="M140,330 H360 L372,350 H128 Z" fill="${G}"/>
+    <rect x="150" y="350" width="200" height="56" fill="${G}"/>
+    <text x="250" y="382" ${SERIF} font-size="28" fill="${T}" text-anchor="middle" letter-spacing="3">JAKARTA</text>
+    <text x="250" y="400" ${SANS} font-size="14" fill="${T}" text-anchor="middle" letter-spacing="6">KOMODOS</text>`;
+  } },
+
+  // Bangkok Elephants: a white elephant, as on the flag of Siam, under the gable of a Thai temple.
+  'bangkok_elephants.png': { colors: ['#233F94', '#E6E6E6'],
+    about: "Elephants are Thailand's national animal, and a white elephant on red was the flag of Siam when the league was founded. The badge is shaped like the gable of a Thai temple, with chofa finials at its peaks, and carries the city's Thai name, Krung Thep.",
+    svg: () => {
+    const B = '#233F94', G = '#D4AF37', R = '#B3192C', W = '#F4F4F0', K = '#1a1a1a';
+    const gable = 'M250,56 C228,100 160,176 88,226 L104,234 V430 Q104,452 126,452 H374 Q396,452 396,430 V234 L412,226 C340,176 272,100 250,56 Z';
+    const chofa = (x, y, s) => `<path d="M${x},${y} c${-6 * s},-14 ${-2 * s},-30 ${10 * s},-34 c${-4 * s},8 ${-2 * s},16 ${4 * s},18" fill="none" stroke="${G}" stroke-width="7" stroke-linecap="round"/>`;
+    return `<path d="${gable}" fill="${G}" transform="translate(250 254) scale(1.06) translate(-250 -254)"/>
+    <path d="${gable}" fill="${B}"/>
+    ${chofa(250, 56, 1)}${chofa(88, 226, -1)}${chofa(412, 226, 1)}
+    <path d="M250,96 C236,124 192,170 150,200 H350 C308,170 264,124 250,96 Z" fill="${R}" stroke="${G}" stroke-width="4"/>
+    <text x="250" y="186" font-family="Loma, sans-serif" font-weight="bold" font-size="24" fill="${G}" text-anchor="middle">กรุงเทพฯ</text>
+    <path d="M120,214 H380" stroke="${G}" stroke-width="5"/>
+    <ellipse cx="276" cy="306" rx="84" ry="54" fill="${W}"/>
+    <rect x="214" y="330" width="28" height="56" rx="8" fill="${W}"/><rect x="248" y="334" width="28" height="52" rx="8" fill="${W}"/>
+    <rect x="300" y="330" width="28" height="56" rx="8" fill="${W}"/><rect x="330" y="326" width="26" height="58" rx="8" fill="${W}"/>
+    <path d="M356,296 C374,300 378,318 372,330" fill="none" stroke="${W}" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="196" cy="276" r="44" fill="${W}"/>
+    <path d="M162,288 C146,316 152,350 132,366 C124,372 116,368 118,360" fill="none" stroke="${W}" stroke-width="22" stroke-linecap="round"/>
+    <ellipse cx="220" cy="282" rx="26" ry="36" fill="#E3E3DE" stroke="#BDBDB6" stroke-width="3"/>
+    <path d="M170,304 C160,316 150,320 140,318" fill="none" stroke="#FFF4D6" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="184" cy="266" r="4" fill="${K}"/>
+    <path d="M250,256 H318 L326,300 H244 Z" fill="${R}" stroke="${G}" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M254,268 H316 M252,288 H322" stroke="${G}" stroke-width="3"/>
+    <rect x="104" y="392" width="292" height="44" fill="${G}"/>
+    <text x="250" y="422" ${SERIF} font-size="24" fill="${B}" text-anchor="middle" letter-spacing="4">BANGKOK · 1871</text>`;
+  } },
+
+  // Manila Typhoons: a typhoon turning around a baseball, inside the eight-rayed sun of the Philippine flag.
+  'manila_typhoons.png': { colors: ['#32939C', '#1E1E9E'],
+    about: "Manila sits in the typhoon belt of the western Pacific, where storms come in each summer and autumn. A typhoon turns around a baseball inside the eight-rayed sun of the Philippine flag, whose rays stand for the first provinces to rise against Spanish rule.",
+    svg: () => {
+    const T = '#32939C', N = '#1E1E9E', G = '#FCD116', K = '#1a1a1a';
+    let rays = '';
+    for (let i = 0; i < 8; i++) for (const d of [-9, 0, 9]) {
+      const a = (i * 45 - 90 + d) * Math.PI / 180, len = d ? 220 : 242, w = d ? 5 : 8;
+      const p = (r, o) => `${(250 + r * Math.cos(a) + o * Math.cos(a + Math.PI / 2)).toFixed(1)},${(250 + r * Math.sin(a) + o * Math.sin(a + Math.PI / 2)).toFixed(1)}`;
+      rays += `<polygon points="${p(150, -w * 1.6)} ${p(len, 0)} ${p(150, w * 1.6)}" fill="${G}" stroke="${K}" stroke-width="2"/>`;
+    }
+    const arm = rot => { const pts = []; for (let t = 0; t <= 1; t += 0.04) { const th = rot + t * 3.4, r = 46 + 52 * t; pts.push(`${(250 + r * Math.cos(th)).toFixed(1)},${(250 + r * Math.sin(th)).toFixed(1)}`); } return `<path d="M${pts.join(' L')}" fill="none" stroke="#fff" stroke-width="${16}" stroke-linecap="round"/>`; };
+    return `${rays}
+    <circle cx="250" cy="250" r="156" fill="${G}" stroke="${K}" stroke-width="3"/>
+    <circle cx="250" cy="250" r="146" fill="${N}"/>
+    <circle cx="250" cy="250" r="110" fill="${T}"/>
+    ${ring('MANILA', 128, { size: 30, spacing: 10 })}${ring('TYPHOONS · 1871', 128, { size: 18, bottom: true, spacing: 4 })}
+    ${arm(0)}${arm(Math.PI)}
+    ${baseball(250, 250, 36, K)}`;
   } },
 
 };
