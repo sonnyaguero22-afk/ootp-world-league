@@ -416,79 +416,79 @@
   "#C8102E"
  ],
  "div_great_lakes.png": [
-  "#14213D",
-  "#C8102E"
+  "#C8102E",
+  "#FFFFFF"
  ],
  "div_heartland.png": [
-  "#14213D",
-  "#C8102E"
+  "#8B1E1E",
+  "#E3C878"
  ],
  "div_mid_atlantic.png": [
-  "#14213D",
-  "#C8102E"
+  "#1F3A6B",
+  "#C9A24A"
  ],
  "div_southeast.png": [
-  "#14213D",
-  "#C8102E"
+  "#5A1E2E",
+  "#F2E6CF"
  ],
  "div_texas.png": [
-  "#14213D",
-  "#C8102E"
+  "#6B3E1F",
+  "#C9A24A"
  ],
  "div_pacific.png": [
-  "#14213D",
-  "#C8102E"
+  "#2E4A2E",
+  "#8A6A4A"
  ],
  "div_mexico.png": [
-  "#14213D",
+  "#6E5A3A",
   "#C8102E"
  ],
  "div_caribbean.png": [
-  "#14213D",
-  "#C8102E"
+  "#0B5F6E",
+  "#F2B233"
  ],
  "div_south_america.png": [
-  "#14213D",
-  "#C8102E"
+  "#7A1E2E",
+  "#E3A33B"
  ],
  "div_iberia.png": [
-  "#0F4D3A",
-  "#D4AF37"
+  "#1F4E8C",
+  "#FFFFFF"
  ],
  "div_atlantic_europe.png": [
-  "#0F4D3A",
+  "#0B2D5B",
   "#D4AF37"
  ],
  "div_central_europe.png": [
-  "#0F4D3A",
+  "#4A2A6B",
   "#D4AF37"
  ],
  "div_mediterranean.png": [
-  "#0F4D3A",
-  "#D4AF37"
+  "#1F4E8C",
+  "#C9A24A"
  ],
  "div_japan.png": [
-  "#0F4D3A",
-  "#D4AF37"
+  "#C8102E",
+  "#14213D"
  ],
  "div_east_asia.png": [
-  "#0F4D3A",
-  "#D4AF37"
+  "#B5261E",
+  "#F2E6CF"
  ],
  "div_southeast_asia.png": [
-  "#0F4D3A",
-  "#D4AF37"
+  "#B8860B",
+  "#4A2A6B"
  ],
  "div_africa.png": [
-  "#0F4D3A",
-  "#D4AF37"
+  "#3E2A1E",
+  "#E8D9B8"
  ],
  "div_arabia.png": [
-  "#0F4D3A",
+  "#0B5F5A",
   "#D4AF37"
  ],
  "div_oceania.png": [
-  "#0F4D3A",
-  "#D4AF37"
+  "#14213D",
+  "#E3A33B"
  ]
 }

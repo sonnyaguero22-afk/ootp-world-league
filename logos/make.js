@@ -2227,88 +2227,222 @@ const LOGOS = {
     svg: () => subMark('WORLD', '#0F4D3A', '#D4AF37', `<path d="M196,140 C214,128 240,132 252,144 C268,132 300,132 322,146 C340,158 350,178 336,192 C322,204 300,196 290,208 C282,220 296,236 284,246 C274,254 260,246 252,236 C244,226 232,232 226,222 C220,212 206,214 198,204 C188,190 182,160 196,140 Z M214,226 C230,224 250,236 258,256 C266,276 262,304 248,326 C238,342 230,350 224,336 C216,318 220,296 212,280 C204,264 196,250 200,238 C204,230 208,226 214,226 Z M314,300 C330,294 350,302 350,316 C342,328 322,328 314,316 Z" fill="#C9A24A" stroke="#1a1a1a" stroke-width="3"/>`),
   },
 
-  // The twenty divisions: one family of shields, the sub-league on top, a regional emblem, the name on a ribbon.
-  'div_northeast.png': { colors: ['#14213D', '#C8102E'],
-    about: 'A lighthouse for the harbors of the Northeast, from Boston to Montreal.',
-    svg: () => divMark(0, 'NORTHEAST', 'lighthouse'),
-  },
-  'div_great_lakes.png': { colors: ['#14213D', '#C8102E'],
-    about: 'A schooner on the water for the five Great Lakes.',
-    svg: () => divMark(0, 'GREAT LAKES', 'sail'),
-  },
-  'div_heartland.png': { colors: ['#14213D', '#C8102E'],
-    about: 'A sheaf of wheat for the farm country of the Heartland.',
-    svg: () => divMark(0, 'HEARTLAND', 'wheat'),
-  },
-  'div_mid_atlantic.png': { colors: ['#14213D', '#C8102E'],
-    about: 'A capitol dome for the Mid-Atlantic, the seat of the nation.',
-    svg: () => divMark(0, 'MID-ATLANTIC', 'dome'),
-  },
-  'div_southeast.png': { colors: ['#14213D', '#C8102E'],
-    about: 'A magnolia blossom for the Southeast.',
-    svg: () => divMark(0, 'SOUTHEAST', 'magnolia'),
-  },
-  'div_texas.png': { colors: ['#14213D', '#C8102E'],
-    about: 'The lone star of Texas.',
-    svg: () => divMark(0, 'TEXAS', 'lonestar'),
-  },
-  'div_pacific.png': { colors: ['#14213D', '#C8102E'],
-    about: 'A redwood before the mountains of the Pacific coast.',
-    svg: () => divMark(0, 'PACIFIC', 'redwood'),
-  },
-  'div_mexico.png': { colors: ['#14213D', '#C8102E'],
-    about: 'A sun stone after the Aztec calendar stone of Mexico.',
-    svg: () => divMark(0, 'MEXICO', 'sunstone'),
-  },
-  'div_caribbean.png': { colors: ['#14213D', '#C8102E'],
-    about: 'A palm by the sea for the islands of the Caribbean.',
-    svg: () => divMark(0, 'CARIBBEAN', 'palm'),
-  },
-  'div_south_america.png': { colors: ['#14213D', '#C8102E'],
-    about: 'The peaks of the Andes, the spine of South America.',
-    svg: () => divMark(0, 'SOUTH AMERICA', 'andes'),
-  },
-  'div_iberia.png': { colors: ['#0F4D3A', '#D4AF37'],
-    about: 'A castle tower for Iberia, the land of castles that named Castile.',
-    svg: () => divMark(1, 'IBERIA', 'castle'),
-  },
-  'div_atlantic_europe.png': { colors: ['#0F4D3A', '#D4AF37'],
-    about: 'An anchor for the seafaring nations of Atlantic Europe.',
-    svg: () => divMark(1, 'ATLANTIC EUROPE', 'anchor'),
-  },
-  'div_central_europe.png': { colors: ['#0F4D3A', '#D4AF37'],
-    about: 'A snowy Alpine peak for Central Europe.',
-    svg: () => divMark(1, 'CENTRAL EUROPE', 'alps'),
-  },
-  'div_mediterranean.png': { colors: ['#0F4D3A', '#D4AF37'],
-    about: 'A classical column for the Mediterranean, cradle of Greece and Rome.',
-    svg: () => divMark(1, 'MEDITERRANEAN', 'column'),
-  },
-  'div_japan.png': { colors: ['#0F4D3A', '#D4AF37'],
-    about: 'A torii gate, the entrance to a Shinto shrine, for Japan.',
-    svg: () => divMark(1, 'JAPAN', 'torii'),
-  },
-  'div_east_asia.png': { colors: ['#0F4D3A', '#D4AF37'],
-    about: 'A pagoda for East Asia.',
-    svg: () => divMark(1, 'EAST ASIA', 'pagoda'),
-  },
-  'div_southeast_asia.png': { colors: ['#0F4D3A', '#D4AF37'],
-    about: 'A lotus flower for Southeast and South Asia.',
-    svg: () => divMark(1, 'SOUTHEAST ASIA', 'lotus'),
-  },
-  'div_africa.png': { colors: ['#0F4D3A', '#D4AF37'],
-    about: 'A baobab, the great tree of the African savanna.',
-    svg: () => divMark(1, 'AFRICA', 'baobab'),
-  },
-  'div_arabia.png': { colors: ['#0F4D3A', '#D4AF37'],
-    about: 'A dhow under sail, the trading ship of the Arabian seas.',
-    svg: () => divMark(1, 'ARABIA', 'dhow'),
-  },
-  'div_oceania.png': { colors: ['#0F4D3A', '#D4AF37'],
-    about: 'The Southern Cross, the constellation of Oceania.',
-    svg: () => divMark(1, 'OCEANIA', 'southcross'),
-  },
+  // ---------- The twenty divisions, each in its own region's style ----------
+  'div_northeast.png': { colors: ['#14213D', '#C8102E'], about: 'A felt pennant, the souvenir of the old Northeastern ballparks, with a lighthouse for the harbors from Boston to Montreal.',
+    svg: () => { const N = '#14213D', R = '#C8102E', K = '#111', W = '#fff';
+    return `<rect x="34" y="90" width="20" height="320" rx="6" fill="#7A5A3A" stroke="${K}" stroke-width="4"/>
+    <path d="M54,96 L470,250 L54,404 Z" fill="${N}" stroke="${K}" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M70,118 L436,250 L70,382" fill="none" stroke="${R}" stroke-width="5"/>
+    <g transform="translate(118 196) scale(0.62) translate(-250 -206)">${DIVICON.lighthouse(R)}</g>
+    <text x="272" y="262" ${SERIF} font-size="34" fill="${W}" text-anchor="middle" letter-spacing="3">NORTHEAST</text>
+    <text x="262" y="290" ${SANS} font-size="14" fill="${R}" text-anchor="middle" letter-spacing="6">DIVISION · SBL</text>`; } },
 
+  'div_great_lakes.png': { colors: ['#C8102E', '#FFFFFF'], about: 'A ship\'s life ring, red and white like those on every Great Lakes pier, around a schooner on the water.',
+    svg: () => { const R = '#C8102E', K = '#111', W = '#fff';
+    const seg = [0, 1, 2, 3].map(k => `<path d="${wedge((k * 90 - 20) * Math.PI / 180, (k * 90 + 20) * Math.PI / 180, 150, 236)}" fill="${R}"/>`).join('');
+    return `<circle cx="250" cy="250" r="236" fill="${W}" stroke="${K}" stroke-width="6"/>${seg}
+    <circle cx="250" cy="250" r="150" fill="#DCEBF7" stroke="${K}" stroke-width="6"/>
+    ${ring('GREAT LAKES', 194, { size: 34, fill: K, spacing: 6 })}${ring('DIVISION', 194, { size: 26, fill: K, bottom: true, spacing: 10 })}
+    <g transform="translate(250 254) scale(1.05) translate(-250 -206)">${DIVICON.sail(R)}</g>`; } },
+
+  'div_heartland.png': { colors: ['#8B1E1E', '#E3C878'], about: 'A barn quilt, the painted quilt-block squares hung on barns across the farm country, with a sheaf of wheat at its heart.',
+    svg: () => { const R = '#8B1E1E', Y = '#E3C878', G = '#2E5E3A', K = '#111', W = '#fff';
+    let q = '';
+    const tri = (pts, f) => `<polygon points="${pts}" fill="${f}" stroke="${K}" stroke-width="3"/>`;
+    q += tri('250,40 330,120 250,120', R) + tri('250,40 170,120 250,120', G) + tri('460,250 380,330 380,250', R) + tri('460,250 380,170 380,250', G) + tri('250,460 170,380 250,380', R) + tri('250,460 330,380 250,380', G) + tri('40,250 120,170 120,250', R) + tri('40,250 120,330 120,250', G);
+    return `<polygon points="250,20 480,250 250,480 20,250" fill="${W}" stroke="${K}" stroke-width="8"/>${q}
+    <polygon points="250,120 380,250 250,380 120,250" fill="${Y}" stroke="${K}" stroke-width="5"/>
+    <g transform="translate(250 228) scale(0.8) translate(-250 -206)">${DIVICON.wheat(R)}</g>
+    <rect x="130" y="276" width="240" height="44" fill="${R}" stroke="${K}" stroke-width="4"/>
+    <text x="250" y="308" ${SERIF} font-size="28" fill="${W}" text-anchor="middle" letter-spacing="4">HEARTLAND</text>`; } },
+
+  'div_mid_atlantic.png': { colors: ['#1F3A6B', '#C9A24A'], about: 'A colonial seal ringed with thirteen stars, for the original colonies that met in the Mid-Atlantic, around the dome of the capitol.',
+    svg: () => { const N = '#1F3A6B', G = '#C9A24A', K = '#111', C = '#F6EFE2';
+    let stars = ''; for (let k = 0; k < 13; k++) { const a = (-90 + k * 360 / 13) * Math.PI / 180; stars += star(250 + 140 * Math.cos(a), 236 + 140 * Math.sin(a), 11, G); }
+    return `<circle cx="250" cy="250" r="236" fill="${G}"/><circle cx="250" cy="250" r="226" fill="${C}" stroke="${N}" stroke-width="4"/>
+    <circle cx="250" cy="250" r="216" fill="none" stroke="${N}" stroke-width="2" stroke-dasharray="3 5"/>
+    ${ring('MID-ATLANTIC', 186, { size: 27, fill: N, spacing: 4 })}${ring('DIVISION · MDCCCLXXI', 188, { size: 18, fill: N, bottom: true, spacing: 3 })}
+    <circle cx="250" cy="236" r="160" fill="none" stroke="${N}" stroke-width="3"/>${stars}
+    <g transform="translate(250 240) scale(1.0) translate(-250 -206)">${DIVICON.dome(G)}</g>`; } },
+
+  'div_southeast.png': { colors: ['#5A1E2E', '#F2E6CF'], about: 'The paddle wheel of a Mississippi riverboat, the old highway of the South, around a magnolia blossom.',
+    svg: () => { const M = '#5A1E2E', C = '#F2E6CF', K = '#111', W = '#fff';
+    let paddles = ''; for (let k = 0; k < 16; k++) paddles += `<rect x="242" y="16" width="16" height="70" fill="${M}" stroke="${K}" stroke-width="3" transform="rotate(${k * 22.5} 250 250)"/>`;
+    return `${paddles}<circle cx="250" cy="250" r="176" fill="${M}" stroke="${K}" stroke-width="6"/>
+    <circle cx="250" cy="250" r="128" fill="${C}" stroke="${K}" stroke-width="4"/>
+    ${ring('SOUTHEAST', 150, { size: 30, fill: C, spacing: 8 })}${ring('DIVISION', 150, { size: 20, fill: C, bottom: true, spacing: 10 })}
+    <g transform="translate(250 250) scale(0.95) translate(-250 -206)">${DIVICON.magnolia(M)}</g>`; } },
+
+  'div_texas.png': { colors: ['#6B3E1F', '#C9A24A'], about: 'A rodeo belt buckle in silver and gold, with a longhorn skull under the lone star of Texas.',
+    svg: () => { const S = '#C9CDD2', SD = '#7C858C', G = '#C9A24A', BR = '#6B3E1F', K = '#111', W = '#fff';
+    let rope = ''; for (let k = 0; k < 40; k++) { const a = k * 9 * Math.PI / 180; rope += `<ellipse cx="${(250 + 222 * Math.cos(a)).toFixed(1)}" cy="${(250 + 168 * Math.sin(a)).toFixed(1)}" rx="12" ry="6" fill="${G}" stroke="${BR}" stroke-width="1.5" transform="rotate(${k * 9 + 45} ${(250 + 222 * Math.cos(a)).toFixed(1)} ${(250 + 168 * Math.sin(a)).toFixed(1)})"/>`; }
+    return `<ellipse cx="250" cy="250" rx="240" ry="186" fill="${S}" stroke="${K}" stroke-width="6"/>${rope}
+    <ellipse cx="250" cy="250" rx="196" ry="144" fill="${BR}" stroke="${SD}" stroke-width="5"/>
+    ${star(250, 154, 30, G).replace('/>', ` stroke="${K}" stroke-width="3"/>`)}
+    <path d="M250,190 C228,190 216,206 218,226 C220,246 232,262 250,276 C268,262 280,246 282,226 C284,206 272,190 250,190 Z" fill="${W}" stroke="${K}" stroke-width="4"/>
+    <path d="M222,206 C180,204 150,186 130,160 C150,166 172,170 196,176 C182,168 176,160 176,150 C196,170 212,186 226,196 Z M278,206 C320,204 350,186 370,160 C350,166 328,170 304,176 C318,168 324,160 324,150 C304,170 288,186 274,196 Z" fill="#F2E6CF" stroke="${K}" stroke-width="3"/>
+    <ellipse cx="238" cy="222" rx="8" ry="10" fill="${K}"/><ellipse cx="262" cy="222" rx="8" ry="10" fill="${K}"/><path d="M244,256 H256" stroke="${K}" stroke-width="3"/>
+    <text x="250" y="334" ${SERIF} font-size="52" fill="${G}" text-anchor="middle" letter-spacing="10" stroke="${K}" stroke-width="2">TEXAS</text>
+    <text x="250" y="362" ${SANS} font-size="16" fill="${S}" text-anchor="middle" letter-spacing="8">DIVISION · SBL</text>`; } },
+
+  'div_pacific.png': { colors: ['#2E4A2E', '#8A6A4A'], about: 'The arrowhead badge of the western parks, with a redwood before the snowy peaks of the Pacific coast.',
+    svg: () => { const GN = '#2E4A2E', BR = '#6B4A2A', C = '#F2E6CF', K = '#111';
+    const ah = 'M250,20 C320,40 400,40 446,70 C430,200 380,330 250,480 C120,330 70,200 54,70 C100,40 180,40 250,20 Z';
+    return `<path d="${ah}" fill="${BR}" stroke="${K}" stroke-width="6"/>
+    <path d="M250,44 C312,62 384,62 422,86 C408,200 362,318 250,450 C138,318 92,200 78,86 C116,62 188,62 250,44 Z" fill="${C}"/>
+    <clipPath id="pcc"><path d="M250,44 C312,62 384,62 422,86 C408,200 362,318 250,450 C138,318 92,200 78,86 C116,62 188,62 250,44 Z"/></clipPath>
+    <g clip-path="url(#pcc)"><rect x="60" y="230" width="380" height="240" fill="#7FA6C9"/>
+      <path d="M70,250 L170,120 L210,170 L270,90 L360,230 L430,180 V260 H70 Z" fill="#8EA4B8"/><path d="M270,90 L290,122 L276,118 L266,132 L254,114 Z M170,120 L184,140 L170,138 Z" fill="#fff"/></g>
+    ${[[150, 1.3], [210, 1.6], [300, 1.2], [350, 1.4]].map(([x, s]) => `<g transform="translate(${x} 300) scale(${s})"><path d="M0,40 V10" stroke="#5A3418" stroke-width="5"/><path d="M0,-50 L22,0 H8 L26,30 H-26 L-8,0 H-22 Z" fill="${GN}"/></g>`).join('')}
+    <text x="250" y="172" ${SERIF} font-size="34" fill="${GN}" text-anchor="middle" letter-spacing="6" stroke="${C}" stroke-width="5" paint-order="stroke">PACIFIC</text>
+    <text x="250" y="110" ${SANS} font-size="16" fill="${GN}" text-anchor="middle" letter-spacing="6">DIVISION · SBL</text>`; } },
+
+  'div_mexico.png': { colors: ['#6E5A3A', '#C8102E'], about: 'The Aztec calendar stone, the Piedra del Sol unearthed in Mexico City in 1790, lettered in Spanish.',
+    svg: () => { const ST = '#C9B48A', SD = '#6E5A3A', R = '#C8102E', GN = '#1E6B3A', K = '#111';
+    let glyphs = ''; for (let k = 0; k < 20; k++) glyphs += `<rect x="240" y="66" width="20" height="20" rx="3" fill="none" stroke="${SD}" stroke-width="3" transform="rotate(${k * 18} 250 250)"/>`;
+    let rays = ''; for (let k = 0; k < 8; k++) rays += `<path d="M250,96 L266,150 L234,150 Z" fill="${SD}" transform="rotate(${k * 45 + 22.5} 250 250)"/>`;
+    return `<circle cx="250" cy="250" r="236" fill="${ST}" stroke="${K}" stroke-width="6"/>
+    <circle cx="250" cy="250" r="214" fill="none" stroke="${SD}" stroke-width="4"/>${glyphs}
+    <circle cx="250" cy="250" r="160" fill="none" stroke="${SD}" stroke-width="4"/>${rays}
+    <circle cx="250" cy="250" r="96" fill="#D9C79F" stroke="${K}" stroke-width="4"/>
+    <circle cx="250" cy="236" r="40" fill="${ST}" stroke="${K}" stroke-width="3"/><circle cx="236" cy="230" r="5" fill="${K}"/><circle cx="264" cy="230" r="5" fill="${K}"/><path d="M238,252 L250,270 L262,252" fill="${R}" stroke="${K}" stroke-width="2"/>
+    <rect x="90" y="300" width="320" height="56" fill="${GN}" stroke="${K}" stroke-width="4"/><rect x="90" y="300" width="320" height="10" fill="#fff"/><rect x="90" y="346" width="320" height="10" fill="${R}"/>
+    <text x="250" y="342" ${SERIF} font-size="34" fill="#fff" text-anchor="middle" letter-spacing="8">MÉXICO</text>`; } },
+
+  'div_caribbean.png': { colors: ['#0B5F6E', '#F2B233'], about: 'A ship\'s wheel, for the sailing trade that bound the islands together, around a palm by the Caribbean sea, lettered in Spanish.',
+    svg: () => { const T = '#0B5F6E', Y = '#F2B233', WD = '#8A5A2E', K = '#111';
+    let spokes = ''; for (let k = 0; k < 8; k++) spokes += `<g transform="rotate(${k * 45} 250 250)"><rect x="243" y="6" width="14" height="70" rx="5" fill="${WD}" stroke="${K}" stroke-width="3"/><circle cx="250" cy="14" r="12" fill="${WD}" stroke="${K}" stroke-width="3"/></g>`;
+    return `${spokes}<circle cx="250" cy="250" r="186" fill="${WD}" stroke="${K}" stroke-width="6"/>
+    <circle cx="250" cy="250" r="160" fill="${T}" stroke="${K}" stroke-width="4"/>
+    ${ring('CARIBE', 132, { size: 36, fill: Y, spacing: 16 })}
+    <g transform="translate(250 262) scale(1.0) translate(-250 -206)">${DIVICON.palm(Y)}</g>
+    <text x="250" y="352" ${SANS} font-size="18" fill="${Y}" text-anchor="middle" letter-spacing="8">DIVISIÓN</text>`; } },
+
+  'div_south_america.png': { colors: ['#7A1E2E', '#E3A33B'], about: 'Bands of Andean weaving, the striped aguayo cloth of the highlands, around a condor over the Andes, lettered in Spanish.',
+    svg: () => { const M = '#7A1E2E', O = '#E3A33B', GN = '#2E7D4F', B = '#1F4E8C', K = '#111', C = '#F6EEDC';
+    const band = (r, c) => `<circle cx="250" cy="250" r="${r}" fill="none" stroke="${c}" stroke-width="14"/>`;
+    let diam = ''; for (let k = 0; k < 24; k++) diam += `<rect x="244" y="28" width="12" height="12" fill="${C}" stroke="${K}" stroke-width="1.5" transform="rotate(${k * 15} 250 250) rotate(45 250 34)"/>`;
+    return `<circle cx="250" cy="250" r="236" fill="${M}" stroke="${K}" stroke-width="6"/>${diam}${band(196, O)}${band(182, GN)}${band(168, B)}${band(154, O)}
+    <circle cx="250" cy="250" r="146" fill="${C}" stroke="${K}" stroke-width="4"/>
+    <g transform="translate(250 230) scale(0.95) translate(-250 -206)">${DIVICON.andes(M)}</g>
+    <text x="250" y="318" ${SERIF} font-size="28" fill="${M}" text-anchor="middle" letter-spacing="3">SUDAMÉRICA</text>
+    <text x="250" y="344" ${SANS} font-size="15" fill="${M}" text-anchor="middle" letter-spacing="6">DIVISIÓN</text>`; } },
+
+  'div_iberia.png': { colors: ['#1F4E8C', '#FFFFFF'], about: 'A blue-and-white azulejo, the glazed tile that covers the walls of Lisbon, Porto and Seville, with a castle tower for the land of castles.',
+    svg: () => { const B = '#1F4E8C', W = '#F7F4EC', K = '#111';
+    const corner = (x, y, r) => `<g transform="translate(${x} ${y}) rotate(${r}) scale(0.62)"><path d="M0,0 C40,10 60,40 70,80 C40,70 10,50 0,0 Z" fill="${B}"/><path d="M0,0 C10,40 40,60 80,70 C70,40 40,10 0,0 Z" fill="${B}" opacity="0.6"/><circle cx="34" cy="34" r="10" fill="${B}"/></g>`;
+    return `<rect x="30" y="30" width="440" height="440" rx="8" fill="${W}" stroke="${B}" stroke-width="10"/>
+    <rect x="52" y="52" width="396" height="396" fill="none" stroke="${B}" stroke-width="3"/>
+    ${corner(52, 52, 0)}${corner(448, 52, 90)}${corner(448, 448, 180)}${corner(52, 448, 270)}
+    <circle cx="250" cy="236" r="118" fill="none" stroke="${B}" stroke-width="5"/>
+    ${Array.from({ length: 16 }, (_, k) => `<circle cx="${(250 + 132 * Math.cos(k * Math.PI / 8)).toFixed(1)}" cy="${(236 + 132 * Math.sin(k * Math.PI / 8)).toFixed(1)}" r="6" fill="${B}"/>`).join('')}
+    <g transform="translate(250 232) scale(1.05) translate(-250 -206)">${DIVICON.castle(B)}</g>
+    <text x="250" y="414" ${SERIF} font-size="38" fill="${B}" text-anchor="middle" letter-spacing="10">IBERIA</text>`; } },
+
+  'div_atlantic_europe.png': { colors: ['#0B2D5B', '#D4AF37'], about: 'A compass rose on a heraldic shield, for the seafaring nations of the Atlantic coast that charted the world\'s oceans.',
+    svg: () => { const N = '#0B2D5B', G = '#D4AF37', W = '#fff', K = '#111';
+    let rose = '';
+    for (let k = 0; k < 8; k++) rose += `<path d="M250,${k % 2 ? 196 : 150} L262,246 L250,256 L238,246 Z" fill="${k % 2 ? G : W}" stroke="${K}" stroke-width="2" transform="rotate(${k * 45} 250 256)"/>`;
+    return `<path d="${SHIELD}" fill="${G}" ${shieldAt(1.06)}/><path d="${SHIELD}" fill="${N}"/>
+    <circle cx="250" cy="256" r="110" fill="none" stroke="${G}" stroke-width="4"/><circle cx="250" cy="256" r="96" fill="none" stroke="${G}" stroke-width="2" stroke-dasharray="2 6"/>
+    ${rose}<circle cx="250" cy="256" r="10" fill="${G}" stroke="${K}" stroke-width="2"/>
+    <text x="250" y="138" ${SANS} font-size="16" fill="${G}" text-anchor="middle" letter-spacing="8">N</text>
+    <rect x="90" y="54" width="320" height="56" fill="${G}"/>
+    <text x="250" y="90" ${SERIF} font-size="24" fill="${N}" text-anchor="middle" letter-spacing="2">ATLANTIC EUROPE</text>
+    <text x="250" y="410" ${SANS} font-size="18" fill="${G}" text-anchor="middle" letter-spacing="8">DIVISION</text>`; } },
+
+  'div_central_europe.png': { colors: ['#4A2A6B', '#D4AF37'], about: 'A Gothic stained-glass window, like those of the cathedrals of Prague, Vienna and Cologne, with an Alpine peak at its center.',
+    svg: () => { const P = '#4A2A6B', G = '#D4AF37', K = '#111';
+    const win = 'M100,470 V230 C100,120 170,50 250,20 C330,50 400,120 400,230 V470 Z';
+    const cols = ['#C8102E', '#1F4E8C', '#2E7D4F', '#E3A33B', '#6B3FA0'];
+    let glass = ''; let k = 0;
+    for (let y = 30; y < 470; y += 44) for (let x = 100; x < 400; x += 50) glass += `<rect x="${x}" y="${y}" width="50" height="44" fill="${cols[(k++ * 7 + y) % 5]}" opacity="0.75"/>`;
+    return `<path d="${win}" fill="${K}"/><clipPath id="cec"><path d="${win}"/></clipPath>
+    <g clip-path="url(#cec)">${glass}<path d="M100,30 V470 M150,30 V470 M200,30 V470 M250,0 V470 M300,30 V470 M350,30 V470" stroke="${K}" stroke-width="4"/>${Array.from({ length: 11 }, (_, i) => `<path d="M90,${30 + i * 44} H410" stroke="${K}" stroke-width="4"/>`).join('')}</g>
+    <path d="${win}" fill="none" stroke="${G}" stroke-width="10"/>
+    <circle cx="250" cy="226" r="96" fill="#F3EFE2" stroke="${G}" stroke-width="8"/>
+    <g transform="translate(250 230) scale(0.85) translate(-250 -206)">${DIVICON.alps(P)}</g>
+    <rect x="110" y="352" width="280" height="64" fill="${P}" stroke="${G}" stroke-width="5"/>
+    <text x="250" y="392" ${SERIF} font-size="22" fill="${G}" text-anchor="middle" letter-spacing="1">CENTRAL EUROPE</text>`; } },
+
+  'div_mediterranean.png': { colors: ['#1F4E8C', '#C9A24A'], about: 'A mosaic roundel bordered with the Greek meander, with a classical column and an olive branch, for the sea of Greece and Rome.',
+    svg: () => { const B = '#1F4E8C', T = '#C9734A', C = '#F2ECDD', GN = '#5E7F3A', K = '#111';
+    let mean = '';
+    for (let k = 0; k < 28; k++) mean += `<path d="M0,-8 H10 V8 H-4 V0 H4" fill="none" stroke="${C}" stroke-width="3" transform="rotate(${k * 360 / 28} 250 250) translate(250 30)"/>`;
+    let tess = ''; for (let k = 0; k < 60; k++) { const a = k * 6 * Math.PI / 180; tess += `<rect x="${(250 + 172 * Math.cos(a) - 5).toFixed(1)}" y="${(250 + 172 * Math.sin(a) - 5).toFixed(1)}" width="10" height="10" fill="${k % 2 ? T : C}" transform="rotate(${k * 6} ${(250 + 172 * Math.cos(a)).toFixed(1)} ${(250 + 172 * Math.sin(a)).toFixed(1)})"/>`; }
+    return `<circle cx="250" cy="250" r="236" fill="${B}" stroke="${K}" stroke-width="6"/>${mean}
+    <circle cx="250" cy="250" r="190" fill="${B}" stroke="${C}" stroke-width="4"/>${tess}
+    <circle cx="250" cy="250" r="160" fill="${C}"/>
+    <g transform="translate(250 230) scale(1.0) translate(-250 -206)">${DIVICON.column(B)}</g>
+    <path d="M300,290 C330,270 350,250 360,220" fill="none" stroke="${GN}" stroke-width="4"/>${[0, 1, 2, 3].map(k => `<ellipse cx="${312 + k * 12}" cy="${282 - k * 16}" rx="5" ry="11" fill="${GN}" transform="rotate(${40 - k * 6} ${312 + k * 12} ${282 - k * 16})"/>`).join('')}
+    <text x="250" y="334" ${SERIF} font-size="20" fill="${B}" text-anchor="middle" letter-spacing="1">MEDITERRANEAN</text>`; } },
+
+  'div_japan.png': { colors: ['#C8102E', '#14213D'], about: 'A kamon, the round crest of a Japanese family, drawn with Mount Fuji over the seigaiha wave pattern, with the name in kanji.',
+    svg: () => { const R = '#C8102E', N = '#14213D', W = '#fff';
+    const JA = `font-family="WenQuanYi Zen Hei, sans-serif" font-weight="bold"`;
+    let waves = ''; for (let row = 0; row < 4; row++) for (let x = 100 + (row % 2) * 24; x < 420; x += 48) waves += [22, 14, 6].map(r => `<path d="M${x - r},${300 + row * 20} A${r},${r} 0 0 1 ${x + r},${300 + row * 20}" fill="${W}" stroke="${N}" stroke-width="2.5"/>`).join('');
+    return `<circle cx="250" cy="250" r="236" fill="${N}"/><circle cx="250" cy="250" r="218" fill="${W}"/>
+    <circle cx="250" cy="250" r="200" fill="none" stroke="${N}" stroke-width="6"/>
+    <clipPath id="jpc"><circle cx="250" cy="250" r="190"/></clipPath>
+    <g clip-path="url(#jpc)"><circle cx="250" cy="170" r="54" fill="${R}"/>
+      <path d="M100,300 L210,190 C226,176 274,176 290,190 L400,300 Z" fill="${N}"/><path d="M210,190 C226,176 274,176 290,190 L270,214 L256,200 L244,216 L230,202 Z" fill="${W}"/>
+      <rect x="60" y="300" width="380" height="120" fill="${W}"/>${waves}</g>
+    <rect x="160" y="378" width="180" height="44" rx="6" fill="${N}"/><text x="250" y="410" ${JA} font-size="24" fill="${W}" text-anchor="middle" letter-spacing="4">日本 · JAPAN</text>`; } },
+
+  'div_east_asia.png': { colors: ['#B5261E', '#F2E6CF'], about: 'A red seal stamp, the carved chop used to sign documents across China, Korea and Japan, cut with a pagoda and the characters for East Asia.',
+    svg: () => { const R = '#B5261E', C = '#F6EEDC';
+    const ZH = `font-family="WenQuanYi Zen Hei, sans-serif" font-weight="bold"`;
+    return `<rect x="40" y="40" width="420" height="420" rx="24" fill="${R}"/>
+    <rect x="66" y="66" width="368" height="368" rx="10" fill="none" stroke="${C}" stroke-width="8"/>
+    <g transform="translate(160 260) scale(1.25) translate(-250 -206)" opacity="1">${DIVICON.pagoda(R).replace(/#F2ECDD/g, C).replace(/#2E7D4F/g, C).replace(/stroke="#111"/g, `stroke="${R}"`)}</g>
+    <text x="340" y="210" ${ZH} font-size="96" fill="${C}" text-anchor="middle">東</text>
+    <text x="340" y="320" ${ZH} font-size="96" fill="${C}" text-anchor="middle">亞</text>
+    <text x="250" y="408" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="26" fill="${C}" text-anchor="middle" letter-spacing="8">EAST ASIA</text>`; } },
+
+  'div_southeast_asia.png': { colors: ['#B8860B', '#4A2A6B'], about: 'The tiered spire of a Southeast Asian temple, like those of Bangkok and Angkor, rising over a lotus.',
+    svg: () => { const G = '#D4AF37', GD = '#9C7A1E', P = '#4A2A6B', K = '#111';
+    const spire = 'M250,14 C262,60 280,90 300,110 C290,112 286,120 296,130 C322,150 340,180 344,210 C334,212 330,220 340,228 C372,256 390,300 392,340 H108 C110,300 128,256 160,228 C170,220 166,212 156,210 C160,180 178,150 204,130 C214,120 210,112 200,110 C220,90 238,60 250,14 Z';
+    return `<path d="${spire}" fill="${G}" stroke="${K}" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M250,60 C258,90 270,108 282,120 M250,60 C242,90 230,108 218,120 M196,150 H304 M176,230 H324" fill="none" stroke="${GD}" stroke-width="4"/>
+    <rect x="80" y="340" width="340" height="110" rx="8" fill="${P}" stroke="${K}" stroke-width="5"/>
+    <g transform="translate(250 262) scale(0.62) translate(-250 -206)">${DIVICON.lotus(G)}</g>
+    <text x="250" y="400" ${SERIF} font-size="25" fill="${G}" text-anchor="middle" letter-spacing="1">SOUTHEAST ASIA</text>
+    <text x="250" y="430" ${SANS} font-size="15" fill="${G}" text-anchor="middle" letter-spacing="8">DIVISION</text>`; } },
+
+  'div_africa.png': { colors: ['#3E2A1E', '#E8D9B8'], about: 'Bogolan, the mudcloth of Mali, painted in earth tones around a baobab, the great tree of the African savanna.',
+    svg: () => { const D2 = '#3E2A1E', C = '#E8D9B8', O = '#C9734A', K = '#111';
+    let mud = '';
+    for (let k = 0; k < 24; k++) { const a = k * 15; mud += `<g transform="rotate(${a} 250 250)"><path d="M244,26 H256 M244,40 H256 M250,22 V44" stroke="${C}" stroke-width="3"/><circle cx="250" cy="58" r="3" fill="${C}"/></g>`; }
+    for (let k = 0; k < 48; k++) mud += `<path d="M0,0 l6,-8 l6,8" fill="none" stroke="${C}" stroke-width="2.5" transform="rotate(${k * 7.5} 250 250) translate(244 74)"/>`;
+    return `<circle cx="250" cy="250" r="236" fill="${D2}" stroke="${K}" stroke-width="6"/>${mud}
+    <circle cx="250" cy="250" r="160" fill="${C}" stroke="${O}" stroke-width="8"/>
+    <g transform="translate(250 230) scale(1.05) translate(-250 -206)">${DIVICON.baobab(O)}</g>
+    <path d="M110,308 Q250,330 390,308 L390,356 Q250,378 110,356 Z" fill="${O}" stroke="${K}" stroke-width="4"/>
+    <text x="250" y="346" ${SERIF} font-size="34" fill="${C}" text-anchor="middle" letter-spacing="10">AFRICA</text>`; } },
+
+  'div_arabia.png': { colors: ['#0B5F5A', '#D4AF37'], about: 'A mashrabiya, the carved wooden lattice of Arab windows, framing a dhow under sail, with the name in Arabic and English.',
+    svg: () => { const T = '#0B5F5A', G = '#D4AF37', C = '#F3EAD3', K = '#111';
+    const arch = 'M90,470 V200 C90,110 160,50 250,24 C340,50 410,110 410,200 V470 Z';
+    let lat = ''; for (let y = 40; y < 470; y += 30) for (let x = 90 + ((y / 30) % 2) * 15; x < 410; x += 30) lat += rubElHizb(x, y, 9, 'none', G, 2);
+    return `<path d="${arch}" fill="${T}" stroke="${G}" stroke-width="10"/>
+    <clipPath id="arc"><path d="${arch}"/></clipPath><g clip-path="url(#arc)">${lat}</g>
+    <path d="M150,330 V210 C150,160 190,124 250,110 C310,124 350,160 350,210 V330 Z" fill="${C}" stroke="${G}" stroke-width="6"/>
+    <g transform="translate(250 232) scale(0.95) translate(-250 -206)">${DIVICON.dhow(T)}</g>
+    <rect x="110" y="344" width="280" height="96" rx="8" fill="${T}" stroke="${G}" stroke-width="5"/>
+    <text x="250" y="386" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="32" fill="${G}" text-anchor="middle">العربية</text>
+    <text x="250" y="424" ${SERIF} font-size="26" fill="${C}" text-anchor="middle" letter-spacing="8">ARABIA</text>`; } },
+
+  'div_oceania.png': { colors: ['#14213D', '#E3A33B'], about: 'The crab-claw sail of a Polynesian voyaging canoe under the Southern Cross, ringed with the triangles of tapa cloth.',
+    svg: () => { const N = '#14213D', O = '#E3A33B', BR = '#6B4A2A', C = '#F3EAD3', K = '#111';
+    let tapa = ''; for (let k = 0; k < 36; k++) tapa += `<path d="M-8,0 L0,-14 L8,0 Z" fill="${k % 2 ? O : C}" transform="rotate(${k * 10} 250 250) translate(250 30)"/>`;
+    return `<circle cx="250" cy="250" r="236" fill="${BR}" stroke="${K}" stroke-width="6"/>${tapa}
+    <circle cx="250" cy="250" r="196" fill="${N}" stroke="${O}" stroke-width="6"/>
+    ${[[250, 96, 12], [214, 130, 10], [290, 122, 10], [250, 166, 12], [272, 146, 6]].map(([x, y, r]) => star(x, y, r, C)).join('')}
+    <path d="M250,300 V176" stroke="${C}" stroke-width="5"/>
+    <path d="M250,182 C300,200 326,240 322,290 L256,286 Z" fill="${O}" stroke="${K}" stroke-width="3"/><path d="M244,190 C214,212 200,250 206,286 L244,284 Z" fill="${C}" stroke="${K}" stroke-width="3"/>
+    <path d="M170,300 H330 L316,318 H184 Z" fill="${BR}" stroke="${K}" stroke-width="3"/><path d="M190,330 H310" stroke="${BR}" stroke-width="6"/>
+    <path d="M140,344 Q170,334 200,344 T260,344 T320,344 T360,344" fill="none" stroke="#6FA8DC" stroke-width="5"/>
+    <text x="250" y="398" ${SERIF} font-size="36" fill="${C}" text-anchor="middle" letter-spacing="8">OCEANIA</text>`; } },
 };
 
 async function main() {
