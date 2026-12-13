@@ -111,16 +111,41 @@ function gulfBadge(main, gold, arabic, english, field, art) {
 }
 
 // Latin America: a bold winter-league badge, the city arched over the top, the nickname on a slanted banner across it.
-function latBadge(main, accent, light, city, nick, art) {
-  const long = nick.length > 9;
+function latBadge(main, accent, light, city, nick, art, shape = 'round') {
+  const long = nick.length > 9, id = 'lb' + nick.length + city.length + shape;
+  const banner = (y = 330) => `<polygon points="64,${y} 440,${y - 24} 436,${y + 46} 60,${y + 70}" fill="${accent}" stroke="#111" stroke-width="6" stroke-linejoin="round"/>
+    <text x="250" y="${y + (long ? 42 : 48)}" font-family="DejaVu Sans, sans-serif" font-style="italic" font-weight="bold" font-size="${long ? 46 : 58}" fill="#fff" text-anchor="middle" stroke="${main}" stroke-width="9" paint-order="stroke" transform="rotate(-3.7 250 ${y + 23})"${long ? ' textLength="340" lengthAdjust="spacingAndGlyphs"' : ''}>${nick}</text>`;
+  const straight = (y, size, fill) => `<text x="250" y="${y}" ${SERIF} font-size="${size}" fill="${fill}" text-anchor="middle" letter-spacing="4"${city.length > 10 ? ` textLength="${Math.min(300, city.length * size * 0.72)}" lengthAdjust="spacingAndGlyphs"` : ''}>${city}</text>`;
+  if (shape === 'shield' || shape === 'crown') {
+    const sh = 'M70,96 H430 V260 C430,366 350,432 250,470 C150,432 70,366 70,260 Z';
+    const crown = shape === 'crown' ? `<path d="M120,100 L104,30 L176,70 L250,10 L324,70 L396,30 L380,100 Z" fill="${accent}" stroke="#111" stroke-width="6" stroke-linejoin="round"/>${[104, 250, 396].map((x, k) => `<circle cx="${x}" cy="${k === 1 ? 12 : 30}" r="10" fill="${accent}" stroke="#111" stroke-width="4"/>`).join('')}` : '';
+    return `${crown}<path d="${sh}" fill="${accent}" transform="translate(250 280) scale(1.05) translate(-250 -280)"/><path d="${sh}" fill="${main}"/>
+    <clipPath id="${id}"><path d="M92,170 H408 V262 C408,352 340,410 250,444 C160,410 92,352 92,262 Z"/></clipPath>
+    <path d="M92,170 H408 V262 C408,352 340,410 250,444 C160,410 92,352 92,262 Z" fill="${light}"/>
+    <g clip-path="url(#${id})"><g transform="translate(250 300) scale(0.92) translate(-250 -262)">${art}</g></g>
+    ${straight(150, 38, '#fff')}${banner(346)}`;
+  }
+  if (shape === 'diamond') {
+    const d = '250,16 484,250 250,484 16,250';
+    return `<polygon points="${d}" fill="${accent}" stroke="#111" stroke-width="6" stroke-linejoin="round"/>
+    <polygon points="250,34 466,250 250,466 34,250" fill="${main}"/>
+    <clipPath id="${id}"><polygon points="250,92 408,250 250,408 92,250"/></clipPath>
+    <polygon points="250,92 408,250 250,408 92,250" fill="${light}" stroke="${accent}" stroke-width="6"/>
+    <g clip-path="url(#${id})"><g transform="translate(250 262) scale(0.9) translate(-250 -262)">${art}</g></g>
+    <text x="250" y="80" ${SANS} font-size="18" fill="#fff" text-anchor="middle" letter-spacing="4">1871</text>
+    ${banner(290)}<text x="250" y="414" ${SANS} font-size="17" fill="#fff" text-anchor="middle" letter-spacing="1">${city}</text>`;
+  }
+  if (shape === 'free') {
+    return `${art}${banner(340)}
+    <text x="250" y="470" ${SERIF} font-size="30" fill="${main}" text-anchor="middle" letter-spacing="4" stroke="#fff" stroke-width="6" paint-order="stroke"${city.length > 10 ? ' textLength="330" lengthAdjust="spacingAndGlyphs"' : ''}>${city}</text>`;
+  }
   return `<circle cx="250" cy="250" r="238" fill="${accent}"/><circle cx="250" cy="250" r="228" fill="${main}"/>
     <circle cx="250" cy="250" r="162" fill="${light}" stroke="${accent}" stroke-width="8"/>
     ${ring(city, 190, { size: city.length > 11 ? 32 : 40, spacing: city.length > 11 ? 4 : 10, fill: '#fff' })}
     ${star(66, 236, 11, accent)}${star(434, 236, 11, accent)}
-    <clipPath id="lb${nick.length}${city.length}"><circle cx="250" cy="250" r="158"/></clipPath>
-    <g clip-path="url(#lb${nick.length}${city.length})">${art}</g>
-    <polygon points="64,330 440,306 436,376 60,400" fill="${accent}" stroke="#111" stroke-width="6" stroke-linejoin="round"/>
-    <text x="250" y="${long ? 372 : 378}" font-family="DejaVu Sans, sans-serif" font-style="italic" font-weight="bold" font-size="${long ? 46 : 58}" fill="#fff" text-anchor="middle" stroke="${main}" stroke-width="9" paint-order="stroke" transform="rotate(-3.7 250 353)"${long ? ' textLength="340" lengthAdjust="spacingAndGlyphs"' : ''}>${nick}</text>
+    <clipPath id="${id}"><circle cx="250" cy="250" r="158"/></clipPath>
+    <g clip-path="url(#${id})">${art}</g>
+    ${banner()}
     <text x="250" y="452" ${SANS} font-size="22" fill="#fff" text-anchor="middle" letter-spacing="6">1871</text>`;
 }
 
@@ -1028,7 +1053,7 @@ const LOGOS = {
     return latBadge(GN, Y, '#FFF4D6', 'HERMOSILLO', 'Naranjeros', `
     <circle cx="250" cy="214" r="80" fill="${O}" stroke="${K}" stroke-width="4"/><circle cx="250" cy="214" r="70" fill="#FFF1D0"/>${seg}<circle cx="250" cy="214" r="8" fill="#FFF1D0"/>
     <path d="M80,300 C150,280 210,290 250,286 C300,282 360,280 420,300 V420 H80 Z" fill="#E4B977"/>
-    ${cactus(140, 1.1)}${cactus(366, 0.9)}`);
+    ${cactus(140, 1.1)}${cactus(366, 0.9)}`, 'shield');
   } },
 
   // Guadalajara Mariachis: a charro sombrero over a vihuela, for the city where mariachi was born.
@@ -1046,7 +1071,7 @@ const LOGOS = {
     <ellipse cx="250" cy="196" rx="138" ry="30" fill="${SB}" stroke="${Y}" stroke-width="5"/>
     <path d="M196,192 C196,136 220,110 250,110 C280,110 304,136 304,192 Z" fill="${SB}" stroke="${Y}" stroke-width="5"/>
     <path d="M200,176 C230,186 270,186 300,176" fill="none" stroke="${Y}" stroke-width="8"/>
-    ${[150, 190, 230, 270, 310, 350].map(x => `<circle cx="${x}" cy="${200 + Math.abs(x - 250) / 12}" r="4" fill="${Y}"/>`).join('')}`);
+    ${[150, 190, 230, 270, 310, 350].map(x => `<circle cx="${x}" cy="${200 + Math.abs(x - 250) / 12}" r="4" fill="${Y}"/>`).join('')}`, 'diamond');
   } },
 
   // Mexico City Diablos Rojos: a grinning red devil.
@@ -1062,23 +1087,19 @@ const LOGOS = {
     <path d="M190,196 L240,214 M310,196 L260,214" stroke="${K}" stroke-width="8" stroke-linecap="round"/>
     <path d="M208,268 C232,292 268,292 292,268 C282,296 266,306 250,306 C234,306 218,296 208,268 Z" fill="${K}"/>
     <path d="M222,276 L230,288 L238,280 L246,292 L254,280 L262,292 L270,280 L278,288" fill="none" stroke="${W}" stroke-width="3"/>
-    <path d="M236,312 L250,348 L264,312 Z" fill="${K}"/>`);
+    <path d="M236,312 L250,348 L264,312 Z" fill="${K}"/>`, 'free');
   } },
 
   // Monterrey Sultanes: the Cerro de la Silla under a sultan's crown, for the Sultana del Norte.
   'monterrey_sultanes.png': { colors: ['#155918', '#FFC001'],
-    about: "Monterrey is called La Sultana del Norte, the Sultana of the North, and its ballclub took the name. A sultan's crown hangs over the Cerro de la Silla, the saddle-shaped mountain that rises over the city.",
+    about: "Monterrey is called La Sultana del Norte, the Sultana of the North, and its ballclub took the name. A sultan's crown tops a shield showing the Cerro de la Silla, the saddle-shaped mountain that rises over the city.",
     svg: () => {
     const GN = '#155918', Y = '#FFC001', K = '#1a1a1a', MT = '#4E5D6C';
     return latBadge(GN, Y, '#EAF4FB', 'MONTERREY', 'Sultanes', `
     <path d="M80,320 L140,250 L176,214 L204,236 L232,230 L262,250 L290,238 L320,170 L352,214 L420,300 V420 H80 Z" fill="${MT}"/>
     <path d="M320,170 L336,192 L326,196 L344,214 L352,214 Z M176,214 L190,226 L182,230 Z" fill="#fff" opacity="0.6"/>
     <rect x="80" y="314" width="340" height="110" fill="#6B8F4E"/>
-<g transform="translate(0 34)">
-    <path d="M190,176 L180,110 L216,138 L250,88 L284,138 L320,110 L310,176 Z" fill="${Y}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
-    <rect x="186" y="170" width="128" height="18" rx="4" fill="${Y}" stroke="${K}" stroke-width="4"/>
-    <path d="M250,72 C264,80 266,96 254,104 C262,92 256,82 246,80 Z" fill="${Y}" stroke="${K}" stroke-width="3"/>
-    <circle cx="250" cy="146" r="9" fill="#C8102E" stroke="${K}" stroke-width="3"/><circle cx="216" cy="160" r="6" fill="#1F6FB2"/><circle cx="284" cy="160" r="6" fill="#1F6FB2"/></g>`);
+`, 'crown');
   } },
 
 };

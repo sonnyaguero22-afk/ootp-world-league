@@ -16,7 +16,8 @@ A wiki-style history site for Sonny's Out of the Park Baseball 27 save, the Stra
   - Arabia and Egypt: round Gulf-club badges, the name in Arabic over the top and English along the bottom, the emblem in an eight-pointed star on a lattice ring.
   - Southeast and South Asia: each badge takes its shape from local craft, with local script where the fonts allow (Thai uses Loma, Devanagari FreeSans): a Peranakan tile for Singapore, an Indian cricket-club shield for Mumbai, the wayang gunungan with kawung batik for Jakarta, a temple gable with chofa finials for Bangkok, the eight-rayed Philippine sun for Manila.
   - East Asia: KBO and CPBL-style marks, a mascot over a baseball with a bold English wordmark and the city's name in local script (WenQuanYi Zen Hei for Hangul and Chinese): Busan's seagull, Shanghai's dragon, Pyongyang's Chollima.
-  - Latin America: bold winter-league badges with Spanish or Portuguese lettering. From Mexico on they use `latBadge`: the city arched over the top and the nickname on a slanted banner across the art (Buenos Aires and São Paulo are earlier plain roundels).
+  - Latin America: bold winter-league badges with Spanish or Portuguese lettering. From Mexico on they use `latBadge(..., shape)`: the nickname on a slanted banner across the art, in a round, shield, crown, diamond or frameless ('free') shape (Buenos Aires and São Paulo are earlier plain roundels).
+  - Vary the frame between teams in the same division (Sonny noticed when all of Mexico shared one); a region shares a style, not a template.
   - Keep every name and script inside its frame: check each render for text running into edges.
 
 ## Data notes
