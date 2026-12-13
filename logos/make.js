@@ -1731,6 +1731,169 @@ const LOGOS = {
     <text x="250" y="462" ${SANS} font-size="22" fill="${K}" text-anchor="middle" letter-spacing="10">RICHMOND · 1871</text>`;
   } },
 
+  // ---------- Southeast ----------
+  // Nashville Sounds: the badge is a guitar body, for Music City.
+  'nashville_sounds.png': { colors: ['#DD052B', '#19235F'],
+    about: "Nashville is Music City, home of the Grand Ole Opry and the country-music business, so the badge is the body of an acoustic guitar, its sound hole a baseball.",
+    svg: () => {
+    const R = '#DD052B', N = '#19235F', WD = '#D9A45B', WDD = '#9A6A2E', K = '#1a1a1a', W = '#fff';
+    const body = 'M250,128 C300,128 330,150 330,190 C330,218 316,232 316,250 C316,268 350,282 350,340 C350,410 300,456 250,456 C200,456 150,410 150,340 C150,282 184,268 184,250 C184,232 170,218 170,190 C170,150 200,128 250,128 Z';
+    return `<rect x="234" y="20" width="32" height="140" rx="6" fill="#5A3418" stroke="${K}" stroke-width="4"/>
+    <rect x="226" y="10" width="48" height="40" rx="8" fill="#3E2412" stroke="${K}" stroke-width="4"/>
+    ${[24, 36].map(y => `<circle cx="220" cy="${y}" r="5" fill="#C9CDD2"/><circle cx="280" cy="${y}" r="5" fill="#C9CDD2"/>`).join('')}
+    <path d="${body}" fill="${WD}" stroke="${K}" stroke-width="6"/>
+    <path d="${body}" fill="none" stroke="${N}" stroke-width="10" transform="translate(250 290) scale(0.94) translate(-250 -290)"/>
+    ${baseball(250, 300, 46, K)}
+    <rect x="214" y="384" width="72" height="14" rx="4" fill="#3E2412"/>
+    <path d="M243,160 V384 M250,160 V384 M257,160 V384" stroke="#E8E0D0" stroke-width="1.5"/>
+    <text x="250" y="192" ${SERIF} font-size="18" fill="${N}" text-anchor="middle" letter-spacing="1">NASHVILLE</text>
+    <rect x="130" y="414" width="240" height="0"/>
+    <text x="250" y="374" ${SANS} font-size="30" fill="${R}" text-anchor="middle" letter-spacing="4" stroke="${W}" stroke-width="5" paint-order="stroke">SOUNDS</text>
+    <text x="250" y="432" ${SANS} font-size="16" fill="${N}" text-anchor="middle" letter-spacing="5">1871</text>`;
+  } },
+
+  // New Orleans Pelicans: a brown pelican inside French Quarter ironwork.
+  'new_orleans_pelicans.png': { colors: ['#EF4923', '#203468'],
+    about: "The brown pelican is Louisiana's state bird and stands on the state flag. One perches inside a frame of the lacy wrought-iron balconies of the French Quarter.",
+    svg: () => {
+    const O = '#EF4923', N = '#203468', BR = '#8C6A4F', BL = '#D9C2A6', K = '#1a1a1a', W = '#fff', Y = '#F2B233';
+    let iron = '';
+    for (let i = 0; i < 9; i++) { const x = 96 + i * 38.5; iron += `<path d="M${x},96 V404" stroke="${N}" stroke-width="5"/><path d="M${x},140 c12,0 12,20 0,20 c-12,0 -12,20 0,20" fill="none" stroke="${N}" stroke-width="3"/>`; }
+    return `<rect x="60" y="60" width="380" height="380" rx="24" fill="${N}"/>
+    <rect x="80" y="80" width="340" height="340" rx="14" fill="#F7EAD8"/>
+    ${iron}
+    <path d="M80,100 C150,70 350,70 420,100" fill="none" stroke="${N}" stroke-width="8"/>
+    ${[0, 1, 2, 3].map(i => `<path d="M${130 + i * 80},84 c-18,22 18,22 0,0 Z" fill="none" stroke="${N}" stroke-width="4"/>`).join('')}
+    <rect x="80" y="300" width="340" height="16" fill="${N}"/>
+    <path d="M200,296 C190,236 206,200 236,196 C256,194 270,206 272,224 L268,296 Z" fill="${BR}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M222,204 C220,168 238,140 262,138 C284,136 294,154 290,170 C286,186 270,190 262,186" fill="none" stroke="${K}" stroke-width="20" stroke-linecap="round"/>
+    <path d="M222,204 C220,168 238,140 262,138 C284,136 294,154 290,170 C286,186 270,190 262,186" fill="none" stroke="${BL}" stroke-width="13" stroke-linecap="round"/>
+    <path d="M282,162 L366,190 L352,200 L286,182 Z" fill="${Y}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M286,182 C306,206 330,210 352,200" fill="#E7A23B" stroke="${K}" stroke-width="3"/>
+    <circle cx="274" cy="156" r="4" fill="${K}"/>
+    <path d="M216,296 L210,314 M250,296 L252,314" stroke="${O}" stroke-width="6" stroke-linecap="round"/>
+    <rect x="80" y="340" width="340" height="70" fill="${O}"/>
+    <text x="250" y="374" ${SERIF} font-size="32" fill="${W}" text-anchor="middle" letter-spacing="3">PELICANS</text>
+    <text x="250" y="400" ${SANS} font-size="16" fill="${W}" text-anchor="middle" letter-spacing="4">NEW ORLEANS · 1871</text>`;
+  } },
+
+  // Miami Marlins: a leaping marlin in an Art Deco sunburst.
+  'miami_marlins.png': { colors: ['#00A3E0', '#EF3340'],
+    about: "The blue marlin, the great sport fish of the Florida Straits, leaps from the sea inside a stepped Art Deco sunburst like the facades of Miami Beach.",
+    svg: () => {
+    const B = '#00A3E0', R = '#EF3340', N = '#0B2A4A', K = '#1a1a1a', W = '#fff', Y = '#FFD166';
+    let rays = '';
+    for (let i = 0; i < 13; i++) { const a = Math.PI + i * Math.PI / 12; rays += `<path d="M250,300 L${(250 + 230 * Math.cos(a - 0.05)).toFixed(1)},${(300 + 230 * Math.sin(a - 0.05)).toFixed(1)} L${(250 + 230 * Math.cos(a + 0.05)).toFixed(1)},${(300 + 230 * Math.sin(a + 0.05)).toFixed(1)} Z" fill="${i % 2 ? Y : '#FFB347'}"/>`; }
+    return `<path d="M40,300 A210,210 0 0 1 460,300 Z" fill="${R}"/>
+    <clipPath id="mic2"><path d="M56,300 A194,194 0 0 1 444,300 Z"/></clipPath>
+    <g clip-path="url(#mic2)"><rect x="40" y="60" width="420" height="260" fill="#FFE8B0"/>${rays}<circle cx="250" cy="300" r="70" fill="${R}"/></g>
+    <path d="M40,300 H460 V330 H430 V350 H400 V370 H100 V350 H70 V330 H40 Z" fill="${N}"/>
+    <path d="M150,246 C190,180 260,150 330,162 L410,120 L372,176 C380,200 372,226 350,240 L380,282 L330,252 C300,268 260,276 220,270 L196,300 L196,262 C178,258 162,254 150,246 Z" fill="${B}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M220,190 L236,150 L262,170 L284,142 L300,166 Z" fill="${N}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M176,250 C220,262 270,262 320,246" fill="none" stroke="${W}" stroke-width="5"/>
+    <circle cx="336" cy="190" r="6" fill="${K}"/>
+    <path d="M120,300 Q150,288 180,300 T240,300 T300,300 T360,300 T400,300" fill="none" stroke="${W}" stroke-width="5"/>
+    <text x="250" y="408" ${SANS} font-size="48" fill="${N}" text-anchor="middle" letter-spacing="8">MARLINS</text>
+    <text x="250" y="446" ${SANS} font-size="20" fill="${B}" text-anchor="middle" letter-spacing="12">MIAMI · 1871</text>`;
+  } },
+
+  // Tampa Bay Rays: a cigar-box label, for the cigar makers of Ybor City.
+  'tampa_bay_rays.png': { colors: ['#092C5C', '#8FBCE6'],
+    about: "Tampa was the Cigar City: from the 1880s its Ybor City factories rolled millions of cigars a year. The badge is a cigar-box label, with the Gulf sun's rays over the bay and gold medallions in the corners.",
+    svg: () => {
+    const N = '#092C5C', LB = '#8FBCE6', G = '#D4AF37', GD = '#9C7A1E', K = '#1a1a1a', C = '#FBF3DF', W = '#fff';
+    const medal = (x, y) => `<circle cx="${x}" cy="${y}" r="30" fill="${G}" stroke="${GD}" stroke-width="4"/><circle cx="${x}" cy="${y}" r="20" fill="none" stroke="${GD}" stroke-width="2"/>${star(x, y, 12, GD)}`;
+    let rays = '';
+    for (let i = 0; i < 11; i++) { const a = Math.PI + (i + 0.5) * Math.PI / 11; rays += `<path d="M250,270 L${(250 + 160 * Math.cos(a - 0.06)).toFixed(1)},${(270 + 160 * Math.sin(a - 0.06)).toFixed(1)} L${(250 + 160 * Math.cos(a + 0.06)).toFixed(1)},${(270 + 160 * Math.sin(a + 0.06)).toFixed(1)} Z" fill="#FFD166"/>`; }
+    return `<rect x="30" y="80" width="440" height="340" rx="10" fill="${N}" stroke="${G}" stroke-width="8"/>
+    <rect x="52" y="102" width="396" height="296" rx="6" fill="${C}" stroke="${G}" stroke-width="3"/>
+    <clipPath id="tbc"><path d="M110,270 A140,140 0 0 1 390,270 Z"/></clipPath>
+    <path d="M110,270 A140,140 0 0 1 390,270 Z" fill="${LB}" transform="translate(250 270) scale(0.82) translate(-250 -270)"/>
+    <g clip-path="url(#tbc)" transform="translate(250 270) scale(0.82) translate(-250 -270)">${rays}<circle cx="250" cy="270" r="40" fill="#FFB347"/></g>
+    <path d="M110,270 H390" stroke="${N}" stroke-width="4"/>
+    <path d="M120,284 Q150,276 180,284 T240,284 T300,284 T360,284 T380,284" fill="none" stroke="${LB}" stroke-width="4"/>
+    ${medal(92, 142)}${medal(408, 142)}
+    <path d="M70,304 H430 L416,340 L430,376 H70 L84,340 Z" fill="${N}" stroke="${G}" stroke-width="4"/>
+    <text x="250" y="352" ${SERIF} font-size="40" fill="${G}" text-anchor="middle" letter-spacing="10">RAYS</text>
+    <text x="250" y="148" ${SERIF} font-size="24" fill="${N}" text-anchor="middle" letter-spacing="5">TAMPA BAY</text>
+    <text x="250" y="390" ${SANS} font-size="13" fill="${G}" text-anchor="middle" letter-spacing="4">FINEST QUALITY · 1871</text>`;
+  } },
+
+  // Atlanta Braves: the phoenix from the city seal, rising from the flames.
+  'atlanta_braves.png': { colors: ['#002D59', '#D0043C'],
+    about: "Atlanta was burned in 1864 and rebuilt so fast that its seal shows a phoenix rising from the flames, with the motto Resurgens, rising again. The phoenix spreads its wings over the fire above the city's name.",
+    svg: () => {
+    const N = '#002D59', R = '#D0043C', O = '#F28C1B', Y = '#FFD166', K = '#1a1a1a';
+    const wing = flip => `<g transform="${flip ? 'translate(500 0) scale(-1 1)' : ''}"><path d="M240,200 C200,150 140,120 60,120 C90,140 104,158 110,176 C84,176 66,186 54,200 C84,200 104,206 116,218 C96,228 84,244 80,262 C130,244 190,246 236,256 Z" fill="${R}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M200,176 C170,160 130,150 96,150 M206,210 C170,200 136,200 108,204 M212,238 C176,236 140,240 112,250" fill="none" stroke="${O}" stroke-width="5" stroke-linecap="round"/></g>`;
+    return `${wing(false)}${wing(true)}
+    <path d="M226,210 C222,170 236,140 250,128 C264,140 278,170 274,210 C278,250 266,290 250,306 C234,290 222,250 226,210 Z" fill="${R}" stroke="${K}" stroke-width="5"/>
+    <path d="M250,128 C240,108 244,90 256,78 C254,96 266,104 272,118 C262,116 256,122 250,128 Z" fill="${O}" stroke="${K}" stroke-width="3"/>
+    <path d="M244,138 L232,146 L246,150 Z" fill="${Y}" stroke="${K}" stroke-width="2"/><circle cx="254" cy="140" r="3.5" fill="${K}"/>
+    <path d="M190,378 C176,340 196,320 206,300 C208,320 222,330 226,318 C224,296 238,280 250,266 C262,280 276,296 274,318 C278,330 292,320 294,300 C304,320 324,340 310,378 Z" fill="${O}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M222,378 C214,354 228,340 236,328 C240,344 248,348 250,336 C254,348 262,344 264,328 C272,340 286,354 278,378 Z" fill="${Y}"/>
+    <rect x="80" y="372" width="340" height="12" rx="6" fill="${N}"/>
+    <text x="250" y="436" ${SERIF} font-size="50" fill="${N}" text-anchor="middle" letter-spacing="10">ATLANTA</text>
+    <text x="250" y="470" ${SANS} font-size="18" fill="${R}" text-anchor="middle" letter-spacing="8">RESURGENS · 1871</text>`;
+  } },
+
+  // ---------- Texas ----------
+  // Oklahoma City Comets: a comet-shaped badge streaking over the plains.
+  'oklahoma_city_comets.png': { colors: ['#005DAA', '#89D1F4'],
+    about: "A comet streaks across the wide night sky over the Oklahoma plains, the badge itself cut in its shape, the head a baseball and the tail the club's name.",
+    svg: () => {
+    const B = '#005DAA', LB = '#89D1F4', N = '#0A2A55', K = '#1a1a1a', W = '#fff', Y = '#FFE14D';
+    const tail = 'M140,250 C190,170 300,120 470,100 C400,140 380,160 372,176 C420,170 450,176 470,184 C410,204 380,218 360,234 C400,240 430,252 450,268 C360,280 260,306 140,320 Z';
+    return `<path d="${tail}" fill="${B}" stroke="${K}" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M180,252 C230,200 320,166 430,148 M190,282 C260,262 330,250 420,252" fill="none" stroke="${LB}" stroke-width="6" stroke-linecap="round"/>
+    ${[[360, 120], [420, 214], [300, 300], [440, 290]].map(([x, y]) => star(x, y, 6, W)).join('')}
+    <circle cx="140" cy="284" r="92" fill="${Y}" opacity="0.35"/>
+    ${baseball(140, 284, 72, K)}
+    <text x="320" y="238" ${SANS} font-size="44" fill="${W}" text-anchor="middle" letter-spacing="4" stroke="${N}" stroke-width="6" paint-order="stroke">COMETS</text>
+    <path d="M60,410 C150,380 250,380 330,396 C380,406 420,404 460,392 V440 H60 Z" fill="#C98A4B"/>
+    <text x="260" y="432" ${SANS} font-size="20" fill="${N}" text-anchor="middle" letter-spacing="6">OKLAHOMA CITY · 1871</text>`;
+  } },
+
+  // Houston Astros: a NASA-style mission patch, for Space City.
+  'houston_astros.png': { colors: ['#002D62', '#EB6E1F'],
+    about: "Houston became Space City when NASA put Mission Control there, and every Apollo flight answered to it. The badge is a mission patch: a rocket climbing out of orbit around the earth, in navy and orange.",
+    svg: () => {
+    const N = '#002D62', O = '#EB6E1F', K = '#1a1a1a', W = '#fff', E = '#3A7BD5', S = '#C9CDD2';
+    return `<path d="M250,24 C360,24 460,110 460,250 C460,390 360,476 250,476 C140,476 40,390 40,250 C40,110 140,24 250,24 Z" fill="${O}"/>
+    <path d="M250,40 C350,40 444,120 444,250 C444,380 350,460 250,460 C150,460 56,380 56,250 C56,120 150,40 250,40 Z" fill="${N}"/>
+    ${[[110, 140], [380, 110], [400, 230], [100, 260], [160, 90], [330, 70]].map(([x, y]) => star(x, y, 5, W)).join('')}
+    <clipPath id="hoc"><path d="M250,40 C350,40 444,120 444,250 C444,380 350,460 250,460 C150,460 56,380 56,250 C56,120 150,40 250,40 Z"/></clipPath>
+    <g clip-path="url(#hoc)"><circle cx="250" cy="520" r="200" fill="${E}"/><path d="M110,380 C160,360 200,372 240,350 C280,330 330,340 380,322" fill="none" stroke="#5FAF6A" stroke-width="16" stroke-linecap="round"/></g>
+    <ellipse cx="250" cy="236" rx="170" ry="54" fill="none" stroke="${O}" stroke-width="6" transform="rotate(-20 250 236)"/>
+    <g transform="rotate(30 250 220)">
+    <path d="M250,100 C270,124 278,160 276,220 H224 C222,160 230,124 250,100 Z" fill="${W}" stroke="${K}" stroke-width="5"/>
+    <circle cx="250" cy="160" r="12" fill="${E}" stroke="${K}" stroke-width="3"/>
+    <path d="M224,196 L200,236 H226 Z M276,196 L300,236 H274 Z" fill="${O}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    <rect x="232" y="220" width="36" height="14" fill="${S}" stroke="${K}" stroke-width="3"/>
+    <path d="M236,236 C232,262 250,284 250,300 C250,284 268,262 264,236 Z" fill="#FFD166" stroke="${O}" stroke-width="3"/></g>
+    ${ring('HOUSTON', 176, { size: 34, spacing: 12 })}
+    <text x="250" y="424" ${SANS} font-size="30" fill="${W}" text-anchor="middle" letter-spacing="8">ASTROS</text>`;
+  } },
+
+  // San Antonio Missions: the badge is the Alamo's curved facade.
+  'san_antonio_missions.png': { colors: ['#002E5F', '#D5B079'],
+    about: "San Antonio grew around its Spanish missions, and the most famous, the Alamo, is remembered for the siege of 1836. The badge is the mission's stone facade, with its curved parapet and arched door.",
+    svg: () => {
+    const N = '#002E5F', T = '#D5B079', ST = '#E9D9B6', SD = '#B89B6A', K = '#1a1a1a', W = '#fff';
+    const fac = 'M60,460 V220 H120 V190 H170 C180,150 200,120 220,112 C232,90 268,90 280,112 C300,120 320,150 330,190 H380 V220 H440 V460 Z';
+    return `<path d="${fac}" fill="${N}" stroke="${K}" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M80,460 V236 H136 V206 H184 C192,168 210,142 228,134 C238,116 262,116 272,134 C290,142 308,168 316,206 H364 V236 H420 V460 Z" fill="${ST}"/>
+    <path d="M200,460 V330 C200,290 300,290 300,330 V460 Z" fill="${N}"/>
+    <path d="M140,300 V260 H170 V300 Z M330,300 V260 H360 V300 Z" fill="${SD}" stroke="${K}" stroke-width="3"/>
+    <path d="M140,388 V340 H170 V388 Z M330,388 V340 H360 V388 Z" fill="${SD}" stroke="${K}" stroke-width="3"/>
+    <path d="M234,216 C234,196 266,196 266,216 V236 H234 Z" fill="${SD}" stroke="${K}" stroke-width="3"/>
+    <rect x="80" y="236" width="340" height="10" fill="${SD}"/>
+    <text x="250" y="182" ${SERIF} font-size="22" fill="${N}" text-anchor="middle" letter-spacing="3">1871</text>
+    <rect x="40" y="380" width="420" height="80" fill="${T}" stroke="${K}" stroke-width="5"/>
+    <text x="250" y="420" ${SERIF} font-size="38" fill="${N}" text-anchor="middle" letter-spacing="6">MISSIONS</text>
+    <text x="250" y="448" ${SANS} font-size="17" fill="${N}" text-anchor="middle" letter-spacing="8">SAN ANTONIO</text>`;
+  } },
+
 };
 
 async function main() {

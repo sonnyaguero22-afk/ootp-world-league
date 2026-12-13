@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="31.6 59.3 436.8 436.8" width="500" height="500"><g id="art"><path d="M60,460 V220 H120 V190 H170 C180,150 200,120 220,112 C232,90 268,90 280,112 C300,120 320,150 330,190 H380 V220 H440 V460 Z" fill="#002E5F" stroke="#1a1a1a" stroke-width="6" stroke-linejoin="round"></path>
+    <path d="M80,460 V236 H136 V206 H184 C192,168 210,142 228,134 C238,116 262,116 272,134 C290,142 308,168 316,206 H364 V236 H420 V460 Z" fill="#E9D9B6"></path>
+    <path d="M200,460 V330 C200,290 300,290 300,330 V460 Z" fill="#002E5F"></path>
+    <path d="M140,300 V260 H170 V300 Z M330,300 V260 H360 V300 Z" fill="#B89B6A" stroke="#1a1a1a" stroke-width="3"></path>
+    <path d="M140,388 V340 H170 V388 Z M330,388 V340 H360 V388 Z" fill="#B89B6A" stroke="#1a1a1a" stroke-width="3"></path>
+    <path d="M234,216 C234,196 266,196 266,216 V236 H234 Z" fill="#B89B6A" stroke="#1a1a1a" stroke-width="3"></path>
+    <rect x="80" y="236" width="340" height="10" fill="#B89B6A"></rect>
+    <text x="250" y="182" font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="22" fill="#002E5F" text-anchor="middle" letter-spacing="3">1871</text>
+    <rect x="40" y="380" width="420" height="80" fill="#D5B079" stroke="#1a1a1a" stroke-width="5"></rect>
+    <text x="250" y="420" font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="38" fill="#002E5F" text-anchor="middle" letter-spacing="6">MISSIONS</text>
+    <text x="250" y="448" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="17" fill="#002E5F" text-anchor="middle" letter-spacing="8">SAN ANTONIO</text></g></svg>

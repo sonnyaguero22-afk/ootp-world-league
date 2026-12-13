@@ -318,5 +318,37 @@
  "richmond_flying_squirrels.png": [
   "#D31245",
   "#BABCBE"
+ ],
+ "nashville_sounds.png": [
+  "#DD052B",
+  "#19235F"
+ ],
+ "new_orleans_pelicans.png": [
+  "#EF4923",
+  "#203468"
+ ],
+ "miami_marlins.png": [
+  "#00A3E0",
+  "#EF3340"
+ ],
+ "tampa_bay_rays.png": [
+  "#092C5C",
+  "#8FBCE6"
+ ],
+ "atlanta_braves.png": [
+  "#002D59",
+  "#D0043C"
+ ],
+ "oklahoma_city_comets.png": [
+  "#005DAA",
+  "#89D1F4"
+ ],
+ "houston_astros.png": [
+  "#002D62",
+  "#EB6E1F"
+ ],
+ "san_antonio_missions.png": [
+  "#002E5F",
+  "#D5B079"
  ]
 }
