@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 11.0 468.0 468.0" width="500" height="500"><g id="art"><path d="M54,470 C81.44,140 179.44,20 250,20 C320.56,20 418.56,140 446,470 Z" fill="#001541"></path>
+    <path d="M54,470 C81.44,140 179.44,20 250,20 C320.56,20 418.56,140 446,470" fill="none" stroke="#C9CDD2" stroke-width="22" stroke-linejoin="round"></path>
+    <path d="M100,470 C121,194 196,74 250,74 C304,74 379,194 400,470 Z" fill="#DCEBF7"></path>
+    <rect x="80" y="372" width="340" height="98" fill="#4C7FB5"></rect>
+    <path d="M100,388 Q120,380 140,388 T180,388 T220,388 T260,388 T300,388 T340,388 T380,388 T400,388" fill="none" stroke="#fff" stroke-width="4"></path>
+    <path d="M170,236 C200,206 236,206 262,226 C278,206 312,186 352,186 C330,200 316,216 310,232 L364,240 L312,252 L334,282 L290,258 C268,272 236,272 212,256 C196,246 180,242 170,236 Z" fill="#BE0A14" stroke="#1a1a1a" stroke-width="5" stroke-linejoin="round"></path>
+    <path d="M196,214 L204,186 L218,210 Z" fill="#BE0A14" stroke="#1a1a1a" stroke-width="4" stroke-linejoin="round"></path>
+    <path d="M178,226 C186,234 196,236 206,232 L198,218 C190,218 182,220 178,226 Z" fill="#1a1a1a"></path>
+    <path d="M172,230 L150,238 L174,240 Z" fill="#F2B233" stroke="#1a1a1a" stroke-width="3"></path>
+    <circle cx="198" cy="222" r="4" fill="#fff"></circle>
+    <text x="250" y="336" font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="34" fill="#001541" text-anchor="middle" letter-spacing="4" stroke="#fff" stroke-width="6" paint-order="stroke">CARDINALS</text>
+    <text x="250" y="440" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="22" fill="#fff" text-anchor="middle" letter-spacing="8">ST. LOUIS · 1871</text></g></svg>

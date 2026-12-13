@@ -286,5 +286,37 @@
  "cleveland_guardians.png": [
   "#E31937",
   "#002B5C"
+ ],
+ "st_louis_cardinals.png": [
+  "#BE0A14",
+  "#001541"
+ ],
+ "omaha_storm_chasers.png": [
+  "#85714D",
+  "#002D72"
+ ],
+ "ger_royals.png": [
+  "#016960",
+  "#FCB713"
+ ],
+ "minnesota_twins.png": [
+  "#031F40",
+  "#E20E32"
+ ],
+ "washington_nationals.png": [
+  "#AB0003",
+  "#11225B"
+ ],
+ "charlotte_knights.png": [
+  "#00AFDB",
+  "#C4CDE4"
+ ],
+ "baltimore_orioles.png": [
+  "#DF4601",
+  "#000000"
+ ],
+ "richmond_flying_squirrels.png": [
+  "#D31245",
+  "#BABCBE"
  ]
 }

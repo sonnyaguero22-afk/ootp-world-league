@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="4.6 4.6 490.9 490.9" width="500" height="500"><g id="art"><ellipse cx="250" cy="250" rx="236" ry="176" fill="#031F40"></ellipse>
+    <ellipse cx="250" cy="250" rx="220" ry="160" fill="none" stroke="#E20E32" stroke-width="4"></ellipse>
+    <clipPath id="mnc"><ellipse cx="250" cy="250" rx="200" ry="140"></ellipse></clipPath>
+    <g clip-path="url(#mnc)"><rect x="40" y="100" width="420" height="300" fill="#F7B57A"></rect>
+      <circle cx="250" cy="250" r="50" fill="#FCE38A"></circle>
+      <path d="M40,214 L120,174 L170,200 L230,166 L290,198 L350,170 L460,212 V260 H40 Z" fill="#2E5A3A"></path>
+      <rect x="40" y="256" width="420" height="160" fill="#2F6DB5"></rect>
+      <path d="M60,318 Q90,310 120,318 T180,318 T240,318 T300,318 T360,318 T420,318" fill="none" stroke="#9CC8EE" stroke-width="3"></path></g>
+    <g transform="">
+      <path d="M118,282 C120,262 150,252 186,256 C206,258 218,262 226,270 L214,292 C186,300 140,298 118,282 Z" fill="#111"></path>
+      <circle cx="140" cy="268" r="2.5" fill="#fff"></circle><circle cx="156" cy="266" r="2.5" fill="#fff"></circle><circle cx="172" cy="268" r="2.5" fill="#fff"></circle><circle cx="188" cy="270" r="2.5" fill="#fff"></circle><circle cx="150" cy="280" r="2.5" fill="#fff"></circle><circle cx="166" cy="280" r="2.5" fill="#fff"></circle><circle cx="182" cy="282" r="2.5" fill="#fff"></circle>
+      <path d="M200,266 C204,236 206,216 216,206 C226,196 240,200 242,212 C244,224 236,236 230,262 Z" fill="#111"></path>
+      <path d="M204,240 L230,238" stroke="#fff" stroke-width="3" stroke-dasharray="3 3"></path>
+      <path d="M240,210 L262,218 L240,218 Z" fill="#111"></path><circle cx="230" cy="208" r="3" fill="#E20E32"></circle></g><g transform="translate(500 0) scale(-1 1)">
+      <path d="M118,282 C120,262 150,252 186,256 C206,258 218,262 226,270 L214,292 C186,300 140,298 118,282 Z" fill="#111"></path>
+      <circle cx="140" cy="268" r="2.5" fill="#fff"></circle><circle cx="156" cy="266" r="2.5" fill="#fff"></circle><circle cx="172" cy="268" r="2.5" fill="#fff"></circle><circle cx="188" cy="270" r="2.5" fill="#fff"></circle><circle cx="150" cy="280" r="2.5" fill="#fff"></circle><circle cx="166" cy="280" r="2.5" fill="#fff"></circle><circle cx="182" cy="282" r="2.5" fill="#fff"></circle>
+      <path d="M200,266 C204,236 206,216 216,206 C226,196 240,200 242,212 C244,224 236,236 230,262 Z" fill="#111"></path>
+      <path d="M204,240 L230,238" stroke="#fff" stroke-width="3" stroke-dasharray="3 3"></path>
+      <path d="M240,210 L262,218 L240,218 Z" fill="#111"></path><circle cx="230" cy="208" r="3" fill="#E20E32"></circle></g>
+    <text x="250" y="152" font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="44" fill="#031F40" text-anchor="middle" letter-spacing="10" stroke="#fff" stroke-width="7" paint-order="stroke">TWINS</text>
+    <text x="250" y="366" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="14" fill="#fff" text-anchor="middle" letter-spacing="2">MINNEAPOLIS · ST. PAUL · 1871</text></g></svg>
