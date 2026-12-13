@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="6.6 6.6 486.7 486.7" width="500" height="500"><g id="art"><polygon points="250,16 456,134 456,366 250,484 44,366 44,134" fill="#CC202A" stroke="#111" stroke-width="6" stroke-linejoin="round"></polygon>
+    <polygon points="250,40 434,146 434,354 250,460 66,354 66,146" fill="#1C2A44"></polygon>
+    <polygon points="250.0,53.0 252.7,60.3 260.5,60.6 254.4,65.4 256.5,72.9 250.0,68.6 243.5,72.9 245.6,65.4 239.5,60.6 247.3,60.3" fill="#fff"></polygon><polygon points="214.0,89.0 216.2,94.9 222.6,95.2 217.6,99.2 219.3,105.3 214.0,101.8 208.7,105.3 210.4,99.2 205.4,95.2 211.8,94.9" fill="#fff"></polygon><polygon points="290.0,83.0 292.2,88.9 298.6,89.2 293.6,93.2 295.3,99.3 290.0,95.8 284.7,99.3 286.4,93.2 281.4,89.2 287.8,88.9" fill="#fff"></polygon><polygon points="250.0,121.0 252.7,128.3 260.5,128.6 254.4,133.4 256.5,140.9 250.0,136.6 243.5,140.9 245.6,133.4 239.5,128.6 247.3,128.3" fill="#fff"></polygon><polygon points="272.0,107.0 273.2,110.3 276.8,110.5 274.0,112.6 274.9,116.0 272.0,114.1 269.1,116.0 270.0,112.6 267.2,110.5 270.8,110.3" fill="#fff"></polygon>
+    <ellipse cx="250" cy="200" rx="150" ry="30" fill="#6B4A2A" stroke="#111" stroke-width="5"></ellipse>
+    <path d="M178,196 C178,150 204,130 250,130 C296,130 322,150 322,196 Z" fill="#6B4A2A" stroke="#111" stroke-width="5"></path>
+    <path d="M180,184 C210,192 290,192 320,184" fill="none" stroke="#D8C18D" stroke-width="8"></path>
+    <path d="M196,216 C196,262 222,300 250,304 C278,300 304,262 304,216 Z" fill="#E2B07A" stroke="#111" stroke-width="5"></path>
+    <path d="M192,252 C210,262 290,262 308,252 L312,300 C290,320 210,320 188,300 Z" fill="#CC202A" stroke="#111" stroke-width="5" stroke-linejoin="round"></path>
+    <path d="M308,280 L338,300 L316,310 Z" fill="#CC202A" stroke="#111" stroke-width="4" stroke-linejoin="round"></path>
+    <path d="M216,236 L240,240 M284,236 L260,240" stroke="#111" stroke-width="7" stroke-linecap="round"></path>
+    <text x="250" y="376" font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="44" fill="#D8C18D" text-anchor="middle" letter-spacing="6">BANDITS</text>
+    <text x="250" y="412" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="18" fill="#fff" text-anchor="middle" letter-spacing="6">BRISBANE · 1871</text></g></svg>

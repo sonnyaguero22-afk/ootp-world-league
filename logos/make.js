@@ -2005,6 +2005,147 @@ const LOGOS = {
     <path d="M250,96 V40" stroke="${K}" stroke-width="5"/><path d="M80,40 H420" stroke="#8C8C8C" stroke-width="4"/>`;
   } },
 
+  // ---------- Japan and Korea (the last NPB and KBO clubs) ----------
+  // Fukuoka Hawks: a hawk diving across a rising sun over a block wordmark.
+  'fukuoka_hawks.png': { colors: ['#091F40', '#EF4923'],
+    about: "Fukuoka faces the sea at the western end of Japan, where the sun sets last. A hawk dives across a red sun over a block wordmark in the clean style of Japanese baseball, with the city's name in kanji.",
+    svg: () => {
+    const N = '#091F40', O = '#EF4923', K = '#111', W = '#fff', Y = '#F2B233';
+    const JA = `font-family="WenQuanYi Zen Hei, sans-serif" font-weight="bold"`;
+    return `<circle cx="250" cy="190" r="130" fill="${O}"/>
+    <path d="M80,150 C150,120 200,130 236,160 C260,120 320,96 410,96 C360,120 330,146 316,170 C350,172 380,186 400,206 C360,206 330,210 306,222 L330,262 L286,240 C262,258 230,262 206,252 C180,240 150,220 120,214 C108,190 96,170 80,150 Z" fill="${N}" stroke="${W}" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M206,252 C230,262 262,258 286,240 L276,228 C254,240 230,242 212,236 Z" fill="${W}"/>
+    <path d="M80,150 L58,150 L78,164 Z" fill="${Y}" stroke="${K}" stroke-width="2"/>
+    <circle cx="104" cy="158" r="5" fill="${Y}"/><circle cx="105" cy="158" r="2" fill="${K}"/>
+    <text x="250" y="390" ${SANS} font-size="92" fill="${N}" text-anchor="middle" letter-spacing="2">HAWKS</text>
+    <rect x="90" y="404" width="320" height="12" fill="${O}"/>
+    <text x="250" y="462" ${JA} font-size="32" fill="${N}" text-anchor="middle" letter-spacing="8">福岡 · 1871</text>`;
+  } },
+
+  // Sapporo Fighters: the badge is the Sapporo Clock Tower in the snow.
+  'spporo_fighters.png': { colors: ['#0071BC', '#EE9C21'],
+    about: "The Sapporo Clock Tower, a white wooden hall built in 1878 for the farm school that founded the city, still rings the hours in the snow of Hokkaido. The badge is the tower itself, over a script wordmark with the city's name in kanji.",
+    svg: () => {
+    const B = '#0071BC', O = '#EE9C21', K = '#1a1a1a', W = '#fff', R = '#B5261E';
+    const JA = `font-family="WenQuanYi Zen Hei, sans-serif" font-weight="bold"`;
+    const flake = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s})" stroke="${W}" stroke-width="3" stroke-linecap="round">${[0, 60, 120].map(a => `<path d="M-12,0 H12" transform="rotate(${a})"/>`).join('')}</g>`;
+    return `<path d="M120,300 V170 L250,96 L380,170 V300 Z" fill="${B}" stroke="${K}" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M206,118 V60 L250,30 L294,60 V118 Z" fill="${W}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M200,64 L250,20 L300,64 Z" fill="${R}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="250" cy="86" r="18" fill="${W}" stroke="${K}" stroke-width="4"/><path d="M250,86 V74 M250,86 L258,90" stroke="${K}" stroke-width="3"/>
+    <path d="M140,300 V182 L250,118 L360,182 V300 Z" fill="${W}" stroke="${K}" stroke-width="4"/>
+    <path d="M130,182 L250,112 L370,182" fill="none" stroke="${R}" stroke-width="10" stroke-linejoin="round"/>
+    ${[170, 214, 286, 330].map(x => `<rect x="${x - 12}" y="206" width="24" height="34" fill="${B}" stroke="${K}" stroke-width="3"/><rect x="${x - 12}" y="252" width="24" height="34" fill="${B}" stroke="${K}" stroke-width="3"/>`).join('')}
+    <path d="M232,300 V256 C232,244 268,244 268,256 V300 Z" fill="${R}" stroke="${K}" stroke-width="3"/>
+    <path d="M90,300 Q250,280 410,300 V316 H90 Z" fill="${W}" stroke="#BFD6E8" stroke-width="3"/>
+    ${flake(100, 140, 1)}${flake(410, 120, 0.8)}${flake(90, 240, 0.7)}${flake(420, 230, 1)}
+    <text x="250" y="398" font-family="DejaVu Serif, serif" font-style="italic" font-weight="bold" font-size="90" fill="${O}" text-anchor="middle" stroke="${B}" stroke-width="12" paint-order="stroke">Fighters</text>
+    <text x="250" y="458" ${JA} font-size="30" fill="${B}" text-anchor="middle" letter-spacing="8">札幌 · 1871</text>`;
+  } },
+
+  // Osaka Buffaloes: a water buffalo's head before the tower of Osaka Castle.
+  'osaka_buffaloes.png': { colors: ['#203468', '#A1A9AD'],
+    about: "Osaka Castle, raised by Toyotomi Hideyoshi in 1583, towers over Japan's merchant city. A horned buffalo's head stands before its main tower, inside a round emblem with the city's name in kanji.",
+    svg: () => {
+    const N = '#203468', S = '#A1A9AD', K = '#111', W = '#fff', G = '#D4AF37', BF = '#4A3A30', BL = '#6B5646';
+    const JA = `font-family="WenQuanYi Zen Hei, sans-serif" font-weight="bold"`;
+    const roof = (y, w) => `<path d="M${250 - w},${y} C${250 - w * 0.6},${y - 6} ${250 - w * 0.3},${y - 22} 250,${y - 26} C${250 + w * 0.3},${y - 22} ${250 + w * 0.6},${y - 6} ${250 + w},${y} Z" fill="#2F6B5A" stroke="${K}" stroke-width="3"/>`;
+    return `<circle cx="250" cy="250" r="236" fill="${N}"/><circle cx="250" cy="250" r="222" fill="none" stroke="${S}" stroke-width="6"/>
+    <circle cx="250" cy="226" r="168" fill="#E7EEF5"/>
+    <g opacity="0.95"><rect x="200" y="100" width="100" height="40" fill="${W}" stroke="${K}" stroke-width="3"/>${roof(104, 70)}<rect x="210" y="66" width="80" height="34" fill="${W}" stroke="${K}" stroke-width="3"/>${roof(70, 56)}
+      <path d="M232,44 L238,36 M268,44 L262,36" stroke="${G}" stroke-width="5" stroke-linecap="round"/></g>
+    <path d="M110,190 C70,170 60,130 80,104 C96,140 130,160 172,168 Z M390,190 C430,170 440,130 420,104 C404,140 370,160 328,168 Z" fill="${S}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M250,150 C306,150 340,180 340,226 C340,272 312,300 292,324 C280,340 266,352 250,352 C234,352 220,340 208,324 C188,300 160,272 160,226 C160,180 194,150 250,150 Z" fill="${BF}" stroke="${K}" stroke-width="6"/>
+    <path d="M160,200 C140,196 126,206 124,222 C140,226 156,222 166,214 Z M340,200 C360,196 374,206 376,222 C360,226 344,222 334,214 Z" fill="${BL}" stroke="${K}" stroke-width="4"/>
+    <path d="M212,320 C220,300 280,300 288,320 C288,340 270,352 250,352 C230,352 212,340 212,320 Z" fill="${BL}"/>
+    <circle cx="234" cy="326" r="6" fill="${K}"/><circle cx="266" cy="326" r="6" fill="${K}"/>
+    <path d="M196,226 L226,236 M304,226 L274,236" stroke="${K}" stroke-width="8" stroke-linecap="round"/>
+    <path d="M250,170 V198" stroke="${BL}" stroke-width="10" stroke-linecap="round"/>
+    <text x="250" y="424" ${SANS} font-size="32" fill="${W}" text-anchor="middle" letter-spacing="3">BUFFALOES</text>
+    <text x="250" y="454" ${JA} font-size="20" fill="${W}" text-anchor="middle" letter-spacing="6">大阪 · 1871</text>`;
+  } },
+
+  // Seoul Heroes: Admiral Yi Sun-sin's turtle ship over a baseball.
+  'seoul_heroes.png': { colors: ['#EF4923', '#5C0E67'],
+    about: "Admiral Yi Sun-sin, Korea's greatest hero, beat the Japanese navy in the 1590s with his iron-roofed turtle ships, and his statue stands in the middle of Seoul at Gwanghwamun. A turtle ship sails over a baseball under a bold wordmark, with the city's name in Hangul.",
+    svg: () => {
+    const O = '#EF4923', P = '#5C0E67', K = '#111', W = '#fff', WD = '#8A5A2E', GR = '#5E6B4E', SEA = '#2F6DB5';
+    const KO = `font-family="WenQuanYi Zen Hei, sans-serif" font-weight="bold"`;
+    let spikes = '';
+    for (let x = 160; x <= 340; x += 18) spikes += `<path d="M${x - 6},${200 - Math.max(0, 40 - Math.abs(x - 250) / 3)} l6,-12 l6,12" fill="#C9CDD2" stroke="${K}" stroke-width="1.5"/>`;
+    return `${baseball(250, 230, 120, P)}
+    <path d="M110,290 Q140,280 170,290 T230,290 T290,290 T350,290 T390,290" fill="none" stroke="${SEA}" stroke-width="8" stroke-linecap="round"/>
+    <path d="M130,240 C150,190 350,190 370,240 Z" fill="${GR}" stroke="${K}" stroke-width="5"/>
+    ${[180, 210, 240, 270, 300, 330].map(x => `<path d="M${x},${232 - Math.max(0, 26 - Math.abs(x - 255) / 5)} L${x + 22},236" stroke="${K}" stroke-width="2"/>`).join('')}
+    <path d="M120,240 H380 L360,276 H140 Z" fill="${WD}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
+    ${[160, 190, 220, 250, 280, 310, 340].map(x => `<rect x="${x - 6}" y="250" width="12" height="10" fill="${K}"/>`).join('')}
+    <path d="M120,240 C100,232 92,214 104,200 C112,212 122,218 132,222 Z" fill="${O}" stroke="${K}" stroke-width="4"/>
+    <circle cx="108" cy="212" r="3" fill="${K}"/>
+    <path d="M250,196 V108" stroke="${K}" stroke-width="5"/><path d="M218,118 H282 L288,184 H212 Z" fill="#F2E6CF" stroke="${K}" stroke-width="4" stroke-linejoin="round"/><path d="M216,136 H284 M215,152 H285 M214,168 H286" stroke="${K}" stroke-width="2.5"/>
+    <text x="250" y="414" ${SANS} font-style="italic" font-size="86" fill="${O}" text-anchor="middle" stroke="${P}" stroke-width="12" paint-order="stroke" letter-spacing="1">HEROES</text>
+    <text x="250" y="464" ${KO} font-size="30" fill="${P}" text-anchor="middle" letter-spacing="8">서울 · 1871</text>`;
+  } },
+
+  // ---------- Australia (the last Oceania clubs) ----------
+  // Brisbane Bandits: a bushranger's hat and mask under the Southern Cross, on a hexagon.
+  'brisbane_bandits.png': { colors: ['#D8C18D', '#CC202A'],
+    about: "Bushrangers, the bandits of the Australian outback, robbed coaches and banks across Queensland and the other colonies in the 1800s. A bushranger's wide hat and kerchief mask sit under the Southern Cross on a hexagon badge.",
+    svg: () => {
+    const T = '#D8C18D', R = '#CC202A', K = '#111', W = '#fff', HB = '#6B4A2A', SK = '#E2B07A';
+    const cross = [[250, 64, 11], [214, 98, 9], [290, 92, 9], [250, 132, 11], [272, 112, 5]];
+    return `<polygon points="250,16 456,134 456,366 250,484 44,366 44,134" fill="${R}" stroke="${K}" stroke-width="6" stroke-linejoin="round"/>
+    <polygon points="250,40 434,146 434,354 250,460 66,354 66,146" fill="#1C2A44"/>
+    ${cross.map(([x, y, r]) => star(x, y, r, W)).join('')}
+    <ellipse cx="250" cy="200" rx="150" ry="30" fill="${HB}" stroke="${K}" stroke-width="5"/>
+    <path d="M178,196 C178,150 204,130 250,130 C296,130 322,150 322,196 Z" fill="${HB}" stroke="${K}" stroke-width="5"/>
+    <path d="M180,184 C210,192 290,192 320,184" fill="none" stroke="${T}" stroke-width="8"/>
+    <path d="M196,216 C196,262 222,300 250,304 C278,300 304,262 304,216 Z" fill="${SK}" stroke="${K}" stroke-width="5"/>
+    <path d="M192,252 C210,262 290,262 308,252 L312,300 C290,320 210,320 188,300 Z" fill="${R}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M308,280 L338,300 L316,310 Z" fill="${R}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M216,236 L240,240 M284,236 L260,240" stroke="${K}" stroke-width="7" stroke-linecap="round"/>
+    <text x="250" y="376" ${SERIF} font-size="44" fill="${T}" text-anchor="middle" letter-spacing="6">BANDITS</text>
+    <text x="250" y="412" ${SANS} font-size="18" fill="${W}" text-anchor="middle" letter-spacing="6">BRISBANE · 1871</text>`;
+  } },
+
+  // Sydney Blue Sox: the sails of the Opera House on the harbor under the Southern Cross.
+  'sydney_blue_sox.png': { colors: ['#233F94', '#D8C18D'],
+    about: "The white shell roofs of the Sydney Opera House rise like sails over the harbor where the colony was founded in 1788. They sit under the Southern Cross on a rounded badge in blue and sand.",
+    svg: () => {
+    const B = '#233F94', T = '#D8C18D', K = '#111', W = '#fff', SEA = '#2F6DB5', SH = '#F4F1EA', SD = '#C9C4B8';
+    const cross = [[250, 80, 10], [218, 110, 8], [286, 104, 8], [250, 142, 10], [270, 124, 5]];
+    const sail = (x, h, w, flip) => `<path d="M${x},300 C${x + (flip ? -1 : 1) * w * 0.1},${300 - h} ${x + (flip ? -1 : 1) * w},${300 - h * 0.9} ${x + (flip ? -1 : 1) * w},${300 - h * 0.9} C${x + (flip ? -1 : 1) * w * 0.7},${300 - h * 0.5} ${x + (flip ? -1 : 1) * w * 0.9},300 ${x + (flip ? -1 : 1) * w * 0.9},300 Z" fill="${SH}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>`;
+    return `<path d="M60,60 H440 V300 C440,400 350,460 250,478 C150,460 60,400 60,300 Z" fill="${B}" stroke="${T}" stroke-width="10"/>
+    ${cross.map(([x, y, r]) => star(x, y, r, W)).join('')}
+    <clipPath id="syc"><path d="M60,60 H440 V300 C440,400 350,460 250,478 C150,460 60,400 60,300 Z"/></clipPath>
+    <g clip-path="url(#syc)"><rect x="40" y="300" width="420" height="200" fill="${SEA}"/>
+      <path d="M60,320 Q90,312 120,320 T180,320 T240,320 T300,320 T360,320 T420,320 T460,320" fill="none" stroke="${W}" stroke-width="4"/></g>
+    <rect x="120" y="290" width="270" height="14" fill="${SD}" stroke="${K}" stroke-width="3"/>
+    ${sail(140, 110, 70, false)}${sail(200, 150, 80, false)}${sail(270, 130, 76, false)}${sail(330, 96, 60, false)}
+    <text x="250" y="374" ${SERIF} font-size="40" fill="${W}" text-anchor="middle" letter-spacing="5">BLUE SOX</text>
+    <text x="250" y="410" ${SANS} font-size="18" fill="${T}" text-anchor="middle" letter-spacing="8">SYDNEY · 1871</text>`;
+  } },
+
+  // Perth Heat: a black swan, the emblem of Western Australia, against a blazing sun.
+  'perth_heat.png': { colors: ['#E41E2D', '#E6E6E6'],
+    about: "The black swan of the Swan River at Perth has been the emblem of Western Australia since colonial days, and the city bakes in some of the hottest summers of any capital. A black swan glides before a blazing sun under the Southern Cross.",
+    svg: () => {
+    const R = '#E41E2D', S = '#E6E6E6', K = '#111', W = '#fff', O = '#F7931E', Y = '#FFD166';
+    let rays = '';
+    for (let i = 0; i < 24; i++) { const a = i * 15 * Math.PI / 180, r1 = 150, r2 = i % 2 ? 210 : 236; rays += `<path d="M${(250 + r1 * Math.cos(a - 0.06)).toFixed(1)},${(250 + r1 * Math.sin(a - 0.06)).toFixed(1)} L${(250 + r2 * Math.cos(a)).toFixed(1)},${(250 + r2 * Math.sin(a)).toFixed(1)} L${(250 + r1 * Math.cos(a + 0.06)).toFixed(1)},${(250 + r1 * Math.sin(a + 0.06)).toFixed(1)} Z" fill="${i % 2 ? O : R}"/>`; }
+    const cross = [[250, 130, 8], [224, 154, 6], [278, 150, 6], [250, 180, 8], [266, 164, 4]];
+    return `${rays}<circle cx="250" cy="250" r="156" fill="${R}" stroke="${K}" stroke-width="5"/>
+    <circle cx="250" cy="250" r="142" fill="${Y}"/>
+    ${cross.map(([x, y, r]) => star(x, y, r, R)).join('')}
+    <path d="M140,306 Q170,296 200,306 T260,306 T320,306 T360,306" fill="none" stroke="${W}" stroke-width="4"/>
+    <path d="M160,290 C170,272 196,268 214,272 C230,262 262,260 290,272 C302,278 306,292 296,300 C260,310 200,310 168,302 Z" fill="${K}"/>
+    <path d="M196,274 c6,-14 18,-16 22,-4 c6,-14 18,-14 22,-2 c6,-12 18,-10 20,2" fill="${K}" stroke="${Y}" stroke-width="2"/>
+    <path d="M286,282 C306,252 286,226 292,200 C296,180 318,174 328,186" fill="none" stroke="${K}" stroke-width="14" stroke-linecap="round"/>
+    <path d="M326,182 L350,190 L328,196 Z" fill="${R}" stroke="${K}" stroke-width="2"/>
+    <circle cx="318" cy="184" r="2.5" fill="${W}"/>
+    <text x="250" y="342" ${SERIF} font-size="32" fill="${K}" text-anchor="middle" letter-spacing="8">HEAT</text>
+    <text x="250" y="364" ${SANS} font-size="13" fill="${K}" text-anchor="middle" letter-spacing="4">PERTH · 1871</text>`;
+  } },
+
 };
 
 async function main() {

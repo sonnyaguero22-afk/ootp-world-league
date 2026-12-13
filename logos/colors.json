@@ -370,5 +370,33 @@
  "san_francisco_giants.png": [
   "#EE712A",
   "#1D1D1B"
+ ],
+ "fukuoka_hawks.png": [
+  "#091F40",
+  "#EF4923"
+ ],
+ "spporo_fighters.png": [
+  "#0071BC",
+  "#EE9C21"
+ ],
+ "osaka_buffaloes.png": [
+  "#203468",
+  "#A1A9AD"
+ ],
+ "seoul_heroes.png": [
+  "#EF4923",
+  "#5C0E67"
+ ],
+ "brisbane_bandits.png": [
+  "#D8C18D",
+  "#CC202A"
+ ],
+ "sydney_blue_sox.png": [
+  "#233F94",
+  "#D8C18D"
+ ],
+ "perth_heat.png": [
+  "#E41E2D",
+  "#E6E6E6"
  ]
 }

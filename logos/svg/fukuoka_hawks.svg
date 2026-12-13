@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="35.8 51.8 428.5 428.5" width="500" height="500"><g id="art"><circle cx="250" cy="190" r="130" fill="#EF4923"></circle>
+    <path d="M80,150 C150,120 200,130 236,160 C260,120 320,96 410,96 C360,120 330,146 316,170 C350,172 380,186 400,206 C360,206 330,210 306,222 L330,262 L286,240 C262,258 230,262 206,252 C180,240 150,220 120,214 C108,190 96,170 80,150 Z" fill="#091F40" stroke="#fff" stroke-width="6" stroke-linejoin="round"></path>
+    <path d="M206,252 C230,262 262,258 286,240 L276,228 C254,240 230,242 212,236 Z" fill="#fff"></path>
+    <path d="M80,150 L58,150 L78,164 Z" fill="#F2B233" stroke="#111" stroke-width="2"></path>
+    <circle cx="104" cy="158" r="5" fill="#F2B233"></circle><circle cx="105" cy="158" r="2" fill="#111"></circle>
+    <text x="250" y="390" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="92" fill="#091F40" text-anchor="middle" letter-spacing="2">HAWKS</text>
+    <rect x="90" y="404" width="320" height="12" fill="#EF4923"></rect>
+    <text x="250" y="462" font-family="WenQuanYi Zen Hei, sans-serif" font-weight="bold" font-size="32" fill="#091F40" text-anchor="middle" letter-spacing="8">福岡 · 1871</text></g></svg>
