@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="21.2 21.2 457.6 457.6" width="500" height="500"><g id="art"><path d="M30,60 H470 V120 C452,120 452,150 470,150 V350 C452,350 452,380 470,380 V440 H30 V380 C48,380 48,350 30,350 V150 C48,150 48,120 30,120 Z" fill="#F4EAD5" stroke="#002D72" stroke-width="8"></path>
+    <path d="M360,60 V440" stroke="#002D72" stroke-width="3" stroke-dasharray="8 8"></path>
+    <rect x="52" y="80" width="290" height="190" fill="#5C6B7A"></rect>
+    <path d="M52,140 C90,100 150,96 196,112 C232,84 300,84 342,118 V160 C300,150 240,160 196,150 C150,160 100,170 52,160 Z" fill="#3E4A57"></path>
+    <path d="M220,150 L196,200 L214,200 L192,250 L246,186 L226,186 L246,150 Z" fill="#F2C200" stroke="#1a1a1a" stroke-width="3"></path>
+    <path d="M110,162 C120,200 118,236 104,270 M126,162 C138,204 138,240 126,270" stroke="#A8B4C0" stroke-width="5" fill="none" opacity="0.7"></path>
+    <rect x="52" y="236" width="290" height="34" fill="#D9B54A"></rect>
+    <path d="M60,250 l8,-12 l8,12 M90,252 l8,-12 l8,12 M120,250 l8,-12 l8,12 M280,250 l8,-12 l8,12 M310,252 l8,-12 l8,12" stroke="#A8862A" stroke-width="3" fill="none"></path>
+    <text x="196" y="324" font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="30" fill="#002D72" text-anchor="middle" letter-spacing="1" textLength="270" lengthAdjust="spacingAndGlyphs">STORM CHASERS</text>
+    <text x="196" y="372" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="24" fill="#85714D" text-anchor="middle" letter-spacing="10">OMAHA</text>
+    <text x="196" y="414" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="14" fill="#002D72" text-anchor="middle" letter-spacing="3">ADMIT ONE · GRANDSTAND</text>
+    <text x="412" y="250" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="30" fill="#002D72" text-anchor="middle" letter-spacing="4" transform="rotate(-90 412 250)">1871</text></g></svg>

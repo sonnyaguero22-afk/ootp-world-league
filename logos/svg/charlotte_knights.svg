@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="21.9 44.6 456.2 456.2" width="500" height="500"><g id="art"><path d="M150,440 H350 L336,404 H164 Z" fill="#0B3A5C" stroke="#1a1a1a" stroke-width="5" stroke-linejoin="round"></path>
+    <rect x="170" y="384" width="160" height="22" rx="4" fill="#0B3A5C" stroke="#1a1a1a" stroke-width="4"></rect>
+    <path d="M186,384 C186,334 214,306 226,282 C200,284 168,290 150,268 C138,252 146,232 164,226 L222,192 C232,160 250,140 278,132 L276,110 L300,128 C340,140 362,200 360,260 C358,320 340,356 320,384 Z" fill="#00AFDB" stroke="#1a1a1a" stroke-width="6" stroke-linejoin="round"></path>
+    <path d="M290,140 C326,160 344,206 342,256 C340,310 324,346 306,384" fill="none" stroke="#C4CDE4" stroke-width="14" stroke-linecap="round"></path>
+    <circle cx="246" cy="182" r="7" fill="#1a1a1a"></circle>
+    <path d="M158,248 C166,252 174,252 180,248" stroke="#1a1a1a" stroke-width="4" fill="none"></path>
+    <path d="M236,112 L230,74 L254,96 L270,62 L286,96 L310,74 L304,112 Z" fill="#F2C200" stroke="#1a1a1a" stroke-width="5" stroke-linejoin="round" transform="rotate(14 270 96)"></path>
+    <text x="250" y="486" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="26" fill="#0B3A5C" text-anchor="middle" letter-spacing="6">CHARLOTTE KNIGHTS</text></g></svg>

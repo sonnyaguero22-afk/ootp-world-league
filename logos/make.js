@@ -1397,7 +1397,7 @@ const LOGOS = {
     return `<circle cx="250" cy="250" r="236" fill="${W}" stroke="${B}" stroke-width="12" stroke-dasharray="6 6"/>
     <circle cx="250" cy="250" r="222" fill="${B}"/>
     <circle cx="250" cy="250" r="158" fill="#EAF4FB"/>
-    ${ring('MONTRÉAL', 186, { size: 38, spacing: 12 })}${ring('LES EXPOS · 1871', 186, { size: 28, bottom: true, spacing: 6 })}
+    ${ring('MONTRÉAL', 180, { size: 32, spacing: 10 })}${ring('LES EXPOS · 1871', 184, { size: 24, bottom: true, spacing: 5 })}
     ${star(64, 250, 12, R)}${star(436, 250, 12, R)}
     <clipPath id="mtc"><circle cx="250" cy="232" r="98"/></clipPath>
     <circle cx="250" cy="232" r="98" fill="#CFE6F7"/>
@@ -1417,7 +1417,7 @@ const LOGOS = {
     const R = '#BD3039', N = '#0D2B56', W = '#fff', WD = '#A0703A', WDD = '#6E4A22', K = '#1a1a1a', SEA = '#2F6DB5';
     return `<circle cx="250" cy="250" r="236" fill="${N}"/><circle cx="250" cy="250" r="224" fill="none" stroke="${W}" stroke-width="4" stroke-dasharray="8 7"/>
     <circle cx="250" cy="250" r="160" fill="${R}"/>
-    ${ring('BOSTON', 190, { size: 50, spacing: 16 })}${ring('RED SOX · 1871', 190, { size: 32, bottom: true, spacing: 8 })}
+    ${ring('BOSTON', 184, { size: 40, spacing: 14 })}${ring('RED SOX · 1871', 186, { size: 26, bottom: true, spacing: 6 })}
     ${star(62, 250, 12, R)}${star(438, 250, 12, R)}
     <clipPath id="bsc"><circle cx="250" cy="250" r="156"/></clipPath>
     <g clip-path="url(#bsc)"><rect x="80" y="296" width="340" height="130" fill="${SEA}"/>
@@ -1537,8 +1537,8 @@ const LOGOS = {
     <path d="M250,140 C240,122 250,108 266,106" fill="none" stroke="${HD}" stroke-width="5" stroke-linecap="round"/>
     <path d="M262,128 C284,118 300,126 304,140 C288,144 272,140 262,128 Z" fill="${HG}" stroke="${HD}" stroke-width="3"/>
     ${hop}
-    <text x="250" y="352" ${SERIF} font-size="54" fill="${GL}" text-anchor="middle" letter-spacing="4">BREWERS</text>
-    <text x="250" y="388" ${SANS} font-size="18" fill="#fff" text-anchor="middle" letter-spacing="4">MILWAUKEE · 1871</text>`;
+    <text x="250" y="336" ${SERIF} font-size="50" fill="${GL}" text-anchor="middle" letter-spacing="4">BREWERS</text>
+    <text x="250" y="366" ${SANS} font-size="16" fill="#fff" text-anchor="middle" letter-spacing="3">MILWAUKEE · 1871</text>`;
   } },
 
   // Cleveland Guardians: the harbor lighthouse, guardian of the lake, on a home-plate badge.
@@ -1563,6 +1563,172 @@ const LOGOS = {
     <text x="250" y="82" ${SERIF} font-size="40" fill="${W}" text-anchor="middle" letter-spacing="8">CLEVELAND</text>
     <text x="250" y="372" ${SANS} font-size="36" fill="${N}" text-anchor="middle" letter-spacing="4" stroke="${W}" stroke-width="6" paint-order="stroke">GUARDIANS</text>
     <text x="250" y="404" ${SANS} font-size="16" fill="${N}" text-anchor="middle" letter-spacing="6">1871</text>`;
+  } },
+
+  // ---------- Heartland ----------
+  // St. Louis Cardinals: a cardinal flying through the Gateway Arch, the badge cut in the arch's shape.
+  'st_louis_cardinals.png': { colors: ['#BE0A14', '#001541'],
+    about: "St. Louis was the Gateway to the West, where wagon trains set out across the plains, and its steel Gateway Arch rises over the Mississippi. The badge is cut in the arch's shape, with a cardinal, the red bird that names the club, flying through it.",
+    svg: () => {
+    const R = '#BE0A14', N = '#001541', S = '#C9CDD2', K = '#1a1a1a', W = '#fff';
+    const arch = (w, top, base) => `M${250 - w},${base} C${250 - w * 0.86},${top + 120} ${250 - w * 0.36},${top} 250,${top} C${250 + w * 0.36},${top} ${250 + w * 0.86},${top + 120} ${250 + w},${base}`;
+    return `<path d="${arch(196, 20, 470)} Z" fill="${N}"/>
+    <path d="${arch(196, 20, 470)}" fill="none" stroke="${S}" stroke-width="22" stroke-linejoin="round"/>
+    <path d="${arch(150, 74, 470)} Z" fill="#DCEBF7"/>
+    <rect x="80" y="372" width="340" height="98" fill="#4C7FB5"/>
+    <path d="M100,388 Q120,380 140,388 T180,388 T220,388 T260,388 T300,388 T340,388 T380,388 T400,388" fill="none" stroke="${W}" stroke-width="4"/>
+    <path d="M170,236 C200,206 236,206 262,226 C278,206 312,186 352,186 C330,200 316,216 310,232 L364,240 L312,252 L334,282 L290,258 C268,272 236,272 212,256 C196,246 180,242 170,236 Z" fill="${R}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M196,214 L204,186 L218,210 Z" fill="${R}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M178,226 C186,234 196,236 206,232 L198,218 C190,218 182,220 178,226 Z" fill="${K}"/>
+    <path d="M172,230 L150,238 L174,240 Z" fill="#F2B233" stroke="${K}" stroke-width="3"/>
+    <circle cx="198" cy="222" r="4" fill="${W}"/>
+    <text x="250" y="336" ${SERIF} font-size="34" fill="${N}" text-anchor="middle" letter-spacing="4" stroke="${W}" stroke-width="6" paint-order="stroke">CARDINALS</text>
+    <text x="250" y="440" ${SANS} font-size="22" fill="${W}" text-anchor="middle" letter-spacing="8">ST. LOUIS · 1871</text>`;
+  } },
+
+  // Omaha Storm Chasers: a supercell storm on an old ballpark ticket stub.
+  'omaha_storm_chasers.png': { colors: ['#85714D', '#002D72'],
+    about: "Omaha sits in the heart of the Great Plains, where spring brings the towering supercell thunderstorms that storm chasers follow across the country. The storm breaks over a wheat field on an old ballpark ticket stub.",
+    svg: () => {
+    const T = '#85714D', N = '#002D72', C = '#F4EAD5', K = '#1a1a1a', Y = '#F2C200', W = '#fff';
+    let perf = '';
+    for (let y = 70; y <= 430; y += 20) perf += `<circle cx="360" cy="${y}" r="5" fill="#ddd"/>`;
+    return `<path d="M30,60 H470 V120 C452,120 452,150 470,150 V350 C452,350 452,380 470,380 V440 H30 V380 C48,380 48,350 30,350 V150 C48,150 48,120 30,120 Z" fill="${C}" stroke="${N}" stroke-width="8"/>
+    <path d="M360,60 V440" stroke="${N}" stroke-width="3" stroke-dasharray="8 8"/>
+    <rect x="52" y="80" width="290" height="190" fill="#5C6B7A"/>
+    <path d="M52,140 C90,100 150,96 196,112 C232,84 300,84 342,118 V160 C300,150 240,160 196,150 C150,160 100,170 52,160 Z" fill="#3E4A57"/>
+    <path d="M220,150 L196,200 L214,200 L192,250 L246,186 L226,186 L246,150 Z" fill="${Y}" stroke="${K}" stroke-width="3"/>
+    <path d="M110,162 C120,200 118,236 104,270 M126,162 C138,204 138,240 126,270" stroke="#A8B4C0" stroke-width="5" fill="none" opacity="0.7"/>
+    <rect x="52" y="236" width="290" height="34" fill="#D9B54A"/>
+    <path d="M60,250 l8,-12 l8,12 M90,252 l8,-12 l8,12 M120,250 l8,-12 l8,12 M280,250 l8,-12 l8,12 M310,252 l8,-12 l8,12" stroke="#A8862A" stroke-width="3" fill="none"/>
+    <text x="196" y="324" ${SERIF} font-size="30" fill="${N}" text-anchor="middle" letter-spacing="1" textLength="270" lengthAdjust="spacingAndGlyphs">STORM CHASERS</text>
+    <text x="196" y="372" ${SANS} font-size="24" fill="${T}" text-anchor="middle" letter-spacing="10">OMAHA</text>
+    <text x="196" y="414" ${SANS} font-size="14" fill="${N}" text-anchor="middle" letter-spacing="3">ADMIT ONE · GRANDSTAND</text>
+    <text x="412" y="250" ${SANS} font-size="30" fill="${N}" text-anchor="middle" letter-spacing="4" transform="rotate(-90 412 250)">1871</text>`;
+  } },
+
+  // Kansas City Royals: a fountain in a royal cameo, for the City of Fountains.
+  'ger_royals.png': { colors: ['#016960', '#FCB713'],
+    about: "Kansas City calls itself the City of Fountains and has more than almost any city in the world. One plays inside a gold cameo crowned like a royal medallion, in green and gold.",
+    svg: () => {
+    const GN = '#016960', G = '#FCB713', GD = '#B8860B', K = '#1a1a1a', W = '#fff', WT = '#7FC8E8';
+    let beads = '';
+    for (let i = 0; i < 36; i++) { const a = i * 10 * Math.PI / 180; beads += `<circle cx="${(250 + 168 * Math.cos(a)).toFixed(1)}" cy="${(274 + 200 * Math.sin(a)).toFixed(1)}" r="5" fill="${G}"/>`; }
+    return `<path d="M170,96 L160,38 L206,70 L250,22 L294,70 L340,38 L330,96 Z" fill="${G}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
+    <circle cx="250" cy="22" r="9" fill="${G}" stroke="${K}" stroke-width="3"/><circle cx="160" cy="38" r="7" fill="${G}" stroke="${K}" stroke-width="3"/><circle cx="340" cy="38" r="7" fill="${G}" stroke="${K}" stroke-width="3"/>
+    <ellipse cx="250" cy="274" rx="190" ry="222" fill="${GD}"/>
+    <ellipse cx="250" cy="274" rx="180" ry="212" fill="${GN}"/>${beads}
+    <ellipse cx="250" cy="246" rx="128" ry="136" fill="#F4F7F2" stroke="${G}" stroke-width="6"/>
+    <path d="M150,330 H350 L336,352 H164 Z" fill="#B9C2CC" stroke="${K}" stroke-width="4"/>
+    <path d="M176,330 C176,304 324,304 324,330 Z" fill="${WT}" stroke="${K}" stroke-width="3"/>
+    <rect x="240" y="232" width="20" height="78" fill="#B9C2CC" stroke="${K}" stroke-width="3"/>
+    <path d="M214,240 C214,226 286,226 286,240 Z" fill="#B9C2CC" stroke="${K}" stroke-width="3"/>
+    <path d="M250,226 C250,170 250,150 250,138 M250,150 C226,160 206,196 200,236 M250,150 C274,160 294,196 300,236 M250,170 C236,186 226,216 222,250 M250,170 C264,186 274,216 278,250" fill="none" stroke="${WT}" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="250" cy="134" r="8" fill="${WT}"/>
+    <text x="250" y="424" ${SERIF} font-size="34" fill="${G}" text-anchor="middle" letter-spacing="6">ROYALS</text>
+    <text x="250" y="448" ${SANS} font-size="13" fill="${W}" text-anchor="middle" letter-spacing="3">KANSAS CITY · 1871</text>`;
+  } },
+
+  // Minnesota Twins: two loons on a lake, for the Twin Cities and the land of lakes.
+  'minnesota_twins.png': { colors: ['#031F40', '#E20E32'],
+    about: "Minneapolis and St. Paul face each other across the Mississippi as the Twin Cities, in a state of more than ten thousand lakes. Two common loons, Minnesota's state bird, swim face to face on a lake at dusk, inside an oval like a lake's shore.",
+    svg: () => {
+    const N = '#031F40', R = '#E20E32', K = '#111', W = '#fff', WT = '#2F6DB5';
+    const loon = flip => `<g transform="${flip ? 'translate(500 0) scale(-1 1)' : ''}">
+      <path d="M118,282 C120,262 150,252 186,256 C206,258 218,262 226,270 L214,292 C186,300 140,298 118,282 Z" fill="${K}"/>
+      ${[[140, 268], [156, 266], [172, 268], [188, 270], [150, 280], [166, 280], [182, 282]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="2.5" fill="${W}"/>`).join('')}
+      <path d="M200,266 C204,236 206,216 216,206 C226,196 240,200 242,212 C244,224 236,236 230,262 Z" fill="${K}"/>
+      <path d="M204,240 L230,238" stroke="${W}" stroke-width="3" stroke-dasharray="3 3"/>
+      <path d="M240,210 L262,218 L240,218 Z" fill="${K}"/><circle cx="230" cy="208" r="3" fill="${R}"/></g>`;
+    return `<ellipse cx="250" cy="250" rx="236" ry="176" fill="${N}"/>
+    <ellipse cx="250" cy="250" rx="220" ry="160" fill="none" stroke="${R}" stroke-width="4"/>
+    <clipPath id="mnc"><ellipse cx="250" cy="250" rx="200" ry="140"/></clipPath>
+    <g clip-path="url(#mnc)"><rect x="40" y="100" width="420" height="300" fill="#F7B57A"/>
+      <circle cx="250" cy="250" r="50" fill="#FCE38A"/>
+      <path d="M40,214 L120,174 L170,200 L230,166 L290,198 L350,170 L460,212 V260 H40 Z" fill="#2E5A3A"/>
+      <rect x="40" y="256" width="420" height="160" fill="${WT}"/>
+      <path d="M60,318 Q90,310 120,318 T180,318 T240,318 T300,318 T360,318 T420,318" fill="none" stroke="#9CC8EE" stroke-width="3"/></g>
+    ${loon(false)}${loon(true)}
+    <text x="250" y="152" ${SERIF} font-size="44" fill="${N}" text-anchor="middle" letter-spacing="10" stroke="${W}" stroke-width="7" paint-order="stroke">TWINS</text>
+    <text x="250" y="366" ${SANS} font-size="14" fill="${W}" text-anchor="middle" letter-spacing="2">MINNEAPOLIS · ST. PAUL · 1871</text>`;
+  } },
+
+  // ---------- Mid-Atlantic ----------
+  // Washington Nationals: the Capitol dome on a postage stamp.
+  'washington_nationals.png': { colors: ['#AB0003', '#11225B'],
+    about: "The Capitol's cast-iron dome was finished in 1866, five years before the league began, and has stood over Washington ever since. It is engraved on a postage stamp, with cherry blossoms in the corners.",
+    svg: () => {
+    const R = '#AB0003', N = '#11225B', C = '#F6EFE2', K = '#1a1a1a', W = '#fff', P = '#F4B6C8';
+    let edge = '';
+    for (let x = 70; x <= 430; x += 24) edge += `<circle cx="${x}" cy="40" r="9" fill="#ddd"/><circle cx="${x}" cy="460" r="9" fill="#ddd"/>`;
+    for (let y = 64; y <= 436; y += 24) edge += `<circle cx="58" cy="${y}" r="9" fill="#ddd"/><circle cx="442" cy="${y}" r="9" fill="#ddd"/>`;
+    const blossom = (x, y) => `${[0, 72, 144, 216, 288].map(a => `<circle cx="${(x + 9 * Math.cos(a * Math.PI / 180)).toFixed(1)}" cy="${(y + 9 * Math.sin(a * Math.PI / 180)).toFixed(1)}" r="7" fill="${P}"/>`).join('')}<circle cx="${x}" cy="${y}" r="4" fill="#E06A8C"/>`;
+    return `<rect x="58" y="40" width="384" height="420" fill="${C}"/>${edge}
+    <rect x="84" y="66" width="332" height="368" fill="none" stroke="${N}" stroke-width="6"/>
+    <rect x="96" y="78" width="308" height="250" fill="#DCE8F2"/>
+    <path d="M150,300 H350 V320 H150 Z" fill="${W}" stroke="${N}" stroke-width="3"/>
+    <rect x="166" y="260" width="168" height="42" fill="${W}" stroke="${N}" stroke-width="3"/>
+    ${[178, 196, 214, 232, 250, 268, 286, 304, 322].map(x => `<path d="M${x},264 V300" stroke="${N}" stroke-width="2"/>`).join('')}
+    <path d="M178,260 H322 L312,246 H188 Z" fill="${W}" stroke="${N}" stroke-width="3"/>
+    <rect x="200" y="214" width="100" height="34" fill="${W}" stroke="${N}" stroke-width="3"/>
+    <path d="M196,216 C196,160 304,160 304,216 Z" fill="${W}" stroke="${N}" stroke-width="3"/>
+    <path d="M214,200 C222,180 278,180 286,200 M206,212 H294" fill="none" stroke="${N}" stroke-width="2"/>
+    <rect x="240" y="150" width="20" height="20" fill="${W}" stroke="${N}" stroke-width="3"/><path d="M244,150 L250,130 L256,150 Z" fill="${N}"/>
+    ${blossom(110, 92)}${blossom(390, 92)}${blossom(124, 112)}${blossom(376, 112)}
+    <rect x="96" y="334" width="308" height="88" fill="${R}"/>
+    <text x="250" y="376" ${SERIF} font-size="34" fill="${W}" text-anchor="middle" letter-spacing="3">NATIONALS</text>
+    <text x="250" y="408" ${SANS} font-size="17" fill="${W}" text-anchor="middle" letter-spacing="5">WASHINGTON · 1871</text>`;
+  } },
+
+  // Charlotte Knights: a crowned chess knight, for the Queen City.
+  'charlotte_knights.png': { colors: ['#00AFDB', '#C4CDE4'],
+    about: "Charlotte was named for Queen Charlotte, wife of King George III, and is still called the Queen City. A chess knight wears her crown, cut as a single silhouette in the club's blue and silver.",
+    svg: () => {
+    const B = '#00AFDB', S = '#C4CDE4', N = '#0B3A5C', K = '#1a1a1a', G = '#F2C200';
+    return `<path d="M150,440 H350 L336,404 H164 Z" fill="${N}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
+    <rect x="170" y="384" width="160" height="22" rx="4" fill="${N}" stroke="${K}" stroke-width="4"/>
+    <path d="M186,384 C186,334 214,306 226,282 C200,284 168,290 150,268 C138,252 146,232 164,226 L222,192 C232,160 250,140 278,132 L276,110 L300,128 C340,140 362,200 360,260 C358,320 340,356 320,384 Z" fill="${B}" stroke="${K}" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M290,140 C326,160 344,206 342,256 C340,310 324,346 306,384" fill="none" stroke="${S}" stroke-width="14" stroke-linecap="round"/>
+    <circle cx="246" cy="182" r="7" fill="${K}"/>
+    <path d="M158,248 C166,252 174,252 180,248" stroke="${K}" stroke-width="4" fill="none"/>
+    <path d="M236,112 L230,74 L254,96 L270,62 L286,96 L310,74 L304,112 Z" fill="${G}" stroke="${K}" stroke-width="5" stroke-linejoin="round" transform="rotate(14 270 96)"/>
+    <text x="250" y="486" ${SANS} font-size="26" fill="${N}" text-anchor="middle" letter-spacing="6">CHARLOTTE KNIGHTS</text>`;
+  } },
+
+  // Baltimore Orioles: a Baltimore oriole on a baseball inside a ship's rope ring.
+  'baltimore_orioles.png': { colors: ['#DF4601', '#000000'],
+    about: "The Baltimore oriole was named for the orange and black of the Calverts, the Lords Baltimore who founded Maryland. One perches on a baseball inside a ring of ship's rope, for the city's harbor.",
+    svg: () => {
+    const O = '#DF4601', K = '#111', W = '#fff', RP = '#C9A46A', RD = '#8C6A3A';
+    let rope = '';
+    for (let i = 0; i < 48; i++) { const a = i * 7.5 * Math.PI / 180; rope += `<ellipse cx="${(250 + 206 * Math.cos(a)).toFixed(1)}" cy="${(250 + 206 * Math.sin(a)).toFixed(1)}" rx="16" ry="9" fill="${RP}" stroke="${RD}" stroke-width="2" transform="rotate(${(i * 7.5 + 45).toFixed(1)} ${(250 + 206 * Math.cos(a)).toFixed(1)} ${(250 + 206 * Math.sin(a)).toFixed(1)})"/>`; }
+    return `<circle cx="250" cy="250" r="226" fill="${K}"/>${rope}
+    <circle cx="250" cy="250" r="186" fill="${K}"/>
+    ${ring('BALTIMORE', 152, { size: 36, spacing: 8, fill: O })}${ring('ORIOLES · 1871', 152, { size: 26, bottom: true, spacing: 6, fill: O })}
+    ${baseball(250, 270, 84, K)}
+    <path d="M196,214 C206,180 236,166 268,170 C298,174 318,196 322,222 L382,206 L330,240 C316,256 290,262 266,260 C236,258 210,244 196,214 Z" fill="${O}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M196,214 C200,184 222,166 250,166 C238,180 234,200 238,220 C222,226 206,224 196,214 Z" fill="${K}"/>
+    <path d="M262,196 C290,192 314,206 324,226 C300,230 278,222 262,210 Z" fill="${K}"/>
+    <path d="M276,204 L290,216 M292,202 L304,216" stroke="${W}" stroke-width="4"/>
+    <path d="M198,200 L174,208 L198,214 Z" fill="#9AA3AB" stroke="${K}" stroke-width="2"/>
+    <circle cx="216" cy="196" r="4" fill="${W}"/>
+    <path d="M246,258 L242,272 M264,258 L268,272" stroke="${K}" stroke-width="5" stroke-linecap="round"/>`;
+  } },
+
+  // Richmond Flying Squirrels: a flying squirrel gliding over an acorn.
+  'richmond_flying_squirrels.png': { colors: ['#D31245', '#BABCBE'],
+    about: "The southern flying squirrel glides from tree to tree through the oak woods along Richmond's James River, steering with the furred skin stretched between its legs. One sails over the city's name.",
+    svg: () => {
+    const R = '#D31245', G = '#BABCBE', BR = '#8A6E58', BL = '#C9AE94', K = '#1a1a1a', W = '#fff';
+    return `<ellipse cx="250" cy="330" rx="34" ry="64" fill="${BR}" stroke="${K}" stroke-width="5"/><path d="M234,290 C230,320 232,350 240,380 M266,290 C270,320 268,350 260,380" stroke="#6E5644" stroke-width="3" fill="none"/>
+    <path d="M250,96 C300,96 330,126 336,150 L420,176 C440,182 444,206 426,214 L356,240 C350,278 320,300 290,306 L330,360 C316,372 296,368 286,356 L250,318 L214,356 C204,368 184,372 170,360 L210,306 C180,300 150,278 144,240 L74,214 C56,206 60,182 80,176 L164,150 C170,126 200,96 250,96 Z" fill="${BR}" stroke="${K}" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M200,180 C214,236 286,236 300,180 C300,240 286,286 250,290 C214,286 200,240 200,180 Z" fill="${BL}"/>
+    <path d="M226,98 L214,62 L242,90 Z M274,98 L286,62 L258,90 Z" fill="${BR}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
+    <circle cx="226" cy="140" r="13" fill="${K}"/><circle cx="274" cy="140" r="13" fill="${K}"/><circle cx="230" cy="136" r="4" fill="${W}"/><circle cx="278" cy="136" r="4" fill="${W}"/>
+    <path d="M240,164 L250,174 L260,164 Z" fill="${K}"/><path d="M250,174 V182 M250,182 C244,188 236,186 234,180 M250,182 C256,188 264,186 266,180" stroke="${K}" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M226,180 L196,174 M226,186 L198,190 M274,180 L304,174 M274,186 L302,190" stroke="${K}" stroke-width="2"/>
+    <path d="M250,306 C246,340 226,366 198,380 C226,388 256,374 272,346 C266,334 258,320 250,306 Z" fill="${BR}" stroke="${K}" stroke-width="4" opacity="0"/>
+    <text x="250" y="420" font-family="DejaVu Serif, serif" font-style="italic" font-weight="bold" font-size="50" fill="${R}" text-anchor="middle" stroke="${K}" stroke-width="3" textLength="400" lengthAdjust="spacingAndGlyphs">Flying Squirrels</text>
+    <text x="250" y="462" ${SANS} font-size="22" fill="${K}" text-anchor="middle" letter-spacing="10">RICHMOND · 1871</text>`;
   } },
 
 };
