@@ -2234,15 +2234,15 @@ const LOGOS = {
     <path d="M54,96 L470,250 L54,404 Z" fill="${N}" stroke="${K}" stroke-width="6" stroke-linejoin="round"/>
     <path d="M70,118 L436,250 L70,382" fill="none" stroke="${R}" stroke-width="5"/>
     <g transform="translate(118 196) scale(0.62) translate(-250 -206)">${DIVICON.lighthouse(R)}</g>
-    <text x="272" y="262" ${SERIF} font-size="34" fill="${W}" text-anchor="middle" letter-spacing="3">NORTHEAST</text>
-    <text x="262" y="290" ${SANS} font-size="14" fill="${R}" text-anchor="middle" letter-spacing="6">DIVISION · SBL</text>`; } },
+    <text x="236" y="262" ${SERIF} font-size="30" fill="${W}" text-anchor="middle" letter-spacing="2">NORTHEAST</text>
+    <text x="214" y="288" ${SANS} font-size="12" fill="#fff" text-anchor="middle" letter-spacing="4">DIVISION · SBL</text>`; } },
 
   'div_great_lakes.png': { colors: ['#C8102E', '#FFFFFF'], about: 'A ship\'s life ring, red and white like those on every Great Lakes pier, around a schooner on the water.',
     svg: () => { const R = '#C8102E', K = '#111', W = '#fff';
     const seg = [0, 1, 2, 3].map(k => `<path d="${wedge((k * 90 - 20) * Math.PI / 180, (k * 90 + 20) * Math.PI / 180, 150, 236)}" fill="${R}"/>`).join('');
     return `<circle cx="250" cy="250" r="236" fill="${W}" stroke="${K}" stroke-width="6"/>${seg}
     <circle cx="250" cy="250" r="150" fill="#DCEBF7" stroke="${K}" stroke-width="6"/>
-    ${ring('GREAT LAKES', 194, { size: 34, fill: K, spacing: 6 })}${ring('DIVISION', 194, { size: 26, fill: K, bottom: true, spacing: 10 })}
+    ${ring('GREAT LAKES', 188, { size: 32, fill: K, spacing: 6 }).replace('<text ', '<text stroke="#fff" stroke-width="7" paint-order="stroke" ')}${ring('DIVISION', 190, { size: 24, fill: K, bottom: true, spacing: 10 }).replace('<text ', '<text stroke="#fff" stroke-width="7" paint-order="stroke" ')}
     <g transform="translate(250 254) scale(1.05) translate(-250 -206)">${DIVICON.sail(R)}</g>`; } },
 
   'div_heartland.png': { colors: ['#8B1E1E', '#E3C878'], about: 'A barn quilt, the painted quilt-block squares hung on barns across the farm country, with a sheaf of wheat at its heart.',
@@ -2261,7 +2261,7 @@ const LOGOS = {
     let stars = ''; for (let k = 0; k < 13; k++) { const a = (-90 + k * 360 / 13) * Math.PI / 180; stars += star(250 + 140 * Math.cos(a), 236 + 140 * Math.sin(a), 11, G); }
     return `<circle cx="250" cy="250" r="236" fill="${G}"/><circle cx="250" cy="250" r="226" fill="${C}" stroke="${N}" stroke-width="4"/>
     <circle cx="250" cy="250" r="216" fill="none" stroke="${N}" stroke-width="2" stroke-dasharray="3 5"/>
-    ${ring('MID-ATLANTIC', 186, { size: 27, fill: N, spacing: 4 })}${ring('DIVISION · MDCCCLXXI', 188, { size: 18, fill: N, bottom: true, spacing: 3 })}
+    ${ring('MID-ATLANTIC', 182, { size: 25, fill: N, spacing: 4 })}${ring('DIVISION · MDCCCLXXI', 188, { size: 18, fill: N, bottom: true, spacing: 3 })}
     <circle cx="250" cy="236" r="160" fill="none" stroke="${N}" stroke-width="3"/>${stars}
     <g transform="translate(250 240) scale(1.0) translate(-250 -206)">${DIVICON.dome(G)}</g>`; } },
 
