@@ -2548,6 +2548,35 @@ const LOGOS = {
     <path d="M110,300 Q140,284 170,300 T230,300 T290,300 T350,300 T390,300" fill="none" stroke="#3D7CC9" stroke-width="8" stroke-linecap="round"/>
     <text x="250" y="398" font-family="DejaVu Sans, sans-serif" font-style="italic" font-weight="bold" font-size="70" fill="${O}" text-anchor="middle" stroke="${N}" stroke-width="10" paint-order="stroke">ALL-STAR</text>
     <text x="250" y="452" ${KO} font-size="40" fill="${N}" text-anchor="middle" stroke="#fff" stroke-width="6" paint-order="stroke">부산 올스타전 1881</text>`; } },
+  'allstar_1882.png': { colors: ['#0C2340', '#E31937'], about: 'Cleveland hosted the 1882 All-Star Game. The harbor lighthouse on Lake Erie, rebuilt in 1872, shines from the middle of a baseball diamond under a gold star, with the city in script.',
+    svg: () => { const N = '#0C2340', R = '#E31937', G = '#E3B23C', K = '#111';
+    return `<polygon points="250,14 486,250 250,486 14,250" fill="${N}" stroke="${K}" stroke-width="6" stroke-linejoin="round"/>
+    <polygon points="250,44 456,250 250,456 44,250" fill="#5E8C3A"/><polygon points="250,112 388,250 250,388 112,250" fill="#C9A26B"/>
+    ${[[250, 52], [448, 250], [52, 250]].map(([x, y]) => `<rect x="${x - 12}" y="${y - 12}" width="24" height="24" fill="#fff" transform="rotate(45 ${x} ${y})"/>`).join('')}
+    <clipPath id="clc"><circle cx="250" cy="232" r="96"/></clipPath><circle cx="250" cy="232" r="96" fill="#DDEBF7" stroke="#fff" stroke-width="6"/>
+    <g clip-path="url(#clc)"><rect x="150" y="270" width="200" height="60" fill="#3D7CC9"/><path d="M150,276 Q175,268 200,276 T250,276 T300,276 T350,276" fill="none" stroke="#fff" stroke-width="3"/>
+    <path d="M236,270 L240,196 H260 L264,270 Z" fill="#fff" stroke="${K}" stroke-width="3"/><rect x="240" y="214" width="20" height="10" fill="${R}"/><rect x="238" y="240" width="24" height="10" fill="${R}"/>
+    <rect x="236" y="180" width="28" height="16" fill="#FFE58A" stroke="${K}" stroke-width="3"/><path d="M232,180 L250,164 L268,180 Z" fill="${N}" stroke="${K}" stroke-width="3"/>
+    <path d="M268,188 L330,170 V206 Z M232,188 L170,170 V206 Z" fill="#FFE58A" opacity="0.7"/></g>
+    ${star(250, 116, 22, G).replace('/>', ` stroke="${K}" stroke-width="3" stroke-linejoin="round"/>`)}
+    <text x="250" y="366" font-family="DejaVu Serif, serif" font-style="italic" font-weight="bold" font-size="54" fill="#fff" text-anchor="middle" stroke="${N}" stroke-width="10" paint-order="stroke" textLength="290" lengthAdjust="spacingAndGlyphs">Cleveland</text>
+    <text x="250" y="406" ${SANS} font-size="20" fill="#fff" text-anchor="middle" letter-spacing="3" stroke="${N}" stroke-width="6" paint-order="stroke">ALL-STAR GAME</text>
+    <text x="250" y="436" ${SANS} font-size="22" fill="${G}" text-anchor="middle" letter-spacing="4" stroke="${N}" stroke-width="6" paint-order="stroke">1882</text>`; } },
+
+  'allstar_1883.png': { colors: ['#0B2A5B', '#D7263D'], about: 'Sydney hosted the 1883 All-Star Game. A ship under sail crosses the harbor beneath the Southern Cross, beside a red waratah, the flower of New South Wales, on a modern Australian badge.',
+    svg: () => { const N = '#0B2A5B', R = '#D7263D', S = '#7FB2E5', W = '#fff', G = '#E3B23C', K = '#111';
+    const hex = [0, 1, 2, 3, 4, 5].map(k => { const a = Math.PI / 6 + k * Math.PI / 3; return `${(250 + 236 * Math.cos(a)).toFixed(1)},${(250 + 236 * Math.sin(a)).toFixed(1)}`; }).join(' ');
+    const hex2 = [0, 1, 2, 3, 4, 5].map(k => { const a = Math.PI / 6 + k * Math.PI / 3; return `${(250 + 214 * Math.cos(a)).toFixed(1)},${(250 + 214 * Math.sin(a)).toFixed(1)}`; }).join(' ');
+    return `<polygon points="${hex}" fill="${R}" stroke="${K}" stroke-width="6" stroke-linejoin="round"/><polygon points="${hex2}" fill="${N}"/>
+    <text x="250" y="128" ${SANS} font-size="24" fill="${W}" text-anchor="middle" letter-spacing="3" textLength="240" lengthAdjust="spacingAndGlyphs">ALL-STAR GAME</text>
+    ${[[312, 150, 13], [286, 186, 11], [340, 180, 11], [312, 214, 13], [326, 196, 6]].map(([x, y, r]) => star(x, y, r, W)).join('')}
+    <path d="M100,300 Q130,290 160,300 T220,300 T280,300 T340,300 T400,300 V320 H100 Z" fill="${S}"/>
+    <path d="M186,300 H262 L252,312 H196 Z" fill="#7A5A3A" stroke="${K}" stroke-width="2"/><path d="M222,300 V188" stroke="${K}" stroke-width="3"/>
+    <path d="M224,192 C244,214 250,256 244,294 H224 Z M220,206 C204,226 198,262 202,292 H220 Z" fill="${W}" stroke="${K}" stroke-width="2"/>
+    ${[0, 40, 80, 120, 160, 200, 240, 280, 320].map(a => `<ellipse cx="150" cy="208" rx="9" ry="26" fill="${R}" stroke="${K}" stroke-width="2" transform="rotate(${a} 150 236)"/>`).join('')}<circle cx="150" cy="236" r="16" fill="#8E1B2B" stroke="${K}" stroke-width="2"/>
+    ${star(400, 236, 16, G).replace('/>', ` stroke="${K}" stroke-width="2"/>`)}
+    <text x="250" y="378" ${SERIF} font-size="58" fill="${W}" text-anchor="middle" letter-spacing="6">SYDNEY</text>
+    <text x="250" y="418" ${SANS} font-size="24" fill="${G}" text-anchor="middle" letter-spacing="8">1883</text>`; } },
 };
 
 async function main() {

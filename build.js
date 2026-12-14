@@ -66,6 +66,8 @@ if (fs.existsSync(gDir)) fs.readdirSync(gDir).filter(f => f.endsWith('.json')).f
   });
   D.streaks = D.streaks || {};
   D.streaks[g.year] = Object.fromEntries(Object.entries(runs).map(([t, r]) => [t, r.best]));
+  // The All-Star Game, kept with the season's games; gathered here for the All-Star pages.
+  if (g.allstar) (D.allstarGames = D.allstarGames || {})[g.year] = g.allstar;
   D.gameYears.push(g.year);
 });
 D.gameYears.sort((a, b) => a - b);

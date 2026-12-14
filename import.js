@@ -117,10 +117,17 @@ read('league_history_batting_stats', r => r.league_id === LEAGUE && r.split_id =
 });
 
 // Award ids in players_awards, checked against league_history: 4 Cy Young, 5 MVP, 6 Rookie (top 3 each),
-// 7 Great Glove, 11 Silver Slugger (by position), 13 Reliever of the Year, 14 All-Star.
-const AWARD = { 4: 'cy', 5: 'mvp', 6: 'roy', 7: 'glove', 11: 'slugger', 13: 'reliever', 14: 'allstar' };
+// 7 Great Glove, 11 Silver Slugger (by position), 13 Reliever of the Year, 14 the championship ring (every player
+// on the title-winning club; All-Star selections are in league_history_all_star, below).
+const AWARD = { 4: 'cy', 5: 'mvp', 6: 'roy', 7: 'glove', 11: 'slugger', 13: 'reliever', 14: 'ring' };
 const awards = read('players_awards', r => r.league_id === LEAGUE && AWARD[r.award_id])
   .map(r => [n(r.player_id), n(r.year), n(r.sub_league_id), AWARD[r.award_id], n(r.finish), n(r.position), n(r.team_id)]);
+// All-Star rosters: { year: [[sub-league, player], ...] } in OOTP's roster order (18 a side). A season's roster
+// reaches this table after the season, so the latest year's comes with the next dump.
+const allstars = {};
+read('league_history_all_star', r => r.league_id === LEAGUE).sort((a, b) => n(a.all_star_pos) - n(b.all_star_pos))
+  .forEach(r => { (allstars[r.year] = allstars[r.year] || []).push([n(r.sub_league_id), n(r.all_star)]); });
+
 
 // Players: everyone who has played in the SBL. Their farm seasons come along for the career tables.
 const batRows = read('players_career_batting_stats', r => r.split_id === '1' || r.split_id === '21');
@@ -128,6 +135,7 @@ const pitRows = read('players_career_pitching_stats', r => r.split_id === '1' ||
 const sbl = new Set();
 batRows.concat(pitRows).forEach(r => { if (r.league_id === LEAGUE) sbl.add(r.player_id); });
 awards.forEach(a => sbl.add(String(a[0])));
+Object.values(allstars).flat().forEach(([, p]) => sbl.add(String(p)));
 
 const bat = {}, pit = {};
 // [year, team, level, post, g, pa, ab, r, h, 2b, 3b, hr, rbi, sb, cs, bb, k, hbp, sf, war]
@@ -205,7 +213,7 @@ Object.keys(teams).forEach(id => { if (!Object.values(seasons).some(s => s.teams
 const data = {
   league: { name: league.name, abbr: league.abbr, logo: league.logo_file_name, year, games: n(league.rules_schedule_games_per_team),
     awardNames: { mvp: league.mvp_award_name, cy: league.pitcher_award_name, roy: league.rookie_award_name, glove: league.defense_award_name } },
-  subs, divs, teams, otherTeams, seasons, managers, players, bat, pit, awards, cities, nations, trades,
+  subs, divs, teams, otherTeams, seasons, managers, players, bat, pit, awards, allstars, cities, nations, trades,
 };
 fs.mkdirSync(OUT, { recursive: true });
 fs.writeFileSync(path.join(OUT, 'sbl.json'), JSON.stringify(data));
