@@ -170,7 +170,9 @@ read('players', r => sbl.has(r.player_id)).forEach(p => {
 Object.values(teams).forEach(t => cityIds.add(String(t.cityId)));
 const states = Object.fromEntries(read('states').map(s => [s.state_id, s.abbreviation]));
 const cities = {};
-read('cities', c => cityIds.has(c.city_id)).forEach(c => { cities[c.city_id] = [c.name, states[c.state_id] || '', n(c.nation_id)]; });
+// [name, state, nation, latitude, longitude] (coordinates to 0.01 degree, for the map).
+const r2 = x => Math.round(n(x) * 100) / 100;
+read('cities', c => cityIds.has(c.city_id)).forEach(c => { cities[c.city_id] = [c.name, states[c.state_id] || '', n(c.nation_id), r2(c.latitude), r2(c.longitude)]; });
 const nations = {};
 read('nations').forEach(r => { nations[r.nation_id] = [r.name, r.abbreviation, r.demonym]; });
 

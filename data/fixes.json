@@ -1,19 +1,86 @@
 {
   "teams": {
-    "21": { "city": "Kansas City", "abbr": "KCR" },
-    "5": { "abbr": "STL" },
-    "9": { "abbr": "IND" },
-    "14": { "abbr": "OMA" },
-    "41": { "abbr": "MIN" },
-    "33": { "abbr": "CHA" },
-    "99": { "abbr": "JNB" },
-    "66": { "abbr": "CPT" },
-    "58": { "abbr": "ATH" },
-    "22": { "abbr": "MGA" },
-    "3": { "abbr": "PAN" },
-    "70": { "nick": "Swallows" },
-    "89": { "city": "Sapporo" },
-    "79": { "nick": "Pharaohs" }
+    "21": {
+      "city": "Kansas City",
+      "abbr": "KCR",
+      "cityId": 36925,
+      "nation": 206
+    },
+    "5": {
+      "abbr": "STL"
+    },
+    "9": {
+      "abbr": "IND"
+    },
+    "14": {
+      "abbr": "OMA"
+    },
+    "41": {
+      "abbr": "MIN",
+      "cityId": 50536,
+      "nation": 206
+    },
+    "33": {
+      "abbr": "CHA"
+    },
+    "99": {
+      "abbr": "JNB"
+    },
+    "66": {
+      "abbr": "CPT"
+    },
+    "58": {
+      "abbr": "ATH"
+    },
+    "22": {
+      "abbr": "MGA"
+    },
+    "3": {
+      "abbr": "PAN",
+      "cityId": 62478,
+      "nation": 145
+    },
+    "70": {
+      "nick": "Swallows"
+    },
+    "89": {
+      "city": "Sapporo"
+    },
+    "79": {
+      "nick": "Pharaohs"
+    },
+    "2": {
+      "cityId": 4992,
+      "nation": 206
+    },
+    "15": {
+      "cityId": 21777,
+      "nation": 206
+    },
+    "18": {
+      "cityId": 57035,
+      "nation": 206
+    },
+    "35": {
+      "cityId": 78373,
+      "nation": 206
+    },
+    "38": {
+      "cityId": 32688,
+      "nation": 206
+    },
+    "42": {
+      "cityId": 69776,
+      "nation": 206
+    },
+    "56": {
+      "cityId": 10600,
+      "nation": 90
+    }
   },
-  "divisions": { "0-6": "Pacific", "0-9": "South America" }
+  "divisions": {
+    "0-6": "Pacific",
+    "0-9": "South America"
+  },
+  "_cities": "cityId and nation for clubs OOTP has without a city (city id 0), some of them also set to the wrong country (Austin in Iraq, Dallas in India, Houston in Afghanistan, Oklahoma City and San Antonio in Saudi Arabia). Tampa Bay uses Tampa, Minnesota Minneapolis, Mumbai OOTP's Bombay."
 }

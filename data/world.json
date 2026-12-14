@@ -1,0 +1,203 @@
+{
+  "_how": "Real-world events beside each SBL season, written once (no API). Each year lists [month, event, kind]; kind is world, science, culture or sport. Keep a few years ahead of the sim.",
+  "1871": [
+    ["Jan", "The German Empire is proclaimed in the Hall of Mirrors at Versailles, with Wilhelm I as emperor.", "world"],
+    ["Mar", "The National Association of Professional Base Ball Players, the first professional league, is founded in New York.", "sport"],
+    ["Mar", "The Paris Commune takes control of Paris; it is crushed in the Bloody Week of May.", "world"],
+    ["May", "The Treaty of Frankfurt ends the Franco-Prussian War; France cedes Alsace and part of Lorraine.", "world"],
+    ["Aug", "Japan abolishes its feudal domains and replaces them with prefectures.", "world"],
+    ["Oct", "The Great Chicago Fire burns for three days and destroys much of the city.", "world"],
+    ["Nov", "Henry Morton Stanley finds David Livingstone at Ujiji, on Lake Tanganyika.", "world"]
+  ],
+  "1872": [
+    ["Mar", "Yellowstone becomes the world's first national park.", "world"],
+    ["Oct", "Japan's first railway opens, between Tokyo (Shimbashi) and Yokohama.", "science"],
+    ["Nov", "Scotland and England play the first international football match, a 0–0 draw in Glasgow.", "sport"],
+    ["Nov", "Ulysses S. Grant is re-elected President of the United States.", "world"],
+    ["Dec", "The Mary Celeste is found drifting in the Atlantic with no one aboard.", "world"]
+  ],
+  "1873": [
+    ["Jan", "Japan adopts the Gregorian calendar.", "world"],
+    ["Jan", "Jules Verne's Around the World in Eighty Days is published as a book.", "culture"],
+    ["Feb", "Spain's First Republic is proclaimed after King Amadeo abdicates.", "world"],
+    ["May", "Levi Strauss and Jacob Davis patent riveted work trousers, the first blue jeans.", "science"],
+    ["May", "The Vienna stock market crashes; with the Panic of 1873 in New York in September it begins the Long Depression.", "world"]
+  ],
+  "1874": [
+    ["Feb", "Benjamin Disraeli becomes Prime Minister of the United Kingdom.", "world"],
+    ["Apr", "The first Impressionist exhibition opens in Paris.", "culture"],
+    ["Jul", "The Boston and Philadelphia baseball clubs tour England, playing baseball and cricket.", "sport"],
+    ["Oct", "The Treaty of Bern founds the General Postal Union, later the Universal Postal Union.", "world"],
+    ["Dec", "The Bourbon monarchy is restored in Spain under Alfonso XII.", "world"]
+  ],
+  "1875": [
+    ["Mar", "Bizet's opera Carmen premieres in Paris.", "culture"],
+    ["May", "Seventeen nations sign the Metre Convention in Paris.", "science"],
+    ["May", "The first Kentucky Derby is run at Louisville.", "sport"],
+    ["Nov", "Britain buys Egypt's shares in the Suez Canal.", "world"]
+  ],
+  "1876": [
+    ["Feb", "The National League is founded in New York, replacing the National Association.", "sport"],
+    ["Feb", "The Treaty of Ganghwa opens Korean ports to Japan.", "world"],
+    ["Mar", "Alexander Graham Bell is granted a patent for the telephone.", "science"],
+    ["May", "The Centennial Exposition opens in Philadelphia.", "culture"],
+    ["Jun", "Lakota and Cheyenne warriors defeat Custer's 7th Cavalry at the Little Bighorn.", "world"],
+    ["Aug", "Wagner's Ring cycle is first performed complete, at Bayreuth.", "culture"]
+  ],
+  "1877": [
+    ["Jan", "Queen Victoria is proclaimed Empress of India at the Delhi Durbar.", "world"],
+    ["Mar", "Australia and England play the first Test cricket match, at Melbourne.", "sport"],
+    ["Apr", "The Russo-Turkish War begins.", "world"],
+    ["Jul", "The first Wimbledon championship is played.", "sport"],
+    ["Jul", "The Great Railroad Strike spreads across the United States.", "world"],
+    ["Sep", "The Satsuma Rebellion ends with the death of Saigō Takamori.", "world"],
+    ["Dec", "Thomas Edison demonstrates the phonograph.", "science"]
+  ],
+  "1878": [
+    ["Feb", "The Pact of Zanjón ends Cuba's Ten Years' War.", "world"],
+    ["Mar", "The Treaty of San Stefano ends the Russo-Turkish War.", "world"],
+    ["May", "The Exposition Universelle opens in Paris, showing the head of the Statue of Liberty.", "culture"],
+    ["Jul", "The Congress of Berlin redraws the map of the Balkans.", "world"],
+    ["Nov", "The Second Anglo-Afghan War begins.", "world"]
+  ],
+  "1879": [
+    ["Jan", "Zulu forces defeat the British at Isandlwana.", "world"],
+    ["Mar", "Albert Einstein is born in Ulm.", "science"],
+    ["Apr", "The War of the Pacific begins, Chile against Peru and Bolivia.", "world"],
+    ["Oct", "Edison's carbon-filament lamp burns for more than half a day.", "science"],
+    ["Dec", "Ibsen's A Doll's House premieres in Copenhagen.", "culture"]
+  ],
+  "1880": [
+    ["Jun", "Ned Kelly's gang is captured at Glenrowan, Australia.", "world"],
+    ["Oct", "Cologne Cathedral is celebrated as complete, 632 years after work began.", "culture"],
+    ["Nov", "James Garfield is elected President of the United States.", "world"],
+    ["Dec", "The First Boer War begins in the Transvaal.", "world"]
+  ],
+  "1881": [
+    ["Mar", "Tsar Alexander II is assassinated in Saint Petersburg.", "world"],
+    ["May", "Clara Barton founds the American Red Cross.", "world"],
+    ["Jul", "President Garfield is shot; he dies in September.", "world"],
+    ["Oct", "The gunfight at the O.K. Corral takes place in Tombstone, Arizona.", "world"],
+    ["Oct", "Pablo Picasso is born in Málaga.", "culture"]
+  ],
+  "1882": [
+    ["Mar", "Robert Koch identifies the bacterium that causes tuberculosis.", "science"],
+    ["May", "Germany, Austria-Hungary and Italy form the Triple Alliance.", "world"],
+    ["May", "The Chinese Exclusion Act is signed in the United States.", "world"],
+    ["May", "The American Association plays its first season as a second major league.", "sport"],
+    ["Aug", "Australia beat England at the Oval; a mock obituary of English cricket begins the Ashes.", "sport"],
+    ["Sep", "Britain occupies Egypt after the Battle of Tel el-Kebir.", "world"]
+  ],
+  "1883": [
+    ["Mar", "Karl Marx dies in London.", "world"],
+    ["May", "The Brooklyn Bridge opens.", "science"],
+    ["Aug", "Krakatoa erupts; the explosion is heard thousands of miles away.", "world"],
+    ["Oct", "The Orient Express makes its first run from Paris.", "world"],
+    ["Nov", "American railroads adopt standard time zones.", "science"]
+  ],
+  "1884": [
+    ["Oct", "The International Meridian Conference fixes the prime meridian at Greenwich.", "science"],
+    ["Oct", "The Providence Grays beat the New York Metropolitans in the first postseason series between the major leagues.", "sport"],
+    ["Nov", "The Berlin Conference opens, setting rules for the European partition of Africa.", "world"],
+    ["Dec", "Mark Twain's Adventures of Huckleberry Finn is published in Britain.", "culture"]
+  ],
+  "1885": [
+    ["Jun", "The Statue of Liberty arrives in New York harbor, in 350 pieces.", "culture"],
+    ["Jul", "Louis Pasteur first gives his rabies vaccine to a boy bitten by a dog.", "science"],
+    ["Nov", "The last spike of the Canadian Pacific Railway is driven.", "science"],
+    ["Dec", "The Indian National Congress holds its first session, in Bombay.", "world"]
+  ],
+  "1886": [
+    ["Jan", "Karl Benz patents his Motorwagen, the first practical automobile.", "science"],
+    ["May", "Coca-Cola is first sold, at a pharmacy in Atlanta.", "culture"],
+    ["May", "The Haymarket affair in Chicago.", "world"],
+    ["Sep", "Johannesburg is founded after gold is found on the Witwatersrand.", "world"],
+    ["Oct", "The Statue of Liberty is dedicated.", "culture"]
+  ],
+  "1887": [
+    ["Jan", "Work begins on the Eiffel Tower.", "science"],
+    ["Jun", "Queen Victoria celebrates her Golden Jubilee.", "world"],
+    ["Jul", "Esperanto is published in Warsaw.", "culture"],
+    ["Nov", "Sherlock Holmes first appears, in A Study in Scarlet.", "culture"]
+  ],
+  "1888": [
+    ["May", "Brazil abolishes slavery with the Golden Law.", "world"],
+    ["Jun", "\"Casey at the Bat\" is published in the San Francisco Examiner.", "sport"],
+    ["Aug", "The Whitechapel murders begin in London.", "world"],
+    ["Sep", "George Eastman registers the name Kodak.", "science"],
+    ["Oct", "Albert Spalding's baseball world tour sets out, for Australia, Egypt and Europe.", "sport"]
+  ],
+  "1889": [
+    ["Feb", "Japan's Meiji Constitution is promulgated.", "world"],
+    ["Mar", "The Eiffel Tower is completed for the Exposition Universelle.", "science"],
+    ["May", "The Johnstown Flood kills more than 2,200 people in Pennsylvania.", "world"],
+    ["Sep", "Nintendo is founded in Kyoto, making playing cards.", "culture"],
+    ["Nov", "Brazil becomes a republic.", "world"]
+  ],
+  "1890": [
+    ["Mar", "The Forth Bridge opens in Scotland.", "science"],
+    ["Apr", "The Players' League, run by the players themselves, plays its only season.", "sport"],
+    ["Jul", "The Sherman Antitrust Act becomes law in the United States.", "world"],
+    ["Jul", "Vincent van Gogh dies at Auvers-sur-Oise.", "culture"],
+    ["Dec", "The massacre at Wounded Knee.", "world"]
+  ],
+  "1891": [
+    ["May", "Carnegie Hall opens in New York.", "culture"],
+    ["May", "Work begins on the Trans-Siberian Railway, at Vladivostok.", "science"],
+    ["Dec", "James Naismith invents basketball in Springfield, Massachusetts.", "sport"]
+  ],
+  "1892": [
+    ["Jan", "Ellis Island opens to immigrants.", "world"],
+    ["Feb", "Rudolf Diesel files his patent for a new combustion engine.", "science"],
+    ["Dec", "Tchaikovsky's The Nutcracker premieres in Saint Petersburg.", "culture"]
+  ],
+  "1893": [
+    ["Jan", "The Hawaiian monarchy is overthrown.", "world"],
+    ["May", "The World's Columbian Exposition opens in Chicago.", "culture"],
+    ["May", "The Panic of 1893 begins.", "world"],
+    ["Sep", "New Zealand gives women the vote, the first self-governing country to do so.", "world"]
+  ],
+  "1894": [
+    ["Jun", "The International Olympic Committee is founded in Paris.", "sport"],
+    ["Jun", "Tower Bridge opens in London.", "science"],
+    ["Jul", "The First Sino-Japanese War begins.", "world"],
+    ["Dec", "Alfred Dreyfus is convicted of treason in Paris.", "world"]
+  ],
+  "1895": [
+    ["Feb", "Cuba's War of Independence begins.", "world"],
+    ["Apr", "The Treaty of Shimonoseki gives Taiwan to Japan.", "world"],
+    ["Nov", "Wilhelm Röntgen discovers X-rays.", "science"],
+    ["Dec", "The Lumière brothers give the first public film screening, in Paris.", "culture"]
+  ],
+  "1896": [
+    ["Mar", "Ethiopia defeats Italy at the Battle of Adwa.", "world"],
+    ["Apr", "The first modern Olympic Games open in Athens.", "sport"],
+    ["May", "Plessy v. Ferguson upholds segregation in the United States.", "world"],
+    ["Aug", "Gold is found in the Klondike.", "world"],
+    ["Aug", "The Anglo-Zanzibar War, the shortest war on record, lasts under an hour.", "world"]
+  ],
+  "1897": [
+    ["Apr", "The first Boston Marathon is run.", "sport"],
+    ["May", "Bram Stoker's Dracula is published.", "culture"],
+    ["Jun", "Queen Victoria's Diamond Jubilee.", "world"],
+    ["Aug", "The First Zionist Congress meets in Basel.", "world"]
+  ],
+  "1898": [
+    ["Feb", "The USS Maine explodes in Havana harbor.", "world"],
+    ["Apr", "The Spanish–American War begins; by its end Spain has lost Cuba, Puerto Rico, Guam and the Philippines.", "world"],
+    ["Jul", "The United States annexes Hawaii.", "world"],
+    ["Dec", "Marie and Pierre Curie announce the discovery of radium.", "science"]
+  ],
+  "1899": [
+    ["Feb", "The Philippine–American War begins.", "world"],
+    ["Mar", "Bayer registers Aspirin as a trademark.", "science"],
+    ["May", "The first Hague Peace Conference opens.", "world"],
+    ["Oct", "The Second Boer War begins.", "world"]
+  ],
+  "1900": [
+    ["Apr", "The American League, renamed from the Western League, plays its last season as a minor league before claiming major-league status in 1901.", "sport"],
+    ["Apr", "The Exposition Universelle opens in Paris; the city also holds the second Olympic Games.", "culture"],
+    ["Jun", "The Boxer Rebellion besieges the foreign legations in Beijing.", "world"],
+    ["Sep", "A hurricane destroys Galveston, Texas, the deadliest natural disaster in American history.", "world"]
+  ]
+}

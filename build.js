@@ -73,6 +73,13 @@ D.gameYears.sort((a, b) => a - b);
 // links [a, relation, b] read "a is b's <relation>".
 const fam = path.join(ROOT, 'data', 'family.json');
 D.family = fs.existsSync(fam) ? JSON.parse(fs.readFileSync(fam, 'utf8')).links || [] : [];
+// Real-world events beside each season (data/world.json, written once).
+const wj = path.join(ROOT, 'data', 'world.json');
+D.world = fs.existsSync(wj) ? JSON.parse(fs.readFileSync(wj, 'utf8')) : {};
+delete D.world._how;
+// Map libraries (d3, topojson-client, Natural Earth countries from world-atlas), loaded only by the map page.
+const vend = path.join(ROOT, 'site', 'vendor');
+if (fs.existsSync(vend)) { fs.mkdirSync(path.join(PUB, 'vendor'), { recursive: true }); fs.readdirSync(vend).forEach(f => fs.copyFileSync(path.join(vend, f), path.join(PUB, 'vendor', f))); }
 D.built = new Date().toISOString();
 fs.writeFileSync(path.join(PUB, 'data.js'), 'window.D=' + JSON.stringify(D) + ';\n');
 fs.copyFileSync(path.join(ROOT, 'site', 'index.html'), path.join(PUB, 'index.html'));

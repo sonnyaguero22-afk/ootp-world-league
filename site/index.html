@@ -67,6 +67,23 @@ table.linescore td.n,table.linescore th{min-width:22px;text-align:center}.boxcol
 .series .w{font-weight:700}
 .see{columns:2;font-size:14px}
 .honours li,.stories li{margin-bottom:4px}
+.btree{overflow-x:auto;padding:6px 0 10px;font-size:12.5px}.bheads{display:flex;font-weight:600;color:#54595d;margin-bottom:4px;font-size:12px}
+.btree .bn{display:flex;align-items:center}.bk{display:flex;flex-direction:column;align-items:flex-end;margin-right:20px}
+.bk>.bn{position:relative;padding:3px 20px 3px 0}.bk>.bn::after{content:'';position:absolute;right:0;top:50%;width:20px;border-top:1px solid #a2a9b1}
+.bk>.bn::before{content:'';position:absolute;right:0;top:0;bottom:0;border-right:1px solid #a2a9b1}.bk>.bn:first-child::before{top:50%}.bk>.bn:last-child::before{bottom:50%}.bk>.bn:only-child::before{display:none}
+.bm{position:relative;width:150px;border:1px solid #a2a9b1;background:#fff;border-radius:3px;flex:none}.bk+.bm::before{content:'';position:absolute;left:-21px;top:50%;width:20px;border-top:1px solid #a2a9b1}
+.br{display:flex;justify-content:space-between;align-items:center;padding:2px 6px;gap:4px}.br+.br{border-top:1px solid #eaecf0}.br.w{font-weight:700;background:#eef6ee}.br.me{background:#fff3c4}.bm.me{border-color:#b8860b;box-shadow:0 0 0 1px #b8860b}.bm.fin{border-width:2px}.bm.bye{opacity:.7}
+.bchamp{display:flex;flex-direction:column;align-items:center;gap:4px;margin-left:24px;text-align:center;width:130px}
+.worldbox{float:right;clear:right;width:300px;margin:0 0 14px 18px;font-size:13px}.worldbox ul,.wl{padding-left:18px;margin:6px 0}.worldbox li,.wl li{margin-bottom:4px}
+.wk{font-size:10.5px;text-transform:uppercase;letter-spacing:.04em;padding:0 4px;border-radius:3px;background:#eaecf0;color:#54595d}.wk-sport{background:#e6f2e6;color:#2a6b2a}.wk-science{background:#e6eefa;color:#2a4f8b}.wk-culture{background:#f6e9f3;color:#7a3268}
+.timeline td{vertical-align:top}.timeline ul{margin:0}
+.mapbar{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}.mapbar button{border:1px solid #a2a9b1;background:#f8f9fa;border-radius:4px;padding:4px 12px;cursor:pointer;font:inherit;font-size:13.5px}.mapbar button.on{background:#36c;color:#fff;border-color:#36c}.mapbar select{font:inherit}
+.map{position:relative;border:1px solid #c8ccd1;border-radius:4px;overflow:hidden;background:#eaf2f8;touch-action:none}.mapsvg{display:block;width:100%;height:auto;background:#dbe8f3}
+.mapsvg .ocean{fill:#dbe8f3}.mapsvg .grat{fill:none;stroke:#fff;stroke-opacity:.6;stroke-width:.4}.mapsvg .land{fill:#eef0f2}.mapsvg .cell{stroke:#fff;stroke-width:.6;cursor:pointer}.mapsvg .cell:hover{fill-opacity:.95!important}.mapsvg .cell.focus{stroke:#202122;stroke-width:1.5}.mapsvg .borders{fill:none;stroke:#555;stroke-opacity:.35;stroke-width:.6;pointer-events:none}.mapsvg .bornc{fill:#c0392b;fill-opacity:.55;stroke:#fff;stroke-width:.4;cursor:pointer}
+.maptip{position:absolute;z-index:5;background:#fff;border:1px solid #a2a9b1;border-radius:4px;padding:6px 9px;font-size:13px;pointer-events:none;box-shadow:0 2px 6px rgba(0,0,0,.15)}#main{position:relative}
+.lg{display:inline-flex;align-items:center;gap:4px;margin:0 10px 4px 0}.lg i{width:12px;height:12px;border-radius:2px;display:inline-block}
+@media (max-width:760px){.worldbox{float:none;width:auto;margin:0 0 14px}}
+
 .cols.wide{grid-template-columns:repeat(auto-fill,minmax(480px,1fr))}@media (max-width:760px){.cols.wide{grid-template-columns:1fr}}
 .tree{display:flex;flex-direction:column;gap:14px;align-items:center;margin:8px 0}.gen{display:flex;gap:14px;flex-wrap:wrap;justify-content:center}.node{border:1px solid var(--line,#ccc);border-radius:6px;padding:6px 12px;text-align:center;background:var(--soft,#f8f9fa)}.node small{display:block;color:#666}
 details summary{cursor:pointer;color:var(--link);margin:6px 0}
@@ -77,7 +94,7 @@ footer{color:var(--muted);font-size:12px;text-align:center;padding:20px}
 <body>
 <header><div class="top">
   <a class="brand" href="#home"><span id="lglogo"></span><span>Strawhat Baseball League<small>The league encyclopedia</small></span></a>
-  <nav><a href="#home">Main page</a><a href="#seasons">Seasons</a><a href="#teams">Teams</a><a href="#divisions">Divisions</a><a href="#logos">Logos</a><a href="#rivalries">Rivalries</a><a href="#storylines">Storylines</a><a href="#players">Players</a><a href="#awards">Awards</a><a href="#champions">Champions</a><a href="#records">Records</a></nav>
+  <nav><a href="#home">Main page</a><a href="#seasons">Seasons</a><a href="#teams">Teams</a><a href="#divisions">Divisions</a><a href="#logos">Logos</a><a href="#rivalries">Rivalries</a><a href="#storylines">Storylines</a><a href="#map">Map</a><a href="#timeline">Timeline</a><a href="#players">Players</a><a href="#awards">Awards</a><a href="#champions">Champions</a><a href="#records">Records</a></nav>
   <div class="search"><input id="q" placeholder="Search players and teams" autocomplete="off"><div class="sugg" id="sugg" hidden></div></div>
 </div></header>
 <main id="main"></main>
@@ -103,6 +120,7 @@ const f2 = x => isFinite(x) ? x.toFixed(2) : '—';
 const ip = outs => Math.floor(outs / 3) + (outs % 3 ? '.' + (outs % 3) : '');
 const dateStr = d => { if (!d) return ''; const [y, m, dd] = d.split('-').map(Number); return `${MONTHS[m - 1]} ${dd}, ${y}`; };
 const plural = (n, w, p) => `${num(n)} ${n === 1 ? w : (p || w + 's')}`;
+const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
 const list = a => a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + (a.length > 2 ? ',' : '') + ' and ' + a[a.length - 1];
 const sum = (a, f) => a.reduce((s, x) => s + f(x), 0);
 const awardName = k => ({ mvp: 'Most Valuable Player', cy: D.league.awardNames.cy || 'Cy Young Award', roy: 'Rookie of the Year', glove: D.league.awardNames.glove || 'Gold Glove', slugger: 'Silver Slugger', reliever: 'Reliever of the Year', allstar: 'All-Star' }[k]);
@@ -339,15 +357,14 @@ function season(y) {
     ...Object.entries(aw).flatMap(([sub, a]) => [['§', subLink(sub)], [aLink('mvp', 'MVP'), pLink(a.mvp)], [aLink('cy'), pLink(a.cy)], [aLink('roy', 'Rookie'), a.roy ? pLink(a.roy) : '—']]),
   ]);
   const nav = `<p class="muted">${idx > 0 ? `← <a href="#season-${YEARS[idx - 1]}">${YEARS[idx - 1]} season</a>` : ''}${idx < YEARS.length - 1 ? ` · <a href="#season-${YEARS[idx + 1]}">${YEARS[idx + 1]} season</a> →` : ''}</p>`;
-  page(`${y} ${D.league.name} season`, `From the ${LG} encyclopedia`, ib + `<p class="lede">${lede}</p>` + nav
-    + toc([['sl', 'Storylines'], ['st', 'Standings'], ['ps', 'Postseason'], ['aw', 'Awards'], ['ld', 'League leaders'], ['tr', 'Trades']])
+  page(`${y} ${D.league.name} season`, `From the ${LG} encyclopedia`, ib + `<p class="lede">${lede}</p>` + nav + worldBox(y)
+    + toc([['sl', 'Storylines'], ['st', 'Standings'], ['ps', 'Postseason'], ['aw', 'Awards'], ['ld', 'League leaders'], ['tr', 'Trades']].filter(Boolean))
     + h2('sl', 'Storylines') + seasonStories(y) + `<p class="muted" style="font-size:12.5px"><a href="#storylines">All-time storylines</a></p>`
     + h2('st', 'Standings') + standings(y)
-    + h2('ps', 'Postseason') + bracket(y) + `<h3>Games</h3><div id="psg"><p class="muted">${D.gameYears.includes(y) ? 'Loading box scores…' : 'Box scores are kept from ' + (D.gameYears[0] || 'the next season') + ' on.'}</p></div>`
+    + h2('ps', 'Postseason') + (D.playoffs[y] ? bracketTree(y) + `<p><b><a href="#postseason-${y}">${y} postseason: every series, game and box score »</a></b></p>` : bracket(y))
     + h2('aw', 'Awards') + awardTable(y)
     + h2('ld', 'League leaders') + `<h3>Batting</h3>${leaderBoxes(y, BATSEASONS, BATSTATS, qualB, g)}<h3>Pitching</h3>${leaderBoxes(y, PITSEASONS, PITSTATS, qualP, g)}<p class="muted" style="font-size:12.5px">Rate stats need ${(3.1 * g).toFixed(0)} plate appearances or ${g} innings.</p>`
     + h2('tr', 'Trades') + `<p>${plural(trades.length, 'trade')} involving ${LG} organizations were completed in ${y}.</p>` + tradeList(trades));
-  if (D.gameYears.includes(y)) fill('psg', postGames(y).then(h => h.replace(/<h3>/g, '<h4>').replace(/<\/h3>/g, '</h4>')));
 }
 function tradeText(s) {
   return s.replace(/<([^:<>]+):(team|player)#(\d+)>/g, (m, name, kind, id) => kind === 'player' ? (P[id] ? `<a href="#p-${id}">${esc(name)}</a>` : esc(name)) : (T[id] ? `<a href="#team-${id}">${esc(name)}</a>` : esc(name)));
@@ -413,7 +430,7 @@ function team(id) {
     + h2('tr', 'Trades') + tradeList(trades)
     + (RIVALRIES.some(q => q.a === +id || q.b === +id) ? h2('rv', 'Rivalries') + `<ul>${RIVALRIES.filter(q => q.a === +id || q.b === +id).map(q => `<li><a href="#rivalry-${q.slug}">${esc(q.name)}</a> with the ${tLink(q.a === +id ? q.b : q.a)}</li>`).join('')}</ul>` : '')
     + (about ? h2('lg', 'Logo') + `<div class="logobox"><img src="${logoSrc(t.logo, 220)}" width="220" height="220" alt="${esc(t.city)} ${esc(t.nick)} logo"><div><p>${esc(about)}</p><p>${(D.logoColors[t.logo] || []).map(c => `<span class="sw" style="background:${c}"></span>`).join('')}</p><p class="muted" style="font-size:13px"><a href="#logos">All team logos</a></p></div></div>` : '')
-    + h2('sa', 'See also') + `<ul><li><a href="#season-${LAST}">${LAST} ${LG} season</a></li><li>${dLink(t.sub, t.div, 18)} Division</li>${DERBY_NATIONS.includes(t.nation) ? `<li>${derbyLink(t.nation)}</li>` : ''}<li><a href="#teams">List of ${LG} teams</a></li></ul>`);
+    + h2('sa', 'See also') + `<ul><li><a href="#season-${LAST}">${LAST} ${LG} season</a></li><li>${dLink(t.sub, t.div, 18)} Division</li><li><a href="#map-${id}">The ${esc(t.nick)}' territory on the ${LG} map</a></li>${DERBY_NATIONS.includes(t.nation) ? `<li>${derbyLink(t.nation)}</li>` : ''}<li><a href="#teams">List of ${LG} teams</a></li></ul>`);
 }
 
 // ---------- players ----------
@@ -511,7 +528,7 @@ function champions() {
   const titles = {};
   YEARS.forEach(y => { const c = champOf(y); if (c) (titles[c] = titles[c] || []).push(y); });
   page(`List of ${D.league.name} champions`, '', `<p class="lede">The ${esc(D.league.name)} champion is decided by a postseason tournament among the <a href="#divisions">division</a> winners${Object.keys(D.subs).length ? ` of the ${list(Object.keys(D.subs).map(subLink))}` : ''}.</p>`
-    + h2('c', 'Champions by season') + table(['Season', 'Champion', 'Runner-up', 'Result'], YEARS.slice().reverse().map(y => { const c = champOf(y), f = finalOf(y); return tr([`<a href="#season-${y}">${y}</a>`, c ? tLink(c, y) : '—', f ? tLink(f.loser, y) : '<span class="muted">not recorded</span>', f ? `${f.wins}–${f.losses}` : '']); }))
+    + h2('c', 'Champions by season') + table(['Season', 'Champion', 'Runner-up', 'Result'], YEARS.slice().reverse().map(y => { const c = champOf(y), f = finalOf(y); return tr([`<a href="#season-${y}">${y}</a>`, c ? tLink(c, y) : '—', f ? tLink(f.loser, y) : '<span class="muted">not recorded</span>', f ? `<a href="#postseason-${y}">${f.wins}–${f.losses}</a>` : '']); }))
     + h2('t', 'Titles by franchise') + table(['Team', 'Titles', 'Seasons'], Object.entries(titles).sort((a, b) => b[1].length - a[1].length).map(([id, ys]) => tr([tLink(id), [ys.length], ys.map(yLink).join(', ')]))));
 }
 function records() {
@@ -625,7 +642,7 @@ function teamSeason(id, y) {
     + toc([['st', 'Standings'], ['rs', 'Regular season'], ['ps', 'Postseason'], ['ro', 'Roster and statistics'], aw.length && ['aw', 'Awards'], trades.length && ['tr', 'Transactions']].filter(Boolean))
     + h2('st', 'Standings') + divTable
     + h2('rs', 'Regular season') + `<div id="tsg"><p class="muted">${D.gameYears.includes(y) ? 'Loading the game log…' : 'Game-by-game results are kept from ' + (D.gameYears[0] || 'the next season') + ' on.'}</p></div>`
-    + h2('ps', 'Postseason') + (r.po ? (path.length ? table(['Round', 'Opponent', 'Result'], path.map(x => { const o = x.t0 === +id ? x.t1 : x.t0, me = x.t0 === +id ? x.r0 : x.r1, them = x.t0 === +id ? x.r1 : x.r0; return tr([esc(p.rounds[x.round]), o ? tLink(o, y) : 'bye', o ? `${x.w === +id ? 'Won' : 'Lost'} ${me}–${them}` : 'Advanced']); })) : '') + `<div id="tsp"></div>` : `<p>The ${esc(t.nick)} did not reach the postseason.</p>`)
+    + h2('ps', 'Postseason') + (r.po ? (path.length ? table(['Round', 'Opponent', 'Result'], path.map(x => { const o = x.t0 === +id ? x.t1 : x.t0, me = x.t0 === +id ? x.r0 : x.r1, them = x.t0 === +id ? x.r1 : x.r0; return tr([esc(p.rounds[x.round]), o ? tLink(o, y) : 'bye', o ? `${x.w === +id ? 'Won' : 'Lost'} ${me}–${them}` : 'Advanced']); })) : '') + (D.playoffs[y] ? `<details open><summary>The ${y} bracket</summary>${bracketTree(y, id)}<p><a href="#postseason-${y}">${y} postseason »</a></p></details>` : '') + `<div id="tsp"></div>` : `<p>The ${esc(t.nick)} did not reach the postseason.</p>`)
       + (bpo.length || ppo.length ? `<h3>Postseason statistics</h3>${bpo.length ? batT(bpo) : ''}${ppo.length ? pitT(ppo) : ''}` : '')
     + h2('ro', 'Roster and statistics') + `<h3>Batting</h3>${batT(bat)}<h3>Pitching</h3>${pitT(pit)}`
     + (aw.length ? h2('aw', 'Awards') + `<ul>${aw.map(a => `<li>${pLink(a[0])}: ${aLink(a[3])}${a[3] === 'glove' || a[3] === 'slugger' ? ` (${POS[a[5]] || ''})` : ''}</li>`).join('')}</ul>` : '')
@@ -1085,6 +1102,125 @@ function storylines() {
     + h2('ht', 'Hometown heroes') + `<p>Players born in the city of the club they played for, by wins above replacement with that club.</p>` + (hh.length ? table(['Player', 'Hometown club', 'Born', 'WAR with the club'], hh.map(h => tr([pLink(h.p), tLink(h.tid), placeHtml(P[h.p].city), [h.w.toFixed(1)]]))) : '<p>None yet.</p>'));
 }
 
+// ---------- the world beside the league: real events each season (data/world.json) ----------
+const WKIND = { world: 'World', science: 'Science', culture: 'Culture', sport: 'Sport' };
+const worldList = y => (D.world[y] || []).map(([m, t, k]) => `<li><span class="wk wk-${k}">${WKIND[k] || ''}</span> <b>${esc(m)}</b> ${esc(t)}</li>`).join('');
+const worldBox = y => D.world[y] ? `<div class="box worldbox"><h3>Meanwhile in ${y}</h3><ul>${worldList(y)}</ul><p class="muted" style="font-size:12px"><a href="#timeline">The world beside the league, ${FIRST}–${LAST} »</a></p></div>` : '';
+function timeline() {
+  const ys = [...new Set([...YEARS, ...Object.keys(D.world).map(Number).filter(y => y <= LAST)])].sort((a, b) => a - b);
+  page('Timeline', `The ${LG} and the world, ${FIRST}–${LAST}`, `<p class="lede">Each season of the ${esc(D.league.name)} beside what was happening in the real world that year: politics, science, culture and sport, including the professional baseball the league grew up alongside.</p>`
+    + table(['Season', `In the ${LG}`, 'In the world'], ys.map(y => {
+      const c = champOf(y), f = finalOf(y), mv = Object.entries(D.seasons[y]?.awards || {}).map(([s, a]) => `${pLink(a.mvp)} (${esc(subName(s))})`);
+      return tr([`<b>${yLink(y)}</b>`, D.seasons[y] ? `${c ? `Champions: ${tLink(c, y)}${f ? ` over the ${tLink(f.loser, y)}, ${f.wins}–${f.losses}` : ''}` : ''}<br><span class="muted">${aLink('mvp', 'MVP')}: ${mv.join(', ')}</span>` : '', `<ul class="wl">${worldList(y)}</ul>`]);
+    }), 'timeline'));
+}
+
+// ---------- postseason trees ----------
+// The bracket as a tree from the final back: each series' teams came through the series they won the round before.
+function bracketNode(p, s) {
+  const prev = t => p.series.find(x => x.round === s.round - 1 && x.w === t && x.t0 && x.t1);
+  return { s, kids: [s.t0, s.t1].map(t => { const x = prev(t); return x ? bracketNode(p, x) : { bye: t, round: s.round - 1 }; }) };
+}
+function bracketTree(y, hl) {
+  const p = D.playoffs[y]; if (!p) return '';
+  const last = Math.max(...p.series.map(s => s.round)), fin = p.series.find(s => s.round === last && s.t0 && s.t1); if (!fin) return '';
+  const first = Math.min(...p.series.map(s => s.round));
+  const team = (t, g, w) => `<div class="br${w ? ' w' : ''}${+t === +hl ? ' me' : ''}">${t ? tsLink(t, y, true) : '<span class="muted">—</span>'}<span>${g ?? ''}</span></div>`;
+  const draw = n => {
+    if (n.bye !== undefined) return n.round < first ? '' : `<div class="bn"><div class="bm bye">${team(n.bye, 'bye')}</div></div>`;
+    const s = n.s, kids = n.kids.map(draw).filter(Boolean).join('');
+    const me = hl && (s.t0 === +hl || s.t1 === +hl);
+    return `<div class="bn">${kids ? `<div class="bk">${kids}</div>` : ''}<div class="bm${me ? ' me' : ''}${s.round === last ? ' fin' : ''}" title="${esc(p.rounds[s.round] || '')}${s.bestOf ? `, best of ${s.bestOf}` : ''}">${team(s.t0, s.r0, s.w === s.t0)}${team(s.t1, s.r1, s.w === s.t1)}</div></div>`;
+  };
+  const champ = fin.w;
+  const heads = []; for (let r = first; r <= last; r++) heads.push(`<div style="width:${r === last ? 150 : 190}px">${esc(p.rounds[r] || 'Round ' + (r + 1))}</div>`);
+  return `<div class="btree"><div class="bheads">${heads.join('')}<div style="width:150px">Champion</div></div><div class="bn">${draw(bracketNode(p, fin)).replace(/^<div class="bn">|<\/div>$/g, '')}<div class="bchamp">${crest(champ, 64, y)}<b>${tsLink(champ, y)}</b></div></div></div>`;
+}
+function postseason(y) {
+  y = +y; const p = D.playoffs[y]; if (!p || !D.seasons[y]) return notFound();
+  const f = finalOf(y), teams = [...new Set(p.series.flatMap(s => [s.t0, s.t1]).filter(Boolean))], rounds = [...new Set(p.series.map(s => s.round))].sort((a, b) => a - b);
+  const sweeps = p.series.filter(s => s.t0 && s.t1 && Math.min(s.r0, s.r1) === 0 && Math.max(s.r0, s.r1) > 1).length;
+  const longest = p.series.filter(s => s.t0 && s.t1 && s.bestOf && Math.max(s.r0, s.r1) + Math.min(s.r0, s.r1) === s.bestOf && s.bestOf > 1);
+  const upsets = p.series.filter(s => s.t0 && s.t1).filter(s => { const l = s.w === s.t0 ? s.t1 : s.t0; return winPct(l, y) - winPct(s.w, y) > 0.1; });
+  const lede = `The <b>${y} ${esc(D.league.name)} postseason</b> was the playoff tournament of the <a href="#season-${y}">${y} season</a>. ${plural(teams.length, 'club')} played ${plural(rounds.length, 'round')}: ${list(rounds.map(r => esc(p.rounds[r] || 'Round ' + (r + 1))))}. `
+    + (f ? `The ${tLink(f.champ, y)} won the championship, beating the ${tLink(f.loser, y)} ${f.wins} games to ${f.losses} in the ${esc(f.name)}. ` : '')
+    + (longest.length ? `${cap(plural(longest.length, 'series', 'series'))} went the distance${sweeps ? `, and ${plural(sweeps, 'series', 'series')} ended in a sweep` : ''}. ` : sweeps ? `${cap(plural(sweeps, 'series', 'series'))} ended in a sweep. ` : '')
+    + (upsets.length ? `The biggest upset by regular-season record: the ${tsLink(upsets.sort((a, b) => { const g = s => { const l = s.w === s.t0 ? s.t1 : s.t0; return winPct(l, y) - winPct(s.w, y); }; return g(b) - g(a); })[0].w, y)} over the ${tsLink(upsets[0].w === upsets[0].t0 ? upsets[0].t1 : upsets[0].t0, y)}.` : '');
+  const idx = YEARS.indexOf(y), py = YEARS.slice(0, idx).filter(x => D.playoffs[x]).pop(), ny = YEARS.slice(idx + 1).find(x => D.playoffs[x]);
+  page(`${y} ${D.league.name} postseason`, `<a href="#season-${y}">${y} season</a> · ${LG} postseason`, `<p class="lede">${lede}</p><p class="muted">${py ? `← <a href="#postseason-${py}">${py} postseason</a>` : ''}${ny ? `${py ? ' · ' : ''}<a href="#postseason-${ny}">${ny} postseason</a> →` : ''}</p>`
+    + toc([['bt', 'Bracket'], ['rd', 'Series results'], ['gm', 'Games and box scores'], ['qt', 'Qualifiers']])
+    + h2('bt', 'Bracket') + bracketTree(y)
+    + h2('rd', 'Series results') + rounds.slice().reverse().map(r => `<h3>${esc(p.rounds[r] || 'Round ' + (r + 1))}</h3>` + table(['Winner', '', 'Loser', 'Best of'], p.series.filter(s => s.round === r && s.t0 && s.t1).map(s => { const l = s.w === s.t0 ? s.t1 : s.t0; return tr([tsLink(s.w, y), [`${Math.max(s.r0, s.r1)}–${Math.min(s.r0, s.r1)}`], tsLink(l, y), [s.bestOf || '']]); }))).join('')
+    + h2('gm', 'Games and box scores') + `<div id="psg"><p class="muted">${D.gameYears.includes(y) ? 'Loading box scores…' : 'Box scores are kept from ' + (D.gameYears[0] || 'the next season') + ' on.'}</p></div>`
+    + h2('qt', 'Qualifiers') + table(['Club', 'Record', 'Division', 'Went out in'], teams.sort((a, b) => winPct(b, y) - winPct(a, y)).map(t => { const r = tSeason(t, y); return tr([tsLink(t, y), [`${r.w}–${r.l}`], `${dLink(r.sub, r.div, 18)} (${ORD(r.pos)})`, poResult(t, y)], r.champ ? 'champ' : ''); }))
+    + h2('sa', 'See also') + `<ul><li><a href="#season-${y}">${y} ${LG} season</a></li><li><a href="#champions">List of ${LG} champions</a></li></ul>`);
+  if (D.gameYears.includes(y)) fill('psg', postGames(y).then(h => h.replace(/<h3>/g, '<h4>').replace(/<\/h3>/g, '</h4>')));
+}
+
+// ---------- the map: club territories, shaded ----------
+const loadScript = src => new Promise((ok, no) => { if (document.querySelector(`script[src="${src}"]`)) return ok(); const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = no; document.head.appendChild(s); });
+const teamColor = id => (D.logoColors[T[id].logo] || T[id].colors)[0];
+const cityXY = id => { const c = D.cities[T[id].cityId]; return c && c[3] != null ? [c[4], c[3]] : null; };
+function worldMap(focus) {
+  const modes = [['clubs', 'Clubs'], ['divisions', 'Divisions'], ['titles', 'Titles'], ['season', 'Season'], ['born', 'Birthplaces']];
+  page(focus && T[focus] ? `${esc(T[focus].city)} ${esc(T[focus].nick)} territory` : `${LG} map`, 'Every club and the territory nearest to it', `<p class="lede">The ${esc(D.league.name)} on a map of the world. Each club holds the land closer to its city than to any other club's, shaded in its colors: the league's territories. Switch the shading to see divisions, championships, a single season or where the players were born. Scroll or pinch to zoom; click a territory for its club.</p>`
+    + `<div class="mapbar">${modes.map(([k, l]) => `<button data-m="${k}">${l}</button>`).join('')}<select id="mapy" hidden>${YEARS.slice().reverse().map(y => `<option>${y}</option>`).join('')}</select></div><div id="map" class="map"><p class="muted">Loading the map…</p></div><div id="maplegend" class="muted" style="font-size:13px"></div><div id="maptip" class="maptip" hidden></div>`
+    + (focus && T[focus] ? `<p>Back to the ${tLink(focus)}.</p>` : `<p>See also: <a href="#nations">players by nation</a> · <a href="#divisions">divisions</a> · <a href="#derbies">derbies</a>.</p>`));
+  Promise.all([loadScript('vendor/d3.min.js'), loadScript('vendor/topojson-client.min.js')]).then(() => fetch('vendor/countries-110m.json')).then(r => r.json()).then(world => drawMap(world, focus)).catch(e => { $('#map').innerHTML = `<p>The map could not load (${esc(String(e))}).</p>`; });
+}
+function drawMap(world, focus) {
+  const el = $('#map'); if (!el) return;
+  const W = 1100, ids = Object.keys(T).filter(cityXY);
+  // Land without Antarctica, which no club claims; the map is fitted to it.
+  const geoms = world.objects.countries.geometries.filter(g => g.properties?.name !== 'Antarctica');
+  const land = topojson.merge(world, geoms), borders = topojson.mesh(world, { type: 'GeometryCollection', geometries: geoms }, (a, b) => a !== b);
+  const proj = d3.geoNaturalEarth1().fitWidth(W - 12, land), path = d3.geoPath(proj);
+  const [[bx, by]] = path.bounds(land), tt = proj.translate(); proj.translate([tt[0] + 6 - bx, tt[1] + 6 - by]);
+  const H = Math.ceil(path.bounds(land)[1][1]) + 6;
+    const pts = ids.map(id => proj(cityXY(id))), vor = d3.Delaunay.from(pts).voronoi([0, 0, W, H]);
+  el.innerHTML = '';
+  const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('class', 'mapsvg'), g = svg.append('g');
+  svg.append('defs').append('clipPath').attr('id', 'landclip').append('path').attr('d', path(land));
+  g.append('rect').attr('width', W).attr('height', H).attr('class', 'ocean');
+  g.append('path').attr('d', path(d3.geoGraticule10())).attr('class', 'grat');
+  g.append('path').attr('d', path(land)).attr('class', 'land');
+  const cells = g.append('g').attr('clip-path', 'url(#landclip)').selectAll('path').data(ids).join('path').attr('d', (id, i) => vor.renderCell(i)).attr('class', 'cell');
+  g.append('path').attr('d', path(borders)).attr('class', 'borders');
+  const born = g.append('g');
+  const marks = g.append('g').selectAll('g').data(ids).join('g').attr('class', 'mk');
+  marks.each(function (id, i) { const m = d3.select(this), [x, y] = pts[i]; if (hasLogo(id)) m.append('image').attr('href', logoSrc(T[id].logo, 20)).attr('x', x - 8).attr('y', y - 8).attr('width', 16).attr('height', 16); else m.append('circle').attr('cx', x).attr('cy', y).attr('r', 4).attr('fill', teamColor(id)).attr('stroke', '#fff'); });
+  const tip = $('#maptip'), mapbox = el.getBoundingClientRect.bind(el);
+  let tipText = () => '';
+  const show = (ev, html) => { tip.innerHTML = html; tip.hidden = false; const b = mapbox(); tip.style.left = (ev.clientX - b.left + 14) + 'px'; tip.style.top = (ev.clientY - b.top + el.offsetTop + 10) + 'px'; };
+  cells.on('mousemove', (ev, id) => show(ev, tipText(id))).on('mouseleave', () => { tip.hidden = true; }).on('click', (ev, id) => { location.hash = '#team-' + id; });
+  marks.on('mousemove', (ev, id) => show(ev, tipText(id))).on('mouseleave', () => { tip.hidden = true; }).on('click', (ev, id) => { location.hash = '#team-' + id; }).style('cursor', 'pointer');
+  const zoom = d3.zoom().scaleExtent([1, 12]).translateExtent([[0, 0], [W, H]]).on('zoom', ev => { g.attr('transform', ev.transform); const k = ev.transform.k; marks.selectAll('image').attr('width', 16 / Math.sqrt(k)).attr('height', 16 / Math.sqrt(k)).attr('x', function () { const i = ids.indexOf(d3.select(this.parentNode).datum()); return pts[i][0] - 8 / Math.sqrt(k); }).attr('y', function () { const i = ids.indexOf(d3.select(this.parentNode).datum()); return pts[i][1] - 8 / Math.sqrt(k); }); g.selectAll('.borders,.cell').attr('stroke-width', 0.6 / k); born.selectAll('circle').attr('r', d => d.r / Math.sqrt(k)); });
+  svg.call(zoom);
+  const name = id => `<b>${esc(tName(id))}</b><br>${esc(D.cities[T[id].cityId][0])}, ${esc(natName(T[id].nation))}`;
+  const divColor = (s, d) => d3.hsl((d * 36 + (s ? 18 : 0)) % 360, s ? 0.45 : 0.6, s ? 0.55 : 0.5).toString();
+  const legend = $('#maplegend'), sel = $('#mapy');
+  const modes = {
+    clubs: () => { cells.attr('fill', teamColor).attr('fill-opacity', 0.62); tipText = name; legend.innerHTML = 'Each territory in its club\'s main color.'; },
+    divisions: () => { cells.attr('fill', id => divColor(T[id].sub, T[id].div)).attr('fill-opacity', 0.62); tipText = id => `${name(id)}<br>${esc(divName(T[id].sub, T[id].div))} Division`; legend.innerHTML = Object.keys(D.divs).map(k => { const [s, d] = k.split('-').map(Number); return `<span class="lg"><i style="background:${divColor(s, d)}"></i><a href="#division-${k}">${esc(D.divs[k])}</a></span>`; }).join(''); },
+    titles: () => { const mx = Math.max(1, ...ids.map(id => titlesOf(id).length)); cells.attr('fill', id => titlesOf(id).length ? d3.interpolateYlOrBr(0.25 + 0.65 * titlesOf(id).length / mx) : '#d9dde3').attr('fill-opacity', 0.8); tipText = id => `${name(id)}<br>${plural(titlesOf(id).length, 'championship')}${titlesOf(id).length ? ': ' + titlesOf(id).join(', ') : ''}`; legend.innerHTML = `Darker gold: more championships (up to ${mx}). Grey: none yet.`; },
+    season: () => { const y = +sel.value; cells.attr('fill', id => { const r = tSeason(id, y); return r ? (r.champ ? '#d4a017' : d3.interpolateRdYlGn(Math.max(0, Math.min(1, (r.w / (r.w + r.l) - 0.3) / 0.4)))) : '#d9dde3'; }).attr('fill-opacity', id => tSeason(id, y)?.po ? 0.9 : 0.55); tipText = id => { const r = tSeason(id, y); return r ? `${name(id)}<br>${y}: ${r.w}–${r.l}, ${ORD(r.pos)} in the ${esc(divName(r.sub, r.div))}${r.champ ? '<br><b>Champions</b>' : r.po ? '<br>Reached the postseason' : ''}` : name(id); }; legend.innerHTML = `${y}: red to green by winning percentage, gold for the champion; postseason clubs are shaded darker. <a href="#season-${y}">${y} season</a>`; },
+    born: () => { cells.attr('fill', teamColor).attr('fill-opacity', 0.18); tipText = name;
+      const by = {}; Object.keys(P).forEach(pid => { if (!yearsIn(pid).length) return; const c = D.cities[P[pid].city]; if (c && c[3] != null) (by[P[pid].city] = by[P[pid].city] || []).push(pid); });
+      const data = Object.entries(by).map(([c, ps]) => { const xy = proj([D.cities[c][4], D.cities[c][3]]); return xy && { c, ps, x: xy[0], y: xy[1], r: 1.6 + Math.sqrt(ps.length) * 1.3 }; }).filter(Boolean).sort((a, b) => b.r - a.r);
+      born.selectAll('circle').data(data).join('circle').attr('cx', d => d.x).attr('cy', d => d.y).attr('r', d => d.r).attr('class', 'bornc').on('mousemove', (ev, d) => show(ev, `<b>${esc(D.cities[d.c][0])}</b>, ${esc(natName(D.cities[d.c][2]))}<br>${plural(d.ps.length, `${LG} player`)}${d.ps.length <= 4 ? '<br>' + d.ps.map(pName).map(esc).join(', ') : ''}`)).on('mouseleave', () => { tip.hidden = true; }).on('click', (ev, d) => { if (d.ps.length === 1) location.hash = '#p-' + d.ps[0]; });
+      legend.innerHTML = `Where the league's ${Object.values(by).reduce((s, x) => s + x.length, 0).toLocaleString()} players with ${LG} games were born: the bigger the dot, the more players from that city.`; },
+  };
+  const set = m => { born.selectAll('*').remove(); sel.hidden = m !== 'season'; document.querySelectorAll('.mapbar button').forEach(b => b.classList.toggle('on', b.dataset.m === m)); modes[m](); };
+  document.querySelectorAll('.mapbar button').forEach(b => b.onclick = () => set(b.dataset.m));
+  sel.onchange = () => set('season');
+  set('clubs');
+  if (focus && ids.includes(String(focus))) {
+    const i = ids.indexOf(String(focus)); cells.filter(id => id === String(focus)).attr('class', 'cell focus').raise();
+    const [[x0, y0], [x1, y1]] = d3.geoPath().bounds({ type: 'Polygon', coordinates: [vor.cellPolygon(i)] }); const k = Math.min(8, 0.6 / Math.max((x1 - x0) / W, (y1 - y0) / H));
+    svg.call(zoom.transform, d3.zoomIdentity.translate(W / 2, H / 2).scale(k).translate(-(x0 + x1) / 2, -(y0 + y1) / 2));
+  }
+}
+
 // Derbies and families in the search box.
 INDEX.push(...[...DERBY_NATIONS.map(n => [derbyName(n), `#derby-${n}`, 'Derby']), ...FAMILIES.map(f => [`${f.name} family`, `#family-${f.slug}`, 'Family'])].map(x => Object.assign(x, { k: norm(x[0]) })));
 
@@ -1093,7 +1229,7 @@ function route() {
   const h = location.hash.slice(1) || 'home';
   const [k, ...rest] = h.split('-'), v = rest.join('-');
   try {
-    ({ home, seasons: seasonsIndex, teams: teamsIndex, logos: logosIndex, rivalries: rivalriesIndex, divisions: () => divisionsIndex(), managers: managersIndex, nations: nationsIndex, derbies: derbiesIndex, watch: watchIndex, families: familiesIndex, storylines, players: playersIndex, awards: awardsIndex, champions, records }[h] || (() => {
+    ({ home, seasons: seasonsIndex, teams: teamsIndex, logos: logosIndex, rivalries: rivalriesIndex, divisions: () => divisionsIndex(), managers: managersIndex, nations: nationsIndex, derbies: derbiesIndex, watch: watchIndex, families: familiesIndex, storylines, timeline, map: () => worldMap(), players: playersIndex, awards: awardsIndex, champions, records }[h] || (() => {
       if (k === 'season') return season(+v);
       if (k === 'team' && v.endsWith('-logo')) { team(v.slice(0, -5)); const el = document.getElementById('lg'); if (el) el.scrollIntoView(); return; }
       if (k === 'team' && /^\d+-\d{4}$/.test(v)) { const [tid, yy] = v.split('-'); return teamSeason(tid, +yy); }
@@ -1103,6 +1239,8 @@ function route() {
       if (k === 'division') return division(v);
       if (k === 'm') return manager(v);
       if (k === 'derby') return derby(v);
+      if (k === 'postseason') return postseason(v);
+      if (k === 'map') return worldMap(v);
       if (k === 'family') return family(v);
       if (k === 'nation') return nation(v);
       if (k === 'divisions' && /^\d+$/.test(v)) return divisionsIndex(+v);
