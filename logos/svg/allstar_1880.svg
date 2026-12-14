@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6.9 12.1 513.8 513.8" width="500" height="500"><g id="art"><polygon points="250.0,22.0 311.1,177.9 478.3,187.8 348.9,294.1 391.1,456.2 250.0,366.0 108.9,456.2 151.1,294.1 21.7,187.8 188.9,177.9" fill="#0C2340" stroke="#C4CED3" stroke-width="10" stroke-linejoin="round"></polygon>
+    <text x="250" y="150" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="30" fill="#fff" text-anchor="middle" letter-spacing="2">1880</text>
+    <path d="M214,300 V196 H286 V300 Z" fill="#B8A88A" stroke="#111" stroke-width="4"></path><path d="M208,196 H292 V182 H208 Z" fill="#B8A88A" stroke="#111" stroke-width="3"></path>
+    <path d="M226,300 V236 Q234,220 242,236 V300 Z" fill="#0C2340" stroke="#111" stroke-width="2"></path><path d="M258,300 V236 Q266,220 274,236 V300 Z" fill="#0C2340" stroke="#111" stroke-width="2"></path>
+    <path d="M60,260 Q214,180 214,200 M286,200 Q286,180 440,260" fill="none" stroke="#C4CED3" stroke-width="4"></path>
+    <path d="M40,290 L80,276 V330 L40,344 L58,316 Z M460,290 L420,276 V330 L460,344 L442,316 Z" fill="#C8102E" stroke="#111" stroke-width="4" stroke-linejoin="round"></path>
+    <path d="M76,272 Q250,300 424,272 V326 Q250,354 76,326 Z" fill="#C8102E" stroke="#111" stroke-width="5" stroke-linejoin="round"></path>
+    <text x="250" y="322" font-family="DejaVu Serif, serif" font-style="italic" font-weight="bold" font-size="44" fill="#fff" text-anchor="middle">New York</text>
+    <text x="250" y="508" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="34" fill="#0C2340" text-anchor="middle" letter-spacing="5">ALL-STAR GAME</text></g></svg>

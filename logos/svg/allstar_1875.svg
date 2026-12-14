@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="28.4 29.4 443.2 443.2" width="500" height="500"><g id="art"><path d="M90,50 H410 V230 C410,352 330,420 250,452 C170,420 90,352 90,230 Z" fill="#E3A33B" transform="translate(250 251) scale(1.06) translate(-250 -251)"></path><path d="M90,50 H410 V230 C410,352 330,420 250,452 C170,420 90,352 90,230 Z" fill="#0B3D91"></path>
+    <rect x="90" y="50" width="320" height="70" fill="#E3A33B"></rect><text x="250" y="96" font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="30" fill="#0B3D91" text-anchor="middle" letter-spacing="2" textLength="280" lengthAdjust="spacingAndGlyphs">ALL-STAR GAME</text>
+    <clipPath id="mbc"><path d="M120,136 H380 V236 C380,320 320,370 250,396 C180,370 120,320 120,236 Z"></path></clipPath>
+    <path d="M120,136 H380 V236 C380,320 320,370 250,396 C180,370 120,320 120,236 Z" fill="#FBF3E0"></path>
+    <g clip-path="url(#mbc)"><rect x="110" y="312" width="280" height="100" fill="#6FA8DC"></rect><path d="M110,322 Q140,312 170,322 T230,322 T290,322 T350,322 T410,322" fill="none" stroke="#fff" stroke-width="4"></path>
+    <path d="M176,312 V214 C176,176 210,150 250,140 C290,150 324,176 324,214 V312 Z" fill="#E8D5B0" stroke="#111" stroke-width="4"></path>
+    <path d="M206,312 V230 C206,204 226,188 250,182 C274,188 294,204 294,230 V312 Z" fill="#0B3D91" stroke="#111" stroke-width="3"></path>
+    <rect x="160" y="168" width="20" height="144" fill="#E8D5B0" stroke="#111" stroke-width="3"></rect><path d="M158,168 Q170,146 182,168 Z" fill="#E3A33B" stroke="#111" stroke-width="3"></path><rect x="320" y="168" width="20" height="144" fill="#E8D5B0" stroke="#111" stroke-width="3"></rect><path d="M318,168 Q330,146 342,168 Z" fill="#E3A33B" stroke="#111" stroke-width="3"></path>
+    <polygon points="250.0,214.0 257.4,233.8 278.5,234.7 262.0,247.9 267.6,268.3 250.0,256.6 232.4,268.3 238.0,247.9 221.5,234.7 242.6,233.8" fill="#E3A33B" stroke="#111" stroke-width="3" stroke-linejoin="round"></polygon></g>
+    <text x="250" y="418" font-family="FreeSans, sans-serif" font-weight="bold" font-size="28" fill="#fff" text-anchor="middle">मुंबई 1875</text></g></svg>

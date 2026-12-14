@@ -67,11 +67,32 @@ function saveGames(src, outDir = path.join(__dirname, 'data')) {
     wp: n(g.winning_pitcher), lp: n(g.losing_pitcher), sv: n(g.save_pitcher),
     line: line[g.game_id] || [[], []], bat: bat[g.game_id] || {}, pit: pit[g.game_id] || {},
   }));
-  fs.writeFileSync(file, JSON.stringify({ year: +year, reg, post: box }));
+  fs.writeFileSync(file, JSON.stringify({ year: +year, reg, post: box, allstar: allStar(src) }));
   return { year, reg: reg.length, post: box.length };
+}
+// The All-Star Game (game_type 4): Americas All-Stars (team 407) against World All-Stars (408), at the park of the
+// home side, which OOTP moves to a different club each year. OOTP keeps its line score and pitching lines, not batting.
+function allStar(src) {
+  const g = read(src, 'games', r => r.league_id === LEAGUE && r.game_type === '4')[0];
+  if (!g) return null;
+  const md = d => d.split('-').slice(1).map(x => x.padStart(2, '0')).join('-');
+  const teams = read(src, 'teams');
+  const park = teams.find(t => t.team_id === g.home_team)?.park_id;
+  const host = teams.find(t => t.park_id === park && t.league_id === LEAGUE && +t.team_id < 400);
+  const line = [[], []];
+  read(src, 'games_score', r => r.game_id === g.game_id).forEach(r => { line[n(r.team)][n(r.inning) - 1] = n(r.score); });
+  const pit = {};
+  read(src, 'players_game_pitching_stats', r => r.game_id === g.game_id).forEach(r => {
+    (pit[r.team_id] = pit[r.team_id] || []).push([n(r.player_id), n(r.outs), n(r.ha), n(r.r), n(r.er), n(r.bb), n(r.k), n(r.hra), n(r.w) ? 'W' : n(r.l) ? 'L' : n(r.s) ? 'S' : '']);
+  });
+  return {
+    id: n(g.game_id), date: md(g.date), played: g.played === '1', away: n(g.away_team), home: n(g.home_team), host: host ? n(host.team_id) : 0,
+    ra: n(g.runs0), rh: n(g.runs1), ha: n(g.hits0), hh: n(g.hits1), ea: n(g.errors0), eh: n(g.errors1), inn: n(g.innings), att: n(g.attendance),
+    wp: n(g.winning_pitcher), lp: n(g.losing_pitcher), sv: n(g.save_pitcher), line, pit,
+  };
 }
 if (require.main === module) {
   const r = saveGames(process.argv[2]);
   console.log(r ? `saved games ${r.year}: ${r.reg} regular season, ${r.post} postseason` : 'no SBL games in this dump');
 }
-module.exports = { saveGames };
+module.exports = { saveGames, allStar };

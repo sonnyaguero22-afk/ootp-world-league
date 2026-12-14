@@ -490,5 +490,41 @@
  "div_oceania.png": [
   "#14213D",
   "#E3A33B"
+ ],
+ "allstar_1873.png": [
+  "#C8102E",
+  "#D4AF37"
+ ],
+ "allstar_1874.png": [
+  "#14213D",
+  "#F2B705"
+ ],
+ "allstar_1875.png": [
+  "#0B3D91",
+  "#E3A33B"
+ ],
+ "allstar_1876.png": [
+  "#B5121B",
+  "#14213D"
+ ],
+ "allstar_1877.png": [
+  "#1F4E8C",
+  "#FFFFFF"
+ ],
+ "allstar_1878.png": [
+  "#C41E3A",
+  "#0C2340"
+ ],
+ "allstar_1879.png": [
+  "#0D2C6C",
+  "#D71920"
+ ],
+ "allstar_1880.png": [
+  "#0C2340",
+  "#C4CED3"
+ ],
+ "allstar_1881.png": [
+  "#0B2D5B",
+  "#FF6600"
  ]
 }

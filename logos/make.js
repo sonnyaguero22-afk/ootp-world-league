@@ -2443,6 +2443,111 @@ const LOGOS = {
     <path d="M170,300 H330 L316,318 H184 Z" fill="${BR}" stroke="${K}" stroke-width="3"/><path d="M190,330 H310" stroke="${BR}" stroke-width="6"/>
     <path d="M140,344 Q170,334 200,344 T260,344 T320,344 T360,344" fill="none" stroke="#6FA8DC" stroke-width="5"/>
     <text x="250" y="398" ${SERIF} font-size="36" fill="${C}" text-anchor="middle" letter-spacing="8">OCEANIA</text>`; } },
+  // ---- All-Star Games: one logo a year, for the host city, in its region's style, with the year and a star ----
+  'allstar_1873.png': { colors: ['#C8102E', '#D4AF37'], about: 'Taipei was to host the 1873 All-Star Game. A Taiwanese temple roof with swallowtail ridges sits under a gold star, ringed in red and gold, with the game\'s name in Chinese: 台北全明星賽, the Taipei All-Star Game.',
+    svg: () => { const R = '#C8102E', G = '#D4AF37', N = '#14213D', C = '#FBF3E0', K = '#111';
+    const ZH = `font-family="WenQuanYi Zen Hei, sans-serif" font-weight="bold"`;
+    return `<circle cx="250" cy="250" r="238" fill="${G}"/><circle cx="250" cy="250" r="226" fill="${R}"/><circle cx="250" cy="250" r="168" fill="${C}" stroke="${G}" stroke-width="8"/>
+    ${ring('SBL ALL-STAR GAME', 192, { size: 30, spacing: 6 })}${ring('TAIPEI · 1873', 192, { size: 30, spacing: 8, bottom: true })}
+    ${star(250, 140, 46, G).replace('/>', ` stroke="${K}" stroke-width="4" stroke-linejoin="round"/>`)}
+    <path d="M118,236 C160,236 200,222 220,200 H280 C300,222 340,236 382,236 C392,226 398,210 404,196 L410,214 C398,240 380,256 360,256 H140 C120,256 102,240 90,214 L96,196 C102,210 108,226 118,236 Z" fill="${R}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    <rect x="160" y="256" width="180" height="16" fill="${G}" stroke="${K}" stroke-width="3"/>
+    <rect x="176" y="272" width="148" height="50" fill="${R}" stroke="${K}" stroke-width="3"/>${[188, 226, 264, 302].map(x => `<rect x="${x}" y="282" width="12" height="40" fill="${G}"/>`).join('')}
+    <text x="250" y="368" ${ZH} font-size="36" fill="${N}" text-anchor="middle">台北全明星賽</text>`; } },
+
+  'allstar_1874.png': { colors: ['#14213D', '#F2B705'], about: 'Caracas hosted the 1874 All-Star Game. El Ávila, the mountain over the city, rises under a gold star in a Venezuelan winter-league badge, with the game\'s name in Spanish: Juego de Estrellas.',
+    svg: () => latBadge('#14213D', '#F2B705', '#DDEBF7', 'CARACAS · 1874', 'Juego de Estrellas',
+      `<rect x="60" y="140" width="380" height="300" fill="#DDEBF7"/>${star(318, 196, 30, '#F2B705').replace('/>', ' stroke="#111" stroke-width="3" stroke-linejoin="round"/>')}
+      <path d="M70,360 L150,262 L196,292 L262,214 L330,280 L370,250 L440,360 Z" fill="#2F7D4A" stroke="#111" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M262,214 L282,240 L270,236 L262,248 L252,236 Z" fill="#fff"/><path d="M70,360 H440 V440 H70 Z" fill="#C9A24A"/>
+      ${[120, 170, 220, 280, 330, 380].map(x => `<rect x="${x}" y="334" width="26" height="30" fill="#F3EAD3" stroke="#111" stroke-width="2"/><path d="M${x - 3},334 L${x + 13},322 L${x + 29},334 Z" fill="#B5462E" stroke="#111" stroke-width="2"/>`).join('')}`, 'shield', 'ribbon') },
+
+  'allstar_1875.png': { colors: ['#0B3D91', '#E3A33B'], about: 'Mumbai hosted the 1875 All-Star Game. An Indian cricket-club shield frames a carved arch facing the Arabian Sea under a gold star, with the city\'s name in Devanagari, मुंबई.',
+    svg: () => { const B = '#0B3D91', S = '#E3A33B', C = '#FBF3E0', K = '#111', DV = `font-family="FreeSans, sans-serif" font-weight="bold"`;
+    return `<path d="${SHIELD}" fill="${S}" ${shieldAt(1.06)}/><path d="${SHIELD}" fill="${B}"/>
+    <rect x="90" y="50" width="320" height="70" fill="${S}"/><text x="250" y="96" ${SERIF} font-size="30" fill="${B}" text-anchor="middle" letter-spacing="2" textLength="280" lengthAdjust="spacingAndGlyphs">ALL-STAR GAME</text>
+    <clipPath id="mbc"><path d="M120,136 H380 V236 C380,320 320,370 250,396 C180,370 120,320 120,236 Z"/></clipPath>
+    <path d="M120,136 H380 V236 C380,320 320,370 250,396 C180,370 120,320 120,236 Z" fill="${C}"/>
+    <g clip-path="url(#mbc)"><rect x="110" y="312" width="280" height="100" fill="#6FA8DC"/><path d="M110,322 Q140,312 170,322 T230,322 T290,322 T350,322 T410,322" fill="none" stroke="#fff" stroke-width="4"/>
+    <path d="M176,312 V214 C176,176 210,150 250,140 C290,150 324,176 324,214 V312 Z" fill="#E8D5B0" stroke="${K}" stroke-width="4"/>
+    <path d="M206,312 V230 C206,204 226,188 250,182 C274,188 294,204 294,230 V312 Z" fill="${B}" stroke="${K}" stroke-width="3"/>
+    ${[170, 330].map(x => `<rect x="${x - 10}" y="168" width="20" height="144" fill="#E8D5B0" stroke="${K}" stroke-width="3"/><path d="M${x - 12},168 Q${x},146 ${x + 12},168 Z" fill="${S}" stroke="${K}" stroke-width="3"/>`).join('')}
+    ${star(250, 244, 30, S).replace('/>', ` stroke="${K}" stroke-width="3" stroke-linejoin="round"/>`)}</g>
+    <text x="250" y="418" ${DV} font-size="28" fill="#fff" text-anchor="middle">मुंबई 1875</text>`; } },
+
+  'allstar_1876.png': { colors: ['#B5121B', '#14213D'], about: 'Montreal hosted the 1876 All-Star Game. Mount Royal stands behind a red maple leaf and a gold star, and the name is in both of the city\'s languages: Match des étoiles and All-Star Game.',
+    svg: () => { const R = '#B5121B', N = '#14213D', G = '#D4AF37', C = '#F4F1EA', K = '#111';
+    const leaf = 'M250,150 L262,182 L290,170 L282,206 L314,196 L304,222 L328,232 L290,256 L298,276 L262,268 L256,300 H244 L238,268 L202,276 L210,256 L172,232 L196,222 L186,196 L218,206 L210,170 L238,182 Z';
+    return `<circle cx="250" cy="250" r="238" fill="${N}"/><circle cx="250" cy="250" r="226" fill="#fff"/><circle cx="250" cy="250" r="214" fill="${N}"/>
+    <circle cx="250" cy="250" r="156" fill="${C}" stroke="${G}" stroke-width="6"/>
+    ${ring('MATCH DES ÉTOILES', 180, { size: 30, spacing: 5 })}${ring('ALL-STAR GAME', 180, { size: 30, spacing: 8, bottom: true })}
+    <clipPath id="mtc"><circle cx="250" cy="250" r="152"/></clipPath><g clip-path="url(#mtc)"><path d="M90,330 C160,250 220,236 260,250 C310,236 360,262 420,330 V420 H90 Z" fill="#5E8C5A"/></g>
+    <path d="${leaf}" fill="${R}" stroke="${K}" stroke-width="4" stroke-linejoin="round" transform="translate(0 -24)"/>
+    ${star(250, 206, 26, G).replace('/>', ` stroke="${K}" stroke-width="3" stroke-linejoin="round"/>`)}
+    <text x="250" y="338" font-family="DejaVu Serif, serif" font-style="italic" font-weight="bold" font-size="46" fill="${N}" text-anchor="middle" stroke="#fff" stroke-width="6" paint-order="stroke">Montréal</text>
+    <text x="250" y="378" ${SANS} font-size="24" fill="${R}" text-anchor="middle" letter-spacing="8">1876</text>`; } },
+
+  'allstar_1877.png': { colors: ['#1F4E8C', '#FFFFFF'], about: 'Porto hosted the 1877 All-Star Game. The Clérigos Tower rises over the Douro and a rabelo wine boat on a crest of blue-and-white azulejo tiles, with the game\'s name in Portuguese: Jogo das Estrelas.',
+    svg: () => { const B = '#1F4E8C', W = '#fff', G = '#C9A227', K = '#111';
+    let tiles = ''; for (let x = 90; x < 410; x += 40) for (let y = 50; y < 460; y += 40) tiles += `<rect x="${x + 4}" y="${y + 4}" width="32" height="32" fill="none" stroke="${B}" stroke-width="2"/><circle cx="${x + 20}" cy="${y + 20}" r="6" fill="${B}"/>`;
+    return `<path d="${SHIELD}" fill="${G}" ${shieldAt(1.06)}/><path d="${SHIELD}" fill="${W}"/><clipPath id="poc"><path d="${SHIELD}"/></clipPath><g clip-path="url(#poc)" opacity="0.22">${tiles}</g>
+    <rect x="90" y="50" width="320" height="76" fill="${B}"/><text x="250" y="100" ${SERIF} font-size="28" fill="${W}" text-anchor="middle" letter-spacing="2" textLength="290" lengthAdjust="spacingAndGlyphs">JOGO DAS ESTRELAS</text>
+    ${star(250, 146, 18, G).replace('/>', ` stroke="${K}" stroke-width="3" stroke-linejoin="round"/>`)}
+    <rect x="232" y="190" width="36" height="120" fill="#E8D5B0" stroke="${K}" stroke-width="3"/><path d="M228,190 H272 L262,176 H238 Z" fill="#E8D5B0" stroke="${K}" stroke-width="3"/><path d="M244,176 Q250,156 256,176 Z" fill="${G}" stroke="${K}" stroke-width="2"/>
+    ${[210, 240, 270].map(y => `<rect x="244" y="${y}" width="12" height="18" rx="6" fill="${B}"/>`).join('')}
+    <path d="M150,310 H350 V326 H150 Z" fill="#E8D5B0" stroke="${K}" stroke-width="3"/>
+    <path d="M110,336 Q140,326 170,336 T230,336 T290,336 T350,336 T390,336 V360 H110 Z" fill="${B}"/>
+    <path d="M196,332 H300 L288,346 H208 Z" fill="#7A5A3A" stroke="${K}" stroke-width="2"/><path d="M246,332 V296 L276,326 Z" fill="${W}" stroke="${K}" stroke-width="2"/>
+    <text x="250" y="402" ${SERIF} font-size="44" fill="${B}" text-anchor="middle" letter-spacing="8">PORTO</text>
+    <text x="250" y="432" ${SANS} font-size="20" fill="${B}" text-anchor="middle" letter-spacing="6">1877 · SBL</text>`; } },
+
+  'allstar_1878.png': { colors: ['#C41E3A', '#0C2340'], about: 'St. Louis hosted the 1878 All-Star Game. The Eads Bridge, whose steel arches first spanned the Mississippi in 1874, crosses the river under a gold star, on a home plate with the city in script.',
+    svg: () => { const R = '#C41E3A', N = '#0C2340', G = '#E3B23C', K = '#111';
+    const plate = 'M60,60 H440 V300 L250,470 L60,300 Z';
+    return `<path d="${plate}" fill="${N}" stroke="${K}" stroke-width="8" stroke-linejoin="round"/><path d="M80,80 H420 V292 L250,444 L80,292 Z" fill="#fff"/>
+    <text x="250" y="126" ${SANS} font-size="30" fill="${N}" text-anchor="middle" letter-spacing="3" textLength="300" lengthAdjust="spacingAndGlyphs">ALL-STAR GAME</text>
+    ${star(250, 176, 30, G).replace('/>', ` stroke="${K}" stroke-width="3" stroke-linejoin="round"/>`)}
+    <path d="M92,286 Q130,268 168,286 T244,286 T320,286 T408,286 V300 L360,344 H140 L92,300 Z" fill="#6FA8DC"/>
+    <path d="M92,236 H408" stroke="${N}" stroke-width="10"/><path d="M92,250 H408" stroke="${N}" stroke-width="4"/>
+    ${[[100, 180], [180, 320], [320, 400]].map(([a, b]) => `<path d="M${a},286 Q${(a + b) / 2},${b - a > 100 ? 206 : 222} ${b},286" fill="none" stroke="${N}" stroke-width="7"/>`).join('')}
+    ${[180, 320].map(x => `<rect x="${x - 9}" y="236" width="18" height="60" fill="#B8A88A" stroke="${K}" stroke-width="3"/>`).join('')}
+    <text x="250" y="336" font-family="DejaVu Serif, serif" font-style="italic" font-weight="bold" font-size="52" fill="${R}" text-anchor="middle" stroke="${N}" stroke-width="3" paint-order="stroke" textLength="280" lengthAdjust="spacingAndGlyphs">St. Louis</text>
+    <path d="M160,350 Q250,364 340,350" fill="none" stroke="${R}" stroke-width="6" stroke-linecap="round"/>
+    <text x="250" y="392" ${SANS} font-size="22" fill="${N}" text-anchor="middle" letter-spacing="4">1878</text>`; } },
+
+  'allstar_1879.png': { colors: ['#0D2C6C', '#D71920'], about: 'Paris hosted the 1879 All-Star Game. The Arc de Triomphe stands under a gold star on a blue roundel with a red ring, in the manner of a Paris football club, with the game\'s name in French: Match des étoiles.',
+    svg: () => { const B = '#0D2C6C', R = '#D71920', G = '#D4AF37', C = '#F4F1EA', K = '#111';
+    return `<circle cx="250" cy="250" r="238" fill="${R}"/><circle cx="250" cy="250" r="224" fill="${B}"/><circle cx="250" cy="250" r="150" fill="${C}" stroke="${G}" stroke-width="6"/>
+    ${ring('MATCH DES ÉTOILES', 180, { size: 32, spacing: 5 })}${ring('PARIS · 1879', 180, { size: 32, spacing: 10, bottom: true })}
+    ${star(250, 152, 26, G).replace('/>', ` stroke="${K}" stroke-width="3" stroke-linejoin="round"/>`)}
+    <path d="M166,330 V214 H334 V330 H284 V262 C284,236 268,222 250,222 C232,222 216,236 216,262 V330 Z" fill="#E8D5B0" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    <rect x="156" y="190" width="188" height="24" fill="#E8D5B0" stroke="${K}" stroke-width="4"/><rect x="166" y="180" width="168" height="10" fill="#E8D5B0" stroke="${K}" stroke-width="3"/>
+    <path d="M172,232 H208 M292,232 H328" stroke="${K}" stroke-width="3"/>
+    <path d="M110,334 H390" stroke="${B}" stroke-width="6"/>
+    <text x="250" y="362" ${SANS} font-size="17" fill="${B}" text-anchor="middle" letter-spacing="3">ALL-STAR GAME</text>`; } },
+
+  'allstar_1880.png': { colors: ['#0C2340', '#C4CED3'], about: 'New York hosted the 1880 All-Star Game. A Gothic tower of the Brooklyn Bridge, already standing over the East River while the span was being built, rises on a big navy star, with the city in script on a red ribbon.',
+    svg: () => { const N = '#0C2340', R = '#C8102E', S = '#C4CED3', K = '#111';
+    const pts = []; for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, r = i % 2 ? 104 : 240; pts.push(`${(250 + r * Math.cos(a)).toFixed(1)},${(262 + r * Math.sin(a)).toFixed(1)}`); }
+    return `<polygon points="${pts.join(' ')}" fill="${N}" stroke="${S}" stroke-width="10" stroke-linejoin="round"/>
+    <text x="250" y="150" ${SANS} font-size="30" fill="#fff" text-anchor="middle" letter-spacing="2">1880</text>
+    <path d="M214,300 V196 H286 V300 Z" fill="#B8A88A" stroke="${K}" stroke-width="4"/><path d="M208,196 H292 V182 H208 Z" fill="#B8A88A" stroke="${K}" stroke-width="3"/>
+    ${[226, 258].map(x => `<path d="M${x},300 V236 Q${x + 8},220 ${x + 16},236 V300 Z" fill="${N}" stroke="${K}" stroke-width="2"/>`).join('')}
+    <path d="M60,260 Q214,180 214,200 M286,200 Q286,180 440,260" fill="none" stroke="${S}" stroke-width="4"/>
+    <path d="M40,290 L80,276 V330 L40,344 L58,316 Z M460,290 L420,276 V330 L460,344 L442,316 Z" fill="${R}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M76,272 Q250,300 424,272 V326 Q250,354 76,326 Z" fill="${R}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
+    <text x="250" y="322" font-family="DejaVu Serif, serif" font-style="italic" font-weight="bold" font-size="44" fill="#fff" text-anchor="middle">New York</text>
+    <text x="250" y="508" ${SANS} font-size="34" fill="${N}" text-anchor="middle" letter-spacing="5">ALL-STAR GAME</text>`; } },
+
+  'allstar_1881.png': { colors: ['#0B2D5B', '#FF6600'], about: 'Busan hosted the 1881 All-Star Game. A seagull, the city\'s bird, flies over the waves of the harbor and a gold star on a baseball, in the style of Korean baseball marks, with the game\'s name in Hangul: 부산 올스타전, the Busan All-Star Game.',
+    svg: () => { const N = '#0B2D5B', O = '#FF6600', G = '#F2B705', K = '#1a1a1a', KO = `font-family="WenQuanYi Zen Hei, sans-serif" font-weight="bold"`;
+    return `${baseball(250, 220, 150, N)}
+    ${star(250, 150, 40, G).replace('/>', ` stroke="${K}" stroke-width="4" stroke-linejoin="round"/>`)}
+    <path d="M140,236 C176,196 222,204 250,240 C278,204 324,196 360,236 C330,226 296,232 272,262 L250,256 L228,262 C204,232 170,226 140,236 Z" fill="#fff" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M232,248 L214,256 L232,258 Z" fill="${O}" stroke="${K}" stroke-width="2"/>
+    <path d="M110,300 Q140,284 170,300 T230,300 T290,300 T350,300 T390,300" fill="none" stroke="#3D7CC9" stroke-width="8" stroke-linecap="round"/>
+    <text x="250" y="398" font-family="DejaVu Sans, sans-serif" font-style="italic" font-weight="bold" font-size="70" fill="${O}" text-anchor="middle" stroke="${N}" stroke-width="10" paint-order="stroke">ALL-STAR</text>
+    <text x="250" y="452" ${KO} font-size="40" fill="${N}" text-anchor="middle" stroke="#fff" stroke-width="6" paint-order="stroke">부산 올스타전 1881</text>`; } },
 };
 
 async function main() {
