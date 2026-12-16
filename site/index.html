@@ -67,6 +67,7 @@ table.linescore td.n,table.linescore th{min-width:22px;text-align:center}.boxcol
 .series .w{font-weight:700}
 .see{columns:2;font-size:14px}
 .honours li,.stories li{margin-bottom:4px}
+.chart{margin:6px 0 14px;max-width:680px}.chart figcaption{font-weight:600;font-size:13.5px;margin-bottom:2px}.chart svg{width:100%;height:auto}.chart rect:hover{opacity:.8}.up{color:#1a7f37}.down{color:#cf222e}.field{width:100%;height:auto}
 .bio h3{margin:14px 0 4px;font-size:15px}.bio p{margin:0 0 8px}
 .btree{overflow-x:auto;padding:6px 0 10px;font-size:12.5px}.bheads{display:flex;font-weight:600;color:#54595d;margin-bottom:4px;font-size:12px}
 .btree .bn{display:flex;align-items:center}.bk{display:flex;flex-direction:column;align-items:flex-end;margin-right:20px}
@@ -95,7 +96,7 @@ footer{color:var(--muted);font-size:12px;text-align:center;padding:20px}
 <body>
 <header><div class="top">
   <a class="brand" href="#home"><span id="lglogo"></span><span>Strawhat Baseball League<small>The league encyclopedia</small></span></a>
-  <nav><a href="#home">Main page</a><a href="#seasons">Seasons</a><a href="#teams">Teams</a><a href="#divisions">Divisions</a><a href="#logos">Logos</a><a href="#rivalries">Rivalries</a><a href="#storylines">Storylines</a><a href="#map">Map</a><a href="#timeline">Timeline</a><a href="#players">Players</a><a href="#awards">Awards</a><a href="#champions">Champions</a><a href="#records">Records</a></nav>
+  <nav><a href="#home">Main page</a><a href="#seasons">Seasons</a><a href="#teams">Teams</a><a href="#divisions">Divisions</a><a href="#logos">Logos</a><a href="#rivalries">Rivalries</a><a href="#ws">World Series</a><a href="#money">Finances</a><a href="#parks">Ballparks</a><a href="#storylines">Storylines</a><a href="#map">Map</a><a href="#timeline">Timeline</a><a href="#players">Players</a><a href="#awards">Awards</a><a href="#champions">Champions</a><a href="#records">Records</a></nav>
   <div class="search"><input id="q" placeholder="Search players and teams" autocomplete="off"><div class="sugg" id="sugg" hidden></div></div>
 </div></header>
 <main id="main"></main>
@@ -409,7 +410,7 @@ function team(id) {
   const about = hasLogo(id) && D.logoAbout[t.logo];
   const ib = infobox(`${esc(t.city)} ${esc(t.nick)}`, about ? `<a href="javascript:void(0)" title="About the logo" onclick="document.getElementById('lg').scrollIntoView()">${crest(id, 140)}</a>` : crest(id, 140), [
     ['Founded', ys[0] ? yLink(ys[0]) : FIRST], ['League', `<a href="#seasons">${esc(D.league.name)}</a>`], ['Division', `${dLink(t.sub, t.div, 26)} (${subLink(t.sub)})`],
-    ['Location', t.cityId && D.cities[t.cityId] ? placeHtml(t.cityId) : esc(where)], ['Ballpark', esc(t.park) + (t.cap ? `<br><span class="muted">Capacity ${t.cap.toLocaleString()}</span>` : '')],
+    ['Location', t.cityId && D.cities[t.cityId] ? placeHtml(t.cityId) : esc(where)], ['Ballpark', parkLink(id) + (t.cap ? `<br><span class="muted">Capacity ${t.cap.toLocaleString()}</span>` : '')],
     ['Colors', (D.logoColors[t.logo] || t.colors).filter((c, i, a) => a.indexOf(c) === i).map(c => `<span class="sw" style="background:${c}"></span>`).join('')],
     ['§', 'Achievements'], ['Championships', titles.length ? titles.map(y => `<a href="#season-${y}">${y}</a>`).join(', ') : '0'],
     ['Division titles', divTitles], ['Postseason', po], ['Record', `${W}–${L} (${pct(W / (W + L))})`],
@@ -434,7 +435,7 @@ function team(id) {
     + h2('tr', 'Trades') + tradeList(trades)
     + (RIVALRIES.some(q => q.a === +id || q.b === +id) ? h2('rv', 'Rivalries') + `<ul>${RIVALRIES.filter(q => q.a === +id || q.b === +id).map(q => `<li><a href="#rivalry-${q.slug}">${esc(q.name)}</a> with the ${tLink(q.a === +id ? q.b : q.a)}</li>`).join('')}</ul>` : '')
     + (about ? h2('lg', 'Logo') + `<div class="logobox"><img src="${logoSrc(t.logo, 220)}" width="220" height="220" alt="${esc(t.city)} ${esc(t.nick)} logo"><div><p>${esc(about)}</p><p>${(D.logoColors[t.logo] || []).map(c => `<span class="sw" style="background:${c}"></span>`).join('')}</p><p class="muted" style="font-size:13px"><a href="#logos">All team logos</a></p></div></div>` : '')
-    + h2('sa', 'See also') + `<ul><li><a href="#season-${LAST}">${LAST} ${LG} season</a></li><li>${dLink(t.sub, t.div, 18)} Division</li><li><a href="#map-${id}">The ${esc(t.nick)}' territory on the ${LG} map</a></li>${DERBY_NATIONS.includes(t.nation) ? `<li>${derbyLink(t.nation)}</li>` : ''}<li><a href="#teams">List of ${LG} teams</a></li></ul>`);
+    + h2('sa', 'See also') + `<ul><li><a href="#season-${LAST}">${LAST} ${LG} season</a></li><li>${dLink(t.sub, t.div, 18)} Division</li><li><a href="#map-${id}">The ${esc(t.nick)}' territory on the ${LG} map</a></li><li><a href="#money-${id}">${esc(t.nick)} finances</a></li>${DERBY_NATIONS.includes(t.nation) ? `<li>${derbyLink(t.nation)}</li>` : ''}<li><a href="#teams">List of ${LG} teams</a></li></ul>`);
 }
 
 // ---------- players ----------
@@ -488,6 +489,10 @@ function player(id) {
   });
   const trades = D.trades.filter(t => t[1].includes(`player#${id}>`));
   if (honor.length) { sec.push(['hn', 'Awards and honors']); body += h2('hn', 'Awards and honors') + `<ul>${aws.sort((a, b) => a[1] - b[1]).map(a => `<li><a href="#season-${a[1]}">${a[1]}</a> — ${a[4] > 1 && !['glove', 'slugger', 'allstar'].includes(a[3]) ? `${ORD(a[4])} in voting, ` : ''}${aLink(a[3], a[3] === 'ring' ? 'Won the championship' : a[3] === 'allstar' ? 'All-Star Game' : undefined)}${['glove', 'slugger'].includes(a[3]) ? ` (${POS[a[5]]})` : ''} <span class="muted">${tsLink(a[6], a[1], true)} · ${subLink(a[2])}</span></li>`).join('')}</ul>`; }
+  const salH = D.salary?.[id] || [], ctr = D.contracts?.[id];
+  if (salH.length || ctr) { sec.push(['sl', 'Contract and salary']); body += h2('sl', 'Contract and salary')
+    + (ctr ? `<p>${esc(p.n)} is under contract with ${T[ctr[0]] ? `the ${tLink(ctr[0])}` : esc(tName(ctr[0]))} for ${plural(ctr[2], 'year')} from ${ctr[1] || '?'}${ctr[5] ? ', with a no-trade clause' : ''}: ${ctr[4].map((v, i) => `${i === ctr[3] ? '<b>' : ''}${money(v)}${i === ctr[3] ? '</b>' : ''}`).join(', ')} (${money(ctr[4].reduce((a, b) => a + b, 0))} in all).</p>` : '')
+    + (salH.length ? table(['Season', 'Club', 'Salary'], salH.slice().reverse().map(r => tr([yLink(r[0]), T[r[1]] ? tsLink(r[1], r[0], true) : esc(tName(r[1], r[0])), [money(r[2])]]))) + `<p class="muted" style="font-size:12.5px">Career earnings: ${money(sum(salH, r => r[2]))}, in the dollars of the day.</p>` : ''); }
   if (trades.length) { sec.push(['tr', 'Transactions']); body += h2('tr', 'Transactions') + `<ul>${trades.map(t => `<li><span class="muted">${dateStr(t[0])}:</span> ${tradeText(t[1])}</li>`).join('')}</ul>`; }
   page(esc(p.n), `From the ${LG} encyclopedia`, ib + `<p class="lede">${lede}</p>` + (sec.length > 2 ? toc(sec) : '') + body);
 }
@@ -532,7 +537,7 @@ function champions() {
   const titles = {};
   YEARS.forEach(y => { const c = champOf(y); if (c) (titles[c] = titles[c] || []).push(y); });
   page(`List of ${D.league.name} champions`, '', `<p class="lede">The ${esc(D.league.name)} champion is decided by a postseason tournament among the <a href="#divisions">division</a> winners${Object.keys(D.subs).length ? ` of the ${list(Object.keys(D.subs).map(subLink))}` : ''}.</p>`
-    + h2('c', 'Champions by season') + table(['Season', 'Champion', 'Runner-up', 'Result'], YEARS.slice().reverse().map(y => { const c = champOf(y), f = finalOf(y); return tr([`<a href="#season-${y}">${y}</a>`, c ? tLink(c, y) : '—', f ? tLink(f.loser, y) : '<span class="muted">not recorded</span>', f ? `<a href="#postseason-${y}">${f.wins}–${f.losses}</a>` : '']); }))
+    + h2('c', 'Champions by season') + table(['Season', 'Champion', 'Runner-up', 'Result'], YEARS.slice().reverse().map(y => { const c = champOf(y), f = finalOf(y); return tr([`<a href="#season-${y}">${y}</a>`, c ? tLink(c, y) : '—', f ? tLink(f.loser, y) : '<span class="muted">not recorded</span>', f ? wsLink(y, `${f.wins}–${f.losses}`) : '']); }))
     + h2('t', 'Titles by franchise') + table(['Team', 'Titles', 'Seasons'], Object.entries(titles).sort((a, b) => b[1].length - a[1].length).map(([id, ys]) => tr([tLink(id), [ys.length], ys.map(yLink).join(', ')]))));
 }
 function records() {
@@ -1156,6 +1161,7 @@ function postseason(y) {
   const idx = YEARS.indexOf(y), py = YEARS.slice(0, idx).filter(x => D.playoffs[x]).pop(), ny = YEARS.slice(idx + 1).find(x => D.playoffs[x]);
   page(`${y} ${D.league.name} postseason`, `<a href="#season-${y}">${y} season</a> · ${LG} postseason`, `<p class="lede">${lede}</p><p class="muted">${py ? `← <a href="#postseason-${py}">${py} postseason</a>` : ''}${ny ? `${py ? ' · ' : ''}<a href="#postseason-${ny}">${ny} postseason</a> →` : ''}</p>`
     + toc([['bt', 'Bracket'], ['rd', 'Series results'], ['gm', 'Games and box scores'], ['qt', 'Qualifiers']])
+    + (finalSeries(y) ? `<p><b>${wsLink(y, `The ${y} ${esc(finalSeries(y).name)}: the story of every game »`)}</b></p>` : '')
     + h2('bt', 'Bracket') + bracketTree(y)
     + h2('rd', 'Series results') + rounds.slice().reverse().map(r => `<h3>${esc(p.rounds[r] || 'Round ' + (r + 1))}</h3>` + table(['Winner', '', 'Loser', 'Best of'], p.series.filter(s => s.round === r && s.t0 && s.t1).map(s => { const l = s.w === s.t0 ? s.t1 : s.t0; return tr([tsLink(s.w, y), [`${Math.max(s.r0, s.r1)}–${Math.min(s.r0, s.r1)}`], tsLink(l, y), [s.bestOf || '']]); }))).join('')
     + h2('gm', 'Games and box scores') + `<div id="psg"><p class="muted">${D.gameYears.includes(y) ? 'Loading box scores…' : 'Box scores are kept from ' + (D.gameYears[0] || 'the next season') + ' on.'}</p></div>`
@@ -1407,6 +1413,211 @@ function playerBio(id) {
   return parts.map(([h, ss]) => `<h3>${h}</h3><p>${ss.join(' ')}</p>`).join('');
 }
 
+// ---------- the World Series: a page for each, written from the box scores ----------
+function finalSeries(y) {
+  const p = D.playoffs[y]; if (!p) return null;
+  const last = Math.max(...p.series.map(s => s.round)), s = p.series.find(x => x.round === last && x.t0 && x.t1);
+  return s ? { p, s, name: p.rounds[last] || 'Final', last, w: s.w, l: s.w === s.t0 ? s.t1 : s.t0, ww: Math.max(s.r0, s.r1), lw: Math.min(s.r0, s.r1) } : null;
+}
+const WS_YEARS = YEARS.filter(y => finalSeries(y));
+const wsLink = (y, text) => finalSeries(y) ? `<a href="#ws-${y}">${text || `${y} ${esc(finalSeries(y).name)}`}</a>` : (text || String(y));
+// The story of one game, from its line score and box score.
+function gameStory(g, y, k, wins) {
+  const n = g.inn || Math.max(g.line[0].length, g.line[1].length), w = g.ra > g.rh ? g.away : g.home, l = w === g.away ? g.home : g.away;
+  const hi = Math.max(g.ra, g.rh), lo = Math.min(g.ra, g.rh), margin = hi - lo;
+  // Walk the half-innings: first score, lead changes, the winner's biggest deficit, the biggest inning.
+  let a = 0, h = 0, lead = 0, changes = 0, first = null, deficit = 0, big = { r: 0 };
+  for (let i = 0; i < n; i++) for (const side of [0, 1]) {
+    const r = +(g.line[side][i] || 0); if (!r) continue;
+    const team = side ? g.home : g.away, before = side ? h - a : a - h;
+    if (side) h += r; else a += r;
+    if (!first) first = { team, r, i, side };
+    if (r > big.r) big = { team, r, i, side };
+    const now = Math.sign(a - h); if (now && now !== lead && lead !== 0) changes++; if (now) lead = now;
+    const wd = w === g.away ? h - a : a - h; if (wd > deficit) deficit = wd;
+    void before;
+  }
+  const half = (s, i) => `${s ? 'bottom' : 'top'} of the ${ORD(i + 1)}`;
+  const walkoff = w === g.home && (+(g.line[1][n - 1] || 0)) > 0 && (g.rh - (+(g.line[1][n - 1] || 0))) <= g.ra;
+  const verb = lo === 0 ? 'shut out' : margin >= 6 ? 'routed' : margin === 1 ? 'edged' : 'beat';
+  const park = T[g.home]?.park, s = [];
+  s.push(`Played on ${dateStr(y + '-' + +g.date.split('-')[0] + '-' + +g.date.split('-')[1])} at ${esc(park || 'the home park')} in ${esc(T[g.home]?.city || '')}${g.att ? ` before ${g.att.toLocaleString()} fans` : ''}, Game ${k} went to the ${tsLink(w, y)}, who ${verb} the ${tsLink(l, y)} ${hi}–${lo}${n > 9 ? ` in ${n} innings` : ''}.`);
+  if (first) s.push(`The ${esc(nick(first.team))} struck first with ${plural(first.r, 'run')} in the ${half(first.side, first.i)}${big.r >= 3 && (big.i !== first.i || big.side !== first.side) ? (big.team === first.team ? `, then added ${plural(big.r, 'run')} in the ${half(big.side, big.i)}` : `, and the ${esc(nick(big.team))} had the big inning, ${plural(big.r, 'run')} in the ${half(big.side, big.i)}`) : ''}.`);
+  if (deficit >= 2) s.push(`The ${esc(nick(w))} came back from ${plural(deficit, 'run')} down.`);
+  if (changes >= 2) s.push(`The lead changed hands ${plural(changes, 'time')}.`);
+  if (walkoff) s.push(`The ${esc(nick(w))} won it in the ${half(1, n - 1)}, on a walk-off.`);
+  // Stars at the plate: the best line on each side.
+  const score = b => b[4] + b[6] + 2 * b[7] + 3 * b[8] + b[5] + b[3] * 0.5;
+  const star = t => (g.bat[t] || []).slice().sort((x, z) => score(z) - score(x))[0];
+  const bl = b => `${pLink(b[0])} went ${b[4]}-for-${b[2]}${b[8] ? ` with ${b[8] > 1 ? num(b[8]) + ' home runs' : 'a home run'}` : b[7] ? ' with a triple' : b[6] > 1 ? ` with ${num(b[6])} doubles` : ''}${b[5] ? `${b[8] || b[7] || b[6] > 1 ? ' and' : ' with'} ${b[5]} RBI` : ''}`;
+  const sw = star(w), sl = star(l);
+  if (sw && score(sw) >= 3) s.push(`For the ${esc(nick(w))}, ${bl(sw)}${sl && score(sl) >= 4 ? `; for the ${esc(nick(l))}, ${bl(sl)}` : ''}.`);
+  // On the mound.
+  const pit = id => Object.values(g.pit).flat().find(r => r[0] === id);
+  const wp = g.wp && pit(g.wp), lp = g.lp && pit(g.lp), cg = wp && wp[1] >= n * 3 - (walkoff ? 0 : 0) && (g.pit[w] || []).length === 1;
+  if (wp) s.push(`${pLink(g.wp)} ${cg ? (lo === 0 ? 'threw a complete-game shutout' : 'went the distance') : `pitched ${ip(wp[1])} innings`} for the win, allowing ${plural(wp[3], 'run')} on ${plural(wp[2], 'hit')} ${wp[6] ? `and striking out ${wp[6]}` : 'without a strikeout'}${g.sv ? `; ${pLink(g.sv)} got the save` : ''}${lp ? `. ${pLink(g.lp)} took the loss` : ''}.`);
+  wins[w] = (wins[w] || 0) + 1;
+  const [t0, t1] = Object.keys(wins).map(Number).length > 1 ? Object.keys(wins).map(Number) : [w, l];
+  const ws = wins[w] || 0, ls = wins[l] || 0;
+  s.push(ws > ls ? `The ${esc(nick(w))} led the series ${ws}–${ls}.` : ws === ls ? `The series was tied ${ws}–${ls}.` : `The ${esc(nick(l))} still led the series ${ls}–${ws}.`);
+  void t0; void t1;
+  return s.join(' ');
+}
+function worldSeries(y) {
+  y = +y; const f = finalSeries(y); if (!f) return notFound();
+  const { p, s, name, w, l, ww, lw } = f, rw = tSeason(w, y), rl = tSeason(l, y);
+  const prior = meetings(w, l).filter(m => m.y < y), riv = rivalryOf(w, l);
+  const path = t => p.series.filter(x => x.round < f.last && x.w === t && x.t0 && x.t1).sort((a, b) => a.round - b.round).map(x => `beat the ${tsLink(x.w === x.t0 ? x.t1 : x.t0, y)} ${Math.max(x.r0, x.r1)}–${Math.min(x.r0, x.r1)} in the ${esc(p.rounds[x.round] || '')}`);
+  const titles = titlesOf(w, y), prevTitle = titlesOf(w, y - 1).pop(), lTitles = titlesOf(l, y - 1);
+  const ys = YEARS.filter(x => tSeason(w, x) && x < y), drought = prevTitle ? y - prevTitle : ys.length + 1;
+  const lede = `The <b>${y} ${esc(name)}</b> was the championship series of the <a href="#postseason-${y}">${y} ${LG} postseason</a>, between the ${tsLink(s.t0, y)} and the ${tsLink(s.t1, y)}. The ${tsLink(w, y)} won ${ww} games to ${lw}${titles.length === 1 ? ', for their first championship' : `, for their ${ORD(titles.length)} championship`}${prevTitle ? ` and their first since ${yLink(prevTitle)}` : ys.length ? `, in their ${ORD(ys.length + 1)} season` : ''}. `
+    + (prior.length ? `It was the clubs' ${ORD(prior.length + 1)} meeting in the postseason${riv ? `, a chapter in the <a href="#rivalry-${riv.slug}">${esc(riv.name)}</a>` : ''}. ` : riv ? `The clubs were old rivals: the <a href="#rivalry-${riv.slug}">${esc(riv.name)}</a>. ` : '');
+  const mg = t => { const m = tSeason(t, y)?.mgr; return D.managers[m] ? mLink(m) : '—'; };
+  const ib = infobox(`${y} ${esc(name)}`, `<div style="display:flex;justify-content:center;gap:10px;align-items:center">${crest(w, 80, y)}<b style="font-size:22px">${ww}–${lw}</b>${crest(l, 64, y)}</div>`, [
+    ['Champion', `${tsLink(w, y)} (${rw.w}–${rw.l})`], ['Runner-up', `${tsLink(l, y)} (${rl.w}–${rl.l})`], ['Result', `${ww}–${lw}`],
+    ['Managers', `${mg(w)} (${esc(tAbbr(w, y))})<br>${mg(l)} (${esc(tAbbr(l, y))})`], ['§', 'Series'], ['Dates', `<span id="wsdates">…</span>`], ['Attendance', `<span id="wsatt">…</span>`], ['Star', `<span id="wsstar">…</span>`],
+    ['§', 'Years'], ['Previous', WS_YEARS.filter(x => x < y).length ? wsLink(WS_YEARS.filter(x => x < y).pop(), String(WS_YEARS.filter(x => x < y).pop())) : '—'], ['Next', WS_YEARS.find(x => x > y) ? wsLink(WS_YEARS.find(x => x > y), String(WS_YEARS.find(x => x > y))) : '—'],
+  ]);
+  const bg = [w, l].map(t => { const r = tSeason(t, y), pa = path(t); return `The ${tsLink(t, y)} went ${r.w}–${r.l} (${pct(r.w / (r.w + r.l))}), ${ORD(r.pos)} in the ${dLink(r.sub, r.div, 0)} Division, under ${mg(t)}. ${pa.length ? `In the postseason they ${list(pa)}.` : ''} ${titlesOf(t, y - 1).length ? `They had won the title ${plural(titlesOf(t, y - 1).length, 'time')} before (last in ${yLink(titlesOf(t, y - 1).pop())}).` : 'They had never won the title.'}`; });
+  const hh = h2hBy(w, l)[y];
+  const next = YEARS.find(x => x > y), nw = next && tSeason(w, next), nl = next && tSeason(l, next);
+  const after = [`The title was the ${tLink(w)}' ${ORD(titles.length)}${titles.length > 1 ? `, after ${titles.slice(0, -1).map(yLink).join(', ')}` : ''}.`, lTitles.length ? `The ${tLink(l)} had last won in ${yLink(lTitles.pop())}.` : `The ${tLink(l)} were still waiting for their first.`];
+  if (next) after.push(`In ${yLink(next)} the ${esc(nick(w))} went ${nw ? `${nw.w}–${nw.l}${nw.champ ? ' and won again' : nw.po ? ' and returned to the postseason' : ' and missed the postseason'}` : '—'}, and the ${esc(nick(l))} ${nl ? `${nl.w}–${nl.l}${nl.champ ? ', winning the title' : nl.po ? ', back in the postseason' : ', missing the postseason'}` : '—'}.`);
+  page(`${y} ${esc(name)}`, `${yLink(y)} season · <a href="#ws">All ${LG} championship series</a>`, ib + `<p class="lede">${lede}</p>`
+    + toc([['bg', 'Background'], ['sm', 'Summary'], ['gm', 'Matchups'], ['cl', 'Composite line score'], ['st', 'Series statistics'], ['af', 'Aftermath']])
+    + h2('bg', 'Background') + `<p>${bg.join('</p><p>')}</p>` + (hh ? `<p>The clubs met ${plural(hh[0] + hh[1], 'time')} in the ${y} regular season; the ${esc(nick(w))} won ${hh[0]} of those games.</p>` : '')
+    + h2('sm', 'Summary') + `<div id="wssum"><p class="muted">${D.gameYears.includes(y) ? 'Loading the games…' : `Box scores are kept from ${D.gameYears[0] || 'a later season'} on.`}</p></div>`
+    + h2('gm', 'Matchups') + `<div id="wsgames"></div>`
+    + h2('cl', 'Composite line score') + `<div id="wscl"></div>`
+    + h2('st', 'Series statistics') + `<div id="wsst"></div>`
+    + h2('af', 'Aftermath') + `<p>${after.join(' ')}</p>`
+    + h2('sa', 'See also') + `<ul><li><a href="#postseason-${y}">${y} ${LG} postseason</a></li><li><a href="#season-${y}">${y} ${LG} season</a></li>${riv || prior.length ? `<li><a href="#rivalry-${Math.min(w, l)}-${Math.max(w, l)}">${riv ? esc(riv.name) : `${esc(nick(w))}–${esc(nick(l))} rivalry`}</a></li>` : ''}<li><a href="#ws">List of ${LG} championship series</a></li></ul>`);
+  if (!D.gameYears.includes(y)) { ['wsdates', 'wsatt', 'wsstar'].forEach(i => { const e = document.getElementById(i); if (e) e.textContent = '—'; }); return; }
+  loadGames(y).then(G => {
+    if (!G || !document.getElementById('wssum')) return;
+    const gs = G.post.filter(g => (g.away === s.t0 && g.home === s.t1) || (g.away === s.t1 && g.home === s.t0)).sort((a, b) => a.date.localeCompare(b.date) || a.id - b.id);
+    if (!gs.length) { $('#wssum').innerHTML = '<p>The games were not recorded.</p>'; return; }
+    const wins = {};
+    $('#wssum').innerHTML = table(['Game', 'Date', 'Score', 'Location', 'Attendance'], gs.map((g, i) => tr([[i + 1], mdStr(g.date), `${tsLink(g.away, y, true)} ${g.ra}, ${tsLink(g.home, y, true)} ${g.rh}${g.inn > 9 ? ` (${g.inn})` : ''}`, esc(T[g.home]?.park || ''), [g.att ? g.att.toLocaleString() : '']])));
+    $('#wsgames').innerHTML = gs.map((g, i) => `<h3 id="g${i + 1}">Game ${i + 1}</h3><p>${gameStory(g, y, i + 1, wins)}</p><details class="game"><summary>Box score</summary>${boxScore(g, y)}</details>`).join('');
+    // Composite line score, by club.
+    const inn = Math.max(...gs.map(g => g.inn || 9)), comp = t => { const row = Array(inn).fill(0); let R = 0, H = 0, E = 0; gs.forEach(g => { const side = g.away === t ? 0 : 1; (g.line[side] || []).forEach((v, i) => { row[i] += +(v || 0); }); R += side ? g.rh : g.ra; H += side ? g.hh : g.ha; E += side ? g.eh : g.ea; }); return tr([tLink(t, y, true), ...row.map(v => [v]), [`<b>${R}</b>`], [H], [E]]); };
+    $('#wscl').innerHTML = table(['Team', ...Array.from({ length: inn }, (_, i) => String(i + 1)), 'R', 'H', 'E'], [comp(s.t0), comp(s.t1)], 'linescore') + `<p class="muted" style="font-size:12.5px">Total attendance: ${sum(gs, g => g.att || 0).toLocaleString()}</p>`;
+    // Series statistics and the star, by the numbers.
+    const bat = {}, pit = {};
+    gs.forEach(g => { Object.entries(g.bat).forEach(([t, rs]) => rs.forEach(b => { const x = bat[b[0]] = bat[b[0]] || { t: +t, ab: 0, r: 0, h: 0, rbi: 0, d: 0, tr: 0, hr: 0, bb: 0, so: 0, sb: 0, g: 0 }; x.g++; ['ab', 'r', 'h', 'rbi', 'd', 'tr', 'hr', 'bb', 'so', 'sb'].forEach((k2, i) => { x[k2] += b[i + 2]; }); })); Object.entries(g.pit).forEach(([t, rs]) => rs.forEach(q => { const x = pit[q[0]] = pit[q[0]] || { t: +t, g: 0, outs: 0, h: 0, r: 0, er: 0, bb: 0, k: 0, hr: 0, w: 0, l: 0, sv: 0 }; x.g++; ['outs', 'h', 'r', 'er', 'bb', 'k', 'hr'].forEach((k2, i) => { x[k2] += q[i + 1]; }); if (q[8] === 'W') x.w++; if (q[8] === 'L') x.l++; if (q[8] === 'S') x.sv++; })); });
+    const tb = x => x.h + x.d + 2 * x.tr + 3 * x.hr, bs = x => tb(x) + x.r + x.rbi + x.bb + x.sb, ps = x => x.outs / 3 * 1.5 + x.k - 2 * x.er + 3 * x.w;
+    const cand = [...Object.entries(bat).map(([id, x]) => ({ id, x, v: bs(x), kind: 'b' })), ...Object.entries(pit).map(([id, x]) => ({ id, x, v: ps(x), kind: 'p' }))].filter(c => c.x.t === w).sort((a, b) => b.v - a.v);
+    const top = cand[0], starTxt = top ? (top.kind === 'b' ? `${top.x.h}-for-${top.x.ab}, ${top.x.hr} HR, ${top.x.rbi} RBI` : `${top.x.w}–${top.x.l}, ${ip(top.x.outs)} IP, ${f2(top.x.er * 27 / Math.max(top.x.outs, 1))} ERA`) : '';
+    const set = (i, h) => { const e = document.getElementById(i); if (e) e.innerHTML = h; };
+    set('wsdates', `${mdStr(gs[0].date)} – ${mdStr(gs[gs.length - 1].date)}, ${y}`); set('wsatt', sum(gs, g => g.att || 0).toLocaleString()); set('wsstar', top ? `${pLink(top.id)}<br><span class="muted">${starTxt}</span>` : '—');
+    const bt = Object.entries(bat).sort((a, b) => b[1].t - a[1].t || bs(b[1]) - bs(a[1])).filter(([, x]) => x.ab > 0);
+    $('#wsst').innerHTML = (top ? `<p><b>Star of the series, by the numbers:</b> ${pLink(top.id)} of the ${tLink(w, y)} (${starTxt}). The site picks the star from the box scores (total bases, runs, RBI and walks for hitters; innings, strikeouts, wins and earned runs for pitchers), since OOTP names no series MVP.</p>` : '')
+      + `<h3>Batting</h3>` + table(['Player', 'Team', 'G', 'AB', 'R', 'H', '2B', '3B', 'HR', 'RBI', 'BB', 'SO', 'AVG'], bt.map(([id, x]) => tr([pLink(id), tLink(x.t, y, true), [x.g], [x.ab], [x.r], [x.h], [x.d], [x.tr], [x.hr], [x.rbi], [x.bb], [x.so], [pct(x.h / x.ab)]])), 'box')
+      + `<h3>Pitching</h3>` + table(['Player', 'Team', 'G', 'W', 'L', 'SV', 'IP', 'H', 'R', 'ER', 'BB', 'SO', 'ERA'], Object.entries(pit).sort((a, b) => b[1].t - a[1].t || b[1].outs - a[1].outs).map(([id, x]) => tr([pLink(id), tLink(x.t, y, true), [x.g], [x.w], [x.l], [x.sv], [ip(x.outs)], [x.h], [x.r], [x.er], [x.bb], [x.k], [x.outs ? f2(x.er * 27 / x.outs) : '—']])), 'box');
+  });
+}
+function wsIndex() {
+  const app = {}; WS_YEARS.forEach(y => { const f = finalSeries(y); [f.w, f.l].forEach(t => { const a = app[t] = app[t] || { n: 0, w: 0, ys: [] }; a.n++; a.ys.push(y); if (t === f.w) a.w++; }); });
+  page(`${LG} championship series`, `Every final, ${WS_YEARS[0]}–${WS_YEARS[WS_YEARS.length - 1]}`, `<p class="lede">The last round of each ${LG} postseason decides the champion; since the league's earliest seasons it has been called the ${esc(finalSeries(LAST)?.name || 'World Series')}. Each one has its own page, with the story of every game written from the box scores.</p>`
+    + table(['Season', 'Champion', 'Result', 'Runner-up', 'Series'], WS_YEARS.slice().reverse().map(y => { const f = finalSeries(y); return tr([yLink(y), tsLink(f.w, y), [`${f.ww}–${f.lw}`], tsLink(f.l, y), wsLink(y)]); }))
+    + h2('ap', 'Appearances by club') + table(['Club', 'Appearances', 'Won', 'Lost', 'Seasons'], Object.entries(app).sort((a, b) => b[1].w - a[1].w || b[1].n - a[1].n).map(([t, a]) => tr([tLink(t), [a.n], [a.w], [a.n - a.w], a.ys.map(y => wsLink(y, String(y))).join(', ')]))));
+}
+
+// ---------- finances: what the clubs earn and spend (dollars of the day, as OOTP keeps them) ----------
+const FI = { y: 0, rev: 1, gate: 2, stix: 3, media: 4, merch: 5, po: 6, share: 7, exp: 8, pay: 9, staff: 10, stad: 11, att: 12, fan: 13, loy: 14, tix: 15, mkt: 16, cash: 17, bal: 18, bud: 19 };
+const finRow = (t, y) => (D.fin?.[t] || []).find(r => r[0] === y);
+const money = v => (v < 0 ? '−$' : '$') + Math.abs(Math.round(v)).toLocaleString();
+// The site's own valuation (OOTP gives none): three times the average revenue of the last three seasons, plus cash.
+function clubValue(t, y) { const rs = (D.fin?.[t] || []).filter(r => r[0] <= y).slice(-3); if (!rs.length) return 0; return 3 * sum(rs, r => r[FI.rev]) / rs.length + Math.max(0, rs[rs.length - 1][FI.cash]); }
+const FIN_YEARS = [...new Set(Object.values(D.fin || {}).flat().map(r => r[0]))].sort((a, b) => a - b);
+const FIN_LAST = FIN_YEARS[FIN_YEARS.length - 1];
+function valueRanks(y) { return Object.keys(T).map(t => ({ t, v: clubValue(t, y) })).sort((a, b) => b.v - a.v); }
+// A one-measure bar chart: one hue, a hover tip on every bar, labels on the first, best and last bars only.
+function barChart(rows, fmt, opts = {}) {
+  const W = 640, H = opts.h || 150, pad = 26, n = rows.length; if (!n) return '';
+  const max = Math.max(...rows.map(r => r[1]), 1), bw = (W - 8) / n, best = rows.reduce((b, r, i) => r[1] > rows[b][1] ? i : b, 0);
+  const bars = rows.map(([lab, v], i) => { const h = Math.max(0, v) / max * (H - pad - 14), x = 4 + i * bw; return `<g><title>${esc(String(lab))}: ${esc(fmt(v))}</title><rect x="${(x + 1).toFixed(1)}" y="${(H - pad - h).toFixed(1)}" width="${Math.max(1, bw - 2).toFixed(1)}" height="${h.toFixed(1)}" rx="${Math.min(4, bw / 4).toFixed(1)}" fill="${opts.color || '#3366cc'}"${opts.hl && opts.hl(lab) ? '' : ''}/><rect x="${x}" y="0" width="${bw}" height="${H}" fill="transparent"/>${i === 0 || i === n - 1 || i === best ? `<text x="${(x + bw / 2).toFixed(1)}" y="${(H - pad - h - 4).toFixed(1)}" font-size="10.5" text-anchor="middle" fill="#202122">${esc(fmt(v))}</text>` : ''}</g>`; }).join('');
+  const ticks = rows.map(([lab], i) => i % Math.ceil(n / 12) === 0 || i === n - 1 ? `<text x="${(4 + i * bw + bw / 2).toFixed(1)}" y="${H - 8}" font-size="10.5" text-anchor="middle" fill="#54595d">${esc(String(lab))}</text>` : '').join('');
+  return `<figure class="chart"><figcaption>${opts.title || ''}</figcaption><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(opts.title || '')}"><line x1="4" x2="${W - 4}" y1="${H - pad}" y2="${H - pad}" stroke="#c8ccd1"/>${bars}${ticks}</svg></figure>`;
+}
+function moneyIndex() {
+  const y = FIN_LAST; if (!y) return page('Finances', '', '<p>No financial data yet.</p>');
+  const now = valueRanks(y), prev = valueRanks(y - 1), prevRank = Object.fromEntries(prev.map((x, i) => [x.t, i + 1])), prevV = Object.fromEntries(prev.map(x => [x.t, x.v]));
+  const rows = now.map((x, i) => { const r = finRow(x.t, y); const ch = prevV[x.t] ? (x.v / prevV[x.t] - 1) * 100 : null; const move = prevRank[x.t] ? prevRank[x.t] - (i + 1) : 0;
+    return tr([[i + 1], move ? `<span class="${move > 0 ? 'up' : 'down'}">${move > 0 ? '▲' : '▼'}${Math.abs(move)}</span>` : '<span class="muted">–</span>', `<a href="#money-${x.t}">${logo(x.t, 18)} ${esc(tName(x.t))}</a>`, [money(x.v)], [ch === null ? '—' : `${ch >= 0 ? '+' : ''}${ch.toFixed(0)}%`], [money(r[FI.rev])], [money(r[FI.pay])], [money(r[FI.rev] - r[FI.exp])], [r[FI.att].toLocaleString()], [`$${r[FI.tix].toFixed(2)}`], [r[FI.fan]]]); });
+  const all = Object.keys(T).map(t => ({ t, r: finRow(t, y) })).filter(x => x.r);
+  const topBy = (f, n = 10, asc) => all.slice().sort((a, b) => asc ? f(a) - f(b) : f(b) - f(a)).slice(0, n);
+  const mini = (title, xs, f, fmt) => table([title, ''], xs.map(x => tr([`<a href="#money-${x.t}">${logo(x.t, 16)} ${esc(tAbbr(x.t))}</a>`, [fmt(f(x))]])));
+  const wpd = x => { const s = tSeason(x.t, y); return s && x.r[FI.pay] ? s.w / x.r[FI.pay] * 1000 : 0; };
+  const sal = Object.entries(D.salary || {}).map(([p, rs]) => { const r = rs.filter(q => q[0] === y).sort((a, b) => b[2] - a[2])[0]; return r && { p, t: r[1], s: r[2] }; }).filter(Boolean).sort((a, b) => b.s - a.s).slice(0, 25);
+  const deals = Object.entries(D.contracts || {}).map(([p, c]) => ({ p, t: c[0], left: c[4].slice(c[3]).reduce((s2, v) => s2 + v, 0), yrs: c[2] - c[3], c })).filter(x => x.left > 0).sort((a, b) => b.left - a.left).slice(0, 15);
+  const league = FIN_YEARS.map(yy => { const rs = Object.keys(T).map(t => finRow(t, yy)).filter(Boolean); return { y: yy, rev: sum(rs, r => r[FI.rev]), pay: sum(rs, r => r[FI.pay]), att: sum(rs, r => r[FI.att]), tix: sum(rs, r => r[FI.tix]) / rs.length, val: sum(Object.keys(T), t => clubValue(t, yy)) }; });
+  page(`${LG} finances`, `The money list, ${y}`, `<p class="lede">What the ${esc(D.league.name)}'s clubs earn and spend, in the dollars of the day as OOTP keeps them: a ticket cost ${money(league[league.length - 1].tix * 100).replace('$', '')} cents on average in ${y}. The money list ranks every club by an estimated value, the site's own, since OOTP gives none: <b>three times the club's average revenue over its last three seasons, plus its cash</b>. Click a club for its books.</p>`
+    + toc([['ml', `The ${y} money list`], ['ld', 'Leaders'], ['pl', 'Highest-paid players'], ['ct', 'Biggest contracts'], ['ec', 'The league economy']])
+    + h2('ml', `The ${y} money list`) + table(['#', '', 'Club', 'Value', '1-yr', 'Revenue', 'Payroll', 'Profit', 'Attendance', 'Ticket', 'Fan interest'], rows)
+    + h2('ld', 'Leaders') + `<div class="cols">${mini('Biggest payroll', topBy(x => x.r[FI.pay]), x => x.r[FI.pay], money)}${mini('Most profitable', topBy(x => x.r[FI.rev] - x.r[FI.exp]), x => x.r[FI.rev] - x.r[FI.exp], money)}${mini('Biggest losses', topBy(x => x.r[FI.rev] - x.r[FI.exp], 10, true), x => x.r[FI.rev] - x.r[FI.exp], money)}${mini('Best crowds', topBy(x => x.r[FI.att]), x => x.r[FI.att], v => v.toLocaleString())}${mini('Most media money', topBy(x => x.r[FI.media]), x => x.r[FI.media], money)}${mini('Wins per $1,000 of payroll', topBy(wpd), wpd, v => v.toFixed(2))}</div>`
+    + h2('pl', `Highest-paid players, ${y}`) + table(['#', 'Player', 'Pos', 'Club', 'Salary'], sal.map((x, i) => tr([[i + 1], pLink(x.p), POS[P[x.p]?.pos] || '', T[x.t] ? tsLink(x.t, y, true) : esc(tName(x.t)), [money(x.s)]])))
+    + h2('ct', 'Biggest contracts still running') + table(['Player', 'Club', 'Years left', 'Owed', 'Per year'], deals.map(x => tr([pLink(x.p), T[x.t] ? tLink(x.t, null, true) : esc(tName(x.t)), [x.yrs], [money(x.left)], [money(x.left / Math.max(1, x.yrs))]])))
+    + h2('ec', 'The league economy') + `<div class="cols wide">${barChart(league.map(x => [x.y, x.rev]), money, { title: 'League revenue by season' })}${barChart(league.map(x => [x.y, x.pay]), money, { title: 'League payroll by season' })}${barChart(league.map(x => [x.y, x.att]), v => v.toLocaleString(), { title: 'League attendance by season' })}${barChart(league.map(x => [x.y, x.val]), money, { title: 'Combined club value by season' })}</div>`
+    + table(['Season', 'Revenue', 'Payroll', 'Attendance', 'Avg ticket', 'Combined value'], league.slice().reverse().map(x => tr([yLink(x.y), [money(x.rev)], [money(x.pay)], [x.att.toLocaleString()], [`$${x.tix.toFixed(2)}`], [money(x.val)]])))
+    + `<p>See also: <a href="#parks">${LG} ballparks</a>.</p>`);
+}
+function teamMoney(t) {
+  if (!T[t] || !D.fin?.[t]) return notFound();
+  const rs = D.fin[t], last = rs[rs.length - 1], y = last[0], rank = valueRanks(y).findIndex(x => x.t === String(t)) + 1, v = clubValue(t, y);
+  const best = rs.slice().sort((a, b) => (b[FI.rev] - b[FI.exp]) - (a[FI.rev] - a[FI.exp]));
+  const sal = Object.entries(D.salary || {}).map(([p, ss]) => { const r = ss.find(q => q[0] === y && q[1] === +t); return r && { p, s: r[2] }; }).filter(Boolean).sort((a, b) => b.s - a.s).slice(0, 15);
+  const deals = Object.entries(D.contracts || {}).filter(([, c]) => c[0] === +t).map(([p, c]) => ({ p, left: c[4].slice(c[3]).reduce((s2, x) => s2 + x, 0), yrs: c[2] - c[3] })).filter(x => x.left > 0).sort((a, b) => b.left - a.left).slice(0, 10);
+  const pk = PARK_OF[t];
+  const lede = `The ${tLink(t)} ${rank <= 10 ? 'are among the richest clubs in the league' : rank >= 90 ? 'are among the poorest clubs in the league' : 'are a mid-sized business'}, ${ORD(rank)} of ${Object.keys(T).length} on the ${y} <a href="#money">money list</a> at an estimated ${money(v)}. In ${yLink(y)} they took in ${money(last[FI.rev])} and spent ${money(last[FI.exp])}, ${money(last[FI.pay])} of it on players, ${last[FI.rev] >= last[FI.exp] ? `a profit of ${money(last[FI.rev] - last[FI.exp])}` : `a loss of ${money(last[FI.exp] - last[FI.rev])}`}. ${last[FI.att].toLocaleString()} fans came to ${pk ? `<a href="#park-${pk}">${esc(T[t].park)}</a>` : esc(T[t].park)}, at $${last[FI.tix].toFixed(2)} a ticket. Their best year at the bank was ${yLink(best[0][0])} (${money(best[0][FI.rev] - best[0][FI.exp])}), their worst ${yLink(best[best.length - 1][0])} (${money(best[best.length - 1][FI.rev] - best[best.length - 1][FI.exp])}).`;
+  const ib = infobox(`${esc(T[t].city)} ${esc(T[t].nick)}`, crest(t, 100), [['Value', `${money(v)} (${ORD(rank)})`], ['Revenue', money(last[FI.rev])], ['Payroll', money(last[FI.pay])], ['Profit', money(last[FI.rev] - last[FI.exp])], ['Cash', money(last[FI.cash])], ['Market size', `${last[FI.mkt]} of 10`], ['Fan interest', `${last[FI.fan]} of 100`], ['Fan loyalty', `${last[FI.loy]} of 10`], pk && ['Ballpark', `<a href="#park-${pk}">${esc(T[t].park)}</a>`]]);
+  page(`${esc(T[t].city)} ${esc(T[t].nick)} finances`, `${tLink(t)} · <a href="#money">${LG} finances</a>`, ib + `<p class="lede">${lede}</p>`
+    + toc([['ch', 'By the season'], ['bk', 'The books'], ['pl', `Payroll, ${y}`], ['ct', 'Contracts']])
+    + h2('ch', 'By the season') + `<div class="cols wide">${barChart(rs.map(r => [r[0], r[FI.rev]]), money, { title: 'Revenue' })}${barChart(rs.map(r => [r[0], r[FI.pay]]), money, { title: 'Payroll', color: '#7b5ea7' })}${barChart(rs.map(r => [r[0], r[FI.att]]), x => x.toLocaleString(), { title: 'Attendance', color: '#2a7f62' })}${barChart(rs.map(r => [r[0], clubValue(t, r[0])]), money, { title: 'Estimated value', color: '#b8860b' })}</div>`
+    + h2('bk', 'The books') + table(['Season', 'Record', 'Gate', 'Season tickets', 'Media', 'Merch', 'Playoffs', 'Revenue', 'Payroll', 'Staff', 'Stadium', 'Profit', 'Attendance', 'Ticket', 'Fans'], rs.slice().reverse().map(r => { const s = tSeason(t, r[0]); return tr([`<a href="#team-${t}-${r[0]}">${r[0]}</a>`, s ? `${s.w}–${s.l}` : '', [money(r[FI.gate])], [money(r[FI.stix])], [money(r[FI.media])], [money(r[FI.merch])], [r[FI.po] ? money(r[FI.po]) : ''], [`<b>${money(r[FI.rev])}</b>`], [money(r[FI.pay])], [money(r[FI.staff])], [money(r[FI.stad])], [money(r[FI.rev] - r[FI.exp])], [r[FI.att].toLocaleString()], [`$${r[FI.tix].toFixed(2)}`], [r[FI.fan]]], s?.champ ? 'champ' : s?.po ? 'po' : ''); }))
+    + h2('pl', `Payroll, ${y}`) + (sal.length ? table(['Player', 'Pos', 'Salary'], sal.map(x => tr([pLink(x.p), POS[P[x.p]?.pos] || '', [money(x.s)]]))) : '<p>None recorded.</p>')
+    + h2('ct', 'Contracts') + (deals.length ? table(['Player', 'Years left', 'Owed'], deals.map(x => tr([pLink(x.p), [x.yrs], [money(x.left)]]))) : '<p>None recorded.</p>'));
+}
+
+// ---------- ballparks ----------
+const PARK_OF = {}; Object.entries(D.parks || {}).forEach(([k, v]) => { if (v.team && T[v.team]) PARK_OF[v.team] = k; });
+const parkLink = t => PARK_OF[t] ? `<a href="#park-${PARK_OF[t]}">${esc(D.parks[PARK_OF[t]].name)}</a>` : esc(T[t]?.park || '');
+const MONTHS3 = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+// The field from above: fence distances from the left-field line to the right-field line, every 15 degrees.
+function fieldSvg(pk) {
+  const d = pk.dist, max = Math.max(...d, 420), sc = 230 / max, hx = 300, hy = 300;
+  const pt = (dist, deg) => [hx + dist * sc * Math.sin(deg * Math.PI / 180), hy - dist * sc * Math.cos(deg * Math.PI / 180)];
+  const fence = d.map((v, i) => pt(v, -45 + i * 15));
+  const path = `M${hx},${hy} ` + fence.map(p => `L${p[0].toFixed(1)},${p[1].toFixed(1)}`).join(' ') + ' Z';
+  const b = 90 * sc, dia = `M${hx},${hy} L${hx + b * Math.SQRT1_2},${hy - b * Math.SQRT1_2} L${hx},${hy - 2 * b * Math.SQRT1_2} L${hx - b * Math.SQRT1_2},${hy - b * Math.SQRT1_2} Z`;
+  return `<svg viewBox="0 0 600 330" class="field" role="img" aria-label="Field diagram"><path d="${path}" fill="${pk.turf ? '#6aa84f' : '#8fbf6a'}" stroke="#2a5d2a" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="${hx}" cy="${hy - 60 * sc}" r="${95 * sc}" fill="#d9b48f"/><path d="${dia}" fill="#8fbf6a" stroke="#fff" stroke-width="2"/>
+    ${[[0, 0], [1, 1], [0, 2], [-1, 1]].map(([a, c]) => `<rect x="${hx + a * b * Math.SQRT1_2 - 3}" y="${hy - c * b * Math.SQRT1_2 - 3}" width="6" height="6" fill="#fff"/>`).join('')}
+    ${d.map((v, i) => pt(v + 34 / sc, -45 + i * 15)).map((p, i) => `<text x="${p[0].toFixed(1)}" y="${(p[1] + 5).toFixed(1)}" font-size="13" font-weight="700" text-anchor="middle" fill="#202122">${d[i]}</text>`).join('')}</svg>`;
+}
+function parksIndex() {
+  const ks = Object.keys(PARK_OF).map(t => [t, PARK_OF[t]]).sort((a, b) => D.parks[b[1]].cap - D.parks[a[1]].cap);
+  page(`${LG} ballparks`, `${ks.length} parks`, `<p class="lede">The homes of the ${esc(D.league.name)}'s clubs, by capacity. Park factors compare scoring at the park with the league (1.000 is average; above it favors hitters). Fences are in feet, from the left-field line to the right-field line.</p>`
+    + table(['Ballpark', 'Club', 'City', 'Capacity', 'LF', 'CF', 'RF', 'AVG factor', 'HR factor', ''], ks.map(([t, k]) => { const pk = D.parks[k]; return tr([`<a href="#park-${k}">${esc(pk.name)}</a>`, tLink(t, null, true), esc(T[t].city), [pk.cap.toLocaleString()], [pk.dist[0]], [pk.dist[3]], [pk.dist[6]], [pk.f.avg.toFixed(3)], [pk.f.hr.toFixed(3)], pk.f.hr >= 1.05 ? 'hitters' : pk.f.hr <= 0.95 ? 'pitchers' : '']); })));
+}
+function park(k) {
+  const pk = D.parks?.[k]; if (!pk) return notFound();
+  const t = pk.team && T[pk.team] ? pk.team : null, rs = t ? D.fin?.[t] || [] : [];
+  const big = rs.slice().sort((a, b) => b[FI.att] - a[FI.att])[0], asg = Object.keys(D.allstarGames || {}).filter(y => D.allstarGames[y].host === t).map(Number);
+  const deep = pk.dist.indexOf(Math.max(...pk.dist)), short = pk.dist.indexOf(Math.min(...pk.dist)), spot = ['the left-field line', 'left field', 'left-center', 'center field', 'right-center', 'right field', 'the right-field line'];
+  const warm = pk.temp.slice(3, 10), lede = `<b>${esc(pk.name)}</b> is the home of the ${t ? tLink(t) : 'club'}${t ? `, in ${placeHtml(T[t].cityId) || esc(T[t].city)}` : ''}. It seats ${pk.cap.toLocaleString()}${pk.turf ? ', on artificial turf' : ''}. The fences run from ${pk.dist[0]} feet down the left-field line to ${pk.dist[6]} down the right, deepest in ${spot[deep]} (${pk.dist[deep]}) and shortest at ${spot[short]} (${pk.dist[short]}). `
+    + `It plays ${pk.f.hr >= 1.05 ? 'as a home-run park' : pk.f.hr <= 0.95 ? 'as a pitchers\' park, hard to hit out of' : 'about even for home runs'} (home-run factor ${pk.f.hr.toFixed(3)}) and ${pk.f.avg >= 1.02 ? 'kindly to hitters' : pk.f.avg <= 0.98 ? 'tough on batting average' : 'about even for batting average'} (${pk.f.avg.toFixed(3)}). Summer days average ${Math.round(sum(warm, x => x) / warm.length)}°F from April to October. `
+    + (big ? `Its biggest season crowd was ${big[FI.att].toLocaleString()} in ${yLink(big[0])}. ` : '') + (asg.length ? `It hosted the ${list(asg.map(y => asgLink(y)))}.` : '');
+  const ib = infobox(esc(pk.name), fieldSvg(pk), [t && ['Club', tLink(t)], t && ['Location', placeHtml(T[t].cityId) || esc(T[t].city)], ['Capacity', pk.cap.toLocaleString()], ['Surface', pk.turf ? 'Artificial turf' : 'Grass'], ['§', 'Dimensions'], ['Left-field line', `${pk.dist[0]} ft`], ['Left-center', `${pk.dist[2]} ft`], ['Center field', `${pk.dist[3]} ft`], ['Right-center', `${pk.dist[4]} ft`], ['Right-field line', `${pk.dist[6]} ft`], ['Walls', `${Math.min(...pk.wall)}–${Math.max(...pk.wall)} ft`]]);
+  page(esc(pk.name), t ? `Home of the ${tLink(t)}` : '', ib + `<p class="lede">${lede}</p>`
+    + h2('fd', 'The field') + `<div style="max-width:560px">${fieldSvg(pk)}</div>` + table(['', 'LF line', 'LF', 'LCF', 'CF', 'RCF', 'RF', 'RF line'], [tr(['Distance (ft)', ...pk.dist.map(v => [v])]), tr(['Wall (ft)', ...pk.wall.map(v => [v])])])
+    + h2('pf', 'Park factors') + table(['', 'All', 'vs. left-handers', 'vs. right-handers'], [tr(['Batting average', [pk.f.avg.toFixed(3)], [pk.f.avgL.toFixed(3)], [pk.f.avgR.toFixed(3)]]), tr(['Home runs', [pk.f.hr.toFixed(3)], [pk.f.hrL.toFixed(3)], [pk.f.hrR.toFixed(3)]]), tr(['Doubles', [pk.f.d.toFixed(3)], '', '']), tr(['Triples', [pk.f.t.toFixed(3)], '', ''])])
+    + h2('wx', 'Weather') + table(['', ...MONTHS3], [tr(['Temperature (°F)', ...pk.temp.map(v => [v])]), tr(['Rainy days', ...pk.rain.map(v => [v])])])
+    + (rs.length ? h2('at', 'Attendance') + barChart(rs.map(r => [r[0], r[FI.att]]), x => x.toLocaleString(), { title: 'Season attendance', color: '#2a7f62' }) : '')
+    + h2('sa', 'See also') + `<ul><li><a href="#parks">${LG} ballparks</a></li>${t ? `<li>${tLink(t)}</li><li><a href="#money-${t}">${esc(T[t].nick)} finances</a></li>` : ''}</ul>`);
+}
+
 // Derbies and families in the search box.
 INDEX.push(...[...DERBY_NATIONS.map(n => [derbyName(n), `#derby-${n}`, 'Derby']), ...FAMILIES.map(f => [`${f.name} family`, `#family-${f.slug}`, 'Family'])].map(x => Object.assign(x, { k: norm(x[0]) })));
 
@@ -1415,7 +1626,7 @@ function route() {
   const h = location.hash.slice(1) || 'home';
   const [k, ...rest] = h.split('-'), v = rest.join('-');
   try {
-    ({ home, seasons: seasonsIndex, teams: teamsIndex, logos: logosIndex, rivalries: rivalriesIndex, divisions: () => divisionsIndex(), managers: managersIndex, nations: nationsIndex, derbies: derbiesIndex, watch: watchIndex, families: familiesIndex, storylines, timeline, map: () => worldMap(), allstar: allStarIndex, players: playersIndex, awards: awardsIndex, champions, records }[h] || (() => {
+    ({ home, seasons: seasonsIndex, teams: teamsIndex, logos: logosIndex, rivalries: rivalriesIndex, divisions: () => divisionsIndex(), managers: managersIndex, nations: nationsIndex, derbies: derbiesIndex, watch: watchIndex, families: familiesIndex, storylines, timeline, map: () => worldMap(), allstar: allStarIndex, ws: wsIndex, money: moneyIndex, parks: parksIndex, players: playersIndex, awards: awardsIndex, champions, records }[h] || (() => {
       if (k === 'season') return season(+v);
       if (k === 'team' && v.endsWith('-logo')) { team(v.slice(0, -5)); const el = document.getElementById('lg'); if (el) el.scrollIntoView(); return; }
       if (k === 'team' && /^\d+-\d{4}$/.test(v)) { const [tid, yy] = v.split('-'); return teamSeason(tid, +yy); }
@@ -1427,6 +1638,9 @@ function route() {
       if (k === 'derby') return derby(v);
       if (k === 'postseason') return postseason(v);
       if (k === 'allstar') return allStarGame(v);
+      if (k === 'ws') return worldSeries(v);
+      if (k === 'money') return teamMoney(v);
+      if (k === 'park') return park(v);
       if (k === 'map') return worldMap(v);
       if (k === 'family') return family(v);
       if (k === 'nation') return nation(v);
