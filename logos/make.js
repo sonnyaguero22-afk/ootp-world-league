@@ -2577,6 +2577,60 @@ const LOGOS = {
     ${star(400, 236, 16, G).replace('/>', ` stroke="${K}" stroke-width="2"/>`)}
     <text x="250" y="378" ${SERIF} font-size="58" fill="${W}" text-anchor="middle" letter-spacing="6">SYDNEY</text>
     <text x="250" y="418" ${SANS} font-size="24" fill="${G}" text-anchor="middle" letter-spacing="8">1883</text>`; } },
+  'allstar_1884.png': { colors: ['#00778B', '#1D1160'], about: 'Charlotte hosted the 1884 All-Star Game. The Queen City\'s crown sits over a hornets\' nest, the emblem the city took from the Revolution, when a British general called it a hornets\' nest of rebellion, on a chain-stitched patch with the city in script.',
+    svg: () => { const T = '#00778B', P = '#1D1160', G = '#E3B23C', C = '#F4F1EA', K = '#111';
+    return `<rect x="30" y="70" width="440" height="360" rx="70" fill="${P}" stroke="${K}" stroke-width="6"/>
+    <rect x="46" y="86" width="408" height="328" rx="56" fill="${C}"/><rect x="58" y="98" width="384" height="304" rx="46" fill="none" stroke="${T}" stroke-width="4" stroke-dasharray="10 7"/>
+    <path d="M186,196 L172,140 L214,166 L250,124 L286,166 L328,140 L314,196 Z" fill="${G}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    ${[172, 250, 328].map((x, k) => `<circle cx="${x}" cy="${k === 1 ? 122 : 138}" r="8" fill="${G}" stroke="${K}" stroke-width="3"/>`).join('')}
+    ${star(250, 170, 16, P)}
+    <ellipse cx="250" cy="232" rx="58" ry="34" fill="#C9A26B" stroke="${K}" stroke-width="4"/>${[214, 232, 250].map(y => `<path d="M${250 - Math.sqrt(1 - ((y - 232) / 34) ** 2) * 56},${y} H${250 + Math.sqrt(1 - ((y - 232) / 34) ** 2) * 56}" stroke="${K}" stroke-width="2.5"/>`).join('')}<circle cx="250" cy="256" r="6" fill="${K}"/>
+    <text x="250" y="322" font-family="DejaVu Serif, serif" font-style="italic" font-weight="bold" font-size="64" fill="${T}" text-anchor="middle" stroke="${P}" stroke-width="3" paint-order="stroke" textLength="320" lengthAdjust="spacingAndGlyphs">Charlotte</text>
+    <path d="M110,338 Q250,358 390,338" fill="none" stroke="${T}" stroke-width="6" stroke-linecap="round"/>
+    <text x="250" y="384" ${SANS} font-size="22" fill="${P}" text-anchor="middle" letter-spacing="3">ALL-STAR GAME · 1884</text>`; } },
+
+  'allstar_1885.png': { colors: ['#DA291C', '#1C2C5B'], about: 'Manchester hosted the 1885 All-Star Game. The red rose of Lancashire blooms before the mill chimneys of Cottonopolis, the cotton capital of the world, on an oval crest in the manner of an English football club.',
+    svg: () => { const R = '#DA291C', N = '#1C2C5B', G = '#D4AF37', C = '#F4F1EA', K = '#111';
+    const rose = [0, 72, 144, 216, 288].map(a => `<circle cx="250" cy="214" r="22" fill="${R}" stroke="${K}" stroke-width="3" transform="rotate(${a} 250 240)"/>`).join('') + [36, 108, 180, 252, 324].map(a => `<path d="M250,206 L256,198 L262,210 Z" fill="#2F6B2F" transform="rotate(${a} 250 240)"/>`).join('');
+    return `<ellipse cx="250" cy="250" rx="206" ry="242" fill="${G}"/><ellipse cx="250" cy="250" rx="194" ry="230" fill="${N}"/>
+    <ellipse cx="250" cy="238" rx="150" ry="168" fill="${C}" stroke="${G}" stroke-width="6"/>
+    <clipPath id="mnc"><ellipse cx="250" cy="238" rx="146" ry="164"/></clipPath><g clip-path="url(#mnc)">
+    <path d="M100,330 V270 H150 V230 H200 V280 H300 V240 H350 V270 H400 V330 Z" fill="#7A3B2E" stroke="${K}" stroke-width="3"/>
+    ${[[136, 150], [178, 128], [322, 128], [364, 150]].map(([x, y]) => `<rect x="${x - 8}" y="${y}" width="16" height="${280 - y}" fill="#7A3B2E" stroke="${K}" stroke-width="3"/><path d="M${x - 6},${y - 6} q8,-14 20,-20 q10,-6 24,-4" fill="none" stroke="#9AA4AE" stroke-width="8" stroke-linecap="round" opacity="0.8"/>`).join('')}
+    ${[120, 160, 220, 260, 320, 360].map(x => `<rect x="${x}" y="292" width="14" height="18" fill="#FFE58A"/>`).join('')}</g>
+    ${rose}<circle cx="250" cy="240" r="12" fill="${G}" stroke="${K}" stroke-width="2"/>
+    ${star(250, 108, 18, G).replace('/>', ` stroke="${K}" stroke-width="2"/>`)}
+        <path d="M60,360 L96,344 V400 L60,416 L80,388 Z M440,360 L404,344 V400 L440,416 L420,388 Z" fill="${R}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M90,340 Q250,364 410,340 V398 Q250,422 90,398 Z" fill="${C}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
+    <text x="250" y="390" ${SERIF} font-size="38" fill="${N}" text-anchor="middle" letter-spacing="2" textLength="290" lengthAdjust="spacingAndGlyphs">MANCHESTER</text>
+    <text x="250" y="440" ${SANS} font-size="17" fill="#fff" text-anchor="middle" letter-spacing="3">ALL-STAR GAME</text>
+    <text x="250" y="466" ${SANS} font-size="20" fill="${G}" text-anchor="middle" letter-spacing="6">1885</text>`; } },
+
+  'allstar_1886.png': { colors: ['#005293', '#D21034'], about: 'Panama City hosted the 1886 All-Star Game, while the French were digging their canal across the isthmus. A steam dredge works the cut between green hills under a gold star, on a gear-shaped winter-league badge with the game\'s name in Spanish.',
+    svg: () => latBadge('#005293', '#D21034', '#DDEBF7', 'PANAMÁ · 1886', 'Juego de Estrellas',
+      `<rect x="80" y="80" width="340" height="340" fill="#DDEBF7"/>${star(250, 148, 26, '#F2B705').replace('/>', ' stroke="#111" stroke-width="3"/>')}
+      <path d="M90,300 C140,220 190,214 226,262 L226,300 Z M410,300 C360,220 310,214 274,262 L274,300 Z" fill="#2F7D4A" stroke="#111" stroke-width="3"/>
+      <rect x="90" y="292" width="320" height="40" fill="#3D7CC9"/>
+      <path d="M210,292 H300 L292,306 H218 Z" fill="#6B4A2A" stroke="#111" stroke-width="3"/><rect x="228" y="262" width="36" height="30" fill="#8A6A4A" stroke="#111" stroke-width="3"/>
+      <rect x="252" y="230" width="8" height="32" fill="#333"/><path d="M256,226 q6,-12 18,-16" fill="none" stroke="#9AA4AE" stroke-width="7" stroke-linecap="round"/>
+      <path d="M232,270 L196,236 L188,246 L224,280" fill="none" stroke="#111" stroke-width="5"/><path d="M182,240 l-10,12 l14,6 z" fill="#555" stroke="#111" stroke-width="2"/>`, 'gear', 'arch') },
+
+  'allstar_1887.png': { colors: ['#8B4513', '#F2B705'], about: 'Accra hosted the 1887 All-Star Game. Osu Castle stands on the coast under Nsoromma, the adinkra symbol of a star of the heavens, inside a ring of adinkra stamps, the symbols printed on cloth across Ghana.',
+    svg: () => { const B = '#5A3A1E', T = '#C67B3C', G = '#F2B705', GN = '#006B3F', C = '#F3EAD3', K = '#111';
+    let r = ''; const n = 16;
+    for (let i = 0; i < n; i++) { const a = i * 2 * Math.PI / n, x = 250 + 204 * Math.cos(a), y = 250 + 204 * Math.sin(a), rot = a * 180 / Math.PI + 90;
+      r += i % 2 ? `<g transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${rot.toFixed(1)})"><circle r="16" fill="none" stroke="${K}" stroke-width="4"/><circle r="9" fill="none" stroke="${K}" stroke-width="3"/><circle r="3" fill="${K}"/></g>`
+        : `<g transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${rot.toFixed(1)})"><path d="M0,-16 L4,-4 L16,0 L4,4 L0,16 L-4,4 L-16,0 L-4,-4 Z" fill="${K}"/><circle r="4" fill="${T}"/></g>`; }
+    const nsoromma = `<g transform="translate(250 150)">${[0, 45, 90, 135, 180, 225, 270, 315].map(a => `<path d="M0,-34 Q8,-16 0,-8 Q-8,-16 0,-34 Z" fill="${G}" stroke="${K}" stroke-width="2.5" transform="rotate(${a})"/>`).join('')}<circle r="10" fill="${G}" stroke="${K}" stroke-width="3"/></g>`;
+    return `<circle cx="250" cy="250" r="238" fill="${T}" stroke="${K}" stroke-width="6"/>${r}<circle cx="250" cy="250" r="170" fill="${C}" stroke="${K}" stroke-width="5"/>
+    ${nsoromma}
+    <path d="M150,300 V238 H176 V222 H192 V238 H226 V214 H246 V196 H258 V214 H278 V238 H312 V222 H328 V238 H350 V300 Z" fill="#fff" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    ${[184, 236, 268, 320].map(x => `<rect x="${x - 6}" y="252" width="12" height="18" rx="6" fill="${B}"/>`).join('')}
+    <path d="M94,300 Q130,290 166,300 T238,300 T310,300 T406,300 V318 H94 Z" fill="#3D7CC9"/>
+    <path d="M60,370 L98,350 L98,412 L60,432 L82,402 Z M440,370 L402,350 L402,412 L440,432 L418,402 Z" fill="${GN}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M94,346 Q250,370 406,346 L406,408 Q250,432 94,408 Z" fill="${G}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
+    <text x="250" y="384" ${SERIF} font-size="34" fill="${B}" text-anchor="middle" letter-spacing="6">ACCRA</text>
+    <text x="250" y="404" ${SANS} font-size="13" fill="${B}" text-anchor="middle" letter-spacing="2">ALL-STAR GAME · 1887</text>`; } },
 };
 
 async function main() {
