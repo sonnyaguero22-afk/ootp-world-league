@@ -82,7 +82,11 @@ const otherTeams = {}; // names for farm teams that show up in stat lines
 allTeams.filter(t => t.league_id !== LEAGUE).forEach(t => { otherTeams[t.team_id] = [t.name + ' ' + t.nickname, t.abbr, n(t.level)]; });
 
 // Team seasons: record, runs, playoff result, manager, best hitter and pitcher.
-const coaches = Object.fromEntries(read('coaches').map(c => [c.coach_id, (c.first_name + ' ' + c.last_name).trim()]));
+const coachRows = read('coaches');
+const coaches = Object.fromEntries(coachRows.map(c => [c.coach_id, (c.first_name + ' ' + c.last_name).trim()]));
+// Former players OOTP keeps as coaches and managers: { player: [coach id, employed now] }, so the death dates
+// (deaths.js) never take a man OOTP still employs or one who managed after the date drawn.
+const coachOf = {}; coachRows.forEach(c => { if (n(c.former_player_id) > 0) coachOf[c.former_player_id] = [n(c.coach_id), n(c.team_id) ? 1 : 0]; });
 const managers = {};
 const rec = Object.fromEntries(read('team_history_record', r => r.league_id === LEAGUE).map(r => [r.team_id + '-' + r.year, r]));
 const tbat = Object.fromEntries(read('team_history_batting_stats', r => r.league_id === LEAGUE && r.split_id === '0').map(r => [r.team_id + '-' + r.year, r]));
@@ -173,6 +177,7 @@ read('players', r => sbl.has(r.player_id)).forEach(p => {
     nat: n(p.nation_id), bats: n(p.bats), thr: n(p.throws), pos: n(p.position), role: n(p.role),
     ht: n(p.height), wt: n(p.weight), ret: n(p.retired), team: n(p.team_id), lg: n(p.league_id), num: n(p.uniform_number),
     hof: n(p.hall_of_fame), hofY: n(p.inducted) || undefined, posBy: pos,
+    ...(coachOf[p.player_id] ? { coach: coachOf[p.player_id][0], job: coachOf[p.player_id][1] || undefined } : {}),
     oa: !n(p.retired) && value[p.player_id] ? value[p.player_id][0] : undefined, pot: !n(p.retired) && value[p.player_id] ? value[p.player_id][1] : undefined,
     draft: n(p.draft_year) ? [n(p.draft_year), n(p.draft_round), n(p.draft_overall_pick), n(p.draft_team_id)] : undefined,
   };
