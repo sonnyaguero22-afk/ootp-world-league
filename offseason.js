@@ -1,0 +1,67 @@
+// Writes autopilot/offseason.json: for each season, the changes to make in OOTP in the offseason before it,
+// so a run of the sim (by hand or by Claude driving OOTP, see AUTOPILOT.md) can apply them without working
+// anything out. From data/stadium-plan.json (ballpark name and capacity) and data/rebrands.json (new primary
+// logos and reverts, copied into the save's logo folder under the club's OOTP logo file name).
+// Lights and other changes with no name or capacity change have nothing to enter in OOTP and are left out.
+// Usage: node offseason.js            (rewrite the file)
+//        node offseason.js <season>   (also print that season's list)
+const fs = require('fs');
+const path = require('path');
+const read = f => JSON.parse(fs.readFileSync(path.join(__dirname, 'data', f), 'utf8'));
+const plan = read('stadium-plan.json');
+const rebrands = read('rebrands.json');
+const { teams, seasons } = read('sbl.json');
+const last = Math.max(...Object.keys(seasons).map(Number));
+const club = id => `${teams[id].city} ${teams[id].nick}`;
+const png = f => fs.existsSync(path.join(__dirname, 'logos', 'png', f));
+
+const out = {};
+const season = y => (out[y] ||= { parks: [], logos: [] });
+
+for (const [id, p] of Object.entries(plan)) {
+  if (id.startsWith('_') || !teams[id]) continue;
+  let name = teams[id].park, cap = teams[id].cap;
+  for (const e of [...p.events].sort((a, b) => a.year - b.year)) {
+    const change = {};
+    if (e.park && e.park !== name) change.name = name = e.park;
+    if (e.capacity && e.capacity !== cap) change.capacity = cap = e.capacity;
+    if (!Object.keys(change).length) continue;
+    season(e.year).parks.push({ team: +id, club: club(id), type: e.type, park: name, capacity: cap, ...change.name ? { rename: true } : {} });
+  }
+}
+
+for (const [id, r] of Object.entries(rebrands)) {
+  if (id.startsWith('_') || !teams[id]) continue;
+  const base = teams[id].logo.replace(/\.png$/, '');
+  for (const y of r.logos || []) {
+    const back = r.reverts?.[y];
+    const file = back === undefined ? `${base}_${y}.png` : back === 0 ? `${base}.png` : `${base}_${back}.png`;
+    season(y).logos.push({ team: +id, club: club(id), copy: `logos/png/${file}`, as: teams[id].logo, drawn: png(file), ...back !== undefined ? { revert: back || 'original' } : {} });
+  }
+}
+
+// Rebrands already drawn for seasons played so far are site-only until now: put the latest one in the save
+// before the next season.
+for (const [id, r] of Object.entries(rebrands)) {
+  if (id.startsWith('_') || !teams[id]) continue;
+  const done = (r.logos || []).filter(y => y <= last);
+  if (!done.length) continue;
+  const y = done[done.length - 1], back = r.reverts?.[y], base = teams[id].logo.replace(/\.png$/, '');
+  const file = back === undefined ? `${base}_${y}.png` : back === 0 ? `${base}.png` : `${base}_${back}.png`;
+  if (png(file)) season(last + 1).logos.push({ team: +id, club: club(id), copy: `logos/png/${file}`, as: teams[id].logo, drawn: true, catchup: y });
+}
+
+const sorted = Object.fromEntries(Object.keys(out).sort().map(y => [y, out[y]]));
+fs.mkdirSync(path.join(__dirname, 'autopilot'), { recursive: true });
+fs.writeFileSync(path.join(__dirname, 'autopilot', 'offseason.json'),
+  '{\n"_how": "Changes to make in OOTP in the offseason BEFORE each season (written by offseason.js; do not edit by hand). parks: set the club\'s ballpark name and capacity. logos: copy the file over the club\'s logo in the save (drawn: false means it is not drawn yet; skip it and note it).",\n'
+  + Object.entries(sorted).map(([y, s]) => `${JSON.stringify(y)}: ${JSON.stringify(s)}`).join(',\n') + '\n}\n');
+
+const y = process.argv[2];
+if (y) {
+  const s = sorted[y] || { parks: [], logos: [] };
+  console.log(`Before the ${y} season:`);
+  s.parks.forEach(p => console.log(`  park  ${p.club}: ${p.park}, capacity ${p.capacity} (${p.type})`));
+  s.logos.forEach(l => console.log(`  logo  ${l.club}: copy ${l.copy} as ${l.as}${l.drawn ? '' : '  (NOT DRAWN YET)'}`));
+  if (!s.parks.length && !s.logos.length) console.log('  nothing to change');
+}

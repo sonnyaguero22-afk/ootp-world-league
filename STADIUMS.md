@@ -2,7 +2,7 @@
 
 How each club's home changes over the years, as in real baseball: most clubs expand and modernize the park they have, a few keep one great park forever (lifers, like Fenway or Wrigley), others move into a new park in most eras. Lights for night games arrive in the 1930s and 1940s. Fixed per club (seeded), like the logo rebrands.
 
-Enter each change in OOTP (Commissioner Mode, the team's ballpark: name, capacity, dimensions for a new park) in the offseason before the season listed. The site picks it up from the next dump and keeps the earlier park in its history.
+Enter each change in OOTP (the autopilot does it from `autopilot/offseason.json`, see AUTOPILOT.md; or by hand: Commissioner Mode, the team's ballpark: name, capacity, dimensions for a new park) in the offseason before the season listed. The site picks it up from the next dump and keeps the earlier park in its history.
 
 Club kinds: 10 lifers, 58 traditional, 32 movers.
 
