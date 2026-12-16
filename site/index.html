@@ -453,20 +453,22 @@ function player(id) {
   const sb = sblBat(id), sq = sblPit(id), ys = yearsIn(id);
   const pitcher = p.pos === 1, nat = natOf(id), aws = awardsOf(id);
   const curT = T[p.team] ? p.team : null;
+  // A farm player: his club and level, and the SBL organization it feeds.
+  const farm = !curT && !p.ret && D.otherTeams[p.team] && FARM[p.team] ? [D.otherTeams[p.team], FARM[p.team][0]] : null;
   const bt = sb.length ? bTot(sb) : null, qt = sq.length ? qTot(sq) : null;
   const age = p.born ? (D.league.year - +p.born.slice(0, 4)) : '';
   const teamsPlayed = [...new Set([...sb, ...sq].map(r => r[1]))].filter(t => T[t]);
   const wins = k => aws.filter(a => a[3] === k && (a[4] === 1 || ['glove', 'slugger', 'allstar', 'ring'].includes(a[3])));
   const honor = ['mvp', 'cy', 'roy', 'reliever', 'glove', 'slugger', 'allstar', 'ring'].map(k => [k, wins(k)]).filter(x => x[1].length);
   let lede = `<b>${esc(p.n)}</b>${p.nick ? ` ("${esc(p.nick)}")` : ''} (born ${dateStr(p.born)}${p.city ? ` in ${placeHtml(p.city)}` : ''}) ${p.ret ? 'was' : 'is'} ${/^[AEIOU]/.test(nat[2]) ? 'an' : 'a'} <a href="#nation-${p.nat}">${esc(nat[2])}</a> professional baseball ${POSNAME[p.pos] || 'player'}`
-    + (p.ret ? '' : curT ? ` for the ${tLink(curT)}` : ' who is currently a free agent') + ` of the ${esc(D.league.name)}. `;
+    + (p.ret ? ` of the ${esc(D.league.name)}` : curT ? ` for the ${tLink(curT)} of the ${esc(D.league.name)}` : farm ? ` for the ${esc(farm[0][0])} (${LEVEL[farm[0][2]]}), a farm club of the ${tLink(farm[1])}` : ` who is currently a free agent of the ${esc(D.league.name)}`) + `. `;
   if (ys.length) lede += `${p.ret ? 'He played' : 'He has played'} ${plural(ys.length, 'season')} in the ${LG}${ys.length > 1 ? ` (${yLink(ys[0])}–${yLink(ys[ys.length - 1])})` : ` (${yLink(ys[0])})`}${teamsPlayed.length > 1 ? ` for ${plural(teamsPlayed.length, 'team')}` : ''}. `;
   if (pitcher && qt) lede += `He has a career record of ${qt[Q.w]}–${qt[Q.l]} with a ${f2(era(qt))} earned run average, ${qt[Q.k]} strikeouts${qt[Q.sv] ? ` and ${qt[Q.sv]} saves` : ''} in ${ip(qt[Q.outs])} innings. `;
   else if (bt) lede += `He has a career batting average of ${pct(avg(bt))} with ${bt[B.hr]} home runs, ${bt[B.rbi]} runs batted in and ${bt[B.sb]} stolen bases. `;
   if (honor.length) lede += `His honors include ${list(honor.map(([k, xs]) => k === 'allstar' ? (xs.length > 1 ? `${num(xs.length)} ${aLink(k, 'All-Star')} selections` : `an ${aLink(k, 'All-Star')} selection in ${asgLink(xs[0][1], xs[0][1])}`) : k === 'ring' ? (xs.length > 1 ? `${num(xs.length)} ${aLink(k, 'championships')}` : `the ${yLink(xs[0][1])} ${aLink(k, 'championship')}`) : xs.length > 1 ? `${num(xs.length)} ${aLink(k)} awards` : `the ${yLink(xs[0][1])} ${aLink(k)} award`))}.`;
   const draft = p.draft ? `${D.seasons[p.draft[0]] ? yLink(p.draft[0]) : p.draft[0]}, round ${p.draft[1]}${p.draft[2] ? `, pick ${p.draft[2]}` : ''}${T[p.draft[3]] ? ` by ${tLink(p.draft[3])}` : ''}` : '';
   const ib = infobox(esc(p.n), curT ? logo(curT, 80) : '', [
-    ['§', esc(curT ? tName(curT) : p.ret ? 'Retired' : 'Free agent')], ['Position', POS[p.pos] + (pitcher ? { 11: ' (starter)', 12: ' (reliever)', 13: ' (closer)' }[p.role] || '' : '')],
+    ['§', esc(curT ? tName(curT) : p.ret ? 'Retired' : farm ? `${farm[0][0]} (${LEVEL[farm[0][2]]})` : 'Free agent')], ['Position', POS[p.pos] + (pitcher ? { 11: ' (starter)', 12: ' (reliever)', 13: ' (closer)' }[p.role] || '' : '')],
     p.num && !p.ret && ['Number', '#' + p.num], ['Bats / Throws', `${HANDS[p.bats] || '?'} / ${HANDS[p.thr] || '?'}`],
     p.ootp && ['In OOTP', esc(p.ootp)], ['Born', `${dateStr(p.born)}${age && !p.ret ? ` (age ${age})` : ''}<br>${placeHtml(p.city)}`], ['Nationality', nLink(p.nat)],
     p.ht && ['Height', `${Math.floor(p.ht / 30.48)} ft ${Math.round((p.ht / 2.54) % 12)} in (${p.ht} cm)`], p.wt && ['Weight', `${p.wt} lb`],
