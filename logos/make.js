@@ -2719,6 +2719,415 @@ const LOGOS = {
     <path d="M214,330 C204,282 214,238 246,210 L238,178 L262,198 C290,196 312,214 320,244 C326,264 316,276 300,274 C290,262 278,258 270,266 C276,290 288,310 292,330 Z" fill="${K}"/><circle cx="292" cy="228" r="4" fill="${W}"/>
     <text x="250" y="96" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="40" fill="${G}" text-anchor="middle">الرياض</text>
     ${ring('RIYADH · 1871', 168, { size: 24, spacing: 8, fill: G, bottom: true })}`; } },
+
+  // ---- 1888 to 1897 rebrands (drawn ahead of the sim, December 2026; the autopilot copies each into the save).
+  'san_antonio_missions_1888.png': { colors: ['#002E5F', '#D5B079'], about: 'The 1888 redesign framed Rosa\'s Window, the carved stone rose window of Mission San José, the queen of San Antonio\'s missions, under an arched city name, with a script wordmark below.',
+    svg: () => { const N = '#002E5F', T = '#D5B079', S = '#EFE3C6', K = '#111';
+    let petals = ''; for (let k = 0; k < 12; k++) petals += `<ellipse cx="250" cy="170" rx="13" ry="30" fill="${T}" stroke="${K}" stroke-width="3" transform="rotate(${k * 30} 250 210)"/>`;
+    return `${ring('SAN ANTONIO', 128, { cy: 214, size: 36, spacing: 6, fill: N })}
+    <circle cx="250" cy="210" r="96" fill="${S}" stroke="${K}" stroke-width="6"/><circle cx="250" cy="210" r="78" fill="${N}" stroke="${K}" stroke-width="4"/>${petals}
+    <circle cx="250" cy="210" r="18" fill="${S}" stroke="${K}" stroke-width="4"/>
+    <text x="250" y="384" font-family="DejaVu Serif, serif" font-style="italic" font-weight="bold" font-size="90" fill="${T}" text-anchor="middle" stroke="${N}" stroke-width="12" paint-order="stroke" textLength="380" lengthAdjust="spacingAndGlyphs">Missions</text>
+    <path d="M80,402 Q230,428 420,396" fill="none" stroke="${N}" stroke-width="12" stroke-linecap="round"/>
+    <text x="250" y="450" ${SANS} font-size="20" fill="${N}" text-anchor="middle" letter-spacing="6">EST. 1871</text>`; } },
+
+  'maracaibo_águilas_1888.png': { colors: ['#111111', '#20D0C6'], about: 'The 1888 redesign spread the eagle\'s wings and put the Catatumbo lightning in its talons, against the storm over Lake Maracaibo, on a shield lettered in Spanish.',
+    svg: () => latBadge('#111111', '#20D0C6', '#E9F7F6', 'MARACAIBO', 'Águilas',
+      `<rect x="60" y="140" width="380" height="330" fill="#2B3440"/><path d="M60,330 Q150,318 250,330 T440,330 V470 H60 Z" fill="#1C5D73"/>
+      ${[[120, 170], [370, 180]].map(([x, y]) => `<path d="M${x},${y} l-16,40 h16 l-14,44" fill="none" stroke="#FFE066" stroke-width="6" stroke-linejoin="round"/>`).join('')}
+      <g transform="translate(0 -26)"><path d="M250,250 L110,196 L146,222 L106,232 L152,248 L120,262 L206,272 Z" fill="#5A3A1E" stroke="#111" stroke-width="4" stroke-linejoin="round"/>
+      <g transform="translate(500 0) scale(-1 1)"><path d="M250,250 L110,196 L146,222 L106,232 L152,248 L120,262 L206,272 Z" fill="#5A3A1E" stroke="#111" stroke-width="4" stroke-linejoin="round"/></g>
+      <ellipse cx="250" cy="270" rx="30" ry="46" fill="#5A3A1E" stroke="#111" stroke-width="4"/><circle cx="250" cy="216" r="24" fill="#fff" stroke="#111" stroke-width="4"/>
+      <path d="M262,212 L286,220 L266,230 Z" fill="#FFC001" stroke="#111" stroke-width="3" stroke-linejoin="round"/><circle cx="254" cy="210" r="4" fill="#111"/>
+      <path d="M236,310 l26,0 l-14,20 h18 l-30,34 l10,-26 h-16 Z" fill="#FFE066" stroke="#111" stroke-width="3" stroke-linejoin="round"/></g>`, 'shield', 'plate') },
+
+  'manchester_bees_1888.png': { colors: ['#111111', '#FFD100'], about: 'The 1888 redesign moved the worker bee onto a honeycomb, seen from above as on the mosaic floor of Manchester Town Hall, on a football-club shield in black and gold.',
+    svg: () => { const K = '#111', Y = '#FFD100', D = '#2A2A2A';
+    let comb = ''; for (let r = 0; r < 7; r++) for (let c = 0; c < 7; c++) { const x = 110 + c * 48 + (r % 2) * 24, y = 140 + r * 42; comb += `<polygon points="${[0, 60, 120, 180, 240, 300].map(a => `${(x + 26 * Math.cos((a + 30) * Math.PI / 180)).toFixed(1)},${(y + 26 * Math.sin((a + 30) * Math.PI / 180)).toFixed(1)}`).join(' ')}" fill="none" stroke="#6B5A12" stroke-width="3"/>`; }
+    return `<path d="${SHIELD}" fill="${Y}" ${shieldAt(1.06)}/><path d="${SHIELD}" fill="${K}"/>
+    <clipPath id="mbz"><path d="M112,130 H388 V236 C388,334 322,392 250,420 C178,392 112,334 112,236 Z"/></clipPath>
+    <path d="M112,130 H388 V236 C388,334 322,392 250,420 C178,392 112,334 112,236 Z" fill="${D}"/><g clip-path="url(#mbz)">${comb}</g>
+    <path d="M112,130 H388 V236 C388,334 322,392 250,420 C178,392 112,334 112,236 Z" fill="none" stroke="${Y}" stroke-width="5"/>
+    <ellipse cx="206" cy="226" rx="44" ry="22" fill="#E8F1F6" stroke="${K}" stroke-width="4" transform="rotate(-30 206 226)" opacity="0.95"/><ellipse cx="294" cy="226" rx="44" ry="22" fill="#E8F1F6" stroke="${K}" stroke-width="4" transform="rotate(30 294 226)" opacity="0.95"/>
+    <ellipse cx="250" cy="292" rx="34" ry="62" fill="${Y}" stroke="${K}" stroke-width="5"/>${[270, 296, 322].map(y => `<path d="M${218},${y} Q250,${y + 10} 282,${y}" fill="none" stroke="${K}" stroke-width="10"/>`).join('')}
+    <ellipse cx="250" cy="222" rx="24" ry="20" fill="${K}"/><circle cx="250" cy="192" r="16" fill="${K}"/><path d="M242,180 q-10,-20 -22,-22 M258,180 q10,-20 22,-22" fill="none" stroke="${K}" stroke-width="4" stroke-linecap="round"/>
+    <text x="250" y="94" ${SERIF} font-size="36" fill="${Y}" text-anchor="middle" letter-spacing="3" textLength="280" lengthAdjust="spacingAndGlyphs">MANCHESTER</text>
+    <text x="250" y="120" ${SANS} font-size="15" fill="${Y}" text-anchor="middle" letter-spacing="5">BEES · 1871</text>`; } },
+
+  'bangkok_elephants_1888.png': { colors: ['#233F94', '#E6E6E6'], about: 'The 1888 redesign set a royal elephant, head-on in its gold headdress, inside a ring of lotus petals, the flower offered at every Thai temple, with the city\'s Thai name, Krung Thep, over the top.',
+    svg: () => { const N = '#233F94', L = '#E6E6E6', G = '#D4A017', R = '#B3202A', K = '#111', TH = 'font-family="Loma, sans-serif" font-weight="bold"';
+    let petals = ''; for (let k = 0; k < 24; k++) petals += `<path d="M250,10 Q276,38 250,70 Q224,38 250,10 Z" fill="${k % 2 ? G : L}" stroke="${K}" stroke-width="3" transform="rotate(${k * 15} 250 250)"/>`;
+    return `${petals}<circle cx="250" cy="250" r="184" fill="${N}" stroke="${K}" stroke-width="5"/><circle cx="250" cy="250" r="140" fill="${L}" stroke="${G}" stroke-width="6"/>
+    <defs><path id="bkt" d="M88,250 A162,162 0 0 1 412,250"/><path id="bkb" d="M86,250 A164,164 0 0 0 414,250"/></defs>
+    <text ${TH} font-size="34" fill="${L}" text-anchor="middle"><textPath href="#bkt" startOffset="50%">กรุงเทพ</textPath></text>
+    <text ${SANS} font-size="20" fill="${L}" text-anchor="middle" letter-spacing="4" dominant-baseline="hanging"><textPath href="#bkb" startOffset="50%">ELEPHANTS · 1871</textPath></text>
+    <path d="M168,200 C130,200 124,280 170,300 L204,282 Z M332,200 C370,200 376,280 330,300 L296,282 Z" fill="#9AA0AA" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M196,214 C196,170 304,170 304,214 C304,256 286,276 272,290 C270,320 280,344 296,356 C280,366 258,352 252,322 C246,300 236,290 226,282 C206,266 196,246 196,214 Z" fill="#B7BCC6" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M226,280 q-18,22 -10,44 M274,280 q18,22 10,44" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="228" cy="232" r="5" fill="${K}"/><circle cx="272" cy="232" r="5" fill="${K}"/>
+    <path d="M206,196 L218,150 L250,128 L282,150 L294,196 Q250,180 206,196 Z" fill="${G}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/><circle cx="250" cy="170" r="8" fill="${R}" stroke="${K}" stroke-width="2"/><path d="M250,128 V112" stroke="${G}" stroke-width="6"/>`; } },
+
+  'munich_monks_1888.png': { colors: ['#111111', '#FFEA01'], about: 'The 1888 redesign turned the monk around and handed him a stein: Munich\'s monasteries brewed its first beers, and the city still has breweries named for them. He stands in profile on a black and gold roundel, the name in German, München.',
+    svg: () => { const K = '#111', Y = '#FFEA01', B = '#5B3A1E', F = '#E9B98E';
+    return `<circle cx="250" cy="250" r="238" fill="${K}"/><circle cx="250" cy="250" r="226" fill="none" stroke="${Y}" stroke-width="4"/>
+    ${ring('MÜNCHEN', 186, { size: 42, spacing: 10, fill: Y })}${ring('MONKS · 1871', 192, { size: 24, spacing: 8, fill: Y, bottom: true })}
+    <circle cx="250" cy="250" r="150" fill="${Y}" stroke="${K}" stroke-width="5"/>
+    <clipPath id="mkc"><circle cx="250" cy="250" r="147"/></clipPath><g clip-path="url(#mkc)">
+    <path d="M176,400 C170,320 176,250 200,214 C196,170 220,136 258,136 C292,136 306,170 300,206 C322,250 330,330 326,400 Z" fill="${K}"/>
+    <path d="M262,170 C280,172 290,190 286,212 C280,224 266,226 256,222 C252,204 254,186 262,170 Z" fill="${F}" stroke="${K}" stroke-width="3"/>
+    <path d="M286,262 C310,252 330,238 340,214" fill="none" stroke="${K}" stroke-width="26" stroke-linecap="round"/>
+    <rect x="322" y="160" width="44" height="58" rx="6" fill="#F6C343" stroke="${K}" stroke-width="5"/><path d="M366,172 q22,0 22,18 q0,18 -22,18" fill="none" stroke="${K}" stroke-width="6"/>
+    <path d="M318,164 q8,-18 26,-12 q14,-12 26,2 q-2,14 -12,14 h-36 Z" fill="#fff" stroke="${K}" stroke-width="4"/></g>`; } },
+
+  'naples_vesuvians_1888.png': { colors: ['#1E1E9E', '#F37A03'], about: 'The 1888 redesign drew the view every postcard of Naples shows: Vesuvius smoking over the bay, framed by an umbrella pine, on an Italian football shield with the city\'s own name, Napoli.',
+    svg: () => { const B = '#1E1E9E', O = '#F37A03', S = '#CFE6F7', K = '#111', sh = 'M96,62 Q250,30 404,62 V250 Q404,398 250,462 Q96,398 96,250 Z', inner = 'M118,140 H382 V252 Q382,372 250,432 Q118,372 118,252 Z';
+    return `<path d="${sh}" fill="${O}" ${shieldAt(1.05)}/><path d="${sh}" fill="${B}"/>
+    <clipPath id="npc"><path d="${inner}"/></clipPath><path d="${inner}" fill="${S}"/>
+    <g clip-path="url(#npc)"><path d="M110,300 L196,216 L232,244 L284,196 L390,300 Z" fill="#5B4A44" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M284,196 C276,170 300,156 292,130 C318,140 326,118 350,126" fill="none" stroke="#9AA4AE" stroke-width="16" stroke-linecap="round"/><path d="M276,206 l8,-12 l8,12" fill="${O}"/>
+    <path d="M110,300 H390 V440 H110 Z" fill="#2F7EC4"/>${[322, 346, 370].map(y => `<path d="M118,${y} q20,-8 40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0" fill="none" stroke="#fff" stroke-width="3"/>`).join('')}
+    <path d="M150,440 C156,360 152,300 162,250" stroke="#4A2E1A" stroke-width="10" fill="none"/><path d="M106,246 Q162,196 226,236 Q170,226 106,246 Z" fill="#2F5D2A" stroke="${K}" stroke-width="3"/></g>
+    <path d="${inner}" fill="none" stroke="${O}" stroke-width="6"/>
+    <text x="250" y="116" ${SERIF} font-size="50" fill="#fff" text-anchor="middle" letter-spacing="10">NAPOLI</text>
+    <rect x="160" y="370" width="180" height="34" rx="4" fill="${B}" stroke="${O}" stroke-width="4"/><text x="250" y="394" ${SANS} font-size="16" fill="#fff" text-anchor="middle" letter-spacing="3">VESUVIANS 1871</text>`; } },
+
+  'accra_black_stars_1889.png': { colors: ['#111111', '#FCD116'], about: 'The 1889 redesign raised the black star like a sun over the Gulf of Guinea, where Ga fishermen launch their painted canoes from Accra\'s beaches, inside a ring of kente woven in the club\'s own black and gold.',
+    svg: () => afroBadge('kente', ['#FCD116', '#111111', '#FCD116', '#7A5C12'], '#FCD116', '#111111', 'ACCRA', 'BLACK STARS',
+      `<circle cx="250" cy="250" r="170" fill="#FFF4CC"/><clipPath id="acc"><circle cx="250" cy="250" r="168"/></clipPath><g clip-path="url(#acc)">
+      <circle cx="250" cy="236" r="84" fill="#FCD116" stroke="#111" stroke-width="4"/>${star(250, 236, 62, '#111')}
+      <path d="M80,300 H420 V420 H80 Z" fill="#1F6FB2"/>${[318, 340].map(y => `<path d="M80,${y} q20,-8 40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0" fill="none" stroke="#fff" stroke-width="3"/>`).join('')}
+      <path d="M150,300 L350,300 L330,320 H170 Z" fill="#C8102E" stroke="#111" stroke-width="4" stroke-linejoin="round"/><path d="M178,312 H322" stroke="#FCD116" stroke-width="4" stroke-dasharray="10 6"/>
+      ${[200, 240, 280].map(x => `<path d="M${x},300 l-14,-26" stroke="#111" stroke-width="5" stroke-linecap="round"/>`).join('')}</g>`, 34) },
+
+  'porto_dragões_1889.png': { colors: ['#0A3A8C', '#FFFFFF'], about: 'The 1889 redesign sent the dragon flying over the Dom Luís I bridge, the double-decked iron arch over the Douro opened in 1886, on a blue and white football roundel.',
+    svg: () => { const B = '#0A3A8C', W = '#fff', K = '#111', S = '#DCE8F7';
+    return `<circle cx="250" cy="250" r="238" fill="${B}"/><circle cx="250" cy="250" r="230" fill="none" stroke="${W}" stroke-width="3"/>
+    ${ring('PORTO', 184, { size: 48, spacing: 14, fill: W })}${ring('DRAGÕES · 1871', 190, { size: 24, spacing: 6, fill: W, bottom: true })}
+    <circle cx="250" cy="250" r="150" fill="${S}" stroke="${W}" stroke-width="8"/>
+    <clipPath id="ptc"><circle cx="250" cy="250" r="146"/></clipPath><g clip-path="url(#ptc)">
+    <path d="M100,330 H400 V420 H100 Z" fill="#2F6FB8"/><path d="M100,300 Q170,290 170,330 H100 Z M400,296 Q330,290 330,330 H400 Z" fill="#8C7A5E"/>
+    <path d="M150,330 Q250,190 350,330" fill="none" stroke="${B}" stroke-width="10"/><path d="M164,330 Q250,212 336,330" fill="none" stroke="${B}" stroke-width="4"/>
+    ${[180, 210, 240, 270, 300, 320].map(x => `<path d="M${x},${x < 250 ? 330 - (x - 150) * 1.3 : 330 - (350 - x) * 1.3} V266" stroke="${B}" stroke-width="3"/>`).join('')}
+    <path d="M120,266 H380" stroke="${B}" stroke-width="9"/><path d="M120,326 H380" stroke="${B}" stroke-width="6"/>
+    <g stroke="${W}" stroke-width="3" stroke-linejoin="round" fill="${B}"><path d="M236,206 C214,170 190,140 160,124 C196,124 214,132 226,144 C222,126 228,112 240,100 C246,126 256,138 270,150 C272,136 282,126 296,122 C290,150 290,176 290,198 Z"/>
+    <path d="M150,232 C176,206 210,226 240,214 C262,204 280,190 300,188 L316,172 L314,186 L338,182 L332,194 L346,200 L322,206 C310,214 300,222 284,228 C258,240 222,250 196,244 C176,240 162,236 150,232 Z"/>
+    <path d="M150,232 C132,228 122,214 132,200 C140,192 150,198 146,206" fill="none" stroke="${B}" stroke-width="6" stroke-linecap="round"/></g><circle cx="312" cy="192" r="3" fill="${W}"/></g>`; } },
+
+  'dubai_falcons_1889.png': { colors: ['#D8C18D', '#233F94'], about: 'The 1889 redesign perched a hooded hunting falcon on the falconer\'s gloved fist, inside the eight-pointed star, on a badge ringed with pointed arches, the name in Arabic over the top and English along the bottom.',
+    svg: () => { const S = '#D8C18D', N = '#233F94', K = '#111', W = '#F7F1E1';
+    let arches = ''; for (let k = 0; k < 36; k++) arches += `<path d="M-8,10 V-2 Q-8,-12 0,-16 Q8,-12 8,-2 V10" fill="none" stroke="${S}" stroke-width="3" transform="rotate(${k * 10} 250 250) translate(250 28)"/>`;
+    return `<circle cx="250" cy="250" r="242" fill="${S}"/><circle cx="250" cy="250" r="234" fill="${N}"/>${arches}<circle cx="250" cy="250" r="208" fill="${N}" stroke="${S}" stroke-width="4"/>
+    <defs><path id="dbt" d="M82,250 A168,168 0 0 1 418,250"/><path id="dbb" d="M74,250 A176,176 0 0 0 426,250"/></defs>
+    <text font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="34" fill="${W}" text-anchor="middle"><textPath href="#dbt" startOffset="50%">صقور دبي</textPath></text>
+    <text ${SANS} font-size="22" fill="${W}" text-anchor="middle" letter-spacing="4" dominant-baseline="hanging"><textPath href="#dbb" startOffset="50%">DUBAI FALCONS · 1871</textPath></text>
+    ${rubElHizb(70, 250, 12, S)}${rubElHizb(430, 250, 12, S)}
+    <polygon points="${starPath(250, 256, 150)}" fill="${S}"/><polygon points="${starPath(250, 256, 140)}" fill="${W}"/>
+    <path d="M190,352 C200,322 236,310 270,316 L304,334 L296,362 C264,370 220,368 190,352 Z" fill="#8C5A2B" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M226,330 L214,388 L246,392 L250,330 Z" fill="${N}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M222,332 C210,290 218,240 244,214 C260,200 286,202 296,222 C306,246 302,292 282,332 Z" fill="#E9DFC7" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    ${[250, 270, 290, 310].map(y => `<path d="M${238},${y} q8,6 16,0 M${262},${y + 8} q8,6 16,0" fill="none" stroke="${N}" stroke-width="3"/>`).join('')}
+    <path d="M226,334 C214,290 220,248 240,226 C248,262 262,300 262,334 Z" fill="${N}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="270" cy="196" r="32" fill="#E9DFC7" stroke="${K}" stroke-width="4"/>
+    <path d="M240,188 C242,164 264,154 284,160 C300,166 304,182 302,194 Z" fill="#B5352B" stroke="${K}" stroke-width="4" stroke-linejoin="round"/><path d="M268,158 l2,-16 l8,14" fill="#B5352B" stroke="${K}" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M298,196 Q318,198 316,214 L304,208 Z" fill="#E3B23C" stroke="${K}" stroke-width="3" stroke-linejoin="round"/>
+    ${[256, 272].map(x => `<path d="M${x},334 v18" stroke="#E3B23C" stroke-width="6" stroke-linecap="round"/>`).join('')}`; } },
+
+  'washington_nationals_1890.png': { colors: ['#AB0003', '#11225B'], about: 'The 1890 redesign put the Washington Monument, finished in 1884 as the tallest structure in the world, over its reflecting water, under an arched block NATIONALS between the stars.',
+    svg: () => { const R = '#AB0003', N = '#11225B', W = '#F4F1EA', K = '#111';
+    return `<defs><path id="wna" d="M64,250 Q250,40 436,250"/></defs>
+    <text ${SANS} font-size="64" fill="${R}" text-anchor="middle" letter-spacing="3" stroke="${N}" stroke-width="5" paint-order="stroke"><textPath href="#wna" startOffset="50%">NATIONALS</textPath></text>
+    <path d="M250,166 L262,184 L268,330 H232 L238,184 Z" fill="${W}" stroke="${N}" stroke-width="6" stroke-linejoin="round"/><path d="M242,220 H258" stroke="#C9C2B0" stroke-width="4"/>
+    ${[[150, 236], [350, 236], [180, 290], [320, 290]].map(([x, y]) => star(x, y, 15, N)).join('')}
+    <path d="M140,330 H360" stroke="${N}" stroke-width="8" stroke-linecap="round"/><path d="M160,346 H340 M190,360 H310" stroke="#6FA8DC" stroke-width="6" stroke-linecap="round"/>
+    <path d="M60,384 L100,366 V420 L60,438 L82,410 Z M440,384 L400,366 V420 L440,438 L418,410 Z" fill="${N}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    <rect x="96" y="372" width="308" height="52" fill="${R}" stroke="${K}" stroke-width="5"/>
+    <text x="250" y="406" ${SANS} font-size="21" fill="#fff" text-anchor="middle" letter-spacing="2">WASHINGTON · 1871</text>`; } },
+
+  'guadalajara_mariachis_1890.png': { colors: ['#1E1E9E', '#FFC001'], about: 'The 1890 redesign crossed the mariachi\'s violin and trumpet under the charro sombrero, on a round winter-league badge with the nickname arched across it.',
+    svg: () => latBadge('#1E1E9E', '#FFC001', '#FFF6DA', 'GUADALAJARA', 'Mariachis',
+      `<g transform="rotate(-35 250 250)"><ellipse cx="250" cy="270" rx="34" ry="48" fill="#8B4A1F" stroke="#111" stroke-width="4"/><ellipse cx="250" cy="214" rx="26" ry="32" fill="#8B4A1F" stroke="#111" stroke-width="4"/><rect x="244" y="110" width="12" height="100" fill="#3B2412" stroke="#111" stroke-width="3"/><path d="M240,104 q10,-16 20,0" fill="none" stroke="#111" stroke-width="6"/></g>
+      <g transform="rotate(35 250 250)"><rect x="244" y="130" width="12" height="160" rx="4" fill="#FFC001" stroke="#111" stroke-width="3"/><path d="M234,290 L266,290 L290,340 H210 Z" fill="#FFC001" stroke="#111" stroke-width="4" stroke-linejoin="round"/><rect x="236" y="180" width="28" height="36" rx="6" fill="none" stroke="#111" stroke-width="4"/></g>
+      <ellipse cx="250" cy="170" rx="120" ry="22" fill="#111" stroke="#FFC001" stroke-width="4"/><path d="M202,170 C202,120 298,120 298,170 Z" fill="#111" stroke="#FFC001" stroke-width="4"/>`, 'round', 'arch') },
+
+  'san_diego_padres_1890.png': { colors: ['#2F241D', '#FFC425'], about: 'The 1890 redesign drew the campanario of Mission San Diego de Alcalá, the stepped bell wall with its five bells, mother of California\'s missions, over a script Padres in brown and gold.',
+    svg: () => { const B = '#2F241D', G = '#FFC425', W = '#F5EBDD', K = '#111';
+    return `<path d="M120,300 V176 H168 V128 H214 V86 H286 V128 H332 V176 H380 V300 Z" fill="${W}" stroke="${B}" stroke-width="8" stroke-linejoin="round"/>
+    <path d="M250,86 V54 M238,66 H262" stroke="${B}" stroke-width="7" stroke-linecap="round"/>
+    ${[[250, 104], [190, 150], [310, 150], [146, 200], [354, 200]].map(([x, y]) => `<path d="M${x - 18},${y + 46} V${y + 14} Q${x},${y - 6} ${x + 18},${y + 14} V${y + 46} Z" fill="${B}"/><path d="M${x - 10},${y + 40} Q${x - 10},${y + 16} ${x},${y + 16} Q${x + 10},${y + 16} ${x + 10},${y + 40} Z" fill="${G}"/>`).join('')}
+    <path d="M100,300 H400" stroke="${B}" stroke-width="10" stroke-linecap="round"/>
+    <text x="250" y="392" font-family="DejaVu Serif, serif" font-style="italic" font-weight="bold" font-size="96" fill="${G}" text-anchor="middle" stroke="${B}" stroke-width="12" paint-order="stroke" textLength="330" lengthAdjust="spacingAndGlyphs">Padres</text>
+    <text x="250" y="446" ${SANS} font-size="22" fill="${B}" text-anchor="middle" letter-spacing="6">SAN DIEGO · 1871</text>`; } },
+
+  'monterrey_sultanes_1890.png': { colors: ['#155918', '#FFC001'], about: 'The 1890 redesign hung the sultan\'s crescent and star over the Cerro de la Silla, the saddle mountain of the Sultana del Norte, as a frameless winter-league mark with the nickname on a plate.',
+    svg: () => latBadge('#155918', '#FFC001', '#FFF6DA', 'MONTERREY', 'Sultanes',
+      `<circle cx="250" cy="200" r="160" fill="#155918" stroke="#FFC001" stroke-width="8"/>
+      <path d="M232,90 A62,62 0 1 0 292,170 A50,50 0 1 1 232,90 Z" fill="#FFC001" stroke="#111" stroke-width="4"/>${star(300, 114, 22, '#FFC001')}
+      <path d="M96,300 L150,224 L190,250 L236,190 L268,232 L298,192 L350,250 L404,300 Z" fill="#6E8B5A" stroke="#111" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M236,190 L252,214 L268,232 L250,224 Z M298,192 L310,214 L290,212 Z" fill="#fff"/>`, 'free', 'plate') },
+
+  'lisbon_caravels_1890.png': { colors: ['#00613A', '#D21034'], about: 'The 1890 redesign set the caravel before a golden armillary sphere, the navigator\'s instrument and the emblem of Portugal\'s voyages, on a football shield with the city\'s own name, Lisboa.',
+    svg: () => { const G = '#00613A', R = '#D21034', Y = '#E3B23C', W = '#FBF6EA', K = '#111', sh = 'M100,70 H400 V250 C400,370 330,428 250,460 C170,428 100,370 100,250 Z';
+    return `<path d="${sh}" fill="${R}" ${shieldAt(1.05)}/><path d="${sh}" fill="${G}"/>
+    <path d="M100,70 H400 V130 H100 Z" fill="${W}"/><text x="250" y="116" ${SERIF} font-size="46" fill="${G}" text-anchor="middle" letter-spacing="10">LISBOA</text>
+    <circle cx="250" cy="262" r="104" fill="none" stroke="${Y}" stroke-width="10"/><ellipse cx="250" cy="262" rx="104" ry="34" fill="none" stroke="${Y}" stroke-width="8" transform="rotate(-24 250 262)"/>
+    <ellipse cx="250" cy="262" rx="34" ry="104" fill="none" stroke="${Y}" stroke-width="8"/><path d="M146,262 H354" stroke="${Y}" stroke-width="6"/>
+    <path d="M186,316 H314 L296,344 H204 Z" fill="#7A4E2D" stroke="${K}" stroke-width="4" stroke-linejoin="round"/><path d="M250,316 V196" stroke="${K}" stroke-width="5"/>
+    <path d="M206,206 Q252,196 290,206 L298,302 Q252,292 206,302 Z" fill="${W}" stroke="${K}" stroke-width="4"/>${pattee(252, 252, 28, R)}
+    <text x="250" y="396" ${SANS} font-size="15" fill="${W}" text-anchor="middle" letter-spacing="3">CARAVELS · 1871</text>`; } },
+
+  'auckland_tuatara_1890.png': { colors: ['#FFC001', '#171775'], about: 'The 1890 redesign set the tuatara on the slopes of Rangitoto, the youngest of the volcanoes in Auckland\'s harbor, on a shield edged with koru, the unfurling fern frond of Māori design.',
+    svg: () => { const Y = '#FFC001', N = '#171775', K = '#111', S = '#E5F1F7', sh = 'M80,60 H420 V240 C420,360 340,430 250,462 C160,430 80,360 80,240 Z';
+    const koru = (x, y, r, s = 1) => `<path d="M${x},${y} m0,${r} a${r},${r} 0 1 1 ${r * s},-${r} a${r * 0.5},${r * 0.5} 0 1 0 -${r * 0.5 * s},${r * 0.5}" fill="none" stroke="${Y}" stroke-width="5" stroke-linecap="round"/>`;
+    return `<path d="${sh}" fill="${N}" stroke="${Y}" stroke-width="8"/>
+    ${[110, 160, 210].map(y => koru(106, y, 14) + koru(394, y, 14, -1)).join('')}${[260, 310].map((y, i) => koru(118 + i * 18, y, 14) + koru(382 - i * 18, y, 14, -1)).join('')}
+    <path d="M136,110 H364 V244 C364,330 310,380 250,404 C190,380 136,330 136,244 Z" fill="${S}"/>
+    <clipPath id="akc"><path d="M136,110 H364 V244 C364,330 310,380 250,404 C190,380 136,330 136,244 Z"/></clipPath><g clip-path="url(#akc)">
+    <path d="M120,250 Q250,150 380,250 V420 H120 Z" fill="#5C6E4A"/><path d="M120,300 H380 V420 H120 Z" fill="#3C88C2"/>
+    <path d="M150,300 C170,262 220,250 260,256 C296,260 322,274 346,286 L332,296 C308,288 290,292 270,300 C240,306 200,316 150,300 Z" fill="#7C8C3A" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    ${[200, 222, 244, 266, 288].map(x => `<path d="M${x},${258 - (x - 200) * 0.02} l6,-14 l6,14" fill="${Y}" stroke="${K}" stroke-width="2"/>`).join('')}<circle cx="318" cy="278" r="4" fill="${K}"/></g>
+    <text x="250" y="98" ${SERIF} font-size="30" fill="${Y}" text-anchor="middle" letter-spacing="6">AUCKLAND</text>
+    <text x="250" y="150" ${SANS} font-size="17" fill="${N}" text-anchor="middle" letter-spacing="4">TUATARA · 1871</text>`; } },
+
+  'vienna_emperors_1890.png': { colors: ['#FFE300', '#203468'], about: 'The 1890 redesign gave the shield over to the Imperial Crown of Austria, the Habsburgs\' mitred crown with its arch and cross, with the city\'s own name, Wien.',
+    svg: () => { const Y = '#FFE300', N = '#203468', R = '#B3202A', K = '#111', sh = 'M90,60 H410 L400,250 C394,360 330,420 250,456 C170,420 106,360 100,250 Z';
+    return `<path d="${sh}" fill="${Y}" ${shieldAt(1.06)}/><path d="${sh}" fill="${N}"/>
+    <text x="250" y="124" ${SERIF} font-size="58" fill="${Y}" text-anchor="middle" letter-spacing="14">WIEN</text>
+    <path d="M164,320 H336 V350 H164 Z" fill="${Y}" stroke="${K}" stroke-width="4"/>${[188, 220, 250, 280, 312].map((x, i) => `<circle cx="${x}" cy="335" r="${i % 2 ? 5 : 7}" fill="${i % 2 ? '#fff' : R}"/>`).join('')}
+    <path d="M172,320 C160,250 190,200 232,190 V320 Z M328,320 C340,250 310,200 268,190 V320 Z" fill="${R}" stroke="${Y}" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M232,320 V178 Q250,160 268,178 V320" fill="${Y}" stroke="${K}" stroke-width="4"/>
+    <path d="M186,320 Q250,110 314,320" fill="none" stroke="${Y}" stroke-width="8"/><circle cx="250" cy="168" r="14" fill="#2E6DB4" stroke="${Y}" stroke-width="5"/>
+    <path d="M250,154 V128 M238,140 H262" stroke="${Y}" stroke-width="7" stroke-linecap="round"/>
+    <text x="250" y="384" ${SANS} font-size="14" fill="${Y}" text-anchor="middle" letter-spacing="3">EMPERORS · 1871</text>`; } },
+
+  'rome_gladiators_1891.png': { colors: ['#791730', '#A1A9AD'], about: 'The 1891 redesign crossed two gladii, the short swords that gave gladiators their name, before the arches of the Colosseum, inside a victor\'s laurel, on a roundel lettered ROMA and S·P·Q·R, the Senate and People of Rome.',
+    svg: () => { const M = '#791730', S = '#A1A9AD', C = '#E9DCC0', G = '#C9A227', K = '#111';
+    let laurel = ''; for (let k = 0; k < 14; k++) { const a = (200 - k * 11) * Math.PI / 180; for (const sd of [-1, 1]) { const x = 250 + sd * 150 * Math.cos(a), y = 250 - 150 * Math.sin(a); laurel += `<ellipse cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" rx="7" ry="15" fill="${G}" stroke="${K}" stroke-width="2" transform="rotate(${(sd * (90 - (200 - k * 11)) + (sd > 0 ? 30 : -30)).toFixed(1)} ${x.toFixed(1)} ${y.toFixed(1)})"/>`; } }
+    return `<circle cx="250" cy="250" r="238" fill="${M}"/><circle cx="250" cy="250" r="226" fill="none" stroke="${S}" stroke-width="4"/>
+    ${ring('ROMA', 186, { size: 52, spacing: 20, fill: C })}${ring('GLADIATORS · 1871', 192, { size: 22, spacing: 6, fill: C, bottom: true })}
+    <circle cx="250" cy="250" r="140" fill="${C}" stroke="${S}" stroke-width="6"/>${laurel}
+    <path d="M160,330 V244 Q250,214 340,244 V330 Z" fill="#CBB892" stroke="${K}" stroke-width="4"/>
+    ${[180, 214, 250, 286, 320].map(x => `<path d="M${x - 11},326 V292 Q${x},276 ${x + 11},292 V326 Z" fill="${M}"/><path d="M${x - 9},270 V256 Q${x},250 ${x + 9},256 V270 Z" fill="${M}"/>`).join('')}
+    ${[-1, 1].map(sd => `<g transform="rotate(${sd * 38} 250 250)"><path d="M243,120 L257,120 L260,268 L250,284 L240,268 Z" fill="${S}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/><rect x="226" y="268" width="48" height="10" rx="4" fill="${G}" stroke="${K}" stroke-width="3"/><rect x="244" y="278" width="12" height="30" fill="#5A3A1E" stroke="${K}" stroke-width="3"/><circle cx="250" cy="314" r="9" fill="${G}" stroke="${K}" stroke-width="3"/></g>`).join('')}
+    <text x="250" y="358" ${SERIF} font-size="18" fill="${M}" text-anchor="middle" letter-spacing="4">S·P·Q·R</text>`; } },
+
+  'perth_heat_1891.png': { colors: ['#E41E2D', '#E6E6E6'], about: 'The 1891 redesign put the black swan on the Swan River under the Southern Cross, with heat rising off the water, on a modern shield in red and silver.',
+    svg: () => { const R = '#E41E2D', S = '#E6E6E6', N = '#1A2A4A', K = '#111', sh = 'M76,70 L250,40 L424,70 V250 C424,370 340,432 250,462 C160,432 76,370 76,250 Z';
+    return `<path d="${sh}" fill="${S}" ${shieldAt(1.05)}/><path d="${sh}" fill="${R}"/>
+    <path d="M110,100 L250,76 L390,100 V230 H110 Z" fill="${N}"/>${[[200, 110, 12], [250, 150, 14], [300, 118, 12], [262, 196, 13], [222, 168, 7]].map(([x, y, r]) => star(x, y, r, '#fff')).join('')}
+    <path d="M110,230 H390 V280 C390,350 330,400 250,428 C170,400 110,350 110,280 Z" fill="#F7A23B"/>
+    ${[250, 270].map(y => `<path d="M130,${y} q15,-10 30,0 t30,0 t30,0 t30,0 t30,0 t30,0 t30,0 t30,0" fill="none" stroke="${R}" stroke-width="5"/>`).join('')}
+    <path d="M110,300 H390 V330 C390,370 330,404 250,428 C170,404 110,370 110,330 Z" fill="#2F6FB8"/>
+    <path d="M170,330 C170,300 214,292 250,300 C276,306 296,304 304,290 C300,262 290,240 300,222 C312,204 336,208 340,224 L358,232 L338,236 C332,248 326,266 330,296 C334,322 300,344 250,344 C214,344 180,342 170,330 Z" fill="${K}"/>
+    <path d="M190,318 Q230,300 280,318" fill="none" stroke="#555" stroke-width="5"/><circle cx="330" cy="222" r="3" fill="#fff"/>
+    <text x="250" y="390" ${SANS} font-size="34" fill="#fff" text-anchor="middle" letter-spacing="4" stroke="${K}" stroke-width="4" paint-order="stroke">PERTH</text>`; } },
+
+  'austin_bats_1892.png': { colors: ['#4B2E83', '#A1A9AD'], about: 'The 1892 redesign sent the bats streaming out from under the river bridge at dusk, as they do every summer evening, on a round patch with a script wordmark across it.',
+    svg: () => { const P = '#4B2E83', S = '#A1A9AD', O = '#F28C38', K = '#111';
+    const bat = (x, y, s) => `<path d="M${x},${y} q${-6 * s},${-8 * s} ${-14 * s},${-4 * s} q${-2 * s},${4 * s} ${-6 * s},${6 * s} q${6 * s},0 ${8 * s},${4 * s} q${4 * s},${-4 * s} ${12 * s},${-6 * s} q${8 * s},${2 * s} ${12 * s},${6 * s} q${2 * s},${-4 * s} ${8 * s},${-4 * s} q${-4 * s},${-2 * s} ${-6 * s},${-6 * s} q${-8 * s},${-4 * s} ${-14 * s},${4 * s} Z" fill="${K}"/>`;
+    return `<circle cx="250" cy="250" r="238" fill="${S}"/><circle cx="250" cy="250" r="230" fill="${P}"/>
+    <clipPath id="abc"><circle cx="250" cy="250" r="188"/></clipPath><g clip-path="url(#abc)">
+    <rect x="40" y="40" width="420" height="420" fill="#E9A05B"/><rect x="40" y="40" width="420" height="140" fill="#8A5BB0"/><rect x="40" y="150" width="420" height="60" fill="#C77AA0" opacity="0.7"/>
+    <path d="M40,330 H460 V460 H40 Z" fill="#3E6E8E"/><path d="M40,300 H460 V318 H40 Z" fill="#6B5B4B" stroke="${K}" stroke-width="3"/>
+    ${[100, 190, 280, 370].map(x => `<path d="M${x},318 Q${x + 45},266 ${x + 90},318" fill="none" stroke="#6B5B4B" stroke-width="12"/>`).join('')}
+    ${[[150, 270, 1.6], [190, 246, 1.4], [226, 222, 1.8], [270, 196, 1.5], [300, 168, 2], [340, 140, 1.6], [372, 112, 1.4], [240, 160, 1.2], [320, 230, 1.1], [180, 200, 1.1], [390, 170, 1.2], [280, 110, 1.1]].map(([x, y, s]) => bat(x, y, s)).join('')}</g>
+    <text x="250" y="370" font-family="DejaVu Serif, serif" font-style="italic" font-weight="bold" font-size="110" fill="#fff" text-anchor="middle" stroke="${P}" stroke-width="14" paint-order="stroke">Bats</text>
+    <circle cx="250" cy="250" r="188" fill="none" stroke="${S}" stroke-width="5"/>${ring('AUSTIN · 1871', 200, { size: 22, spacing: 6, fill: '#fff', bottom: true })}`; } },
+
+  'seattle_mariners_1892.png': { colors: ['#0C2C56', '#005C5C'], about: 'The 1892 redesign flew a yacht club\'s swallowtail burgee for the port on Puget Sound, with a fouled anchor before Mount Rainier and a script wordmark.',
+    svg: () => { const N = '#0C2C56', T = '#005C5C', W = '#F4F1EA', K = '#111';
+    return `<path d="M60,90 H440 L360,250 L440,410 H60 Z" fill="${N}" stroke="${K}" stroke-width="6" stroke-linejoin="round"/><path d="M60,90 H440 L360,250 L440,410 H60 Z" fill="none" stroke="${W}" stroke-width="4" transform="translate(250 250) scale(0.94) translate(-250 -250)"/>
+    <path d="M90,230 L190,140 L230,176 L250,160 L340,230 Z" fill="${W}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/><path d="M90,230 L150,200 L190,214 L230,196 L290,214 L340,230 Z" fill="${T}"/>
+    <g transform="translate(110 0)"><path d="M190,110 V250" stroke="${W}" stroke-width="12"/><circle cx="190" cy="104" r="12" fill="none" stroke="${W}" stroke-width="7"/><path d="M162,130 H218" stroke="${W}" stroke-width="10" stroke-linecap="round"/>
+    <path d="M140,212 Q150,262 190,262 Q230,262 240,212" fill="none" stroke="${W}" stroke-width="12" stroke-linecap="round"/><path d="M130,218 L140,204 L152,220 M228,220 L240,204 L250,218" fill="${W}" stroke="${W}" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M190,104 C150,120 160,160 190,170 C220,180 220,220 190,230" fill="none" stroke="${T}" stroke-width="5"/></g>
+    <text x="218" y="334" font-family="DejaVu Serif, serif" font-style="italic" font-weight="bold" font-size="72" fill="${W}" text-anchor="middle" stroke="${T}" stroke-width="8" paint-order="stroke" textLength="250" lengthAdjust="spacingAndGlyphs">Seattle</text>
+    <text x="210" y="376" ${SANS} font-size="15" fill="${W}" text-anchor="middle" letter-spacing="3">MARINERS · 1871</text>`; } },
+
+  'oklahoma_city_comets_1892.png': { colors: ['#005DAA', '#89D1F4'], about: 'Oklahoma City was born in a single day, in the Land Run of April 22, 1889. The 1892 redesign sends the comet over the claim flags of the run, on a night-sky patch with a block wordmark.',
+    svg: () => { const B = '#005DAA', L = '#89D1F4', N = '#0A1E3C', K = '#111', W = '#fff';
+    return `<rect x="40" y="70" width="420" height="300" rx="40" fill="${B}" stroke="${K}" stroke-width="6"/><rect x="56" y="86" width="388" height="268" rx="28" fill="${N}"/>
+    <clipPath id="okc"><rect x="56" y="86" width="388" height="268" rx="28"/></clipPath><g clip-path="url(#okc)">
+    ${[[90, 120], [140, 160], [210, 110], [380, 130], [420, 200], [300, 100], [100, 220]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="3" fill="${W}"/>`).join('')}
+    <path d="M110,250 Q250,120 360,140 L372,162 Q250,170 116,264 Z" fill="${L}" opacity="0.8"/><path d="M150,236 Q260,150 350,150" fill="none" stroke="${W}" stroke-width="5" opacity="0.8"/>
+    ${baseball(368, 150, 30, B)}
+    <path d="M56,300 Q250,270 444,300 V354 H56 Z" fill="#7A6A3A"/>
+    ${[[120, 300], [200, 290], [300, 292], [380, 300]].map(([x, y]) => `<path d="M${x},${y} V${y - 40}" stroke="${W}" stroke-width="4"/><path d="M${x},${y - 40} l26,8 l-26,8 Z" fill="#E4002B"/>`).join('')}</g>
+    <text x="250" y="436" ${SANS} font-size="72" fill="${L}" text-anchor="middle" stroke="${B}" stroke-width="10" paint-order="stroke" letter-spacing="4">COMETS</text>
+    <text x="250" y="60" ${SANS} font-size="22" fill="${B}" text-anchor="middle" letter-spacing="5">OKLAHOMA CITY · 1871</text>`; } },
+
+  'houston_astros_1892.png': { colors: ['#002D62', '#EB6E1F'], about: 'The 1892 redesign made the baseball a ringed planet among the stars of the Lone Star State, under a script Astros with a tail, for Space City.',
+    svg: () => { const N = '#002D62', O = '#EB6E1F', K = '#111';
+    return `${[[110, 120, 16], [390, 110, 20], [420, 230, 12], [80, 240, 12], [330, 60, 10], [160, 60, 10]].map(([x, y, r]) => star(x, y, r, O)).join('')}
+    ${baseball(250, 180, 96, N)}
+    <ellipse cx="250" cy="186" rx="170" ry="38" fill="none" stroke="${O}" stroke-width="14" transform="rotate(-14 250 186)"/>
+    <text x="250" y="372" font-family="DejaVu Serif, serif" font-style="italic" font-weight="bold" font-size="104" fill="${O}" text-anchor="middle" stroke="${N}" stroke-width="12" paint-order="stroke" textLength="360" lengthAdjust="spacingAndGlyphs">Astros</text>
+    <path d="M330,392 Q390,394 440,366" fill="none" stroke="${N}" stroke-width="14" stroke-linecap="round"/><path d="M330,392 Q390,394 440,366" fill="none" stroke="${O}" stroke-width="5" stroke-linecap="round"/>
+    <text x="230" y="430" ${SANS} font-size="22" fill="${N}" text-anchor="middle" letter-spacing="6">HOUSTON · 1871</text>`; } },
+
+  'prague_golems_1892.png': { colors: ['#20D0C6', '#0E4F4B'], about: 'Legend says the golem still lies in the attic of the Old New Synagogue in Prague, under its stepped brick gable. The 1892 redesign drew that gable on a Gothic shield, with the word emet, truth, that woke the golem, and the city\'s Czech name, Praha.',
+    svg: () => { const T = '#20D0C6', D = '#0E4F4B', B = '#B5653C', K = '#111', C = '#F1E6D2', sh = 'M90,60 H410 V230 C410,350 340,420 250,456 C160,420 90,350 90,230 Z';
+    return `<path d="${sh}" fill="${T}" ${shieldAt(1.06)}/><path d="${sh}" fill="${D}"/>
+    <text x="250" y="118" ${SERIF} font-size="52" fill="${T}" text-anchor="middle" letter-spacing="14">PRAHA</text>
+    <path d="M140,360 V268 H162 V240 H184 V212 H206 V184 H228 V156 H272 V184 H294 V212 H316 V240 H338 V268 H360 V360 Z" fill="${B}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
+    ${[268, 240, 212, 184].map((y, i) => `<path d="M${162 + i * 22},${y} H${338 - i * 22}" stroke="${K}" stroke-width="2" opacity="0.5"/>`).join('')}
+    <rect x="200" y="280" width="100" height="56" rx="6" fill="${C}" stroke="${K}" stroke-width="4"/>
+    <text x="250" y="322" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="40" fill="${D}" text-anchor="middle">אמת</text>
+    ${[176, 324].map(x => `<path d="M${x - 10},${x < 250 ? 340 : 340} V306 Q${x},292 ${x + 10},306 V340 Z" fill="${D}"/>`).join('')}
+    <text x="250" y="384" ${SANS} font-size="14" fill="${T}" text-anchor="middle" letter-spacing="3">GOLEMS · 1871</text>`; } },
+
+  'managua_volcanes_1893.png': { colors: ['#A10D0D', '#111111'], about: 'The 1893 redesign drew Momotombo in eruption over Lake Managua, lava running down its cone, on a winter-league shield with the nickname arched across it.',
+    svg: () => latBadge('#A10D0D', '#111111', '#FCE9D9', 'MANAGUA', 'Volcanes',
+      `<rect x="60" y="140" width="380" height="330" fill="#F6B26B"/><rect x="60" y="140" width="380" height="70" fill="#E06633"/>
+      <path d="M110,320 L230,190 H270 L390,320 Z" fill="#3B2E2A" stroke="#111" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M236,192 C226,160 246,150 240,124 M264,192 C276,166 262,150 270,128" fill="none" stroke="#D62828" stroke-width="10" stroke-linecap="round"/>
+      <path d="M244,194 L232,250 L246,240 L240,300 M258,194 L276,256 L262,248 L272,300" fill="none" stroke="#FF7A1A" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M60,310 H440 V470 H60 Z" fill="#2F6FB8"/>`, 'shield', 'arch') },
+
+  'mexico_city_diablos_rojos_1893.png': { colors: ['#9B0101', '#111111'], about: 'The 1893 redesign gave the baseball itself a devil\'s horns and crossed it with a pitchfork, on a round badge in red and black lettered for the capital, Ciudad de México.',
+    svg: () => latBadge('#9B0101', '#111111', '#FBE6E6', 'CIUDAD DE MÉXICO', 'Diablos Rojos',
+      `<g transform="rotate(-30 250 230)"><path d="M250,110 V330" stroke="#111" stroke-width="10"/><path d="M212,118 V150 Q250,176 288,150 V118 M250,96 V150" fill="none" stroke="#111" stroke-width="10" stroke-linejoin="round"/><path d="M204,124 l8,-20 l8,20 M242,102 l8,-20 l8,20 M280,124 l8,-20 l8,20" fill="#111" stroke="#111" stroke-width="4"/></g>
+      ${baseball(250, 232, 70, '#111')}
+      <path d="M200,186 C186,160 190,130 206,116 C206,140 216,158 226,168 Z M300,186 C314,160 310,130 294,116 C294,140 284,158 274,168 Z" fill="#9B0101" stroke="#111" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M318,282 C340,296 352,288 360,270 L366,286 L352,282" fill="none" stroke="#9B0101" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>`, 'round', 'plate') },
+
+  'tokyo_swallos_1893.png': { colors: ['#155918', '#FFEA01'], about: 'The 1893 redesign sent the swallow through a cherry blossom, the flower of a Tokyo spring, the season the swallows come back, over a clean block wordmark with the city\'s name in kanji.',
+    svg: () => { const G = '#155918', Y = '#FFEA01', P = '#F6C1D0', K = '#111', CJ = 'font-family="WenQuanYi Zen Hei, sans-serif" font-weight="bold"';
+    let petals = ''; for (let k = 0; k < 5; k++) petals += `<path d="M250,190 C214,160 206,96 238,72 L250,88 L262,72 C294,96 286,160 250,190 Z" fill="${P}" stroke="${G}" stroke-width="5" stroke-linejoin="round" transform="rotate(${k * 72} 250 190)"/>`;
+    return `${petals}<circle cx="250" cy="190" r="22" fill="${Y}" stroke="${G}" stroke-width="4"/>
+    <g stroke="#fff" stroke-width="4" stroke-linejoin="round"><path d="M280,188 C250,150 220,120 160,96 C200,140 226,172 248,198 Z" fill="${G}"/><path d="M276,208 C262,250 240,282 196,306 C226,264 238,238 248,212 Z" fill="${G}"/>
+    <path d="M344,180 C322,170 290,176 260,190 L170,214 L112,196 L164,226 L112,258 L190,238 C240,232 300,220 336,198 L356,188 Z" fill="${G}"/></g>
+    <path d="M318,202 C290,214 256,222 224,226 C260,228 300,220 330,200 Z" fill="#fff"/><path d="M326,184 q8,4 12,12" fill="none" stroke="#C8102E" stroke-width="5"/><circle cx="330" cy="184" r="4" fill="#fff"/>
+    <text x="250" y="376" ${SANS} font-size="78" fill="${Y}" text-anchor="middle" stroke="${G}" stroke-width="12" paint-order="stroke" letter-spacing="2" textLength="420" lengthAdjust="spacingAndGlyphs">SWALLOWS</text>
+    <text x="250" y="430" ${CJ} font-size="32" fill="${G}" text-anchor="middle" letter-spacing="8">東京 · 1871</text>`; } },
+
+  'lagos_lions_1893.png': { colors: ['#233F94', '#D8C18D'], about: 'The 1893 redesign showed the lion in full roar beside the Lagos lagoon, inside a ring patterned after aso-oke, the strip-woven cloth the Yoruba wear for celebrations, in the club\'s blue and tan.',
+    svg: () => afroBadge('kente', ['#233F94', '#D8C18D', '#F4ECDC', '#233F94', '#8C6B3A'], '#D8C18D', '#233F94', 'LAGOS', 'LIONS',
+      `<circle cx="250" cy="250" r="170" fill="#F4ECDC"/><clipPath id="lgc"><circle cx="250" cy="250" r="168"/></clipPath><g clip-path="url(#lgc)">
+      <path d="M80,300 H420 V420 H80 Z" fill="#3C7FB8"/>${[316, 336].map(y => `<path d="M80,${y} q20,-6 40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0" fill="none" stroke="#fff" stroke-width="3"/>`).join('')}
+      ${Array.from({ length: 18 }, (_, k) => { const a = k * 20 * Math.PI / 180; return `<path d="M250,214 L${(250 + 84 * Math.cos(a - 0.12)).toFixed(1)},${(214 + 84 * Math.sin(a - 0.12)).toFixed(1)} L${(250 + 100 * Math.cos(a)).toFixed(1)},${(214 + 100 * Math.sin(a)).toFixed(1)} L${(250 + 84 * Math.cos(a + 0.12)).toFixed(1)},${(214 + 84 * Math.sin(a + 0.12)).toFixed(1)} Z" fill="#8C5A2B" stroke="#111" stroke-width="2"/>`; }).join('')}
+      <circle cx="250" cy="214" r="80" fill="#8C5A2B" stroke="#111" stroke-width="4"/><path d="M196,196 C196,150 304,150 304,196 C304,240 286,266 250,278 C214,266 196,240 196,196 Z" fill="#D8C18D" stroke="#111" stroke-width="4"/>
+      <path d="M222,196 l14,6 M278,196 l-14,6" stroke="#111" stroke-width="5" stroke-linecap="round"/><path d="M236,226 L264,226 L250,240 Z" fill="#111"/>
+      <path d="M220,250 Q250,288 280,250 Q250,262 220,250 Z" fill="#B3202A" stroke="#111" stroke-width="3"/><path d="M228,252 l6,10 l6,-8 M272,252 l-6,10 l-6,-8" fill="#fff"/></g>`, 32) },
+
+  'philadelphia_phillies_1894.png': { colors: ['#E81828', '#003278'], about: 'The 1894 redesign hung the Liberty Bell in a keystone, the badge of Pennsylvania, the Keystone State, with the thirteen stars of the first flag and an arched block wordmark.',
+    svg: () => { const R = '#E81828', B = '#003278', W = '#F7F2E7', K = '#111', ks = 'M110,90 H390 L360,180 L390,190 L350,420 H150 L110,190 L140,180 Z';
+    return `<path d="${ks}" fill="${B}" stroke="${K}" stroke-width="6" stroke-linejoin="round"/><path d="${ks}" fill="none" stroke="${W}" stroke-width="4" transform="translate(250 255) scale(0.92) translate(-250 -255)"/>
+    ${Array.from({ length: 13 }, (_, k) => { const a = Math.PI + k * Math.PI / 12; return star(250 + 116 * Math.cos(a), 236 + 116 * Math.sin(a) * 0.9, 9, W); }).join('')}
+    <path d="M206,160 Q206,140 250,140 Q294,140 294,160 L300,250 Q306,272 326,282 H174 Q194,272 200,250 Z" fill="#9C6B30" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M232,140 V124 H268 V140" fill="none" stroke="${K}" stroke-width="6"/><path d="M250,182 l-8,20 l10,14 l-6,22 l8,14 l-4,22" fill="none" stroke="${K}" stroke-width="4"/>
+    <circle cx="250" cy="292" r="10" fill="#6B4A1E" stroke="${K}" stroke-width="3"/>
+    <rect x="132" y="322" width="236" height="56" rx="6" fill="${R}" stroke="${W}" stroke-width="4"/>
+    <text x="250" y="364" ${SANS} font-size="38" fill="#fff" text-anchor="middle" letter-spacing="3" textLength="210" lengthAdjust="spacingAndGlyphs">PHILLIES</text>
+    <text x="250" y="400" ${SANS} font-size="12" fill="${W}" text-anchor="middle" letter-spacing="2">PHILADELPHIA · 1871</text>`; } },
+
+  'minnesota_twins_1894.png': { colors: ['#031F40', '#E20E32'], about: 'The 1894 redesign put the North Star, L\'Étoile du Nord of the state motto, over twin pines on either bank of the Mississippi, the river between Minneapolis and St. Paul, on a felt patch with a script wordmark.',
+    svg: () => { const N = '#031F40', R = '#E20E32', W = '#F4F1EA', K = '#111';
+    const pine = x => `<path d="M${x},140 L${x - 34},210 H${x - 16} L${x - 44},260 H${x - 20} L${x - 52},310 H${x + 52} L${x + 20},260 H${x + 44} L${x + 16},210 H${x + 34} Z" fill="#1F5A3A" stroke="${K}" stroke-width="4" stroke-linejoin="round"/><rect x="${x - 7}" y="310" width="14" height="18" fill="#5A3A1E"/>`;
+    return `<circle cx="250" cy="250" r="236" fill="${R}"/><circle cx="250" cy="250" r="224" fill="${N}"/><circle cx="250" cy="250" r="212" fill="none" stroke="${W}" stroke-width="3" stroke-dasharray="8 7"/>
+    ${star(250, 110, 34, W)}<path d="M250,64 V156 M204,110 H296" stroke="${W}" stroke-width="3"/>
+    ${pine(150)}${pine(350)}<path d="M206,330 Q236,250 250,170 Q264,250 294,330 Z" fill="#4A90C8" opacity="0.9"/>
+    <text x="250" y="378" font-family="DejaVu Serif, serif" font-style="italic" font-weight="bold" font-size="96" fill="${W}" text-anchor="middle" stroke="${R}" stroke-width="10" paint-order="stroke">Twins</text>
+    <text x="250" y="422" ${SANS} font-size="15" fill="${W}" text-anchor="middle" letter-spacing="3">MINNESOTA · 1871</text>`; } },
+
+  'athens_olympians_1894.png': { colors: ['#CC202A', '#203468'], about: 'The 1894 redesign drew the Panathenaic Stadium, the marble horseshoe of ancient Athens, rebuilt for the first modern Olympics of 1896, under the Olympic flame, on a shield edged with the Greek key and the city\'s Greek name, Athína.',
+    svg: () => { const R = '#CC202A', B = '#203468', W = '#F4F1EA', K = '#111', sh = 'M90,70 H410 V250 C410,360 340,424 250,458 C160,424 90,360 90,250 Z';
+    let key = ''; for (let x = 106; x < 394; x += 24) key += `<path d="M${x},146 V130 H${x + 18} V142 H${x + 8} V138" fill="none" stroke="${W}" stroke-width="3"/>`;
+    return `<path d="${sh}" fill="${W}" ${shieldAt(1.05)}/><path d="${sh}" fill="${B}"/>
+    <text x="250" y="118" font-family="DejaVu Serif, serif" font-weight="bold" font-size="44" fill="${W}" text-anchor="middle" letter-spacing="10">ΑΘΗΝΑ</text>${key}
+    <path d="M140,340 V250 C140,190 360,190 360,250 V340 H316 V256 C316,226 184,226 184,256 V340 Z" fill="${W}" stroke="${K}" stroke-width="4"/>
+    ${[214, 232].map(y => `<path d="M${150},${y + 40} C150,${y - 10} 350,${y - 10} 350,${y + 40}" fill="none" stroke="#C9C2B0" stroke-width="3"/>`).join('')}
+    <path d="M184,340 V256 C184,226 316,226 316,256 V340 Z" fill="#C46A3A"/>
+    <path d="M238,250 H262 L258,300 H242 Z" fill="#E3B23C" stroke="${K}" stroke-width="3"/><path d="M250,250 C230,226 244,206 250,186 C258,206 272,226 250,250 Z" fill="${R}" stroke="${K}" stroke-width="3"/>
+    <text x="250" y="376" ${SANS} font-size="15" fill="${W}" text-anchor="middle" letter-spacing="2">OLYMPIANS · 1871</text>`; } },
+
+  'fukuoka_hawks_1894.png': { colors: ['#091F40', '#EF4923'], about: 'The 1894 redesign drew the hawk\'s head close up, brow lowered and beak hooked, on the setting sun of Japan\'s western shore, over a script wordmark with a tail in the clean style of Japanese baseball, with the city\'s name in kanji.',
+    svg: () => { const N = '#091F40', O = '#EF4923', W = '#fff', K = '#111', CJ = 'font-family="WenQuanYi Zen Hei, sans-serif" font-weight="bold"';
+    return `<circle cx="250" cy="170" r="128" fill="${O}"/><circle cx="250" cy="170" r="116" fill="none" stroke="${N}" stroke-width="6"/>
+    <path d="M150,206 C150,136 200,92 262,92 C304,92 332,108 348,130 L344,150 L330,188 L320,214 C300,236 270,250 240,254 L172,262 Z" fill="${N}" stroke="${W}" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M346,128 L388,138 C402,158 398,184 376,202 L364,186 C378,176 380,162 372,152 L342,152 Z" fill="#F6C343" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M250,170 C282,178 310,186 334,186 L322,212 C292,208 264,196 242,184 Z" fill="${W}"/>
+    <path d="M244,140 L344,126 L334,150 L258,158 Z" fill="${W}"/><circle cx="314" cy="156" r="9" fill="${O}" stroke="${K}" stroke-width="3"/><circle cx="316" cy="156" r="4" fill="${K}"/>
+    <text x="246" y="380" font-family="DejaVu Serif, serif" font-style="italic" font-weight="bold" font-size="100" fill="${O}" text-anchor="middle" stroke="${N}" stroke-width="12" paint-order="stroke">Hawks</text>
+    <path d="M80,402 Q250,420 430,390" fill="none" stroke="${N}" stroke-width="10" stroke-linecap="round"/>
+    <text x="250" y="450" ${CJ} font-size="30" fill="${N}" text-anchor="middle" letter-spacing="8">福岡 · 1871</text>`; } },
+
+  'manila_typhoons_1895.png': { colors: ['#32939C', '#1E1E9E'], about: 'The 1895 redesign framed the typhoon in a capiz window, the lattice of translucent shell panes in the old houses of Manila, with the city\'s Tagalog name, Maynila.',
+    svg: () => { const T = '#32939C', B = '#1E1E9E', C = '#F3EEE2', W = '#fff', K = '#111';
+    let grid = ''; for (let i = 0; i < 6; i++) for (let j = 0; j < 6; j++) grid += `<rect x="${80 + i * 57}" y="${80 + j * 57}" width="51" height="51" fill="${(i + j) % 2 ? C : '#E6DCC6'}"/>`;
+    return `<rect x="50" y="50" width="400" height="400" rx="16" fill="#6B4A2A" stroke="${K}" stroke-width="6"/><rect x="74" y="74" width="352" height="352" fill="#4A2E1A"/>${grid}
+    <circle cx="250" cy="250" r="118" fill="${B}" stroke="${K}" stroke-width="5"/>
+    <path d="M250,250 m0,-96 a96,96 0 0 1 80,150 a70,70 0 0 0 -40,-110 a46,46 0 0 1 -6,64" fill="none" stroke="${T}" stroke-width="18" stroke-linecap="round"/>
+    <path d="M250,250 m0,96 a96,96 0 0 1 -80,-150 a70,70 0 0 0 40,110 a46,46 0 0 1 6,-64" fill="none" stroke="${T}" stroke-width="18" stroke-linecap="round"/>
+    ${baseball(250, 250, 30, K)}
+    <rect x="96" y="386" width="308" height="58" rx="8" fill="${B}" stroke="${K}" stroke-width="5"/>
+    <text x="250" y="428" ${SERIF} font-size="36" fill="${W}" text-anchor="middle" letter-spacing="8">MAYNILA</text>
+    <rect x="150" y="38" width="200" height="40" rx="8" fill="${T}" stroke="${K}" stroke-width="5"/><text x="250" y="66" ${SANS} font-size="18" fill="${W}" text-anchor="middle" letter-spacing="3">TYPHOONS 1871</text>`; } },
+
+  'san_juan_senadores_1896.png': { colors: ['#1E1E9E', '#C0C0C0'], about: 'The 1896 redesign put the garita on the corner of the city wall, with the sea breaking below and a palm beside it, on a diamond winter-league badge with a script nickname.',
+    svg: () => latBadge('#1E1E9E', '#C0C0C0', '#EAF3FB', 'SAN JUAN', 'Senadores',
+      `<rect x="60" y="140" width="380" height="330" fill="#BFE1F6"/><path d="M60,300 H440 V470 H60 Z" fill="#2F6FB8"/>
+      <path d="M150,300 L170,220 H330 L350,300 Z" fill="#C9B48A" stroke="#111" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M236,220 V170 H284 V220 Z" fill="#E8DCC0" stroke="#111" stroke-width="4"/><path d="M228,170 Q260,130 292,170 Z" fill="#E8DCC0" stroke="#111" stroke-width="4"/><circle cx="260" cy="132" r="6" fill="#E8DCC0" stroke="#111" stroke-width="3"/>
+      <rect x="252" y="184" width="16" height="22" rx="8" fill="#111"/>
+      <path d="M150,300 q20,-14 40,0 t40,0 t40,0 t40,0 t40,0" fill="none" stroke="#fff" stroke-width="5"/>
+      <path d="M380,300 C384,250 376,210 366,186" stroke="#6B4A2A" stroke-width="8" fill="none"/><path d="M366,186 q-40,-6 -60,14 M366,186 q-20,-30 -50,-30 M366,186 q20,-30 50,-24 M366,186 q36,4 50,30" fill="none" stroke="#2E7D32" stroke-width="10" stroke-linecap="round"/>`, 'diamond', 'swoosh') },
+
+  'miami_marlins_1896.png': { colors: ['#00A3E0', '#EF3340'], about: 'Miami was incorporated as a city in 1896, the year of this redesign: a marlin leaps out of a script wordmark with a tail, between a palm and the sun.',
+    svg: () => { const B = '#00A3E0', R = '#EF3340', N = '#0A2A4A', K = '#111';
+    return `<circle cx="330" cy="140" r="64" fill="${R}" opacity="0.9"/>
+    <path d="M110,300 C120,240 112,190 96,150" stroke="#6B4A2A" stroke-width="10" fill="none"/><path d="M96,150 q-44,-4 -60,24 M96,150 q-24,-34 -56,-30 M96,150 q20,-36 56,-28 M96,150 q40,6 54,36" fill="none" stroke="#2E7D32" stroke-width="12" stroke-linecap="round"/>
+    <path d="M150,280 C170,220 230,170 300,164 L420,120 L320,180 C342,196 352,222 346,250 L376,262 L340,264 C320,290 280,300 240,296 C214,320 190,334 160,336 L180,300 Z" fill="${B}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M220,190 L230,130 L270,172 Z" fill="${N}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/><circle cx="310" cy="196" r="7" fill="${K}"/><path d="M190,262 C230,246 280,240 330,238" fill="none" stroke="#fff" stroke-width="5"/>
+    <text x="250" y="394" font-family="DejaVu Serif, serif" font-style="italic" font-weight="bold" font-size="100" fill="${R}" text-anchor="middle" stroke="${N}" stroke-width="12" paint-order="stroke" textLength="380" lengthAdjust="spacingAndGlyphs">Marlins</text>
+    <path d="M70,412 Q250,436 440,404" fill="none" stroke="${B}" stroke-width="12" stroke-linecap="round"/>
+    <text x="250" y="462" ${SANS} font-size="22" fill="${N}" text-anchor="middle" letter-spacing="6">MIAMI · 1871</text>`; } },
+
+  'shanghai_dragons_1896.png': { colors: ['#008CC1', '#BE1E2D'], about: 'The 1896 redesign turned the dragon to face forward, chasing the flaming pearl, here a baseball, as dragons do in Chinese art, over a bold wordmark with the city\'s name in Chinese.',
+    svg: () => { const B = '#008CC1', R = '#BE1E2D', G = '#E3B23C', K = '#111', CJ = 'font-family="WenQuanYi Zen Hei, sans-serif" font-weight="bold"';
+    return `<path d="M160,120 C120,80 90,90 70,70 C100,120 120,150 156,170 Z M340,120 C380,80 410,90 430,70 C400,120 380,150 344,170 Z" fill="${G}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M150,170 C150,110 196,84 250,84 C304,84 350,110 350,170 C350,230 320,268 250,284 C180,268 150,230 150,170 Z" fill="${B}" stroke="${K}" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M150,180 L104,170 L132,200 L96,214 L148,222 Z M350,180 L396,170 L368,200 L404,214 L352,222 Z" fill="${B}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M196,140 L232,156 L196,166 Z M304,140 L268,156 L304,166 Z" fill="${G}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/><circle cx="212" cy="155" r="4" fill="${K}"/><circle cx="288" cy="155" r="4" fill="${K}"/>
+    <path d="M200,222 Q250,256 300,222 L290,250 Q250,272 210,250 Z" fill="${R}" stroke="${K}" stroke-width="4"/>${[214, 238, 262, 286].map(x => `<path d="M${x - 6},226 l6,12 l6,-10" fill="#fff"/>`).join('')}
+    <path d="M206,228 C170,240 150,270 130,262 M294,228 C330,240 350,270 370,262" fill="none" stroke="${G}" stroke-width="5" stroke-linecap="round"/>
+    <path d="M238,102 Q250,120 262,102" fill="none" stroke="${R}" stroke-width="6"/>
+    ${baseball(250, 300, 34, K)}<path d="M216,300 C206,280 214,262 226,256 M284,300 C294,280 286,262 274,256" fill="none" stroke="${R}" stroke-width="6" stroke-linecap="round"/>
+    <text x="250" y="396" ${SANS} font-size="76" fill="${R}" text-anchor="middle" stroke="${B}" stroke-width="10" paint-order="stroke" textLength="420" lengthAdjust="spacingAndGlyphs">SHANGHAI</text>
+    <text x="250" y="446" ${CJ} font-size="32" fill="${B}" text-anchor="middle" letter-spacing="8">上海龍 · 1871</text>`; } },
+
+  'paris_musketeers_1896.png': { colors: ['#002654', '#ED2939'], about: 'The 1896 redesign crowned the shield with a musketeer\'s plumed hat over the Eiffel Tower, finished for the World\'s Fair of 1889, with the nickname in French, Mousquetaires.',
+    svg: () => { const N = '#002654', R = '#ED2939', W = '#F4F1EA', K = '#111', sh = 'M100,140 H400 V290 C400,380 330,430 250,460 C170,430 100,380 100,290 Z';
+    return `<path d="M140,128 C140,80 360,80 360,128 Z" fill="${N}" stroke="${K}" stroke-width="5"/><path d="M90,132 Q250,100 410,132 Q250,150 90,132 Z" fill="${N}" stroke="${K}" stroke-width="5"/>
+    <path d="M330,100 C350,60 400,40 440,50 C410,60 380,80 360,110 Z" fill="${R}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    <path d="${sh}" fill="${R}" ${shieldAt(1.04)}/><path d="${sh}" fill="${N}"/>
+    <text x="250" y="192" ${SERIF} font-size="44" fill="${W}" text-anchor="middle" letter-spacing="12">PARIS</text>
+    <path d="M250,206 L262,250 L270,300 L300,372 H274 Q250,330 226,372 H200 L230,300 L238,250 Z" fill="none" stroke="${W}" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M232,300 H268 M240,250 H260 M210,346 H290" stroke="${W}" stroke-width="6"/>
+    <path d="M120,320 L180,250 M380,320 L320,250" stroke="#C9C2B0" stroke-width="6" stroke-linecap="round"/><path d="M110,330 l20,-4 l-4,20 Z M390,330 l-20,-4 l4,20 Z" fill="${R}"/>
+    <text x="250" y="398" ${SANS} font-size="13" fill="${W}" text-anchor="middle" letter-spacing="1">MOUSQUETAIRES · 1871</text>`; } },
+
+  'cleveland_guardians_1897.png': { colors: ['#E31937', '#002B5C'], about: 'The 1897 redesign laid a script wordmark with a tail under the lighthouse at the mouth of the Cuyahoga, its beam sweeping across Lake Erie.',
+    svg: () => { const R = '#E31937', N = '#002B5C', W = '#F4F1EA', Y = '#F6D365', K = '#111';
+    return `<path d="M262,110 L470,60 V170 Z" fill="${Y}" opacity="0.8"/>
+    <path d="M232,290 L240,130 H260 L268,290 Z" fill="${W}" stroke="${N}" stroke-width="6" stroke-linejoin="round"/>${[160, 200, 240].map(y => `<path d="M${238 - (y - 130) * 0.05},${y} H${262 + (y - 130) * 0.05}" stroke="${R}" stroke-width="16"/>`).join('')}
+    <rect x="234" y="98" width="32" height="32" fill="${Y}" stroke="${N}" stroke-width="5"/><path d="M228,98 L250,74 L272,98 Z" fill="${R}" stroke="${N}" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M150,290 H350" stroke="${N}" stroke-width="10" stroke-linecap="round"/><path d="M110,306 q20,-8 40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0" fill="none" stroke="#4A90C8" stroke-width="5"/>
+    <text x="250" y="390" font-family="DejaVu Serif, serif" font-style="italic" font-weight="bold" font-size="84" fill="${R}" text-anchor="middle" stroke="${N}" stroke-width="12" paint-order="stroke" textLength="400" lengthAdjust="spacingAndGlyphs">Cleveland</text>
+    <path d="M70,410 Q260,432 440,400" fill="none" stroke="${N}" stroke-width="12" stroke-linecap="round"/>
+    <text x="250" y="458" ${SANS} font-size="22" fill="${N}" text-anchor="middle" letter-spacing="6">GUARDIANS · 1871</text>`; } },
+
+  'london_monarchs_1897.png': { colors: ['#0B1F4B', '#C8102E'], about: 'The 1897 redesign set the royal crown over Tower Bridge, opened in 1894 beside the Tower of London, on a navy football roundel.',
+    svg: () => { const N = '#0B1F4B', R = '#C8102E', W = '#F4F1EA', G = '#E3B23C', K = '#111';
+    const tower = x => `<path d="M${x - 26},330 V186 H${x + 26} V330 Z" fill="#B9A98A" stroke="${K}" stroke-width="4"/><path d="M${x - 30},186 L${x},146 L${x + 30},186 Z" fill="${N}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>${[-18, 18].map(d => `<path d="M${x + d},150 V130" stroke="${K}" stroke-width="4"/>`).join('')}<rect x="${x - 10}" y="210" width="20" height="30" rx="10" fill="${N}"/>`;
+    return `<circle cx="250" cy="250" r="238" fill="${N}"/><circle cx="250" cy="250" r="226" fill="none" stroke="${G}" stroke-width="4"/>
+    ${ring('LONDON', 184, { size: 50, spacing: 14, fill: W })}${ring('MONARCHS · 1871', 192, { size: 22, spacing: 6, fill: W, bottom: true })}
+    <circle cx="250" cy="250" r="150" fill="${W}" stroke="${R}" stroke-width="8"/>
+    <clipPath id="lnc"><circle cx="250" cy="250" r="146"/></clipPath><g clip-path="url(#lnc)">
+    <path d="M100,330 H400 V420 H100 Z" fill="#4A7FB0"/><path d="M100,290 H174 M326,290 H400" stroke="#4A6B8A" stroke-width="10"/><path d="M100,290 Q140,250 174,240 M400,290 Q360,250 326,240" fill="none" stroke="#4A6B8A" stroke-width="5"/>
+    <rect x="200" y="196" width="100" height="12" fill="#4A6B8A"/><path d="M200,290 H300" stroke="#4A6B8A" stroke-width="10"/>
+    ${tower(176)}${tower(324)}</g>
+    <path d="M196,118 L186,74 L218,96 L250,62 L282,96 L314,74 L304,118 Z" fill="${G}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/><rect x="194" y="116" width="112" height="14" rx="3" fill="${R}" stroke="${K}" stroke-width="4"/>
+    ${[186, 250, 314].map((x, i) => `<circle cx="${x}" cy="${i === 1 ? 62 : 74}" r="7" fill="${G}" stroke="${K}" stroke-width="3"/>`).join('')}`; } },
 };
 
 async function main() {

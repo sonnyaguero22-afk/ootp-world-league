@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="39.6 78.7 420.7 420.7" width="500" height="500"><g id="art"><path d="M70,96 H430 V260 C430,366 350,432 250,470 C150,432 70,366 70,260 Z" fill="#111111" transform="translate(250 280) scale(1.05) translate(-250 -280)"></path><path d="M70,96 H430 V260 C430,366 350,432 250,470 C150,432 70,366 70,260 Z" fill="#A10D0D"></path>
+    <clipPath id="lb87shield"><path d="M92,170 H408 V262 C408,352 340,410 250,444 C160,410 92,352 92,262 Z"></path></clipPath>
+    <path d="M92,170 H408 V262 C408,352 340,410 250,444 C160,410 92,352 92,262 Z" fill="#FCE9D9"></path>
+    <g clip-path="url(#lb87shield)"><g transform="translate(250 300) scale(0.92) translate(-250 -262)"><rect x="60" y="140" width="380" height="330" fill="#F6B26B"></rect><rect x="60" y="140" width="380" height="70" fill="#E06633"></rect>
+      <path d="M110,320 L230,190 H270 L390,320 Z" fill="#3B2E2A" stroke="#111" stroke-width="5" stroke-linejoin="round"></path>
+      <path d="M236,192 C226,160 246,150 240,124 M264,192 C276,166 262,150 270,128" fill="none" stroke="#D62828" stroke-width="10" stroke-linecap="round"></path>
+      <path d="M244,194 L232,250 L246,240 L240,300 M258,194 L276,256 L262,248 L272,300" fill="none" stroke="#FF7A1A" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"></path>
+      <path d="M60,310 H440 V470 H60 Z" fill="#2F6FB8"></path></g></g>
+    <text x="250" y="150" font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="38" fill="#fff" text-anchor="middle" letter-spacing="4">MANAGUA</text><defs><path id="lb87shielda" d="M86,346 Q250,416 414,346"></path></defs>
+    <text font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="56" fill="#fff" text-anchor="middle" stroke="#A10D0D" stroke-width="10" paint-order="stroke" letter-spacing="1"><textPath href="#lb87shielda" startOffset="50%">Volcanes</textPath></text>
+    <text font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="56" fill="#fff" text-anchor="middle" stroke="#111111" stroke-width="4" paint-order="stroke" letter-spacing="1"><textPath href="#lb87shielda" startOffset="50%">Volcanes</textPath></text></g></svg>

@@ -586,5 +586,157 @@
  "riyadh_stallions_1885.png": [
   "#D8C18D",
   "#111111"
+ ],
+ "san_antonio_missions_1888.png": [
+  "#002E5F",
+  "#D5B079"
+ ],
+ "maracaibo_águilas_1888.png": [
+  "#111111",
+  "#20D0C6"
+ ],
+ "manchester_bees_1888.png": [
+  "#111111",
+  "#FFD100"
+ ],
+ "bangkok_elephants_1888.png": [
+  "#233F94",
+  "#E6E6E6"
+ ],
+ "munich_monks_1888.png": [
+  "#111111",
+  "#FFEA01"
+ ],
+ "naples_vesuvians_1888.png": [
+  "#1E1E9E",
+  "#F37A03"
+ ],
+ "accra_black_stars_1889.png": [
+  "#111111",
+  "#FCD116"
+ ],
+ "porto_dragões_1889.png": [
+  "#0A3A8C",
+  "#FFFFFF"
+ ],
+ "dubai_falcons_1889.png": [
+  "#D8C18D",
+  "#233F94"
+ ],
+ "washington_nationals_1890.png": [
+  "#AB0003",
+  "#11225B"
+ ],
+ "guadalajara_mariachis_1890.png": [
+  "#1E1E9E",
+  "#FFC001"
+ ],
+ "san_diego_padres_1890.png": [
+  "#2F241D",
+  "#FFC425"
+ ],
+ "monterrey_sultanes_1890.png": [
+  "#155918",
+  "#FFC001"
+ ],
+ "lisbon_caravels_1890.png": [
+  "#00613A",
+  "#D21034"
+ ],
+ "auckland_tuatara_1890.png": [
+  "#FFC001",
+  "#171775"
+ ],
+ "vienna_emperors_1890.png": [
+  "#FFE300",
+  "#203468"
+ ],
+ "rome_gladiators_1891.png": [
+  "#791730",
+  "#A1A9AD"
+ ],
+ "perth_heat_1891.png": [
+  "#E41E2D",
+  "#E6E6E6"
+ ],
+ "austin_bats_1892.png": [
+  "#4B2E83",
+  "#A1A9AD"
+ ],
+ "seattle_mariners_1892.png": [
+  "#0C2C56",
+  "#005C5C"
+ ],
+ "oklahoma_city_comets_1892.png": [
+  "#005DAA",
+  "#89D1F4"
+ ],
+ "houston_astros_1892.png": [
+  "#002D62",
+  "#EB6E1F"
+ ],
+ "prague_golems_1892.png": [
+  "#20D0C6",
+  "#0E4F4B"
+ ],
+ "managua_volcanes_1893.png": [
+  "#A10D0D",
+  "#111111"
+ ],
+ "mexico_city_diablos_rojos_1893.png": [
+  "#9B0101",
+  "#111111"
+ ],
+ "tokyo_swallos_1893.png": [
+  "#155918",
+  "#FFEA01"
+ ],
+ "lagos_lions_1893.png": [
+  "#233F94",
+  "#D8C18D"
+ ],
+ "philadelphia_phillies_1894.png": [
+  "#E81828",
+  "#003278"
+ ],
+ "minnesota_twins_1894.png": [
+  "#031F40",
+  "#E20E32"
+ ],
+ "athens_olympians_1894.png": [
+  "#CC202A",
+  "#203468"
+ ],
+ "fukuoka_hawks_1894.png": [
+  "#091F40",
+  "#EF4923"
+ ],
+ "manila_typhoons_1895.png": [
+  "#32939C",
+  "#1E1E9E"
+ ],
+ "san_juan_senadores_1896.png": [
+  "#1E1E9E",
+  "#C0C0C0"
+ ],
+ "miami_marlins_1896.png": [
+  "#00A3E0",
+  "#EF3340"
+ ],
+ "shanghai_dragons_1896.png": [
+  "#008CC1",
+  "#BE1E2D"
+ ],
+ "paris_musketeers_1896.png": [
+  "#002654",
+  "#ED2939"
+ ],
+ "cleveland_guardians_1897.png": [
+  "#E31937",
+  "#002B5C"
+ ],
+ "london_monarchs_1897.png": [
+  "#0B1F4B",
+  "#C8102E"
  ]
 }

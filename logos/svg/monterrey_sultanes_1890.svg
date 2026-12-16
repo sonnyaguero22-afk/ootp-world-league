@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="22.8 31.3 454.5 454.5" width="500" height="500"><g id="art"><circle cx="250" cy="200" r="160" fill="#155918" stroke="#FFC001" stroke-width="8"></circle>
+      <path d="M232,90 A62,62 0 1 0 292,170 A50,50 0 1 1 232,90 Z" fill="#FFC001" stroke="#111" stroke-width="4"></path><polygon points="300.0,92.0 305.4,106.5 320.9,107.2 308.8,116.9 312.9,131.8 300.0,123.2 287.1,131.8 291.2,116.9 279.1,107.2 294.6,106.5" fill="#FFC001"></polygon>
+      <path d="M96,300 L150,224 L190,250 L236,190 L268,232 L298,192 L350,250 L404,300 Z" fill="#6E8B5A" stroke="#111" stroke-width="5" stroke-linejoin="round"></path>
+      <path d="M236,190 L252,214 L268,232 L250,224 Z M298,192 L310,214 L290,212 Z" fill="#fff"></path><rect x="86" y="334" width="328" height="64" rx="10" fill="#FFC001" stroke="#111" stroke-width="6"></rect>
+    <text x="250" y="382" font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="46" fill="#155918" text-anchor="middle" letter-spacing="3">SULTANES</text>
+    <text x="250" y="470" font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="30" fill="#155918" text-anchor="middle" letter-spacing="4" stroke="#fff" stroke-width="6" paint-order="stroke">MONTERREY</text></g></svg>

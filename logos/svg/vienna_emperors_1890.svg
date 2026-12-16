@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="31.7 40.1 436.6 436.6" width="500" height="500"><g id="art"><path d="M90,60 H410 L400,250 C394,360 330,420 250,456 C170,420 106,360 100,250 Z" fill="#FFE300" transform="translate(250 251) scale(1.06) translate(-250 -251)"></path><path d="M90,60 H410 L400,250 C394,360 330,420 250,456 C170,420 106,360 100,250 Z" fill="#203468"></path>
+    <text x="250" y="124" font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="58" fill="#FFE300" text-anchor="middle" letter-spacing="14">WIEN</text>
+    <path d="M164,320 H336 V350 H164 Z" fill="#FFE300" stroke="#111" stroke-width="4"></path><circle cx="188" cy="335" r="7" fill="#B3202A"></circle><circle cx="220" cy="335" r="5" fill="#fff"></circle><circle cx="250" cy="335" r="7" fill="#B3202A"></circle><circle cx="280" cy="335" r="5" fill="#fff"></circle><circle cx="312" cy="335" r="7" fill="#B3202A"></circle>
+    <path d="M172,320 C160,250 190,200 232,190 V320 Z M328,320 C340,250 310,200 268,190 V320 Z" fill="#B3202A" stroke="#FFE300" stroke-width="6" stroke-linejoin="round"></path>
+    <path d="M232,320 V178 Q250,160 268,178 V320" fill="#FFE300" stroke="#111" stroke-width="4"></path>
+    <path d="M186,320 Q250,110 314,320" fill="none" stroke="#FFE300" stroke-width="8"></path><circle cx="250" cy="168" r="14" fill="#2E6DB4" stroke="#FFE300" stroke-width="5"></circle>
+    <path d="M250,154 V128 M238,140 H262" stroke="#FFE300" stroke-width="7" stroke-linecap="round"></path>
+    <text x="250" y="384" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="14" fill="#FFE300" text-anchor="middle" letter-spacing="3">EMPERORS · 1871</text></g></svg>

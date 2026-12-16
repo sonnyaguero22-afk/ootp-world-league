@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="41.6 43.1 436.8 436.8" width="500" height="500"><g id="art"><path d="M262,110 L470,60 V170 Z" fill="#F6D365" opacity="0.8"></path>
+    <path d="M232,290 L240,130 H260 L268,290 Z" fill="#F4F1EA" stroke="#002B5C" stroke-width="6" stroke-linejoin="round"></path><path d="M236.5,160 H263.5" stroke="#E31937" stroke-width="16"></path><path d="M234.5,200 H265.5" stroke="#E31937" stroke-width="16"></path><path d="M232.5,240 H267.5" stroke="#E31937" stroke-width="16"></path>
+    <rect x="234" y="98" width="32" height="32" fill="#F6D365" stroke="#002B5C" stroke-width="5"></rect><path d="M228,98 L250,74 L272,98 Z" fill="#E31937" stroke="#002B5C" stroke-width="5" stroke-linejoin="round"></path>
+    <path d="M150,290 H350" stroke="#002B5C" stroke-width="10" stroke-linecap="round"></path><path d="M110,306 q20,-8 40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0" fill="none" stroke="#4A90C8" stroke-width="5"></path>
+    <text x="250" y="390" font-family="DejaVu Serif, serif" font-style="italic" font-weight="bold" font-size="84" fill="#E31937" text-anchor="middle" stroke="#002B5C" stroke-width="12" paint-order="stroke" textLength="400" lengthAdjust="spacingAndGlyphs">Cleveland</text>
+    <path d="M70,410 Q260,432 440,400" fill="none" stroke="#002B5C" stroke-width="12" stroke-linecap="round"></path>
+    <text x="250" y="458" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="22" fill="#002B5C" text-anchor="middle" letter-spacing="6">GUARDIANS · 1871</text></g></svg>

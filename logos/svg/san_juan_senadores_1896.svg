@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="6.6 6.6 486.7 486.7" width="500" height="500"><g id="art"><polygon points="250,16 484,250 250,484 16,250" fill="#C0C0C0" stroke="#111" stroke-width="6" stroke-linejoin="round"></polygon>
+    <polygon points="250,34 466,250 250,466 34,250" fill="#1E1E9E"></polygon>
+    <clipPath id="lb98diamond"><polygon points="250,92 408,250 250,408 92,250"></polygon></clipPath>
+    <polygon points="250,92 408,250 250,408 92,250" fill="#EAF3FB" stroke="#C0C0C0" stroke-width="6"></polygon>
+    <g clip-path="url(#lb98diamond)"><g transform="translate(250 262) scale(0.9) translate(-250 -262)"><rect x="60" y="140" width="380" height="330" fill="#BFE1F6"></rect><path d="M60,300 H440 V470 H60 Z" fill="#2F6FB8"></path>
+      <path d="M150,300 L170,220 H330 L350,300 Z" fill="#C9B48A" stroke="#111" stroke-width="4" stroke-linejoin="round"></path>
+      <path d="M236,220 V170 H284 V220 Z" fill="#E8DCC0" stroke="#111" stroke-width="4"></path><path d="M228,170 Q260,130 292,170 Z" fill="#E8DCC0" stroke="#111" stroke-width="4"></path><circle cx="260" cy="132" r="6" fill="#E8DCC0" stroke="#111" stroke-width="3"></circle>
+      <rect x="252" y="184" width="16" height="22" rx="8" fill="#111"></rect>
+      <path d="M150,300 q20,-14 40,0 t40,0 t40,0 t40,0 t40,0" fill="none" stroke="#fff" stroke-width="5"></path>
+      <path d="M380,300 C384,250 376,210 366,186" stroke="#6B4A2A" stroke-width="8" fill="none"></path><path d="M366,186 q-40,-6 -60,14 M366,186 q-20,-30 -50,-30 M366,186 q20,-30 50,-24 M366,186 q36,4 50,30" fill="none" stroke="#2E7D32" stroke-width="10" stroke-linecap="round"></path></g></g>
+    <text x="250" y="80" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="18" fill="#fff" text-anchor="middle" letter-spacing="4">1871</text>
+    <text x="250" y="334" font-family="DejaVu Serif, serif" font-style="italic" font-weight="bold" font-size="66" fill="#C0C0C0" text-anchor="middle" stroke="#1E1E9E" stroke-width="10" paint-order="stroke">Senadores</text>
+    <path d="M96,352 Q250,382 404,352" fill="none" stroke="#1E1E9E" stroke-width="16" stroke-linecap="round"></path><path d="M96,352 Q250,382 404,352" fill="none" stroke="#C0C0C0" stroke-width="7" stroke-linecap="round"></path><text x="250" y="414" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="17" fill="#fff" text-anchor="middle" letter-spacing="1">SAN JUAN</text></g></svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="31.7 40.1 436.6 436.6" width="500" height="500"><g id="art"><path d="M90,60 H410 V230 C410,350 340,420 250,456 C160,420 90,350 90,230 Z" fill="#20D0C6" transform="translate(250 251) scale(1.06) translate(-250 -251)"></path><path d="M90,60 H410 V230 C410,350 340,420 250,456 C160,420 90,350 90,230 Z" fill="#0E4F4B"></path>
+    <text x="250" y="118" font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="52" fill="#20D0C6" text-anchor="middle" letter-spacing="14">PRAHA</text>
+    <path d="M140,360 V268 H162 V240 H184 V212 H206 V184 H228 V156 H272 V184 H294 V212 H316 V240 H338 V268 H360 V360 Z" fill="#B5653C" stroke="#111" stroke-width="5" stroke-linejoin="round"></path>
+    <path d="M162,268 H338" stroke="#111" stroke-width="2" opacity="0.5"></path><path d="M184,240 H316" stroke="#111" stroke-width="2" opacity="0.5"></path><path d="M206,212 H294" stroke="#111" stroke-width="2" opacity="0.5"></path><path d="M228,184 H272" stroke="#111" stroke-width="2" opacity="0.5"></path>
+    <rect x="200" y="280" width="100" height="56" rx="6" fill="#F1E6D2" stroke="#111" stroke-width="4"></rect>
+    <text x="250" y="322" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="40" fill="#0E4F4B" text-anchor="middle">אמת</text>
+    <path d="M166,340 V306 Q176,292 186,306 V340 Z" fill="#0E4F4B"></path><path d="M314,340 V306 Q324,292 334,306 V340 Z" fill="#0E4F4B"></path>
+    <text x="250" y="384" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="14" fill="#20D0C6" text-anchor="middle" letter-spacing="3">GOLEMS · 1871</text></g></svg>

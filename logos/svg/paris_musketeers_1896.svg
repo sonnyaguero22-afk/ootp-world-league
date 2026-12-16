@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="46.1 39.0 437.7 437.7" width="500" height="500"><g id="art"><path d="M140,128 C140,80 360,80 360,128 Z" fill="#002654" stroke="#111" stroke-width="5"></path><path d="M90,132 Q250,100 410,132 Q250,150 90,132 Z" fill="#002654" stroke="#111" stroke-width="5"></path>
+    <path d="M330,100 C350,60 400,40 440,50 C410,60 380,80 360,110 Z" fill="#ED2939" stroke="#111" stroke-width="4" stroke-linejoin="round"></path>
+    <path d="M100,140 H400 V290 C400,380 330,430 250,460 C170,430 100,380 100,290 Z" fill="#ED2939" transform="translate(250 251) scale(1.04) translate(-250 -251)"></path><path d="M100,140 H400 V290 C400,380 330,430 250,460 C170,430 100,380 100,290 Z" fill="#002654"></path>
+    <text x="250" y="192" font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="44" fill="#F4F1EA" text-anchor="middle" letter-spacing="12">PARIS</text>
+    <path d="M250,206 L262,250 L270,300 L300,372 H274 Q250,330 226,372 H200 L230,300 L238,250 Z" fill="none" stroke="#F4F1EA" stroke-width="6" stroke-linejoin="round"></path>
+    <path d="M232,300 H268 M240,250 H260 M210,346 H290" stroke="#F4F1EA" stroke-width="6"></path>
+    <path d="M120,320 L180,250 M380,320 L320,250" stroke="#C9C2B0" stroke-width="6" stroke-linecap="round"></path><path d="M110,330 l20,-4 l-4,20 Z M390,330 l-20,-4 l4,20 Z" fill="#ED2939"></path>
+    <text x="250" y="398" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="13" fill="#F4F1EA" text-anchor="middle" letter-spacing="1">MOUSQUETAIRES · 1871</text></g></svg>
