@@ -172,7 +172,7 @@ read('players', r => sbl.has(r.player_id)).forEach(p => {
     ...(NAMED.has(+p.player_id) ? { n: p.last_name.trim(), ootp: (p.first_name + ' ' + p.last_name).trim() } : { n: (p.first_name + ' ' + p.last_name).trim() }), nick: p.nick_name || undefined, born: p.date_of_birth, city: n(p.city_of_birth_id),
     nat: n(p.nation_id), bats: n(p.bats), thr: n(p.throws), pos: n(p.position), role: n(p.role),
     ht: n(p.height), wt: n(p.weight), ret: n(p.retired), team: n(p.team_id), lg: n(p.league_id), num: n(p.uniform_number),
-    hof: n(p.hall_of_fame), posBy: pos,
+    hof: n(p.hall_of_fame), hofY: n(p.inducted) || undefined, posBy: pos,
     oa: !n(p.retired) && value[p.player_id] ? value[p.player_id][0] : undefined, pot: !n(p.retired) && value[p.player_id] ? value[p.player_id][1] : undefined,
     draft: n(p.draft_year) ? [n(p.draft_year), n(p.draft_round), n(p.draft_overall_pick), n(p.draft_team_id)] : undefined,
   };

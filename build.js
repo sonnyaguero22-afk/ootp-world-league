@@ -88,6 +88,8 @@ D.rebrands = fs.existsSync(rb) ? JSON.parse(fs.readFileSync(rb, 'utf8')) : {}; d
 D.parkHist = {};
 const phDir = path.join(ROOT, 'data', 'parks');
 if (fs.existsSync(phDir)) fs.readdirSync(phDir).filter(f => f.endsWith('.json')).forEach(f => { const x = JSON.parse(fs.readFileSync(path.join(phDir, f), 'utf8')); D.parkHist[x.year] = x.parks; });
+// Halls of Fame: the league's (OOTP's) and each club's own (hof.js).
+D.hof = require('./hof')(D);
 D.built = new Date().toISOString();
 fs.writeFileSync(path.join(PUB, 'data.js'), 'window.D=' + JSON.stringify(D) + ';\n');
 fs.copyFileSync(path.join(ROOT, 'site', 'index.html'), path.join(PUB, 'index.html'));

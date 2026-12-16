@@ -26,6 +26,12 @@ h1{font:normal 30px/1.3 Georgia,"Linux Libertine",serif;border-bottom:1px solid 
 h2{font:normal 23px/1.3 Georgia,"Linux Libertine",serif;border-bottom:1px solid var(--line);margin:28px 0 8px;padding-bottom:2px;clear:left}
 h3{font-size:16px;margin:18px 0 6px}
 .sub{color:var(--muted);font-size:13px;margin-bottom:12px}
+.plaques{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px;margin:10px 0 18px}
+.plaque{background:linear-gradient(160deg,#b08d57,#7a5a2e);color:#fbf3e0;border:3px solid #5e4422;border-radius:6px;padding:12px 14px;box-shadow:inset 0 0 0 2px #d4b27a;font-family:Georgia,serif;font-size:13px}
+.plaque a{color:#fff3d6}.plaque p{margin:8px 0;line-height:1.45}
+.pq-top{display:flex;gap:10px;align-items:center}.pq-top img{background:#f6ecd5;border-radius:50%;padding:3px}
+.pq-n{font-size:17px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;text-decoration:none}.pq-c{font-size:11.5px;opacity:.9}
+.pq-y{font-size:11px;text-transform:uppercase;letter-spacing:.08em;opacity:.85;border-top:1px solid #d4b27a;padding-top:6px}
 .infobox{float:right;clear:right;width:300px;margin:0 0 16px 20px;border:1px solid var(--line);background:var(--soft);font-size:13px;padding:4px}
 .infobox th,.infobox td{padding:3px 6px;vertical-align:top;text-align:left}
 .infobox .ttl{text-align:center;font-size:16px;font-weight:700;padding:6px}
@@ -96,7 +102,7 @@ footer{color:var(--muted);font-size:12px;text-align:center;padding:20px}
 <body>
 <header><div class="top">
   <a class="brand" href="#home"><span id="lglogo"></span><span>Strawhat Baseball League<small>The league encyclopedia</small></span></a>
-  <nav><a href="#home">Main page</a><a href="#seasons">Seasons</a><a href="#teams">Teams</a><a href="#divisions">Divisions</a><a href="#logos">Logos</a><a href="#rivalries">Rivalries</a><a href="#ws">World Series</a><a href="#money">Finances</a><a href="#parks">Ballparks</a><a href="#storylines">Storylines</a><a href="#map">Map</a><a href="#timeline">Timeline</a><a href="#players">Players</a><a href="#awards">Awards</a><a href="#champions">Champions</a><a href="#records">Records</a></nav>
+  <nav><a href="#home">Main page</a><a href="#seasons">Seasons</a><a href="#teams">Teams</a><a href="#divisions">Divisions</a><a href="#logos">Logos</a><a href="#rivalries">Rivalries</a><a href="#ws">World Series</a><a href="#money">Finances</a><a href="#parks">Ballparks</a><a href="#storylines">Storylines</a><a href="#map">Map</a><a href="#timeline">Timeline</a><a href="#players">Players</a><a href="#awards">Awards</a><a href="#champions">Champions</a><a href="#hof">Hall of Fame</a><a href="#records">Records</a></nav>
   <div class="search"><input id="q" placeholder="Search players and teams" autocomplete="off"><div class="sugg" id="sugg" hidden></div></div>
 </div></header>
 <main id="main"></main>
@@ -426,7 +432,7 @@ function team(id) {
   const stars = D.awards.filter(a => a[6] === +id && ['mvp', 'cy', 'roy', 'reliever'].includes(a[3]) && a[4] === 1);
   const trades = D.trades.filter(x => x[1].includes(`team#${id}>`));
   page(`${esc(t.city)} ${esc(t.nick)}`, `From the ${LG} encyclopedia`, ib + `<p class="lede">${lede}</p>`
-    + toc([['ys', 'Season-by-season records'], ['ld', 'Franchise leaders'], ['hn', 'Honours'], ['aw', 'Award winners'], ['tr', 'Trades'], about && ['lg', 'Logo']].filter(Boolean))
+    + toc([['ys', 'Season-by-season records'], ['ld', 'Franchise leaders'], ['hn', 'Honours'], ['hf', 'Hall of Fame'], ['aw', 'Award winners'], ['tr', 'Trades'], about && ['lg', 'Logo']].filter(Boolean))
     + h2('ys', 'Season-by-season records') + table(['', 'Season', 'Division', 'W', 'L', 'Pct', 'Finish', 'RS', 'RA', 'Postseason', 'Manager'], ys.map(y => {
       const r = tSeason(id, y);
       return tr([`<a href="#team-${id}-${y}" class="mini">${crest(id, 34, y)}</a>`, `<a href="#team-${id}-${y}">${y}</a>`, dLink(r.sub, r.div, 18), [r.w], [r.l], [pct(r.w / (r.w + r.l))], ORD(r.pos), [r.rs], [r.ra], poResult(id, y), mLink(r.mgr)], r.champ ? 'champ' : r.po ? 'po' : '');
@@ -437,6 +443,7 @@ function team(id) {
     + box('Wins', lead(ptot, r => r[Q.w]), '') + box('Strikeouts', lead(ptot, r => r[Q.k]), '') + box('Saves', lead(ptot, r => r[Q.sv]), '')
     + box('ERA (150 IP)', lead(ptot, era, 'era', r => r[Q.outs] >= 450), 'era') + box('WAR (pitching)', lead(ptot, r => r[Q.war]), 'war') + `</div>`
     + h2('hn', 'Honours') + honours(id)
+    + h2('hf', 'Hall of Fame') + ((HOF.teams[id] || []).length ? `<p>${hofGalleryText(+id)} See the ${clubHofLink(+id)}.</p>` + table(['Player', 'Pos', 'Inducted', 'With the club', 'Club WAR', ''], HOF.teams[id].map(e => tr([pLink(e.p), POS[P[e.p].pos], e.y, `${e.from}–${e.to}`, [e.war.toFixed(1)], HOF_OF[e.p] ? `League ${hofLink(HOF_OF[e.p].y, 'Hall of Fame ' + HOF_OF[e.p].y)}` : '']))) : `<p>No player has yet been inducted into the ${clubHofLink(+id)}.</p>`) + (() => { const l = HOF.league.filter(e => e.team === +id); return l.length ? `<p>League <a href="#hof">Hall of Famers</a> with the ${esc(t.nick)} as their primary club: ${list(l.map(e => `${pLink(e.p)} (${e.y})`))}.</p>` : ''; })()
     + (prospects(id, 1).length ? h2('pw', 'Players to watch') + `<p class="muted" style="font-size:13px">The organization's best prospects aged 23 and under, on the 20–80 scouting scale. <a href="#watch">League-wide list</a>.</p>` + table(PROSPECT_HEAD, prospectRows(prospects(id, 5))) : '')
     + h2('aw', 'Award winners') + (stars.length ? `<ul>${stars.sort((a, b) => a[1] - b[1]).map(a => `<li>${yLink(a[1])} — ${pLink(a[0])}, ${aLink(a[3])}</li>`).join('')}</ul>` : '<p>None yet.</p>')
     + h2('tr', 'Trades') + tradeList(trades)
@@ -465,7 +472,9 @@ function player(id) {
   if (ys.length) lede += `${p.ret ? 'He played' : 'He has played'} ${plural(ys.length, 'season')} in the ${LG}${ys.length > 1 ? ` (${yLink(ys[0])}–${yLink(ys[ys.length - 1])})` : ` (${yLink(ys[0])})`}${teamsPlayed.length > 1 ? ` for ${plural(teamsPlayed.length, 'team')}` : ''}. `;
   if (pitcher && qt) lede += `He has a career record of ${qt[Q.w]}–${qt[Q.l]} with a ${f2(era(qt))} earned run average, ${qt[Q.k]} strikeouts${qt[Q.sv] ? ` and ${qt[Q.sv]} saves` : ''} in ${ip(qt[Q.outs])} innings. `;
   else if (bt) lede += `He has a career batting average of ${pct(avg(bt))} with ${bt[B.hr]} home runs, ${bt[B.rbi]} runs batted in and ${bt[B.sb]} stolen bases. `;
-  if (honor.length) lede += `His honors include ${list(honor.map(([k, xs]) => k === 'allstar' ? (xs.length > 1 ? `${num(xs.length)} ${aLink(k, 'All-Star')} selections` : `an ${aLink(k, 'All-Star')} selection in ${asgLink(xs[0][1], xs[0][1])}`) : k === 'ring' ? (xs.length > 1 ? `${num(xs.length)} ${aLink(k, 'championships')}` : `the ${yLink(xs[0][1])} ${aLink(k, 'championship')}`) : xs.length > 1 ? `${num(xs.length)} ${aLink(k)} awards` : `the ${yLink(xs[0][1])} ${aLink(k)} award`))}.`;
+  if (honor.length) lede += `His honors include ${list(honor.map(([k, xs]) => k === 'allstar' ? (xs.length > 1 ? `${num(xs.length)} ${aLink(k, 'All-Star')} selections` : `an ${aLink(k, 'All-Star')} selection in ${asgLink(xs[0][1], xs[0][1])}`) : k === 'ring' ? (xs.length > 1 ? `${num(xs.length)} ${aLink(k, 'championships')}` : `the ${yLink(xs[0][1])} ${aLink(k, 'championship')}`) : xs.length > 1 ? `${num(xs.length)} ${aLink(k)}${/award$/i.test(awardName(k)) ? 's' : ' awards'}` : `the ${yLink(xs[0][1])} ${aLink(k)}${/award$/i.test(awardName(k)) ? '' : ' award'}`))}. `;
+  if (HOF_OF[id]) lede += `He was elected to the <a href="#hof">${LG} Hall of Fame</a> in ${hofLink(HOF_OF[id].y, HOF_OF[id].y)}. `;
+  else if (CLUBHOF_OF[id]) lede += `He is a member of the ${list(CLUBHOF_OF[id].map(([t]) => clubHofLink(t, `${esc(nick(t))} Hall of Fame`)))}. `;
   const draft = p.draft ? `${D.seasons[p.draft[0]] ? yLink(p.draft[0]) : p.draft[0]}, round ${p.draft[1]}${p.draft[2] ? `, pick ${p.draft[2]}` : ''}${T[p.draft[3]] ? ` by ${tLink(p.draft[3])}` : ''}` : '';
   const ib = infobox(esc(p.n), curT ? logo(curT, 80) : '', [
     ['§', esc(curT ? tName(curT) : p.ret ? 'Retired' : farm ? `${farm[0][0]} (${LEVEL[farm[0][2]]})` : 'Free agent')], ['Position', POS[p.pos] + (pitcher ? { 11: ' (starter)', 12: ' (reliever)', 13: ' (closer)' }[p.role] || '' : '')],
@@ -478,6 +487,9 @@ function player(id) {
     relativesOf(id).length && ['§', 'Relatives'], relativesOf(id).length && ['', relativesOf(id).map(([o, r]) => `${pLink(o)} (${r})`).join('<br>') + (familyOf(id) ? `<br><a href="#family-${familyOf(id).slug}">The ${esc(familyOf(id).name)} family</a>` : '')],
     !p.ret && p.pot && ageOf(id) <= 25 && ['Scouting', `Now ${p.oa}, potential ${p.pot} <span class="muted">(20–80)</span>`],
     teamsPlayed.length && ['§', 'Teams'], teamsPlayed.length && ['', teamsPlayed.map(t => tLink(t)).join('<br>')],
+    (HOF_OF[id] || CLUBHOF_OF[id]) && ['§', HOF_OF[id] ? `Member of the <a href="#hof">${LG} Hall of Fame</a>` : 'Club halls of fame'],
+    HOF_OF[id] && ['Induction', hofLink(HOF_OF[id].y, HOF_OF[id].y)],
+    CLUBHOF_OF[id] && [HOF_OF[id] ? 'Club halls' : '', CLUBHOF_OF[id].map(([t, e]) => `${clubHofLink(t)} (${e.y})`).join('<br>')],
     honor.length && ['§', 'Career highlights'], honor.length && ['', honor.map(([k, xs]) => `${xs.length > 1 ? xs.length + '× ' : ''}${aLink(k, k === 'ring' ? 'Champion' : undefined)} (${xs.map(x => k === 'allstar' ? asgLink(x[1], x[1]) : yLink(x[1])).join(', ')})`).join('<br>')],
   ]);
   const batTable = rows => table(['Year', 'Team', 'Lg', 'G', 'PA', 'AB', 'R', 'H', '2B', '3B', 'HR', 'RBI', 'SB', 'BB', 'SO', 'AVG', 'OBP', 'SLG', 'WAR'],
@@ -1541,7 +1553,7 @@ function playerBio(id) {
     Object.entries(reached).forEach(([w, xs], i) => {
       const ws = w + (w === 'stolen base' ? 's' : 's');
       leg.push(i === 0 ? `${S(true)} ${pitcher && w === 'win' ? 'won' : 'collected'} his ${list(xs.map(([n, y], j) => `${j ? 'his ' : ''}${ORDN(n)}${j ? '' : ' ' + (w === 'win' ? 'game' : w)} in ${yLink(y)}`))}.`
-        : `${cap(S())} passed ${list(xs.map(([n, y], j) => `${n.toLocaleString()}${j ? '' : ' ' + ws} in ${yLink(y)}`))}.`);
+        : `${cap(S())} ${i === 1 ? 'passed' : 'reached'} ${list(xs.map(([n, y], j) => `${n.toLocaleString()}${j ? '' : ' ' + ws} in ${yLink(y)}`))}.`);
     });
     const tw = tc.war[id] || 0, wr = rankIn(tc.war, id, v => v || 0), rkTxt = [];
     const rk = (obj, f, w) => { const r = rankIn(obj, id, f); if (r && r <= 25) rkTxt.push(r === 1 ? `first in ${w}` : `${ORDW(r)} in ${w}`); };
@@ -1567,6 +1579,10 @@ function playerBio(id) {
     } else if (rings.length) leg.push(`${cap(S())} won ${rings.length > 1 ? `${num(rings.length)} championships` : 'a championship'}: ${list(rings.map(y => `${yLink(y)} with the ${tsLink(aws.find(a => a[3] === 'ring' && a[1] === y)[6], y)}`))}.`);
     const hc = stints.find(s => { const c = D.cities[p.city]; return c && T[s.t] && c[0] === T[s.t].city && c[2] === T[s.t].nation; });
     if (hc) leg.push(`He played for his hometown club, the ${tLink(hc.t)}.`);
+    const hf = HOF_OF[id], ch = (CLUBHOF_OF[id] || []).filter(([t]) => !statues(t).some(e => e.p === +id)), sts = (CLUBHOF_OF[id] || []).filter(([t]) => statues(t).some(e => e.p === +id));
+    if (hf) leg.push(`${cap(S())} was elected to the <a href="#hof">Hall of Fame</a> in ${hofLink(hf.y, hf.y)}${hf.team ? `, with the ${esc(nick(hf.team))} as his primary club` : ''}.`);
+    if (sts.length) leg.push(`${sts.map(([t]) => `The ${esc(nick(t))} put up a statue of him at ${parkLink(t)}`).join(', and ')}, and his plaque hangs in ${list(sts.map(([t]) => `the ${clubHofLink(t)}`))}.`);
+    if (ch.length) leg.push(`${cap(S())} ${sts.length ? 'is also honored in' : 'was inducted into'} ${list(ch.map(([t, e]) => `the ${clubHofLink(t)} (${e.y})`))}.`);
     const lastY = sblYears[sblYears.length - 1];
     leg.push(p.ret ? `${cap(S())} played his last ${LG} season in ${yLink(lastY)}${ageIn(lastY) ? `, at ${ageIn(lastY)}` : ''}, after ${plural(sblYears.length, 'season')} in the league.`
       : `${ageIn(D.league.year) >= 38 ? `Still playing at ${ageIn(D.league.year)}, ${S()}` : `${cap(S())}`} is active${T[p.team] ? ` with the ${tLink(p.team)}` : ''}${ageIn(D.league.year) >= 38 ? '' : `, at ${ageIn(D.league.year)}`}.`);
@@ -1784,6 +1800,7 @@ function park(k) {
     + h2('pf', 'Park factors') + table(['', 'All', 'vs. left-handers', 'vs. right-handers'], [tr(['Batting average', [pk.f.avg.toFixed(3)], [pk.f.avgL.toFixed(3)], [pk.f.avgR.toFixed(3)]]), tr(['Home runs', [pk.f.hr.toFixed(3)], [pk.f.hrL.toFixed(3)], [pk.f.hrR.toFixed(3)]]), tr(['Doubles', [pk.f.d.toFixed(3)], '', '']), tr(['Triples', [pk.f.t.toFixed(3)], '', ''])])
     + h2('wx', 'Weather') + table(['', ...MONTHS3], [tr(['Temperature (°F)', ...pk.temp.map(v => [v])]), tr(['Rainy days', ...pk.rain.map(v => [v])])])
     + (rs.length ? h2('at', 'Attendance') + barChart(rs.map(r => [r[0], r[FI.att]]), x => x.toLocaleString(), { title: 'Season attendance', color: '#2a7f62' }) : '')
+    + (t && (HOF.teams[t] || []).length ? h2('mo', 'Monuments') + `<p>${hofGalleryText(t)} See the ${clubHofLink(t)}.</p>` : '')
     + (t && parkEras(t).length > 1 ? h2('hi', 'History') + table(['Seasons', 'Ballpark', 'Capacity'], parkEras(t).map(e => tr([`${e.from}–${e.to}`, esc(e.name), [e.cap.toLocaleString()]]))) : '')
     + h2('sa', 'See also') + `<ul><li><a href="#parks">${LG} ballparks</a></li>${t ? `<li>${tLink(t)}</li><li><a href="#money-${t}">${esc(T[t].nick)} finances</a></li>` : ''}</ul>`);
 }
@@ -1792,11 +1809,114 @@ function park(k) {
 INDEX.push(...[...DERBY_NATIONS.map(n => [derbyName(n), `#derby-${n}`, 'Derby']), ...FAMILIES.map(f => [`${f.name} family`, `#family-${f.slug}`, 'Family'])].map(x => Object.assign(x, { k: norm(x[0]) })));
 
 // ---------- router ----------
+// ---------- Halls of Fame: the league's (OOTP's vote) and each club's own (hof.js, from the numbers) ----------
+const HOF = D.hof || { league: [], teams: {} };
+const HOF_OF = Object.fromEntries(HOF.league.map(e => [e.p, e]));
+const CLUBHOF_OF = {}; Object.entries(HOF.teams).forEach(([t, l]) => l.forEach(e => { (CLUBHOF_OF[e.p] ||= []).push([+t, e]); }));
+const HOF_YEARS = [...new Set(HOF.league.map(e => e.y))].sort((a, b) => a - b);
+const hofLink = (y, text) => `<a href="#hof-${y}">${text || `Class of ${y}`}</a>`;
+const clubHofLink = (t, text) => `<a href="#clubhof-${t}">${text || `${esc(nick(t))} Hall of Fame`}</a>`;
+const WORDN = n => n <= 10 ? ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten'][n] : n.toLocaleString();
+// Who stands in bronze at the club's park (hof.js decides).
+const statues = t => (HOF.teams[t] || []).filter(e => e.statue);
+// A plaque's text, written from the numbers like a real Hall of Fame plaque: the clubs, then a few lines of the career.
+function plaqueLines(id, onlyT) {
+  const p = P[id], pitcher = p.pos === 1, rows = (pitcher ? sblPit(id) : sblBat(id)).filter(r => !onlyT || r[1] === onlyT);
+  const ys = [...new Set(rows.map(r => r[0]))].sort((a, b) => a - b), aws = awardsOf(id).filter(a => !onlyT || a[6] === onlyT), out = [];
+  if (!rows.length) return out;
+  const t = pitcher ? qTot(rows) : bTot(rows);
+  out.push(pitcher ? `Won ${t[Q.w].toLocaleString()} games with a ${f2(era(t))} ERA and ${t[Q.k].toLocaleString()} strikeouts${t[Q.sv] >= 50 ? `, saving ${t[Q.sv]}` : ''} over ${plural(ys.length, 'season')}${onlyT ? ` with the ${esc(nick(onlyT))}` : ''}.`
+    : `Hit ${pct(avg(t))} with ${t[B.h].toLocaleString()} hits${t[B.hr] >= 25 ? `, ${t[B.hr]} home runs` : ''}${t[B.sb] >= 100 ? ` and ${t[B.sb]} stolen bases` : ''} over ${plural(ys.length, 'season')}${onlyT ? ` with the ${esc(nick(onlyT))}` : ''}.`);
+  const big = k => aws.filter(a => a[3] === k && a[4] === 1).map(a => a[1]);
+  const hon = [];
+  ['mvp', 'cy', 'roy', 'reliever'].forEach(k => { const w = big(k); if (w.length) hon.push(`${w.length > 1 ? `${cap(WORDN(w.length))}-time ` : ''}${awardName(k)} (${w.join(', ')})`); });
+  const as = aws.filter(a => a[3] === 'allstar').length, gl = aws.filter(a => a[3] === 'glove').length, sl = aws.filter(a => a[3] === 'slugger').length;
+  if (as) hon.push(as > 1 ? `${cap(WORDN(as))}-time All-Star` : 'All-Star');
+  if (gl) hon.push(`${gl > 1 ? `${cap(WORDN(gl))}-time ` : ''}${awardName('glove')} winner`);
+  if (sl) hon.push(`${sl > 1 ? `${cap(WORDN(sl))}-time ` : ''}${awardName('slugger')}`);
+  if (hon.length) out.push(hon.join('. ') + '.');
+  const rings = aws.filter(a => a[3] === 'ring').map(a => a[1]);
+  if (rings.length) out.push(`${rings.length > 1 ? `Won ${WORDN(rings.length)} championships` : 'Won the championship'} (${rings.join(', ')}).`);
+  if (!onlyT) {
+    const tc = careerTables(), first = [];
+    const r1 = (obj, f, w) => { if (rankIn(obj, id, f) === 1) first.push(w); };
+    if (pitcher && tc.qt[id]) { r1(tc.qt, r => r?.[Q.w], 'wins'); r1(tc.qt, r => r?.[Q.k], 'strikeouts'); }
+    if (!pitcher && tc.bt[id]) { r1(tc.bt, r => r?.[B.h], 'hits'); r1(tc.bt, r => r?.[B.hr], 'home runs'); r1(tc.bt, r => r?.[B.sb], 'stolen bases'); }
+    if (rankIn(tc.war, id, v => v || 0) === 1) first.push('wins above replacement');
+    if (first.length) out.push(`The league's career leader in ${list(first)}.`);
+  }
+  return out;
+}
+function plaque(id, t) {
+  const p = P[id], e = t ? (HOF.teams[t] || []).find(x => x.p === +id) : HOF_OF[id];
+  const clubs = t ? [[t, e.from, e.to]] : (() => { const s = []; [...sblBat(id), ...sblPit(id)].sort((a, b) => a[0] - b[0]).forEach(r => { const l = s[s.length - 1]; if (l && l[0] === r[1]) l[2] = r[0]; else if (!s.some(x => x[0] === r[1] && x[2] >= r[0])) s.push([r[1], r[0], r[0]]); }); return s; })();
+  const crestT = t || e?.team;
+  return `<div class="plaque"><div class="pq-top">${crestT ? logo(crestT, 44, e?.y) : ''}<div><a class="pq-n" href="#p-${id}">${esc(p.n)}</a><div class="pq-c">${clubs.map(([c, a, b]) => `${esc(tName(c, b))}, ${a}${b > a ? '–' + b : ''}`).join(' · ')}</div></div></div>`
+    + `<p>${plaqueLines(id, t).join(' ')}</p><div class="pq-y">${t ? `Inducted into the ${esc(nick(t))} Hall of Fame, ${e.y}` : `Inducted ${e.y}`}</div></div>`;
+}
+const hofKey = id => { const p = P[id], pitcher = p.pos === 1, t = pitcher ? qTot(sblPit(id)) : bTot(sblBat(id)); return pitcher ? `${t[Q.w]}–${t[Q.l]}, ${f2(era(t))} ERA, ${t[Q.k].toLocaleString()} K` : `${pct(avg(t))}, ${t[B.h].toLocaleString()} H, ${t[B.hr]} HR, ${t[B.sb]} SB`; };
+function hofIndex() {
+  const L = HOF.league, byClub = {}; L.forEach(e => { if (e.team) (byClub[e.team] ||= []).push(e); });
+  const clubs = Object.entries(byClub).sort((a, b) => b[1].length - a[1].length);
+  const tc = careerTables(), nPitch = L.filter(e => P[e.p].pos === 1).length;
+  const lede = `The <b>${esc(D.league.name)} Hall of Fame</b> honors the greatest players in ${LG} history. Members are elected by a vote each winter, from among players retired at least a few seasons; the first class was elected in ${HOF_YEARS[0] ? yLink(HOF_YEARS[0]) : '—'}. `
+    + `Through ${LAST} it has ${plural(L.length, 'member')} from ${plural(HOF_YEARS.length, 'class', 'classes')}: ${WORDN(L.length - nPitch)} position ${L.length - nPitch === 1 ? 'player' : 'players'} and ${WORDN(nPitch)} ${nPitch === 1 ? 'pitcher' : 'pitchers'}. `
+    + (L.length >= 8 && nPitch / L.length >= 0.75 ? `The voters have favored pitchers: ${WORDN(nPitch)} of the ${WORDN(L.length)} members pitched, a mark of how the game was played in its early decades. ` : '')
+    + (clubs.length ? `The ${tLink(+clubs[0][0])} claim the most members as their primary club (${clubs[0][1].length}). ` : '')
+    + `Each club also keeps its own hall for its greats; see <a href="#clubhof">club halls of fame</a>.`;
+  const best = L.slice().sort((a, b) => (tc.war[b.p] || 0) - (tc.war[a.p] || 0))[0];
+  const ib = infobox(`${esc(D.league.abbr)} Hall of Fame`, D.logos.includes(D.league.logo) ? `<img src="${logoSrc(D.league.logo, 120)}" width="120" height="120" alt="">` : '', [['Established', HOF_YEARS[0] || '—'], ['Members', L.length], ['Classes', HOF_YEARS.length], HOF_YEARS.length && ['Latest class', hofLink(HOF_YEARS[HOF_YEARS.length - 1], HOF_YEARS[HOF_YEARS.length - 1])], best && ['Greatest by WAR', `${pLink(best.p)} (${(tc.war[best.p] || 0).toFixed(1)})`], ['Club halls', `<a href="#clubhof">${Object.keys(HOF.teams).length} clubs, ${sum(Object.values(HOF.teams), l => l.length)} members</a>`]]);
+  page('Hall of Fame', `From the ${LG} encyclopedia`, ib + `<p class="lede">${lede}</p>`
+    + toc([['cl', 'Classes'], ['mb', 'Members'], ['bc', 'By club'], ['sa', 'See also']])
+    + h2('cl', 'Classes') + `<ul>${HOF_YEARS.slice().reverse().map(y => `<li>${hofLink(y)}: ${list(L.filter(e => e.y === y).map(e => pLink(e.p)))}</li>`).join('')}</ul>`
+    + h2('mb', 'Members') + table(['Player', 'Pos', 'Inducted', 'Primary club', 'Seasons', 'WAR', 'Career'], L.slice().sort((a, b) => b.y - a.y || (tc.war[b.p] || 0) - (tc.war[a.p] || 0)).map(e => { const ys = yearsIn(e.p); return tr([pLink(e.p), POS[P[e.p].pos], hofLink(e.y, e.y), e.team ? tLink(e.team) : '', `${ys[0]}–${ys[ys.length - 1]}`, [(tc.war[e.p] || 0).toFixed(1)], hofKey(e.p)]); }))
+    + h2('bc', 'By club') + `<p class="muted" style="font-size:13px">Members by the club they gave the most WAR.</p>` + table(['Club', 'Members', ''], clubs.map(([t, l]) => tr([tLink(+t), [l.length], list(l.map(e => pLink(e.p)))])))
+    + h2('sa', 'See also') + `<ul><li><a href="#clubhof">Club halls of fame</a></li><li><a href="#awards">Awards</a></li><li><a href="#records">Records</a></li></ul>`);
+}
+function hofClass(y) {
+  y = +y; const l = HOF.league.filter(e => e.y === y); if (!l.length) return notFound();
+  const i = HOF_YEARS.indexOf(y), prev = HOF_YEARS[i - 1], next = HOF_YEARS[i + 1];
+  const lede = `The <b>${y} class</b> of the ${esc(D.league.name)} Hall of Fame ${l.length === 1 ? 'was a single player' : `had ${WORDN(l.length)} members`}: ${list(l.map(e => `${pLink(e.p)}${e.team ? ` of the ${tLink(e.team, null)}` : ''}`))}. ${i === 0 ? 'It was the first class elected.' : ''}`;
+  const ib = infobox(`Hall of Fame class of ${y}`, '', [['Inducted', l.length], ['Season', yLink(y)], prev && ['Preceded by', hofLink(prev, prev)], next && ['Succeeded by', hofLink(next, next)]]);
+  page(`Hall of Fame class of ${y}`, `<a href="#hof">${LG} Hall of Fame</a>`, ib + `<p class="lede">${lede}</p>` + h2('pq', 'Plaques') + `<div class="plaques">${l.map(e => plaque(e.p)).join('')}</div>`
+    + h2('sa', 'See also') + `<ul><li><a href="#hof">${LG} Hall of Fame</a></li>${prev ? `<li>${hofLink(prev)}</li>` : ''}${next ? `<li>${hofLink(next)}</li>` : ''}</ul>`);
+}
+// The club's hall at its ballpark: a gallery of plaques, statues of its greatest, moved along when the club moves.
+function hofGalleryText(t) {
+  const l = HOF.teams[t] || []; if (!l.length) return '';
+  // Parks by name (a capacity change is the same park); a statue unveiled at an older park moves to the new one.
+  const parks = []; parkEras(t).forEach(e => { const x = parks[parks.length - 1]; if (x && x.name === e.name) x.to = e.to; else parks.push({ ...e }); });
+  const now = parks[parks.length - 1], st = statues(t).sort((a, b) => a.y - b.y);
+  const parkName = now ? esc(now.name) : esc(T[t].park), at = y => parks.find(x => x.from <= y && x.to >= y) || parks[0];
+  let s = `The ${esc(nick(t))} Hall of Fame gallery at ${PARK_OF[t] ? `<a href="#park-${PARK_OF[t]}">${parkName}</a>` : parkName} holds ${l.length === 1 ? 'one plaque' : `${WORDN(l.length)} plaques`}. `;
+  if (st.length) s += `${st.length === 1 ? `A statue of ${pLink(st[0].p)} stands` : `Statues of ${list(st.map(e => pLink(e.p)))} stand`} at the main gate${st.length === 1 ? `, unveiled in ${st[0].y}` : `, unveiled in ${list(st.map(e => String(e.y)))}`}. `;
+  const moved = st.filter(e => now && at(e.y) && at(e.y).name !== now.name);
+  if (moved.length) s += `${moved.length === 1 ? 'The statue was' : 'They were'} moved from ${esc(at(moved[0].y).name)} when ${parkName} opened in ${now.from}, along with the plaques. `;
+  return s.trim();
+}
+function clubHofIndex() {
+  const ts = Object.keys(T).sort((a, b) => (HOF.teams[b]?.length || 0) - (HOF.teams[a]?.length || 0) || tName(a).localeCompare(tName(b)));
+  const n = sum(Object.values(HOF.teams), l => l.length);
+  page('Club halls of fame', `From the ${LG} encyclopedia`, `<p class="lede">Every ${LG} club keeps its own Hall of Fame, as real clubs do, with a gallery at its ballpark and statues of its greatest players. Membership follows the numbers: ${HOF.rule ? `${HOF.rule.MIN_SEASONS} or more seasons with the club and ${HOF.rule.CLUB_WAR}+ WAR there, ${HOF.rule.AWARD_WAR}+ with a Most Valuable Player or ${esc(awardName('cy'))} won for the club, or a league <a href="#hof">Hall of Famer</a> honored by his primary club. A player goes in ${WORDN(HOF.rule.WAIT)} seasons after his last, or when the league elects him` : ''}. Through ${LAST}, ${plural(Object.keys(HOF.teams).length, 'club')} have honored ${plural(n, 'player')}.</p>`
+    + table(['Club', 'Members', 'First class', 'Greatest member', 'Club WAR'], ts.map(t => { const l = HOF.teams[t] || [], g = l.slice().sort((a, b) => b.war - a.war)[0]; return tr([tLink(t), [l.length ? clubHofLink(t, l.length) : 0], l.length ? l[0].y : '', g ? pLink(g.p) : '', g ? [g.war.toFixed(1)] : '']); })));
+}
+function clubHof(t) {
+  if (!T[t]) return notFound(); t = +t;
+  const l = HOF.teams[t] || [], st = statues(t), years = [...new Set(l.map(e => e.y))];
+  const lede = `The <b>${esc(T[t].city)} ${esc(T[t].nick)} Hall of Fame</b> honors the club's greatest players. ${l.length ? `Through ${LAST} it has ${plural(l.length, 'member')}, the first ${l.filter(e => e.y === l[0].y).length > 1 ? 'class' : 'of them'} inducted in ${l[0].y}. ${hofGalleryText(t)}` : `No player has yet met the mark for the club's hall: ${HOF.rule ? `${HOF.rule.MIN_SEASONS} seasons and ${HOF.rule.CLUB_WAR} WAR with the club` : ''}.`}`;
+  const ib = infobox(`${esc(nick(t))} Hall of Fame`, crest(t, 100), [['Club', tLink(t)], ['Members', l.length], l.length && ['First class', l[0].y], st.length && ['Statues', list(st.map(e => pLink(e.p)))], PARK_OF[t] && ['Gallery', parkLink(t)]]);
+  page(`${esc(T[t].city)} ${esc(T[t].nick)} Hall of Fame`, `<a href="#clubhof">Club halls of fame</a>`, ib + `<p class="lede">${lede}</p>`
+    + (l.length ? h2('mb', 'Members') + table(['Player', 'Pos', 'Inducted', 'With the club', 'Seasons', 'Club WAR', 'League Hall of Fame'], l.map(e => tr([pLink(e.p), POS[P[e.p].pos], e.y, `${e.from}–${e.to}`, [e.seasons], [e.war.toFixed(1)], HOF_OF[e.p] ? hofLink(HOF_OF[e.p].y, HOF_OF[e.p].y) : ''])))
+      + years.map(y => h2('c' + y, `Class of ${y}`) + `<div class="plaques">${l.filter(e => e.y === y).map(e => plaque(e.p, t)).join('')}</div>`).join('') : '')
+    + h2('sa', 'See also') + `<ul><li>${tLink(t)}</li><li><a href="#clubhof">Club halls of fame</a></li><li><a href="#hof">${LG} Hall of Fame</a></li></ul>`);
+}
+INDEX.push(...[['Hall of Fame', '#hof', `${LG} Hall of Fame`, 1], ['Club halls of fame', '#clubhof', 'Hall of Fame', 1], ...HOF_YEARS.map(y => [`Hall of Fame class of ${y}`, `#hof-${y}`, 'Hall of Fame']), ...Object.keys(HOF.teams).map(t => [`${tName(t)} Hall of Fame`, `#clubhof-${t}`, 'Hall of Fame'])].map(x => Object.assign(x, { k: norm(x[0]) })));
+
 function route() {
   const h = location.hash.slice(1) || 'home';
   const [k, ...rest] = h.split('-'), v = rest.join('-');
   try {
-    ({ home, seasons: seasonsIndex, teams: teamsIndex, logos: logosIndex, rivalries: rivalriesIndex, divisions: () => divisionsIndex(), managers: managersIndex, nations: nationsIndex, derbies: derbiesIndex, watch: watchIndex, families: familiesIndex, storylines, timeline, map: () => worldMap(), allstar: allStarIndex, ws: wsIndex, money: moneyIndex, parks: parksIndex, players: playersIndex, awards: awardsIndex, champions, records }[h] || (() => {
+    ({ home, seasons: seasonsIndex, teams: teamsIndex, logos: logosIndex, rivalries: rivalriesIndex, divisions: () => divisionsIndex(), managers: managersIndex, hof: hofIndex, clubhof: clubHofIndex, nations: nationsIndex, derbies: derbiesIndex, watch: watchIndex, families: familiesIndex, storylines, timeline, map: () => worldMap(), allstar: allStarIndex, ws: wsIndex, money: moneyIndex, parks: parksIndex, players: playersIndex, awards: awardsIndex, champions, records }[h] || (() => {
       if (k === 'season') return season(+v);
       if (k === 'team' && v.endsWith('-logo')) { team(v.slice(0, -5)); const el = document.getElementById('lg'); if (el) el.scrollIntoView(); return; }
       if (k === 'team' && /^\d+-\d{4}$/.test(v)) { const [tid, yy] = v.split('-'); return teamSeason(tid, +yy); }
@@ -1811,6 +1931,8 @@ function route() {
       if (k === 'ws') return worldSeries(v);
       if (k === 'money') return teamMoney(v);
       if (k === 'park') return park(v);
+      if (k === 'hof') return hofClass(v);
+      if (k === 'clubhof') return clubHof(v);
       if (k === 'map') return worldMap(v);
       if (k === 'family') return family(v);
       if (k === 'nation') return nation(v);

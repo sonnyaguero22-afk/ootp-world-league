@@ -10,7 +10,8 @@ const path = require('path');
 const read = f => JSON.parse(fs.readFileSync(path.join(__dirname, 'data', f), 'utf8'));
 const plan = read('stadium-plan.json');
 const rebrands = read('rebrands.json');
-const { teams, seasons } = read('sbl.json');
+const sbl = read('sbl.json'), { teams, seasons } = sbl;
+const halls = require('./hof')(sbl).teams;
 const last = Math.max(...Object.keys(seasons).map(Number));
 const club = id => `${teams[id].city} ${teams[id].nick}`;
 const png = f => fs.existsSync(path.join(__dirname, 'logos', 'png', f));
@@ -26,7 +27,9 @@ for (const [id, p] of Object.entries(plan)) {
     if (e.park && e.park !== name) change.name = name = e.park;
     if (e.capacity && e.capacity !== cap) change.capacity = cap = e.capacity;
     if (!Object.keys(change).length) continue;
-    season(e.year).parks.push({ team: +id, club: club(id), type: e.type, park: name, capacity: cap, ...change.name ? { rename: true } : {} });
+    // A new park takes the club's Hall of Fame along: its plaques and statues (site lore, nothing to enter in OOTP).
+    const legends = e.type === 'New ballpark' ? (halls[id] || []).filter(h => h.y < e.year).map(h => ({ player: sbl.players[h.p].n, inducted: h.y, ...h.statue ? { statue: true } : {} })) : [];
+    season(e.year).parks.push({ team: +id, club: club(id), type: e.type, park: name, capacity: cap, ...change.name ? { rename: true } : {}, ...legends.length ? { legends } : {} });
   }
 }
 
@@ -54,14 +57,14 @@ for (const [id, r] of Object.entries(rebrands)) {
 const sorted = Object.fromEntries(Object.keys(out).sort().map(y => [y, out[y]]));
 fs.mkdirSync(path.join(__dirname, 'autopilot'), { recursive: true });
 fs.writeFileSync(path.join(__dirname, 'autopilot', 'offseason.json'),
-  '{\n"_how": "Changes to make in OOTP in the offseason BEFORE each season (written by offseason.js; do not edit by hand). parks: set the club\'s ballpark name and capacity. logos: copy the file over the club\'s logo in the save (drawn: false means it is not drawn yet; skip it and note it).",\n'
+  '{\n"_how": "Changes to make in OOTP in the offseason BEFORE each season (written by offseason.js; do not edit by hand). parks: set the club\'s ballpark name and capacity. logos: copy the file over the club\'s logo in the save (drawn: false means it is not drawn yet; skip it and note it). legends: the club Hall of Famers whose plaques and statues move to a new park (site lore from hof.js; nothing to enter in OOTP).",\n'
   + Object.entries(sorted).map(([y, s]) => `${JSON.stringify(y)}: ${JSON.stringify(s)}`).join(',\n') + '\n}\n');
 
 const y = process.argv[2];
 if (y) {
   const s = sorted[y] || { parks: [], logos: [] };
   console.log(`Before the ${y} season:`);
-  s.parks.forEach(p => console.log(`  park  ${p.club}: ${p.park}, capacity ${p.capacity} (${p.type})`));
+  s.parks.forEach(p => console.log(`  park  ${p.club}: ${p.park}, capacity ${p.capacity} (${p.type})${p.legends ? `; moving the club Hall of Fame: ${p.legends.map(l => l.player + (l.statue ? ' (statue)' : '')).join(', ')}` : ''}`));
   s.logos.forEach(l => console.log(`  logo  ${l.club}: copy ${l.copy} as ${l.as}${l.drawn ? '' : '  (NOT DRAWN YET)'}`));
   if (!s.parks.length && !s.logos.length) console.log('  nothing to change');
 }
