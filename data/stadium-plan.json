@@ -1,2603 +1,7139 @@
 {
-"_how": "Planned new ballparks per club: open for the season given; Sonny enters each in OOTP the offseason before. See STADIUMS.md.",
-"1": [
+"_how": "Planned changes to each club's ballpark, by season (open from that season; Sonny enters them in OOTP the offseason before). kind: lifer (one great park kept forever, only expanded and modernized), traditional, mover. See STADIUMS.md.",
+"1": {
+"kind": "traditional",
+"events": [
 {
-"year": 1894,
-"name": "Washington Base Ball Grounds",
-"capacity": 3700,
-"wave": "First grandstand park"
+"year": 1895,
+"type": "New ballpark",
+"park": "Washington Base Ball Grounds",
+"capacity": 4200,
+"note": "first grandstand park: a new home"
 },
-{
-"year": 1910,
-"name": "Nationals Field",
-"capacity": 24500,
-"wave": "Steel and concrete"
-},
-{
-"year": 1974,
-"name": "Washington Memorial Stadium",
-"capacity": 42400,
-"wave": "Municipal stadium"
-},
-{
-"year": 1990,
-"name": "Nationals Ballpark",
-"capacity": 44700,
-"wave": "Modern ballpark"
-}
-],
-"2": [
 {
 "year": 1900,
-"name": "Austin Base Ball Grounds",
-"capacity": 3500,
-"wave": "First grandstand park"
-},
-{
-"year": 1918,
-"name": "Austin Park",
-"capacity": 19200,
-"wave": "Steel and concrete"
-},
-{
-"year": 1953,
-"name": "Austin Stadium",
-"capacity": 38100,
-"wave": "Municipal stadium"
-},
-{
-"year": 2001,
-"name": "Bats Ballpark",
-"capacity": 36800,
-"wave": "Modern ballpark"
-}
-],
-"3": [
-{
-"year": 1903,
-"name": "Campo de Panama City",
-"capacity": 3400,
-"wave": "First grandstand park"
-},
-{
-"year": 1916,
-"name": "Estadio Panama City",
-"capacity": 21100,
-"wave": "Steel and concrete"
-},
-{
-"year": 1971,
-"name": "Estadio Municipal de Panama City",
-"capacity": 45300,
-"wave": "Municipal stadium"
-},
-{
-"year": 2011,
-"name": "Estadio de los Canaleros",
-"capacity": 41000,
-"wave": "Modern ballpark"
-}
-],
-"4": [
-{
-"year": 1900,
-"name": "Seattle Base Ball Grounds",
-"capacity": 3900,
-"wave": "First grandstand park"
-},
-{
-"year": 1918,
-"name": "Mariners Field",
-"capacity": 27900,
-"wave": "Steel and concrete"
-},
-{
-"year": 1967,
-"name": "Seattle Memorial Stadium",
-"capacity": 45200,
-"wave": "Municipal stadium"
-},
-{
-"year": 2015,
-"name": "Mariners Ballpark",
-"capacity": 40600,
-"wave": "Modern ballpark"
-}
-],
-"5": [
-{
-"year": 1893,
-"name": "Cardinals Park",
-"capacity": 3800,
-"wave": "First grandstand park"
-},
-{
-"year": 1924,
-"name": "Cardinals Field",
-"capacity": 21300,
-"wave": "Steel and concrete"
-},
-{
-"year": 1970,
-"name": "St. Louis Stadium",
-"capacity": 42400,
-"wave": "Municipal stadium"
-},
-{
-"year": 2015,
-"name": "St. Louis Yards",
-"capacity": 39400,
-"wave": "Modern ballpark"
-}
-],
-"6": [
-{
-"year": 1893,
-"name": "Parque Gauchos",
-"capacity": 3800,
-"wave": "First grandstand park"
-},
-{
-"year": 1913,
-"name": "Parque de los Gauchos",
-"capacity": 21100,
-"wave": "Steel and concrete"
-},
-{
-"year": 1969,
-"name": "Estadio Nacional de Béisbol",
-"capacity": 46200,
-"wave": "Municipal stadium"
-},
-{
-"year": 2010,
-"name": "Estadio de los Gauchos",
-"capacity": 41000,
-"wave": "Modern ballpark"
-}
-],
-"7": [
-{
-"year": 1902,
-"name": "Parque Senadores",
-"capacity": 3800,
-"wave": "First grandstand park"
-},
-{
-"year": 1923,
-"name": "Parque de los Senadores",
-"capacity": 25200,
-"wave": "Steel and concrete"
-},
-{
-"year": 1955,
-"name": "Estadio Nacional de Béisbol",
-"capacity": 39700,
-"wave": "Municipal stadium"
-},
-{
-"year": 1993,
-"name": "Estadio de los Senadores",
-"capacity": 45900,
-"wave": "Modern ballpark"
-}
-],
-"8": [
-{
-"year": 1900,
-"name": "Yankees Park",
-"capacity": 3300,
-"wave": "First grandstand park"
-},
-{
-"year": 1921,
-"name": "New York Park",
-"capacity": 23100,
-"wave": "Steel and concrete"
-},
-{
-"year": 1975,
-"name": "New York Memorial Stadium",
-"capacity": 40000,
-"wave": "Municipal stadium"
-},
-{
-"year": 1999,
-"name": "New York Yards",
-"capacity": 43700,
-"wave": "Modern ballpark"
-}
-],
-"9": [
-{
-"year": 1901,
-"name": "Racers Park",
-"capacity": 3600,
-"wave": "First grandstand park"
-},
-{
-"year": 1922,
-"name": "Indianapolis Park",
-"capacity": 21900,
-"wave": "Steel and concrete"
-},
-{
-"year": 1967,
-"name": "Indianapolis Stadium",
-"capacity": 39400,
-"wave": "Municipal stadium"
-},
-{
-"year": 2007,
-"name": "Racers Ballpark",
-"capacity": 40700,
-"wave": "Modern ballpark"
-}
-],
-"10": [
-{
-"year": 1892,
-"name": "Detroit Base Ball Grounds",
-"capacity": 3800,
-"wave": "First grandstand park"
-},
-{
-"year": 1919,
-"name": "Tigers Field",
-"capacity": 27500,
-"wave": "Steel and concrete"
-},
-{
-"year": 1955,
-"name": "Detroit Memorial Stadium",
-"capacity": 42800,
-"wave": "Municipal stadium"
-},
-{
-"year": 2013,
-"name": "Detroit Yards",
-"capacity": 43200,
-"wave": "Modern ballpark"
-}
-],
-"11": [
-{
-"year": 1901,
-"name": "Phillies Park",
-"capacity": 3700,
-"wave": "First grandstand park"
-},
-{
-"year": 1909,
-"name": "Phillies Field",
-"capacity": 24400,
-"wave": "Steel and concrete"
-},
-{
-"year": 1970,
-"name": "Philadelphia Memorial Stadium",
-"capacity": 44600,
-"wave": "Municipal stadium"
-},
-{
-"year": 2004,
-"name": "Philadelphia Yards",
-"capacity": 39100,
-"wave": "Modern ballpark"
-}
-],
-"12": [
-{
-"year": 1894,
-"name": "Canadians Park",
-"capacity": 3500,
-"wave": "First grandstand park"
+"type": "Expansion",
+"park": "Washington Base Ball Grounds",
+"capacity": 5700,
+"note": "new bleachers in the outfield"
 },
 {
 "year": 1914,
-"name": "Vancouver Park",
-"capacity": 21900,
-"wave": "Steel and concrete"
+"type": "New ballpark",
+"park": "Nationals Field",
+"capacity": 25800,
+"note": "steel and concrete: a new home"
 },
 {
-"year": 1958,
-"name": "Vancouver Stadium",
-"capacity": 41600,
-"wave": "Municipal stadium"
+"year": 1934,
+"type": "Expansion",
+"park": "Nationals Field",
+"capacity": 30300,
+"note": "a second deck over the grandstand"
 },
 {
-"year": 2007,
-"name": "Vancouver Yards",
-"capacity": 39800,
-"wave": "Modern ballpark"
-}
-],
-"13": [
-{
-"year": 1903,
-"name": "Parque Algodoneros",
-"capacity": 3900,
-"wave": "First grandstand park"
+"year": 1939,
+"type": "Lights",
+"park": "Nationals Field",
+"capacity": null,
+"note": "lights installed for night games"
 },
 {
-"year": 1920,
-"name": "Estadio Torreón",
-"capacity": 25700,
-"wave": "Steel and concrete"
+"year": 1961,
+"type": "Expansion",
+"park": "Nationals Field",
+"capacity": 36100,
+"note": "new bleachers in the outfield"
 },
 {
-"year": 1957,
-"name": "Estadio Municipal de Torreón",
-"capacity": 42200,
-"wave": "Municipal stadium"
-},
-{
-"year": 2008,
-"name": "Nuevo Estadio Torreón",
-"capacity": 44800,
-"wave": "Modern ballpark"
-}
-],
-"14": [
-{
-"year": 1895,
-"name": "Omaha Base Ball Grounds",
-"capacity": 3300,
-"wave": "First grandstand park"
-},
-{
-"year": 1915,
-"name": "Omaha Park",
-"capacity": 20700,
-"wave": "Steel and concrete"
-},
-{
-"year": 1974,
-"name": "Omaha Memorial Stadium",
-"capacity": 36200,
-"wave": "Municipal stadium"
-},
-{
-"year": 2005,
-"name": "Storm Chasers Ballpark",
-"capacity": 44000,
-"wave": "Modern ballpark"
-}
-],
-"15": [
-{
-"year": 1889,
-"name": "Dallas Base Ball Grounds",
-"capacity": 3500,
-"wave": "First grandstand park"
-},
-{
-"year": 1923,
-"name": "Dallas Park",
-"capacity": 21500,
-"wave": "Steel and concrete"
-},
-{
-"year": 1953,
-"name": "Dallas Memorial Stadium",
-"capacity": 41600,
-"wave": "Municipal stadium"
-},
-{
-"year": 2013,
-"name": "Rangers Ballpark",
+"year": 1968,
+"type": "Expansion",
+"park": "Nationals Field",
 "capacity": 41200,
-"wave": "Modern ballpark"
-}
-],
-"16": [
-{
-"year": 1893,
-"name": "Parque Leones",
-"capacity": 3500,
-"wave": "First grandstand park"
-},
-{
-"year": 1922,
-"name": "Parque de los Leones",
-"capacity": 26200,
-"wave": "Steel and concrete"
-},
-{
-"year": 1953,
-"name": "Estadio Municipal de Caracas",
-"capacity": 44700,
-"wave": "Municipal stadium"
-},
-{
-"year": 2014,
-"name": "Estadio de los Leones",
-"capacity": 40700,
-"wave": "Modern ballpark"
-}
-],
-"17": [
-{
-"year": 1900,
-"name": "Raleigh Base Ball Grounds",
-"capacity": 3800,
-"wave": "First grandstand park"
-},
-{
-"year": 1924,
-"name": "Oaks Field",
-"capacity": 22200,
-"wave": "Steel and concrete"
-},
-{
-"year": 1963,
-"name": "Raleigh Memorial Stadium",
-"capacity": 45600,
-"wave": "Municipal stadium"
-},
-{
-"year": 1994,
-"name": "Oaks Ballpark",
-"capacity": 44500,
-"wave": "Modern ballpark"
-}
-],
-"18": [
-{
-"year": 1906,
-"name": "Oklahoma City Base Ball Grounds",
-"capacity": 3700,
-"wave": "First grandstand park"
-},
-{
-"year": 1926,
-"name": "Oklahoma City Park",
-"capacity": 25600,
-"wave": "Steel and concrete"
-},
-{
-"year": 1955,
-"name": "Oklahoma City Stadium",
-"capacity": 41900,
-"wave": "Municipal stadium"
-},
-{
-"year": 1996,
-"name": "Oklahoma City Yards",
-"capacity": 45000,
-"wave": "Modern ballpark"
-}
-],
-"19": [
-{
-"year": 1894,
-"name": "Campo de Havana",
-"capacity": 3500,
-"wave": "First grandstand park"
-},
-{
-"year": 1919,
-"name": "Parque de los Industriales",
-"capacity": 23700,
-"wave": "Steel and concrete"
-},
-{
-"year": 1968,
-"name": "Estadio Municipal de Havana",
-"capacity": 40200,
-"wave": "Municipal stadium"
-},
-{
-"year": 1993,
-"name": "Estadio de los Industriales",
-"capacity": 42100,
-"wave": "Modern ballpark"
-}
-],
-"20": [
-{
-"year": 1890,
-"name": "Dodgers Park",
-"capacity": 3000,
-"wave": "First grandstand park"
-},
-{
-"year": 1913,
-"name": "Dodgers Field",
-"capacity": 20700,
-"wave": "Steel and concrete"
-},
-{
-"year": 1975,
-"name": "Los Angeles Stadium",
-"capacity": 43600,
-"wave": "Municipal stadium"
-},
-{
-"year": 2013,
-"name": "Los Angeles Yards",
-"capacity": 36900,
-"wave": "Modern ballpark"
-}
-],
-"21": [
-{
-"year": 1890,
-"name": "Royals Park",
-"capacity": 3900,
-"wave": "First grandstand park"
-},
-{
-"year": 1917,
-"name": "Royals Field",
-"capacity": 25900,
-"wave": "Steel and concrete"
-},
-{
-"year": 1968,
-"name": "Kansas City Stadium",
-"capacity": 43800,
-"wave": "Municipal stadium"
-},
-{
-"year": 1991,
-"name": "Royals Ballpark",
-"capacity": 43600,
-"wave": "Modern ballpark"
-}
-],
-"22": [
-{
-"year": 1890,
-"name": "Parque Volcanes",
-"capacity": 3900,
-"wave": "First grandstand park"
-},
-{
-"year": 1910,
-"name": "Parque de los Volcanes",
-"capacity": 28100,
-"wave": "Steel and concrete"
-},
-{
-"year": 1972,
-"name": "Estadio Nacional de Béisbol",
-"capacity": 44100,
-"wave": "Municipal stadium"
-},
-{
-"year": 2014,
-"name": "Estadio de los Volcanes",
-"capacity": 41600,
-"wave": "Modern ballpark"
-}
-],
-"23": [
-{
-"year": 1896,
-"name": "Campo de Santo Domingo",
-"capacity": 3300,
-"wave": "First grandstand park"
-},
-{
-"year": 1916,
-"name": "Parque de los Tigres",
-"capacity": 22200,
-"wave": "Steel and concrete"
-},
-{
-"year": 1956,
-"name": "Estadio Nacional de Béisbol",
-"capacity": 39800,
-"wave": "Municipal stadium"
-},
-{
-"year": 2003,
-"name": "Estadio de los Tigres",
-"capacity": 39000,
-"wave": "Modern ballpark"
-}
-],
-"24": [
-{
-"year": 1903,
-"name": "Campo de Hermosillo",
-"capacity": 3700,
-"wave": "First grandstand park"
-},
-{
-"year": 1925,
-"name": "Parque de los Naranjeros",
-"capacity": 24100,
-"wave": "Steel and concrete"
-},
-{
-"year": 1954,
-"name": "Estadio Nacional de Béisbol",
-"capacity": 41400,
-"wave": "Municipal stadium"
-},
-{
-"year": 1998,
-"name": "Nuevo Estadio Hermosillo",
-"capacity": 43100,
-"wave": "Modern ballpark"
-}
-],
-"25": [
-{
-"year": 1901,
-"name": "Campo do São Paulo",
-"capacity": 3800,
-"wave": "First grandstand park"
-},
-{
-"year": 1925,
-"name": "Estádio dos Jaguares",
-"capacity": 22200,
-"wave": "Steel and concrete"
+"note": "new bleachers in the outfield"
 },
 {
 "year": 1973,
-"name": "Estádio Municipal de São Paulo",
-"capacity": 46000,
-"wave": "Municipal stadium"
-},
-{
-"year": 2002,
-"name": "Arena Jaguares",
-"capacity": 38400,
-"wave": "Modern ballpark"
-}
-],
-"26": [
-{
-"year": 1894,
-"name": "Nashville Base Ball Grounds",
-"capacity": 3300,
-"wave": "First grandstand park"
-},
-{
-"year": 1915,
-"name": "Nashville Park",
-"capacity": 22300,
-"wave": "Steel and concrete"
-},
-{
-"year": 1970,
-"name": "Nashville Memorial Stadium",
-"capacity": 43000,
-"wave": "Municipal stadium"
-},
-{
-"year": 2002,
-"name": "Sounds Ballpark",
-"capacity": 42100,
-"wave": "Modern ballpark"
-}
-],
-"27": [
-{
-"year": 1890,
-"name": "Campo de Guadalajara",
-"capacity": 4100,
-"wave": "First grandstand park"
-},
-{
-"year": 1909,
-"name": "Estadio Guadalajara",
-"capacity": 25900,
-"wave": "Steel and concrete"
-},
-{
-"year": 1969,
-"name": "Estadio Nacional de Béisbol",
-"capacity": 47200,
-"wave": "Municipal stadium"
-},
-{
-"year": 2006,
-"name": "Estadio de los Mariachis",
-"capacity": 45800,
-"wave": "Modern ballpark"
-}
-],
-"28": [
-{
-"year": 1891,
-"name": "White Sox Park",
-"capacity": 4000,
-"wave": "First grandstand park"
-},
-{
-"year": 1916,
-"name": "White Sox Field",
-"capacity": 23500,
-"wave": "Steel and concrete"
-},
-{
-"year": 1972,
-"name": "Chicago Memorial Stadium",
-"capacity": 41700,
-"wave": "Municipal stadium"
-},
-{
-"year": 2010,
-"name": "Chicago Yards",
-"capacity": 40200,
-"wave": "Modern ballpark"
-}
-],
-"29": [
-{
-"year": 1903,
-"name": "Pirates Park",
-"capacity": 3900,
-"wave": "First grandstand park"
-},
-{
-"year": 1925,
-"name": "Pirates Field",
-"capacity": 25400,
-"wave": "Steel and concrete"
-},
-{
-"year": 1960,
-"name": "Pittsburgh Memorial Stadium",
-"capacity": 42600,
-"wave": "Municipal stadium"
-},
-{
-"year": 2006,
-"name": "Pirates Ballpark",
-"capacity": 39700,
-"wave": "Modern ballpark"
-}
-],
-"30": [
-{
-"year": 1891,
-"name": "Pelicans Park",
-"capacity": 3400,
-"wave": "First grandstand park"
-},
-{
-"year": 1915,
-"name": "New Orleans Park",
-"capacity": 24000,
-"wave": "Steel and concrete"
-},
-{
-"year": 1972,
-"name": "New Orleans Stadium",
-"capacity": 41800,
-"wave": "Municipal stadium"
-},
-{
-"year": 2015,
-"name": "Pelicans Ballpark",
-"capacity": 43600,
-"wave": "Modern ballpark"
-}
-],
-"31": [
-{
-"year": 1893,
-"name": "Padres Park",
-"capacity": 3400,
-"wave": "First grandstand park"
-},
-{
-"year": 1922,
-"name": "San Diego Park",
-"capacity": 23900,
-"wave": "Steel and concrete"
-},
-{
-"year": 1967,
-"name": "San Diego Memorial Stadium",
-"capacity": 42000,
-"wave": "Municipal stadium"
-},
-{
-"year": 2007,
-"name": "Padres Ballpark",
-"capacity": 44100,
-"wave": "Modern ballpark"
-}
-],
-"32": [
-{
-"year": 1897,
-"name": "Miami Base Ball Grounds",
-"capacity": 4300,
-"wave": "First grandstand park"
-},
-{
-"year": 1921,
-"name": "Marlins Field",
-"capacity": 26900,
-"wave": "Steel and concrete"
-},
-{
-"year": 1968,
-"name": "Miami Memorial Stadium",
-"capacity": 43600,
-"wave": "Municipal stadium"
-},
-{
-"year": 2000,
-"name": "Miami Yards",
-"capacity": 40700,
-"wave": "Modern ballpark"
-}
-],
-"33": [
-{
-"year": 1891,
-"name": "Charlotte Base Ball Grounds",
-"capacity": 3900,
-"wave": "First grandstand park"
-},
-{
-"year": 1909,
-"name": "Charlotte Park",
-"capacity": 21800,
-"wave": "Steel and concrete"
-},
-{
-"year": 1961,
-"name": "Charlotte Stadium",
-"capacity": 46100,
-"wave": "Municipal stadium"
-},
-{
-"year": 1996,
-"name": "Knights Ballpark",
-"capacity": 39000,
-"wave": "Modern ballpark"
-}
-],
-"34": [
-{
-"year": 1902,
-"name": "Terrain de Montreal",
-"capacity": 3500,
-"wave": "First grandstand park"
-},
-{
-"year": 1914,
-"name": "Stade de Montreal",
-"capacity": 21100,
-"wave": "Steel and concrete"
-},
-{
-"year": 1969,
-"name": "Stade olympique de Montreal",
-"capacity": 43100,
-"wave": "Municipal stadium"
-},
-{
-"year": 2007,
-"name": "Stade des Expos",
-"capacity": 41400,
-"wave": "Modern ballpark"
-}
-],
-"35": [
-{
-"year": 1893,
-"name": "Tampa Bay Base Ball Grounds",
-"capacity": 4100,
-"wave": "First grandstand park"
-},
-{
-"year": 1911,
-"name": "Tampa Bay Park",
-"capacity": 25900,
-"wave": "Steel and concrete"
-},
-{
-"year": 1970,
-"name": "Tampa Bay Stadium",
-"capacity": 50600,
-"wave": "Municipal stadium"
-},
-{
-"year": 1996,
-"name": "Tampa Bay Yards",
-"capacity": 43400,
-"wave": "Modern ballpark"
-}
-],
-"36": [
-{
-"year": 1897,
-"name": "Milwaukee Base Ball Grounds",
-"capacity": 3800,
-"wave": "First grandstand park"
-},
-{
-"year": 1915,
-"name": "Brewers Field",
-"capacity": 25100,
-"wave": "Steel and concrete"
-},
-{
-"year": 1975,
-"name": "Milwaukee Memorial Stadium",
-"capacity": 43100,
-"wave": "Municipal stadium"
-},
-{
-"year": 1993,
-"name": "Milwaukee Yards",
-"capacity": 39200,
-"wave": "Modern ballpark"
-}
-],
-"37": [
-{
-"year": 1890,
-"name": "Boston Base Ball Grounds",
-"capacity": 3700,
-"wave": "First grandstand park"
-},
-{
-"year": 1923,
-"name": "Red Sox Field",
-"capacity": 23500,
-"wave": "Steel and concrete"
-},
-{
-"year": 1965,
-"name": "Boston Memorial Stadium",
-"capacity": 39400,
-"wave": "Municipal stadium"
-},
-{
-"year": 1993,
-"name": "Boston Yards",
-"capacity": 39400,
-"wave": "Modern ballpark"
-}
-],
-"38": [
-{
-"year": 1889,
-"name": "Houston Base Ball Grounds",
-"capacity": 3500,
-"wave": "First grandstand park"
-},
-{
-"year": 1920,
-"name": "Astros Field",
-"capacity": 21400,
-"wave": "Steel and concrete"
-},
-{
-"year": 1959,
-"name": "Houston Stadium",
-"capacity": 46300,
-"wave": "Municipal stadium"
-},
-{
-"year": 2010,
-"name": "Astros Ballpark",
-"capacity": 40500,
-"wave": "Modern ballpark"
-}
-],
-"39": [
-{
-"year": 1901,
-"name": "Braves Park",
-"capacity": 3500,
-"wave": "First grandstand park"
-},
-{
-"year": 1911,
-"name": "Atlanta Park",
-"capacity": 24900,
-"wave": "Steel and concrete"
-},
-{
-"year": 1958,
-"name": "Atlanta Memorial Stadium",
-"capacity": 41700,
-"wave": "Municipal stadium"
-},
-{
-"year": 2001,
-"name": "Atlanta Yards",
-"capacity": 44200,
-"wave": "Modern ballpark"
-}
-],
-"40": [
-{
-"year": 1891,
-"name": "Cleveland Base Ball Grounds",
-"capacity": 3400,
-"wave": "First grandstand park"
-},
-{
-"year": 1917,
-"name": "Cleveland Park",
-"capacity": 19700,
-"wave": "Steel and concrete"
-},
-{
-"year": 1963,
-"name": "Cleveland Memorial Stadium",
-"capacity": 43100,
-"wave": "Municipal stadium"
-},
-{
-"year": 2000,
-"name": "Cleveland Yards",
-"capacity": 39000,
-"wave": "Modern ballpark"
-}
-],
-"41": [
-{
-"year": 1900,
-"name": "Minnesota Base Ball Grounds",
-"capacity": 3600,
-"wave": "First grandstand park"
-},
-{
-"year": 1911,
-"name": "Twins Field",
-"capacity": 24000,
-"wave": "Steel and concrete"
-},
-{
-"year": 1953,
-"name": "Minnesota Memorial Stadium",
-"capacity": 42100,
-"wave": "Municipal stadium"
-},
-{
-"year": 2002,
-"name": "Twins Ballpark",
-"capacity": 42100,
-"wave": "Modern ballpark"
-}
-],
-"42": [
-{
-"year": 1894,
-"name": "Missions Park",
-"capacity": 3500,
-"wave": "First grandstand park"
-},
-{
-"year": 1916,
-"name": "Missions Field",
-"capacity": 21500,
-"wave": "Steel and concrete"
-},
-{
-"year": 1975,
-"name": "San Antonio Stadium",
-"capacity": 36900,
-"wave": "Municipal stadium"
-},
-{
-"year": 2013,
-"name": "San Antonio Yards",
-"capacity": 42100,
-"wave": "Modern ballpark"
-}
-],
-"43": [
-{
-"year": 1890,
-"name": "Campo de Barranquilla",
-"capacity": 3000,
-"wave": "First grandstand park"
-},
-{
-"year": 1918,
-"name": "Parque de los Caimanes",
-"capacity": 21300,
-"wave": "Steel and concrete"
-},
-{
-"year": 1975,
-"name": "Estadio Nacional de Béisbol",
-"capacity": 37600,
-"wave": "Municipal stadium"
-},
-{
-"year": 1995,
-"name": "Estadio de los Caimanes",
-"capacity": 37200,
-"wave": "Modern ballpark"
-}
-],
-"44": [
-{
-"year": 1901,
-"name": "Campo de Mexico City",
-"capacity": 3700,
-"wave": "First grandstand park"
-},
-{
-"year": 1917,
-"name": "Estadio Mexico City",
-"capacity": 26900,
-"wave": "Steel and concrete"
-},
-{
-"year": 1955,
-"name": "Estadio Nacional de Béisbol",
-"capacity": 41600,
-"wave": "Municipal stadium"
-},
-{
-"year": 2009,
-"name": "Nuevo Estadio Mexico City",
-"capacity": 43400,
-"wave": "Modern ballpark"
-}
-],
-"45": [
-{
-"year": 1905,
-"name": "Baltimore Base Ball Grounds",
-"capacity": 3500,
-"wave": "First grandstand park"
-},
-{
-"year": 1910,
-"name": "Baltimore Park",
-"capacity": 21500,
-"wave": "Steel and concrete"
-},
-{
-"year": 1972,
-"name": "Baltimore Memorial Stadium",
-"capacity": 37900,
-"wave": "Municipal stadium"
-},
-{
-"year": 2011,
-"name": "Baltimore Yards",
-"capacity": 42000,
-"wave": "Modern ballpark"
-}
-],
-"46": [
-{
-"year": 1893,
-"name": "Parque Águilas",
-"capacity": 3700,
-"wave": "First grandstand park"
-},
-{
-"year": 1916,
-"name": "Parque de los Águilas",
-"capacity": 24000,
-"wave": "Steel and concrete"
-},
-{
-"year": 1954,
-"name": "Estadio Nacional de Béisbol",
-"capacity": 44800,
-"wave": "Municipal stadium"
-},
-{
-"year": 2001,
-"name": "Nuevo Estadio Maracaibo",
-"capacity": 39200,
-"wave": "Modern ballpark"
-}
-],
-"47": [
-{
-"year": 1891,
-"name": "Campo de Monterrey",
-"capacity": 3900,
-"wave": "First grandstand park"
-},
-{
-"year": 1913,
-"name": "Estadio Monterrey",
-"capacity": 26500,
-"wave": "Steel and concrete"
-},
-{
-"year": 1959,
-"name": "Estadio Municipal de Monterrey",
-"capacity": 47100,
-"wave": "Municipal stadium"
-},
-{
-"year": 2011,
-"name": "Estadio de los Sultanes",
-"capacity": 40500,
-"wave": "Modern ballpark"
-}
-],
-"48": [
-{
-"year": 1905,
-"name": "Giants Park",
-"capacity": 3700,
-"wave": "First grandstand park"
-},
-{
-"year": 1914,
-"name": "San Francisco Park",
-"capacity": 23200,
-"wave": "Steel and concrete"
-},
-{
-"year": 1967,
-"name": "San Francisco Memorial Stadium",
-"capacity": 39300,
-"wave": "Municipal stadium"
-},
-{
-"year": 2002,
-"name": "San Francisco Yards",
-"capacity": 41500,
-"wave": "Modern ballpark"
-}
-],
-"49": [
-{
-"year": 1898,
-"name": "Blue Jays Park",
-"capacity": 3600,
-"wave": "First grandstand park"
-},
-{
-"year": 1913,
-"name": "Toronto Park",
-"capacity": 24400,
-"wave": "Steel and concrete"
-},
-{
-"year": 1958,
-"name": "Toronto Stadium",
-"capacity": 49900,
-"wave": "Municipal stadium"
-},
-{
-"year": 1997,
-"name": "Blue Jays Ballpark",
-"capacity": 44400,
-"wave": "Modern ballpark"
-}
-],
-"50": [
-{
-"year": 1900,
-"name": "Flying Squirrels Park",
-"capacity": 3500,
-"wave": "First grandstand park"
-},
-{
-"year": 1913,
-"name": "Richmond Park",
-"capacity": 21200,
-"wave": "Steel and concrete"
-},
-{
-"year": 1964,
-"name": "Richmond Memorial Stadium",
-"capacity": 41100,
-"wave": "Municipal stadium"
-},
-{
-"year": 2003,
-"name": "Richmond Yards",
-"capacity": 43800,
-"wave": "Modern ballpark"
-}
-],
-"51": [
-{
-"year": 1894,
-"name": "Pearls Park",
-"capacity": 3600,
-"wave": "First grandstand park"
-},
-{
-"year": 1917,
-"name": "Doha Park",
-"capacity": 22500,
-"wave": "Steel and concrete"
-},
-{
-"year": 1955,
-"name": "Doha Stadium",
-"capacity": 39200,
-"wave": "Municipal stadium"
-},
-{
-"year": 1999,
-"name": "Doha Yards",
-"capacity": 39600,
-"wave": "Modern ballpark"
-}
-],
-"52": [
-{
-"year": 1901,
-"name": "Campo de Barcelona",
-"capacity": 3300,
-"wave": "First grandstand park"
-},
-{
-"year": 1919,
-"name": "Estadio Barcelona",
-"capacity": 22100,
-"wave": "Steel and concrete"
-},
-{
-"year": 1968,
-"name": "Estadio Nacional de Béisbol",
-"capacity": 41100,
-"wave": "Municipal stadium"
-},
-{
-"year": 2009,
-"name": "Estadio de los Blaugrana",
-"capacity": 40900,
-"wave": "Modern ballpark"
-}
-],
-"53": [
-{
-"year": 1890,
-"name": "Merlions Park",
-"capacity": 3000,
-"wave": "First grandstand park"
-},
-{
-"year": 1921,
-"name": "Singapore Park",
-"capacity": 21800,
-"wave": "Steel and concrete"
-},
-{
-"year": 1958,
-"name": "Singapore Stadium",
-"capacity": 42300,
-"wave": "Municipal stadium"
-},
-{
-"year": 2010,
-"name": "Merlions Ballpark",
-"capacity": 38500,
-"wave": "Modern ballpark"
-}
-],
-"54": [
-{
-"year": 1904,
-"name": "Melbourne Base Ball Grounds",
-"capacity": 3400,
-"wave": "First grandstand park"
-},
-{
-"year": 1920,
-"name": "Aces Field",
-"capacity": 19700,
-"wave": "Steel and concrete"
-},
-{
-"year": 1956,
-"name": "Melbourne Stadium",
-"capacity": 43700,
-"wave": "Municipal stadium"
-},
-{
-"year": 1992,
-"name": "Melbourne Yards",
-"capacity": 37800,
-"wave": "Modern ballpark"
-}
-],
-"55": [
-{
-"year": 1899,
-"name": "Brisbane Base Ball Grounds",
-"capacity": 3400,
-"wave": "First grandstand park"
-},
-{
-"year": 1915,
-"name": "Bandits Field",
-"capacity": 25200,
-"wave": "Steel and concrete"
-},
-{
-"year": 1975,
-"name": "Brisbane Stadium",
-"capacity": 41900,
-"wave": "Municipal stadium"
-},
-{
-"year": 1996,
-"name": "Bandits Ballpark",
-"capacity": 43400,
-"wave": "Modern ballpark"
-}
-],
-"56": [
-{
-"year": 1903,
-"name": "Mumbai Base Ball Grounds",
-"capacity": 4300,
-"wave": "First grandstand park"
-},
-{
-"year": 1917,
-"name": "Monsoon Field",
-"capacity": 24600,
-"wave": "Steel and concrete"
-},
-{
-"year": 1959,
-"name": "Mumbai Memorial Stadium",
-"capacity": 43900,
-"wave": "Municipal stadium"
+"type": "New ballpark",
+"park": "Washington Stadium",
+"capacity": 50300,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1988,
+"type": "Expansion",
+"park": "Washington Stadium",
+"capacity": 57400,
+"note": "an expanded upper deck"
 },
 {
 "year": 1990,
-"name": "Monsoon Ballpark",
-"capacity": 48400,
-"wave": "Modern ballpark"
+"type": "Expansion",
+"park": "Washington Stadium",
+"capacity": 68300,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 2011,
+"type": "New ballpark",
+"park": "Washington Yards",
+"capacity": 43000,
+"note": "modern ballpark: a new home"
 }
-],
-"57": [
-{
-"year": 1905,
-"name": "Supreme Leaders Grounds",
-"capacity": 4300,
-"wave": "First grandstand park"
+]
 },
+"2": {
+"kind": "traditional",
+"events": [
 {
-"year": 1924,
-"name": "Supreme Leaders Stadium",
-"capacity": 27600,
-"wave": "Steel and concrete"
-},
-{
-"year": 1967,
-"name": "Pyongyang Civic Stadium",
-"capacity": 46000,
-"wave": "Municipal stadium"
-},
-{
-"year": 1991,
-"name": "Supreme Leaders Park",
-"capacity": 48700,
-"wave": "Modern ballpark"
-}
-],
-"58": [
-{
-"year": 1892,
-"name": "Athens Grounds",
+"year": 1902,
+"type": "New ballpark",
+"park": "Austin Base Ball Grounds",
 "capacity": 3200,
-"wave": "First grandstand park"
-},
-{
-"year": 1926,
-"name": "Olympians Stadium",
-"capacity": 25300,
-"wave": "Steel and concrete"
-},
-{
-"year": 1963,
-"name": "Athens Municipal Stadium",
-"capacity": 46600,
-"wave": "Municipal stadium"
-},
-{
-"year": 2009,
-"name": "Olympians Ballpark",
-"capacity": 44200,
-"wave": "Modern ballpark"
-}
-],
-"59": [
-{
-"year": 1903,
-"name": "Manchester Base Ball Grounds",
-"capacity": 3400,
-"wave": "First grandstand park"
-},
-{
-"year": 1926,
-"name": "Manchester Park",
-"capacity": 22800,
-"wave": "Steel and concrete"
-},
-{
-"year": 1975,
-"name": "Manchester Stadium",
-"capacity": 41500,
-"wave": "Municipal stadium"
-},
-{
-"year": 2004,
-"name": "Bees Ballpark",
-"capacity": 42000,
-"wave": "Modern ballpark"
-}
-],
-"60": [
-{
-"year": 1904,
-"name": "Campo dei Vipers",
-"capacity": 3000,
-"wave": "First grandstand park"
-},
-{
-"year": 1922,
-"name": "Stadio dei Vipers",
-"capacity": 22800,
-"wave": "Steel and concrete"
-},
-{
-"year": 1973,
-"name": "Stadio Comunale di Milan",
-"capacity": 40700,
-"wave": "Municipal stadium"
-},
-{
-"year": 1992,
-"name": "Stadio dei Vipers",
-"capacity": 38800,
-"wave": "Modern ballpark"
-}
-],
-"61": [
-{
-"year": 1890,
-"name": "Shamrocks Park",
-"capacity": 3000,
-"wave": "First grandstand park"
-},
-{
-"year": 1911,
-"name": "Shamrocks Field",
-"capacity": 20400,
-"wave": "Steel and concrete"
-},
-{
-"year": 1964,
-"name": "Dublin Stadium",
-"capacity": 43900,
-"wave": "Municipal stadium"
-},
-{
-"year": 2006,
-"name": "Dublin Yards",
-"capacity": 43200,
-"wave": "Modern ballpark"
-}
-],
-"62": [
-{
-"year": 1891,
-"name": "London Base Ball Grounds",
-"capacity": 3000,
-"wave": "First grandstand park"
-},
-{
-"year": 1909,
-"name": "Monarchs Field",
-"capacity": 21700,
-"wave": "Steel and concrete"
-},
-{
-"year": 1961,
-"name": "London Stadium",
-"capacity": 43200,
-"wave": "Municipal stadium"
-},
-{
-"year": 1992,
-"name": "London Yards",
-"capacity": 43400,
-"wave": "Modern ballpark"
-}
-],
-"63": [
-{
-"year": 1889,
-"name": "Yokohama Kyūjō",
-"capacity": 3300,
-"wave": "First grandstand park"
-},
-{
-"year": 1921,
-"name": "Yokohama Stadium",
-"capacity": 24400,
-"wave": "Steel and concrete"
-},
-{
-"year": 1973,
-"name": "Yokohama Municipal Stadium",
-"capacity": 44000,
-"wave": "Municipal stadium"
-},
-{
-"year": 2005,
-"name": "BayStars Dome",
-"capacity": 46700,
-"wave": "Modern ballpark"
-}
-],
-"64": [
-{
-"year": 1901,
-"name": "Komodos Park",
-"capacity": 3900,
-"wave": "First grandstand park"
-},
-{
-"year": 1924,
-"name": "Komodos Field",
-"capacity": 24300,
-"wave": "Steel and concrete"
-},
-{
-"year": 1969,
-"name": "Jakarta Stadium",
-"capacity": 47200,
-"wave": "Municipal stadium"
-},
-{
-"year": 2008,
-"name": "Komodos Ballpark",
-"capacity": 48700,
-"wave": "Modern ballpark"
-}
-],
-"65": [
-{
-"year": 1890,
-"name": "Elephants Park",
-"capacity": 3700,
-"wave": "First grandstand park"
-},
-{
-"year": 1918,
-"name": "Elephants Field",
-"capacity": 24100,
-"wave": "Steel and concrete"
-},
-{
-"year": 1956,
-"name": "Bangkok Memorial Stadium",
-"capacity": 39500,
-"wave": "Municipal stadium"
-},
-{
-"year": 2001,
-"name": "Bangkok Yards",
-"capacity": 38600,
-"wave": "Modern ballpark"
-}
-],
-"66": [
-{
-"year": 1903,
-"name": "Penguins Park",
-"capacity": 3500,
-"wave": "First grandstand park"
-},
-{
-"year": 1915,
-"name": "Cape Town Park",
-"capacity": 23800,
-"wave": "Steel and concrete"
-},
-{
-"year": 1962,
-"name": "Cape Town Memorial Stadium",
-"capacity": 40100,
-"wave": "Municipal stadium"
-},
-{
-"year": 1990,
-"name": "Cape Town Yards",
-"capacity": 42100,
-"wave": "Modern ballpark"
-}
-],
-"67": [
-{
-"year": 1895,
-"name": "Black Stars Park",
-"capacity": 3500,
-"wave": "First grandstand park"
-},
-{
-"year": 1917,
-"name": "Black Stars Field",
-"capacity": 24600,
-"wave": "Steel and concrete"
-},
-{
-"year": 1970,
-"name": "Accra Stadium",
-"capacity": 43800,
-"wave": "Municipal stadium"
-},
-{
-"year": 1996,
-"name": "Black Stars Ballpark",
-"capacity": 41700,
-"wave": "Modern ballpark"
-}
-],
-"68": [
-{
-"year": 1890,
-"name": "Campo de Lisboa",
-"capacity": 3500,
-"wave": "First grandstand park"
-},
-{
-"year": 1915,
-"name": "Estádio dos Caravels",
-"capacity": 19800,
-"wave": "Steel and concrete"
-},
-{
-"year": 1966,
-"name": "Estádio Municipal de Lisboa",
-"capacity": 38600,
-"wave": "Municipal stadium"
-},
-{
-"year": 1991,
-"name": "Novo Estádio de Lisboa",
-"capacity": 43000,
-"wave": "Modern ballpark"
-}
-],
-"69": [
-{
-"year": 1898,
-"name": "Seagulls Grounds",
-"capacity": 4500,
-"wave": "First grandstand park"
-},
-{
-"year": 1913,
-"name": "Seagulls Stadium",
-"capacity": 29400,
-"wave": "Steel and concrete"
-},
-{
-"year": 1963,
-"name": "Busan Municipal Baseball Stadium",
-"capacity": 49500,
-"wave": "Municipal stadium"
-},
-{
-"year": 2013,
-"name": "Busan Dome",
-"capacity": 49200,
-"wave": "Modern ballpark"
-}
-],
-"70": [
-{
-"year": 1897,
-"name": "Tokyo Kyūjō",
-"capacity": 3800,
-"wave": "First grandstand park"
-},
-{
-"year": 1923,
-"name": "Tokyo Stadium",
-"capacity": 26500,
-"wave": "Steel and concrete"
-},
-{
-"year": 1966,
-"name": "Tokyo Kōen Yakyūjō",
-"capacity": 41600,
-"wave": "Municipal stadium"
-},
-{
-"year": 1990,
-"name": "Swallows Dome",
-"capacity": 47700,
-"wave": "Modern ballpark"
-}
-],
-"71": [
-{
-"year": 1903,
-"name": "Oryx Park",
-"capacity": 3900,
-"wave": "First grandstand park"
-},
-{
-"year": 1918,
-"name": "Oryx Field",
-"capacity": 23900,
-"wave": "Steel and concrete"
-},
-{
-"year": 1970,
-"name": "Abu Dhabi Memorial Stadium",
-"capacity": 44300,
-"wave": "Municipal stadium"
-},
-{
-"year": 2015,
-"name": "Oryx Ballpark",
-"capacity": 44600,
-"wave": "Modern ballpark"
-}
-],
-"72": [
-{
-"year": 1898,
-"name": "Gnomes-Platz",
-"capacity": 3700,
-"wave": "First grandstand park"
-},
-{
-"year": 1923,
-"name": "Gnomes-Stadion",
-"capacity": 21800,
-"wave": "Steel and concrete"
-},
-{
-"year": 1969,
-"name": "Volksparkstadion Zurich",
-"capacity": 44300,
-"wave": "Municipal stadium"
-},
-{
-"year": 2001,
-"name": "Ballpark Zurich",
-"capacity": 38800,
-"wave": "Modern ballpark"
-}
-],
-"73": [
-{
-"year": 1892,
-"name": "Sydney Base Ball Grounds",
-"capacity": 3600,
-"wave": "First grandstand park"
-},
-{
-"year": 1923,
-"name": "Blue Sox Field",
-"capacity": 26900,
-"wave": "Steel and concrete"
-},
-{
-"year": 1973,
-"name": "Sydney Memorial Stadium",
-"capacity": 44300,
-"wave": "Municipal stadium"
-},
-{
-"year": 2009,
-"name": "Sydney Yards",
-"capacity": 43200,
-"wave": "Modern ballpark"
-}
-],
-"74": [
-{
-"year": 1898,
-"name": "Shanghai Baseball Grounds",
-"capacity": 3000,
-"wave": "First grandstand park"
-},
-{
-"year": 1913,
-"name": "Dragons Stadium",
-"capacity": 20100,
-"wave": "Steel and concrete"
-},
-{
-"year": 1958,
-"name": "Shanghai Municipal Baseball Stadium",
-"capacity": 42200,
-"wave": "Municipal stadium"
-},
-{
-"year": 2000,
-"name": "Shanghai Ballpark",
-"capacity": 38700,
-"wave": "Modern ballpark"
-}
-],
-"75": [
-{
-"year": 1900,
-"name": "Monks-Platz",
-"capacity": 3700,
-"wave": "First grandstand park"
-},
-{
-"year": 1909,
-"name": "Monks-Stadion",
-"capacity": 24200,
-"wave": "Steel and concrete"
-},
-{
-"year": 1965,
-"name": "Volksparkstadion Munich",
-"capacity": 43000,
-"wave": "Municipal stadium"
-},
-{
-"year": 2000,
-"name": "Monks-Arena",
-"capacity": 43200,
-"wave": "Modern ballpark"
-}
-],
-"76": [
-{
-"year": 1892,
-"name": "Parque Dragões",
-"capacity": 3400,
-"wave": "First grandstand park"
-},
-{
-"year": 1925,
-"name": "Estádio dos Dragões",
-"capacity": 24700,
-"wave": "Steel and concrete"
-},
-{
-"year": 1970,
-"name": "Estádio Municipal de Porto",
-"capacity": 46100,
-"wave": "Municipal stadium"
-},
-{
-"year": 2002,
-"name": "Arena Dragões",
-"capacity": 43000,
-"wave": "Modern ballpark"
-}
-],
-"77": [
-{
-"year": 1896,
-"name": "Parc Musketeers",
-"capacity": 3300,
-"wave": "First grandstand park"
-},
-{
-"year": 1917,
-"name": "Parc des Musketeers",
-"capacity": 25600,
-"wave": "Steel and concrete"
-},
-{
-"year": 1953,
-"name": "Stade municipal de Paris",
-"capacity": 45500,
-"wave": "Municipal stadium"
-},
-{
-"year": 1993,
-"name": "Parc Paris",
-"capacity": 40000,
-"wave": "Modern ballpark"
-}
-],
-"78": [
-{
-"year": 1898,
-"name": "Campo Naples",
-"capacity": 3500,
-"wave": "First grandstand park"
-},
-{
-"year": 1923,
-"name": "Stadio dei Vesuvians",
-"capacity": 24000,
-"wave": "Steel and concrete"
-},
-{
-"year": 1970,
-"name": "Stadio Olimpico di Naples",
-"capacity": 46700,
-"wave": "Municipal stadium"
-},
-{
-"year": 1997,
-"name": "Ballpark Naples",
-"capacity": 43800,
-"wave": "Modern ballpark"
-}
-],
-"79": [
-{
-"year": 1895,
-"name": "Cairo Base Ball Grounds",
-"capacity": 3800,
-"wave": "First grandstand park"
-},
-{
-"year": 1915,
-"name": "Cairo Park",
-"capacity": 21800,
-"wave": "Steel and concrete"
-},
-{
-"year": 1968,
-"name": "Cairo Stadium",
-"capacity": 46800,
-"wave": "Municipal stadium"
-},
-{
-"year": 1990,
-"name": "Pharaohs Ballpark",
-"capacity": 45900,
-"wave": "Modern ballpark"
-}
-],
-"80": [
-{
-"year": 1902,
-"name": "Hřiště Prague",
-"capacity": 3900,
-"wave": "First grandstand park"
-},
-{
-"year": 1923,
-"name": "Stadion Golems",
-"capacity": 22800,
-"wave": "Steel and concrete"
-},
-{
-"year": 1954,
-"name": "Městský stadion Prague",
-"capacity": 46800,
-"wave": "Municipal stadium"
-},
-{
-"year": 2010,
-"name": "Golems Arena",
-"capacity": 38900,
-"wave": "Modern ballpark"
-}
-],
-"81": [
-{
-"year": 1889,
-"name": "Hawks Grounds",
-"capacity": 3600,
-"wave": "First grandstand park"
-},
-{
-"year": 1910,
-"name": "Fukuoka Stadium",
-"capacity": 28100,
-"wave": "Steel and concrete"
-},
-{
-"year": 1974,
-"name": "Fukuoka Kōen Yakyūjō",
-"capacity": 48600,
-"wave": "Municipal stadium"
-},
-{
-"year": 2002,
-"name": "Fukuoka Ballpark",
-"capacity": 42900,
-"wave": "Modern ballpark"
-}
-],
-"82": [
-{
-"year": 1902,
-"name": "Dubai Base Ball Grounds",
-"capacity": 4100,
-"wave": "First grandstand park"
-},
-{
-"year": 1919,
-"name": "Falcons Field",
-"capacity": 26100,
-"wave": "Steel and concrete"
-},
-{
-"year": 1965,
-"name": "Dubai Memorial Stadium",
-"capacity": 48200,
-"wave": "Municipal stadium"
-},
-{
-"year": 1990,
-"name": "Dubai Yards",
-"capacity": 46100,
-"wave": "Modern ballpark"
-}
-],
-"83": [
-{
-"year": 1897,
-"name": "Auckland Base Ball Grounds",
-"capacity": 3800,
-"wave": "First grandstand park"
-},
-{
-"year": 1915,
-"name": "Tuatara Field",
-"capacity": 25100,
-"wave": "Steel and concrete"
-},
-{
-"year": 1968,
-"name": "Auckland Memorial Stadium",
-"capacity": 42300,
-"wave": "Municipal stadium"
-},
-{
-"year": 2001,
-"name": "Tuatara Ballpark",
-"capacity": 43000,
-"wave": "Modern ballpark"
-}
-],
-"84": [
-{
-"year": 1897,
-"name": "Taipei Base Ball Grounds",
-"capacity": 3600,
-"wave": "First grandstand park"
-},
-{
-"year": 1911,
-"name": "Brothers Field",
-"capacity": 25600,
-"wave": "Steel and concrete"
-},
-{
-"year": 1973,
-"name": "Taipei Stadium",
-"capacity": 42300,
-"wave": "Municipal stadium"
-},
-{
-"year": 1995,
-"name": "Taipei Yards",
-"capacity": 43400,
-"wave": "Modern ballpark"
-}
-],
-"85": [
-{
-"year": 1895,
-"name": "Ajax Park",
-"capacity": 3700,
-"wave": "First grandstand park"
+"note": "first grandstand park: a new home"
 },
 {
 "year": 1912,
-"name": "Amsterdam Park",
-"capacity": 23900,
-"wave": "Steel and concrete"
+"type": "Expansion",
+"park": "Austin Base Ball Grounds",
+"capacity": 3900,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1919,
+"type": "New ballpark",
+"park": "Bats Field",
+"capacity": 19100,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1936,
+"type": "Expansion",
+"park": "Bats Field",
+"capacity": 23200,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1936,
+"type": "Lights",
+"park": "Bats Field",
+"capacity": null,
+"note": "lights installed for night games"
 },
 {
 "year": 1960,
-"name": "Amsterdam Stadium",
-"capacity": 49600,
-"wave": "Municipal stadium"
+"type": "Renovation",
+"park": "Bats Field",
+"capacity": 24800,
+"note": "rebuilt in place, same name"
 },
 {
-"year": 1996,
-"name": "Amsterdam Yards",
-"capacity": 47000,
-"wave": "Modern ballpark"
+"year": 1971,
+"type": "Expansion",
+"park": "Bats Field",
+"capacity": 32700,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1998,
+"type": "Renovation",
+"park": "Bats Field",
+"capacity": 39500,
+"note": "rebuilt in place, same name"
 }
-],
-"86": [
+]
+},
+"3": {
+"kind": "traditional",
+"events": [
 {
-"year": 1893,
-"name": "Campo dei Gladiators",
-"capacity": 3500,
-"wave": "First grandstand park"
+"year": 1889,
+"type": "New ballpark",
+"park": "Parque Canaleros",
+"capacity": 3800,
+"note": "first grandstand park: a new home"
 },
 {
-"year": 1911,
-"name": "Stadio dei Gladiators",
-"capacity": 24900,
-"wave": "Steel and concrete"
+"year": 1903,
+"type": "Expansion",
+"park": "Parque Canaleros",
+"capacity": 4300,
+"note": "extra seats along the foul lines"
 },
 {
-"year": 1957,
-"name": "Stadio Comunale di Rome",
-"capacity": 40100,
-"wave": "Municipal stadium"
+"year": 1925,
+"type": "New ballpark",
+"park": "Estadio Panamá",
+"capacity": 22400,
+"note": "steel and concrete: a new home"
 },
 {
-"year": 1995,
-"name": "Stadio dei Gladiators",
-"capacity": 41700,
-"wave": "Modern ballpark"
-}
-],
-"87": [
-{
-"year": 1899,
-"name": "Terrain de Marseille",
-"capacity": 4000,
-"wave": "First grandstand park"
+"year": 1934,
+"type": "Expansion",
+"park": "Estadio Panamá",
+"capacity": 27000,
+"note": "extra seats along the foul lines"
 },
 {
-"year": 1913,
-"name": "Parc des Corsairs",
-"capacity": 24500,
-"wave": "Steel and concrete"
+"year": 1934,
+"type": "Lights",
+"park": "Estadio Panamá",
+"capacity": null,
+"note": "lights installed for night games"
 },
 {
 "year": 1968,
-"name": "Stade olympique de Marseille",
-"capacity": 47200,
-"wave": "Municipal stadium"
+"type": "New ballpark",
+"park": "Estadio Municipal de Panamá",
+"capacity": 44500,
+"note": "municipal stadium: a new home"
 },
 {
-"year": 2013,
-"name": "Parc Marseille",
-"capacity": 44000,
-"wave": "Modern ballpark"
-}
-],
-"88": [
-{
-"year": 1890,
-"name": "Baseballplatz Berlin",
-"capacity": 3300,
-"wave": "First grandstand park"
-},
-{
-"year": 1923,
-"name": "Bears-Stadion",
-"capacity": 22500,
-"wave": "Steel and concrete"
-},
-{
-"year": 1958,
-"name": "Volksparkstadion Berlin",
-"capacity": 44000,
-"wave": "Municipal stadium"
-},
-{
-"year": 2015,
-"name": "Bears-Arena",
-"capacity": 44400,
-"wave": "Modern ballpark"
-}
-],
-"89": [
-{
-"year": 1902,
-"name": "Fighters Grounds",
-"capacity": 3600,
-"wave": "First grandstand park"
-},
-{
-"year": 1915,
-"name": "Fighters Stadium",
-"capacity": 24300,
-"wave": "Steel and concrete"
-},
-{
-"year": 1954,
-"name": "Sapporo Municipal Stadium",
-"capacity": 44300,
-"wave": "Municipal stadium"
-},
-{
-"year": 1990,
-"name": "Sapporo Ballpark",
-"capacity": 40800,
-"wave": "Modern ballpark"
-}
-],
-"90": [
-{
-"year": 1891,
-"name": "Seoul Yagujang",
-"capacity": 3900,
-"wave": "First grandstand park"
-},
-{
-"year": 1918,
-"name": "Heroes Stadium",
-"capacity": 21400,
-"wave": "Steel and concrete"
-},
-{
-"year": 1957,
-"name": "Seoul Municipal Baseball Stadium",
-"capacity": 39500,
-"wave": "Municipal stadium"
-},
-{
-"year": 1990,
-"name": "Heroes Park",
-"capacity": 38400,
-"wave": "Modern ballpark"
-}
-],
-"91": [
-{
-"year": 1890,
-"name": "Riyadh Base Ball Grounds",
-"capacity": 3400,
-"wave": "First grandstand park"
-},
-{
-"year": 1909,
-"name": "Stallions Field",
-"capacity": 24400,
-"wave": "Steel and concrete"
-},
-{
-"year": 1962,
-"name": "Riyadh Memorial Stadium",
-"capacity": 47100,
-"wave": "Municipal stadium"
-},
-{
-"year": 2007,
-"name": "Riyadh Yards",
-"capacity": 39800,
-"wave": "Modern ballpark"
-}
-],
-"92": [
-{
-"year": 1890,
-"name": "Manila Base Ball Grounds",
-"capacity": 3600,
-"wave": "First grandstand park"
-},
-{
-"year": 1916,
-"name": "Manila Park",
-"capacity": 21600,
-"wave": "Steel and concrete"
-},
-{
-"year": 1953,
-"name": "Manila Memorial Stadium",
-"capacity": 43800,
-"wave": "Municipal stadium"
+"year": 1993,
+"type": "Expansion",
+"park": "Estadio Municipal de Panamá",
+"capacity": 50300,
+"note": "extra seats along the foul lines"
 },
 {
 "year": 2005,
-"name": "Typhoons Ballpark",
-"capacity": 42800,
-"wave": "Modern ballpark"
-}
-],
-"93": [
-{
-"year": 1901,
-"name": "Campo de Madrid",
-"capacity": 3700,
-"wave": "First grandstand park"
+"type": "Expansion",
+"park": "Estadio Municipal de Panamá",
+"capacity": 57600,
+"note": "new bleachers in the outfield"
 },
 {
-"year": 1919,
-"name": "Parque de los Blancos",
-"capacity": 22100,
-"wave": "Steel and concrete"
+"year": 2010,
+"type": "New ballpark",
+"park": "Estadio de los Canaleros",
+"capacity": 42700,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"4": {
+"kind": "traditional",
+"events": [
+{
+"year": 1906,
+"type": "New ballpark",
+"park": "Mariners Park",
+"capacity": 3900,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1912,
+"type": "New ballpark",
+"park": "Seattle Park",
+"capacity": 25500,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1921,
+"type": "Expansion",
+"park": "Seattle Park",
+"capacity": 33300,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1940,
+"type": "Lights",
+"park": "Seattle Park",
+"capacity": null,
+"note": "lights installed for night games"
 },
 {
 "year": 1970,
-"name": "Estadio Municipal de Madrid",
+"type": "Modernization",
+"park": "Seattle Park",
+"capacity": 34400,
+"note": "new clubhouses and press box, a few seats removed"
+},
+{
+"year": 1990,
+"type": "Expansion",
+"park": "Seattle Park",
+"capacity": 40800,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 2000,
+"type": "New ballpark",
+"park": "Seattle Yards",
 "capacity": 43000,
-"wave": "Municipal stadium"
-},
-{
-"year": 2011,
-"name": "Nuevo Estadio Madrid",
-"capacity": 45900,
-"wave": "Modern ballpark"
+"note": "modern ballpark: a new home"
 }
-],
-"94": [
-{
-"year": 1904,
-"name": "Osaka Kyūjō",
-"capacity": 3300,
-"wave": "First grandstand park"
+]
 },
-{
-"year": 1913,
-"name": "Buffaloes Stadium",
-"capacity": 19600,
-"wave": "Steel and concrete"
-},
-{
-"year": 1962,
-"name": "Osaka Kōen Yakyūjō",
-"capacity": 38000,
-"wave": "Municipal stadium"
-},
-{
-"year": 2014,
-"name": "Osaka Ballpark",
-"capacity": 44500,
-"wave": "Modern ballpark"
-}
-],
-"95": [
+"5": {
+"kind": "mover",
+"events": [
 {
 "year": 1903,
-"name": "Lions Park",
-"capacity": 3500,
-"wave": "First grandstand park"
+"type": "New ballpark",
+"park": "Cardinals Park",
+"capacity": 3800,
+"note": "first grandstand park: a new home"
 },
 {
-"year": 1914,
-"name": "Lions Field",
-"capacity": 21300,
-"wave": "Steel and concrete"
+"year": 1909,
+"type": "New ballpark",
+"park": "Cardinals Field",
+"capacity": 25400,
+"note": "steel and concrete: a new home"
 },
 {
-"year": 1961,
-"name": "Lagos Memorial Stadium",
-"capacity": 42900,
-"wave": "Municipal stadium"
+"year": 1923,
+"type": "Expansion",
+"park": "Cardinals Field",
+"capacity": 28700,
+"note": "an expanded upper deck"
 },
 {
-"year": 1991,
-"name": "Lagos Yards",
-"capacity": 39800,
-"wave": "Modern ballpark"
-}
-],
-"96": [
-{
-"year": 1893,
-"name": "Emperors-Platz",
-"capacity": 3000,
-"wave": "First grandstand park"
+"year": 1941,
+"type": "Expansion",
+"park": "Cardinals Field",
+"capacity": 37400,
+"note": "new bleachers in the outfield"
 },
 {
-"year": 1919,
-"name": "Stadion Vienna",
-"capacity": 20100,
-"wave": "Steel and concrete"
+"year": 1942,
+"type": "Lights",
+"park": "Cardinals Field",
+"capacity": null,
+"note": "lights installed for night games"
 },
 {
-"year": 1968,
-"name": "Volksparkstadion Vienna",
-"capacity": 38800,
-"wave": "Municipal stadium"
+"year": 1945,
+"type": "Expansion",
+"park": "Cardinals Field",
+"capacity": 40700,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1970,
+"type": "New ballpark",
+"park": "St. Louis Memorial Stadium",
+"capacity": 40600,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1980,
+"type": "Expansion",
+"park": "St. Louis Memorial Stadium",
+"capacity": 48100,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1987,
+"type": "Expansion",
+"park": "St. Louis Memorial Stadium",
+"capacity": 61800,
+"note": "a second deck over the grandstand"
 },
 {
 "year": 2002,
-"name": "Emperors-Arena",
-"capacity": 35800,
-"wave": "Modern ballpark"
+"type": "New ballpark",
+"park": "Cardinals Ballpark",
+"capacity": 45900,
+"note": "modern ballpark: a new home"
 }
-],
-"97": [
+]
+},
+"6": {
+"kind": "traditional",
+"events": [
 {
 "year": 1901,
-"name": "Runners Park",
-"capacity": 3800,
-"wave": "First grandstand park"
+"type": "New ballpark",
+"park": "Parque Gauchos",
+"capacity": 3300,
+"note": "first grandstand park: a new home"
 },
 {
-"year": 1914,
-"name": "Nairobi Park",
-"capacity": 23600,
-"wave": "Steel and concrete"
+"year": 1912,
+"type": "Expansion",
+"park": "Parque Gauchos",
+"capacity": 3700,
+"note": "a second deck over the grandstand"
 },
 {
-"year": 1973,
-"name": "Nairobi Stadium",
-"capacity": 46400,
-"wave": "Municipal stadium"
+"year": 1915,
+"type": "Expansion",
+"park": "Parque Gauchos",
+"capacity": 4600,
+"note": "new bleachers in the outfield"
 },
 {
-"year": 1999,
-"name": "Runners Ballpark",
-"capacity": 42400,
-"wave": "Modern ballpark"
+"year": 1926,
+"type": "New ballpark",
+"park": "Parque de los Gauchos",
+"capacity": 24000,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1934,
+"type": "Lights",
+"park": "Parque de los Gauchos",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1941,
+"type": "Expansion",
+"park": "Parque de los Gauchos",
+"capacity": 29500,
+"note": "an expanded upper deck"
+},
+{
+"year": 1949,
+"type": "Expansion",
+"park": "Parque de los Gauchos",
+"capacity": 35800,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1956,
+"type": "Modernization",
+"park": "Parque de los Gauchos",
+"capacity": 37500,
+"note": "new seats, scoreboard and concourses"
+},
+{
+"year": 1986,
+"type": "Expansion",
+"park": "Parque de los Gauchos",
+"capacity": 38300,
+"note": "an expanded upper deck"
+},
+{
+"year": 1990,
+"type": "New ballpark",
+"park": "Nuevo Estadio Buenos Aires",
+"capacity": 40200,
+"note": "modern ballpark: a new home"
 }
-],
-"98": [
+]
+},
+"7": {
+"kind": "traditional",
+"events": [
 {
-"year": 1900,
-"name": "Perth Base Ball Grounds",
-"capacity": 3400,
-"wave": "First grandstand park"
+"year": 1903,
+"type": "New ballpark",
+"park": "Campo de San Juan",
+"capacity": 3900,
+"note": "first grandstand park: a new home"
 },
 {
-"year": 1914,
-"name": "Perth Park",
-"capacity": 22900,
-"wave": "Steel and concrete"
+"year": 1911,
+"type": "New ballpark",
+"park": "Parque de los Senadores",
+"capacity": 21600,
+"note": "steel and concrete: a new home"
 },
 {
-"year": 1961,
-"name": "Perth Stadium",
-"capacity": 41700,
-"wave": "Municipal stadium"
+"year": 1945,
+"type": "Expansion",
+"park": "Parque de los Senadores",
+"capacity": 28500,
+"note": "extra seats along the foul lines"
 },
 {
-"year": 2014,
-"name": "Heat Ballpark",
-"capacity": 41300,
-"wave": "Modern ballpark"
+"year": 1945,
+"type": "Lights",
+"park": "Parque de los Senadores",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1956,
+"type": "Renovation",
+"park": "Parque de los Senadores",
+"capacity": 36900,
+"note": "rebuilt in place, same name"
+},
+{
+"year": 1969,
+"type": "Expansion",
+"park": "Parque de los Senadores",
+"capacity": 48000,
+"note": "an expanded upper deck"
+},
+{
+"year": 2009,
+"type": "Renovation",
+"park": "Parque de los Senadores",
+"capacity": 56000,
+"note": "rebuilt in place, same name"
 }
-],
-"99": [
+]
+},
+"8": {
+"kind": "traditional",
+"events": [
 {
-"year": 1900,
-"name": "Goldminers Park",
-"capacity": 3400,
-"wave": "First grandstand park"
+"year": 1901,
+"type": "New ballpark",
+"park": "Yankees Park",
+"capacity": 3500,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1912,
+"type": "New ballpark",
+"park": "Yankees Field",
+"capacity": 24800,
+"note": "steel and concrete: a new home"
 },
 {
 "year": 1919,
-"name": "Johannesburg Park",
-"capacity": 23400,
-"wave": "Steel and concrete"
+"type": "Expansion",
+"park": "Yankees Field",
+"capacity": 30100,
+"note": "new bleachers in the outfield"
 },
 {
-"year": 1968,
-"name": "Johannesburg Stadium",
-"capacity": 46900,
-"wave": "Municipal stadium"
+"year": 1939,
+"type": "Lights",
+"park": "Yankees Field",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1956,
+"type": "Expansion",
+"park": "Yankees Field",
+"capacity": 35100,
+"note": "an expanded upper deck"
+},
+{
+"year": 1973,
+"type": "New ballpark",
+"park": "New York Stadium",
+"capacity": 45300,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1984,
+"type": "Expansion",
+"park": "New York Stadium",
+"capacity": 60000,
+"note": "new bleachers in the outfield"
 },
 {
 "year": 1995,
-"name": "Goldminers Ballpark",
-"capacity": 45300,
-"wave": "Modern ballpark"
+"type": "New ballpark",
+"park": "Yankees Ballpark",
+"capacity": 45200,
+"note": "modern ballpark: a new home"
 }
-],
-"100": [
+]
+},
+"9": {
+"kind": "mover",
+"events": [
 {
-"year": 1904,
-"name": "Parque Naranjas",
+"year": 1902,
+"type": "New ballpark",
+"park": "Racers Park",
+"capacity": 3400,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1912,
+"type": "Expansion",
+"park": "Racers Park",
+"capacity": 4200,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1913,
+"type": "Expansion",
+"park": "Racers Park",
+"capacity": 5300,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1923,
+"type": "New ballpark",
+"park": "Racers Field",
+"capacity": 20400,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1932,
+"type": "Expansion",
+"park": "Racers Field",
+"capacity": 24700,
+"note": "an expanded upper deck"
+},
+{
+"year": 1937,
+"type": "Lights",
+"park": "Racers Field",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1968,
+"type": "Expansion",
+"park": "Racers Field",
+"capacity": 28300,
+"note": "an expanded upper deck"
+},
+{
+"year": 1972,
+"type": "New ballpark",
+"park": "Indianapolis Memorial Stadium",
+"capacity": 41900,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1984,
+"type": "Expansion",
+"park": "Indianapolis Memorial Stadium",
+"capacity": 54100,
+"note": "an expanded upper deck"
+},
+{
+"year": 1985,
+"type": "Expansion",
+"park": "Indianapolis Memorial Stadium",
+"capacity": 67000,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 2004,
+"type": "New ballpark",
+"park": "Indianapolis Yards",
+"capacity": 39700,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"10": {
+"kind": "lifer",
+"events": [
+{
+"year": 1891,
+"type": "Expansion",
+"park": "Comerica Park",
+"capacity": 1300,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1925,
+"type": "New ballpark",
+"park": "Detroit Park",
+"capacity": 24900,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1935,
+"type": "Lights",
+"park": "Detroit Park",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1941,
+"type": "Expansion",
+"park": "Detroit Park",
+"capacity": 30800,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1968,
+"type": "Renovation",
+"park": "Detroit Park",
+"capacity": 34500,
+"note": "rebuilt in place, same name"
+},
+{
+"year": 1987,
+"type": "Expansion",
+"park": "Detroit Park",
+"capacity": 46100,
+"note": "an expanded upper deck"
+},
+{
+"year": 1993,
+"type": "Expansion",
+"park": "Detroit Park",
+"capacity": 53200,
+"note": "an expanded upper deck"
+},
+{
+"year": 2002,
+"type": "Renovation",
+"park": "Detroit Park",
+"capacity": 60800,
+"note": "rebuilt in place, same name"
+}
+]
+},
+"11": {
+"kind": "lifer",
+"events": [
+{
+"year": 1889,
+"type": "New ballpark",
+"park": "Philadelphia Base Ball Grounds",
 "capacity": 3800,
-"wave": "First grandstand park"
+"note": "first grandstand park: a new home"
 },
 {
-"year": 1917,
-"name": "Parque de los Naranjas",
-"capacity": 24800,
-"wave": "Steel and concrete"
+"year": 1916,
+"type": "Expansion",
+"park": "Philadelphia Base Ball Grounds",
+"capacity": 4600,
+"note": "new bleachers in the outfield"
 },
 {
-"year": 1961,
-"name": "Estadio Municipal de Sevilla",
-"capacity": 42200,
-"wave": "Municipal stadium"
+"year": 1926,
+"type": "New ballpark",
+"park": "Philadelphia Park",
+"capacity": 21500,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1931,
+"type": "Expansion",
+"park": "Philadelphia Park",
+"capacity": 28000,
+"note": "an expanded upper deck"
+},
+{
+"year": 1947,
+"type": "Lights",
+"park": "Philadelphia Park",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1960,
+"type": "Renovation",
+"park": "Philadelphia Park",
+"capacity": 35800,
+"note": "rebuilt in place, same name"
+},
+{
+"year": 1974,
+"type": "Expansion",
+"park": "Philadelphia Park",
+"capacity": 46300,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1978,
+"type": "Expansion",
+"park": "Philadelphia Park",
+"capacity": 51500,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 2002,
+"type": "Renovation",
+"park": "Philadelphia Park",
+"capacity": 56000,
+"note": "rebuilt in place, same name"
+}
+]
+},
+"12": {
+"kind": "traditional",
+"events": [
+{
+"year": 1901,
+"type": "New ballpark",
+"park": "Vancouver Base Ball Grounds",
+"capacity": 3600,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1910,
+"type": "New ballpark",
+"park": "Canadians Field",
+"capacity": 22800,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1925,
+"type": "Expansion",
+"park": "Canadians Field",
+"capacity": 26200,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1943,
+"type": "Expansion",
+"park": "Canadians Field",
+"capacity": 33100,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1948,
+"type": "Lights",
+"park": "Canadians Field",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1962,
+"type": "Expansion",
+"park": "Canadians Field",
+"capacity": 36500,
+"note": "an expanded upper deck"
+},
+{
+"year": 1975,
+"type": "Modernization",
+"park": "Canadians Field",
+"capacity": 34400,
+"note": "new seats, scoreboard and concourses"
+},
+{
+"year": 1982,
+"type": "Expansion",
+"park": "Canadians Field",
+"capacity": 36500,
+"note": "new bleachers in the outfield"
 },
 {
 "year": 1999,
-"name": "Estadio de los Naranjas",
-"capacity": 42900,
-"wave": "Modern ballpark"
+"type": "Modernization",
+"park": "Canadians Field",
+"capacity": 36500,
+"note": "new seats, scoreboard and concourses"
 }
 ]
+},
+"13": {
+"kind": "mover",
+"events": [
+{
+"year": 1900,
+"type": "New ballpark",
+"park": "Parque Algodoneros",
+"capacity": 4000,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1913,
+"type": "New ballpark",
+"park": "Estadio Torreón",
+"capacity": 23000,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1942,
+"type": "Lights",
+"park": "Estadio Torreón",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1947,
+"type": "Expansion",
+"park": "Estadio Torreón",
+"capacity": 26900,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1966,
+"type": "Expansion",
+"park": "Estadio Torreón",
+"capacity": 32000,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1971,
+"type": "New ballpark",
+"park": "Estadio Municipal de Torreón",
+"capacity": 46300,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1998,
+"type": "Expansion",
+"park": "Estadio Municipal de Torreón",
+"capacity": 54100,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 2011,
+"type": "New ballpark",
+"park": "Estadio de los Algodoneros",
+"capacity": 45600,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"14": {
+"kind": "mover",
+"events": [
+{
+"year": 1893,
+"type": "New ballpark",
+"park": "Omaha Base Ball Grounds",
+"capacity": 3500,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1899,
+"type": "Expansion",
+"park": "Omaha Base Ball Grounds",
+"capacity": 4600,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1921,
+"type": "New ballpark",
+"park": "Storm Chasers Field",
+"capacity": 22900,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1937,
+"type": "Expansion",
+"park": "Storm Chasers Field",
+"capacity": 29700,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1944,
+"type": "Lights",
+"park": "Storm Chasers Field",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1952,
+"type": "Expansion",
+"park": "Storm Chasers Field",
+"capacity": 36100,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1958,
+"type": "New ballpark",
+"park": "Omaha Stadium",
+"capacity": 40700,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1966,
+"type": "Expansion",
+"park": "Omaha Stadium",
+"capacity": 53700,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 2004,
+"type": "New ballpark",
+"park": "Storm Chasers Ballpark",
+"capacity": 39400,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"15": {
+"kind": "traditional",
+"events": [
+{
+"year": 1904,
+"type": "New ballpark",
+"park": "Dallas Base Ball Grounds",
+"capacity": 3000,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1912,
+"type": "New ballpark",
+"park": "Dallas Park",
+"capacity": 22200,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1943,
+"type": "Expansion",
+"park": "Dallas Park",
+"capacity": 25500,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1945,
+"type": "Lights",
+"park": "Dallas Park",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1970,
+"type": "New ballpark",
+"park": "Dallas Memorial Stadium",
+"capacity": 37200,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1977,
+"type": "Expansion",
+"park": "Dallas Memorial Stadium",
+"capacity": 47900,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 2001,
+"type": "New ballpark",
+"park": "Dallas Yards",
+"capacity": 43100,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"16": {
+"kind": "traditional",
+"events": [
+{
+"year": 1903,
+"type": "New ballpark",
+"park": "Parque Leones",
+"capacity": 4200,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1915,
+"type": "New ballpark",
+"park": "Parque de los Leones",
+"capacity": 27800,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1926,
+"type": "Expansion",
+"park": "Parque de los Leones",
+"capacity": 36200,
+"note": "an expanded upper deck"
+},
+{
+"year": 1934,
+"type": "Lights",
+"park": "Parque de los Leones",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1958,
+"type": "New ballpark",
+"park": "Estadio Nacional de Béisbol",
+"capacity": 49400,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1995,
+"type": "Expansion",
+"park": "Estadio Nacional de Béisbol",
+"capacity": 54400,
+"note": "an expanded upper deck"
+},
+{
+"year": 1999,
+"type": "Renovation",
+"park": "Estadio Nacional de Béisbol",
+"capacity": 66500,
+"note": "rebuilt in place, same name"
+}
+]
+},
+"17": {
+"kind": "mover",
+"events": [
+{
+"year": 1892,
+"type": "New ballpark",
+"park": "Raleigh Base Ball Grounds",
+"capacity": 3700,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1899,
+"type": "Expansion",
+"park": "Raleigh Base Ball Grounds",
+"capacity": 4100,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1909,
+"type": "New ballpark",
+"park": "Raleigh Park",
+"capacity": 23100,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1924,
+"type": "Expansion",
+"park": "Raleigh Park",
+"capacity": 29300,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1946,
+"type": "Expansion",
+"park": "Raleigh Park",
+"capacity": 32400,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1947,
+"type": "Lights",
+"park": "Raleigh Park",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1953,
+"type": "New ballpark",
+"park": "Raleigh Stadium",
+"capacity": 42400,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1966,
+"type": "Expansion",
+"park": "Raleigh Stadium",
+"capacity": 53500,
+"note": "an expanded upper deck"
+},
+{
+"year": 2013,
+"type": "New ballpark",
+"park": "Raleigh Yards",
+"capacity": 38700,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"18": {
+"kind": "mover",
+"events": [
+{
+"year": 1906,
+"type": "New ballpark",
+"park": "Comets Park",
+"capacity": 3900,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1911,
+"type": "New ballpark",
+"park": "Oklahoma City Park",
+"capacity": 22800,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1920,
+"type": "Expansion",
+"park": "Oklahoma City Park",
+"capacity": 29100,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1940,
+"type": "Lights",
+"park": "Oklahoma City Park",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1951,
+"type": "Expansion",
+"park": "Oklahoma City Park",
+"capacity": 36500,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1959,
+"type": "New ballpark",
+"park": "Oklahoma City Memorial Stadium",
+"capacity": 44100,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1977,
+"type": "Expansion",
+"park": "Oklahoma City Memorial Stadium",
+"capacity": 53200,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1980,
+"type": "Expansion",
+"park": "Oklahoma City Memorial Stadium",
+"capacity": 70600,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 2008,
+"type": "New ballpark",
+"park": "Comets Ballpark",
+"capacity": 39400,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"19": {
+"kind": "lifer",
+"events": [
+{
+"year": 1899,
+"type": "New ballpark",
+"park": "Campo de La Habana",
+"capacity": 3900,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1904,
+"type": "Expansion",
+"park": "Campo de La Habana",
+"capacity": 4400,
+"note": "an expanded upper deck"
+},
+{
+"year": 1914,
+"type": "New ballpark",
+"park": "Parque de los Industriales",
+"capacity": 21200,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1939,
+"type": "Lights",
+"park": "Parque de los Industriales",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1957,
+"type": "Expansion",
+"park": "Parque de los Industriales",
+"capacity": 25300,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1971,
+"type": "Modernization",
+"park": "Parque de los Industriales",
+"capacity": 24400,
+"note": "suites added, the outfield rebuilt"
+},
+{
+"year": 1979,
+"type": "Expansion",
+"park": "Parque de los Industriales",
+"capacity": 28500,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1984,
+"type": "Expansion",
+"park": "Parque de los Industriales",
+"capacity": 33600,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1992,
+"type": "Renovation",
+"park": "Parque de los Industriales",
+"capacity": 38200,
+"note": "rebuilt in place, same name"
+}
+]
+},
+"20": {
+"kind": "traditional",
+"events": [
+{
+"year": 1894,
+"type": "New ballpark",
+"park": "Dodgers Park",
+"capacity": 3200,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1899,
+"type": "Expansion",
+"park": "Dodgers Park",
+"capacity": 3900,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1910,
+"type": "Expansion",
+"park": "Dodgers Park",
+"capacity": 4800,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1923,
+"type": "New ballpark",
+"park": "Dodgers Field",
+"capacity": 19200,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1943,
+"type": "Lights",
+"park": "Dodgers Field",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1948,
+"type": "Expansion",
+"park": "Dodgers Field",
+"capacity": 23800,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1957,
+"type": "New ballpark",
+"park": "Los Angeles Stadium",
+"capacity": 43600,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1976,
+"type": "Expansion",
+"park": "Los Angeles Stadium",
+"capacity": 54800,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1991,
+"type": "New ballpark",
+"park": "Los Angeles Yards",
+"capacity": 42900,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"21": {
+"kind": "traditional",
+"events": [
+{
+"year": 1903,
+"type": "New ballpark",
+"park": "Royals Park",
+"capacity": 4000,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1912,
+"type": "Expansion",
+"park": "Royals Park",
+"capacity": 4400,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1913,
+"type": "Expansion",
+"park": "Royals Park",
+"capacity": 5200,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1924,
+"type": "New ballpark",
+"park": "Royals Field",
+"capacity": 25000,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1930,
+"type": "Expansion",
+"park": "Royals Field",
+"capacity": 33700,
+"note": "an expanded upper deck"
+},
+{
+"year": 1937,
+"type": "Lights",
+"park": "Royals Field",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1947,
+"type": "Expansion",
+"park": "Royals Field",
+"capacity": 40100,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1962,
+"type": "Renovation",
+"park": "Royals Field",
+"capacity": 44800,
+"note": "rebuilt in place, same name"
+},
+{
+"year": 1992,
+"type": "Expansion",
+"park": "Royals Field",
+"capacity": 57800,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 2014,
+"type": "Renovation",
+"park": "Royals Field",
+"capacity": 65100,
+"note": "rebuilt in place, same name"
+}
+]
+},
+"22": {
+"kind": "mover",
+"events": [
+{
+"year": 1903,
+"type": "New ballpark",
+"park": "Parque Volcanes",
+"capacity": 4100,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1912,
+"type": "Expansion",
+"park": "Parque Volcanes",
+"capacity": 4700,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1914,
+"type": "Expansion",
+"park": "Parque Volcanes",
+"capacity": 6300,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1926,
+"type": "New ballpark",
+"park": "Estadio Managua",
+"capacity": 26500,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1940,
+"type": "Expansion",
+"park": "Estadio Managua",
+"capacity": 32700,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1941,
+"type": "Lights",
+"park": "Estadio Managua",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1946,
+"type": "Expansion",
+"park": "Estadio Managua",
+"capacity": 37600,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1956,
+"type": "New ballpark",
+"park": "Estadio Municipal de Managua",
+"capacity": 49000,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1980,
+"type": "Expansion",
+"park": "Estadio Municipal de Managua",
+"capacity": 64800,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 2008,
+"type": "New ballpark",
+"park": "Nuevo Estadio Managua",
+"capacity": 48500,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"23": {
+"kind": "mover",
+"events": [
+{
+"year": 1903,
+"type": "New ballpark",
+"park": "Campo de Santo Domingo",
+"capacity": 3600,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1909,
+"type": "Expansion",
+"park": "Campo de Santo Domingo",
+"capacity": 4400,
+"note": "an expanded upper deck"
+},
+{
+"year": 1922,
+"type": "New ballpark",
+"park": "Parque de los Tigres",
+"capacity": 19300,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1934,
+"type": "Expansion",
+"park": "Parque de los Tigres",
+"capacity": 26000,
+"note": "an expanded upper deck"
+},
+{
+"year": 1934,
+"type": "Lights",
+"park": "Parque de los Tigres",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1944,
+"type": "Expansion",
+"park": "Parque de los Tigres",
+"capacity": 30800,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1954,
+"type": "New ballpark",
+"park": "Estadio Municipal de Santo Domingo",
+"capacity": 39700,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1972,
+"type": "Expansion",
+"park": "Estadio Municipal de Santo Domingo",
+"capacity": 44600,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1975,
+"type": "Expansion",
+"park": "Estadio Municipal de Santo Domingo",
+"capacity": 55000,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1993,
+"type": "New ballpark",
+"park": "Estadio de los Tigres",
+"capacity": 41200,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"24": {
+"kind": "traditional",
+"events": [
+{
+"year": 1893,
+"type": "New ballpark",
+"park": "Campo de Hermosillo",
+"capacity": 3700,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1903,
+"type": "Expansion",
+"park": "Campo de Hermosillo",
+"capacity": 4500,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1906,
+"type": "Expansion",
+"park": "Campo de Hermosillo",
+"capacity": 5300,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1910,
+"type": "New ballpark",
+"park": "Estadio Hermosillo",
+"capacity": 23900,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1932,
+"type": "Expansion",
+"park": "Estadio Hermosillo",
+"capacity": 30700,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1935,
+"type": "Lights",
+"park": "Estadio Hermosillo",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1959,
+"type": "Expansion",
+"park": "Estadio Hermosillo",
+"capacity": 37200,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1964,
+"type": "Modernization",
+"park": "Estadio Hermosillo",
+"capacity": 38200,
+"note": "suites added, the outfield rebuilt"
+},
+{
+"year": 1993,
+"type": "Expansion",
+"park": "Estadio Hermosillo",
+"capacity": 38200,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 2011,
+"type": "New ballpark",
+"park": "Nuevo Estadio Hermosillo",
+"capacity": 42500,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"25": {
+"kind": "mover",
+"events": [
+{
+"year": 1889,
+"type": "New ballpark",
+"park": "Parque Jaguares",
+"capacity": 3400,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1897,
+"type": "Expansion",
+"park": "Parque Jaguares",
+"capacity": 4400,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1900,
+"type": "Expansion",
+"park": "Parque Jaguares",
+"capacity": 5200,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1912,
+"type": "New ballpark",
+"park": "Estádio dos Jaguares",
+"capacity": 23000,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1940,
+"type": "Lights",
+"park": "Estádio dos Jaguares",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1943,
+"type": "Expansion",
+"park": "Estádio dos Jaguares",
+"capacity": 27600,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1957,
+"type": "New ballpark",
+"park": "Estádio Municipal de São Paulo",
+"capacity": 43400,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1967,
+"type": "Expansion",
+"park": "Estádio Municipal de São Paulo",
+"capacity": 50900,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1983,
+"type": "Expansion",
+"park": "Estádio Municipal de São Paulo",
+"capacity": 59200,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1993,
+"type": "New ballpark",
+"park": "Novo Estádio de São Paulo",
+"capacity": 46300,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"26": {
+"kind": "traditional",
+"events": [
+{
+"year": 1897,
+"type": "New ballpark",
+"park": "Sounds Park",
+"capacity": 3800,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1917,
+"type": "Expansion",
+"park": "Sounds Park",
+"capacity": 4300,
+"note": "an expanded upper deck"
+},
+{
+"year": 1925,
+"type": "New ballpark",
+"park": "Nashville Park",
+"capacity": 22400,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1937,
+"type": "Lights",
+"park": "Nashville Park",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1944,
+"type": "Expansion",
+"park": "Nashville Park",
+"capacity": 29800,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1950,
+"type": "Expansion",
+"park": "Nashville Park",
+"capacity": 35800,
+"note": "an expanded upper deck"
+},
+{
+"year": 1960,
+"type": "New ballpark",
+"park": "Nashville Stadium",
+"capacity": 40400,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1998,
+"type": "Expansion",
+"park": "Nashville Stadium",
+"capacity": 49500,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1999,
+"type": "Expansion",
+"park": "Nashville Stadium",
+"capacity": 56900,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 2012,
+"type": "New ballpark",
+"park": "Sounds Ballpark",
+"capacity": 38700,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"27": {
+"kind": "traditional",
+"events": [
+{
+"year": 1889,
+"type": "New ballpark",
+"park": "Parque Mariachis",
+"capacity": 3900,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1910,
+"type": "Expansion",
+"park": "Parque Mariachis",
+"capacity": 4900,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1918,
+"type": "New ballpark",
+"park": "Estadio Guadalajara",
+"capacity": 25100,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1933,
+"type": "Expansion",
+"park": "Estadio Guadalajara",
+"capacity": 31700,
+"note": "an expanded upper deck"
+},
+{
+"year": 1946,
+"type": "Lights",
+"park": "Estadio Guadalajara",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1955,
+"type": "Renovation",
+"park": "Estadio Guadalajara",
+"capacity": 38700,
+"note": "rebuilt in place, same name"
+},
+{
+"year": 1961,
+"type": "Expansion",
+"park": "Estadio Guadalajara",
+"capacity": 49600,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1970,
+"type": "Expansion",
+"park": "Estadio Guadalajara",
+"capacity": 58300,
+"note": "an expanded upper deck"
+},
+{
+"year": 2014,
+"type": "New ballpark",
+"park": "Estadio de los Mariachis",
+"capacity": 48400,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"28": {
+"kind": "lifer",
+"events": [
+{
+"year": 1895,
+"type": "New ballpark",
+"park": "Chicago Base Ball Grounds",
+"capacity": 4200,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1900,
+"type": "Expansion",
+"park": "Chicago Base Ball Grounds",
+"capacity": 5300,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1926,
+"type": "New ballpark",
+"park": "White Sox Field",
+"capacity": 24100,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1938,
+"type": "Lights",
+"park": "White Sox Field",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1943,
+"type": "Expansion",
+"park": "White Sox Field",
+"capacity": 27900,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1947,
+"type": "Expansion",
+"park": "White Sox Field",
+"capacity": 31600,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1950,
+"type": "Expansion",
+"park": "White Sox Field",
+"capacity": 37500,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1974,
+"type": "Renovation",
+"park": "White Sox Field",
+"capacity": 43600,
+"note": "rebuilt in place, same name"
+},
+{
+"year": 1993,
+"type": "Expansion",
+"park": "White Sox Field",
+"capacity": 56300,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 2004,
+"type": "Expansion",
+"park": "White Sox Field",
+"capacity": 69000,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 2010,
+"type": "Modernization",
+"park": "White Sox Field",
+"capacity": 69000,
+"note": "new seats, scoreboard and concourses"
+}
+]
+},
+"29": {
+"kind": "traditional",
+"events": [
+{
+"year": 1896,
+"type": "New ballpark",
+"park": "Pittsburgh Base Ball Grounds",
+"capacity": 3600,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1906,
+"type": "Expansion",
+"park": "Pittsburgh Base Ball Grounds",
+"capacity": 4700,
+"note": "an expanded upper deck"
+},
+{
+"year": 1925,
+"type": "New ballpark",
+"park": "Pirates Field",
+"capacity": 21700,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1936,
+"type": "Expansion",
+"park": "Pirates Field",
+"capacity": 28900,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1944,
+"type": "Lights",
+"park": "Pirates Field",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1969,
+"type": "Modernization",
+"park": "Pirates Field",
+"capacity": 27200,
+"note": "new clubhouses and press box, a few seats removed"
+},
+{
+"year": 1990,
+"type": "Expansion",
+"park": "Pirates Field",
+"capacity": 30100,
+"note": "an expanded upper deck"
+},
+{
+"year": 1992,
+"type": "Expansion",
+"park": "Pirates Field",
+"capacity": 34700,
+"note": "an expanded upper deck"
+},
+{
+"year": 1996,
+"type": "New ballpark",
+"park": "Pirates Ballpark",
+"capacity": 42300,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"30": {
+"kind": "mover",
+"events": [
+{
+"year": 1896,
+"type": "New ballpark",
+"park": "New Orleans Base Ball Grounds",
+"capacity": 3400,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1906,
+"type": "Expansion",
+"park": "New Orleans Base Ball Grounds",
+"capacity": 4300,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1911,
+"type": "Expansion",
+"park": "New Orleans Base Ball Grounds",
+"capacity": 5200,
+"note": "an expanded upper deck"
+},
+{
+"year": 1918,
+"type": "New ballpark",
+"park": "New Orleans Park",
+"capacity": 24400,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1941,
+"type": "Expansion",
+"park": "New Orleans Park",
+"capacity": 28500,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1946,
+"type": "Lights",
+"park": "New Orleans Park",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1965,
+"type": "New ballpark",
+"park": "New Orleans Stadium",
+"capacity": 42900,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1987,
+"type": "Expansion",
+"park": "New Orleans Stadium",
+"capacity": 48600,
+"note": "an expanded upper deck"
+},
+{
+"year": 1991,
+"type": "Expansion",
+"park": "New Orleans Stadium",
+"capacity": 60700,
+"note": "an expanded upper deck"
+},
+{
+"year": 1995,
+"type": "New ballpark",
+"park": "New Orleans Yards",
+"capacity": 43100,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"31": {
+"kind": "traditional",
+"events": [
+{
+"year": 1893,
+"type": "New ballpark",
+"park": "Padres Park",
+"capacity": 3800,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1900,
+"type": "Expansion",
+"park": "Padres Park",
+"capacity": 4800,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1904,
+"type": "Expansion",
+"park": "Padres Park",
+"capacity": 5600,
+"note": "an expanded upper deck"
+},
+{
+"year": 1911,
+"type": "New ballpark",
+"park": "Padres Field",
+"capacity": 22700,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1948,
+"type": "Lights",
+"park": "Padres Field",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1955,
+"type": "Expansion",
+"park": "Padres Field",
+"capacity": 30100,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1960,
+"type": "Modernization",
+"park": "Padres Field",
+"capacity": 30000,
+"note": "suites added, the outfield rebuilt"
+},
+{
+"year": 1985,
+"type": "Expansion",
+"park": "Padres Field",
+"capacity": 35600,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1987,
+"type": "Expansion",
+"park": "Padres Field",
+"capacity": 36300,
+"note": "an expanded upper deck"
+},
+{
+"year": 2015,
+"type": "New ballpark",
+"park": "San Diego Yards",
+"capacity": 46300,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"32": {
+"kind": "traditional",
+"events": [
+{
+"year": 1901,
+"type": "New ballpark",
+"park": "Miami Base Ball Grounds",
+"capacity": 4100,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1909,
+"type": "Expansion",
+"park": "Miami Base Ball Grounds",
+"capacity": 4900,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1924,
+"type": "New ballpark",
+"park": "Miami Park",
+"capacity": 23500,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1933,
+"type": "Expansion",
+"park": "Miami Park",
+"capacity": 28300,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1942,
+"type": "Lights",
+"park": "Miami Park",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1968,
+"type": "New ballpark",
+"park": "Miami Memorial Stadium",
+"capacity": 45300,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1991,
+"type": "Expansion",
+"park": "Miami Memorial Stadium",
+"capacity": 60100,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1997,
+"type": "New ballpark",
+"park": "Marlins Ballpark",
+"capacity": 48000,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"33": {
+"kind": "traditional",
+"events": [
+{
+"year": 1889,
+"type": "New ballpark",
+"park": "Charlotte Base Ball Grounds",
+"capacity": 3400,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1900,
+"type": "Expansion",
+"park": "Charlotte Base Ball Grounds",
+"capacity": 3800,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1912,
+"type": "Expansion",
+"park": "Charlotte Base Ball Grounds",
+"capacity": 5100,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1917,
+"type": "New ballpark",
+"park": "Charlotte Park",
+"capacity": 22500,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1931,
+"type": "Expansion",
+"park": "Charlotte Park",
+"capacity": 28800,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1932,
+"type": "Expansion",
+"park": "Charlotte Park",
+"capacity": 35900,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1947,
+"type": "Lights",
+"park": "Charlotte Park",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1965,
+"type": "Renovation",
+"park": "Charlotte Park",
+"capacity": 46500,
+"note": "rebuilt in place, same name"
+},
+{
+"year": 1973,
+"type": "Expansion",
+"park": "Charlotte Park",
+"capacity": 55000,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 2001,
+"type": "Renovation",
+"park": "Charlotte Park",
+"capacity": 71400,
+"note": "rebuilt in place, same name"
+}
+]
+},
+"34": {
+"kind": "traditional",
+"events": [
+{
+"year": 1894,
+"type": "New ballpark",
+"park": "Terrain de Montreal",
+"capacity": 3300,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1916,
+"type": "Expansion",
+"park": "Terrain de Montreal",
+"capacity": 4100,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1921,
+"type": "Expansion",
+"park": "Terrain de Montreal",
+"capacity": 5200,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1925,
+"type": "New ballpark",
+"park": "Stade de Montreal",
+"capacity": 19900,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1940,
+"type": "Expansion",
+"park": "Stade de Montreal",
+"capacity": 22300,
+"note": "an expanded upper deck"
+},
+{
+"year": 1940,
+"type": "Lights",
+"park": "Stade de Montreal",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1956,
+"type": "Expansion",
+"park": "Stade de Montreal",
+"capacity": 28300,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1960,
+"type": "Expansion",
+"park": "Stade de Montreal",
+"capacity": 31800,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1966,
+"type": "New ballpark",
+"park": "Stade olympique de Montreal",
+"capacity": 41100,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1987,
+"type": "Expansion",
+"park": "Stade olympique de Montreal",
+"capacity": 53300,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1989,
+"type": "Expansion",
+"park": "Stade olympique de Montreal",
+"capacity": 64900,
+"note": "an expanded upper deck"
+},
+{
+"year": 1993,
+"type": "New ballpark",
+"park": "Stade des Expos",
+"capacity": 43600,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"35": {
+"kind": "mover",
+"events": [
+{
+"year": 1900,
+"type": "New ballpark",
+"park": "Tampa Bay Base Ball Grounds",
+"capacity": 3800,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1911,
+"type": "Expansion",
+"park": "Tampa Bay Base Ball Grounds",
+"capacity": 4900,
+"note": "an expanded upper deck"
+},
+{
+"year": 1913,
+"type": "Expansion",
+"park": "Tampa Bay Base Ball Grounds",
+"capacity": 5600,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1926,
+"type": "New ballpark",
+"park": "Rays Field",
+"capacity": 23200,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1941,
+"type": "Lights",
+"park": "Rays Field",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1950,
+"type": "Expansion",
+"park": "Rays Field",
+"capacity": 27800,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1969,
+"type": "New ballpark",
+"park": "Tampa Bay Stadium",
+"capacity": 48800,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1998,
+"type": "Expansion",
+"park": "Tampa Bay Stadium",
+"capacity": 62400,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 2008,
+"type": "New ballpark",
+"park": "Tampa Bay Yards",
+"capacity": 42000,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"36": {
+"kind": "traditional",
+"events": [
+{
+"year": 1893,
+"type": "New ballpark",
+"park": "Milwaukee Base Ball Grounds",
+"capacity": 3600,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1899,
+"type": "Expansion",
+"park": "Milwaukee Base Ball Grounds",
+"capacity": 4400,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1904,
+"type": "Expansion",
+"park": "Milwaukee Base Ball Grounds",
+"capacity": 5400,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1912,
+"type": "New ballpark",
+"park": "Milwaukee Park",
+"capacity": 24200,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1917,
+"type": "Expansion",
+"park": "Milwaukee Park",
+"capacity": 31800,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1921,
+"type": "Expansion",
+"park": "Milwaukee Park",
+"capacity": 38800,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1937,
+"type": "Lights",
+"park": "Milwaukee Park",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1953,
+"type": "Expansion",
+"park": "Milwaukee Park",
+"capacity": 38800,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1970,
+"type": "Renovation",
+"park": "Milwaukee Park",
+"capacity": 47400,
+"note": "rebuilt in place, same name"
+},
+{
+"year": 1993,
+"type": "Expansion",
+"park": "Milwaukee Park",
+"capacity": 53800,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 2003,
+"type": "New ballpark",
+"park": "Milwaukee Yards",
+"capacity": 46300,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"37": {
+"kind": "lifer",
+"events": [
+{
+"year": 1891,
+"type": "New ballpark",
+"park": "Boston Base Ball Grounds",
+"capacity": 3600,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1916,
+"type": "Expansion",
+"park": "Boston Base Ball Grounds",
+"capacity": 4000,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1925,
+"type": "New ballpark",
+"park": "Red Sox Field",
+"capacity": 22700,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1944,
+"type": "Expansion",
+"park": "Red Sox Field",
+"capacity": 29800,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1944,
+"type": "Lights",
+"park": "Red Sox Field",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1960,
+"type": "Renovation",
+"park": "Red Sox Field",
+"capacity": 31700,
+"note": "rebuilt in place, same name"
+},
+{
+"year": 1973,
+"type": "Expansion",
+"park": "Red Sox Field",
+"capacity": 41500,
+"note": "an expanded upper deck"
+},
+{
+"year": 1987,
+"type": "Expansion",
+"park": "Red Sox Field",
+"capacity": 47600,
+"note": "an expanded upper deck"
+},
+{
+"year": 1992,
+"type": "Modernization",
+"park": "Red Sox Field",
+"capacity": 44700,
+"note": "suites added, the outfield rebuilt"
+}
+]
+},
+"38": {
+"kind": "traditional",
+"events": [
+{
+"year": 1889,
+"type": "New ballpark",
+"park": "Houston Base Ball Grounds",
+"capacity": 3500,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1908,
+"type": "Expansion",
+"park": "Houston Base Ball Grounds",
+"capacity": 4100,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1911,
+"type": "Expansion",
+"park": "Houston Base Ball Grounds",
+"capacity": 5400,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1915,
+"type": "New ballpark",
+"park": "Astros Field",
+"capacity": 24300,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1927,
+"type": "Expansion",
+"park": "Astros Field",
+"capacity": 30300,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1933,
+"type": "Expansion",
+"park": "Astros Field",
+"capacity": 34300,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1937,
+"type": "Expansion",
+"park": "Astros Field",
+"capacity": 38900,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1939,
+"type": "Lights",
+"park": "Astros Field",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1965,
+"type": "Renovation",
+"park": "Astros Field",
+"capacity": 47900,
+"note": "rebuilt in place, same name"
+},
+{
+"year": 1972,
+"type": "Expansion",
+"park": "Astros Field",
+"capacity": 57400,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 2008,
+"type": "New ballpark",
+"park": "Houston Yards",
+"capacity": 43700,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"39": {
+"kind": "mover",
+"events": [
+{
+"year": 1891,
+"type": "New ballpark",
+"park": "Braves Park",
+"capacity": 3800,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1901,
+"type": "Expansion",
+"park": "Braves Park",
+"capacity": 4400,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1914,
+"type": "New ballpark",
+"park": "Braves Field",
+"capacity": 23800,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1927,
+"type": "Expansion",
+"park": "Braves Field",
+"capacity": 26900,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1941,
+"type": "Lights",
+"park": "Braves Field",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1953,
+"type": "New ballpark",
+"park": "Atlanta Memorial Stadium",
+"capacity": 45200,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1975,
+"type": "Expansion",
+"park": "Atlanta Memorial Stadium",
+"capacity": 50800,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 2002,
+"type": "Expansion",
+"park": "Atlanta Memorial Stadium",
+"capacity": 57800,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 2013,
+"type": "New ballpark",
+"park": "Atlanta Yards",
+"capacity": 43200,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"40": {
+"kind": "mover",
+"events": [
+{
+"year": 1898,
+"type": "New ballpark",
+"park": "Cleveland Base Ball Grounds",
+"capacity": 3300,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1910,
+"type": "New ballpark",
+"park": "Guardians Field",
+"capacity": 20500,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1937,
+"type": "Expansion",
+"park": "Guardians Field",
+"capacity": 24900,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1937,
+"type": "Lights",
+"park": "Guardians Field",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1945,
+"type": "Expansion",
+"park": "Guardians Field",
+"capacity": 31900,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1965,
+"type": "New ballpark",
+"park": "Cleveland Stadium",
+"capacity": 42200,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1989,
+"type": "Expansion",
+"park": "Cleveland Stadium",
+"capacity": 53900,
+"note": "an expanded upper deck"
+},
+{
+"year": 1995,
+"type": "New ballpark",
+"park": "Cleveland Yards",
+"capacity": 40100,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"41": {
+"kind": "traditional",
+"events": [
+{
+"year": 1895,
+"type": "New ballpark",
+"park": "Minnesota Base Ball Grounds",
+"capacity": 4100,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1902,
+"type": "Expansion",
+"park": "Minnesota Base Ball Grounds",
+"capacity": 4600,
+"note": "an expanded upper deck"
+},
+{
+"year": 1913,
+"type": "New ballpark",
+"park": "Twins Field",
+"capacity": 24200,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1932,
+"type": "Expansion",
+"park": "Twins Field",
+"capacity": 29700,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1946,
+"type": "Lights",
+"park": "Twins Field",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1954,
+"type": "Expansion",
+"park": "Twins Field",
+"capacity": 32800,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1965,
+"type": "Expansion",
+"park": "Twins Field",
+"capacity": 36300,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1970,
+"type": "New ballpark",
+"park": "Minnesota Memorial Stadium",
+"capacity": 41900,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1981,
+"type": "Expansion",
+"park": "Minnesota Memorial Stadium",
+"capacity": 51700,
+"note": "an expanded upper deck"
+},
+{
+"year": 1984,
+"type": "Expansion",
+"park": "Minnesota Memorial Stadium",
+"capacity": 58200,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1993,
+"type": "New ballpark",
+"park": "Twins Ballpark",
+"capacity": 42200,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"42": {
+"kind": "traditional",
+"events": [
+{
+"year": 1890,
+"type": "New ballpark",
+"park": "San Antonio Base Ball Grounds",
+"capacity": 3400,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1905,
+"type": "Expansion",
+"park": "San Antonio Base Ball Grounds",
+"capacity": 4300,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1907,
+"type": "Expansion",
+"park": "San Antonio Base Ball Grounds",
+"capacity": 5200,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1912,
+"type": "New ballpark",
+"park": "San Antonio Park",
+"capacity": 20500,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1928,
+"type": "Expansion",
+"park": "San Antonio Park",
+"capacity": 27100,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1931,
+"type": "Expansion",
+"park": "San Antonio Park",
+"capacity": 32800,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1932,
+"type": "Lights",
+"park": "San Antonio Park",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1950,
+"type": "Expansion",
+"park": "San Antonio Park",
+"capacity": 32800,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1964,
+"type": "Renovation",
+"park": "San Antonio Park",
+"capacity": 42000,
+"note": "rebuilt in place, same name"
+},
+{
+"year": 1979,
+"type": "Expansion",
+"park": "San Antonio Park",
+"capacity": 47900,
+"note": "an expanded upper deck"
+},
+{
+"year": 1981,
+"type": "Expansion",
+"park": "San Antonio Park",
+"capacity": 60400,
+"note": "an expanded upper deck"
+},
+{
+"year": 2003,
+"type": "Modernization",
+"park": "San Antonio Park",
+"capacity": 58400,
+"note": "new seats, scoreboard and concourses"
+}
+]
+},
+"43": {
+"kind": "traditional",
+"events": [
+{
+"year": 1891,
+"type": "New ballpark",
+"park": "Campo de Barranquilla",
+"capacity": 3300,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1901,
+"type": "Expansion",
+"park": "Campo de Barranquilla",
+"capacity": 3700,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1902,
+"type": "Expansion",
+"park": "Campo de Barranquilla",
+"capacity": 4400,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1925,
+"type": "New ballpark",
+"park": "Parque de los Caimanes",
+"capacity": 23200,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1947,
+"type": "Lights",
+"park": "Parque de los Caimanes",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1949,
+"type": "Expansion",
+"park": "Parque de los Caimanes",
+"capacity": 26400,
+"note": "an expanded upper deck"
+},
+{
+"year": 1957,
+"type": "Expansion",
+"park": "Parque de los Caimanes",
+"capacity": 29300,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1960,
+"type": "Expansion",
+"park": "Parque de los Caimanes",
+"capacity": 33000,
+"note": "an expanded upper deck"
+},
+{
+"year": 1969,
+"type": "Renovation",
+"park": "Parque de los Caimanes",
+"capacity": 37100,
+"note": "rebuilt in place, same name"
+},
+{
+"year": 1983,
+"type": "Expansion",
+"park": "Parque de los Caimanes",
+"capacity": 47300,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1995,
+"type": "Renovation",
+"park": "Parque de los Caimanes",
+"capacity": 60400,
+"note": "rebuilt in place, same name"
+}
+]
+},
+"44": {
+"kind": "traditional",
+"events": [
+{
+"year": 1897,
+"type": "New ballpark",
+"park": "Parque Diablos Rojos",
+"capacity": 4100,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1902,
+"type": "Expansion",
+"park": "Parque Diablos Rojos",
+"capacity": 4900,
+"note": "an expanded upper deck"
+},
+{
+"year": 1907,
+"type": "Expansion",
+"park": "Parque Diablos Rojos",
+"capacity": 6500,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1911,
+"type": "New ballpark",
+"park": "Estadio Ciudad de México",
+"capacity": 23600,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1916,
+"type": "Expansion",
+"park": "Estadio Ciudad de México",
+"capacity": 29000,
+"note": "an expanded upper deck"
+},
+{
+"year": 1938,
+"type": "Expansion",
+"park": "Estadio Ciudad de México",
+"capacity": 37800,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1943,
+"type": "Lights",
+"park": "Estadio Ciudad de México",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1946,
+"type": "Expansion",
+"park": "Estadio Ciudad de México",
+"capacity": 37800,
+"note": "an expanded upper deck"
+},
+{
+"year": 1955,
+"type": "Modernization",
+"park": "Estadio Ciudad de México",
+"capacity": 37800,
+"note": "suites added, the outfield rebuilt"
+},
+{
+"year": 1980,
+"type": "Expansion",
+"park": "Estadio Ciudad de México",
+"capacity": 37800,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1987,
+"type": "Expansion",
+"park": "Estadio Ciudad de México",
+"capacity": 37800,
+"note": "an expanded upper deck"
+},
+{
+"year": 2006,
+"type": "New ballpark",
+"park": "Estadio de los Diablos Rojos",
+"capacity": 48300,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"45": {
+"kind": "traditional",
+"events": [
+{
+"year": 1902,
+"type": "New ballpark",
+"park": "Baltimore Base Ball Grounds",
+"capacity": 3100,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1911,
+"type": "Expansion",
+"park": "Baltimore Base Ball Grounds",
+"capacity": 3600,
+"note": "an expanded upper deck"
+},
+{
+"year": 1921,
+"type": "New ballpark",
+"park": "Orioles Field",
+"capacity": 20300,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1934,
+"type": "Expansion",
+"park": "Orioles Field",
+"capacity": 26800,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1939,
+"type": "Expansion",
+"park": "Orioles Field",
+"capacity": 32400,
+"note": "an expanded upper deck"
+},
+{
+"year": 1942,
+"type": "Lights",
+"park": "Orioles Field",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1957,
+"type": "Renovation",
+"park": "Orioles Field",
+"capacity": 37700,
+"note": "rebuilt in place, same name"
+},
+{
+"year": 1962,
+"type": "Expansion",
+"park": "Orioles Field",
+"capacity": 45800,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1964,
+"type": "Expansion",
+"park": "Orioles Field",
+"capacity": 59600,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1989,
+"type": "Expansion",
+"park": "Orioles Field",
+"capacity": 59600,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 2006,
+"type": "New ballpark",
+"park": "Baltimore Yards",
+"capacity": 44500,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"46": {
+"kind": "mover",
+"events": [
+{
+"year": 1896,
+"type": "New ballpark",
+"park": "Campo de Maracaibo",
+"capacity": 3700,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1906,
+"type": "Expansion",
+"park": "Campo de Maracaibo",
+"capacity": 4300,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1910,
+"type": "New ballpark",
+"park": "Estadio Maracaibo",
+"capacity": 23200,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1940,
+"type": "Expansion",
+"park": "Estadio Maracaibo",
+"capacity": 27200,
+"note": "an expanded upper deck"
+},
+{
+"year": 1941,
+"type": "Lights",
+"park": "Estadio Maracaibo",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1949,
+"type": "Expansion",
+"park": "Estadio Maracaibo",
+"capacity": 31900,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1953,
+"type": "New ballpark",
+"park": "Estadio Nacional de Béisbol",
+"capacity": 39100,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1962,
+"type": "Expansion",
+"park": "Estadio Nacional de Béisbol",
+"capacity": 47900,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1993,
+"type": "New ballpark",
+"park": "Nuevo Estadio Maracaibo",
+"capacity": 39100,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"47": {
+"kind": "traditional",
+"events": [
+{
+"year": 1893,
+"type": "New ballpark",
+"park": "Parque Sultanes",
+"capacity": 4000,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1907,
+"type": "Expansion",
+"park": "Parque Sultanes",
+"capacity": 4500,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1915,
+"type": "New ballpark",
+"park": "Parque de los Sultanes",
+"capacity": 26800,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1934,
+"type": "Expansion",
+"park": "Parque de los Sultanes",
+"capacity": 34800,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1941,
+"type": "Lights",
+"park": "Parque de los Sultanes",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1954,
+"type": "Renovation",
+"park": "Parque de los Sultanes",
+"capacity": 40600,
+"note": "rebuilt in place, same name"
+},
+{
+"year": 1964,
+"type": "Expansion",
+"park": "Parque de los Sultanes",
+"capacity": 51100,
+"note": "an expanded upper deck"
+},
+{
+"year": 1967,
+"type": "Expansion",
+"park": "Parque de los Sultanes",
+"capacity": 64000,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1986,
+"type": "Expansion",
+"park": "Parque de los Sultanes",
+"capacity": 64000,
+"note": "an expanded upper deck"
+},
+{
+"year": 1998,
+"type": "New ballpark",
+"park": "Estadio de los Sultanes",
+"capacity": 47200,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"48": {
+"kind": "mover",
+"events": [
+{
+"year": 1899,
+"type": "New ballpark",
+"park": "San Francisco Base Ball Grounds",
+"capacity": 3800,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1907,
+"type": "Expansion",
+"park": "San Francisco Base Ball Grounds",
+"capacity": 4300,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1914,
+"type": "New ballpark",
+"park": "San Francisco Park",
+"capacity": 23600,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1922,
+"type": "Expansion",
+"park": "San Francisco Park",
+"capacity": 27900,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1938,
+"type": "Expansion",
+"park": "San Francisco Park",
+"capacity": 31800,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1941,
+"type": "Lights",
+"park": "San Francisco Park",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1963,
+"type": "New ballpark",
+"park": "San Francisco Stadium",
+"capacity": 41100,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1984,
+"type": "Expansion",
+"park": "San Francisco Stadium",
+"capacity": 49800,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1999,
+"type": "New ballpark",
+"park": "San Francisco Yards",
+"capacity": 44600,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"49": {
+"kind": "traditional",
+"events": [
+{
+"year": 1897,
+"type": "New ballpark",
+"park": "Blue Jays Park",
+"capacity": 3600,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1909,
+"type": "Expansion",
+"park": "Blue Jays Park",
+"capacity": 4400,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1919,
+"type": "Expansion",
+"park": "Blue Jays Park",
+"capacity": 5200,
+"note": "an expanded upper deck"
+},
+{
+"year": 1923,
+"type": "New ballpark",
+"park": "Toronto Park",
+"capacity": 24900,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1938,
+"type": "Expansion",
+"park": "Toronto Park",
+"capacity": 30800,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1947,
+"type": "Lights",
+"park": "Toronto Park",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1955,
+"type": "New ballpark",
+"park": "Toronto Memorial Stadium",
+"capacity": 49900,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1964,
+"type": "Expansion",
+"park": "Toronto Memorial Stadium",
+"capacity": 56300,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1970,
+"type": "Expansion",
+"park": "Toronto Memorial Stadium",
+"capacity": 63100,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1981,
+"type": "Expansion",
+"park": "Toronto Memorial Stadium",
+"capacity": 79900,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 2010,
+"type": "New ballpark",
+"park": "Blue Jays Ballpark",
+"capacity": 42700,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"50": {
+"kind": "traditional",
+"events": [
+{
+"year": 1900,
+"type": "New ballpark",
+"park": "Richmond Base Ball Grounds",
+"capacity": 3500,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1909,
+"type": "New ballpark",
+"park": "Richmond Park",
+"capacity": 23400,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1928,
+"type": "Expansion",
+"park": "Richmond Park",
+"capacity": 27100,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1940,
+"type": "Expansion",
+"park": "Richmond Park",
+"capacity": 30600,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1946,
+"type": "Lights",
+"park": "Richmond Park",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1951,
+"type": "Expansion",
+"park": "Richmond Park",
+"capacity": 34300,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1965,
+"type": "Renovation",
+"park": "Richmond Park",
+"capacity": 42200,
+"note": "rebuilt in place, same name"
+},
+{
+"year": 1978,
+"type": "Expansion",
+"park": "Richmond Park",
+"capacity": 48100,
+"note": "an expanded upper deck"
+},
+{
+"year": 1992,
+"type": "New ballpark",
+"park": "Flying Squirrels Ballpark",
+"capacity": 39000,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"51": {
+"kind": "traditional",
+"events": [
+{
+"year": 1897,
+"type": "New ballpark",
+"park": "Pearls Park",
+"capacity": 3500,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1903,
+"type": "Expansion",
+"park": "Pearls Park",
+"capacity": 4600,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1905,
+"type": "Expansion",
+"park": "Pearls Park",
+"capacity": 5600,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1911,
+"type": "New ballpark",
+"park": "Doha Park",
+"capacity": 21600,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1925,
+"type": "Expansion",
+"park": "Doha Park",
+"capacity": 27800,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1939,
+"type": "Lights",
+"park": "Doha Park",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1955,
+"type": "Expansion",
+"park": "Doha Park",
+"capacity": 34600,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1968,
+"type": "Modernization",
+"park": "Doha Park",
+"capacity": 32800,
+"note": "new clubhouses and press box, a few seats removed"
+},
+{
+"year": 1978,
+"type": "Expansion",
+"park": "Doha Park",
+"capacity": 34600,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1996,
+"type": "Renovation",
+"park": "Doha Park",
+"capacity": 43700,
+"note": "rebuilt in place, same name"
+}
+]
+},
+"52": {
+"kind": "mover",
+"events": [
+{
+"year": 1890,
+"type": "New ballpark",
+"park": "Parque Blaugrana",
+"capacity": 3300,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1896,
+"type": "Expansion",
+"park": "Parque Blaugrana",
+"capacity": 3900,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1914,
+"type": "Expansion",
+"park": "Parque Blaugrana",
+"capacity": 4900,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1918,
+"type": "New ballpark",
+"park": "Estadio Barcelona",
+"capacity": 21100,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1927,
+"type": "Expansion",
+"park": "Estadio Barcelona",
+"capacity": 24100,
+"note": "an expanded upper deck"
+},
+{
+"year": 1943,
+"type": "Lights",
+"park": "Estadio Barcelona",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1954,
+"type": "New ballpark",
+"park": "Estadio Municipal de Barcelona",
+"capacity": 43600,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1992,
+"type": "Expansion",
+"park": "Estadio Municipal de Barcelona",
+"capacity": 55700,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 2010,
+"type": "New ballpark",
+"park": "Nuevo Estadio Barcelona",
+"capacity": 41800,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"53": {
+"kind": "mover",
+"events": [
+{
+"year": 1901,
+"type": "New ballpark",
+"park": "Singapore Base Ball Grounds",
+"capacity": 3400,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1914,
+"type": "New ballpark",
+"park": "Singapore Park",
+"capacity": 22400,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1933,
+"type": "Expansion",
+"park": "Singapore Park",
+"capacity": 27400,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1942,
+"type": "Lights",
+"park": "Singapore Park",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1973,
+"type": "New ballpark",
+"park": "Singapore Stadium",
+"capacity": 36300,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1978,
+"type": "Expansion",
+"park": "Singapore Stadium",
+"capacity": 46000,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1983,
+"type": "Expansion",
+"park": "Singapore Stadium",
+"capacity": 53100,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1990,
+"type": "New ballpark",
+"park": "Singapore Yards",
+"capacity": 37500,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"54": {
+"kind": "lifer",
+"events": [
+{
+"year": 1890,
+"type": "New ballpark",
+"park": "Melbourne Base Ball Grounds",
+"capacity": 3400,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1897,
+"type": "Expansion",
+"park": "Melbourne Base Ball Grounds",
+"capacity": 4200,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1910,
+"type": "Expansion",
+"park": "Melbourne Base Ball Grounds",
+"capacity": 4900,
+"note": "an expanded upper deck"
+},
+{
+"year": 1917,
+"type": "New ballpark",
+"park": "Melbourne Park",
+"capacity": 22700,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1925,
+"type": "Expansion",
+"park": "Melbourne Park",
+"capacity": 28200,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1936,
+"type": "Lights",
+"park": "Melbourne Park",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1950,
+"type": "Expansion",
+"park": "Melbourne Park",
+"capacity": 36300,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1959,
+"type": "Renovation",
+"park": "Melbourne Park",
+"capacity": 43800,
+"note": "rebuilt in place, same name"
+},
+{
+"year": 1966,
+"type": "Expansion",
+"park": "Melbourne Park",
+"capacity": 56500,
+"note": "an expanded upper deck"
+},
+{
+"year": 1969,
+"type": "Expansion",
+"park": "Melbourne Park",
+"capacity": 66800,
+"note": "an expanded upper deck"
+},
+{
+"year": 1992,
+"type": "Expansion",
+"park": "Melbourne Park",
+"capacity": 66800,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 2006,
+"type": "Modernization",
+"park": "Melbourne Park",
+"capacity": 66800,
+"note": "new clubhouses and press box, a few seats removed"
+}
+]
+},
+"55": {
+"kind": "traditional",
+"events": [
+{
+"year": 1892,
+"type": "New ballpark",
+"park": "Brisbane Base Ball Grounds",
+"capacity": 3500,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1906,
+"type": "Expansion",
+"park": "Brisbane Base Ball Grounds",
+"capacity": 4200,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1915,
+"type": "New ballpark",
+"park": "Brisbane Park",
+"capacity": 21800,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1932,
+"type": "Expansion",
+"park": "Brisbane Park",
+"capacity": 26900,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1935,
+"type": "Lights",
+"park": "Brisbane Park",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1960,
+"type": "New ballpark",
+"park": "Brisbane Stadium",
+"capacity": 45700,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1974,
+"type": "Expansion",
+"park": "Brisbane Stadium",
+"capacity": 57900,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 2014,
+"type": "New ballpark",
+"park": "Bandits Ballpark",
+"capacity": 40800,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"56": {
+"kind": "traditional",
+"events": [
+{
+"year": 1897,
+"type": "New ballpark",
+"park": "Mumbai Base Ball Grounds",
+"capacity": 3700,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1906,
+"type": "Expansion",
+"park": "Mumbai Base Ball Grounds",
+"capacity": 4100,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1915,
+"type": "New ballpark",
+"park": "Mumbai Park",
+"capacity": 25400,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1933,
+"type": "Expansion",
+"park": "Mumbai Park",
+"capacity": 28000,
+"note": "an expanded upper deck"
+},
+{
+"year": 1933,
+"type": "Lights",
+"park": "Mumbai Park",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1963,
+"type": "Expansion",
+"park": "Mumbai Park",
+"capacity": 31800,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1971,
+"type": "Modernization",
+"park": "Mumbai Park",
+"capacity": 30800,
+"note": "new seats, scoreboard and concourses"
+},
+{
+"year": 2005,
+"type": "Expansion",
+"park": "Mumbai Park",
+"capacity": 36900,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 2009,
+"type": "Renovation",
+"park": "Mumbai Park",
+"capacity": 46400,
+"note": "rebuilt in place, same name"
+}
+]
+},
+"57": {
+"kind": "traditional",
+"events": [
+{
+"year": 1905,
+"type": "New ballpark",
+"park": "Supreme Leaders Grounds",
+"capacity": 4200,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1910,
+"type": "Expansion",
+"park": "Supreme Leaders Grounds",
+"capacity": 5700,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1917,
+"type": "Expansion",
+"park": "Supreme Leaders Grounds",
+"capacity": 6700,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1923,
+"type": "New ballpark",
+"park": "Pyongyang Baseball Stadium",
+"capacity": 26300,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1933,
+"type": "Expansion",
+"park": "Pyongyang Baseball Stadium",
+"capacity": 34300,
+"note": "an expanded upper deck"
+},
+{
+"year": 1935,
+"type": "Lights",
+"park": "Pyongyang Baseball Stadium",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1964,
+"type": "Renovation",
+"park": "Pyongyang Baseball Stadium",
+"capacity": 36100,
+"note": "rebuilt in place, same name"
+},
+{
+"year": 1970,
+"type": "Expansion",
+"park": "Pyongyang Baseball Stadium",
+"capacity": 45000,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1991,
+"type": "Expansion",
+"park": "Pyongyang Baseball Stadium",
+"capacity": 58200,
+"note": "an expanded upper deck"
+},
+{
+"year": 1995,
+"type": "Renovation",
+"park": "Pyongyang Baseball Stadium",
+"capacity": 67900,
+"note": "rebuilt in place, same name"
+}
+]
+},
+"58": {
+"kind": "traditional",
+"events": [
+{
+"year": 1906,
+"type": "New ballpark",
+"park": "Athens Base Ball Grounds",
+"capacity": 3900,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1919,
+"type": "New ballpark",
+"park": "Olympians Field",
+"capacity": 25400,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1947,
+"type": "Lights",
+"park": "Olympians Field",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1967,
+"type": "Expansion",
+"park": "Olympians Field",
+"capacity": 29000,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1972,
+"type": "New ballpark",
+"park": "Athens Stadium",
+"capacity": 44200,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1985,
+"type": "Expansion",
+"park": "Athens Stadium",
+"capacity": 57700,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1987,
+"type": "Expansion",
+"park": "Athens Stadium",
+"capacity": 70800,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1998,
+"type": "Modernization",
+"park": "Athens Stadium",
+"capacity": 66900,
+"note": "new seats, scoreboard and concourses"
+}
+]
+},
+"59": {
+"kind": "mover",
+"events": [
+{
+"year": 1903,
+"type": "New ballpark",
+"park": "Bees Park",
+"capacity": 3600,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1915,
+"type": "Expansion",
+"park": "Bees Park",
+"capacity": 4300,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1916,
+"type": "Expansion",
+"park": "Bees Park",
+"capacity": 5500,
+"note": "an expanded upper deck"
+},
+{
+"year": 1921,
+"type": "New ballpark",
+"park": "Bees Field",
+"capacity": 23400,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1932,
+"type": "Expansion",
+"park": "Bees Field",
+"capacity": 30900,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1932,
+"type": "Lights",
+"park": "Bees Field",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1957,
+"type": "New ballpark",
+"park": "Manchester Stadium",
+"capacity": 45000,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1962,
+"type": "Expansion",
+"park": "Manchester Stadium",
+"capacity": 53500,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1964,
+"type": "Expansion",
+"park": "Manchester Stadium",
+"capacity": 65500,
+"note": "an expanded upper deck"
+},
+{
+"year": 1998,
+"type": "New ballpark",
+"park": "Manchester Yards",
+"capacity": 38700,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"60": {
+"kind": "traditional",
+"events": [
+{
+"year": 1905,
+"type": "New ballpark",
+"park": "Campo dei Vipers",
+"capacity": 3500,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1910,
+"type": "New ballpark",
+"park": "Stadio dei Vipers",
+"capacity": 19500,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1919,
+"type": "Expansion",
+"park": "Stadio dei Vipers",
+"capacity": 21500,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1932,
+"type": "Expansion",
+"park": "Stadio dei Vipers",
+"capacity": 26400,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1933,
+"type": "Lights",
+"park": "Stadio dei Vipers",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1961,
+"type": "Renovation",
+"park": "Stadio dei Vipers",
+"capacity": 30400,
+"note": "rebuilt in place, same name"
+},
+{
+"year": 1982,
+"type": "Expansion",
+"park": "Stadio dei Vipers",
+"capacity": 39500,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1990,
+"type": "Expansion",
+"park": "Stadio dei Vipers",
+"capacity": 44300,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1992,
+"type": "Expansion",
+"park": "Stadio dei Vipers",
+"capacity": 48600,
+"note": "an expanded upper deck"
+},
+{
+"year": 2002,
+"type": "New ballpark",
+"park": "Ballpark Milano",
+"capacity": 40400,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"61": {
+"kind": "mover",
+"events": [
+{
+"year": 1891,
+"type": "New ballpark",
+"park": "Dublin Base Ball Grounds",
+"capacity": 3500,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1907,
+"type": "Expansion",
+"park": "Dublin Base Ball Grounds",
+"capacity": 4700,
+"note": "an expanded upper deck"
+},
+{
+"year": 1910,
+"type": "Expansion",
+"park": "Dublin Base Ball Grounds",
+"capacity": 5600,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1915,
+"type": "New ballpark",
+"park": "Dublin Park",
+"capacity": 20200,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1932,
+"type": "Expansion",
+"park": "Dublin Park",
+"capacity": 26800,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1933,
+"type": "Expansion",
+"park": "Dublin Park",
+"capacity": 32300,
+"note": "an expanded upper deck"
+},
+{
+"year": 1936,
+"type": "Expansion",
+"park": "Dublin Park",
+"capacity": 32300,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1947,
+"type": "Lights",
+"park": "Dublin Park",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1956,
+"type": "New ballpark",
+"park": "Dublin Stadium",
+"capacity": 41800,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1962,
+"type": "Expansion",
+"park": "Dublin Stadium",
+"capacity": 46200,
+"note": "an expanded upper deck"
+},
+{
+"year": 1968,
+"type": "Expansion",
+"park": "Dublin Stadium",
+"capacity": 61200,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1992,
+"type": "New ballpark",
+"park": "Dublin Yards",
+"capacity": 40500,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"62": {
+"kind": "traditional",
+"events": [
+{
+"year": 1892,
+"type": "New ballpark",
+"park": "London Base Ball Grounds",
+"capacity": 3400,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1910,
+"type": "Expansion",
+"park": "London Base Ball Grounds",
+"capacity": 4000,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1926,
+"type": "New ballpark",
+"park": "Monarchs Field",
+"capacity": 22500,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1939,
+"type": "Lights",
+"park": "Monarchs Field",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1945,
+"type": "Expansion",
+"park": "Monarchs Field",
+"capacity": 26000,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1958,
+"type": "New ballpark",
+"park": "London Stadium",
+"capacity": 43700,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1971,
+"type": "Expansion",
+"park": "London Stadium",
+"capacity": 58500,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1983,
+"type": "Expansion",
+"park": "London Stadium",
+"capacity": 69900,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1990,
+"type": "New ballpark",
+"park": "Monarchs Ballpark",
+"capacity": 41800,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"63": {
+"kind": "traditional",
+"events": [
+{
+"year": 1889,
+"type": "New ballpark",
+"park": "Yokohama Kyūjō",
+"capacity": 3700,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1907,
+"type": "Expansion",
+"park": "Yokohama Kyūjō",
+"capacity": 4100,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1924,
+"type": "New ballpark",
+"park": "BayStars Stadium",
+"capacity": 22500,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1930,
+"type": "Expansion",
+"park": "BayStars Stadium",
+"capacity": 28000,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1937,
+"type": "Lights",
+"park": "BayStars Stadium",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1947,
+"type": "Expansion",
+"park": "BayStars Stadium",
+"capacity": 35100,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1963,
+"type": "New ballpark",
+"park": "Yokohama Kōen Yakyūjō",
+"capacity": 40200,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1977,
+"type": "Expansion",
+"park": "Yokohama Kōen Yakyūjō",
+"capacity": 49500,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1998,
+"type": "Renovation",
+"park": "Yokohama Kōen Yakyūjō",
+"capacity": 52400,
+"note": "rebuilt in place, same name"
+}
+]
+},
+"64": {
+"kind": "traditional",
+"events": [
+{
+"year": 1891,
+"type": "New ballpark",
+"park": "Jakarta Base Ball Grounds",
+"capacity": 3900,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1914,
+"type": "Expansion",
+"park": "Jakarta Base Ball Grounds",
+"capacity": 5200,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1916,
+"type": "Expansion",
+"park": "Jakarta Base Ball Grounds",
+"capacity": 6300,
+"note": "an expanded upper deck"
+},
+{
+"year": 1925,
+"type": "New ballpark",
+"park": "Jakarta Park",
+"capacity": 23200,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1930,
+"type": "Expansion",
+"park": "Jakarta Park",
+"capacity": 27000,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1946,
+"type": "Lights",
+"park": "Jakarta Park",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1958,
+"type": "Expansion",
+"park": "Jakarta Park",
+"capacity": 34000,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1963,
+"type": "Expansion",
+"park": "Jakarta Park",
+"capacity": 37100,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1975,
+"type": "New ballpark",
+"park": "Jakarta Stadium",
+"capacity": 46600,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1981,
+"type": "Expansion",
+"park": "Jakarta Stadium",
+"capacity": 62100,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1996,
+"type": "Modernization",
+"park": "Jakarta Stadium",
+"capacity": 64000,
+"note": "new seats, scoreboard and concourses"
+}
+]
+},
+"65": {
+"kind": "traditional",
+"events": [
+{
+"year": 1889,
+"type": "New ballpark",
+"park": "Bangkok Base Ball Grounds",
+"capacity": 3300,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1900,
+"type": "Expansion",
+"park": "Bangkok Base Ball Grounds",
+"capacity": 4400,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1908,
+"type": "Expansion",
+"park": "Bangkok Base Ball Grounds",
+"capacity": 5300,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1912,
+"type": "New ballpark",
+"park": "Elephants Field",
+"capacity": 23700,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1937,
+"type": "Lights",
+"park": "Elephants Field",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1944,
+"type": "Expansion",
+"park": "Elephants Field",
+"capacity": 28800,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1950,
+"type": "Expansion",
+"park": "Elephants Field",
+"capacity": 37500,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1965,
+"type": "Modernization",
+"park": "Elephants Field",
+"capacity": 36800,
+"note": "suites added, the outfield rebuilt"
+},
+{
+"year": 1977,
+"type": "Expansion",
+"park": "Elephants Field",
+"capacity": 38000,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1990,
+"type": "Modernization",
+"park": "Elephants Field",
+"capacity": 37000,
+"note": "new clubhouses and press box, a few seats removed"
+}
+]
+},
+"66": {
+"kind": "mover",
+"events": [
+{
+"year": 1895,
+"type": "New ballpark",
+"park": "Penguins Park",
+"capacity": 3700,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1902,
+"type": "Expansion",
+"park": "Penguins Park",
+"capacity": 4600,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1918,
+"type": "New ballpark",
+"park": "Cape Town Park",
+"capacity": 23100,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1933,
+"type": "Lights",
+"park": "Cape Town Park",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1940,
+"type": "Expansion",
+"park": "Cape Town Park",
+"capacity": 28300,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1965,
+"type": "New ballpark",
+"park": "Cape Town Memorial Stadium",
+"capacity": 44200,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1981,
+"type": "Expansion",
+"park": "Cape Town Memorial Stadium",
+"capacity": 54600,
+"note": "an expanded upper deck"
+},
+{
+"year": 2005,
+"type": "New ballpark",
+"park": "Cape Town Yards",
+"capacity": 46700,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"67": {
+"kind": "mover",
+"events": [
+{
+"year": 1897,
+"type": "New ballpark",
+"park": "Accra Base Ball Grounds",
+"capacity": 3800,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1905,
+"type": "Expansion",
+"park": "Accra Base Ball Grounds",
+"capacity": 4900,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1920,
+"type": "Expansion",
+"park": "Accra Base Ball Grounds",
+"capacity": 6100,
+"note": "an expanded upper deck"
+},
+{
+"year": 1926,
+"type": "New ballpark",
+"park": "Accra Park",
+"capacity": 23000,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1946,
+"type": "Lights",
+"park": "Accra Park",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1964,
+"type": "Expansion",
+"park": "Accra Park",
+"capacity": 28100,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1968,
+"type": "New ballpark",
+"park": "Accra Memorial Stadium",
+"capacity": 39300,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 2000,
+"type": "Expansion",
+"park": "Accra Memorial Stadium",
+"capacity": 45200,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 2008,
+"type": "New ballpark",
+"park": "Black Stars Ballpark",
+"capacity": 42400,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"68": {
+"kind": "traditional",
+"events": [
+{
+"year": 1895,
+"type": "New ballpark",
+"park": "Parque Caravels",
+"capacity": 3100,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1910,
+"type": "Expansion",
+"park": "Parque Caravels",
+"capacity": 3800,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1922,
+"type": "New ballpark",
+"park": "Estádio dos Caravels",
+"capacity": 20200,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1930,
+"type": "Expansion",
+"park": "Estádio dos Caravels",
+"capacity": 25600,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1944,
+"type": "Lights",
+"park": "Estádio dos Caravels",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1946,
+"type": "Expansion",
+"park": "Estádio dos Caravels",
+"capacity": 28500,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1962,
+"type": "Modernization",
+"park": "Estádio dos Caravels",
+"capacity": 28100,
+"note": "new clubhouses and press box, a few seats removed"
+},
+{
+"year": 1985,
+"type": "Expansion",
+"park": "Estádio dos Caravels",
+"capacity": 32300,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1992,
+"type": "Modernization",
+"park": "Estádio dos Caravels",
+"capacity": 31300,
+"note": "new clubhouses and press box, a few seats removed"
+}
+]
+},
+"69": {
+"kind": "mover",
+"events": [
+{
+"year": 1902,
+"type": "New ballpark",
+"park": "Seagulls Grounds",
+"capacity": 4400,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1912,
+"type": "Expansion",
+"park": "Seagulls Grounds",
+"capacity": 5400,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1924,
+"type": "New ballpark",
+"park": "Seagulls Stadium",
+"capacity": 29600,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1935,
+"type": "Expansion",
+"park": "Seagulls Stadium",
+"capacity": 36500,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1936,
+"type": "Lights",
+"park": "Seagulls Stadium",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1947,
+"type": "Expansion",
+"park": "Seagulls Stadium",
+"capacity": 47300,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1956,
+"type": "New ballpark",
+"park": "Busan Civic Stadium",
+"capacity": 51100,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1983,
+"type": "Expansion",
+"park": "Busan Civic Stadium",
+"capacity": 60300,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1993,
+"type": "Expansion",
+"park": "Busan Civic Stadium",
+"capacity": 67900,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 2001,
+"type": "New ballpark",
+"park": "Busan Dome",
+"capacity": 47300,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"70": {
+"kind": "lifer",
+"events": [
+{
+"year": 1896,
+"type": "New ballpark",
+"park": "Swallows Grounds",
+"capacity": 3800,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1908,
+"type": "Expansion",
+"park": "Swallows Grounds",
+"capacity": 5000,
+"note": "an expanded upper deck"
+},
+{
+"year": 1923,
+"type": "New ballpark",
+"park": "Tokyo Stadium",
+"capacity": 23200,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1935,
+"type": "Expansion",
+"park": "Tokyo Stadium",
+"capacity": 26800,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1939,
+"type": "Lights",
+"park": "Tokyo Stadium",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1957,
+"type": "Modernization",
+"park": "Tokyo Stadium",
+"capacity": 26900,
+"note": "new clubhouses and press box, a few seats removed"
+},
+{
+"year": 1982,
+"type": "Expansion",
+"park": "Tokyo Stadium",
+"capacity": 31200,
+"note": "an expanded upper deck"
+},
+{
+"year": 1989,
+"type": "Expansion",
+"park": "Tokyo Stadium",
+"capacity": 35600,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 2000,
+"type": "Modernization",
+"park": "Tokyo Stadium",
+"capacity": 33900,
+"note": "new seats, scoreboard and concourses"
+}
+]
+},
+"71": {
+"kind": "traditional",
+"events": [
+{
+"year": 1898,
+"type": "New ballpark",
+"park": "Abu Dhabi Base Ball Grounds",
+"capacity": 3700,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1905,
+"type": "Expansion",
+"park": "Abu Dhabi Base Ball Grounds",
+"capacity": 4800,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1926,
+"type": "New ballpark",
+"park": "Oryx Field",
+"capacity": 23000,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1932,
+"type": "Expansion",
+"park": "Oryx Field",
+"capacity": 26700,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1948,
+"type": "Lights",
+"park": "Oryx Field",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1956,
+"type": "Modernization",
+"park": "Oryx Field",
+"capacity": 26400,
+"note": "new seats, scoreboard and concourses"
+},
+{
+"year": 1996,
+"type": "Expansion",
+"park": "Oryx Field",
+"capacity": 34500,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 2012,
+"type": "Modernization",
+"park": "Oryx Field",
+"capacity": 32300,
+"note": "suites added, the outfield rebuilt"
+}
+]
+},
+"72": {
+"kind": "traditional",
+"events": [
+{
+"year": 1906,
+"type": "New ballpark",
+"park": "Gnomes-Platz",
+"capacity": 3800,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1914,
+"type": "New ballpark",
+"park": "Gnomes-Stadion",
+"capacity": 25500,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1937,
+"type": "Expansion",
+"park": "Gnomes-Stadion",
+"capacity": 30800,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1941,
+"type": "Expansion",
+"park": "Gnomes-Stadion",
+"capacity": 36300,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1943,
+"type": "Lights",
+"park": "Gnomes-Stadion",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1956,
+"type": "Expansion",
+"park": "Gnomes-Stadion",
+"capacity": 40800,
+"note": "an expanded upper deck"
+},
+{
+"year": 1961,
+"type": "Renovation",
+"park": "Gnomes-Stadion",
+"capacity": 52100,
+"note": "rebuilt in place, same name"
+},
+{
+"year": 1979,
+"type": "Expansion",
+"park": "Gnomes-Stadion",
+"capacity": 64200,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1988,
+"type": "Expansion",
+"park": "Gnomes-Stadion",
+"capacity": 75100,
+"note": "an expanded upper deck"
+},
+{
+"year": 2010,
+"type": "New ballpark",
+"park": "Ballpark Zürich",
+"capacity": 42000,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"73": {
+"kind": "traditional",
+"events": [
+{
+"year": 1903,
+"type": "New ballpark",
+"park": "Sydney Base Ball Grounds",
+"capacity": 4100,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1910,
+"type": "New ballpark",
+"park": "Sydney Park",
+"capacity": 27900,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1929,
+"type": "Expansion",
+"park": "Sydney Park",
+"capacity": 34100,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1932,
+"type": "Expansion",
+"park": "Sydney Park",
+"capacity": 40200,
+"note": "an expanded upper deck"
+},
+{
+"year": 1944,
+"type": "Lights",
+"park": "Sydney Park",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1966,
+"type": "Modernization",
+"park": "Sydney Park",
+"capacity": 41800,
+"note": "new seats, scoreboard and concourses"
+},
+{
+"year": 1999,
+"type": "Expansion",
+"park": "Sydney Park",
+"capacity": 44600,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 2000,
+"type": "Expansion",
+"park": "Sydney Park",
+"capacity": 44600,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 2006,
+"type": "New ballpark",
+"park": "Sydney Yards",
+"capacity": 47800,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"74": {
+"kind": "mover",
+"events": [
+{
+"year": 1893,
+"type": "New ballpark",
+"park": "Dragons Field",
+"capacity": 3100,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1910,
+"type": "Expansion",
+"park": "Dragons Field",
+"capacity": 3700,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1914,
+"type": "New ballpark",
+"park": "Shanghai Baseball Stadium",
+"capacity": 22700,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1932,
+"type": "Expansion",
+"park": "Shanghai Baseball Stadium",
+"capacity": 28800,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1938,
+"type": "Lights",
+"park": "Shanghai Baseball Stadium",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1941,
+"type": "Expansion",
+"park": "Shanghai Baseball Stadium",
+"capacity": 33500,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1951,
+"type": "Expansion",
+"park": "Shanghai Baseball Stadium",
+"capacity": 36300,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1970,
+"type": "New ballpark",
+"park": "Shanghai Intercontinental Stadium",
+"capacity": 41800,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1989,
+"type": "Expansion",
+"park": "Shanghai Intercontinental Stadium",
+"capacity": 47600,
+"note": "an expanded upper deck"
+},
+{
+"year": 2002,
+"type": "New ballpark",
+"park": "Shanghai Ballpark",
+"capacity": 37500,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"75": {
+"kind": "traditional",
+"events": [
+{
+"year": 1889,
+"type": "New ballpark",
+"park": "Monks-Platz",
+"capacity": 3700,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1904,
+"type": "Expansion",
+"park": "Monks-Platz",
+"capacity": 4600,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1910,
+"type": "Expansion",
+"park": "Monks-Platz",
+"capacity": 5900,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1921,
+"type": "New ballpark",
+"park": "Stadion München",
+"capacity": 21800,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1934,
+"type": "Expansion",
+"park": "Stadion München",
+"capacity": 29200,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1946,
+"type": "Lights",
+"park": "Stadion München",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1949,
+"type": "Expansion",
+"park": "Stadion München",
+"capacity": 34800,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1962,
+"type": "Renovation",
+"park": "Stadion München",
+"capacity": 39400,
+"note": "rebuilt in place, same name"
+},
+{
+"year": 1976,
+"type": "Expansion",
+"park": "Stadion München",
+"capacity": 45800,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1980,
+"type": "Expansion",
+"park": "Stadion München",
+"capacity": 51500,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1999,
+"type": "Expansion",
+"park": "Stadion München",
+"capacity": 62100,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 2007,
+"type": "Modernization",
+"park": "Stadion München",
+"capacity": 61400,
+"note": "suites added, the outfield rebuilt"
+}
+]
+},
+"76": {
+"kind": "mover",
+"events": [
+{
+"year": 1905,
+"type": "New ballpark",
+"park": "Parque Dragões",
+"capacity": 3800,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1911,
+"type": "Expansion",
+"park": "Parque Dragões",
+"capacity": 4300,
+"note": "an expanded upper deck"
+},
+{
+"year": 1926,
+"type": "New ballpark",
+"park": "Estádio de Porto",
+"capacity": 24800,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1932,
+"type": "Expansion",
+"park": "Estádio de Porto",
+"capacity": 32900,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1941,
+"type": "Lights",
+"park": "Estádio de Porto",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1956,
+"type": "Expansion",
+"park": "Estádio de Porto",
+"capacity": 39700,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1965,
+"type": "New ballpark",
+"park": "Estádio Nacional de Beisebol",
+"capacity": 43100,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1980,
+"type": "Expansion",
+"park": "Estádio Nacional de Beisebol",
+"capacity": 56600,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1990,
+"type": "New ballpark",
+"park": "Novo Estádio de Porto",
+"capacity": 44300,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"77": {
+"kind": "traditional",
+"events": [
+{
+"year": 1897,
+"type": "New ballpark",
+"park": "Terrain de Paris",
+"capacity": 3900,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1909,
+"type": "New ballpark",
+"park": "Stade de Paris",
+"capacity": 24800,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1926,
+"type": "Expansion",
+"park": "Stade de Paris",
+"capacity": 29600,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1938,
+"type": "Lights",
+"park": "Stade de Paris",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1943,
+"type": "Expansion",
+"park": "Stade de Paris",
+"capacity": 36300,
+"note": "an expanded upper deck"
+},
+{
+"year": 1956,
+"type": "New ballpark",
+"park": "Stade municipal de Paris",
+"capacity": 41700,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1984,
+"type": "Expansion",
+"park": "Stade municipal de Paris",
+"capacity": 52100,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 2000,
+"type": "Modernization",
+"park": "Stade municipal de Paris",
+"capacity": 52500,
+"note": "new seats, scoreboard and concourses"
+}
+]
+},
+"78": {
+"kind": "mover",
+"events": [
+{
+"year": 1903,
+"type": "New ballpark",
+"park": "Campo dei Vesuvians",
+"capacity": 3700,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1910,
+"type": "Expansion",
+"park": "Campo dei Vesuvians",
+"capacity": 4400,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1922,
+"type": "Expansion",
+"park": "Campo dei Vesuvians",
+"capacity": 5000,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1926,
+"type": "New ballpark",
+"park": "Stadio di Napoli",
+"capacity": 24400,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1933,
+"type": "Expansion",
+"park": "Stadio di Napoli",
+"capacity": 31500,
+"note": "an expanded upper deck"
+},
+{
+"year": 1935,
+"type": "Lights",
+"park": "Stadio di Napoli",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1949,
+"type": "Expansion",
+"park": "Stadio di Napoli",
+"capacity": 35900,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1954,
+"type": "New ballpark",
+"park": "Stadio Comunale di Napoli",
+"capacity": 43100,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1962,
+"type": "Expansion",
+"park": "Stadio Comunale di Napoli",
+"capacity": 50500,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 2013,
+"type": "New ballpark",
+"park": "Stadio dei Vesuvians",
+"capacity": 39000,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"79": {
+"kind": "traditional",
+"events": [
+{
+"year": 1898,
+"type": "New ballpark",
+"park": "Cairo Base Ball Grounds",
+"capacity": 3700,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1903,
+"type": "Expansion",
+"park": "Cairo Base Ball Grounds",
+"capacity": 4900,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1914,
+"type": "Expansion",
+"park": "Cairo Base Ball Grounds",
+"capacity": 5800,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1918,
+"type": "New ballpark",
+"park": "Pharaohs Field",
+"capacity": 24100,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1948,
+"type": "Lights",
+"park": "Pharaohs Field",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1952,
+"type": "Expansion",
+"park": "Pharaohs Field",
+"capacity": 30100,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1974,
+"type": "Modernization",
+"park": "Pharaohs Field",
+"capacity": 28900,
+"note": "new seats, scoreboard and concourses"
+},
+{
+"year": 1980,
+"type": "Expansion",
+"park": "Pharaohs Field",
+"capacity": 35200,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1998,
+"type": "New ballpark",
+"park": "Cairo Yards",
+"capacity": 45100,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"80": {
+"kind": "traditional",
+"events": [
+{
+"year": 1900,
+"type": "New ballpark",
+"park": "Hřiště Praha",
+"capacity": 3400,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1907,
+"type": "Expansion",
+"park": "Hřiště Praha",
+"capacity": 4000,
+"note": "an expanded upper deck"
+},
+{
+"year": 1916,
+"type": "New ballpark",
+"park": "Stadion Praha",
+"capacity": 24700,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1930,
+"type": "Expansion",
+"park": "Stadion Praha",
+"capacity": 27200,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1934,
+"type": "Lights",
+"park": "Stadion Praha",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1948,
+"type": "Expansion",
+"park": "Stadion Praha",
+"capacity": 35200,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1956,
+"type": "Renovation",
+"park": "Stadion Praha",
+"capacity": 43900,
+"note": "rebuilt in place, same name"
+},
+{
+"year": 1988,
+"type": "Expansion",
+"park": "Stadion Praha",
+"capacity": 59200,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 2000,
+"type": "Expansion",
+"park": "Stadion Praha",
+"capacity": 64800,
+"note": "an expanded upper deck"
+},
+{
+"year": 2009,
+"type": "New ballpark",
+"park": "Ballpark Praha",
+"capacity": 42800,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"81": {
+"kind": "mover",
+"events": [
+{
+"year": 1890,
+"type": "New ballpark",
+"park": "Fukuoka Kyūjō",
+"capacity": 4300,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1905,
+"type": "Expansion",
+"park": "Fukuoka Kyūjō",
+"capacity": 4900,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1910,
+"type": "Expansion",
+"park": "Fukuoka Kyūjō",
+"capacity": 6100,
+"note": "an expanded upper deck"
+},
+{
+"year": 1920,
+"type": "New ballpark",
+"park": "Fukuoka Stadium",
+"capacity": 23900,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1932,
+"type": "Lights",
+"park": "Fukuoka Stadium",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1954,
+"type": "Expansion",
+"park": "Fukuoka Stadium",
+"capacity": 29300,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1956,
+"type": "Expansion",
+"park": "Fukuoka Stadium",
+"capacity": 32300,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1958,
+"type": "Expansion",
+"park": "Fukuoka Stadium",
+"capacity": 38200,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1973,
+"type": "New ballpark",
+"park": "Fukuoka Municipal Stadium",
+"capacity": 41400,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1978,
+"type": "Expansion",
+"park": "Fukuoka Municipal Stadium",
+"capacity": 51500,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1992,
+"type": "Expansion",
+"park": "Fukuoka Municipal Stadium",
+"capacity": 58200,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1998,
+"type": "New ballpark",
+"park": "Fukuoka Ballpark",
+"capacity": 44800,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"82": {
+"kind": "traditional",
+"events": [
+{
+"year": 1899,
+"type": "New ballpark",
+"park": "Dubai Base Ball Grounds",
+"capacity": 3900,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1910,
+"type": "Expansion",
+"park": "Dubai Base Ball Grounds",
+"capacity": 5100,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1921,
+"type": "New ballpark",
+"park": "Dubai Park",
+"capacity": 27700,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1943,
+"type": "Expansion",
+"park": "Dubai Park",
+"capacity": 34500,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1944,
+"type": "Lights",
+"park": "Dubai Park",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1952,
+"type": "Expansion",
+"park": "Dubai Park",
+"capacity": 43000,
+"note": "an expanded upper deck"
+},
+{
+"year": 1971,
+"type": "Renovation",
+"park": "Dubai Park",
+"capacity": 48200,
+"note": "rebuilt in place, same name"
+},
+{
+"year": 1981,
+"type": "Expansion",
+"park": "Dubai Park",
+"capacity": 57900,
+"note": "an expanded upper deck"
+},
+{
+"year": 1985,
+"type": "Expansion",
+"park": "Dubai Park",
+"capacity": 71100,
+"note": "an expanded upper deck"
+},
+{
+"year": 2000,
+"type": "New ballpark",
+"park": "Falcons Ballpark",
+"capacity": 45400,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"83": {
+"kind": "mover",
+"events": [
+{
+"year": 1895,
+"type": "New ballpark",
+"park": "Auckland Base Ball Grounds",
+"capacity": 3900,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1913,
+"type": "Expansion",
+"park": "Auckland Base Ball Grounds",
+"capacity": 4600,
+"note": "an expanded upper deck"
+},
+{
+"year": 1924,
+"type": "New ballpark",
+"park": "Tuatara Field",
+"capacity": 23600,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1932,
+"type": "Lights",
+"park": "Tuatara Field",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1948,
+"type": "Expansion",
+"park": "Tuatara Field",
+"capacity": 26100,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1967,
+"type": "New ballpark",
+"park": "Auckland Stadium",
+"capacity": 45800,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1992,
+"type": "Expansion",
+"park": "Auckland Stadium",
+"capacity": 61400,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 2001,
+"type": "Expansion",
+"park": "Auckland Stadium",
+"capacity": 73300,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 2007,
+"type": "New ballpark",
+"park": "Auckland Yards",
+"capacity": 40100,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"84": {
+"kind": "traditional",
+"events": [
+{
+"year": 1891,
+"type": "New ballpark",
+"park": "Taipei Base Ball Grounds",
+"capacity": 3900,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1898,
+"type": "Expansion",
+"park": "Taipei Base Ball Grounds",
+"capacity": 4900,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1901,
+"type": "Expansion",
+"park": "Taipei Base Ball Grounds",
+"capacity": 6300,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1923,
+"type": "New ballpark",
+"park": "Brothers Field",
+"capacity": 24800,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1944,
+"type": "Expansion",
+"park": "Brothers Field",
+"capacity": 30900,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1944,
+"type": "Lights",
+"park": "Brothers Field",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1946,
+"type": "Expansion",
+"park": "Brothers Field",
+"capacity": 37000,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1955,
+"type": "Expansion",
+"park": "Brothers Field",
+"capacity": 39800,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1975,
+"type": "Renovation",
+"park": "Brothers Field",
+"capacity": 51300,
+"note": "rebuilt in place, same name"
+},
+{
+"year": 1993,
+"type": "Expansion",
+"park": "Brothers Field",
+"capacity": 57300,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 2000,
+"type": "New ballpark",
+"park": "Taipei Yards",
+"capacity": 40200,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"85": {
+"kind": "lifer",
+"events": [
+{
+"year": 1896,
+"type": "New ballpark",
+"park": "Ajax Park",
+"capacity": 4100,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1903,
+"type": "Expansion",
+"park": "Ajax Park",
+"capacity": 4900,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1924,
+"type": "New ballpark",
+"park": "Ajax Field",
+"capacity": 24100,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1933,
+"type": "Lights",
+"park": "Ajax Field",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1941,
+"type": "Expansion",
+"park": "Ajax Field",
+"capacity": 28600,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1972,
+"type": "Modernization",
+"park": "Ajax Field",
+"capacity": 27600,
+"note": "suites added, the outfield rebuilt"
+},
+{
+"year": 1981,
+"type": "Expansion",
+"park": "Ajax Field",
+"capacity": 31500,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1994,
+"type": "Renovation",
+"park": "Ajax Field",
+"capacity": 39100,
+"note": "rebuilt in place, same name"
+}
+]
+},
+"86": {
+"kind": "traditional",
+"events": [
+{
+"year": 1904,
+"type": "New ballpark",
+"park": "Campo dei Gladiators",
+"capacity": 3400,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1911,
+"type": "New ballpark",
+"park": "Stadio dei Gladiators",
+"capacity": 24900,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1926,
+"type": "Expansion",
+"park": "Stadio dei Gladiators",
+"capacity": 28500,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1944,
+"type": "Lights",
+"park": "Stadio dei Gladiators",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1957,
+"type": "Renovation",
+"park": "Stadio dei Gladiators",
+"capacity": 32800,
+"note": "rebuilt in place, same name"
+},
+{
+"year": 1984,
+"type": "Expansion",
+"park": "Stadio dei Gladiators",
+"capacity": 37600,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1992,
+"type": "Expansion",
+"park": "Stadio dei Gladiators",
+"capacity": 46300,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1998,
+"type": "Renovation",
+"park": "Stadio dei Gladiators",
+"capacity": 59000,
+"note": "rebuilt in place, same name"
+}
+]
+},
+"87": {
+"kind": "traditional",
+"events": [
+{
+"year": 1905,
+"type": "New ballpark",
+"park": "Terrain de Marseille",
+"capacity": 3700,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1917,
+"type": "Expansion",
+"park": "Terrain de Marseille",
+"capacity": 4500,
+"note": "an expanded upper deck"
+},
+{
+"year": 1920,
+"type": "Expansion",
+"park": "Terrain de Marseille",
+"capacity": 5800,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1924,
+"type": "New ballpark",
+"park": "Parc des Corsairs",
+"capacity": 23200,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1933,
+"type": "Lights",
+"park": "Parc des Corsairs",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1958,
+"type": "Expansion",
+"park": "Parc des Corsairs",
+"capacity": 27100,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1968,
+"type": "Renovation",
+"park": "Parc des Corsairs",
+"capacity": 33000,
+"note": "rebuilt in place, same name"
+},
+{
+"year": 1976,
+"type": "Expansion",
+"park": "Parc des Corsairs",
+"capacity": 38100,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1980,
+"type": "Expansion",
+"park": "Parc des Corsairs",
+"capacity": 44700,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1995,
+"type": "New ballpark",
+"park": "Stade des Corsairs",
+"capacity": 47900,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"88": {
+"kind": "traditional",
+"events": [
+{
+"year": 1904,
+"type": "New ballpark",
+"park": "Bears-Platz",
+"capacity": 3100,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1911,
+"type": "New ballpark",
+"park": "Stadion Berlin",
+"capacity": 22600,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1936,
+"type": "Lights",
+"park": "Stadion Berlin",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1944,
+"type": "Expansion",
+"park": "Stadion Berlin",
+"capacity": 27100,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1954,
+"type": "New ballpark",
+"park": "Städtisches Stadion Berlin",
+"capacity": 39700,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1986,
+"type": "Expansion",
+"park": "Städtisches Stadion Berlin",
+"capacity": 48900,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 2002,
+"type": "New ballpark",
+"park": "Bears-Arena",
+"capacity": 38800,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"89": {
+"kind": "traditional",
+"events": [
+{
+"year": 1904,
+"type": "New ballpark",
+"park": "Sapporo Kyūjō",
+"capacity": 3300,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1916,
+"type": "New ballpark",
+"park": "Sapporo Stadium",
+"capacity": 25000,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1933,
+"type": "Lights",
+"park": "Sapporo Stadium",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1951,
+"type": "Expansion",
+"park": "Sapporo Stadium",
+"capacity": 27900,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1957,
+"type": "Expansion",
+"park": "Sapporo Stadium",
+"capacity": 35300,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1966,
+"type": "Modernization",
+"park": "Sapporo Stadium",
+"capacity": 32900,
+"note": "new seats, scoreboard and concourses"
+},
+{
+"year": 1977,
+"type": "Expansion",
+"park": "Sapporo Stadium",
+"capacity": 39200,
+"note": "an expanded upper deck"
+},
+{
+"year": 2007,
+"type": "New ballpark",
+"park": "Fighters Dome",
+"capacity": 39400,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"90": {
+"kind": "mover",
+"events": [
+{
+"year": 1898,
+"type": "New ballpark",
+"park": "Heroes Grounds",
+"capacity": 3300,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1903,
+"type": "Expansion",
+"park": "Heroes Grounds",
+"capacity": 3800,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1913,
+"type": "New ballpark",
+"park": "Heroes Stadium",
+"capacity": 21200,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1922,
+"type": "Expansion",
+"park": "Heroes Stadium",
+"capacity": 27700,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1935,
+"type": "Expansion",
+"park": "Heroes Stadium",
+"capacity": 33900,
+"note": "an expanded upper deck"
+},
+{
+"year": 1936,
+"type": "Lights",
+"park": "Heroes Stadium",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1962,
+"type": "New ballpark",
+"park": "Seoul Civic Stadium",
+"capacity": 45600,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1986,
+"type": "Expansion",
+"park": "Seoul Civic Stadium",
+"capacity": 59800,
+"note": "an expanded upper deck"
+},
+{
+"year": 2015,
+"type": "New ballpark",
+"park": "Heroes Park",
+"capacity": 42000,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"91": {
+"kind": "mover",
+"events": [
+{
+"year": 1896,
+"type": "New ballpark",
+"park": "Stallions Park",
+"capacity": 3300,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1903,
+"type": "Expansion",
+"park": "Stallions Park",
+"capacity": 3900,
+"note": "an expanded upper deck"
+},
+{
+"year": 1916,
+"type": "New ballpark",
+"park": "Riyadh Park",
+"capacity": 25400,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1922,
+"type": "Expansion",
+"park": "Riyadh Park",
+"capacity": 31200,
+"note": "an expanded upper deck"
+},
+{
+"year": 1933,
+"type": "Lights",
+"park": "Riyadh Park",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1951,
+"type": "Expansion",
+"park": "Riyadh Park",
+"capacity": 34700,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1968,
+"type": "New ballpark",
+"park": "Riyadh Stadium",
+"capacity": 39900,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1976,
+"type": "Expansion",
+"park": "Riyadh Stadium",
+"capacity": 46400,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1986,
+"type": "Expansion",
+"park": "Riyadh Stadium",
+"capacity": 52800,
+"note": "an expanded upper deck"
+},
+{
+"year": 1997,
+"type": "New ballpark",
+"park": "Stallions Ballpark",
+"capacity": 46300,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"92": {
+"kind": "traditional",
+"events": [
+{
+"year": 1904,
+"type": "New ballpark",
+"park": "Manila Base Ball Grounds",
+"capacity": 3300,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1909,
+"type": "New ballpark",
+"park": "Typhoons Field",
+"capacity": 23900,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1928,
+"type": "Expansion",
+"park": "Typhoons Field",
+"capacity": 29100,
+"note": "an expanded upper deck"
+},
+{
+"year": 1944,
+"type": "Lights",
+"park": "Typhoons Field",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1947,
+"type": "Expansion",
+"park": "Typhoons Field",
+"capacity": 35000,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1951,
+"type": "Expansion",
+"park": "Typhoons Field",
+"capacity": 38200,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1968,
+"type": "New ballpark",
+"park": "Manila Memorial Stadium",
+"capacity": 39900,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1992,
+"type": "Expansion",
+"park": "Manila Memorial Stadium",
+"capacity": 45900,
+"note": "an expanded upper deck"
+},
+{
+"year": 1998,
+"type": "New ballpark",
+"park": "Manila Yards",
+"capacity": 45700,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"93": {
+"kind": "lifer",
+"events": [
+{
+"year": 1892,
+"type": "Expansion",
+"park": "Blancos Field",
+"capacity": 1500,
+"note": "an expanded upper deck"
+},
+{
+"year": 1907,
+"type": "Expansion",
+"park": "Blancos Field",
+"capacity": 1700,
+"note": "an expanded upper deck"
+},
+{
+"year": 1916,
+"type": "New ballpark",
+"park": "Estadio Madrid",
+"capacity": 25300,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1940,
+"type": "Expansion",
+"park": "Estadio Madrid",
+"capacity": 28300,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1947,
+"type": "Expansion",
+"park": "Estadio Madrid",
+"capacity": 33600,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1948,
+"type": "Lights",
+"park": "Estadio Madrid",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1956,
+"type": "Modernization",
+"park": "Estadio Madrid",
+"capacity": 32300,
+"note": "new seats, scoreboard and concourses"
+},
+{
+"year": 1963,
+"type": "Expansion",
+"park": "Estadio Madrid",
+"capacity": 40300,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1967,
+"type": "Expansion",
+"park": "Estadio Madrid",
+"capacity": 40400,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1986,
+"type": "Expansion",
+"park": "Estadio Madrid",
+"capacity": 40400,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 2009,
+"type": "Modernization",
+"park": "Estadio Madrid",
+"capacity": 39000,
+"note": "new seats, scoreboard and concourses"
+}
+]
+},
+"94": {
+"kind": "lifer",
+"events": [
+{
+"year": 1906,
+"type": "New ballpark",
+"park": "Osaka Kyūjō",
+"capacity": 3500,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1912,
+"type": "New ballpark",
+"park": "Buffaloes Stadium",
+"capacity": 20400,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1934,
+"type": "Expansion",
+"park": "Buffaloes Stadium",
+"capacity": 27500,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1943,
+"type": "Lights",
+"park": "Buffaloes Stadium",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1947,
+"type": "Expansion",
+"park": "Buffaloes Stadium",
+"capacity": 32600,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1962,
+"type": "Modernization",
+"park": "Buffaloes Stadium",
+"capacity": 32600,
+"note": "new seats, scoreboard and concourses"
+},
+{
+"year": 1996,
+"type": "Expansion",
+"park": "Buffaloes Stadium",
+"capacity": 32600,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 2000,
+"type": "Renovation",
+"park": "Buffaloes Stadium",
+"capacity": 35600,
+"note": "rebuilt in place, same name"
+}
+]
+},
+"95": {
+"kind": "traditional",
+"events": [
+{
+"year": 1891,
+"type": "New ballpark",
+"park": "Lions Park",
+"capacity": 3200,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1904,
+"type": "Expansion",
+"park": "Lions Park",
+"capacity": 3800,
+"note": "an expanded upper deck"
+},
+{
+"year": 1922,
+"type": "New ballpark",
+"park": "Lagos Park",
+"capacity": 23100,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1935,
+"type": "Lights",
+"park": "Lagos Park",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1940,
+"type": "Expansion",
+"park": "Lagos Park",
+"capacity": 30000,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1949,
+"type": "Expansion",
+"park": "Lagos Park",
+"capacity": 35200,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1968,
+"type": "Expansion",
+"park": "Lagos Park",
+"capacity": 37000,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1974,
+"type": "Renovation",
+"park": "Lagos Park",
+"capacity": 47900,
+"note": "rebuilt in place, same name"
+},
+{
+"year": 2001,
+"type": "Expansion",
+"park": "Lagos Park",
+"capacity": 53400,
+"note": "an expanded upper deck"
+},
+{
+"year": 2012,
+"type": "Modernization",
+"park": "Lagos Park",
+"capacity": 55700,
+"note": "new seats, scoreboard and concourses"
+}
+]
+},
+"96": {
+"kind": "mover",
+"events": [
+{
+"year": 1892,
+"type": "New ballpark",
+"park": "Emperors-Platz",
+"capacity": 3300,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1909,
+"type": "Expansion",
+"park": "Emperors-Platz",
+"capacity": 3700,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1921,
+"type": "New ballpark",
+"park": "Emperors-Stadion",
+"capacity": 19200,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1939,
+"type": "Lights",
+"park": "Emperors-Stadion",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1951,
+"type": "Expansion",
+"park": "Emperors-Stadion",
+"capacity": 25100,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1965,
+"type": "New ballpark",
+"park": "Volksparkstadion Wien",
+"capacity": 36700,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1982,
+"type": "Expansion",
+"park": "Volksparkstadion Wien",
+"capacity": 47400,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1983,
+"type": "Expansion",
+"park": "Volksparkstadion Wien",
+"capacity": 54200,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1993,
+"type": "New ballpark",
+"park": "Emperors-Arena",
+"capacity": 38200,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"97": {
+"kind": "mover",
+"events": [
+{
+"year": 1897,
+"type": "New ballpark",
+"park": "Nairobi Base Ball Grounds",
+"capacity": 3500,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1903,
+"type": "Expansion",
+"park": "Nairobi Base Ball Grounds",
+"capacity": 3900,
+"note": "an expanded upper deck"
+},
+{
+"year": 1911,
+"type": "Expansion",
+"park": "Nairobi Base Ball Grounds",
+"capacity": 5100,
+"note": "an expanded upper deck"
+},
+{
+"year": 1922,
+"type": "New ballpark",
+"park": "Nairobi Park",
+"capacity": 22700,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1930,
+"type": "Expansion",
+"park": "Nairobi Park",
+"capacity": 28200,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1932,
+"type": "Lights",
+"park": "Nairobi Park",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1938,
+"type": "Expansion",
+"park": "Nairobi Park",
+"capacity": 35900,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1973,
+"type": "New ballpark",
+"park": "Nairobi Stadium",
+"capacity": 39200,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1978,
+"type": "Expansion",
+"park": "Nairobi Stadium",
+"capacity": 50800,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1999,
+"type": "Expansion",
+"park": "Nairobi Stadium",
+"capacity": 57200,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 2004,
+"type": "New ballpark",
+"park": "Nairobi Yards",
+"capacity": 40200,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"98": {
+"kind": "traditional",
+"events": [
+{
+"year": 1897,
+"type": "New ballpark",
+"park": "Perth Base Ball Grounds",
+"capacity": 3400,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1910,
+"type": "Expansion",
+"park": "Perth Base Ball Grounds",
+"capacity": 4000,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1917,
+"type": "Expansion",
+"park": "Perth Base Ball Grounds",
+"capacity": 4700,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1924,
+"type": "New ballpark",
+"park": "Heat Field",
+"capacity": 25000,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1947,
+"type": "Expansion",
+"park": "Heat Field",
+"capacity": 32300,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1947,
+"type": "Lights",
+"park": "Heat Field",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1964,
+"type": "Expansion",
+"park": "Heat Field",
+"capacity": 40000,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1969,
+"type": "Renovation",
+"park": "Heat Field",
+"capacity": 51000,
+"note": "rebuilt in place, same name"
+},
+{
+"year": 1986,
+"type": "Expansion",
+"park": "Heat Field",
+"capacity": 61300,
+"note": "an expanded upper deck"
+},
+{
+"year": 1994,
+"type": "Expansion",
+"park": "Heat Field",
+"capacity": 73600,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 2005,
+"type": "Modernization",
+"park": "Heat Field",
+"capacity": 73600,
+"note": "new seats, scoreboard and concourses"
+}
+]
+},
+"99": {
+"kind": "mover",
+"events": [
+{
+"year": 1899,
+"type": "New ballpark",
+"park": "Johannesburg Base Ball Grounds",
+"capacity": 3300,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1908,
+"type": "Expansion",
+"park": "Johannesburg Base Ball Grounds",
+"capacity": 4100,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1913,
+"type": "Expansion",
+"park": "Johannesburg Base Ball Grounds",
+"capacity": 5300,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1919,
+"type": "New ballpark",
+"park": "Johannesburg Park",
+"capacity": 21500,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1930,
+"type": "Expansion",
+"park": "Johannesburg Park",
+"capacity": 26600,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1946,
+"type": "Lights",
+"park": "Johannesburg Park",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1960,
+"type": "New ballpark",
+"park": "Johannesburg Memorial Stadium",
+"capacity": 43100,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1976,
+"type": "Expansion",
+"park": "Johannesburg Memorial Stadium",
+"capacity": 54600,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 2003,
+"type": "New ballpark",
+"park": "Goldminers Ballpark",
+"capacity": 42400,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"100": {
+"kind": "traditional",
+"events": [
+{
+"year": 1897,
+"type": "New ballpark",
+"park": "Parque Naranjas",
+"capacity": 3400,
+"note": "first grandstand park: a new home"
+},
+{
+"year": 1909,
+"type": "New ballpark",
+"park": "Parque de los Naranjas",
+"capacity": 22800,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1940,
+"type": "Lights",
+"park": "Parque de los Naranjas",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1948,
+"type": "Expansion",
+"park": "Parque de los Naranjas",
+"capacity": 28200,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1962,
+"type": "Renovation",
+"park": "Parque de los Naranjas",
+"capacity": 29700,
+"note": "rebuilt in place, same name"
+},
+{
+"year": 1976,
+"type": "Expansion",
+"park": "Parque de los Naranjas",
+"capacity": 35300,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1985,
+"type": "Expansion",
+"park": "Parque de los Naranjas",
+"capacity": 39700,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1992,
+"type": "Modernization",
+"park": "Parque de los Naranjas",
+"capacity": 37000,
+"note": "new clubhouses and press box, a few seats removed"
+}
+]
+}
 }
