@@ -26,6 +26,19 @@ h1{font:normal 30px/1.3 Georgia,"Linux Libertine",serif;border-bottom:1px solid 
 h2{font:normal 23px/1.3 Georgia,"Linux Libertine",serif;border-bottom:1px solid var(--line);margin:28px 0 8px;padding-bottom:2px;clear:left}
 h3{font-size:16px;margin:18px 0 6px}
 .sub{color:var(--muted);font-size:13px;margin-bottom:12px}
+.infobox .full{padding:0}
+.ibhof-tag{display:block;text-align:center;margin:2px 0 4px;padding:3px 6px;background:linear-gradient(90deg,#7a5a2e,#b08d57,#7a5a2e);color:#fff3d6 !important;font:700 11px Georgia,serif;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;border-radius:3px}
+.ibhof{margin:6px 0 2px;background:linear-gradient(160deg,#b08d57,#7a5a2e);border:3px solid #5e4422;border-radius:6px;box-shadow:inset 0 0 0 2px #d4b27a;color:#fbf3e0;font-family:Georgia,serif;text-align:center;overflow:hidden}
+.ibhof a{color:#fff3d6}
+.ibhof-band{background:#5e4422;padding:5px 6px;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.ibhof-plq{padding:10px 12px 6px}.ibhof-plq img{background:#f6ecd5;border-radius:50%;padding:4px}
+.ibhof-n{font-size:17px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;margin-top:4px}
+.ibhof-y{font-size:13px;font-weight:700;margin-top:2px}.ibhof-c{font-size:11px;opacity:.9}
+.ibhof p{font-style:italic;font-size:12px;line-height:1.4;margin:6px 0 2px}
+.ibhof-clubs{border-top:1px solid #d4b27a;padding:6px 10px 8px;font-size:12px;text-align:left}.ibhof-clubs img{vertical-align:-3px}
+.ibhof.club .ibhof-clubs{border-top:0}
+.ibhof-k{text-align:center;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;opacity:.9;margin-bottom:4px}
+.ibhof-st{display:inline-block;font-size:10.5px;background:#5e4422;border-radius:3px;padding:0 4px;margin-left:2px}
 .plaques{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px;margin:10px 0 18px}
 .plaque{background:linear-gradient(160deg,#b08d57,#7a5a2e);color:#fbf3e0;border:3px solid #5e4422;border-radius:6px;padding:12px 14px;box-shadow:inset 0 0 0 2px #d4b27a;font-family:Georgia,serif;font-size:13px}
 .plaque a{color:#fff3d6}.plaque p{margin:8px 0;line-height:1.45}
@@ -251,7 +264,7 @@ function page(title, sub, body) {
   });
   window.scrollTo(0, 0);
 }
-const infobox = (title, img, rows) => `<div class="infobox"><table><tr><th colspan="2" class="ttl">${title}</th></tr>${img ? `<tr><td colspan="2" class="img">${img}</td></tr>` : ''}${rows.filter(Boolean).map(r => r[0] === '§' ? `<tr><td colspan="2" class="sec">${r[1]}</td></tr>` : `<tr><th>${r[0]}</th><td>${r[1]}</td></tr>`).join('')}</table></div>`;
+const infobox = (title, img, rows) => `<div class="infobox"><table><tr><th colspan="2" class="ttl">${title}</th></tr>${img ? `<tr><td colspan="2" class="img">${img}</td></tr>` : ''}${rows.filter(Boolean).map(r => r[0] === '¶' ? `<tr><td colspan="2" class="full">${r[1]}</td></tr>` : r[0] === '§' ? `<tr><td colspan="2" class="sec">${r[1]}</td></tr>` : `<tr><th>${r[0]}</th><td>${r[1]}</td></tr>`).join('')}</table></div>`;
 const table = (head, rows, cls = '') => `<div class="scroll"><table class="wt ${cls}"><tr>${head.map(h => `<th${/^[A-Z0-9%+\-]{1,5}$|^(W|L|G|Pct|GB|IP|ERA)$/.test(h) ? ' class="n"' : ''}>${h}</th>`).join('')}</tr>${rows.join('')}</table></div>`;
 const tr = (cells, cls = '') => `<tr class="${cls}">${cells.map(c => Array.isArray(c) ? `<td class="n">${c[0]}</td>` : `<td>${c}</td>`).join('')}</tr>`;
 const toc = items => `<div class="toc"><b>Contents</b><ol>${items.map(i => `<li><a href="javascript:void(0)" onclick="document.getElementById('${i[0]}').scrollIntoView()">${i[1]}</a></li>`).join('')}</ol></div>`;
@@ -477,6 +490,7 @@ function player(id) {
   else if (CLUBHOF_OF[id]) lede += `He is a member of the ${list(CLUBHOF_OF[id].map(([t]) => clubHofLink(t, `${esc(nick(t))} Hall of Fame`)))}. `;
   const draft = p.draft ? `${D.seasons[p.draft[0]] ? yLink(p.draft[0]) : p.draft[0]}, round ${p.draft[1]}${p.draft[2] ? `, pick ${p.draft[2]}` : ''}${T[p.draft[3]] ? ` by ${tLink(p.draft[3])}` : ''}` : '';
   const ib = infobox(esc(p.n), curT ? logo(curT, 80) : '', [
+    HOF_OF[id] && ['¶', `<a class="ibhof-tag" href="#hof-${HOF_OF[id].y}">★ Hall of Famer · ${HOF_OF[id].y} ★</a>`],
     ['§', esc(curT ? tName(curT) : p.ret ? 'Retired' : farm ? `${farm[0][0]} (${LEVEL[farm[0][2]]})` : 'Free agent')], ['Position', POS[p.pos] + (pitcher ? { 11: ' (starter)', 12: ' (reliever)', 13: ' (closer)' }[p.role] || '' : '')],
     p.num && !p.ret && ['Number', '#' + p.num], ['Bats / Throws', `${HANDS[p.bats] || '?'} / ${HANDS[p.thr] || '?'}`],
     p.ootp && ['In OOTP', esc(p.ootp)], ['Born', `${dateStr(p.born)}${age && !p.ret ? ` (age ${age})` : ''}<br>${placeHtml(p.city)}`], ['Nationality', nLink(p.nat)],
@@ -487,9 +501,7 @@ function player(id) {
     relativesOf(id).length && ['§', 'Relatives'], relativesOf(id).length && ['', relativesOf(id).map(([o, r]) => `${pLink(o)} (${r})`).join('<br>') + (familyOf(id) ? `<br><a href="#family-${familyOf(id).slug}">The ${esc(familyOf(id).name)} family</a>` : '')],
     !p.ret && p.pot && ageOf(id) <= 25 && ['Scouting', `Now ${p.oa}, potential ${p.pot} <span class="muted">(20–80)</span>`],
     teamsPlayed.length && ['§', 'Teams'], teamsPlayed.length && ['', teamsPlayed.map(t => tLink(t)).join('<br>')],
-    (HOF_OF[id] || CLUBHOF_OF[id]) && ['§', HOF_OF[id] ? `Member of the <a href="#hof">${LG} Hall of Fame</a>` : 'Club halls of fame'],
-    HOF_OF[id] && ['Induction', hofLink(HOF_OF[id].y, HOF_OF[id].y)],
-    CLUBHOF_OF[id] && [HOF_OF[id] ? 'Club halls' : '', CLUBHOF_OF[id].map(([t, e]) => `${clubHofLink(t)} (${e.y})`).join('<br>')],
+    (HOF_OF[id] || CLUBHOF_OF[id]) && ['¶', hofPanel(id)],
     honor.length && ['§', 'Career highlights'], honor.length && ['', honor.map(([k, xs]) => `${xs.length > 1 ? xs.length + '× ' : ''}${aLink(k, k === 'ring' ? 'Champion' : undefined)} (${xs.map(x => k === 'allstar' ? asgLink(x[1], x[1]) : yLink(x[1])).join(', ')})`).join('<br>')],
   ]);
   const batTable = rows => table(['Year', 'Team', 'Lg', 'G', 'PA', 'AB', 'R', 'H', '2B', '3B', 'HR', 'RBI', 'SB', 'BB', 'SO', 'AVG', 'OBP', 'SLG', 'WAR'],
@@ -1846,6 +1858,16 @@ function plaqueLines(id, onlyT) {
     if (first.length) out.push(`The league's career leader in ${list(first)}.`);
   }
   return out;
+}
+// The Hall of Fame in a player's infobox: a bronze plaque panel for a league Hall of Famer (his crest, the class,
+// the first line of his plaque), and the club halls he is in, with a statue marked.
+function hofPanel(id) {
+  const e = HOF_OF[id], ch = CLUBHOF_OF[id] || [];
+  const clubs = ch.length ? `<div class="ibhof-clubs"><div class="ibhof-k">${e ? 'Club halls of fame' : 'Club Hall of Fame'}</div>${ch.map(([t, x]) => `<div>${logo(t, 18)} ${clubHofLink(t, `${esc(nick(t))}`)}, ${x.y}${x.statue ? ` <span class="ibhof-st" title="Statue at the ballpark">statue at ${parkLink(t)}</span>` : ''}</div>`).join('')}</div>` : '';
+  if (!e) return `<div class="ibhof club">${clubs}</div>`;
+  const i = HOF_YEARS.indexOf(e.y), line = plaqueLines(id)[0] || '';
+  return `<div class="ibhof"><div class="ibhof-band">Member of the ${esc(D.league.name)} Hall of Fame</div>`
+    + `<div class="ibhof-plq">${e.team ? logo(e.team, 56, e.y) : ''}<div class="ibhof-n">${esc(P[id].n)}</div><div class="ibhof-y">Inducted ${hofLink(e.y, e.y)}</div><div class="ibhof-c">${i >= 0 ? `${cap(ORDW(i + 1))} class` : ''}${e.team ? ` · ${esc(tName(e.team))}` : ''}</div><p>${line}</p></div>${clubs}</div>`;
 }
 function plaque(id, t) {
   const p = P[id], e = t ? (HOF.teams[t] || []).find(x => x.p === +id) : HOF_OF[id];
