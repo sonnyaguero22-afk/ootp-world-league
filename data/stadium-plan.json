@@ -1,0 +1,2603 @@
+{
+"_how": "Planned new ballparks per club: open for the season given; Sonny enters each in OOTP the offseason before. See STADIUMS.md.",
+"1": [
+{
+"year": 1894,
+"name": "Washington Base Ball Grounds",
+"capacity": 3700,
+"wave": "First grandstand park"
+},
+{
+"year": 1910,
+"name": "Nationals Field",
+"capacity": 24500,
+"wave": "Steel and concrete"
+},
+{
+"year": 1974,
+"name": "Washington Memorial Stadium",
+"capacity": 42400,
+"wave": "Municipal stadium"
+},
+{
+"year": 1990,
+"name": "Nationals Ballpark",
+"capacity": 44700,
+"wave": "Modern ballpark"
+}
+],
+"2": [
+{
+"year": 1900,
+"name": "Austin Base Ball Grounds",
+"capacity": 3500,
+"wave": "First grandstand park"
+},
+{
+"year": 1918,
+"name": "Austin Park",
+"capacity": 19200,
+"wave": "Steel and concrete"
+},
+{
+"year": 1953,
+"name": "Austin Stadium",
+"capacity": 38100,
+"wave": "Municipal stadium"
+},
+{
+"year": 2001,
+"name": "Bats Ballpark",
+"capacity": 36800,
+"wave": "Modern ballpark"
+}
+],
+"3": [
+{
+"year": 1903,
+"name": "Campo de Panama City",
+"capacity": 3400,
+"wave": "First grandstand park"
+},
+{
+"year": 1916,
+"name": "Estadio Panama City",
+"capacity": 21100,
+"wave": "Steel and concrete"
+},
+{
+"year": 1971,
+"name": "Estadio Municipal de Panama City",
+"capacity": 45300,
+"wave": "Municipal stadium"
+},
+{
+"year": 2011,
+"name": "Estadio de los Canaleros",
+"capacity": 41000,
+"wave": "Modern ballpark"
+}
+],
+"4": [
+{
+"year": 1900,
+"name": "Seattle Base Ball Grounds",
+"capacity": 3900,
+"wave": "First grandstand park"
+},
+{
+"year": 1918,
+"name": "Mariners Field",
+"capacity": 27900,
+"wave": "Steel and concrete"
+},
+{
+"year": 1967,
+"name": "Seattle Memorial Stadium",
+"capacity": 45200,
+"wave": "Municipal stadium"
+},
+{
+"year": 2015,
+"name": "Mariners Ballpark",
+"capacity": 40600,
+"wave": "Modern ballpark"
+}
+],
+"5": [
+{
+"year": 1893,
+"name": "Cardinals Park",
+"capacity": 3800,
+"wave": "First grandstand park"
+},
+{
+"year": 1924,
+"name": "Cardinals Field",
+"capacity": 21300,
+"wave": "Steel and concrete"
+},
+{
+"year": 1970,
+"name": "St. Louis Stadium",
+"capacity": 42400,
+"wave": "Municipal stadium"
+},
+{
+"year": 2015,
+"name": "St. Louis Yards",
+"capacity": 39400,
+"wave": "Modern ballpark"
+}
+],
+"6": [
+{
+"year": 1893,
+"name": "Parque Gauchos",
+"capacity": 3800,
+"wave": "First grandstand park"
+},
+{
+"year": 1913,
+"name": "Parque de los Gauchos",
+"capacity": 21100,
+"wave": "Steel and concrete"
+},
+{
+"year": 1969,
+"name": "Estadio Nacional de Béisbol",
+"capacity": 46200,
+"wave": "Municipal stadium"
+},
+{
+"year": 2010,
+"name": "Estadio de los Gauchos",
+"capacity": 41000,
+"wave": "Modern ballpark"
+}
+],
+"7": [
+{
+"year": 1902,
+"name": "Parque Senadores",
+"capacity": 3800,
+"wave": "First grandstand park"
+},
+{
+"year": 1923,
+"name": "Parque de los Senadores",
+"capacity": 25200,
+"wave": "Steel and concrete"
+},
+{
+"year": 1955,
+"name": "Estadio Nacional de Béisbol",
+"capacity": 39700,
+"wave": "Municipal stadium"
+},
+{
+"year": 1993,
+"name": "Estadio de los Senadores",
+"capacity": 45900,
+"wave": "Modern ballpark"
+}
+],
+"8": [
+{
+"year": 1900,
+"name": "Yankees Park",
+"capacity": 3300,
+"wave": "First grandstand park"
+},
+{
+"year": 1921,
+"name": "New York Park",
+"capacity": 23100,
+"wave": "Steel and concrete"
+},
+{
+"year": 1975,
+"name": "New York Memorial Stadium",
+"capacity": 40000,
+"wave": "Municipal stadium"
+},
+{
+"year": 1999,
+"name": "New York Yards",
+"capacity": 43700,
+"wave": "Modern ballpark"
+}
+],
+"9": [
+{
+"year": 1901,
+"name": "Racers Park",
+"capacity": 3600,
+"wave": "First grandstand park"
+},
+{
+"year": 1922,
+"name": "Indianapolis Park",
+"capacity": 21900,
+"wave": "Steel and concrete"
+},
+{
+"year": 1967,
+"name": "Indianapolis Stadium",
+"capacity": 39400,
+"wave": "Municipal stadium"
+},
+{
+"year": 2007,
+"name": "Racers Ballpark",
+"capacity": 40700,
+"wave": "Modern ballpark"
+}
+],
+"10": [
+{
+"year": 1892,
+"name": "Detroit Base Ball Grounds",
+"capacity": 3800,
+"wave": "First grandstand park"
+},
+{
+"year": 1919,
+"name": "Tigers Field",
+"capacity": 27500,
+"wave": "Steel and concrete"
+},
+{
+"year": 1955,
+"name": "Detroit Memorial Stadium",
+"capacity": 42800,
+"wave": "Municipal stadium"
+},
+{
+"year": 2013,
+"name": "Detroit Yards",
+"capacity": 43200,
+"wave": "Modern ballpark"
+}
+],
+"11": [
+{
+"year": 1901,
+"name": "Phillies Park",
+"capacity": 3700,
+"wave": "First grandstand park"
+},
+{
+"year": 1909,
+"name": "Phillies Field",
+"capacity": 24400,
+"wave": "Steel and concrete"
+},
+{
+"year": 1970,
+"name": "Philadelphia Memorial Stadium",
+"capacity": 44600,
+"wave": "Municipal stadium"
+},
+{
+"year": 2004,
+"name": "Philadelphia Yards",
+"capacity": 39100,
+"wave": "Modern ballpark"
+}
+],
+"12": [
+{
+"year": 1894,
+"name": "Canadians Park",
+"capacity": 3500,
+"wave": "First grandstand park"
+},
+{
+"year": 1914,
+"name": "Vancouver Park",
+"capacity": 21900,
+"wave": "Steel and concrete"
+},
+{
+"year": 1958,
+"name": "Vancouver Stadium",
+"capacity": 41600,
+"wave": "Municipal stadium"
+},
+{
+"year": 2007,
+"name": "Vancouver Yards",
+"capacity": 39800,
+"wave": "Modern ballpark"
+}
+],
+"13": [
+{
+"year": 1903,
+"name": "Parque Algodoneros",
+"capacity": 3900,
+"wave": "First grandstand park"
+},
+{
+"year": 1920,
+"name": "Estadio Torreón",
+"capacity": 25700,
+"wave": "Steel and concrete"
+},
+{
+"year": 1957,
+"name": "Estadio Municipal de Torreón",
+"capacity": 42200,
+"wave": "Municipal stadium"
+},
+{
+"year": 2008,
+"name": "Nuevo Estadio Torreón",
+"capacity": 44800,
+"wave": "Modern ballpark"
+}
+],
+"14": [
+{
+"year": 1895,
+"name": "Omaha Base Ball Grounds",
+"capacity": 3300,
+"wave": "First grandstand park"
+},
+{
+"year": 1915,
+"name": "Omaha Park",
+"capacity": 20700,
+"wave": "Steel and concrete"
+},
+{
+"year": 1974,
+"name": "Omaha Memorial Stadium",
+"capacity": 36200,
+"wave": "Municipal stadium"
+},
+{
+"year": 2005,
+"name": "Storm Chasers Ballpark",
+"capacity": 44000,
+"wave": "Modern ballpark"
+}
+],
+"15": [
+{
+"year": 1889,
+"name": "Dallas Base Ball Grounds",
+"capacity": 3500,
+"wave": "First grandstand park"
+},
+{
+"year": 1923,
+"name": "Dallas Park",
+"capacity": 21500,
+"wave": "Steel and concrete"
+},
+{
+"year": 1953,
+"name": "Dallas Memorial Stadium",
+"capacity": 41600,
+"wave": "Municipal stadium"
+},
+{
+"year": 2013,
+"name": "Rangers Ballpark",
+"capacity": 41200,
+"wave": "Modern ballpark"
+}
+],
+"16": [
+{
+"year": 1893,
+"name": "Parque Leones",
+"capacity": 3500,
+"wave": "First grandstand park"
+},
+{
+"year": 1922,
+"name": "Parque de los Leones",
+"capacity": 26200,
+"wave": "Steel and concrete"
+},
+{
+"year": 1953,
+"name": "Estadio Municipal de Caracas",
+"capacity": 44700,
+"wave": "Municipal stadium"
+},
+{
+"year": 2014,
+"name": "Estadio de los Leones",
+"capacity": 40700,
+"wave": "Modern ballpark"
+}
+],
+"17": [
+{
+"year": 1900,
+"name": "Raleigh Base Ball Grounds",
+"capacity": 3800,
+"wave": "First grandstand park"
+},
+{
+"year": 1924,
+"name": "Oaks Field",
+"capacity": 22200,
+"wave": "Steel and concrete"
+},
+{
+"year": 1963,
+"name": "Raleigh Memorial Stadium",
+"capacity": 45600,
+"wave": "Municipal stadium"
+},
+{
+"year": 1994,
+"name": "Oaks Ballpark",
+"capacity": 44500,
+"wave": "Modern ballpark"
+}
+],
+"18": [
+{
+"year": 1906,
+"name": "Oklahoma City Base Ball Grounds",
+"capacity": 3700,
+"wave": "First grandstand park"
+},
+{
+"year": 1926,
+"name": "Oklahoma City Park",
+"capacity": 25600,
+"wave": "Steel and concrete"
+},
+{
+"year": 1955,
+"name": "Oklahoma City Stadium",
+"capacity": 41900,
+"wave": "Municipal stadium"
+},
+{
+"year": 1996,
+"name": "Oklahoma City Yards",
+"capacity": 45000,
+"wave": "Modern ballpark"
+}
+],
+"19": [
+{
+"year": 1894,
+"name": "Campo de Havana",
+"capacity": 3500,
+"wave": "First grandstand park"
+},
+{
+"year": 1919,
+"name": "Parque de los Industriales",
+"capacity": 23700,
+"wave": "Steel and concrete"
+},
+{
+"year": 1968,
+"name": "Estadio Municipal de Havana",
+"capacity": 40200,
+"wave": "Municipal stadium"
+},
+{
+"year": 1993,
+"name": "Estadio de los Industriales",
+"capacity": 42100,
+"wave": "Modern ballpark"
+}
+],
+"20": [
+{
+"year": 1890,
+"name": "Dodgers Park",
+"capacity": 3000,
+"wave": "First grandstand park"
+},
+{
+"year": 1913,
+"name": "Dodgers Field",
+"capacity": 20700,
+"wave": "Steel and concrete"
+},
+{
+"year": 1975,
+"name": "Los Angeles Stadium",
+"capacity": 43600,
+"wave": "Municipal stadium"
+},
+{
+"year": 2013,
+"name": "Los Angeles Yards",
+"capacity": 36900,
+"wave": "Modern ballpark"
+}
+],
+"21": [
+{
+"year": 1890,
+"name": "Royals Park",
+"capacity": 3900,
+"wave": "First grandstand park"
+},
+{
+"year": 1917,
+"name": "Royals Field",
+"capacity": 25900,
+"wave": "Steel and concrete"
+},
+{
+"year": 1968,
+"name": "Kansas City Stadium",
+"capacity": 43800,
+"wave": "Municipal stadium"
+},
+{
+"year": 1991,
+"name": "Royals Ballpark",
+"capacity": 43600,
+"wave": "Modern ballpark"
+}
+],
+"22": [
+{
+"year": 1890,
+"name": "Parque Volcanes",
+"capacity": 3900,
+"wave": "First grandstand park"
+},
+{
+"year": 1910,
+"name": "Parque de los Volcanes",
+"capacity": 28100,
+"wave": "Steel and concrete"
+},
+{
+"year": 1972,
+"name": "Estadio Nacional de Béisbol",
+"capacity": 44100,
+"wave": "Municipal stadium"
+},
+{
+"year": 2014,
+"name": "Estadio de los Volcanes",
+"capacity": 41600,
+"wave": "Modern ballpark"
+}
+],
+"23": [
+{
+"year": 1896,
+"name": "Campo de Santo Domingo",
+"capacity": 3300,
+"wave": "First grandstand park"
+},
+{
+"year": 1916,
+"name": "Parque de los Tigres",
+"capacity": 22200,
+"wave": "Steel and concrete"
+},
+{
+"year": 1956,
+"name": "Estadio Nacional de Béisbol",
+"capacity": 39800,
+"wave": "Municipal stadium"
+},
+{
+"year": 2003,
+"name": "Estadio de los Tigres",
+"capacity": 39000,
+"wave": "Modern ballpark"
+}
+],
+"24": [
+{
+"year": 1903,
+"name": "Campo de Hermosillo",
+"capacity": 3700,
+"wave": "First grandstand park"
+},
+{
+"year": 1925,
+"name": "Parque de los Naranjeros",
+"capacity": 24100,
+"wave": "Steel and concrete"
+},
+{
+"year": 1954,
+"name": "Estadio Nacional de Béisbol",
+"capacity": 41400,
+"wave": "Municipal stadium"
+},
+{
+"year": 1998,
+"name": "Nuevo Estadio Hermosillo",
+"capacity": 43100,
+"wave": "Modern ballpark"
+}
+],
+"25": [
+{
+"year": 1901,
+"name": "Campo do São Paulo",
+"capacity": 3800,
+"wave": "First grandstand park"
+},
+{
+"year": 1925,
+"name": "Estádio dos Jaguares",
+"capacity": 22200,
+"wave": "Steel and concrete"
+},
+{
+"year": 1973,
+"name": "Estádio Municipal de São Paulo",
+"capacity": 46000,
+"wave": "Municipal stadium"
+},
+{
+"year": 2002,
+"name": "Arena Jaguares",
+"capacity": 38400,
+"wave": "Modern ballpark"
+}
+],
+"26": [
+{
+"year": 1894,
+"name": "Nashville Base Ball Grounds",
+"capacity": 3300,
+"wave": "First grandstand park"
+},
+{
+"year": 1915,
+"name": "Nashville Park",
+"capacity": 22300,
+"wave": "Steel and concrete"
+},
+{
+"year": 1970,
+"name": "Nashville Memorial Stadium",
+"capacity": 43000,
+"wave": "Municipal stadium"
+},
+{
+"year": 2002,
+"name": "Sounds Ballpark",
+"capacity": 42100,
+"wave": "Modern ballpark"
+}
+],
+"27": [
+{
+"year": 1890,
+"name": "Campo de Guadalajara",
+"capacity": 4100,
+"wave": "First grandstand park"
+},
+{
+"year": 1909,
+"name": "Estadio Guadalajara",
+"capacity": 25900,
+"wave": "Steel and concrete"
+},
+{
+"year": 1969,
+"name": "Estadio Nacional de Béisbol",
+"capacity": 47200,
+"wave": "Municipal stadium"
+},
+{
+"year": 2006,
+"name": "Estadio de los Mariachis",
+"capacity": 45800,
+"wave": "Modern ballpark"
+}
+],
+"28": [
+{
+"year": 1891,
+"name": "White Sox Park",
+"capacity": 4000,
+"wave": "First grandstand park"
+},
+{
+"year": 1916,
+"name": "White Sox Field",
+"capacity": 23500,
+"wave": "Steel and concrete"
+},
+{
+"year": 1972,
+"name": "Chicago Memorial Stadium",
+"capacity": 41700,
+"wave": "Municipal stadium"
+},
+{
+"year": 2010,
+"name": "Chicago Yards",
+"capacity": 40200,
+"wave": "Modern ballpark"
+}
+],
+"29": [
+{
+"year": 1903,
+"name": "Pirates Park",
+"capacity": 3900,
+"wave": "First grandstand park"
+},
+{
+"year": 1925,
+"name": "Pirates Field",
+"capacity": 25400,
+"wave": "Steel and concrete"
+},
+{
+"year": 1960,
+"name": "Pittsburgh Memorial Stadium",
+"capacity": 42600,
+"wave": "Municipal stadium"
+},
+{
+"year": 2006,
+"name": "Pirates Ballpark",
+"capacity": 39700,
+"wave": "Modern ballpark"
+}
+],
+"30": [
+{
+"year": 1891,
+"name": "Pelicans Park",
+"capacity": 3400,
+"wave": "First grandstand park"
+},
+{
+"year": 1915,
+"name": "New Orleans Park",
+"capacity": 24000,
+"wave": "Steel and concrete"
+},
+{
+"year": 1972,
+"name": "New Orleans Stadium",
+"capacity": 41800,
+"wave": "Municipal stadium"
+},
+{
+"year": 2015,
+"name": "Pelicans Ballpark",
+"capacity": 43600,
+"wave": "Modern ballpark"
+}
+],
+"31": [
+{
+"year": 1893,
+"name": "Padres Park",
+"capacity": 3400,
+"wave": "First grandstand park"
+},
+{
+"year": 1922,
+"name": "San Diego Park",
+"capacity": 23900,
+"wave": "Steel and concrete"
+},
+{
+"year": 1967,
+"name": "San Diego Memorial Stadium",
+"capacity": 42000,
+"wave": "Municipal stadium"
+},
+{
+"year": 2007,
+"name": "Padres Ballpark",
+"capacity": 44100,
+"wave": "Modern ballpark"
+}
+],
+"32": [
+{
+"year": 1897,
+"name": "Miami Base Ball Grounds",
+"capacity": 4300,
+"wave": "First grandstand park"
+},
+{
+"year": 1921,
+"name": "Marlins Field",
+"capacity": 26900,
+"wave": "Steel and concrete"
+},
+{
+"year": 1968,
+"name": "Miami Memorial Stadium",
+"capacity": 43600,
+"wave": "Municipal stadium"
+},
+{
+"year": 2000,
+"name": "Miami Yards",
+"capacity": 40700,
+"wave": "Modern ballpark"
+}
+],
+"33": [
+{
+"year": 1891,
+"name": "Charlotte Base Ball Grounds",
+"capacity": 3900,
+"wave": "First grandstand park"
+},
+{
+"year": 1909,
+"name": "Charlotte Park",
+"capacity": 21800,
+"wave": "Steel and concrete"
+},
+{
+"year": 1961,
+"name": "Charlotte Stadium",
+"capacity": 46100,
+"wave": "Municipal stadium"
+},
+{
+"year": 1996,
+"name": "Knights Ballpark",
+"capacity": 39000,
+"wave": "Modern ballpark"
+}
+],
+"34": [
+{
+"year": 1902,
+"name": "Terrain de Montreal",
+"capacity": 3500,
+"wave": "First grandstand park"
+},
+{
+"year": 1914,
+"name": "Stade de Montreal",
+"capacity": 21100,
+"wave": "Steel and concrete"
+},
+{
+"year": 1969,
+"name": "Stade olympique de Montreal",
+"capacity": 43100,
+"wave": "Municipal stadium"
+},
+{
+"year": 2007,
+"name": "Stade des Expos",
+"capacity": 41400,
+"wave": "Modern ballpark"
+}
+],
+"35": [
+{
+"year": 1893,
+"name": "Tampa Bay Base Ball Grounds",
+"capacity": 4100,
+"wave": "First grandstand park"
+},
+{
+"year": 1911,
+"name": "Tampa Bay Park",
+"capacity": 25900,
+"wave": "Steel and concrete"
+},
+{
+"year": 1970,
+"name": "Tampa Bay Stadium",
+"capacity": 50600,
+"wave": "Municipal stadium"
+},
+{
+"year": 1996,
+"name": "Tampa Bay Yards",
+"capacity": 43400,
+"wave": "Modern ballpark"
+}
+],
+"36": [
+{
+"year": 1897,
+"name": "Milwaukee Base Ball Grounds",
+"capacity": 3800,
+"wave": "First grandstand park"
+},
+{
+"year": 1915,
+"name": "Brewers Field",
+"capacity": 25100,
+"wave": "Steel and concrete"
+},
+{
+"year": 1975,
+"name": "Milwaukee Memorial Stadium",
+"capacity": 43100,
+"wave": "Municipal stadium"
+},
+{
+"year": 1993,
+"name": "Milwaukee Yards",
+"capacity": 39200,
+"wave": "Modern ballpark"
+}
+],
+"37": [
+{
+"year": 1890,
+"name": "Boston Base Ball Grounds",
+"capacity": 3700,
+"wave": "First grandstand park"
+},
+{
+"year": 1923,
+"name": "Red Sox Field",
+"capacity": 23500,
+"wave": "Steel and concrete"
+},
+{
+"year": 1965,
+"name": "Boston Memorial Stadium",
+"capacity": 39400,
+"wave": "Municipal stadium"
+},
+{
+"year": 1993,
+"name": "Boston Yards",
+"capacity": 39400,
+"wave": "Modern ballpark"
+}
+],
+"38": [
+{
+"year": 1889,
+"name": "Houston Base Ball Grounds",
+"capacity": 3500,
+"wave": "First grandstand park"
+},
+{
+"year": 1920,
+"name": "Astros Field",
+"capacity": 21400,
+"wave": "Steel and concrete"
+},
+{
+"year": 1959,
+"name": "Houston Stadium",
+"capacity": 46300,
+"wave": "Municipal stadium"
+},
+{
+"year": 2010,
+"name": "Astros Ballpark",
+"capacity": 40500,
+"wave": "Modern ballpark"
+}
+],
+"39": [
+{
+"year": 1901,
+"name": "Braves Park",
+"capacity": 3500,
+"wave": "First grandstand park"
+},
+{
+"year": 1911,
+"name": "Atlanta Park",
+"capacity": 24900,
+"wave": "Steel and concrete"
+},
+{
+"year": 1958,
+"name": "Atlanta Memorial Stadium",
+"capacity": 41700,
+"wave": "Municipal stadium"
+},
+{
+"year": 2001,
+"name": "Atlanta Yards",
+"capacity": 44200,
+"wave": "Modern ballpark"
+}
+],
+"40": [
+{
+"year": 1891,
+"name": "Cleveland Base Ball Grounds",
+"capacity": 3400,
+"wave": "First grandstand park"
+},
+{
+"year": 1917,
+"name": "Cleveland Park",
+"capacity": 19700,
+"wave": "Steel and concrete"
+},
+{
+"year": 1963,
+"name": "Cleveland Memorial Stadium",
+"capacity": 43100,
+"wave": "Municipal stadium"
+},
+{
+"year": 2000,
+"name": "Cleveland Yards",
+"capacity": 39000,
+"wave": "Modern ballpark"
+}
+],
+"41": [
+{
+"year": 1900,
+"name": "Minnesota Base Ball Grounds",
+"capacity": 3600,
+"wave": "First grandstand park"
+},
+{
+"year": 1911,
+"name": "Twins Field",
+"capacity": 24000,
+"wave": "Steel and concrete"
+},
+{
+"year": 1953,
+"name": "Minnesota Memorial Stadium",
+"capacity": 42100,
+"wave": "Municipal stadium"
+},
+{
+"year": 2002,
+"name": "Twins Ballpark",
+"capacity": 42100,
+"wave": "Modern ballpark"
+}
+],
+"42": [
+{
+"year": 1894,
+"name": "Missions Park",
+"capacity": 3500,
+"wave": "First grandstand park"
+},
+{
+"year": 1916,
+"name": "Missions Field",
+"capacity": 21500,
+"wave": "Steel and concrete"
+},
+{
+"year": 1975,
+"name": "San Antonio Stadium",
+"capacity": 36900,
+"wave": "Municipal stadium"
+},
+{
+"year": 2013,
+"name": "San Antonio Yards",
+"capacity": 42100,
+"wave": "Modern ballpark"
+}
+],
+"43": [
+{
+"year": 1890,
+"name": "Campo de Barranquilla",
+"capacity": 3000,
+"wave": "First grandstand park"
+},
+{
+"year": 1918,
+"name": "Parque de los Caimanes",
+"capacity": 21300,
+"wave": "Steel and concrete"
+},
+{
+"year": 1975,
+"name": "Estadio Nacional de Béisbol",
+"capacity": 37600,
+"wave": "Municipal stadium"
+},
+{
+"year": 1995,
+"name": "Estadio de los Caimanes",
+"capacity": 37200,
+"wave": "Modern ballpark"
+}
+],
+"44": [
+{
+"year": 1901,
+"name": "Campo de Mexico City",
+"capacity": 3700,
+"wave": "First grandstand park"
+},
+{
+"year": 1917,
+"name": "Estadio Mexico City",
+"capacity": 26900,
+"wave": "Steel and concrete"
+},
+{
+"year": 1955,
+"name": "Estadio Nacional de Béisbol",
+"capacity": 41600,
+"wave": "Municipal stadium"
+},
+{
+"year": 2009,
+"name": "Nuevo Estadio Mexico City",
+"capacity": 43400,
+"wave": "Modern ballpark"
+}
+],
+"45": [
+{
+"year": 1905,
+"name": "Baltimore Base Ball Grounds",
+"capacity": 3500,
+"wave": "First grandstand park"
+},
+{
+"year": 1910,
+"name": "Baltimore Park",
+"capacity": 21500,
+"wave": "Steel and concrete"
+},
+{
+"year": 1972,
+"name": "Baltimore Memorial Stadium",
+"capacity": 37900,
+"wave": "Municipal stadium"
+},
+{
+"year": 2011,
+"name": "Baltimore Yards",
+"capacity": 42000,
+"wave": "Modern ballpark"
+}
+],
+"46": [
+{
+"year": 1893,
+"name": "Parque Águilas",
+"capacity": 3700,
+"wave": "First grandstand park"
+},
+{
+"year": 1916,
+"name": "Parque de los Águilas",
+"capacity": 24000,
+"wave": "Steel and concrete"
+},
+{
+"year": 1954,
+"name": "Estadio Nacional de Béisbol",
+"capacity": 44800,
+"wave": "Municipal stadium"
+},
+{
+"year": 2001,
+"name": "Nuevo Estadio Maracaibo",
+"capacity": 39200,
+"wave": "Modern ballpark"
+}
+],
+"47": [
+{
+"year": 1891,
+"name": "Campo de Monterrey",
+"capacity": 3900,
+"wave": "First grandstand park"
+},
+{
+"year": 1913,
+"name": "Estadio Monterrey",
+"capacity": 26500,
+"wave": "Steel and concrete"
+},
+{
+"year": 1959,
+"name": "Estadio Municipal de Monterrey",
+"capacity": 47100,
+"wave": "Municipal stadium"
+},
+{
+"year": 2011,
+"name": "Estadio de los Sultanes",
+"capacity": 40500,
+"wave": "Modern ballpark"
+}
+],
+"48": [
+{
+"year": 1905,
+"name": "Giants Park",
+"capacity": 3700,
+"wave": "First grandstand park"
+},
+{
+"year": 1914,
+"name": "San Francisco Park",
+"capacity": 23200,
+"wave": "Steel and concrete"
+},
+{
+"year": 1967,
+"name": "San Francisco Memorial Stadium",
+"capacity": 39300,
+"wave": "Municipal stadium"
+},
+{
+"year": 2002,
+"name": "San Francisco Yards",
+"capacity": 41500,
+"wave": "Modern ballpark"
+}
+],
+"49": [
+{
+"year": 1898,
+"name": "Blue Jays Park",
+"capacity": 3600,
+"wave": "First grandstand park"
+},
+{
+"year": 1913,
+"name": "Toronto Park",
+"capacity": 24400,
+"wave": "Steel and concrete"
+},
+{
+"year": 1958,
+"name": "Toronto Stadium",
+"capacity": 49900,
+"wave": "Municipal stadium"
+},
+{
+"year": 1997,
+"name": "Blue Jays Ballpark",
+"capacity": 44400,
+"wave": "Modern ballpark"
+}
+],
+"50": [
+{
+"year": 1900,
+"name": "Flying Squirrels Park",
+"capacity": 3500,
+"wave": "First grandstand park"
+},
+{
+"year": 1913,
+"name": "Richmond Park",
+"capacity": 21200,
+"wave": "Steel and concrete"
+},
+{
+"year": 1964,
+"name": "Richmond Memorial Stadium",
+"capacity": 41100,
+"wave": "Municipal stadium"
+},
+{
+"year": 2003,
+"name": "Richmond Yards",
+"capacity": 43800,
+"wave": "Modern ballpark"
+}
+],
+"51": [
+{
+"year": 1894,
+"name": "Pearls Park",
+"capacity": 3600,
+"wave": "First grandstand park"
+},
+{
+"year": 1917,
+"name": "Doha Park",
+"capacity": 22500,
+"wave": "Steel and concrete"
+},
+{
+"year": 1955,
+"name": "Doha Stadium",
+"capacity": 39200,
+"wave": "Municipal stadium"
+},
+{
+"year": 1999,
+"name": "Doha Yards",
+"capacity": 39600,
+"wave": "Modern ballpark"
+}
+],
+"52": [
+{
+"year": 1901,
+"name": "Campo de Barcelona",
+"capacity": 3300,
+"wave": "First grandstand park"
+},
+{
+"year": 1919,
+"name": "Estadio Barcelona",
+"capacity": 22100,
+"wave": "Steel and concrete"
+},
+{
+"year": 1968,
+"name": "Estadio Nacional de Béisbol",
+"capacity": 41100,
+"wave": "Municipal stadium"
+},
+{
+"year": 2009,
+"name": "Estadio de los Blaugrana",
+"capacity": 40900,
+"wave": "Modern ballpark"
+}
+],
+"53": [
+{
+"year": 1890,
+"name": "Merlions Park",
+"capacity": 3000,
+"wave": "First grandstand park"
+},
+{
+"year": 1921,
+"name": "Singapore Park",
+"capacity": 21800,
+"wave": "Steel and concrete"
+},
+{
+"year": 1958,
+"name": "Singapore Stadium",
+"capacity": 42300,
+"wave": "Municipal stadium"
+},
+{
+"year": 2010,
+"name": "Merlions Ballpark",
+"capacity": 38500,
+"wave": "Modern ballpark"
+}
+],
+"54": [
+{
+"year": 1904,
+"name": "Melbourne Base Ball Grounds",
+"capacity": 3400,
+"wave": "First grandstand park"
+},
+{
+"year": 1920,
+"name": "Aces Field",
+"capacity": 19700,
+"wave": "Steel and concrete"
+},
+{
+"year": 1956,
+"name": "Melbourne Stadium",
+"capacity": 43700,
+"wave": "Municipal stadium"
+},
+{
+"year": 1992,
+"name": "Melbourne Yards",
+"capacity": 37800,
+"wave": "Modern ballpark"
+}
+],
+"55": [
+{
+"year": 1899,
+"name": "Brisbane Base Ball Grounds",
+"capacity": 3400,
+"wave": "First grandstand park"
+},
+{
+"year": 1915,
+"name": "Bandits Field",
+"capacity": 25200,
+"wave": "Steel and concrete"
+},
+{
+"year": 1975,
+"name": "Brisbane Stadium",
+"capacity": 41900,
+"wave": "Municipal stadium"
+},
+{
+"year": 1996,
+"name": "Bandits Ballpark",
+"capacity": 43400,
+"wave": "Modern ballpark"
+}
+],
+"56": [
+{
+"year": 1903,
+"name": "Mumbai Base Ball Grounds",
+"capacity": 4300,
+"wave": "First grandstand park"
+},
+{
+"year": 1917,
+"name": "Monsoon Field",
+"capacity": 24600,
+"wave": "Steel and concrete"
+},
+{
+"year": 1959,
+"name": "Mumbai Memorial Stadium",
+"capacity": 43900,
+"wave": "Municipal stadium"
+},
+{
+"year": 1990,
+"name": "Monsoon Ballpark",
+"capacity": 48400,
+"wave": "Modern ballpark"
+}
+],
+"57": [
+{
+"year": 1905,
+"name": "Supreme Leaders Grounds",
+"capacity": 4300,
+"wave": "First grandstand park"
+},
+{
+"year": 1924,
+"name": "Supreme Leaders Stadium",
+"capacity": 27600,
+"wave": "Steel and concrete"
+},
+{
+"year": 1967,
+"name": "Pyongyang Civic Stadium",
+"capacity": 46000,
+"wave": "Municipal stadium"
+},
+{
+"year": 1991,
+"name": "Supreme Leaders Park",
+"capacity": 48700,
+"wave": "Modern ballpark"
+}
+],
+"58": [
+{
+"year": 1892,
+"name": "Athens Grounds",
+"capacity": 3200,
+"wave": "First grandstand park"
+},
+{
+"year": 1926,
+"name": "Olympians Stadium",
+"capacity": 25300,
+"wave": "Steel and concrete"
+},
+{
+"year": 1963,
+"name": "Athens Municipal Stadium",
+"capacity": 46600,
+"wave": "Municipal stadium"
+},
+{
+"year": 2009,
+"name": "Olympians Ballpark",
+"capacity": 44200,
+"wave": "Modern ballpark"
+}
+],
+"59": [
+{
+"year": 1903,
+"name": "Manchester Base Ball Grounds",
+"capacity": 3400,
+"wave": "First grandstand park"
+},
+{
+"year": 1926,
+"name": "Manchester Park",
+"capacity": 22800,
+"wave": "Steel and concrete"
+},
+{
+"year": 1975,
+"name": "Manchester Stadium",
+"capacity": 41500,
+"wave": "Municipal stadium"
+},
+{
+"year": 2004,
+"name": "Bees Ballpark",
+"capacity": 42000,
+"wave": "Modern ballpark"
+}
+],
+"60": [
+{
+"year": 1904,
+"name": "Campo dei Vipers",
+"capacity": 3000,
+"wave": "First grandstand park"
+},
+{
+"year": 1922,
+"name": "Stadio dei Vipers",
+"capacity": 22800,
+"wave": "Steel and concrete"
+},
+{
+"year": 1973,
+"name": "Stadio Comunale di Milan",
+"capacity": 40700,
+"wave": "Municipal stadium"
+},
+{
+"year": 1992,
+"name": "Stadio dei Vipers",
+"capacity": 38800,
+"wave": "Modern ballpark"
+}
+],
+"61": [
+{
+"year": 1890,
+"name": "Shamrocks Park",
+"capacity": 3000,
+"wave": "First grandstand park"
+},
+{
+"year": 1911,
+"name": "Shamrocks Field",
+"capacity": 20400,
+"wave": "Steel and concrete"
+},
+{
+"year": 1964,
+"name": "Dublin Stadium",
+"capacity": 43900,
+"wave": "Municipal stadium"
+},
+{
+"year": 2006,
+"name": "Dublin Yards",
+"capacity": 43200,
+"wave": "Modern ballpark"
+}
+],
+"62": [
+{
+"year": 1891,
+"name": "London Base Ball Grounds",
+"capacity": 3000,
+"wave": "First grandstand park"
+},
+{
+"year": 1909,
+"name": "Monarchs Field",
+"capacity": 21700,
+"wave": "Steel and concrete"
+},
+{
+"year": 1961,
+"name": "London Stadium",
+"capacity": 43200,
+"wave": "Municipal stadium"
+},
+{
+"year": 1992,
+"name": "London Yards",
+"capacity": 43400,
+"wave": "Modern ballpark"
+}
+],
+"63": [
+{
+"year": 1889,
+"name": "Yokohama Kyūjō",
+"capacity": 3300,
+"wave": "First grandstand park"
+},
+{
+"year": 1921,
+"name": "Yokohama Stadium",
+"capacity": 24400,
+"wave": "Steel and concrete"
+},
+{
+"year": 1973,
+"name": "Yokohama Municipal Stadium",
+"capacity": 44000,
+"wave": "Municipal stadium"
+},
+{
+"year": 2005,
+"name": "BayStars Dome",
+"capacity": 46700,
+"wave": "Modern ballpark"
+}
+],
+"64": [
+{
+"year": 1901,
+"name": "Komodos Park",
+"capacity": 3900,
+"wave": "First grandstand park"
+},
+{
+"year": 1924,
+"name": "Komodos Field",
+"capacity": 24300,
+"wave": "Steel and concrete"
+},
+{
+"year": 1969,
+"name": "Jakarta Stadium",
+"capacity": 47200,
+"wave": "Municipal stadium"
+},
+{
+"year": 2008,
+"name": "Komodos Ballpark",
+"capacity": 48700,
+"wave": "Modern ballpark"
+}
+],
+"65": [
+{
+"year": 1890,
+"name": "Elephants Park",
+"capacity": 3700,
+"wave": "First grandstand park"
+},
+{
+"year": 1918,
+"name": "Elephants Field",
+"capacity": 24100,
+"wave": "Steel and concrete"
+},
+{
+"year": 1956,
+"name": "Bangkok Memorial Stadium",
+"capacity": 39500,
+"wave": "Municipal stadium"
+},
+{
+"year": 2001,
+"name": "Bangkok Yards",
+"capacity": 38600,
+"wave": "Modern ballpark"
+}
+],
+"66": [
+{
+"year": 1903,
+"name": "Penguins Park",
+"capacity": 3500,
+"wave": "First grandstand park"
+},
+{
+"year": 1915,
+"name": "Cape Town Park",
+"capacity": 23800,
+"wave": "Steel and concrete"
+},
+{
+"year": 1962,
+"name": "Cape Town Memorial Stadium",
+"capacity": 40100,
+"wave": "Municipal stadium"
+},
+{
+"year": 1990,
+"name": "Cape Town Yards",
+"capacity": 42100,
+"wave": "Modern ballpark"
+}
+],
+"67": [
+{
+"year": 1895,
+"name": "Black Stars Park",
+"capacity": 3500,
+"wave": "First grandstand park"
+},
+{
+"year": 1917,
+"name": "Black Stars Field",
+"capacity": 24600,
+"wave": "Steel and concrete"
+},
+{
+"year": 1970,
+"name": "Accra Stadium",
+"capacity": 43800,
+"wave": "Municipal stadium"
+},
+{
+"year": 1996,
+"name": "Black Stars Ballpark",
+"capacity": 41700,
+"wave": "Modern ballpark"
+}
+],
+"68": [
+{
+"year": 1890,
+"name": "Campo de Lisboa",
+"capacity": 3500,
+"wave": "First grandstand park"
+},
+{
+"year": 1915,
+"name": "Estádio dos Caravels",
+"capacity": 19800,
+"wave": "Steel and concrete"
+},
+{
+"year": 1966,
+"name": "Estádio Municipal de Lisboa",
+"capacity": 38600,
+"wave": "Municipal stadium"
+},
+{
+"year": 1991,
+"name": "Novo Estádio de Lisboa",
+"capacity": 43000,
+"wave": "Modern ballpark"
+}
+],
+"69": [
+{
+"year": 1898,
+"name": "Seagulls Grounds",
+"capacity": 4500,
+"wave": "First grandstand park"
+},
+{
+"year": 1913,
+"name": "Seagulls Stadium",
+"capacity": 29400,
+"wave": "Steel and concrete"
+},
+{
+"year": 1963,
+"name": "Busan Municipal Baseball Stadium",
+"capacity": 49500,
+"wave": "Municipal stadium"
+},
+{
+"year": 2013,
+"name": "Busan Dome",
+"capacity": 49200,
+"wave": "Modern ballpark"
+}
+],
+"70": [
+{
+"year": 1897,
+"name": "Tokyo Kyūjō",
+"capacity": 3800,
+"wave": "First grandstand park"
+},
+{
+"year": 1923,
+"name": "Tokyo Stadium",
+"capacity": 26500,
+"wave": "Steel and concrete"
+},
+{
+"year": 1966,
+"name": "Tokyo Kōen Yakyūjō",
+"capacity": 41600,
+"wave": "Municipal stadium"
+},
+{
+"year": 1990,
+"name": "Swallows Dome",
+"capacity": 47700,
+"wave": "Modern ballpark"
+}
+],
+"71": [
+{
+"year": 1903,
+"name": "Oryx Park",
+"capacity": 3900,
+"wave": "First grandstand park"
+},
+{
+"year": 1918,
+"name": "Oryx Field",
+"capacity": 23900,
+"wave": "Steel and concrete"
+},
+{
+"year": 1970,
+"name": "Abu Dhabi Memorial Stadium",
+"capacity": 44300,
+"wave": "Municipal stadium"
+},
+{
+"year": 2015,
+"name": "Oryx Ballpark",
+"capacity": 44600,
+"wave": "Modern ballpark"
+}
+],
+"72": [
+{
+"year": 1898,
+"name": "Gnomes-Platz",
+"capacity": 3700,
+"wave": "First grandstand park"
+},
+{
+"year": 1923,
+"name": "Gnomes-Stadion",
+"capacity": 21800,
+"wave": "Steel and concrete"
+},
+{
+"year": 1969,
+"name": "Volksparkstadion Zurich",
+"capacity": 44300,
+"wave": "Municipal stadium"
+},
+{
+"year": 2001,
+"name": "Ballpark Zurich",
+"capacity": 38800,
+"wave": "Modern ballpark"
+}
+],
+"73": [
+{
+"year": 1892,
+"name": "Sydney Base Ball Grounds",
+"capacity": 3600,
+"wave": "First grandstand park"
+},
+{
+"year": 1923,
+"name": "Blue Sox Field",
+"capacity": 26900,
+"wave": "Steel and concrete"
+},
+{
+"year": 1973,
+"name": "Sydney Memorial Stadium",
+"capacity": 44300,
+"wave": "Municipal stadium"
+},
+{
+"year": 2009,
+"name": "Sydney Yards",
+"capacity": 43200,
+"wave": "Modern ballpark"
+}
+],
+"74": [
+{
+"year": 1898,
+"name": "Shanghai Baseball Grounds",
+"capacity": 3000,
+"wave": "First grandstand park"
+},
+{
+"year": 1913,
+"name": "Dragons Stadium",
+"capacity": 20100,
+"wave": "Steel and concrete"
+},
+{
+"year": 1958,
+"name": "Shanghai Municipal Baseball Stadium",
+"capacity": 42200,
+"wave": "Municipal stadium"
+},
+{
+"year": 2000,
+"name": "Shanghai Ballpark",
+"capacity": 38700,
+"wave": "Modern ballpark"
+}
+],
+"75": [
+{
+"year": 1900,
+"name": "Monks-Platz",
+"capacity": 3700,
+"wave": "First grandstand park"
+},
+{
+"year": 1909,
+"name": "Monks-Stadion",
+"capacity": 24200,
+"wave": "Steel and concrete"
+},
+{
+"year": 1965,
+"name": "Volksparkstadion Munich",
+"capacity": 43000,
+"wave": "Municipal stadium"
+},
+{
+"year": 2000,
+"name": "Monks-Arena",
+"capacity": 43200,
+"wave": "Modern ballpark"
+}
+],
+"76": [
+{
+"year": 1892,
+"name": "Parque Dragões",
+"capacity": 3400,
+"wave": "First grandstand park"
+},
+{
+"year": 1925,
+"name": "Estádio dos Dragões",
+"capacity": 24700,
+"wave": "Steel and concrete"
+},
+{
+"year": 1970,
+"name": "Estádio Municipal de Porto",
+"capacity": 46100,
+"wave": "Municipal stadium"
+},
+{
+"year": 2002,
+"name": "Arena Dragões",
+"capacity": 43000,
+"wave": "Modern ballpark"
+}
+],
+"77": [
+{
+"year": 1896,
+"name": "Parc Musketeers",
+"capacity": 3300,
+"wave": "First grandstand park"
+},
+{
+"year": 1917,
+"name": "Parc des Musketeers",
+"capacity": 25600,
+"wave": "Steel and concrete"
+},
+{
+"year": 1953,
+"name": "Stade municipal de Paris",
+"capacity": 45500,
+"wave": "Municipal stadium"
+},
+{
+"year": 1993,
+"name": "Parc Paris",
+"capacity": 40000,
+"wave": "Modern ballpark"
+}
+],
+"78": [
+{
+"year": 1898,
+"name": "Campo Naples",
+"capacity": 3500,
+"wave": "First grandstand park"
+},
+{
+"year": 1923,
+"name": "Stadio dei Vesuvians",
+"capacity": 24000,
+"wave": "Steel and concrete"
+},
+{
+"year": 1970,
+"name": "Stadio Olimpico di Naples",
+"capacity": 46700,
+"wave": "Municipal stadium"
+},
+{
+"year": 1997,
+"name": "Ballpark Naples",
+"capacity": 43800,
+"wave": "Modern ballpark"
+}
+],
+"79": [
+{
+"year": 1895,
+"name": "Cairo Base Ball Grounds",
+"capacity": 3800,
+"wave": "First grandstand park"
+},
+{
+"year": 1915,
+"name": "Cairo Park",
+"capacity": 21800,
+"wave": "Steel and concrete"
+},
+{
+"year": 1968,
+"name": "Cairo Stadium",
+"capacity": 46800,
+"wave": "Municipal stadium"
+},
+{
+"year": 1990,
+"name": "Pharaohs Ballpark",
+"capacity": 45900,
+"wave": "Modern ballpark"
+}
+],
+"80": [
+{
+"year": 1902,
+"name": "Hřiště Prague",
+"capacity": 3900,
+"wave": "First grandstand park"
+},
+{
+"year": 1923,
+"name": "Stadion Golems",
+"capacity": 22800,
+"wave": "Steel and concrete"
+},
+{
+"year": 1954,
+"name": "Městský stadion Prague",
+"capacity": 46800,
+"wave": "Municipal stadium"
+},
+{
+"year": 2010,
+"name": "Golems Arena",
+"capacity": 38900,
+"wave": "Modern ballpark"
+}
+],
+"81": [
+{
+"year": 1889,
+"name": "Hawks Grounds",
+"capacity": 3600,
+"wave": "First grandstand park"
+},
+{
+"year": 1910,
+"name": "Fukuoka Stadium",
+"capacity": 28100,
+"wave": "Steel and concrete"
+},
+{
+"year": 1974,
+"name": "Fukuoka Kōen Yakyūjō",
+"capacity": 48600,
+"wave": "Municipal stadium"
+},
+{
+"year": 2002,
+"name": "Fukuoka Ballpark",
+"capacity": 42900,
+"wave": "Modern ballpark"
+}
+],
+"82": [
+{
+"year": 1902,
+"name": "Dubai Base Ball Grounds",
+"capacity": 4100,
+"wave": "First grandstand park"
+},
+{
+"year": 1919,
+"name": "Falcons Field",
+"capacity": 26100,
+"wave": "Steel and concrete"
+},
+{
+"year": 1965,
+"name": "Dubai Memorial Stadium",
+"capacity": 48200,
+"wave": "Municipal stadium"
+},
+{
+"year": 1990,
+"name": "Dubai Yards",
+"capacity": 46100,
+"wave": "Modern ballpark"
+}
+],
+"83": [
+{
+"year": 1897,
+"name": "Auckland Base Ball Grounds",
+"capacity": 3800,
+"wave": "First grandstand park"
+},
+{
+"year": 1915,
+"name": "Tuatara Field",
+"capacity": 25100,
+"wave": "Steel and concrete"
+},
+{
+"year": 1968,
+"name": "Auckland Memorial Stadium",
+"capacity": 42300,
+"wave": "Municipal stadium"
+},
+{
+"year": 2001,
+"name": "Tuatara Ballpark",
+"capacity": 43000,
+"wave": "Modern ballpark"
+}
+],
+"84": [
+{
+"year": 1897,
+"name": "Taipei Base Ball Grounds",
+"capacity": 3600,
+"wave": "First grandstand park"
+},
+{
+"year": 1911,
+"name": "Brothers Field",
+"capacity": 25600,
+"wave": "Steel and concrete"
+},
+{
+"year": 1973,
+"name": "Taipei Stadium",
+"capacity": 42300,
+"wave": "Municipal stadium"
+},
+{
+"year": 1995,
+"name": "Taipei Yards",
+"capacity": 43400,
+"wave": "Modern ballpark"
+}
+],
+"85": [
+{
+"year": 1895,
+"name": "Ajax Park",
+"capacity": 3700,
+"wave": "First grandstand park"
+},
+{
+"year": 1912,
+"name": "Amsterdam Park",
+"capacity": 23900,
+"wave": "Steel and concrete"
+},
+{
+"year": 1960,
+"name": "Amsterdam Stadium",
+"capacity": 49600,
+"wave": "Municipal stadium"
+},
+{
+"year": 1996,
+"name": "Amsterdam Yards",
+"capacity": 47000,
+"wave": "Modern ballpark"
+}
+],
+"86": [
+{
+"year": 1893,
+"name": "Campo dei Gladiators",
+"capacity": 3500,
+"wave": "First grandstand park"
+},
+{
+"year": 1911,
+"name": "Stadio dei Gladiators",
+"capacity": 24900,
+"wave": "Steel and concrete"
+},
+{
+"year": 1957,
+"name": "Stadio Comunale di Rome",
+"capacity": 40100,
+"wave": "Municipal stadium"
+},
+{
+"year": 1995,
+"name": "Stadio dei Gladiators",
+"capacity": 41700,
+"wave": "Modern ballpark"
+}
+],
+"87": [
+{
+"year": 1899,
+"name": "Terrain de Marseille",
+"capacity": 4000,
+"wave": "First grandstand park"
+},
+{
+"year": 1913,
+"name": "Parc des Corsairs",
+"capacity": 24500,
+"wave": "Steel and concrete"
+},
+{
+"year": 1968,
+"name": "Stade olympique de Marseille",
+"capacity": 47200,
+"wave": "Municipal stadium"
+},
+{
+"year": 2013,
+"name": "Parc Marseille",
+"capacity": 44000,
+"wave": "Modern ballpark"
+}
+],
+"88": [
+{
+"year": 1890,
+"name": "Baseballplatz Berlin",
+"capacity": 3300,
+"wave": "First grandstand park"
+},
+{
+"year": 1923,
+"name": "Bears-Stadion",
+"capacity": 22500,
+"wave": "Steel and concrete"
+},
+{
+"year": 1958,
+"name": "Volksparkstadion Berlin",
+"capacity": 44000,
+"wave": "Municipal stadium"
+},
+{
+"year": 2015,
+"name": "Bears-Arena",
+"capacity": 44400,
+"wave": "Modern ballpark"
+}
+],
+"89": [
+{
+"year": 1902,
+"name": "Fighters Grounds",
+"capacity": 3600,
+"wave": "First grandstand park"
+},
+{
+"year": 1915,
+"name": "Fighters Stadium",
+"capacity": 24300,
+"wave": "Steel and concrete"
+},
+{
+"year": 1954,
+"name": "Sapporo Municipal Stadium",
+"capacity": 44300,
+"wave": "Municipal stadium"
+},
+{
+"year": 1990,
+"name": "Sapporo Ballpark",
+"capacity": 40800,
+"wave": "Modern ballpark"
+}
+],
+"90": [
+{
+"year": 1891,
+"name": "Seoul Yagujang",
+"capacity": 3900,
+"wave": "First grandstand park"
+},
+{
+"year": 1918,
+"name": "Heroes Stadium",
+"capacity": 21400,
+"wave": "Steel and concrete"
+},
+{
+"year": 1957,
+"name": "Seoul Municipal Baseball Stadium",
+"capacity": 39500,
+"wave": "Municipal stadium"
+},
+{
+"year": 1990,
+"name": "Heroes Park",
+"capacity": 38400,
+"wave": "Modern ballpark"
+}
+],
+"91": [
+{
+"year": 1890,
+"name": "Riyadh Base Ball Grounds",
+"capacity": 3400,
+"wave": "First grandstand park"
+},
+{
+"year": 1909,
+"name": "Stallions Field",
+"capacity": 24400,
+"wave": "Steel and concrete"
+},
+{
+"year": 1962,
+"name": "Riyadh Memorial Stadium",
+"capacity": 47100,
+"wave": "Municipal stadium"
+},
+{
+"year": 2007,
+"name": "Riyadh Yards",
+"capacity": 39800,
+"wave": "Modern ballpark"
+}
+],
+"92": [
+{
+"year": 1890,
+"name": "Manila Base Ball Grounds",
+"capacity": 3600,
+"wave": "First grandstand park"
+},
+{
+"year": 1916,
+"name": "Manila Park",
+"capacity": 21600,
+"wave": "Steel and concrete"
+},
+{
+"year": 1953,
+"name": "Manila Memorial Stadium",
+"capacity": 43800,
+"wave": "Municipal stadium"
+},
+{
+"year": 2005,
+"name": "Typhoons Ballpark",
+"capacity": 42800,
+"wave": "Modern ballpark"
+}
+],
+"93": [
+{
+"year": 1901,
+"name": "Campo de Madrid",
+"capacity": 3700,
+"wave": "First grandstand park"
+},
+{
+"year": 1919,
+"name": "Parque de los Blancos",
+"capacity": 22100,
+"wave": "Steel and concrete"
+},
+{
+"year": 1970,
+"name": "Estadio Municipal de Madrid",
+"capacity": 43000,
+"wave": "Municipal stadium"
+},
+{
+"year": 2011,
+"name": "Nuevo Estadio Madrid",
+"capacity": 45900,
+"wave": "Modern ballpark"
+}
+],
+"94": [
+{
+"year": 1904,
+"name": "Osaka Kyūjō",
+"capacity": 3300,
+"wave": "First grandstand park"
+},
+{
+"year": 1913,
+"name": "Buffaloes Stadium",
+"capacity": 19600,
+"wave": "Steel and concrete"
+},
+{
+"year": 1962,
+"name": "Osaka Kōen Yakyūjō",
+"capacity": 38000,
+"wave": "Municipal stadium"
+},
+{
+"year": 2014,
+"name": "Osaka Ballpark",
+"capacity": 44500,
+"wave": "Modern ballpark"
+}
+],
+"95": [
+{
+"year": 1903,
+"name": "Lions Park",
+"capacity": 3500,
+"wave": "First grandstand park"
+},
+{
+"year": 1914,
+"name": "Lions Field",
+"capacity": 21300,
+"wave": "Steel and concrete"
+},
+{
+"year": 1961,
+"name": "Lagos Memorial Stadium",
+"capacity": 42900,
+"wave": "Municipal stadium"
+},
+{
+"year": 1991,
+"name": "Lagos Yards",
+"capacity": 39800,
+"wave": "Modern ballpark"
+}
+],
+"96": [
+{
+"year": 1893,
+"name": "Emperors-Platz",
+"capacity": 3000,
+"wave": "First grandstand park"
+},
+{
+"year": 1919,
+"name": "Stadion Vienna",
+"capacity": 20100,
+"wave": "Steel and concrete"
+},
+{
+"year": 1968,
+"name": "Volksparkstadion Vienna",
+"capacity": 38800,
+"wave": "Municipal stadium"
+},
+{
+"year": 2002,
+"name": "Emperors-Arena",
+"capacity": 35800,
+"wave": "Modern ballpark"
+}
+],
+"97": [
+{
+"year": 1901,
+"name": "Runners Park",
+"capacity": 3800,
+"wave": "First grandstand park"
+},
+{
+"year": 1914,
+"name": "Nairobi Park",
+"capacity": 23600,
+"wave": "Steel and concrete"
+},
+{
+"year": 1973,
+"name": "Nairobi Stadium",
+"capacity": 46400,
+"wave": "Municipal stadium"
+},
+{
+"year": 1999,
+"name": "Runners Ballpark",
+"capacity": 42400,
+"wave": "Modern ballpark"
+}
+],
+"98": [
+{
+"year": 1900,
+"name": "Perth Base Ball Grounds",
+"capacity": 3400,
+"wave": "First grandstand park"
+},
+{
+"year": 1914,
+"name": "Perth Park",
+"capacity": 22900,
+"wave": "Steel and concrete"
+},
+{
+"year": 1961,
+"name": "Perth Stadium",
+"capacity": 41700,
+"wave": "Municipal stadium"
+},
+{
+"year": 2014,
+"name": "Heat Ballpark",
+"capacity": 41300,
+"wave": "Modern ballpark"
+}
+],
+"99": [
+{
+"year": 1900,
+"name": "Goldminers Park",
+"capacity": 3400,
+"wave": "First grandstand park"
+},
+{
+"year": 1919,
+"name": "Johannesburg Park",
+"capacity": 23400,
+"wave": "Steel and concrete"
+},
+{
+"year": 1968,
+"name": "Johannesburg Stadium",
+"capacity": 46900,
+"wave": "Municipal stadium"
+},
+{
+"year": 1995,
+"name": "Goldminers Ballpark",
+"capacity": 45300,
+"wave": "Modern ballpark"
+}
+],
+"100": [
+{
+"year": 1904,
+"name": "Parque Naranjas",
+"capacity": 3800,
+"wave": "First grandstand park"
+},
+{
+"year": 1917,
+"name": "Parque de los Naranjas",
+"capacity": 24800,
+"wave": "Steel and concrete"
+},
+{
+"year": 1961,
+"name": "Estadio Municipal de Sevilla",
+"capacity": 42200,
+"wave": "Municipal stadium"
+},
+{
+"year": 1999,
+"name": "Estadio de los Naranjas",
+"capacity": 42900,
+"wave": "Modern ballpark"
+}
+]
+}

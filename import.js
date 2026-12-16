@@ -250,6 +250,11 @@ const data = {
 };
 fs.mkdirSync(OUT, { recursive: true });
 fs.writeFileSync(path.join(OUT, 'sbl.json'), JSON.stringify(data));
+// Each season's ballparks, saved once a year and kept, since OOTP exports only the current park: a club's new park
+// replaces the old one in parks.csv. { year, parks: { team: [park id, name, capacity, turf, distances, wall heights] } }.
+const parkYear = path.join(OUT, 'parks', year + '.json');
+fs.mkdirSync(path.dirname(parkYear), { recursive: true });
+fs.writeFileSync(parkYear, JSON.stringify({ year, parks: Object.fromEntries(Object.entries(ballparks).filter(([, b]) => b.team).map(([k, b]) => [b.team, [+k, b.name, b.cap, b.turf, b.dist, b.wall]])) }));
 // The season's games: every result, and a box score for each postseason game (saved once per season).
 const saved = require('./games').saveGames(SRC, OUT);
 if (saved) console.log(`saved games ${saved.year}: ${saved.reg} regular season, ${saved.post} postseason`);

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="28.4 29.4 443.2 443.2" width="500" height="500"><g id="art"><path d="M90,50 H410 V230 C410,352 330,420 250,452 C170,420 90,352 90,230 Z" fill="#FFD700" transform="translate(250 251) scale(1.06) translate(-250 -251)"></path><path d="M90,50 H410 V230 C410,352 330,420 250,452 C170,420 90,352 90,230 Z" fill="#111"></path>
+    <clipPath id="zr2"><path d="M120,130 H380 V240 C380,330 320,380 250,410 C180,380 120,330 120,240 Z"></path></clipPath>
+    <path d="M120,130 H380 V240 C380,330 320,380 250,410 C180,380 120,330 120,240 Z" fill="#fff"></path><g clip-path="url(#zr2)"><path d="M120,410 L380,130 V410 Z" fill="#0F5FA8"></path></g>
+    <path d="M120,130 H380 V240 C380,330 320,380 250,410 C180,380 120,330 120,240 Z" fill="none" stroke="#FFD700" stroke-width="6"></path>
+    <path d="M196,320 Q250,150 262,150 Q286,190 304,320 Z" fill="#C8102E" stroke="#111" stroke-width="5" stroke-linejoin="round"></path><rect x="186" y="314" width="128" height="22" rx="10" fill="#fff" stroke="#111" stroke-width="4"></rect><circle cx="262" cy="150" r="10" fill="#fff" stroke="#111" stroke-width="3"></circle>
+    <text x="250" y="98" font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="44" fill="#FFD700" text-anchor="middle" letter-spacing="8">ZÜRICH</text>
+    <text x="250" y="122" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="16" fill="#FFD700" text-anchor="middle" letter-spacing="5">GNOMES · 1871</text></g></svg>

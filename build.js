@@ -82,6 +82,12 @@ delete D.world._how;
 // Map libraries (d3, topojson-client, Natural Earth countries from world-atlas), loaded only by the map page.
 const vend = path.join(ROOT, 'site', 'vendor');
 if (fs.existsSync(vend)) { fs.mkdirSync(path.join(PUB, 'vendor'), { recursive: true }); fs.readdirSync(vend).forEach(f => fs.copyFileSync(path.join(vend, f), path.join(PUB, 'vendor', f))); }
+// Logo rebrands (data/rebrands.json) and each season's ballparks (data/parks/<year>.json).
+const rb = path.join(ROOT, 'data', 'rebrands.json');
+D.rebrands = fs.existsSync(rb) ? JSON.parse(fs.readFileSync(rb, 'utf8')) : {}; delete D.rebrands._how;
+D.parkHist = {};
+const phDir = path.join(ROOT, 'data', 'parks');
+if (fs.existsSync(phDir)) fs.readdirSync(phDir).filter(f => f.endsWith('.json')).forEach(f => { const x = JSON.parse(fs.readFileSync(path.join(phDir, f), 'utf8')); D.parkHist[x.year] = x.parks; });
 D.built = new Date().toISOString();
 fs.writeFileSync(path.join(PUB, 'data.js'), 'window.D=' + JSON.stringify(D) + ';\n');
 fs.copyFileSync(path.join(ROOT, 'site', 'index.html'), path.join(PUB, 'index.html'));

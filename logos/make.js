@@ -2631,6 +2631,94 @@ const LOGOS = {
     <path d="M94,346 Q250,370 406,346 L406,408 Q250,432 94,408 Z" fill="${G}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
     <text x="250" y="384" ${SERIF} font-size="34" fill="${B}" text-anchor="middle" letter-spacing="6">ACCRA</text>
     <text x="250" y="404" ${SANS} font-size="13" fill="${B}" text-anchor="middle" letter-spacing="2">ALL-STAR GAME · 1887</text>`; } },
+  // ---- rebrands: a club's later logos, named <logo>_<year>.png, drawn when the schedule (data/rebrands.json) reaches
+  // them. Site only: OOTP keeps the original. Same region, colors and city symbol; a new frame, lettering and art.
+  'buenos_aires_gauchos_1885.png': { colors: ['#791730', '#FFE300'], about: 'The 1885 redesign put the gaucho\'s flat-brimmed hat under the Sun of May, the golden sun of Argentina, on a crowned winter-league shield.',
+    svg: () => latBadge('#791730', '#FFE300', '#FBF3E0', 'BUENOS AIRES', 'Gauchos',
+      `<rect x="60" y="140" width="380" height="320" fill="#FBF3E0"/>${Array.from({ length: 16 }, (_, k) => { const a = k * 22.5 * Math.PI / 180; return `<path d="M${(250 + 48 * Math.cos(a)).toFixed(1)},${(262 + 48 * Math.sin(a)).toFixed(1)} L${(250 + (k % 2 ? 86 : 104) * Math.cos(a + 0.12)).toFixed(1)},${(262 + (k % 2 ? 86 : 104) * Math.sin(a + 0.12)).toFixed(1)} L${(250 + (k % 2 ? 86 : 104) * Math.cos(a - 0.12)).toFixed(1)},${(262 + (k % 2 ? 86 : 104) * Math.sin(a - 0.12)).toFixed(1)} Z" fill="#FFC72C" stroke="#111" stroke-width="2"/>`; }).join('')}
+      <circle cx="250" cy="262" r="48" fill="#FFC72C" stroke="#111" stroke-width="3"/><path d="M178,250 Q250,236 322,250 Q300,262 250,262 Q200,262 178,250 Z" fill="#111"/><path d="M214,250 C216,222 284,222 286,250 Z" fill="#111"/><rect x="214" y="240" width="72" height="8" fill="#791730"/>`, 'crown', 'ribbon') },
+
+  'charlotte_knights_1885.png': { colors: ['#00AFDB', '#14213D'], about: 'The 1885 redesign traded the chess piece for a script wordmark with a tail, under the knight\'s crowned head: Charlotte, the Queen City.',
+    svg: () => { const B = '#00AFDB', N = '#14213D', G = '#E3B23C', K = '#111';
+    return `<g transform="translate(250 196) scale(0.52) translate(-255 -250)"><path d="M186,384 C186,334 214,306 226,282 C200,284 168,290 150,268 C138,252 146,232 164,226 L222,192 C232,160 250,140 278,132 L276,110 L300,128 C340,140 362,200 360,260 C358,320 340,356 320,384 Z" fill="${B}" stroke="${K}" stroke-width="8" stroke-linejoin="round"/>
+    <circle cx="246" cy="182" r="9" fill="${K}"/><path d="M236,112 L230,74 L254,96 L270,62 L286,96 L310,74 L304,112 Z" fill="${G}" stroke="${K}" stroke-width="7" stroke-linejoin="round" transform="rotate(14 270 96)"/></g>
+    <text x="250" y="378" font-family="DejaVu Serif, serif" font-style="italic" font-weight="bold" font-size="92" fill="${B}" text-anchor="middle" stroke="${N}" stroke-width="12" paint-order="stroke" textLength="380" lengthAdjust="spacingAndGlyphs">Knights</text>
+    <path d="M70,394 Q160,420 300,404 T440,398" fill="none" stroke="${N}" stroke-width="14" stroke-linecap="round"/><path d="M70,394 Q160,420 300,404 T440,398" fill="none" stroke="${B}" stroke-width="6" stroke-linecap="round"/>
+    <text x="250" y="446" ${SANS} font-size="20" fill="${N}" text-anchor="middle" letter-spacing="6">CHARLOTTE · 1871</text>`; } },
+
+  'milwaukee_brewers_1887.png': { colors: ['#0A2351', '#B6922E'], about: 'The 1887 redesign set a brewer\'s barrel, bound with hops, under an arched BREWERS, a classic American mark for the beer capital.',
+    svg: () => { const N = '#0A2351', G = '#B6922E', W = '#7A4E2D', K = '#111';
+    return `<defs><path id="mwa" d="M70,236 Q250,40 430,236"/></defs><text ${SERIF} font-size="66" fill="${N}" text-anchor="middle" letter-spacing="4" stroke="${G}" stroke-width="3" paint-order="stroke"><textPath href="#mwa" startOffset="50%">BREWERS</textPath></text>
+    <path d="M176,214 Q250,196 324,214 Q340,290 324,366 Q250,384 176,366 Q160,290 176,214 Z" fill="${W}" stroke="${K}" stroke-width="5"/>
+    ${[214, 252, 290, 328, 366].map(y => `<path d="M${y === 214 || y === 366 ? 176 : 166},${y} Q250,${y - 14} ${y === 214 || y === 366 ? 324 : 334},${y}" fill="none" stroke="${G}" stroke-width="${y === 290 ? 0 : 8}"/>`).join('')}
+    ${[200, 226, 252, 278, 300].map((x, i) => `<ellipse cx="${x}" cy="${i % 2 ? 300 : 286}" rx="12" ry="16" fill="#7CB342" stroke="${K}" stroke-width="2.5"/>`).join('')}<path d="M186,280 Q250,262 314,280" fill="none" stroke="#2E5E1E" stroke-width="4"/>
+    <text x="250" y="430" ${SANS} font-size="26" fill="${N}" text-anchor="middle" letter-spacing="6">MILWAUKEE · 1871</text>`; } },
+
+  'richmond_flying_squirrels_1887.png': { colors: ['#D31245', '#14213D'], about: 'The 1887 redesign put the flying squirrel in full glide over the James River on a round patch, the city arched over the top.',
+    svg: () => { const R = '#D31245', N = '#14213D', S = '#BABCBE', C = '#F4F1EA', K = '#111';
+    return `<circle cx="250" cy="250" r="236" fill="${N}"/><circle cx="250" cy="250" r="222" fill="${C}"/><circle cx="250" cy="250" r="210" fill="none" stroke="${R}" stroke-width="4" stroke-dasharray="10 8"/>
+    ${ring('RICHMOND', 176, { size: 46, spacing: 10, fill: N })}
+    <path d="M70,330 Q160,300 250,330 T430,330 V360 H70 Z" fill="#6FA8DC"/>
+    <path d="M140,232 L250,196 L360,232 L336,266 L250,252 L164,266 Z" fill="#8A6A4A" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
+    <circle cx="250" cy="208" r="26" fill="#8A6A4A" stroke="${K}" stroke-width="5"/><circle cx="241" cy="204" r="5" fill="${K}"/><circle cx="259" cy="204" r="5" fill="${K}"/><path d="M234,186 L240,170 L246,184 M266,186 L260,170 L254,184" fill="#8A6A4A" stroke="${K}" stroke-width="3"/>
+    <path d="M250,252 C244,280 256,300 250,320" fill="none" stroke="#8A6A4A" stroke-width="14" stroke-linecap="round"/>
+    <text x="250" y="400" font-family="DejaVu Serif, serif" font-style="italic" font-weight="bold" font-size="38" fill="${R}" text-anchor="middle" stroke="${N}" stroke-width="3" paint-order="stroke" textLength="290" lengthAdjust="spacingAndGlyphs">Flying Squirrels</text>
+    <text x="250" y="436" ${SANS} font-size="18" fill="${N}" text-anchor="middle" letter-spacing="6">1871</text>`; } },
+
+  'mumbai_monsoon_1887.png': { colors: ['#008253', '#E3B23C'], about: 'The 1887 redesign split the cricket-club shield in two: monsoon clouds and rain over the sea wall on one side, the club\'s green on the other, with the city\'s name in Devanagari.',
+    svg: () => { const G = '#008253', Y = '#E3B23C', B = '#2E6DB4', C = '#F4F1EA', K = '#111', DV = `font-family="FreeSans, sans-serif" font-weight="bold"`;
+    return `<path d="${SHIELD}" fill="${Y}" ${shieldAt(1.06)}/><path d="${SHIELD}" fill="${G}"/>
+    <clipPath id="mb2"><path d="${SHIELD}"/></clipPath><g clip-path="url(#mb2)"><path d="M90,50 H410 L90,452 Z" fill="${C}"/></g>
+    ${[[160, 120], [210, 104], [258, 124]].map(([x, y]) => `<ellipse cx="${x}" cy="${y}" rx="42" ry="26" fill="#9AA4AE" stroke="${K}" stroke-width="3"/>`).join('')}
+    ${[150, 180, 210, 240].map(x => `<path d="M${x},150 l-8,26" stroke="${B}" stroke-width="5" stroke-linecap="round"/><path d="M${x + 14},170 l-8,26" stroke="${B}" stroke-width="5" stroke-linecap="round"/>`).join('')}
+    <path d="M100,250 Q130,236 160,250 T220,250 L210,262 L100,262 Z" fill="${B}"/><rect x="104" y="262" width="110" height="16" fill="#C9B48A" stroke="${K}" stroke-width="2"/>
+    <text x="330" y="250" ${DV} font-size="44" fill="${Y}" text-anchor="middle">मुंबई</text>
+    <text x="250" y="340" ${SERIF} font-size="36" fill="${Y}" text-anchor="middle" letter-spacing="4" stroke="${G}" stroke-width="4" paint-order="stroke">MONSOON</text>
+    <text x="250" y="384" ${SANS} font-size="20" fill="#fff" text-anchor="middle" letter-spacing="6">1871</text>`; } },
+
+  'jakarta_komodos_1886.png': { colors: ['#1D556C', '#FFC001'], about: 'The 1886 redesign put the Komodo dragon\'s head inside a ring of parang, the diagonal batik pattern of Java\'s royal courts, with the name across a ribbon.',
+    svg: () => { const T = '#1D556C', Y = '#FFC001', C = '#F3EAD3', K = '#111';
+    let parang = ''; for (let k = 0; k < 36; k++) parang += `<path d="M-10,-14 Q0,-4 10,-14 L4,14 Q0,4 -4,14 Z" fill="${k % 2 ? Y : C}" stroke="${K}" stroke-width="1.5" transform="rotate(${k * 10} 250 250) translate(250 46) rotate(30)"/>`;
+    return `<circle cx="250" cy="250" r="236" fill="${T}" stroke="${K}" stroke-width="5"/>${parang}<circle cx="250" cy="250" r="176" fill="${C}" stroke="${Y}" stroke-width="8"/>
+    <path d="M136,266 C150,206 214,180 268,186 C312,190 352,212 372,244 L360,258 C330,250 300,256 280,272 C256,290 210,298 172,290 Z" fill="#6B7B4F" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
+    <circle cx="306" cy="220" r="7" fill="${Y}" stroke="${K}" stroke-width="2"/><path d="M370,248 L404,244 L414,234 M404,244 L416,254" fill="none" stroke="#D62828" stroke-width="4" stroke-linecap="round"/>
+    ${[180, 210, 240, 270].map(x => `<path d="M${x},270 l6,-10 l6,10" fill="none" stroke="${K}" stroke-width="2"/>`).join('')}
+    <path d="M60,330 L98,312 V372 L60,390 L80,360 Z M440,330 L402,312 V372 L440,390 L420,360 Z" fill="${T}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M94,308 Q250,330 406,308 V368 Q250,392 94,368 Z" fill="${Y}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
+    <text x="250" y="354" ${SERIF} font-size="38" fill="${T}" text-anchor="middle" letter-spacing="6">JAKARTA</text>
+    <text x="250" y="166" ${SANS} font-size="18" fill="${T}" text-anchor="middle" letter-spacing="5">KOMODOS · 1871</text>`; } },
+
+  'zurich_gnomes_1886.png': { colors: ['#111111', '#FFD700'], about: 'The 1886 redesign moved to a football-club shield on Zurich\'s diagonal blue and white arms, with the gnome reduced to his red cap and the name in German, Zürich.',
+    svg: () => { const K = '#111', Y = '#FFD700', B = '#0F5FA8', R = '#C8102E', W = '#fff';
+    return `<path d="${SHIELD}" fill="${Y}" ${shieldAt(1.06)}/><path d="${SHIELD}" fill="${K}"/>
+    <clipPath id="zr2"><path d="M120,130 H380 V240 C380,330 320,380 250,410 C180,380 120,330 120,240 Z"/></clipPath>
+    <path d="M120,130 H380 V240 C380,330 320,380 250,410 C180,380 120,330 120,240 Z" fill="${W}"/><g clip-path="url(#zr2)"><path d="M120,410 L380,130 V410 Z" fill="${B}"/></g>
+    <path d="M120,130 H380 V240 C380,330 320,380 250,410 C180,380 120,330 120,240 Z" fill="none" stroke="${Y}" stroke-width="6"/>
+    <path d="M196,320 Q250,150 262,150 Q286,190 304,320 Z" fill="${R}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/><rect x="186" y="314" width="128" height="22" rx="10" fill="${W}" stroke="${K}" stroke-width="4"/><circle cx="262" cy="150" r="10" fill="${W}" stroke="${K}" stroke-width="3"/>
+    <text x="250" y="98" ${SERIF} font-size="44" fill="${Y}" text-anchor="middle" letter-spacing="8">ZÜRICH</text>
+    <text x="250" y="122" ${SANS} font-size="16" fill="${Y}" text-anchor="middle" letter-spacing="5">GNOMES · 1871</text>`; } },
+
+  'seoul_heroes_1885.png': { colors: ['#EF4923', '#5C0E67'], about: 'The 1885 redesign put the dragon head of Admiral Yi\'s turtle ship, which breathed smoke at the enemy, over a baseball, in the style of Korean baseball marks, with a bold wordmark and 서울 in Hangul.',
+    svg: () => { const O = '#EF4923', P = '#5C0E67', G = '#E3B23C', K = '#1a1a1a', KO = `font-family="WenQuanYi Zen Hei, sans-serif" font-weight="bold"`;
+    return `${baseball(250, 200, 130, P)}
+    <path d="M150,250 C150,180 196,132 256,132 C300,132 330,152 344,184 L368,176 L356,204 L376,214 L346,222 C340,252 316,270 290,272 L276,300 L244,282 C214,292 176,286 150,250 Z" fill="${O}" stroke="${K}" stroke-width="6" stroke-linejoin="round"/>
+    <circle cx="296" cy="180" r="11" fill="#fff" stroke="${K}" stroke-width="4"/><circle cx="298" cy="180" r="5" fill="${K}"/>
+    <path d="M346,222 C326,232 304,236 286,232" fill="none" stroke="${K}" stroke-width="5"/>${[300, 314, 328].map(x => `<path d="M${x},${232 - (x - 300) * 0.25} l5,10 l5,-11" fill="#fff" stroke="${K}" stroke-width="2"/>`).join('')}
+    <circle cx="352" cy="196" r="4" fill="${K}"/><path d="M226,236 q14,-10 28,0 M246,256 q14,-10 28,0" fill="none" stroke="#B8341A" stroke-width="4" stroke-linecap="round"/>
+    <path d="M200,150 L188,118 L214,140 M232,136 L228,104 L246,132" fill="${G}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M330,226 C344,240 352,242 366,240" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/><path d="M372,236 q14,-10 28,0 q14,10 28,0" fill="none" stroke="#9AA4AE" stroke-width="7" stroke-linecap="round"/>
+    <text x="250" y="398" ${SANS} font-size="92" fill="${O}" text-anchor="middle" stroke="${P}" stroke-width="12" paint-order="stroke" letter-spacing="4">SEOUL</text>
+    <text x="250" y="450" ${KO} font-size="34" fill="${P}" text-anchor="middle" stroke="#fff" stroke-width="5" paint-order="stroke">서울 히어로즈 1871</text>`; } },
+
+  'riyadh_stallions_1885.png': { colors: ['#D8C18D', '#111111'], about: 'The 1885 redesign turned the Gulf badge gold, with a stallion\'s head over a skyline of date palms inside the eight-pointed star, the name in Arabic over the top and English along the bottom.',
+    svg: () => { const G = '#D8C18D', K = '#111', W = '#F7F1E1', GR = '#2E6B3A';
+    return `<circle cx="250" cy="250" r="238" fill="${K}"/><circle cx="250" cy="250" r="226" fill="${G}"/>${Array.from({ length: 40 }, (_, k) => { const a = k * 9 * Math.PI / 180; return `<circle cx="${(250 + 206 * Math.cos(a)).toFixed(1)}" cy="${(250 + 206 * Math.sin(a)).toFixed(1)}" r="4" fill="${K}"/>`; }).join('')}
+    <circle cx="250" cy="250" r="190" fill="${K}"/>
+    <polygon points="${starPath(250, 256, 132)}" fill="${W}" stroke="${G}" stroke-width="6"/>
+    ${[176, 324].map(x => `<path d="M${x},330 V262" stroke="#6B4A2A" stroke-width="6"/>${[-60, -20, 20, 60].map(a => `<path d="M${x},262 q${a * 0.5},-20 ${a},-6" fill="none" stroke="${GR}" stroke-width="7" stroke-linecap="round"/>`).join('')}`).join('')}
+    <path d="M214,330 C204,282 214,238 246,210 L238,178 L262,198 C290,196 312,214 320,244 C326,264 316,276 300,274 C290,262 278,258 270,266 C276,290 288,310 292,330 Z" fill="${K}"/><circle cx="292" cy="228" r="4" fill="${W}"/>
+    <text x="250" y="96" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="40" fill="${G}" text-anchor="middle">الرياض</text>
+    ${ring('RIYADH · 1871', 168, { size: 24, spacing: 8, fill: G, bottom: true })}`; } },
 };
 
 async function main() {

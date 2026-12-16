@@ -138,10 +138,13 @@ const hasLogo = id => T[id] && D.logos.includes(T[id].logo);
 // Logo URL for a display size: the 64px or 256px copy when there is one, else the full PNG.
 const logoSrc = (f, size) => { const sz = size <= 32 ? 'sm' : size <= 160 ? 'md' : ''; return 'logos/' + (sz && D.thumbs?.[sz]?.includes(f) ? sz + '/' : '') + encodeURIComponent(f); };
 const IMG = 'loading="lazy" decoding="async"';
-function logo(id, size = 22) {
+// The logo a club used in a season: the latest rebrand on or before it that has been drawn (data/rebrands.json).
+const logoEras = id => T[id] ? [[0, T[id].logo], ...(D.rebrands?.[id] || []).map(y => [y, T[id].logo.replace(/\.png$/, `_${y}.png`)]).filter(([, f]) => D.logos.includes(f))] : [];
+const logoFile = (id, y = LAST) => { const e = logoEras(id).filter(([yr]) => yr <= y); return e.length ? e[e.length - 1][1] : T[id]?.logo; };
+function logo(id, size = 22, y) {
   const t = T[id];
   if (!t) return '';
-  if (hasLogo(id)) return `<img src="${logoSrc(t.logo, size)}" ${IMG} width="${size}" height="${size}" alt="" style="object-fit:contain;flex:none">`;
+  if (hasLogo(id)) return `<img src="${logoSrc(logoFile(id, y ?? LAST), size)}" ${IMG} width="${size}" height="${size}" alt="" style="object-fit:contain;flex:none">`;
   return `<span class="chip" style="width:${size}px;height:${size}px;background:${t.colors[0]};color:${t.colors[1]};font-size:${Math.max(7, size / 3)}px">${esc(t.abbr)}</span>`;
 }
 // Football-style stars over a crest, one per championship (through a given season).
@@ -149,9 +152,9 @@ const titlesOf = (id, upTo = LAST) => YEARS.filter(y => y <= upTo && tSeason(id,
 function crest(id, size, upTo) {
   const n = titlesOf(id, upTo).length;
   const stars = n ? `<div class="stars" style="font-size:${Math.max(12, size / 7)}px" title="${plural(n, 'championship')}">${'★'.repeat(n)}</div>` : '';
-  return `<div class="crest">${stars}${logo(id, size)}</div>`;
+  return `<div class="crest">${stars}${logo(id, size, upTo)}</div>`;
 }
-const tLink = (id, y, short) => T[id] ? `<a class="tm" href="#team-${id}">${logo(id, 18)}${esc(short ? tAbbr(id, y) : tName(id, y))}</a>` : esc(tName(id, y));
+const tLink = (id, y, short) => T[id] ? `<a class="tm" href="#team-${id}">${logo(id, 18, y ?? undefined)}${esc(short ? tAbbr(id, y) : tName(id, y))}</a>` : esc(tName(id, y));
 const divName = (s, d) => D.divs[s + '-' + d] || 'Division ' + (d + 1);
 // League marks: div_<name>.png and sub_<name>.png, drawn with the team logos.
 const markImg = (f, size, alt = '') => D.logos.includes(f) ? `<img src="${logoSrc(f, size)}" ${IMG} width="${size}" height="${size}" alt="${esc(alt)}" style="object-fit:contain;vertical-align:middle;flex:none">` : '';
@@ -386,7 +389,7 @@ function logosIndex() {
     + `<h2>The league</h2><div class="lgrid">${[D.league.logo, 'sub_americas.png', 'sub_world.png'].filter(f => D.logos.includes(f)).map(f => `<div class="lcard"><img src="${logoSrc(f, 120)}" ${IMG} width="120" height="120" alt=""><b>${f === D.league.logo ? esc(D.league.name) : esc(subName(f.includes('americas') ? 0 : 1))}</b><span>${esc(D.logoAbout[f] || '')}</span></div>`).join('')}</div>`
     + (ASG_YEARS.some(y => D.logos.includes(`allstar_${y}.png`)) ? `<h2>All-Star Games</h2><div class="lgrid">${ASG_YEARS.filter(y => D.logos.includes(`allstar_${y}.png`)).map(y => `<a class="lcard" href="#allstar-${y}"><img src="${logoSrc(`allstar_${y}.png`, 120)}" ${IMG} width="120" height="120" alt=""><b>${y} All-Star Game</b><i>${ASG[y]?.host && T[ASG[y].host] ? esc(T[ASG[y].host].city) : ''}</i><span>${esc(D.logoAbout[`allstar_${y}.png`] || '')}</span></a>`).join('')}</div>` : '')
     + `<h2>Divisions</h2><div class="lgrid">${Object.keys(D.divs).map(k => { const [sb, dv] = k.split('-').map(Number), f = `div_${divName(sb, dv).toLowerCase().replace(/[^a-z]+/g, '_')}.png`; return D.logos.includes(f) ? `<a class="lcard" href="#division-${sb}-${dv}"><img src="${logoSrc(f, 120)}" ${IMG} width="120" height="120" alt=""><b>${esc(divName(sb, dv))}</b><i>${esc(subName(sb))}</i><span>${esc(D.logoAbout[f] || '')}</span></a>` : ''; }).join('')}</div>`
-    + bySub.map(([name, xs]) => `<h2>${esc(name)}</h2><div class="lgrid">${xs.map(id => `<a class="lcard" href="#team-${id}-logo"><img src="${logoSrc(T[id].logo, 120)}" ${IMG} width="120" height="120" alt=""><b>${esc(T[id].city)} ${esc(T[id].nick)}</b><i>${esc(divName(T[id].sub, T[id].div))}</i><span>${esc(D.logoAbout[T[id].logo])}</span></a>`).join('')}</div>`).join(''));
+    + bySub.map(([name, xs]) => `<h2>${esc(name)}</h2><div class="lgrid">${xs.map(id => `<a class="lcard" href="#team-${id}-logo"><img src="${logoSrc(logoFile(id), 120)}" ${IMG} width="120" height="120" alt=""><b>${esc(T[id].city)} ${esc(T[id].nick)}</b><i>${esc(divName(T[id].sub, T[id].div))}</i><span>${esc(D.logoAbout[logoFile(id)] || D.logoAbout[T[id].logo])}</span>${logoEras(id).length > 1 ? `<i>since ${logoEras(id).slice(-1)[0][0]}</i>` : ''}</a>`).join('')}</div>`).join(''));
 }
 function team(id) {
   const t = T[id]; if (!t) return notFound();
@@ -434,7 +437,7 @@ function team(id) {
     + h2('aw', 'Award winners') + (stars.length ? `<ul>${stars.sort((a, b) => a[1] - b[1]).map(a => `<li>${yLink(a[1])} — ${pLink(a[0])}, ${aLink(a[3])}</li>`).join('')}</ul>` : '<p>None yet.</p>')
     + h2('tr', 'Trades') + tradeList(trades)
     + (RIVALRIES.some(q => q.a === +id || q.b === +id) ? h2('rv', 'Rivalries') + `<ul>${RIVALRIES.filter(q => q.a === +id || q.b === +id).map(q => `<li><a href="#rivalry-${q.slug}">${esc(q.name)}</a> with the ${tLink(q.a === +id ? q.b : q.a)}</li>`).join('')}</ul>` : '')
-    + (about ? h2('lg', 'Logo') + `<div class="logobox"><img src="${logoSrc(t.logo, 220)}" width="220" height="220" alt="${esc(t.city)} ${esc(t.nick)} logo"><div><p>${esc(about)}</p><p>${(D.logoColors[t.logo] || []).map(c => `<span class="sw" style="background:${c}"></span>`).join('')}</p><p class="muted" style="font-size:13px"><a href="#logos">All team logos</a></p></div></div>` : '')
+    + (about ? h2('lg', logoEras(id).length > 1 ? 'Logo history' : 'Logo') + logoEras(id).slice().reverse().map(([yr, f], i, arr) => { const from = yr || (ys[0] || FIRST), to = i ? arr[i - 1][0] - 1 : null; return `<div class="logobox"><img src="${logoSrc(f, 220)}" width="${i ? 150 : 220}" height="${i ? 150 : 220}" alt="${esc(t.city)} ${esc(t.nick)} logo, ${from}"><div><p><b>${from}–${to ?? 'present'}</b></p><p>${esc(D.logoAbout[f] || '')}</p><p>${(D.logoColors[f] || []).map(c => `<span class="sw" style="background:${c}"></span>`).join('')}</p></div></div>`; }).join('') + `<p class="muted" style="font-size:13px"><a href="#logos">All team logos</a>${(D.rebrands?.[id] || []).some(y => y > LAST) ? '. Clubs redraw their marks every generation or so, as real clubs do' : ''}.</p>` : '')
     + h2('sa', 'See also') + `<ul><li><a href="#season-${LAST}">${LAST} ${LG} season</a></li><li>${dLink(t.sub, t.div, 18)} Division</li><li><a href="#map-${id}">The ${esc(t.nick)}' territory on the ${LG} map</a></li><li><a href="#money-${id}">${esc(t.nick)} finances</a></li>${DERBY_NATIONS.includes(t.nation) ? `<li>${derbyLink(t.nation)}</li>` : ''}<li><a href="#teams">List of ${LG} teams</a></li></ul>`);
 }
 
@@ -578,7 +581,7 @@ document.addEventListener('click', e => { if (!e.target.closest('.search')) $('#
 // ---------- games: results and postseason box scores, one file per season, loaded when a page needs it ----------
 const GAMES = {};
 const loadGames = y => D.gameYears.includes(+y) ? (GAMES[y] = GAMES[y] || fetch(`games/${y}.json`).then(r => r.json()).catch(() => null)) : Promise.resolve(null);
-const tsLink = (id, y, short) => T[id] ? `<a class="tm" href="#team-${id}-${y}">${logo(id, 18)}${esc(short ? tAbbr(id, y) : tName(id, y))}</a>` : esc(tName(id, y));
+const tsLink = (id, y, short) => T[id] ? `<a class="tm" href="#team-${id}-${y}">${logo(id, 18, y)}${esc(short ? tAbbr(id, y) : tName(id, y))}</a>` : esc(tName(id, y));
 const mdStr = md => { const [m, d] = md.split('-').map(Number); return `${MONTHS[m - 1].slice(0, 3)} ${d}`; };
 const POSORD = p => p === 0 ? 99 : p === 1 ? 50 : p;
 function boxScore(g, y) {
@@ -1581,6 +1584,12 @@ function teamMoney(t) {
 }
 
 // ---------- ballparks ----------
+// A club's ballparks over the years, from the saved yearly snapshots: [{ from, to, id, name, cap }].
+function parkEras(t) {
+  const out = []; Object.keys(D.parkHist || {}).map(Number).sort((a, b) => a - b).forEach(y => { const r = D.parkHist[y][t]; if (!r) return; const last = out[out.length - 1];
+    if (last && last.id === r[0] && last.name === r[1] && last.cap === r[2]) last.to = y; else out.push({ from: y, to: y, id: r[0], name: r[1], cap: r[2] }); });
+  return out;
+}
 const PARK_OF = {}; Object.entries(D.parks || {}).forEach(([k, v]) => { if (v.team && T[v.team]) PARK_OF[v.team] = k; });
 const parkLink = t => PARK_OF[t] ? `<a href="#park-${PARK_OF[t]}">${esc(D.parks[PARK_OF[t]].name)}</a>` : esc(T[t]?.park || '');
 const MONTHS3 = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
@@ -1615,6 +1624,7 @@ function park(k) {
     + h2('pf', 'Park factors') + table(['', 'All', 'vs. left-handers', 'vs. right-handers'], [tr(['Batting average', [pk.f.avg.toFixed(3)], [pk.f.avgL.toFixed(3)], [pk.f.avgR.toFixed(3)]]), tr(['Home runs', [pk.f.hr.toFixed(3)], [pk.f.hrL.toFixed(3)], [pk.f.hrR.toFixed(3)]]), tr(['Doubles', [pk.f.d.toFixed(3)], '', '']), tr(['Triples', [pk.f.t.toFixed(3)], '', ''])])
     + h2('wx', 'Weather') + table(['', ...MONTHS3], [tr(['Temperature (°F)', ...pk.temp.map(v => [v])]), tr(['Rainy days', ...pk.rain.map(v => [v])])])
     + (rs.length ? h2('at', 'Attendance') + barChart(rs.map(r => [r[0], r[FI.att]]), x => x.toLocaleString(), { title: 'Season attendance', color: '#2a7f62' }) : '')
+    + (t && parkEras(t).length > 1 ? h2('hi', 'History') + table(['Seasons', 'Ballpark', 'Capacity'], parkEras(t).map(e => tr([`${e.from}–${e.to}`, esc(e.name), [e.cap.toLocaleString()]]))) : '')
     + h2('sa', 'See also') + `<ul><li><a href="#parks">${LG} ballparks</a></li>${t ? `<li>${tLink(t)}</li><li><a href="#money-${t}">${esc(T[t].nick)} finances</a></li>` : ''}</ul>`);
 }
 

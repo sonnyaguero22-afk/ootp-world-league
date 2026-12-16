@@ -550,5 +550,41 @@
  "allstar_1887.png": [
   "#8B4513",
   "#F2B705"
+ ],
+ "buenos_aires_gauchos_1885.png": [
+  "#791730",
+  "#FFE300"
+ ],
+ "charlotte_knights_1885.png": [
+  "#00AFDB",
+  "#14213D"
+ ],
+ "milwaukee_brewers_1887.png": [
+  "#0A2351",
+  "#B6922E"
+ ],
+ "richmond_flying_squirrels_1887.png": [
+  "#D31245",
+  "#14213D"
+ ],
+ "mumbai_monsoon_1887.png": [
+  "#008253",
+  "#E3B23C"
+ ],
+ "jakarta_komodos_1886.png": [
+  "#1D556C",
+  "#FFC001"
+ ],
+ "zurich_gnomes_1886.png": [
+  "#111111",
+  "#FFD700"
+ ],
+ "seoul_heroes_1885.png": [
+  "#EF4923",
+  "#5C0E67"
+ ],
+ "riyadh_stallions_1885.png": [
+  "#D8C18D",
+  "#111111"
  ]
 }

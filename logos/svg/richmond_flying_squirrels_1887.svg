@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="4.6 4.6 490.9 490.9" width="500" height="500"><g id="art"><circle cx="250" cy="250" r="236" fill="#14213D"></circle><circle cx="250" cy="250" r="222" fill="#F4F1EA"></circle><circle cx="250" cy="250" r="210" fill="none" stroke="#D31245" stroke-width="4" stroke-dasharray="10 8"></circle>
+    <defs><path id="r0" d="M74,250 A176,176 0 0 1 426,250"></path></defs><text font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="46" fill="#14213D" letter-spacing="10" text-anchor="middle" dominant-baseline="auto"><textPath href="#r0" startOffset="50%">RICHMOND</textPath></text>
+    <path d="M70,330 Q160,300 250,330 T430,330 V360 H70 Z" fill="#6FA8DC"></path>
+    <path d="M140,232 L250,196 L360,232 L336,266 L250,252 L164,266 Z" fill="#8A6A4A" stroke="#111" stroke-width="5" stroke-linejoin="round"></path>
+    <circle cx="250" cy="208" r="26" fill="#8A6A4A" stroke="#111" stroke-width="5"></circle><circle cx="241" cy="204" r="5" fill="#111"></circle><circle cx="259" cy="204" r="5" fill="#111"></circle><path d="M234,186 L240,170 L246,184 M266,186 L260,170 L254,184" fill="#8A6A4A" stroke="#111" stroke-width="3"></path>
+    <path d="M250,252 C244,280 256,300 250,320" fill="none" stroke="#8A6A4A" stroke-width="14" stroke-linecap="round"></path>
+    <text x="250" y="400" font-family="DejaVu Serif, serif" font-style="italic" font-weight="bold" font-size="38" fill="#D31245" text-anchor="middle" stroke="#14213D" stroke-width="3" paint-order="stroke" textLength="290" lengthAdjust="spacingAndGlyphs">Flying Squirrels</text>
+    <text x="250" y="436" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="18" fill="#14213D" text-anchor="middle" letter-spacing="6">1871</text></g></svg>
