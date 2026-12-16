@@ -458,7 +458,7 @@ function player(id) {
   const ib = infobox(esc(p.n), curT ? logo(curT, 80) : '', [
     ['§', esc(curT ? tName(curT) : p.ret ? 'Retired' : 'Free agent')], ['Position', POS[p.pos] + (pitcher ? { 11: ' (starter)', 12: ' (reliever)', 13: ' (closer)' }[p.role] || '' : '')],
     p.num && !p.ret && ['Number', '#' + p.num], ['Bats / Throws', `${HANDS[p.bats] || '?'} / ${HANDS[p.thr] || '?'}`],
-    ['Born', `${dateStr(p.born)}${age && !p.ret ? ` (age ${age})` : ''}<br>${placeHtml(p.city)}`], ['Nationality', nLink(p.nat)],
+    p.ootp && ['In OOTP', esc(p.ootp)], ['Born', `${dateStr(p.born)}${age && !p.ret ? ` (age ${age})` : ''}<br>${placeHtml(p.city)}`], ['Nationality', nLink(p.nat)],
     p.ht && ['Height', `${Math.floor(p.ht / 30.48)} ft ${Math.round((p.ht / 2.54) % 12)} in (${p.ht} cm)`], p.wt && ['Weight', `${p.wt} lb`],
     draft && ['Draft', draft], ys.length && ['§', `${LG} debut`], ys.length && ['Debut', `<a href="#season-${ys[0]}">${ys[0]}</a>`],
     ['§', 'Career statistics'],
@@ -551,6 +551,8 @@ const INDEX = [...Object.entries(T).map(([id, t]) => [`${t.city} ${t.nick}`, `#t
 const TOP = ['Team', 'Division', 'Nation', 'Derby', 'Family'];
 const norm = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 INDEX.forEach(x => { x.k = norm(x[0]); });
+// Players shown by a listed name are also found by the full name OOTP gives them.
+INDEX.forEach(x => { const m = x[1].match(/^#p-(\d+)$/); if (m && P[m[1]]?.ootp) x.k += ' ' + norm(P[m[1]].ootp); });
 let sel = -1;
 $('#q').addEventListener('input', e => {
   const q = norm(e.target.value.trim()), box = $('#sugg');

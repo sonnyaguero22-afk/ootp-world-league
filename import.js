@@ -46,6 +46,7 @@ const r3 = x => Math.round(x * 1000) / 1000;
 // Fixes for names entered before they were corrected in OOTP; applied to every season.
 const fixes = fs.existsSync(path.join(OUT, 'fixes.json')) ? JSON.parse(fs.readFileSync(path.join(OUT, 'fixes.json'), 'utf8')) : { teams: {}, divisions: {} };
 const fixTeam = (id, t) => Object.assign(t, fixes.teams[id] || {});
+const NAMED = new Set(fixes.named || []);
 
 const league = read('leagues').find(r => r.league_id === LEAGUE);
 const year = n(league.season_year);
@@ -165,7 +166,8 @@ read('players', r => sbl.has(r.player_id)).forEach(p => {
   const pos = {};
   Object.keys(fld).filter(k => k.startsWith(p.player_id + '-')).forEach(k => { pos[k.split('-')[1]] = fld[k][0]; });
   players[p.player_id] = {
-    n: (p.first_name + ' ' + p.last_name).trim(), nick: p.nick_name || undefined, born: p.date_of_birth, city: n(p.city_of_birth_id),
+    // Spawns from Sonny's name list carry the whole name as their last name, after a first name OOTP adds; show just the name.
+    ...(NAMED.has(+p.player_id) ? { n: p.last_name.trim(), ootp: (p.first_name + ' ' + p.last_name).trim() } : { n: (p.first_name + ' ' + p.last_name).trim() }), nick: p.nick_name || undefined, born: p.date_of_birth, city: n(p.city_of_birth_id),
     nat: n(p.nation_id), bats: n(p.bats), thr: n(p.throws), pos: n(p.position), role: n(p.role),
     ht: n(p.height), wt: n(p.weight), ret: n(p.retired), team: n(p.team_id), lg: n(p.league_id), num: n(p.uniform_number),
     hof: n(p.hall_of_fame), posBy: pos,
