@@ -140,10 +140,10 @@ const logoSrc = (f, size) => { const sz = size <= 32 ? 'sm' : size <= 160 ? 'md'
 const IMG = 'loading="lazy" decoding="async"';
 // The logo a club used in a season: the latest rebrand on or before it that has been drawn (data/rebrands.json).
 const rebrandYears = (id, k = 'logos') => { const r = D.rebrands?.[id]; return Array.isArray(r) ? (k === 'logos' ? r : []) : r?.[k] || []; };
-const altMarks = id => T[id] ? rebrandYears(id, 'alts').map(y => [y, T[id].logo.replace(/\.png$/, `_alt_${y}.png`)]).filter(([, f]) => D.logos.includes(f)) : [];
+const altMarks = id => T[id] ? rebrandYears(id, 'alts').map(y => [y, T[id].logo.replace(/\.png$/, `_alt_${y}.png`)]).filter(([y, f]) => y <= LAST && D.logos.includes(f)) : [];
 // A revert ({year: earlier year}, 0 = the original) brings back an older logo instead of a new one.
 const logoEras = id => { if (!T[id]) return []; const rv = D.rebrands?.[id]?.reverts || {}, base = T[id].logo, file = y => y ? base.replace(/\.png$/, `_${y}.png`) : base;
-  return [[0, base], ...rebrandYears(id).map(y => [y, file(rv[y] !== undefined ? rv[y] : y), rv[y] !== undefined ? rv[y] : null]).filter(([, f]) => D.logos.includes(f))]; };
+  return [[0, base], ...rebrandYears(id).map(y => [y, file(rv[y] !== undefined ? rv[y] : y), rv[y] !== undefined ? rv[y] : null]).filter(([y, f]) => y <= LAST && D.logos.includes(f))]; };
 const logoFile = (id, y = LAST) => { const e = logoEras(id).filter(([yr]) => yr <= y); return e.length ? e[e.length - 1][1] : T[id]?.logo; };
 function logo(id, size = 22, y) {
   const t = T[id];
