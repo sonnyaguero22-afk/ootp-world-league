@@ -1322,7 +1322,7 @@ function tradeMove(sum, pid) {
 }
 const statWord = { HR: 'home runs', RBI: 'runs batted in', H: 'hits', R: 'runs', SB: 'stolen bases', AVG: 'batting average', OBP: 'on-base percentage', SLG: 'slugging', WAR: 'wins above replacement', W: 'wins', SO: 'strikeouts', SV: 'saves', ERA: 'earned run average', WHIP: 'WHIP', CG: 'complete games' };
 function playerBio(id) {
-  const p = P[id], pitcher = p.pos === 1, sur = esc(p.n.split(' ').slice(-1)[0]) || esc(p.n);
+  const p = P[id], pitcher = p.pos === 1, sur = p.ootp || !p.n.includes(' ') ? esc(p.n) : esc(p.n.split(' ').slice(-1)[0]);
   const born = p.born ? +p.born.slice(0, 4) : null, ageIn = y => born ? y - born : null;
   const all = [...(D.bat[id] || []).map(r => ['b', r]), ...(D.pit[id] || []).map(r => ['q', r])];
   const mine = all.filter(([k, r]) => !r[3] && (pitcher ? k === 'q' : k === 'b')), farm = mine.filter(([, r]) => r[2] >= 2 && r[2] <= 4);
@@ -1334,7 +1334,8 @@ function playerBio(id) {
   // Early life and the minors.
   const early = [];
   const nat = D.nations[p.nat];
-  early.push(`${esc(p.n)} was born${p.born ? ` on ${dateStr(p.born)}` : ''}${p.city ? ` in ${placeHtml(p.city)}` : ''}${nat ? `, ${/^[AEIOU]/.test(nat[2]) ? 'an' : 'a'} ${esc(nat[2])} by birth` : ''}.`);
+  const bornIn = D.cities[p.city]?.[2];
+  early.push(`${esc(p.n)} was born${p.born ? ` on ${dateStr(p.born)}` : ''}${p.city ? ` in ${placeHtml(p.city)}` : ''}${nat && bornIn !== p.nat ? `, and plays as ${/^[AEIOU]/.test(nat[2]) ? 'an' : 'a'} ${esc(nat[2])}` : ''}.`);
   if (amateur.length) early.push(`${sur} played amateur ball ${amateur.length > 1 ? `from ${amateur[0]} to ${amateur[amateur.length - 1]}${ageIn(amateur[0]) ? `, from the age of ${ageIn(amateur[0])}` : ''}` : `in ${amateur[0]}${ageIn(amateur[0]) ? `, at ${ageIn(amateur[0])}` : ''}`}.`);
   if (p.draft) early.push(`${sur} was taken in the ${D.seasons[p.draft[0]] ? yLink(p.draft[0]) : p.draft[0]} amateur draft, in round ${p.draft[1]}${p.draft[2] ? ` (${ORD(p.draft[2])} overall)` : ''}${T[p.draft[3]] ? ` by the ${tLink(p.draft[3])}` : ''}${ageIn(p.draft[0]) ? `, at ${ageIn(p.draft[0])}` : ''}.`);
   if (farm.length) {

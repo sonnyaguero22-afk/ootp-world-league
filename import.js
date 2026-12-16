@@ -137,6 +137,8 @@ const sbl = new Set();
 batRows.concat(pitRows).forEach(r => { if (r.league_id === LEAGUE) sbl.add(r.player_id); });
 awards.forEach(a => sbl.add(String(a[0])));
 Object.values(allstars).flat().forEach(([, p]) => sbl.add(String(p)));
+// Sonny's custom players get pages wherever they are, even if they never reach the SBL.
+NAMED.forEach(id => sbl.add(String(id)));
 
 const bat = {}, pit = {};
 // [year, team, level, post, g, pa, ab, r, h, 2b, 3b, hr, rbi, sb, cs, bb, k, hbp, sf, war]
@@ -186,6 +188,35 @@ read('cities', c => cityIds.has(c.city_id)).forEach(c => { cities[c.city_id] = [
 const nations = {};
 read('nations').forEach(r => { nations[r.nation_id] = [r.name, r.abbreviation, r.demonym]; });
 
+// Finances, by club and season (dollars, as OOTP keeps them): [year, revenue, gate, season tickets, media, merchandise,
+// playoff, revenue sharing, expenses, player payroll, staff, stadium, attendance, fan interest, fan loyalty, ticket price,
+// market size, cash, balance, budget].
+const fin = {};
+read('team_history_financials', r => r.league_id === LEAGUE && teams[r.team_id]).forEach(r => {
+  (fin[r.team_id] = fin[r.team_id] || []).push([n(r.year), n(r.total_revenue), n(r.gate_revenue), n(r.season_ticket_revenue), n(r.media_revenue), n(r.merchandising_revenue),
+    n(r.playoff_revenue), n(r.revenue_sharing), n(r.total_expenses), n(r.player_expenses), n(r.staff_expenses), n(r.stadium_expenses), n(r.attendance),
+    n(r.fan_interest), n(r.fan_loyalty), Math.round(n(r.ticket_price) * 100) / 100, n(r.market), n(r.cash), n(r.financial_balance), n(r.budget)]);
+});
+Object.values(fin).forEach(rs => rs.sort((a, b) => a[0] - b[0]));
+// Ballparks of the SBL clubs: name, capacity, fence distances and wall heights (left-field line to right-field line),
+// park factors, monthly temperature (F) and rainy days, wind.
+const ballparks = {};
+const parkIds = new Set(allTeams.filter(t => teams[t.team_id]).map(t => t.park_id));
+Object.values(parks).filter(r => parkIds.has(r.park_id)).forEach(r => {
+  const arr = (k, len) => Array.from({ length: len }, (_, i) => n(r[k + i]));
+  ballparks[r.park_id] = { name: r.name, cap: n(r.capacity), turf: n(r.turf), type: n(r.type), dist: arr('distances', 7), wall: arr('wall_heights', 7),
+    f: { avg: r3(n(r.avg)), avgL: r3(n(r.avg_l)), avgR: r3(n(r.avg_r)), d: r3(n(r.d)), t: r3(n(r.t)), hr: r3(n(r.hr)), hrL: r3(n(r.hr_l)), hrR: r3(n(r.hr_r)) },
+    temp: arr('temperature', 12), rain: arr('rain', 12), wind: n(r.wind), team: +(allTeams.find(t => t.park_id === r.park_id && teams[t.team_id])?.team_id || 0) };
+});
+// Salaries: { player: [[year, team, salary], ...] } for everyone with a page; and each one's current contract.
+const salary = {};
+read('players_salary_history', r => sbl.has(r.player_id) && n(r.salary) > 0 && n(r.year) > 0).forEach(r => { (salary[r.player_id] = salary[r.player_id] || []).push([n(r.year), n(r.team_id), n(r.salary)]); });
+Object.values(salary).forEach(rs => rs.sort((a, b) => a[0] - b[0]));
+const contracts = {};
+read('players_contract', r => sbl.has(r.player_id) && n(r.years) > 0).forEach(r => {
+  contracts[r.player_id] = [n(r.contract_team_id) || n(r.team_id), n(r.season_year), n(r.years), n(r.current_year), Array.from({ length: n(r.years) }, (_, i) => n(r['salary' + i])), n(r.no_trade)];
+});
+
 // Trades: OOTP's own summaries, with <Name:team#id> and <Name:player#id> links kept for the site.
 const trades = read('trade_history').filter(t => {
   const teamsIn = (t.summary.match(/team#(\d+)/g) || []).map(s => s.slice(5));
@@ -215,7 +246,7 @@ Object.keys(teams).forEach(id => { if (!Object.values(seasons).some(s => s.teams
 const data = {
   league: { name: league.name, abbr: league.abbr, logo: league.logo_file_name, year, games: n(league.rules_schedule_games_per_team),
     awardNames: { mvp: league.mvp_award_name, cy: league.pitcher_award_name, roy: league.rookie_award_name, glove: league.defense_award_name } },
-  subs, divs, teams, otherTeams, seasons, managers, players, bat, pit, awards, allstars, cities, nations, trades,
+  subs, divs, teams, otherTeams, seasons, managers, players, bat, pit, awards, allstars, cities, nations, trades, fin, parks: ballparks, salary, contracts,
 };
 fs.mkdirSync(OUT, { recursive: true });
 fs.writeFileSync(path.join(OUT, 'sbl.json'), JSON.stringify(data));
