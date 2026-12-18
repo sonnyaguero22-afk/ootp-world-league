@@ -393,15 +393,15 @@ function season(y) {
   ]);
   const nav = `<p class="muted">${idx > 0 ? `← <a href="#season-${YEARS[idx - 1]}">${YEARS[idx - 1]} season</a>` : ''}${idx < YEARS.length - 1 ? ` · <a href="#season-${YEARS[idx + 1]}">${YEARS[idx + 1]} season</a> →` : ''}</p>`;
   page(`${y} ${D.league.name} season`, `From the ${LG} encyclopedia`, ib + `<p class="lede">${lede}</p>` + nav + worldBox(y)
-    + toc([['sl', 'Storylines'], ['st', 'Standings'], ['ps', 'Postseason'], ['aw', 'Awards'], ['ld', 'League leaders'], ['tr', 'Trades'], Object.entries(D.died || {}).some(([id, d]) => +d.slice(0, 4) === y && P[id] && yearsIn(id).length) && ['de', 'Deaths']].filter(Boolean))
+    + toc([['sl', 'Storylines'], ['st', 'Standings'], ['ps', 'Postseason'], ['aw', 'Awards'], ['ld', 'League leaders'], ['tr', 'Trades'], Object.entries(D.died || {}).some(([id, d]) => +d.slice(0, 4) === y && notableDead(id)) && ['de', 'Deaths']].filter(Boolean))
     + h2('sl', 'Storylines') + seasonStories(y) + `<p class="muted" style="font-size:12.5px"><a href="#storylines">All-time storylines</a></p>`
     + h2('st', 'Standings') + standings(y)
     + h2('ps', 'Postseason') + (D.playoffs[y] ? bracketTree(y) + `<p><b><a href="#postseason-${y}">${y} postseason: every series, game and box score »</a></b></p>` : bracket(y))
     + h2('aw', 'Awards') + awardTable(y)
     + h2('ld', 'League leaders') + `<h3>Batting</h3>${leaderBoxes(y, BATSEASONS, BATSTATS, qualB, g)}<h3>Pitching</h3>${leaderBoxes(y, PITSEASONS, PITSTATS, qualP, g)}<p class="muted" style="font-size:12.5px">Rate stats need ${(3.1 * g).toFixed(0)} plate appearances or ${g} innings.</p>`
     + h2('tr', 'Trades') + `<p>${plural(trades.length, 'trade')} involving ${LG} organizations were completed in ${y}.</p>` + tradeList(trades)
-    + (() => { const ds = Object.entries(D.died || {}).filter(([id, d]) => +d.slice(0, 4) === y && P[id] && yearsIn(id).length).sort((a, b) => { const [, m1, d1] = a[1].split('-').map(Number), [, m2, d2] = b[1].split('-').map(Number); return m1 - m2 || d1 - d2; });
-      return ds.length ? h2('de', 'Deaths') + `<p class="muted" style="font-size:13px">Former ${LG} players who died in ${y}.</p><ul>${ds.map(([id, d]) => { const ys = yearsIn(id); return `<li>${dateStr(d).replace(/, \d+$/, '')} – ${pLink(id)}, ${POSNAME[P[id].pos] || 'player'} (${ys[0]}${ys.length > 1 ? '–' + ys[ys.length - 1] : ''}), aged ${ageAt(P[id].born, d)}${HOF_OF[id] ? ', Hall of Famer' : ''}</li>`; }).join('')}</ul>` : ''; })());
+    + (() => { const all = Object.entries(D.died || {}).filter(([id, d]) => +d.slice(0, 4) === y && P[id] && yearsIn(id).length), ds = all.filter(([id]) => notableDead(id)).sort((a, b) => { const [, m1, d1] = a[1].split('-').map(Number), [, m2, d2] = b[1].split('-').map(Number); return m1 - m2 || d1 - d2; });
+      return ds.length ? h2('de', 'Deaths') + `<p class="muted" style="font-size:13px">Notable former ${LG} players who died in ${y}${all.length > ds.length ? ` (${plural(all.length, 'former player')} in all)` : ''}.</p><ul>${ds.map(([id, d]) => { const ys = yearsIn(id); return `<li>${dateStr(d).replace(/, \d+$/, '')} – ${pLink(id)}, ${POSNAME[P[id].pos] || 'player'} (${ys[0]}${ys.length > 1 ? '–' + ys[ys.length - 1] : ''}), aged ${ageAt(P[id].born, d)}${HOF_OF[id] ? ', Hall of Famer' : ''}</li>`; }).join('')}</ul>` : ''; })());
 }
 function tradeText(s) {
   return s.replace(/<([^:<>]+):(team|player)#(\d+)>/g, (m, name, kind, id) => kind === 'player' ? (P[id] ? `<a href="#p-${id}">${esc(name)}</a>` : esc(name)) : (T[id] ? `<a href="#team-${id}">${esc(name)}</a>` : esc(name)));
@@ -955,6 +955,8 @@ function managersIndex() {
 
 // ---------- nations ----------
 const careerWar = id => sum(sblBat(id), r => r[B.war]) + sum(sblPit(id), r => r[Q.war]);
+// Season pages list only notable deaths (Sonny): Hall of Famers, award winners, 3-time All-Stars, 15+ career WAR, league managers, listed names.
+const notableDead = id => { const p = P[id]; if (!p || !yearsIn(id).length) return false; const aw = awardsOf(id); return !!(HOF_OF[id] || CLUBHOF_OF[id] || p.ootp || (p.coach && D.managers[p.coach]) || aw.some(a => a[3] !== 'allstar' && a[3] !== 'ring' && a[4] === 1) || aw.filter(a => a[3] === 'allstar').length >= 3 || careerWar(id) >= 15); };
 function nation(n) {
   const nt = D.nations[n]; if (!nt) return notFound();
   const name = esc(natName(n)), clubs = Object.keys(T).filter(id => T[id].nation === +n);
