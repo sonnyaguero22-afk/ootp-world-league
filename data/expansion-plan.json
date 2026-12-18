@@ -1,5 +1,5 @@
 {
- "about": "SBL expansion plan, agreed with Sonny December 2026, cities and nicknames included: 140 new clubs in pairs (one Americas, one World), 1901-2030, 20 divisions kept throughout and redrawn once in the 1969 realignment so each ends with 12 clubs (the plan grew from 200 to 240 in December 2026, Sonny: to be all inclusive; then 11 swaps the same month, fewer Spanish clubs and more Canada, Germany and far-off places: each swapped-in club names the one it replaced; Iberia becomes Western Seas in 1969). div is the division a club joins (today's numbering before 1969); divFrom1969 its division after the realignment. park is the kind of ballpark it opens in; names, capacities, farm clubs and logos are set when its wave comes. Balanced December 2026 (Sonny): some clubs traded the years they join and eight join in 1969 together, so every division starts the realignment with 8 to 10 clubs; the Toledo Mud Hens took the place of the Dayton Aviators. Before Toledo joins in 1982, move Cleveland's farm club, the Toledo Glassblowers. The Knoxville Smokies took the place of the Chattanooga Choo-Choos (1970): before then, move Nashville's farm club, the Knoxville Marble Cutters. The Anchorage Midnight Suns took the place of the Sacramento Solons (2030).",
+ "about": "SBL expansion plan, agreed with Sonny December 2026, cities and nicknames included: 140 new clubs in pairs (one Americas, one World), 1901-2030, 20 divisions kept throughout and redrawn once in the 1969 realignment so each ends with 12 clubs (the plan grew from 200 to 240 in December 2026, Sonny: to be all inclusive; then 11 swaps the same month, fewer Spanish clubs and more Canada, Germany and far-off places: each swapped-in club names the one it replaced; Iberia becomes Western Seas in 1969). div is the division a club joins (today's numbering before 1969); divFrom1969 its division after the realignment. park is the kind of ballpark it opens in; names, capacities, farm clubs and logos are set when its wave comes. Balanced December 2026 (Sonny): some clubs traded the years they join and eight join in 1969 together, so every division starts the realignment with 8 to 10 clubs; the Toledo Mud Hens took the place of the Dayton Aviators. Before Toledo joins in 1982, move Cleveland's farm club, the Toledo Glassblowers. The Knoxville Smokies took the place of the Chattanooga Choo-Choos (1970): before then, move Nashville's farm club, the Knoxville Marble Cutters. The Anchorage Midnight Suns took the place of the Sacramento Solons (2030). The Amarillo Armadillos took the place of the Fort Worth Cats (1948) and the Boise Spuds of the Tucson Saguaros (1963). Mexico stays as it is.",
  "seasons": [
   {
    "year": 1895,
@@ -1880,14 +1880,15 @@
    "era": "Postwar boom",
    "clubs": [
     {
-     "city": "Fort Worth",
-     "nick": "Cats",
+     "city": "Amarillo",
+     "nick": "Armadillos",
      "country": "United States",
      "sub": 0,
      "div": 5,
      "divFrom1969": 4,
      "park": "concrete (lights from opening)",
-     "note": "a rival for Dallas"
+     "note": "the Texas Panhandle, 240 miles from any other club",
+     "replaced": "Fort Worth Cats"
     },
     {
      "city": "Nagoya",
@@ -2211,14 +2212,16 @@
    "era": "Postwar boom",
    "clubs": [
     {
-     "city": "Tucson",
-     "nick": "Saguaros",
+     "city": "Boise",
+     "nick": "Spuds",
      "country": "United States",
      "sub": 0,
      "div": 5,
      "divFrom1969": 4,
      "park": "municipal stadium",
-     "added": "240-club plan"
+     "added": "240-club plan",
+     "note": "Idaho potatoes; the Rockies with Denver and Salt Lake City",
+     "replaced": "Tucson Saguaros"
     },
     {
      "city": "Abidjan",

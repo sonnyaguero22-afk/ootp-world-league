@@ -54,7 +54,7 @@ Generated from `data/expansion-plan.json` by `node expansion.js` (edit the JSON,
 | 1936 | Santiago de los Caballeros Cibaeños | Mexico | Shizuoka Fujiyamas | Japan | 142 |
 | 1938 | Bogotá Libertadores | South America | Saigon Rivermen (Ho Chi Minh City from 1976) | Southeast Asia | 144 |
 | **Postwar boom** | | | | | |
-| 1948 | Fort Worth Cats (a rival for Dallas) | Texas | Nagoya Shachi (the golden shachihoko of Nagoya Castle) | Japan | 146 |
+| 1948 | Amarillo Armadillos (the Texas Panhandle, 240 miles from any other club) | Texas | Nagoya Shachi (the golden shachihoko of Nagoya Castle) | Japan | 146 |
 | 1949 | Edmonton Klondikers (gateway to the Klondike) | Pacific | Tehran Simurghs (the mythic bird of Persian legend) | Arabia | 148 |
 | 1950 | Mérida Henequeneros | Mexico | Liverpool Liverbirds (derby with Manchester) | Atlantic Europe | 150 |
 | 1952 | Oakland Acorns (Bay Bridge derby with San Francisco) | Pacific | Casablanca Atlas | Africa | 152 |
@@ -67,7 +67,7 @@ Generated from `data/expansion-plan.json` by `node expansion.js` (edit the JSON,
 | 1960 | Valencia Navegantes | Caribbean | Delhi Rajas (an Indian derby with Mumbai and Calcutta) | Southeast Asia | 166 |
 | 1961 | Phoenix Firebirds (first season of 162 games) | Texas | Hiroshima Carp | Japan | 168 |
 | 1962 | Porto Alegre Farrapos | South America | Léopoldville Leopards (Kinshasa from 1966) | Africa | 170 |
-| 1963 | Tucson Saguaros | Texas | Abidjan Lagunaires (the lagoon city) | Africa | 172 |
+| 1963 | Boise Spuds (Idaho potatoes; the Rockies with Denver and Salt Lake City) | Texas | Abidjan Lagunaires (the lagoon city) | Africa | 172 |
 | 1969 | Rosario Canallas | Southern Cone | Turin Bulls (derby with Milan) | Mediterranean | 180 |
 | 1969 | Barquisimeto Crepusculares (the City of Twilights) | Andes | Kaohsiung Whales | East Asia | 180 |
 | 1969 | Medellín Paisas (derby with Bogotá) | Andes | Algiers Fennecs (the desert fox, Algeria's national animal) | Western Seas | 180 |
@@ -141,7 +141,7 @@ Clubs in each division once all 240 have joined; *italic* clubs are still to com
 | Great Lakes | Detroit Tigers, Chicago White Sox, Pittsburgh Pirates, Milwaukee Brewers, Cleveland Guardians, Indianapolis Racers, Minnesota Twins, Cincinnati Reds (first the Cincinnati Red Stockings), Winnipeg Grain Kings, Chicago Whales, *Columbus Clippers (1974)*, *Toledo Mud Hens (1982)* |
 | Heartland | St. Louis Cardinals, Omaha Storm Chasers, Kansas City Royals, Nashville Sounds, New Orleans Pelicans, Oklahoma City Comets, Louisville Sluggers, Memphis Chicks, Little Rock Pinnacles, *Knoxville Smokies (1970)*, *Tulsa Drillers (1977)*, *Birmingham Barons (1985)* |
 | Atlantic Coast | Washington Nationals, Raleigh Oaks, Charlotte Knights, Baltimore Orioles, Richmond Flying Squirrels, Miami Marlins, Tampa Bay Rays, Atlanta Braves, Charleston Palmettos, *Savannah Privateers (1975)*, *Jacksonville Suns (1979)*, *Orlando Manatees (1993)* |
-| Southwest | Austin Bats, Dallas Rangers, Houston Astros, San Antonio Missions, Fort Worth Cats, Denver Grizzlies, Phoenix Firebirds, Tucson Saguaros, *Salt Lake City Trappers (1980)*, *Albuquerque Roadrunners (1996)*, *Las Vegas High Rollers (1998)*, *El Paso Chihuahuas (2007)* |
+| Southwest | Austin Bats, Dallas Rangers, Houston Astros, San Antonio Missions, Amarillo Armadillos, Denver Grizzlies, Phoenix Firebirds, Boise Spuds, *Salt Lake City Trappers (1980)*, *Albuquerque Roadrunners (1996)*, *Las Vegas High Rollers (1998)*, *El Paso Chihuahuas (2007)* |
 | Pacific | Seattle Mariners, Vancouver Canadians, Los Angeles Dodgers, San Diego Padres, San Francisco Giants, Hollywood Stars, Portland Beavers, Edmonton Klondikers, Oakland Acorns, Calgary Broncs, *Victoria Orcas (2013)*, *Anchorage Midnight Suns (2030)* |
 | Mexico | Torreón Algodoneros, Hermosillo Naranjeros, Guadalajara Mariachis, Mexico City Diablos Rojos, Monterrey Sultanes, Puebla Pericos, Chihuahua Revolucionarios, Veracruz Jarochos, Mérida Henequeneros, Mazatlán Faroleros, *Culiacán Tomateros (1972)*, *Tijuana Toros (2016)* |
 | Caribbean | Panama City Canaleros, San Juan Senadores, Havana Industriales, Managua Volcanes, Santo Domingo Tigres, Havana Almendares Alacranes, Santiago de los Caballeros Cibaeños, Guatemala City Quetzales, Ponce Caciques, *Willemstad Flamingos (1990)*, *San Pedro de Macorís Estrellas (2001)*, *Kingston Doctorbirds (2025)* |
