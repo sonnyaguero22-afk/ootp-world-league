@@ -1,4 +1,4 @@
-# Custom schedule test (status: PENDING, season 1900)
+# Custom schedule test (status: DONE, season 1900)
 
 Sonny approved this on 2026-12-18. Third try.
 - 1898 FAILED: OOTP imports only in preseason (from January 20), and the file's interleague flag must match the

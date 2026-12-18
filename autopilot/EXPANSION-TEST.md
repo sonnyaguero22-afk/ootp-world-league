@@ -1,4 +1,4 @@
-# Expansion test (status: PENDING, season 1901)
+# Expansion test (status: DONE, season 1901)
 
 Sonny approved this test on 2026-12-18: **on a copy of the save only**. Do not add clubs to the real save, even if
 everything works: that needs Sonny's own yes. Do it at the 1901-01-15 clean point (1901 offseason entered and saved),

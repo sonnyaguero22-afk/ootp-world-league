@@ -1,4 +1,4 @@
-# Add the six 1901 clubs to the real save (status: PENDING)
+# Add the six 1901 clubs to the real save (status: DONE 2026-12-18)
 
 Sonny, 2026-12-18, in the parent session: "if it passes, add the six clubs to the real save". The copy test then missed
 one rule (an old club lost 5 players, not 3) and Hong Kong's April record was not seen. Told both, Sonny answered:
@@ -10,7 +10,7 @@ the 106-club schedule matches; and games play normally to April 15. If any of th
 the real save: leave it at 1901-01-15 and message the parent session.
 
 1. Delete the test copy and load the real save. Confirm it is the real one, at 1901-01-15.
-2. Back it up as `Strawhat Baseball League backup 1901` before any change. Keep it until Sonny says otherwise.
+2. Back it up as `C:\Users\sonny\SBL\ootp-backups\Strawhat Baseball League backup 1901` (outside OneDrive) before any change. Keep it until Sonny says otherwise.
 3. Copy the six logos from `logos/png/` into the save's team logo folder.
 4. Run the expansion wizard as on the copy: six clubs, three per sub-league, the same expansion draft settings. Use the
    names, abbreviations, colors, cities, divisions and logos below, and **our farm names instead of OOTP's random ones**.
@@ -18,13 +18,12 @@ the real save: leave it at 1901-01-15 and message the parent session.
    players (export before and after the draft, and log who moved). If anything is wrong, quit
    without saving, restore the backup, and message the parent session.
 6. Enter each first ballpark (name, capacity, the 7 distances and 7 walls, Auto-Calculate), checking the ballpark id.
-7. Auto-play to 1901-01-20, import `schedules/sbl_1901_84g_106clubs.lsdl`, and compare OOTP's re-export with the file
-   as for 1900. Save.
+7. Auto-play to 1901-01-20, import `schedules/sbl_1901_140g_106clubs.lsdl` (140 games, Sonny approved the longer seasons on
+   2026-12-18) and check it as `autopilot/SCHEDULE.md` says, trying the new length on a copy first. Save.
 8. Write the six team ids and ballpark ids in `autopilot/local/log.md`, mark this file DONE, and message the parent
    session with the ids (the ballpark plan and the site need them).
-9. Carry on with 1901 as a normal season. For 1902, import `schedules/sbl_1902_84g_106clubs.lsdl` into the real save in
-   its preseason, with the same backup-free check (re-export and compare); if it does not match, keep OOTP's own
-   schedule. Stop at 1903-01-15: the next two clubs (Louisville and Kobe) are due and not prepared yet.
+9. Carry on with 1901 as a normal season. For 1902, import `schedules/sbl_1902_140g_106clubs.lsdl` into the real save in
+   its preseason, as `autopilot/SCHEDULE.md` says. Stop at 1903-01-15: the next two clubs (Louisville and Kobe) are due and not prepared yet.
 
 ## The clubs
 

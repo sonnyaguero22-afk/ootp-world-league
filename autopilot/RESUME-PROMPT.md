@@ -13,6 +13,7 @@ The game is saved at 1895-01-15 with the 1895 offseason done. Check that release
 - Parks: Red Sox > Team Settings > EDIT BALLPARK, park picker (256,233); confirm the ID by zoom before typing;
   name, capacity, 7 dims, Auto-Calculate (sometimes twice), then zoom to confirm the Done dialog closed.
 - Save (File > Save Game), log, upload-dump.ps1 (it only sends a dump 10+ min old).
+- Schedule: before simming Y, follow autopilot/SCHEDULE.md (planned length and division games, every season).
 - Playoff format is correct (10 division winners + 6 wild cards per sub-league); don't change it. Never stop
   auto-play mid-season unless needed: stopping saves the game.
 Stop at a clean point (saved, log written) if anything looks wrong. Keep the to-do list for Sonny at the end of the log.

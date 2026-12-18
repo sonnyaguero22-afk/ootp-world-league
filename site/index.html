@@ -153,6 +153,8 @@ const tSeason = (id, y) => (D.seasons[y] || {}).teams?.[id];
 const tName = (id, y) => tSeason(id, y)?.name || (T[id] ? T[id].city + ' ' + T[id].nick : (D.otherTeams[id] || ['Unknown'])[0]);
 const tAbbr = (id, y) => tSeason(id, y)?.abbr || T[id]?.abbr || (D.otherTeams[id] || ['', '?'])[1];
 const nick = id => T[id]?.nick || '';
+// The nickname a club used in a season (the season's full name if its city changed since).
+const nickIn = (id, y) => { const t = T[id], n = tName(id, y); return t && n.startsWith(t.city + ' ') ? n.slice(t.city.length + 1) : n; };
 const hasLogo = id => T[id] && D.logos.includes(T[id].logo);
 // Logo URL for a display size: the 64px or 256px copy when there is one, else the full PNG.
 const logoSrc = (f, size) => { const sz = size <= 32 ? 'sm' : size <= 160 ? 'md' : ''; return 'logos/' + (sz && D.thumbs?.[sz]?.includes(f) ? sz + '/' : '') + encodeURIComponent(f); };
@@ -674,7 +676,7 @@ function teamSeason(id, y) {
   const postTxt = r.champ ? `won the ${y} championship${lastS ? `, beating the ${tLink(lastS.t0 === +id ? lastS.t1 : lastS.t0, y)} in the ${esc(p.rounds[lastS.round])}` : ''}`
     : r.po ? (lastS ? `reached the postseason and were eliminated in the ${esc(p.rounds[lastS.round])} by the ${tLink(lastS.w, y)}` : 'reached the postseason') : 'did not reach the postseason';
   const lede = `The <b>${y} ${esc(name)} season</b> was the <a href="#team-${id}">franchise</a>'s ${ORD(nth)} season in the <a href="#season-${y}">${y} ${esc(D.league.name)}</a>. `
-    + (mgr ? `Managed by ${mgr}, the ` : 'The ') + `${esc(t.nick)} finished ${r.w}–${r.l} (${pct(r.w / g)}), ${ORD(r.pos)} in the ${dLink(r.sub, r.div, 0)} Division${r.pos > 1 ? `, ${String(r.gb).replace('.0', '')} games behind the ${tsLink(leader, y)}` : ''}. `
+    + (mgr ? `Managed by ${mgr}, the ` : 'The ') + `${esc(nickIn(id, y))} finished ${r.w}–${r.l} (${pct(r.w / g)}), ${ORD(r.pos)} in the ${dLink(r.sub, r.div, 0)} Division${r.pos > 1 ? `, ${String(r.gb).replace('.0', '')} games behind the ${tsLink(leader, y)}` : ''}. `
     + `They scored ${r.rs} runs and allowed ${r.ra}, a run differential of ${r.rs - r.ra > 0 ? '+' : ''}${r.rs - r.ra}, and ${postTxt}. `
     + [hrT && hrT[1][B.hr] ? `${pLink(hrT[0])} led the club with ${plural(hrT[1][B.hr], 'home run')}` : '', wT && wT[1][Q.w] ? `${pLink(wT[0])} with ${plural(wT[1][Q.w], 'win')}` : ''].filter(Boolean).join(' and ') + '.';
   const aw = D.awards.filter(a => a[1] === y && a[6] === +id && a[3] !== 'ring' && (a[4] === 1 || ['glove', 'slugger', 'allstar'].includes(a[3])));

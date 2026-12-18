@@ -5,13 +5,19 @@ const path = require('path');
 const di = process.argv.indexOf('--data');
 const D = JSON.parse(fs.readFileSync(di > 0 ? process.argv[di + 1] : path.join(__dirname, 'data/sbl.json'), 'utf8'));
 const P = JSON.parse(fs.readFileSync(path.join(__dirname, 'data/expansion-plan.json'), 'utf8'));
+const renames = JSON.parse(fs.readFileSync(path.join(__dirname, 'data/renames.json'), 'utf8'));
 const { waves, seasons } = P;
+// A club's last planned name, with the names before it.
+const finalName = (name, logo) => {
+  const l = renames[logo];
+  return l ? `${l[l.length - 1].city} ${l[l.length - 1].nick} (first the ${name})` : name;
+};
 const NEW = Object.fromEntries(Object.entries(P.realignment.divisions).map(([k, d]) => [k, d.name]));
 const realign = Object.fromEntries(Object.values(P.realignment.divisions).map(d => [d.name, d.clubs]));
 const cur = {};
 for (const y of Object.keys(D.seasons)) Object.assign(cur, D.seasons[y].teams);
 
-const nm = id => cur[id].name;
+const nm = id => finalName(cur[id].name, D.teams[id].logo);
 const count = y => 100 + 2 * waves.filter(w => w.year <= y).length;
 let md = `# SBL expansion plan
 
@@ -54,11 +60,13 @@ for (const s of [0, 1]) {
   for (const [k, name] of Object.entries(NEW)) {
     if (k[0] !== String(s)) continue;
     const old = realign[name].map(nm);
-    const neu = waves.flatMap(w => w.clubs.filter(c => `${c.sub}-${c.divFrom1969}` === k).map(c => w.year <= 1969 ? `${c.city} ${c.nick}` : `*${c.city} ${c.nick} (${w.year})*`));
+    const neu = waves.flatMap(w => w.clubs.filter(c => `${c.sub}-${c.divFrom1969}` === k).map(c => w.year <= 1969 ? finalName(`${c.city} ${c.nick}`, c.logo) : `*${c.city} ${c.nick} (${w.year})*`));
     md += `| ${name} | ${[...old, ...neu].join(', ')} |\n`;
   }
   md += '\n';
 }
+md += `## Name changes\n\nFrom \`data/renames.json\`: rare, and never the classic clubs.\n\n| Season | New name | Why |\n|---|---|---|\n`;
+for (const r of Object.entries(renames).filter(([k]) => k[0] !== '_').flatMap(([, l]) => l).sort((a, b) => a.year - b.year)) md += `| ${r.year} | ${r.city} ${r.nick} | ${r.why} |\n`;
 fs.writeFileSync(path.join(__dirname, 'EXPANSION.md'), md);
 console.log('wrote EXPANSION.md');
 

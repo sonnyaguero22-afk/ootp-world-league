@@ -32,7 +32,7 @@ Generated from `data/expansion-plan.json` by `node expansion.js` (edit the JSON,
 | 1901 | Brooklyn Bridegrooms (New York's second club, across the river) | Northeast | Constantinople Janissaries (Istanbul from 1930) | Mediterranean | 106 |
 | 1901 | Cincinnati Red Stockings (the first professional city returns) | Great Lakes | Hong Kong Junks | East Asia | 106 |
 | 1901 | Rio de Janeiro Cariocas (New Century wave; a Rio–São Paulo rivalry) | South America | Glasgow Thistles (New Century wave) | Atlantic Europe | 106 |
-| 1903 | Louisville Colonels | Heartland | Kobe Blue Wave (Kansai derby with Osaka) | Japan | 108 |
+| 1903 | Louisville Sluggers (the city of the Louisville Slugger bat) | Heartland | Kobe Blue Wave (Kansai derby with Osaka) | Japan | 108 |
 | 1905 | Puebla Pericos | Mexico | Valencia Ratpenats (the bat on the city's arms) | Iberia | 110 |
 | 1907 | Buffalo Bisons | Great Lakes | Hamburg Hanseatics | Central Europe | 112 |
 | 1910 | Memphis Chicks | Southeast | Adelaide Magpies | Oceania | 114 |
@@ -103,9 +103,9 @@ Clubs in each division once all 200 have joined; *italic* clubs are still to com
 
 | Division | Clubs |
 |---|---|
-| Northeast | New York Yankees, Philadelphia Phillies, Montreal Expos, Boston Red Sox, Toronto Blue Jays, Brooklyn Bridegrooms, Buffalo Bisons, Newark Peppers, *Ottawa Lynx (1991)*, *Hartford Yard Goats (2022)* |
-| Great Lakes | Detroit Tigers, Chicago White Sox, Pittsburgh Pirates, Milwaukee Brewers, Cleveland Guardians, Indianapolis Racers, Minnesota Twins, Cincinnati Red Stockings, Chicago Whales, Columbus Clippers |
-| Heartland | St. Louis Cardinals, Omaha Storm Chasers, Kansas City Royals, Nashville Sounds, New Orleans Pelicans, Oklahoma City Comets, Louisville Colonels, Memphis Chicks, Birmingham Barons, *Tulsa Drillers (1977)* |
+| Northeast | New York Yankees, Philadelphia Phillies, Montreal Expos, Boston Red Sox, Toronto Blue Jays, Brooklyn Robins (first the Brooklyn Bridegrooms), Buffalo Bisons, Newark Peppers, *Ottawa Lynx (1991)*, *Hartford Yard Goats (2022)* |
+| Great Lakes | Detroit Tigers, Chicago White Sox, Pittsburgh Pirates, Milwaukee Brewers, Cleveland Guardians, Indianapolis Racers, Minnesota Twins, Cincinnati Reds (first the Cincinnati Red Stockings), Chicago Whales, Columbus Clippers |
+| Heartland | St. Louis Cardinals, Omaha Storm Chasers, Kansas City Royals, Nashville Sounds, New Orleans Pelicans, Oklahoma City Comets, Louisville Sluggers, Memphis Chicks, Birmingham Barons, *Tulsa Drillers (1977)* |
 | Atlantic Coast | Washington Nationals, Raleigh Oaks, Charlotte Knights, Baltimore Orioles, Richmond Flying Squirrels, Miami Marlins, Tampa Bay Rays, Atlanta Braves, Jacksonville Suns, *Orlando Manatees (1993)* |
 | Southwest | Austin Bats, Dallas Rangers, Houston Astros, San Antonio Missions, Fort Worth Cats, Denver Grizzlies, Phoenix Firebirds, Salt Lake City Trappers, *Las Vegas High Rollers (1998)*, *El Paso Chihuahuas (2007)* |
 | Pacific | Seattle Mariners, Vancouver Canadians, Los Angeles Dodgers, San Diego Padres, San Francisco Giants, Hollywood Stars, Portland Beavers, Oakland Acorns, *San Jose Prunes (2013)*, *Sacramento Solons (2030)* |
@@ -120,8 +120,8 @@ Clubs in each division once all 200 have joined; *italic* clubs are still to com
 |---|---|
 | Iberia | Barcelona Blaugrana, Lisbon Caravels, Porto Dragões, Madrid Blancos, Sevilla Naranjas, Valencia Ratpenats, Madrid Gatos, *Bilbao Ironmen (1975)*, *Málaga Boquerones (2016)*, *Zaragoza Maños (2028)* |
 | Atlantic Europe | Manchester Bees, Dublin Shamrocks, London Monarchs, Paris Musketeers, Amsterdam Ajax, Glasgow Thistles, London Ravens, Liverpool Liverbirds, *Paris Gargoyles (1979)*, *Brussels Atoms (2001)* |
-| Central Europe | Zurich Gnomes, Munich Monks, Prague Golems, Berlin Bears, Vienna Emperors, Hamburg Hanseatics, Copenhagen Vikings, Stockholm Crowns, *Budapest Hussars (1991)*, *Warsaw Sirens (1995)* |
-| Mediterranean | Athens Olympians, Milan Vipers, Naples Vesuvians, Rome Gladiators, Marseille Corsairs, Constantinople Janissaries, Rome Eagles, Turin Bulls, *Lyon Canuts (1985)*, *Genoa Griffins (2025)* |
+| Central Europe | Zurich Gnomes, Munich Monks, Prague Golems, Berlin Bears, Vienna Waltz (first the Vienna Emperors), Hamburg Hanseatics, Copenhagen Vikings, Stockholm Crowns, *Budapest Hussars (1991)*, *Warsaw Sirens (1995)* |
+| Mediterranean | Athens Olympians, Milan Vipers, Naples Vesuvians, Rome Gladiators, Marseille Corsairs, Istanbul Janissaries (first the Constantinople Janissaries), Rome Eagles, Turin Bulls, *Lyon Canuts (1985)*, *Genoa Griffins (2025)* |
 | Japan | Yokohama BayStars, Tokyo Swallows, Fukuoka Hawks, Sapporo Fighters, Osaka Buffaloes, Kobe Blue Wave, Tokyo Kyojin, Nagoya Shachi, Hiroshima Carp, *Sendai Crescents (2030)* |
 | East Asia | Pyongyang Supreme Leaders, Busan Seagulls, Shanghai Dragons, Taipei Brothers, Seoul Heroes, Hong Kong Junks, Peking Phoenix, Kaohsiung Whales, *Daegu Thunder (1982)*, *Guangzhou Rams (2004)* |
 | Southeast Asia | Singapore Merlions, Jakarta Komodos, Bangkok Elephants, Manila Typhoons, Saigon Rivermen, Kuala Lumpur Harimau, *Surabaya Sharks (1977)*, *Cebu Navigators (1998)*, *Hanoi Turtles (2010)*, *Yangon Pagodas (2022)* |
@@ -129,3 +129,15 @@ Clubs in each division once all 200 have joined; *italic* clubs are still to com
 | Arabian Sea | Doha Pearls, Abu Dhabi Oryx, Dubai Falcons, Riyadh Stallions, Mumbai Monsoon, Calcutta Royal Bengals, Delhi Rajas, *Karachi Kings (1972)*, *Colombo Cobras (1988)*, *Bangalore Blasters (2013)* |
 | Oceania | Melbourne Aces, Brisbane Bandits, Sydney Blue Sox, Auckland Tuatara, Perth Heat, Adelaide Magpies, Sydney Waratahs, Wellington Gales, *Honolulu Islanders (1993)*, *Christchurch Keas (2019)* |
 
+## Name changes
+
+From `data/renames.json`: rare, and never the classic clubs.
+
+| Season | New name | Why |
+|---|---|---|
+| 1910 | Cincinnati Reds | the old name shortened, as fans and newspapers already said it |
+| 1914 | Brooklyn Robins | a new name for a new era, as the real Brooklyn club took that year |
+| 1919 | Vienna Waltz | the Habsburg monarchy fell in November 1918 and Austria became a republic |
+| 1930 | Istanbul Janissaries | the city's name became Istanbul abroad too in 1930 |
+| 1954 | Cincinnati Redlegs | the Red Scare: nobody wanted to be called a Red |
+| 1959 | Cincinnati Reds | the scare passed and the old name came back |
