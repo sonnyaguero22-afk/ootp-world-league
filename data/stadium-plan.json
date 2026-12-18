@@ -8299,5 +8299,130 @@
 "note": "new seats, scoreboard and concourses"
 }
 ]
+},
+"521": {
+"kind": "traditional",
+"events": [
+{
+"year": 1907,
+"type": "New ballpark",
+"park": "Olympic Park",
+"capacity": 4100,
+"note": "first grandstand park: at Michigan and Ferry, with a short right field and a wind off Lake Erie that turns in the sixth inning",
+"dims": {
+"lines": [330,370,410,430,400,350,300],
+"walls": [8,8,8,8,12,14,14],
+"quirk": "at Michigan and Ferry, with a short right field and a wind off Lake Erie that turns in the sixth inning"
+}
+},
+{
+"year": 1912,
+"type": "Expansion",
+"park": "Olympic Park",
+"capacity": 5600,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1920,
+"type": "New ballpark",
+"park": "Niagara Field",
+"capacity": 22800,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1935,
+"type": "Expansion",
+"park": "Niagara Field",
+"capacity": 28000,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1941,
+"type": "Lights",
+"park": "Niagara Field",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1956,
+"type": "Expansion",
+"park": "Niagara Field",
+"capacity": 32500,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1973,
+"type": "New ballpark",
+"park": "Erie County Stadium",
+"capacity": 44700,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1998,
+"type": "New ballpark",
+"park": "Elevator Alley Park",
+"capacity": 39500,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"522": {
+"kind": "mover",
+"events": [
+{
+"year": 1907,
+"type": "New ballpark",
+"park": "Heiligengeistfeld",
+"capacity": 4100,
+"note": "first grandstand park: the Holy Ghost Field by St. Pauli, shared with the Dom fair, whose rides stand beyond the outfield",
+"dims": {
+"lines": [340,375,410,430,410,375,340],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "the Holy Ghost Field by St. Pauli, shared with the Dom fair, whose rides stand beyond the outfield"
+}
+},
+{
+"year": 1914,
+"type": "New ballpark",
+"park": "Alsterstadion",
+"capacity": 23900,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1929,
+"type": "Expansion",
+"park": "Alsterstadion",
+"capacity": 29800,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1947,
+"type": "Lights",
+"park": "Alsterstadion",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1955,
+"type": "New ballpark",
+"park": "Elbstadion",
+"capacity": 45200,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1971,
+"type": "Expansion",
+"park": "Elbstadion",
+"capacity": 52900,
+"note": "an expanded upper deck"
+},
+{
+"year": 2003,
+"type": "New ballpark",
+"park": "Hanse-Hafenpark",
+"capacity": 43600,
+"note": "modern ballpark: a new home"
+}
+]
 }
 }
