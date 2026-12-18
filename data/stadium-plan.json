@@ -226,9 +226,14 @@
 {
 "year": 1906,
 "type": "New ballpark",
-"park": "Mariners Park",
+"park": "Madison Park Grounds",
 "capacity": 3900,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: at the end of the cable car line on Lake Washington; right field stops short at the lake shore behind a tall screen",
+"dims": {
+"lines": [330,370,410,435,400,350,315],
+"walls": [8,8,8,8,10,14,14],
+"quirk": "at the end of the cable car line on Lake Washington; right field stops short at the lake shore behind a tall screen"
+}
 },
 {
 "year": 1912,
@@ -1203,9 +1208,14 @@
 {
 "year": 1906,
 "type": "New ballpark",
-"park": "Comets Park",
+"park": "Colcord Park",
 "capacity": 3900,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: open prairie by the North Canadian River; the south wind blows out to left all summer",
+"dims": {
+"lines": [345,385,425,450,425,385,345],
+"walls": [6,6,6,6,6,6,6],
+"quirk": "open prairie by the North Canadian River; the south wind blows out to left all summer"
+}
 },
 {
 "year": 1911,
@@ -4322,9 +4332,14 @@
 {
 "year": 1906,
 "type": "New ballpark",
-"park": "Athens Base Ball Grounds",
+"park": "Faliro Ground",
 "capacity": 3900,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: by the sea at Faliro, at the end of the steam railway; the afternoon breeze off the gulf blows in from center",
+"dims": {
+"lines": [335,365,395,415,400,375,345],
+"walls": [7,7,7,7,7,7,7],
+"quirk": "by the sea at Faliro, at the end of the steam railway; the afternoon breeze off the gulf blows in from center"
+}
 },
 {
 "year": 1919,
@@ -5371,9 +5386,14 @@
 {
 "year": 1906,
 "type": "New ballpark",
-"park": "Gnomes-Platz",
+"park": "Hardau-Platz",
 "capacity": 3800,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: beside the Hardau cycling track; the banked track leaves the corners short and the center deep",
+"dims": {
+"lines": [320,355,395,425,405,365,330],
+"walls": [10,10,8,8,8,10,10],
+"quirk": "beside the Hardau cycling track; the banked track leaves the corners short and the center deep"
+}
 },
 {
 "year": 1914,
@@ -7051,9 +7071,14 @@
 {
 "year": 1906,
 "type": "New ballpark",
-"park": "Osaka Kyūjō",
+"park": "Tennoji Kyujo",
 "capacity": 3500,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: on the grounds of the 1903 National Industrial Exposition at Tennoji; an even outfield on the old exhibition lawns",
+"dims": {
+"lines": [330,360,390,410,390,360,330],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "on the grounds of the 1903 National Industrial Exposition at Tennoji; an even outfield on the old exhibition lawns"
+}
 },
 {
 "year": 1912,
