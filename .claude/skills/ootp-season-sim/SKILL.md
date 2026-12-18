@@ -41,8 +41,12 @@ Follow `autopilot/RESUME-PROMPT.md` and `AUTOPILOT.md`. In short:
 7. If `autopilot/SCHEDULE-TEST.md` says PENDING and Y is the season it names, follow it now, before simming Y.
 8. If `autopilot/EXPANSION-TEST.md` says PENDING and Y is the season it names, follow it now, before simming Y. If it passed and
    `autopilot/EXPANSION-1901.md` says PENDING, follow that next (Sonny approved it for the real save).
+   If `autopilot/EXPANSION-1903.md` says PENDING and Y is 1903, follow it too (Sonny approved Louisville and Kobe for the real save).
+   If `autopilot/CLASSIC-TEST.md` says PENDING and Y is the season it names, follow it too (copy of the save only).
+9. **Every season:** follow `autopilot/SCHEDULE.md` before simming Y: build Y's schedule from the plan (division games and
+   the planned season length), import it at January 20, check it, save. Never sim a season on OOTP's own schedule.
 
-Rules: only the changes in the list (no trades, signings, settings, season length or expansion, apart from what steps 7 and 8 say); if OOTP
+Rules: only the changes in the list (no trades, signings, settings, season length or expansion, apart from what steps 7 to 9 say); if OOTP
 asks for something, take the automatic or AI choice; never stop auto-play mid-season unless needed (stopping saves
 the game); the playoff format is correct, don't change it.
 

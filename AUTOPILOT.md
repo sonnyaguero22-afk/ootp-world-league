@@ -25,12 +25,20 @@ the offseason before it:
 
 `node offseason.js 1890` prints one season's list.
 
+## The schedule for each season
+
+From 1901 every season is played on our own schedule, with the planned season length and division games:
+`autopilot/SCHEDULE.md` has the steps, done each January before the season is simmed.
+
 ## Rules for the run
 
-- Only the changes in the list. No trades, signings, roster moves, settings or money decisions: the AI runs every
+- Only the changes in the list and the season's schedule. No trades, signings, roster moves, settings or money decisions: the AI runs every
   club. If OOTP stops and asks for something, take the automatic or AI choice and carry on.
-- Back up the save folder (`Strawhat Baseball League.lg`) before the first change and then every 10 seasons, next
-  to it as `Strawhat Baseball League backup <year>`. Keep the last two.
+- Back up the save folder (`Strawhat Baseball League.lg`) before the first change and then every 10 seasons, to
+  `C:\Users\sonny\SBL\ootp-backups\Strawhat Baseball League backup <year>`: outside OneDrive, which is full (Sonny,
+  2026-12-18). Never put a new backup in saved_games. Check the free space first (about 8 GB each) and compare file
+  count and size after copying. Delete no backup without Sonny's yes; if space runs short, say so in the log. To restore one, copy it back into saved_games as
+  `Strawhat Baseball League.lg`. The 1888, 1889 and 1900 backups and the December 13 copy were moved there too.
 - Keep a log in `autopilot/local/log.md` (not committed): each season's changes, anything skipped, the date OOTP
   is at, and where to pick up. Keep the click paths that work in `autopilot/local/notes.md`, so later offseasons
   go straight through.
@@ -51,7 +59,8 @@ settings, working in this repo's folder:
 >    the club's ballpark), and copy each logo file over the club's logo in the save's team logo folder. If Y has an
 >    `era` entry, change the listed modifiers in the SBL's league setup.
 > 3. Save the game, write the season's log entry, and run `.\upload-dump.ps1` (it's fine if it says nothing new).
-> 4. Go on to Y+1.
+> 4. Import and check Y's schedule as autopilot/SCHEDULE.md says, and save.
+> 5. Go on to Y+1.
 >
 > The first time, find where OOTP edits a ballpark and where the save keeps team logos (look for the current
 > file, such as washington_nationals.png, in the save folder), and write both into notes.md. Show me the first

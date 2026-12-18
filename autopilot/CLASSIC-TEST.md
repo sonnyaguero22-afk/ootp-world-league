@@ -1,4 +1,4 @@
-# World Baseball Classic test (status: PENDING, season 1902)
+# World Baseball Classic test (status: DONE 2026-12-18: works with OOTP's own schedule, not with ours; details in autopilot/local/log.md)
 
 Sonny approved this test on 2026-12-18: **on a copy of the save only**. Never add the Classic to the real save from this
 file, even if everything works: that needs Sonny's own yes. Do it at the 1902-01-15 clean point (1902 offseason entered

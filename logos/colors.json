@@ -898,5 +898,93 @@
  "wbc_aus_1904.png": [
   "#012169",
   "#E4002B"
+ ],
+ "wbc_esp_1904.png": [
+  "#AA151B",
+  "#F1BF00"
+ ],
+ "wbc_fra_1904.png": [
+  "#1D3A8A",
+  "#D22630"
+ ],
+ "wbc_pur_1904.png": [
+  "#1F6B3A",
+  "#0B2A5B"
+ ],
+ "wbc_ken_1904.png": [
+  "#A8201A",
+  "#111111"
+ ],
+ "wbc_gha_1904.png": [
+  "#C8881E",
+  "#3B1F12"
+ ],
+ "wbc_aut_1904.png": [
+  "#C8102E",
+  "#F2C230"
+ ],
+ "wbc_can_1904.png": [
+  "#C8202F",
+  "#14284B"
+ ],
+ "wbc_dom_1904.png": [
+  "#002D62",
+  "#CE1126"
+ ],
+ "wbc_ven_1904.png": [
+  "#F4C20D",
+  "#00247D"
+ ],
+ "wbc_nca_1904.png": [
+  "#1F62AE",
+  "#FFFFFF"
+ ],
+ "wbc_aru_1904.png": [
+  "#1597BB",
+  "#F6C744"
+ ],
+ "wbc_ita_1904.png": [
+  "#1C5FAA",
+  "#008C45"
+ ],
+ "wbc_ind_1904.png": [
+  "#1B2A5C",
+  "#E58A1F"
+ ],
+ "wbc_phi_1904.png": [
+  "#0038A8",
+  "#CE1126"
+ ],
+ "wbc_ned_1904.png": [
+  "#F36C21",
+  "#21468B"
+ ],
+ "wbc_tpe_1904.png": [
+  "#2B6CB0",
+  "#F2B632"
+ ],
+ "wbc_idn_1904.png": [
+  "#B3202A",
+  "#5A3517"
+ ],
+ "wbc_cze_1904.png": [
+  "#C8102E",
+  "#FFFFFF"
+ ],
+ "wbc_tha_1904.png": [
+  "#A51931",
+  "#E3B23C"
+ ],
+ "wbc_eng_1904.png": [
+  "#CE1124",
+  "#FFFFFF"
+ ],
+ "wbc_gre_1904.png": [
+  "#0D5EAF",
+  "#FFFFFF"
+ ],
+ "wbc_nzl_1904.png": [
+  "#00247D",
+  "#CC142B"
  ]
 }
