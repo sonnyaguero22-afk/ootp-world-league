@@ -32,7 +32,7 @@ Generated from `data/expansion-plan.json` by `node expansion.js` (edit the JSON,
 | 1901 | Brooklyn Bridegrooms (New York's second club, across the river) | Northeast | Constantinople Janissaries (Istanbul from 1930) | Mediterranean | 106 |
 | 1901 | Cincinnati Red Stockings (the first professional city returns) | Great Lakes | Hong Kong Junks | East Asia | 106 |
 | 1901 | Rio de Janeiro Cariocas (New Century wave; a Rio–São Paulo rivalry) | South America | Glasgow Thistles (New Century wave) | Atlantic Europe | 106 |
-| 1903 | Louisville Colonels | Heartland | Kobe Blue Wave (Kansai derby with Osaka) | Japan | 108 |
+| 1903 | Louisville Sluggers (the city of the Louisville Slugger bat) | Heartland | Kobe Blue Wave (Kansai derby with Osaka) | Japan | 108 |
 | 1905 | Puebla Pericos | Mexico | Valencia Ratpenats (the bat on the city's arms) | Iberia | 110 |
 | 1907 | Buffalo Bisons | Great Lakes | Hamburg Hanseatics | Central Europe | 112 |
 | 1909 | Rochester Lilacs (the Flower City) | Northeast | St. Petersburg Horsemen (the Bronze Horseman; Petrograd from 1914, Leningrad from 1924, St. Petersburg again from 1991) | Central Europe | 114 |
@@ -125,7 +125,7 @@ Clubs in each division once all 240 have joined; *italic* clubs are still to com
 |---|---|
 | Northeast | New York Yankees, Philadelphia Phillies, Montreal Expos, Boston Red Sox, Toronto Blue Jays, Brooklyn Robins (first the Brooklyn Bridegrooms), Buffalo Bisons, Rochester Lilacs, Newark Peppers, *Halifax Bluenoses (1984)*, *Ottawa Lynx (1991)*, *Quebec City Voltigeurs (2022)* |
 | Great Lakes | Detroit Tigers, Chicago White Sox, Pittsburgh Pirates, Milwaukee Brewers, Cleveland Guardians, Indianapolis Racers, Minnesota Twins, Cincinnati Reds (first the Cincinnati Red Stockings), Winnipeg Grain Kings, Chicago Whales, Dayton Aviators, Columbus Clippers |
-| Heartland | St. Louis Cardinals, Omaha Storm Chasers, Kansas City Royals, Nashville Sounds, New Orleans Pelicans, Oklahoma City Comets, Louisville Colonels, Memphis Chicks, Little Rock Pinnacles, Birmingham Barons, *Chattanooga Choo-Choos (1970)*, *Tulsa Drillers (1977)* |
+| Heartland | St. Louis Cardinals, Omaha Storm Chasers, Kansas City Royals, Nashville Sounds, New Orleans Pelicans, Oklahoma City Comets, Louisville Sluggers, Memphis Chicks, Little Rock Pinnacles, Birmingham Barons, *Chattanooga Choo-Choos (1970)*, *Tulsa Drillers (1977)* |
 | Atlantic Coast | Washington Nationals, Raleigh Oaks, Charlotte Knights, Baltimore Orioles, Richmond Flying Squirrels, Miami Marlins, Tampa Bay Rays, Atlanta Braves, Charleston Palmettos, Jacksonville Suns, Savannah Privateers, *Orlando Manatees (1993)* |
 | Southwest | Austin Bats, Dallas Rangers, Houston Astros, San Antonio Missions, Fort Worth Cats, Denver Grizzlies, Phoenix Firebirds, Tucson Saguaros, Salt Lake City Trappers, *Albuquerque Roadrunners (1996)*, *Las Vegas High Rollers (1998)*, *El Paso Chihuahuas (2007)* |
 | Pacific | Seattle Mariners, Vancouver Canadians, Los Angeles Dodgers, San Diego Padres, San Francisco Giants, Hollywood Stars, Portland Beavers, Edmonton Klondikers, Oakland Acorns, Calgary Broncs, *Victoria Orcas (2013)*, *Sacramento Solons (2030)* |

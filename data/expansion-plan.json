@@ -663,7 +663,8 @@
    "clubs": [
     {
      "city": "Louisville",
-     "nick": "Colonels",
+     "nick": "Sluggers",
+     "note": "the city of the Louisville Slugger bat",
      "country": "United States",
      "sub": 0,
      "div": 2,
