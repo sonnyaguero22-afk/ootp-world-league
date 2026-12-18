@@ -483,7 +483,7 @@ function season(y) {
     + h2('sl', 'Storylines') + seasonStories(y) + `<p class="muted" style="font-size:12.5px"><a href="#storylines">All-time storylines</a></p>`
     + h2('st', 'Standings') + standings(y)
     + h2('wc', 'Wild card races') + wildCards(y)
-    + h2('ps', 'Postseason') + (D.playoffs[y] ? bracketTree(y) + `<p><b><a href="#postseason-${y}">${y} postseason: every series, game and box score »</a></b></p>` : bracket(y))
+    + h2('ps', 'Postseason') + (D.playoffs[y] ? bracketTree(y) + `<p><b><a href="#postseason-${y}">${y} postseason: ${partialPO(y) ? 'the series and box scores that were kept' : 'every series, game and box score'} »</a></b></p>` : bracket(y))
     + h2('aw', 'Awards') + awardTable(y)
     + h2('ld', 'League leaders') + `<h3>Batting</h3>${leaderBoxes(y, BATSEASONS, BATSTATS, qualB, g)}<h3>Pitching</h3>${leaderBoxes(y, PITSEASONS, PITSTATS, qualP, g)}<p class="muted" style="font-size:12.5px">Rate stats need ${(3.1 * g).toFixed(0)} plate appearances or ${g} innings.</p>`
     + h2('tr', 'Trades') + `<p>${plural(trades.length, 'trade')} involving ${LG} organizations were completed in ${y}.</p>` + tradeList(trades)
@@ -861,7 +861,12 @@ document.addEventListener('click', e => { if (!e.target.closest('.search')) $('#
 
 // ---------- games: results and postseason box scores, one file per season, loaded when a page needs it ----------
 const GAMES = {};
-const loadGames = y => D.gameYears.includes(+y) ? (GAMES[y] = GAMES[y] || fetch(`games/${y}.json`).then(r => r.json()).catch(() => null)) : Promise.resolve(null);
+// hasBoxes: any box scores at all. A partial season (1871) has a few of them but no results, so it is not in D.gameYears.
+const hasBoxes = y => D.gameYears.includes(+y) || (D.boxYears || []).includes(+y);
+const partialPO = y => !!D.playoffs[y]?.partial;
+const lostRounds = y => `${num(D.playoffs[y].lost)} earlier ${D.playoffs[y].lost === 1 ? 'round' : 'rounds'}`;
+const partialNote = y => partialPO(y) ? `<p class="muted" style="font-size:13px">The results of the ${lostRounds(y)} of the ${y} postseason were not kept, nor were the season's other game results. The series shown here come from OOTP's news stories, two World Series box scores and the clubs' postseason records.</p>` : '';
+const loadGames = y => hasBoxes(y) ? (GAMES[y] = GAMES[y] || fetch(`games/${y}.json`).then(r => r.json()).catch(() => null)) : Promise.resolve(null);
 const tsLink = (id, y, short) => T[id] ? `<a class="tm" href="#team-${id}-${y}">${logo(id, 18, y)}${esc(short ? tAbbr(id, y) : tName(id, y))}</a>` : esc(tName(id, y));
 const mdStr = md => { const [m, d] = md.split('-').map(Number); return `${MONTHS[m - 1].slice(0, 3)} ${d}`; };
 const POSORD = p => p === 0 ? 99 : p === 1 ? 50 : p;
@@ -894,7 +899,8 @@ function postGames(y, onlyTeam) {
     return out.filter(x => !onlyTeam || x.gs.some(g => g.away === +onlyTeam || g.home === +onlyTeam)).map(x => {
       const [a, b] = x.s ? [x.s.t0, x.s.t1] : [x.gs[0].away, x.gs[0].home];
       const res = x.s ? ` — ${tLink(x.s.w, y)} won ${Math.max(x.s.r0, x.s.r1)}–${Math.min(x.s.r0, x.s.r1)}` : '';
-      return `<h3>${esc(x.name)}: ${tLink(a, y, true)} vs. ${tLink(b, y, true)}${res}</h3>` + x.gs.map((g, i) => `<details class="game"><summary>${gameSummary(g, y, i + 1)}</summary>${boxScore(g, y)}</details>`).join('');
+      const kept = G.partial ? `<p class="muted">Only the box scores of Games ${list(x.gs.map(g => g.no))} were kept.</p>` : '';
+      return `<h3>${esc(x.name)}: ${tLink(a, y, true)} vs. ${tLink(b, y, true)}${res}</h3>` + kept + x.gs.map((g, i) => `<details class="game"><summary>${gameSummary(g, y, g.no || i + 1)}</summary>${boxScore(g, y)}</details>`).join('');
     }).join('');
   });
 }
@@ -936,14 +942,14 @@ function teamSeason(id, y) {
   page(`${y} ${esc(name)} season`, `From the ${LG} encyclopedia`, ib + `<p class="lede">${lede}</p>` + nav
     + toc([['st', 'Standings'], ['rs', 'Regular season'], ['ps', 'Postseason'], ['ro', 'Roster and statistics'], aw.length && ['aw', 'Awards'], trades.length && ['tr', 'Transactions']].filter(Boolean))
     + h2('st', 'Standings') + divTable
-    + h2('rs', 'Regular season') + `<div id="tsg"><p class="muted">${D.gameYears.includes(y) ? 'Loading the game log…' : 'Game-by-game results are kept from ' + (D.gameYears[0] || 'the next season') + ' on.'}</p></div>`
-    + h2('ps', 'Postseason') + (r.po ? (path.length ? table(['Round', 'Opponent', 'Result'], path.map(x => { const o = x.t0 === +id ? x.t1 : x.t0, me = x.t0 === +id ? x.r0 : x.r1, them = x.t0 === +id ? x.r1 : x.r0; return tr([esc(p.rounds[x.round]), o ? tLink(o, y) : 'bye', o ? `${x.w === +id ? 'Won' : 'Lost'} ${me}–${them}` : 'Advanced']); })) : '') + (D.playoffs[y] ? `<details open><summary>The ${y} bracket</summary>${bracketTree(y, id)}<p><a href="#postseason-${y}">${y} postseason »</a></p></details>` : '') + `<div id="tsp"></div>` : `<p>The ${esc(t.nick)} did not reach the postseason.</p>`)
+    + h2('rs', 'Regular season') + `<div id="tsg"><p class="muted">${D.gameYears.includes(y) ? 'Loading the game log…' : (partialPO(y) ? `The game-by-game results of ${y} were not kept. They are kept from ` : 'Game-by-game results are kept from ') + (D.gameYears[0] || 'the next season') + ' on.'}</p></div>`
+    + h2('ps', 'Postseason') + (r.po ? (path.length ? table(['Round', 'Opponent', 'Result'], path.map(x => { const o = x.t0 === +id ? x.t1 : x.t0, me = x.t0 === +id ? x.r0 : x.r1, them = x.t0 === +id ? x.r1 : x.r0; return tr([esc(p.rounds[x.round]), o ? tLink(o, y) : 'bye', o ? `${x.w === +id ? 'Won' : 'Lost'} ${me}–${them}` : 'Advanced']); })) : partialPO(y) ? `<p>The ${esc(nickIn(id, y))} reached the postseason and went out in one of the ${lostRounds(y)}; the result was not kept.</p>` : '') + (D.playoffs[y] ? `<details open><summary>The ${y} bracket</summary>${bracketTree(y, id)}<p><a href="#postseason-${y}">${y} postseason »</a></p></details>` : '') + `<div id="tsp"></div>` : `<p>The ${esc(t.nick)} did not reach the postseason.</p>`)
       + (bpo.length || ppo.length ? `<h3>Postseason statistics</h3>${bpo.length ? batT(bpo) : ''}${ppo.length ? pitT(ppo) : ''}` : '')
     + h2('ro', 'Roster and statistics') + `<h3>Batting</h3>${batT(bat)}<h3>Pitching</h3>${pitT(pit)}`
     + (aw.length ? h2('aw', 'Awards') + `<ul>${aw.map(a => `<li>${pLink(a[0])}: ${aLink(a[3])}${a[3] === 'glove' || a[3] === 'slugger' ? ` (${POS[a[5]] || ''})` : ''}</li>`).join('')}</ul>` : '')
     + (trades.length ? h2('tr', 'Transactions') + tradeList(trades, true) : ''));
   if (D.gameYears.includes(y)) fill('tsg', loadGames(y).then(G => G ? gameLog(G, id, y) : ''));
-  if (r.po && D.gameYears.includes(y)) fill('tsp', postGames(y, id));
+  if (r.po && hasBoxes(y)) fill('tsp', postGames(y, id));
 }
 // Splits and the full game log from the season's results.
 function gameLog(G, id, y) {
@@ -1063,7 +1069,7 @@ function rivalriesIndex() {
     const named = rivalryOf(a, b);
     return tr([`<a href="#rivalry-${k}">${named ? esc(named.name) : `${esc(T[a]?.nick || '')} vs. ${esc(T[b]?.nick || '')}`}</a>`, tLink(a), tLink(b), [n], [`${wa}–${n - wa}`], [finals || ''], last ? `${last.y}, ${esc(last.round)}: ${tLink(last.w, last.y, true)}` : '']);
   };
-  page(`${LG} rivalries`, `${RIVALRIES.length} rivalries`, `<p class="lede">The great rivalries of the ${esc(D.league.name)}: division rivals, cities and nations with a rivalry of their own, and the clubs that keep meeting in October. Records are regular-season head to head${D.gameYears.length ? ` since ${D.gameYears[0]}` : ''}, and postseason series in every season.</p>`
+  page(`${LG} rivalries`, `${RIVALRIES.length} rivalries`, `<p class="lede">The great rivalries of the ${esc(D.league.name)}: division rivals, cities and nations with a rivalry of their own, and the clubs that keep meeting in October. Records are regular-season head to head${D.gameYears.length ? ` since ${D.gameYears[0]}` : ''}, and postseason series in every season${YEARS.filter(partialPO).map(y => ` (for ${y} only the last ${num(new Set(D.playoffs[y].series.map(s => s.round)).size)} rounds were kept)`).join('')}.</p>`
     + h2('rv', 'Rivalries') + table(['Rivalry', 'Club', 'Club', 'Head to head', 'Postseason meetings'], RIVALRIES.map(row))
     + `<p>Countries with several clubs also play a <a href="#derbies">national derby</a>.</p>` + h2('pp', 'Postseason rivalries') + `<p>Clubs that have met more than once in the postseason, by number of series.</p>` + (top.length ? table(['Rivalry', 'Club', 'Club', 'Series', 'Won–lost', 'Finals', 'Last meeting'], top.map(prow)) : '<p>No pair has met twice yet.</p>'));
 }
@@ -1080,7 +1086,7 @@ function poResult(id, y) {
   const r = tSeason(id, y); if (!r?.po) return '';
   if (r.champ) return '<b class="gold">Won championship</b>';
   const p = D.playoffs[y], lost = p && p.series.find(x => (x.t0 === +id || x.t1 === +id) && x.t0 && x.t1 && x.w !== +id);
-  return lost ? `Lost ${esc(p.rounds[lost.round] || 'Round ' + (lost.round + 1))} to ${tLink(lost.w, y, true)}` : 'Reached postseason';
+  return lost ? `Lost ${esc(p.rounds[lost.round] || 'Round ' + (lost.round + 1))} to ${tLink(lost.w, y, true)}` : p?.partial ? 'Lost in an earlier round (not kept)' : 'Reached postseason';
 }
 // Regular-season record of a against b, summed over every season with game data.
 const h2hTot = (a, b) => Object.values(h2hBy(+a, +b)).reduce((t, x) => [t[0] + x[0], t[1] + x[1]], [0, 0]);
@@ -1433,28 +1439,28 @@ function bracketTree(y, hl) {
   };
   const champ = fin.w;
   const heads = []; for (let r = first; r <= last; r++) heads.push(`<div style="width:${r === last ? 150 : 190}px">${esc(p.rounds[r] || 'Round ' + (r + 1))}</div>`);
-  return `<div class="btree"><div class="bheads">${heads.join('')}<div style="width:150px">Champion</div></div><div class="bn">${draw(bracketNode(p, fin)).replace(/^<div class="bn">|<\/div>$/g, '')}<div class="bchamp">${crest(champ, 64, y)}<b>${tsLink(champ, y)}</b></div></div></div>`;
+  return `<div class="btree"><div class="bheads">${heads.join('')}<div style="width:150px">Champion</div></div><div class="bn">${draw(bracketNode(p, fin)).replace(/^<div class="bn">|<\/div>$/g, '')}<div class="bchamp">${crest(champ, 64, y)}<b>${tsLink(champ, y)}</b></div></div></div>` + partialNote(y);
 }
 function postseason(y) {
   y = +y; const p = D.playoffs[y]; if (!p || !D.seasons[y]) return notFound();
-  const f = finalOf(y), teams = [...new Set(p.series.flatMap(s => [s.t0, s.t1]).filter(Boolean))], rounds = [...new Set(p.series.map(s => s.round))].sort((a, b) => a - b);
+  const f = finalOf(y), teams = p.partial ? Object.keys(D.seasons[y].teams).filter(t => D.seasons[y].teams[t].po) : [...new Set(p.series.flatMap(s => [s.t0, s.t1]).filter(Boolean))], rounds = [...new Set(p.series.map(s => s.round))].sort((a, b) => a - b);
   const sweeps = p.series.filter(s => s.t0 && s.t1 && Math.min(s.r0, s.r1) === 0 && Math.max(s.r0, s.r1) > 1).length;
   const longest = p.series.filter(s => s.t0 && s.t1 && s.bestOf && Math.max(s.r0, s.r1) + Math.min(s.r0, s.r1) === s.bestOf && s.bestOf > 1);
   const upsets = p.series.filter(s => s.t0 && s.t1).filter(s => { const l = s.w === s.t0 ? s.t1 : s.t0; return winPct(l, y) - winPct(s.w, y) > 0.1; });
-  const lede = `The <b>${y} ${esc(D.league.name)} postseason</b> was the playoff tournament of the <a href="#season-${y}">${y} season</a>. ${plural(teams.length, 'club')} played ${plural(rounds.length, 'round')}: ${list(rounds.map(r => esc(p.rounds[r] || 'Round ' + (r + 1))))}. `
+  const lede = `The <b>${y} ${esc(D.league.name)} postseason</b> was the playoff tournament of the <a href="#season-${y}">${y} season</a>. ${p.partial ? `${plural(teams.length, 'club')} qualified. Only the last ${num(rounds.length)} rounds are known, the ${list(rounds.map(r => esc(p.rounds[r])))}; the results of the ${lostRounds(y)} were not kept` : `${plural(teams.length, 'club')} played ${plural(rounds.length, 'round')}: ${list(rounds.map(r => esc(p.rounds[r] || 'Round ' + (r + 1))))}`}. `
     + (f ? `The ${tLink(f.champ, y)} won the championship, beating the ${tLink(f.loser, y)} ${f.wins} games to ${f.losses} in the ${esc(f.name)}. ` : '')
     + (longest.length ? `${cap(plural(longest.length, 'series', 'series'))} went the distance${sweeps ? `, and ${plural(sweeps, 'series', 'series')} ended in a sweep` : ''}. ` : sweeps ? `${cap(plural(sweeps, 'series', 'series'))} ended in a sweep. ` : '')
-    + (upsets.length ? `The biggest upset by regular-season record: the ${tsLink(upsets.sort((a, b) => { const g = s => { const l = s.w === s.t0 ? s.t1 : s.t0; return winPct(l, y) - winPct(s.w, y); }; return g(b) - g(a); })[0].w, y)} over the ${tsLink(upsets[0].w === upsets[0].t0 ? upsets[0].t1 : upsets[0].t0, y)}.` : '');
+    + (upsets.length ? `The biggest upset${p.partial ? ' in those rounds' : ''} by regular-season record: the ${tsLink(upsets.sort((a, b) => { const g = s => { const l = s.w === s.t0 ? s.t1 : s.t0; return winPct(l, y) - winPct(s.w, y); }; return g(b) - g(a); })[0].w, y)} over the ${tsLink(upsets[0].w === upsets[0].t0 ? upsets[0].t1 : upsets[0].t0, y)}.` : '');
   const idx = YEARS.indexOf(y), py = YEARS.slice(0, idx).filter(x => D.playoffs[x]).pop(), ny = YEARS.slice(idx + 1).find(x => D.playoffs[x]);
   page(`${y} ${D.league.name} postseason`, `<a href="#season-${y}">${y} season</a> · ${LG} postseason`, `<p class="lede">${lede}</p><p class="muted">${py ? `← <a href="#postseason-${py}">${py} postseason</a>` : ''}${ny ? `${py ? ' · ' : ''}<a href="#postseason-${ny}">${ny} postseason</a> →` : ''}</p>`
     + toc([['bt', 'Bracket'], ['rd', 'Series results'], ['gm', 'Games and box scores'], ['qt', 'Qualifiers']])
-    + (finalSeries(y) ? `<p><b>${wsLink(y, `The ${y} ${esc(finalSeries(y).name)}: the story of every game »`)}</b></p>` : '')
+    + (finalSeries(y) ? `<p><b>${wsLink(y, `The ${y} ${esc(finalSeries(y).name)}: the story of ${p.partial ? 'the games that were kept' : 'every game'} »`)}</b></p>` : '')
     + h2('bt', 'Bracket') + bracketTree(y)
-    + h2('rd', 'Series results') + rounds.slice().reverse().map(r => `<h3>${esc(p.rounds[r] || 'Round ' + (r + 1))}</h3>` + table(['Winner', '', 'Loser', 'Best of'], p.series.filter(s => s.round === r && s.t0 && s.t1).map(s => { const l = s.w === s.t0 ? s.t1 : s.t0; return tr([tsLink(s.w, y), [`${Math.max(s.r0, s.r1)}–${Math.min(s.r0, s.r1)}`], tsLink(l, y), [s.bestOf || '']]); }))).join('')
-    + h2('gm', 'Games and box scores') + `<div id="psg"><p class="muted">${D.gameYears.includes(y) ? 'Loading box scores…' : 'Box scores are kept from ' + (D.gameYears[0] || 'the next season') + ' on.'}</p></div>`
+    + h2('rd', 'Series results') + rounds.slice().reverse().map(r => `<h3>${esc(p.rounds[r] || 'Round ' + (r + 1))}</h3>` + table(['Winner', '', 'Loser', 'Best of', ...(p.partial ? ['Last game', 'Series MVP'] : [])], p.series.filter(s => s.round === r && s.t0 && s.t1).map(s => { const l = s.w === s.t0 ? s.t1 : s.t0; return tr([tsLink(s.w, y), [`${Math.max(s.r0, s.r1)}–${Math.min(s.r0, s.r1)}`], tsLink(l, y), [s.bestOf || ''], ...(p.partial ? [[s.clinch ? s.clinch.join('–') : '—'], s.mvp ? pLink(s.mvp) : '—'] : [])]); }))).join('')
+    + h2('gm', 'Games and box scores') + `<div id="psg"><p class="muted">${hasBoxes(y) ? 'Loading box scores…' : 'Box scores are kept from ' + (D.gameYears[0] || 'the next season') + ' on.'}</p></div>`
     + h2('qt', 'Qualifiers') + table(['Club', 'Record', 'Division', 'Went out in'], teams.sort((a, b) => winPct(b, y) - winPct(a, y)).map(t => { const r = tSeason(t, y); return tr([tsLink(t, y), [`${r.w}–${r.l}`], `${dLink(r.sub, r.div, 18)} (${ORD(r.pos)})`, poResult(t, y)], r.champ ? 'champ' : ''); }))
     + h2('sa', 'See also') + `<ul><li><a href="#season-${y}">${y} ${LG} season</a></li><li><a href="#champions">List of ${LG} champions</a></li></ul>`);
-  if (D.gameYears.includes(y)) fill('psg', postGames(y).then(h => h.replace(/<h3>/g, '<h4>').replace(/<\/h3>/g, '</h4>')));
+  if (hasBoxes(y)) fill('psg', postGames(y).then(h => h.replace(/<h3>/g, '<h4>').replace(/<\/h3>/g, '</h4>')));
 }
 
 // ---------- the map: club territories, shaded ----------
@@ -1900,7 +1906,7 @@ function gameStory(g, y, k, wins) {
   const half = (s, i) => `${s ? 'bottom' : 'top'} of the ${ORD(i + 1)}`;
   const walkoff = w === g.home && (+(g.line[1][n - 1] || 0)) > 0 && (g.rh - (+(g.line[1][n - 1] || 0))) <= g.ra;
   const verb = lo === 0 ? 'shut out' : margin >= 6 ? 'routed' : margin === 1 ? 'edged' : 'beat';
-  const park = T[g.home]?.park, s = [];
+  const park = g.park || T[g.home]?.park, s = [];
   s.push(`Played on ${dateStr(y + '-' + +g.date.split('-')[0] + '-' + +g.date.split('-')[1])} at ${esc(park || 'the home park')} in ${esc(T[g.home]?.city || '')}${g.att ? ` before ${g.att.toLocaleString()} fans` : ''}, Game ${k} went to the ${tsLink(w, y)}, who ${verb} the ${tsLink(l, y)} ${hi}–${lo}${n > 9 ? ` in ${n} innings` : ''}.`);
   if (first) s.push(`The ${esc(nick(first.team))} struck first with ${plural(first.r, 'run')} in the ${half(first.side, first.i)}${big.r >= 3 && (big.i !== first.i || big.side !== first.side) ? (big.team === first.team ? `, then added ${plural(big.r, 'run')} in the ${half(big.side, big.i)}` : `, and the ${esc(nick(big.team))} had the big inning, ${plural(big.r, 'run')} in the ${half(big.side, big.i)}`) : ''}.`);
   if (deficit >= 2) s.push(`The ${esc(nick(w))} came back from ${plural(deficit, 'run')} down.`);
@@ -1909,7 +1915,7 @@ function gameStory(g, y, k, wins) {
   // Stars at the plate: the best line on each side.
   const score = b => b[4] + b[6] + 2 * b[7] + 3 * b[8] + b[5] + b[3] * 0.5;
   const star = t => (g.bat[t] || []).slice().sort((x, z) => score(z) - score(x))[0];
-  const bl = b => `${pLink(b[0])} went ${b[4]}-for-${b[2]}${b[8] ? ` with ${b[8] > 1 ? num(b[8]) + ' home runs' : 'a home run'}` : b[7] ? ' with a triple' : b[6] > 1 ? ` with ${num(b[6])} doubles` : ''}${b[5] ? `${b[8] || b[7] || b[6] > 1 ? ' and' : ' with'} ${b[5]} RBI` : ''}`;
+  const bl = b => `${pLink(b[0])} went ${b[4]}-for-${b[2]}${b[8] ? ` with ${b[8] > 1 ? num(b[8]) + ' home runs' : 'a home run'}` : b[7] ? ` with ${b[7] > 1 ? num(b[7]) + ' triples' : 'a triple'}` : b[6] > 1 ? ` with ${num(b[6])} doubles` : ''}${b[5] ? `${b[8] || b[7] || b[6] > 1 ? ' and' : ' with'} ${b[5]} RBI` : ''}`;
   const sw = star(w), sl = star(l);
   if (sw && score(sw) >= 3) s.push(`For the ${esc(nick(w))}, ${bl(sw)}${sl && score(sl) >= 4 ? `; for the ${esc(nick(l))}, ${bl(sl)}` : ''}.`);
   // On the mound.
@@ -1946,40 +1952,42 @@ function worldSeries(y) {
   page(`${y} ${esc(name)}`, `${yLink(y)} season · <a href="#ws">All ${LG} championship series</a>`, ib + `<p class="lede">${lede}</p>`
     + toc([['bg', 'Background'], ['sm', 'Summary'], ['gm', 'Matchups'], ['cl', 'Composite line score'], ['st', 'Series statistics'], ['af', 'Aftermath']])
     + h2('bg', 'Background') + `<p>${bg.join('</p><p>')}</p>` + (hh ? `<p>The clubs met ${plural(hh[0] + hh[1], 'time')} in the ${y} regular season; the ${esc(nick(w))} won ${hh[0]} of those games.</p>` : '')
-    + h2('sm', 'Summary') + `<div id="wssum"><p class="muted">${D.gameYears.includes(y) ? 'Loading the games…' : `Box scores are kept from ${D.gameYears[0] || 'a later season'} on.`}</p></div>`
+    + h2('sm', 'Summary') + `<div id="wssum"><p class="muted">${hasBoxes(y) ? 'Loading the games…' : `Box scores are kept from ${D.gameYears[0] || 'a later season'} on.`}</p></div>`
     + h2('gm', 'Matchups') + `<div id="wsgames"></div>`
     + h2('cl', 'Composite line score') + `<div id="wscl"></div>`
     + h2('st', 'Series statistics') + `<div id="wsst"></div>`
     + h2('af', 'Aftermath') + `<p>${after.join(' ')}</p>`
     + h2('sa', 'See also') + `<ul><li><a href="#postseason-${y}">${y} ${LG} postseason</a></li><li><a href="#season-${y}">${y} ${LG} season</a></li>${riv || prior.length ? `<li><a href="#rivalry-${Math.min(w, l)}-${Math.max(w, l)}">${riv ? esc(riv.name) : `${esc(nick(w))}–${esc(nick(l))} rivalry`}</a></li>` : ''}<li><a href="#ws">List of ${LG} championship series</a></li></ul>`);
-  if (!D.gameYears.includes(y)) { ['wsdates', 'wsatt', 'wsstar'].forEach(i => { const e = document.getElementById(i); if (e) e.textContent = '—'; }); return; }
+  if (!hasBoxes(y)) { ['wsdates', 'wsatt', 'wsstar'].forEach(i => { const e = document.getElementById(i); if (e) e.textContent = '—'; }); return; }
   loadGames(y).then(G => {
     if (!G || !document.getElementById('wssum')) return;
     const gs = G.post.filter(g => (g.away === s.t0 && g.home === s.t1) || (g.away === s.t1 && g.home === s.t0)).sort((a, b) => a.date.localeCompare(b.date) || a.id - b.id);
     if (!gs.length) { $('#wssum').innerHTML = '<p>The games were not recorded.</p>'; return; }
-    const wins = {};
-    $('#wssum').innerHTML = table(['Game', 'Date', 'Score', 'Location', 'Attendance'], gs.map((g, i) => tr([[i + 1], mdStr(g.date), `${tsLink(g.away, y, true)} ${g.ra}, ${tsLink(g.home, y, true)} ${g.rh}${g.inn > 9 ? ` (${g.inn})` : ''}`, esc(T[g.home]?.park || ''), [g.att ? g.att.toLocaleString() : '']])));
-    $('#wsgames').innerHTML = gs.map((g, i) => `<h3 id="g${i + 1}">Game ${i + 1}</h3><p>${gameStory(g, y, i + 1, wins)}</p><details class="game"><summary>Box score</summary>${boxScore(g, y)}</details>`).join('');
+    // A partial series (1871): number the games kept, and start the tally from the ones before them.
+    const part = G.partial, wins = {}, kept = part ? `Games ${list(gs.map(g => g.no))}` : '';
+    if (part) [w, l].forEach(t => { wins[t] = (t === w ? ww : lw) - gs.filter(g => (g.ra > g.rh ? g.away : g.home) === t).length; });
+    $('#wssum').innerHTML = (part ? `<p>The ${esc(nick(w))} won the series in ${num(ww + lw)} games, but only the box scores of ${kept} were kept. The ${ww}–${lw} result is worked out from OOTP's records: each club's postseason wins and losses, less the earlier rounds.${(s.other || []).map(o => ` One earlier game is known from a news story: ${pLink(o.wp)} shut out the ${esc(nick(o.l))} ${o.rw}–${o.rl} on ${plural(o.h, 'hit')}, with ${plural(o.k, 'strikeout')} and ${plural(o.bb, 'walk')}. Its place in the series was not recorded.`).join('')}</p>` : '') + table(['Game', 'Date', 'Score', 'Location', 'Attendance'], gs.map((g, i) => tr([[g.no || i + 1], mdStr(g.date), `${tsLink(g.away, y, true)} ${g.ra}, ${tsLink(g.home, y, true)} ${g.rh}${g.inn > 9 ? ` (${g.inn})` : ''}`, esc(g.park || T[g.home]?.park || ''), [g.att ? g.att.toLocaleString() : '']])));
+    $('#wsgames').innerHTML = gs.map((g, i) => `<h3 id="g${g.no || i + 1}">Game ${g.no || i + 1}</h3><p>${gameStory(g, y, g.no || i + 1, wins)}</p><details class="game"><summary>Box score</summary>${boxScore(g, y)}</details>`).join('');
     // Composite line score, by club.
     const inn = Math.max(...gs.map(g => g.inn || 9)), comp = t => { const row = Array(inn).fill(0); let R = 0, H = 0, E = 0; gs.forEach(g => { const side = g.away === t ? 0 : 1; (g.line[side] || []).forEach((v, i) => { row[i] += +(v || 0); }); R += side ? g.rh : g.ra; H += side ? g.hh : g.ha; E += side ? g.eh : g.ea; }); return tr([tLink(t, y, true), ...row.map(v => [v]), [`<b>${R}</b>`], [H], [E]]); };
-    $('#wscl').innerHTML = table(['Team', ...Array.from({ length: inn }, (_, i) => String(i + 1)), 'R', 'H', 'E'], [comp(s.t0), comp(s.t1)], 'linescore') + `<p class="muted" style="font-size:12.5px">Total attendance: ${sum(gs, g => g.att || 0).toLocaleString()}</p>`;
+    $('#wscl').innerHTML = (part ? `<p class="muted">${kept} only.</p>` : '') + table(['Team', ...Array.from({ length: inn }, (_, i) => String(i + 1)), 'R', 'H', 'E'], [comp(s.t0), comp(s.t1)], 'linescore') + `<p class="muted" style="font-size:12.5px">Total attendance${part ? ` in ${kept}` : ''}: ${sum(gs, g => g.att || 0).toLocaleString()}</p>`;
     // Series statistics and the star, by the numbers.
     const bat = {}, pit = {};
     gs.forEach(g => { Object.entries(g.bat).forEach(([t, rs]) => rs.forEach(b => { const x = bat[b[0]] = bat[b[0]] || { t: +t, ab: 0, r: 0, h: 0, rbi: 0, d: 0, tr: 0, hr: 0, bb: 0, so: 0, sb: 0, g: 0 }; x.g++; ['ab', 'r', 'h', 'rbi', 'd', 'tr', 'hr', 'bb', 'so', 'sb'].forEach((k2, i) => { x[k2] += b[i + 2]; }); })); Object.entries(g.pit).forEach(([t, rs]) => rs.forEach(q => { const x = pit[q[0]] = pit[q[0]] || { t: +t, g: 0, outs: 0, h: 0, r: 0, er: 0, bb: 0, k: 0, hr: 0, w: 0, l: 0, sv: 0 }; x.g++; ['outs', 'h', 'r', 'er', 'bb', 'k', 'hr'].forEach((k2, i) => { x[k2] += q[i + 1]; }); if (q[8] === 'W') x.w++; if (q[8] === 'L') x.l++; if (q[8] === 'S') x.sv++; })); });
     const tb = x => x.h + x.d + 2 * x.tr + 3 * x.hr, bs = x => tb(x) + x.r + x.rbi + x.bb + x.sb, ps = x => x.outs / 3 * 1.5 + x.k - 2 * x.er + 3 * x.w;
     const cand = [...Object.entries(bat).map(([id, x]) => ({ id, x, v: bs(x), kind: 'b' })), ...Object.entries(pit).map(([id, x]) => ({ id, x, v: ps(x), kind: 'p' }))].filter(c => c.x.t === w).sort((a, b) => b.v - a.v);
-    const top = cand[0], starTxt = top ? (top.kind === 'b' ? `${top.x.h}-for-${top.x.ab}, ${top.x.hr} HR, ${top.x.rbi} RBI` : `${top.x.w}–${top.x.l}, ${ip(top.x.outs)} IP, ${f2(top.x.er * 27 / Math.max(top.x.outs, 1))} ERA`) : '';
+    const top = part ? null : cand[0], starTxt = top ? (top.kind === 'b' ? `${top.x.h}-for-${top.x.ab}, ${top.x.hr} HR, ${top.x.rbi} RBI` : `${top.x.w}–${top.x.l}, ${ip(top.x.outs)} IP, ${f2(top.x.er * 27 / Math.max(top.x.outs, 1))} ERA`) : '';
     const set = (i, h) => { const e = document.getElementById(i); if (e) e.innerHTML = h; };
-    set('wsdates', `${mdStr(gs[0].date)} – ${mdStr(gs[gs.length - 1].date)}, ${y}`); set('wsatt', sum(gs, g => g.att || 0).toLocaleString()); set('wsstar', top ? `${pLink(top.id)}<br><span class="muted">${starTxt}</span>` : '—');
+    set('wsdates', part ? `Ended ${mdStr(gs[gs.length - 1].date)}, ${y}` : `${mdStr(gs[0].date)} – ${mdStr(gs[gs.length - 1].date)}, ${y}`); set('wsatt', sum(gs, g => g.att || 0).toLocaleString() + (part ? `<br><span class="muted">${kept} only</span>` : '')); set('wsstar', part ? 'Not recorded' : top ? `${pLink(top.id)}<br><span class="muted">${starTxt}</span>` : '—');
     const bt = Object.entries(bat).sort((a, b) => b[1].t - a[1].t || bs(b[1]) - bs(a[1])).filter(([, x]) => x.ab > 0);
-    $('#wsst').innerHTML = (top ? `<p><b>Star of the series, by the numbers:</b> ${pLink(top.id)} of the ${tLink(w, y)} (${starTxt}). The site picks the star from the box scores (total bases, runs, RBI and walks for hitters; innings, strikeouts, wins and earned runs for pitchers), since OOTP names no series MVP.</p>` : '')
+    $('#wsst').innerHTML = (top ? `<p><b>Star of the series, by the numbers:</b> ${pLink(top.id)} of the ${tLink(w, y)} (${starTxt}). The site picks the star from the box scores (total bases, runs, RBI and walks for hitters; innings, strikeouts, wins and earned runs for pitchers), since OOTP names no series MVP.</p>` : part ? `<p class="muted">${kept} only, so no star of the series is picked.</p>` : '')
       + `<h3>Batting</h3>` + table(['Player', 'Team', 'G', 'AB', 'R', 'H', '2B', '3B', 'HR', 'RBI', 'BB', 'SO', 'AVG'], bt.map(([id, x]) => tr([pLink(id), tLink(x.t, y, true), [x.g], [x.ab], [x.r], [x.h], [x.d], [x.tr], [x.hr], [x.rbi], [x.bb], [x.so], [pct(x.h / x.ab)]])), 'box')
       + `<h3>Pitching</h3>` + table(['Player', 'Team', 'G', 'W', 'L', 'SV', 'IP', 'H', 'R', 'ER', 'BB', 'SO', 'ERA'], Object.entries(pit).sort((a, b) => b[1].t - a[1].t || b[1].outs - a[1].outs).map(([id, x]) => tr([pLink(id), tLink(x.t, y, true), [x.g], [x.w], [x.l], [x.sv], [ip(x.outs)], [x.h], [x.r], [x.er], [x.bb], [x.k], [x.outs ? f2(x.er * 27 / x.outs) : '—']])), 'box');
   });
 }
 function wsIndex() {
   const app = {}; WS_YEARS.forEach(y => { const f = finalSeries(y); [f.w, f.l].forEach(t => { const a = app[t] = app[t] || { n: 0, w: 0, ys: [] }; a.n++; a.ys.push(y); if (t === f.w) a.w++; }); });
-  page(`${LG} championship series`, `Every final, ${WS_YEARS[0]}–${WS_YEARS[WS_YEARS.length - 1]}`, `<p class="lede">The last round of each ${LG} postseason decides the champion; since the league's earliest seasons it has been called the ${esc(finalSeries(LAST)?.name || 'World Series')}. Each one has its own page, with the story of every game written from the box scores.</p>`
+  page(`${LG} championship series`, `Every final, ${WS_YEARS[0]}–${WS_YEARS[WS_YEARS.length - 1]}`, `<p class="lede">The last round of each ${LG} postseason decides the champion; since the league's earliest seasons it has been called the ${esc(finalSeries(LAST)?.name || 'World Series')}. Each one has its own page, with the story of every game written from the box scores${WS_YEARS.filter(partialPO).map(y => ` (for ${y}, of the games whose box scores were kept)`).join('')}.</p>`
     + table(['Season', 'Champion', 'Result', 'Runner-up', 'Series'], WS_YEARS.slice().reverse().map(y => { const f = finalSeries(y); return tr([yLink(y), tsLink(f.w, y), [`${f.ww}–${f.lw}`], tsLink(f.l, y), wsLink(y)]); }))
     + h2('ap', 'Appearances by club') + table(['Club', 'Appearances', 'Won', 'Lost', 'Seasons'], Object.entries(app).sort((a, b) => b[1].w - a[1].w || b[1].n - a[1].n).map(([t, a]) => tr([tLink(t), [a.n], [a.w], [a.n - a.w], a.ys.map(y => wsLink(y, String(y))).join(', ')]))));
 }

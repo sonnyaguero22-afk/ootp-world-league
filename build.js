@@ -38,11 +38,14 @@ D.logoAbout = fs.existsSync(la) ? JSON.parse(fs.readFileSync(la, 'utf8')) : {};
 // Games: each season's file (results and postseason box scores) is copied for the pages to load when
 // opened; head-to-head records are summed here for the rivalry pages. Key "a-b" with a < b, value [a's wins, b's wins].
 const gDir = path.join(ROOT, 'data', 'games');
-D.h2h = {}; D.gameYears = [];
+// A partial season (1871: two World Series box scores saved from OOTP's news, no results) goes in D.boxYears only,
+// never in the head-to-head records, streaks, tiebreakers or division share.
+D.h2h = {}; D.gameYears = []; D.boxYears = [];
 fs.mkdirSync(path.join(PUB, 'games'), { recursive: true });
 if (fs.existsSync(gDir)) fs.readdirSync(gDir).filter(f => f.endsWith('.json')).forEach(f => {
   const g = JSON.parse(fs.readFileSync(path.join(gDir, f), 'utf8'));
   fs.copyFileSync(path.join(gDir, f), path.join(PUB, 'games', f));
+  if (g.partial) { D.boxYears.push(g.year); return; }
   const h = D.h2h[g.year] = {};
   g.reg.forEach(([, , a, b, ra, rb]) => {
     if (ra === rb) return;
