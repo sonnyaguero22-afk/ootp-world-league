@@ -106,6 +106,17 @@ read('team_history', r => r.league_id === LEAGUE).forEach(h => {
   };
 });
 
+// Managers of the farm clubs, every season OOTP keeps (team_history holds all four leagues):
+// { coach: [[year, team, level, w, l, finish], ...] }, for managers' and player-managers' pages.
+const farmRec = Object.fromEntries(read('team_history_record', r => r.league_id !== LEAGUE).map(r => [r.team_id + '-' + r.year, r]));
+const LEVELS = { 201: 2, 202: 3, 203: 4 };
+const mgrFarm = {};
+read('team_history', r => LEVELS[r.league_id] && n(r.manager_id) > 0).forEach(h => {
+  const r = farmRec[h.team_id + '-' + h.year] || {};
+  (mgrFarm[h.manager_id] ||= []).push([n(h.year), n(h.team_id), LEVELS[h.league_id], n(r.w), n(r.l), n(h.position_in_division)]);
+});
+Object.values(mgrFarm).forEach(l => l.sort((a, b) => a[0] - b[0]));
+
 // League-wide awards per season and sub-league (MVP, Cy Young, Rookie, Great Glove by position).
 read('league_history', r => r.league_id === LEAGUE).forEach(h => {
   const s = seasons[h.year]; if (!s) return;
@@ -251,7 +262,7 @@ Object.keys(teams).forEach(id => { if (!Object.values(seasons).some(s => s.teams
 const data = {
   league: { name: league.name, abbr: league.abbr, logo: league.logo_file_name, year, games: n(league.rules_schedule_games_per_team),
     awardNames: { mvp: league.mvp_award_name, cy: league.pitcher_award_name, roy: league.rookie_award_name, glove: league.defense_award_name } },
-  subs, divs, teams, otherTeams, seasons, managers, players, bat, pit, awards, allstars, cities, nations, trades, fin, parks: ballparks, salary, contracts,
+  subs, divs, teams, otherTeams, seasons, managers, players, bat, pit, awards, allstars, cities, nations, trades, fin, parks: ballparks, salary, contracts, mgrFarm,
 };
 fs.mkdirSync(OUT, { recursive: true });
 fs.writeFileSync(path.join(OUT, 'sbl.json'), JSON.stringify(data));
@@ -260,6 +271,8 @@ fs.writeFileSync(path.join(OUT, 'sbl.json'), JSON.stringify(data));
 const parkYear = path.join(OUT, 'parks', year + '.json');
 fs.mkdirSync(path.dirname(parkYear), { recursive: true });
 fs.writeFileSync(parkYear, JSON.stringify({ year, parks: Object.fromEntries(Object.entries(ballparks).filter(([, b]) => b.team).map(([k, b]) => [b.team, [+k, b.name, b.cap, b.turf, b.dist, b.wall]])) }));
+// Each season's coaching staffs (staff.js), since OOTP exports only current jobs.
+require('./staff')(coachRows, year, OUT);
 // The season's games: every result, and a box score for each postseason game (saved once per season).
 const saved = require('./games').saveGames(SRC, OUT);
 if (saved) console.log(`saved games ${saved.year}: ${saved.reg} regular season, ${saved.post} postseason`);
