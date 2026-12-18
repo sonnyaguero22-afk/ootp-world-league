@@ -1203,14 +1203,19 @@
 {
 "year": 1899,
 "type": "New ballpark",
-"park": "Campo de La Habana",
+"park": "Almendares Park",
 "capacity": 3900,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: by the Almendares river next to the Quinta de los Molinos gardens; a deep, palm-lined outfield",
+"dims": {
+"lines": [340,385,420,440,415,380,340],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "by the Almendares river next to the Quinta de los Molinos gardens; a deep, palm-lined outfield"
+}
 },
 {
 "year": 1904,
 "type": "Expansion",
-"park": "Campo de La Habana",
+"park": "Almendares Park",
 "capacity": 4400,
 "note": "an expanded upper deck"
 },
@@ -3468,14 +3473,19 @@
 {
 "year": 1899,
 "type": "New ballpark",
-"park": "San Francisco Base Ball Grounds",
+"park": "Recreation Park",
 "capacity": 3800,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: at Eighth and Harrison; the cold wind off the bay knocks down fly balls, and right field is short",
+"dims": {
+"lines": [320,365,400,420,390,345,300],
+"walls": [10,10,10,10,12,14,14],
+"quirk": "at Eighth and Harrison; the cold wind off the bay knocks down fly balls, and right field is short"
+}
 },
 {
 "year": 1907,
 "type": "Expansion",
-"park": "San Francisco Base Ball Grounds",
+"park": "Recreation Park",
 "capacity": 4300,
 "note": "a second deck over the grandstand"
 },
@@ -6010,14 +6020,19 @@
 {
 "year": 1899,
 "type": "New ballpark",
-"park": "Dubai Base Ball Grounds",
+"park": "Al-Shindagha Ground",
 "capacity": 3900,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: on the Shindagha spit at the mouth of the Creek; dhows ride at anchor beyond left field",
+"dims": {
+"lines": [320,360,400,420,410,375,345],
+"walls": [10,8,8,8,8,8,8],
+"quirk": "on the Shindagha spit at the mouth of the Creek; dhows ride at anchor beyond left field"
+}
 },
 {
 "year": 1910,
 "type": "Expansion",
-"park": "Dubai Base Ball Grounds",
+"park": "Al-Shindagha Ground",
 "capacity": 5100,
 "note": "new bleachers in the outfield"
 },
@@ -7253,21 +7268,26 @@
 {
 "year": 1899,
 "type": "New ballpark",
-"park": "Johannesburg Base Ball Grounds",
+"park": "Wanderers Ground",
 "capacity": 3300,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: on the Wanderers' grounds by Park Station; at 5,750 feet the ball flies",
+"dims": {
+"lines": [340,380,410,430,410,380,340],
+"walls": [6,6,6,6,6,6,6],
+"quirk": "on the Wanderers' grounds by Park Station; at 5,750 feet the ball flies"
+}
 },
 {
 "year": 1908,
 "type": "Expansion",
-"park": "Johannesburg Base Ball Grounds",
+"park": "Wanderers Ground",
 "capacity": 4100,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1913,
 "type": "Expansion",
-"park": "Johannesburg Base Ball Grounds",
+"park": "Wanderers Ground",
 "capacity": 5300,
 "note": "new bleachers in the outfield"
 },
