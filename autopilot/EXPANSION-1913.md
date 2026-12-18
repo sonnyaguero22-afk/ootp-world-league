@@ -30,7 +30,7 @@ two clubs join in 1913. Do it as for 1903 (`EXPANSION-1903.md`, and `autopilot/l
 - Farm clubs: AAA Dundee Jutes; AA Stirling Wallaces; A Kirkcaldy Potters
 - Ballpark: Powderhall Park, capacity 22400; distances 320/355/395/415/405/380/350; walls 12/12/10/8/8/8/8
 
-## Glasgow's AAA club (ask first)
+## Glasgow's AAA club (approved)
 
 Glasgow's AAA club is the Edinburgh Reekies, so Edinburgh would hold two clubs. The plan is to move it to Ayr as the Ayr Bards (Robert Burns's
-town) before this wave. Do it only if Sonny's yes is written here: **NOT YET**. Without it, leave the Reekies as they are and go on.
+town) before this wave. **Sonny said yes on 2026-12-18.** City Ayr, nickname Bards; keep the same club, level and players.
