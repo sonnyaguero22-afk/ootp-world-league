@@ -77,8 +77,10 @@ function allStar(src) {
   if (!g) return null;
   const md = d => d.split('-').slice(1).map(x => x.padStart(2, '0')).join('-');
   const teams = read(src, 'teams');
-  const park = teams.find(t => t.team_id === g.home_team)?.park_id;
-  const host = teams.find(t => t.park_id === park && t.league_id === LEAGUE && +t.team_id < 400);
+  // The export does not say where it was played: data/allstar-hosts.json does.
+  const hostId = JSON.parse(fs.readFileSync(path.join(__dirname, 'data', 'allstar-hosts.json'), 'utf8'))[g.date.split('-')[0]];
+  const host = teams.find(t => +t.team_id === hostId);
+  if (!host) console.log(`${process.env.GITHUB_ACTIONS ? '::warning::' : ''}All-Star host of ${g.date.split('-')[0]} missing from data/allstar-hosts.json`);
   const line = [[], []];
   read(src, 'games_score', r => r.game_id === g.game_id).forEach(r => { line[n(r.team)][n(r.inning) - 1] = n(r.score); });
   const pit = {};

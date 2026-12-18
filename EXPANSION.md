@@ -101,7 +101,7 @@ Generated from `data/expansion-plan.json` by `node expansion.js` (edit the JSON,
 | 2019 | Quito Cóndores | Andes | Christchurch Keas | Oceania | 232 |
 | 2022 | Quebec City Voltigeurs (a Quebec derby with Montreal) | Northeast | Yangon Pagodas | Southeast Asia | 234 |
 | 2025 | Kingston Doctorbirds (Jamaica's national bird) | Caribbean | Tunis Carthaginians (Carthage lies beside the city; an old enemy for Rome) | Mediterranean | 236 |
-| 2028 | Córdoba Serranos | Southern Cone | Praia Mornas (the islands' own music) | Western Seas | 238 |
+| 2028 | Córdoba Serranos | Southern Cone | Praia Mornas (the islands' own music) | Africa | 238 |
 | 2030 | Anchorage Midnight Suns (the summer solstice, when Alaska plays ball at midnight without lights) | Pacific | Sendai Crescents (Date Masamune's crescent) | Japan | 240 |
 
 ## Clubs ready to add
@@ -152,14 +152,14 @@ Clubs in each division once all 240 have joined; *italic* clubs are still to com
 
 | Division | Clubs |
 |---|---|
-| Western Seas | Barcelona Blaugrana, Lisbon Caravels, Porto Dragões, Madrid Blancos, Sevilla Naranjas, Valencia Ratpenats, Bordeaux Vignerons, Madrid Gatos, Algiers Fennecs, *Bilbao Ironmen (1975)*, *Reykjavík Puffins (2016)*, *Praia Mornas (2028)* |
+| Western Seas | Barcelona Blaugrana, Lisbon Caravels, Porto Dragões, Madrid Blancos, Sevilla Naranjas, Valencia Ratpenats, Bordeaux Vignerons, Madrid Gatos, Casablanca Atlas, Algiers Fennecs, *Bilbao Ironmen (1975)*, *Reykjavík Puffins (2016)* |
 | Atlantic Europe | Manchester Bees, Dublin Shamrocks, London Monarchs, Paris Musketeers, Amsterdam Ajax, Glasgow Thistles, Edinburgh Unicorns, London Ravens, Cologne Heinzels, Liverpool Liverbirds, *Paris Gargoyles (1979)*, *Brussels Atoms (2001)* |
 | Central Europe | Zurich Gnomes, Munich Monks, Prague Golems, Berlin Bears, Vienna Waltz (first the Vienna Emperors), Hamburg Hanseatics, St. Petersburg Horsemen, Copenhagen Vikings, Stockholm Crowns, *Moscow Cosmonauts (1990)*, *Budapest Hussars (1991)*, *Warsaw Sirens (1995)* |
 | Mediterranean | Athens Olympians, Milan Vipers, Naples Vesuvians, Rome Gladiators, Marseille Corsairs, Istanbul Janissaries (first the Constantinople Janissaries), Rome Eagles, Belgrade Wolves, Tel Aviv Sabras, Turin Bulls, *Lyon Canuts (1985)*, *Tunis Carthaginians (2025)* |
 | Japan | Yokohama BayStars, Tokyo Swallows, Fukuoka Hawks, Sapporo Fighters, Osaka Buffaloes, Kobe Blue Wave, Tokyo Kyojin, Shizuoka Fujiyamas, Nagoya Shachi, Hiroshima Carp, *Matsuyama Mandarins (1977)*, *Sendai Crescents (2030)* |
 | East Asia | Pyongyang Supreme Leaders, Busan Seagulls, Shanghai Dragons, Taipei Brothers, Seoul Heroes, Hong Kong Junks, Peking Phoenix, Kaohsiung Whales, *Daegu Thunder (1982)*, *Chengdu Pandas (1984)*, *Ulaanbaatar Khans (1996)*, *Guangzhou Rams (2004)* |
 | Southeast Asia | Singapore Merlions, Jakarta Komodos, Bangkok Elephants, Manila Typhoons, Saigon Rivermen, Kuala Lumpur Harimau, Surabaya Sharks, Davao Durians, *Cebu Navigators (1998)*, *Phnom Penh Nagas (2005)*, *Hanoi Turtles (2010)*, *Yangon Pagodas (2022)* |
-| Africa | Cape Town Penguins, Accra Black Stars, Lagos Lions, Nairobi Runners, Johannesburg Goldminers, Cairo Pharaohs, Dakar Baobabs, Casablanca Atlas, Léopoldville Leopards, Abidjan Lagunaires, *Dar es Salaam Dhows (2007)*, *Kampala Cranes (2012)* |
+| Africa | Cape Town Penguins, Accra Black Stars, Lagos Lions, Nairobi Runners, Johannesburg Goldminers, Cairo Pharaohs, Dakar Baobabs, Léopoldville Leopards, Abidjan Lagunaires, *Dar es Salaam Dhows (2007)*, *Kampala Cranes (2012)*, *Praia Mornas (2028)* |
 | Arabian Sea | Doha Pearls, Abu Dhabi Oryx, Dubai Falcons, Riyadh Stallions, Mumbai Monsoon, Calcutta Royal Bengals, Tehran Simurghs, Delhi Rajas, *Dhaka Rickshaws (1970)*, *Karachi Kings (1972)*, *Colombo Cobras (1988)*, *Bangalore Blasters (2013)* |
 | Oceania | Melbourne Aces, Brisbane Bandits, Sydney Blue Sox, Auckland Tuatara, Perth Heat, Adelaide Magpies, Sydney Waratahs, Wellington Gales, *Hagåtña Coconut Crabs (1974)*, *Suva Iguanas (1980)*, *Honolulu Islanders (1993)*, *Christchurch Keas (2019)* |
 

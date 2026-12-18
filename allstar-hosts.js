@@ -9,7 +9,7 @@ const WAIT = 30, NATION = 8, DIVISION = 8, SETTLE = 3; // seasons: a club, a cou
 const subOf = y => y % 2; // 0 the Americas, 1 the World
 function pastHosts() {
   const d = path.join(__dirname, 'data', 'games');
-  return Object.fromEntries(fs.readdirSync(d).filter(f => /^\d{4}\.json$/.test(f)).map(f => [+f.slice(0, 4), J('games/' + f).allstar]).filter(([, g]) => g && g.host).map(([y, g]) => [y, g.host]));
+  return Object.fromEntries(fs.readdirSync(d).filter(f => /^\d{4}\.json$/.test(f)).map(f => [+f.slice(0, 4), J('games/' + f).allstar]).filter(([, g]) => g && g.host).map(([y, g]) => [y, g.host]).concat(Object.entries(J('allstar-hosts.json')).filter(([y]) => +y)));
 }
 function planHosts(from, to, { teams, seasons }, stadiums, past = pastHosts()) {
   const host = { ...past }, out = {}, first = {}, us = Object.values(teams).map(t => t.nation).sort((a, b) => a - b);
