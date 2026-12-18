@@ -3546,6 +3546,7 @@ const LOGOS = {
 // World Baseball Classic country crests.
 Object.assign(LOGOS, require('./nations.js')({ ring, star, baseball, seams, gulfBadge, afroBadge, annulus, SERIF, SANS, SHIELD }));
 Object.assign(LOGOS, require('./crests.js')(LOGOS, { ring, star, baseball, SERIF, SANS }));
+Object.assign(LOGOS, require('./classics.js')({ baseball, SERIF, SANS }));
 
 async function main() {
   const only = process.argv.slice(2);

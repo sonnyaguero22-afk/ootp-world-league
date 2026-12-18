@@ -31,3 +31,14 @@ flag of their own. Check each flag and its dates before drawing it.
   Add a 1946 redesign for Berlin (next one is otherwise 1967) and Vienna (1954); Munich has one in 1948. Check
   Hamburg once it has joined (1907).
 - Austria has no team from the 1938 annexation to 1945.
+
+## On the site
+
+Each Classic has its own page (`#classic-Y`) and logo, and each country its own team page (`#nt-ID`). After the final:
+
+1. Export the CSV files and keep a copy (`C:\Users\sonny\SBL\classic-csv\<year>`).
+2. `node classic-import.js <that folder>` writes `data/classic/<year>.json`. Saved once: to redo it, delete the file first. The
+   December 31 dump does the same on GitHub if it still holds the games and the file is not there yet.
+3. Write the host city set in OOTP into `data/classic-hosts.json`, as `"1904": ["City", OOTP nation id]`.
+4. Commit both files. The next push puts the pages up.
+5. Draw the next tournament's logo (`logos/classics.js`) once its host is known. 1904 is drawn.

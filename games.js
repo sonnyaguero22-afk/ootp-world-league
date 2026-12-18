@@ -95,4 +95,4 @@ if (require.main === module) {
   const r = saveGames(process.argv[2]);
   console.log(r ? `saved games ${r.year}: ${r.reg} regular season, ${r.post} postseason` : 'no SBL games in this dump');
 }
-module.exports = { saveGames, allStar };
+module.exports = { saveGames, allStar, read };

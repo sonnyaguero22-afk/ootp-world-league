@@ -88,6 +88,23 @@ D.family = fs.existsSync(fam) ? JSON.parse(fs.readFileSync(fam, 'utf8')).links |
 const wj = path.join(ROOT, 'data', 'world.json');
 D.world = fs.existsSync(wj) ? JSON.parse(fs.readFileSync(wj, 'utf8')) : {};
 delete D.world._how;
+// World Baseball Classics (data/classic, classic-import.js): results and each player's totals go to every page; the box
+// scores are fetched by the tournament's own page. players: { id: [name, nation, pos, club, batting, pitching] }.
+D.classics = {};
+const hostF = path.join(ROOT, 'data', 'classic-hosts.json'), hosts = fs.existsSync(hostF) ? JSON.parse(fs.readFileSync(hostF, 'utf8')) : {};
+const clDir = path.join(ROOT, 'data', 'classic');
+if (fs.existsSync(clDir)) fs.readdirSync(clDir).filter(f => /^\d+\.json$/.test(f)).forEach(f => {
+  const c = JSON.parse(fs.readFileSync(path.join(clDir, f), 'utf8')), players = {};
+  fs.mkdirSync(path.join(PUB, 'classic'), { recursive: true });
+  fs.copyFileSync(path.join(clDir, f), path.join(PUB, 'classic', f));
+  Object.entries(c.squad).forEach(([nat, ps]) => ps.forEach(([id, name, pos, club]) => { players[id] = [name, +nat, pos, club, null, null]; }));
+  const add = (id, k, row) => { const p = players[id]; if (p) p[k] = p[k] ? p[k].map((v, i) => v + row[i]) : row; };
+  c.games.forEach(g => {
+    Object.values(g.bat).flat().forEach(b => add(b[0], 4, [1, b[2], b[3], b[4], b[6], b[7], b[8], b[5], b[9], b[10], b[11]]));
+    Object.values(g.pit).flat().forEach(p => add(p[0], 5, [1, +(p[8] === 'W'), +(p[8] === 'L'), +(p[8] === 'S'), p[1], p[2], p[3], p[4], p[5], p[6], p[7]]));
+  });
+  D.classics[c.year] = { host: hosts[c.year] || null, groups: c.groups, awards: c.awards, players, games: c.games.map(({ ko, date, away, home, ra, rh, inn, att }) => ({ ko, date, away, home, ra, rh, inn, att })) };
+});
 // Map libraries (d3, topojson-client, Natural Earth countries from world-atlas), loaded only by the map page.
 const vend = path.join(ROOT, 'site', 'vendor');
 if (fs.existsSync(vend)) { fs.mkdirSync(path.join(PUB, 'vendor'), { recursive: true }); fs.readdirSync(vend).forEach(f => fs.copyFileSync(path.join(vend, f), path.join(PUB, 'vendor', f))); }
