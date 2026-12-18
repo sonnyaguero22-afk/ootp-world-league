@@ -173,13 +173,13 @@ function logo(id, size = 22, y) {
   return `<span class="chip" style="width:${size}px;height:${size}px;background:${t.colors[0]};color:${t.colors[1]};font-size:${Math.max(7, size / 3)}px">${esc(t.abbr)}</span>`;
 }
 // Football-style stars over a crest, one per championship (through a given season).
-// Below it, on crests of 60px and up, a smaller silver star for every 10 division titles.
+// Below it, on crests of 60px and up, smaller silver stars for division titles: the first at 5, then one at 10, 20, 30 and so on.
 const divTitlesOf = (id, upTo = LAST) => YEARS.filter(y => y <= upTo && tSeason(id, y)?.pos === 1);
 const titlesOf = (id, upTo = LAST) => YEARS.filter(y => y <= upTo && tSeason(id, y)?.champ);
 function crest(id, size, upTo) {
   const n = titlesOf(id, upTo).length;
   const stars = n ? `<div class="stars" style="font-size:${Math.max(12, size / 7)}px" title="${plural(n, 'championship')}">${'★'.repeat(n)}</div>` : '';
-  const d = size >= 60 ? divTitlesOf(id, upTo).length : 0, ds = Math.floor(d / 10);
+  const d = size >= 60 ? divTitlesOf(id, upTo).length : 0, ds = d >= 10 ? 1 + Math.floor(d / 10) : d >= 5 ? 1 : 0;
   const silver = ds ? `<div class="dstars" style="font-size:${Math.max(9, Math.round(size / 11))}px" title="${plural(d, 'division title')}">${'★'.repeat(ds)}</div>` : '';
   return `<div class="crest">${stars}${logo(id, size, upTo)}${silver}</div>`;
 }
@@ -1126,7 +1126,7 @@ function honours(id) {
   const aw = k => D.awards.filter(a => a[6] === +id && a[3] === k && (a[4] === 1 || ['glove', 'slugger', 'allstar'].includes(a[3])));
   const item = (label, xs, note = '') => `<li><b>${label}</b>${note}: ${xs.length ? `${xs.length} — ${yl(xs)}` : '<span class="muted">none yet</span>'}</li>`;
   const hosted = Object.keys(D.allstarGames || {}).filter(y => D.allstarGames[y].host === +id).map(Number);
-  const team = `<ul class="honours">${item(`${LG} championships`, champ)}${item('Runners-up', runner, ' <span class="muted">(lost the final)</span>')}${item(`${dLink(T[id].sub, T[id].div, 0)} Division titles`, div, ` <span class="muted">(a silver star for every 10)</span>`)}${item('Postseason appearances', po)}${DERBY_NATIONS.includes(T[id].nation) ? item(derbyLink(T[id].nation) + ' titles', dby) : ''}${hosted.length ? `<li><b><a href="#allstar">All-Star Game</a> host</b>: ${hosted.map(y => asgLink(y, y)).join(', ')}</li>` : ''}</ul>`;
+  const team = `<ul class="honours">${item(`${LG} championships`, champ)}${item('Runners-up', runner, ' <span class="muted">(lost the final)</span>')}${item(`${dLink(T[id].sub, T[id].div, 0)} Division titles`, div, ` <span class="muted">(silver stars at 5, 10, 20, 30 and so on)</span>`)}${item('Postseason appearances', po)}${DERBY_NATIONS.includes(T[id].nation) ? item(derbyLink(T[id].nation) + ' titles', dby) : ''}${hosted.length ? `<li><b><a href="#allstar">All-Star Game</a> host</b>: ${hosted.map(y => asgLink(y, y)).join(', ')}</li>` : ''}</ul>`;
   const ind = ['mvp', 'cy', 'roy', 'reliever', 'glove', 'slugger', 'allstar'].map(k => [k, aw(k)]).filter(x => x[1].length);
   return team + (ind.length ? `<h3>Individual honours</h3><ul class="honours">${ind.map(([k, xs]) => `<li><b>${aLink(k)}</b>: ${xs.length} — ${xs.sort((a, b) => a[1] - b[1]).map(a => `${pLink(a[0])} (${yLink(a[1])})`).join(', ')}</li>`).join('')}</ul>` : '');
 }
