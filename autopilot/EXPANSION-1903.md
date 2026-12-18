@@ -1,6 +1,6 @@
-# Add the two 1903 clubs to the real save (status: WAITING FOR SONNY'S YES)
+# Add the two 1903 clubs to the real save (status: PENDING)
 
-Do not start until the status above says PENDING. Until then, stop at 1903-01-15.
+Sonny said yes on 2026-12-18 to adding the Louisville Sluggers and Kobe Blue Wave to the real save at 1903-01-15, after a backup and with the same expansion draft rules as 1901.
 
 Do it as for 1901 (`EXPANSION-1901.md` and `autopilot/local/notes.md` have the steps and click paths that worked), with two clubs:
 
