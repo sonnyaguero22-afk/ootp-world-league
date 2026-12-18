@@ -1,0 +1,30 @@
+# World Baseball Classic
+
+A 32-country tournament every four years from 1904, in March before the season (Sonny, 2026-12-18). Not played in
+1916, 1940 and 1944, the World War years.
+
+- **In OOTP if it works** (Sonny's first choice): `autopilot/CLASSIC-TEST.md` tries it on a copy of the save. If OOTP
+  cannot do it, or it limits the format or hurts the season, a script on our side plays it from the players' real
+  numbers: one result per Classic, saved once and never replayed, with no boost or penalty for any country.
+- **Format**, like the World Cup: eight groups of four, everyone plays three games, the top two go through, then
+  one-game knockouts from the round of 16 to the final, with a third-place game. 64 games.
+- **Field and draw**: `node classic.js --year Y` picks the 32 strongest countries from the last three seasons, draws the
+  groups from four pots (seeded: a year always gives the same draw) and writes `schedules/classic_Y_32.lsdl`. Run it
+  again with the newest dump before each Classic.
+- **Favorites**: in a 16-team trial with 1896-98 numbers the United States won 20% of one-game knockouts and 26% of best-of-threes.
+
+## Crests
+
+Every country gets a baseball crest in its region's style (the rules in CLAUDE.md), built from its real flag of the
+time and redrawn when the flag changes. Countries not yet independent play too, with a local symbol until they have a
+flag of their own. Check each flag and its dates before drawing it.
+
+- **Germany in the Nazi years** (Sonny: it is history, so do not leave it off). The 1936 Classic falls under the regime,
+  and the crest shows its real emblem, swastika included. Keep it a record, not a decoration: used only for those
+  years, never as the country's main crest or on general pages and lists, and its page and `about` note say plainly
+  what the regime was and did, including the exclusion of Jewish players and clubs.
+- **German and Austrian clubs, 1933-45**: Berlin's 1934 logo, Vienna's 1936 logo and 1938 alternate and Munich's 1933
+  alternate can show what the regime imposed on clubs, under the same rule. Look up what real clubs wore first.
+  Add a 1946 redesign for Berlin (next one is otherwise 1967) and Vienna (1954); Munich has one in 1948. Check
+  Hamburg once it has joined (1907).
+- Austria has no team from the 1938 annexation to 1945.

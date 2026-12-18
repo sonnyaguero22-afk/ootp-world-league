@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<SCHEDULE type="ILN_BGN_G3_SL1_D1_T4_D2_T4_D3_T4_D4_T4_D5_T4_D6_T4_D7_T4_D8_T4_C_" inter_league="0" balanced_games="0" games_per_team="3" start_day_of_week="3" start_month="3" start_day="4">
+<GAMES>
+<GAME day="1" time="-1" away="4" home="1" />
+<GAME day="1" time="-1" away="2" home="3" />
+<GAME day="1" time="-1" away="8" home="5" />
+<GAME day="1" time="-1" away="6" home="7" />
+<GAME day="1" time="-1" away="9" home="12" />
+<GAME day="1" time="-1" away="11" home="10" />
+<GAME day="1" time="-1" away="14" home="13" />
+<GAME day="1" time="-1" away="16" home="15" />
+<GAME day="2" time="-1" away="19" home="20" />
+<GAME day="2" time="-1" away="18" home="17" />
+<GAME day="2" time="-1" away="24" home="22" />
+<GAME day="2" time="-1" away="21" home="23" />
+<GAME day="2" time="-1" away="27" home="28" />
+<GAME day="2" time="-1" away="26" home="25" />
+<GAME day="2" time="-1" away="32" home="31" />
+<GAME day="2" time="-1" away="29" home="30" />
+<GAME day="3" time="-1" away="1" home="2" />
+<GAME day="3" time="-1" away="3" home="4" />
+<GAME day="3" time="-1" away="5" home="6" />
+<GAME day="3" time="-1" away="7" home="8" />
+<GAME day="3" time="-1" away="12" home="11" />
+<GAME day="3" time="-1" away="10" home="9" />
+<GAME day="3" time="-1" away="13" home="16" />
+<GAME day="3" time="-1" away="15" home="14" />
+<GAME day="4" time="-1" away="20" home="18" />
+<GAME day="4" time="-1" away="17" home="19" />
+<GAME day="4" time="-1" away="22" home="21" />
+<GAME day="4" time="-1" away="23" home="24" />
+<GAME day="4" time="-1" away="28" home="26" />
+<GAME day="4" time="-1" away="25" home="27" />
+<GAME day="4" time="-1" away="31" home="29" />
+<GAME day="4" time="-1" away="30" home="32" />
+<GAME day="5" time="-1" away="4" home="2" />
+<GAME day="5" time="-1" away="3" home="1" />
+<GAME day="5" time="-1" away="8" home="6" />
+<GAME day="5" time="-1" away="7" home="5" />
+<GAME day="5" time="-1" away="9" home="11" />
+<GAME day="5" time="-1" away="10" home="12" />
+<GAME day="5" time="-1" away="14" home="16" />
+<GAME day="5" time="-1" away="15" home="13" />
+<GAME day="6" time="-1" away="19" home="18" />
+<GAME day="6" time="-1" away="17" home="20" />
+<GAME day="6" time="-1" away="24" home="21" />
+<GAME day="6" time="-1" away="23" home="22" />
+<GAME day="6" time="-1" away="27" home="26" />
+<GAME day="6" time="-1" away="25" home="28" />
+<GAME day="6" time="-1" away="32" home="29" />
+<GAME day="6" time="-1" away="30" home="31" />
+</GAMES>
+</SCHEDULE>
