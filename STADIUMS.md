@@ -148,10 +148,10 @@ Club kinds: 11 lifers, 63 traditional, 34 movers.
 | 1905 | Detroit Tigers | New ballpark | Haymarket Grounds | 4,200 | first grandstand park: on the old haymarket at Michigan and Trumbull; cobblestones under thin topsoil send ground balls on wild hops |
 | 1905 | Fukuoka Hawks | Expansion | Hakata Kyujo | 4,900 | new bleachers in the outfield |
 | 1905 | Madrid Blancos | New ballpark | Campo del Hipódromo | 4,100 | first grandstand park: beside the racecourse at the top of the Castellana; high, dry air off the sierra carries the ball to left |
-| 1905 | Marseille Corsairs | New ballpark | Terrain de Marseille | 3,700 | first grandstand park: a new home |
-| 1905 | Milan Vipers | New ballpark | Campo dei Vipers | 3,500 | first grandstand park: a new home |
-| 1905 | Porto Dragões | New ballpark | Parque Dragões | 3,800 | first grandstand park: a new home |
-| 1905 | Pyongyang Supreme Leaders | New ballpark | Supreme Leaders Grounds | 4,200 | first grandstand park: a new home |
+| 1905 | Marseille Corsairs | New ballpark | Terrain du Prado | 3,700 | first grandstand park: at the end of the Prado avenue by the sea; the mistral blows straight out to center on dry days |
+| 1905 | Milan Vipers | New ballpark | Campo del Trotter | 3,500 | first grandstand park: on the trotting track by the old central station; the curve of the track pulls right field in and leaves left long |
+| 1905 | Porto Dragões | New ballpark | Campo da Arrábida | 3,800 | first grandstand park: on a terrace above the mouth of the Douro; the Atlantic wind blows in from left and knocks fly balls down |
+| 1905 | Pyongyang Supreme Leaders | New ballpark | Taedong Gate Grounds | 4,200 | first grandstand park: inside the old city wall by the Taedong Gate; the stone wall itself stands behind right field |
 | 1906 | Athens Olympians | New ballpark | Athens Base Ball Grounds | 3,900 | first grandstand park: a new home |
 | 1906 | Brisbane Bandits | Expansion | Breakfast Creek Grounds | 4,200 | extra seats along the foul lines |
 | 1906 | Cincinnati Red Stockings | Expansion | Western Avenue Grounds | 5,200 | new bleachers in the outfield |
@@ -212,7 +212,7 @@ Club kinds: 11 lifers, 63 traditional, 34 movers.
 | 1910 | Munich Monks | Expansion | Monks-Platz | 5,900 | extra seats along the foul lines |
 | 1910 | Naples Vesuvians | Expansion | Campo di Bagnoli | 4,400 | a second deck over the grandstand |
 | 1910 | Perth Heat | Expansion | Esplanade Reserve | 4,000 | extra seats along the foul lines |
-| 1910 | Pyongyang Supreme Leaders | Expansion | Supreme Leaders Grounds | 5,700 | new bleachers in the outfield |
+| 1910 | Pyongyang Supreme Leaders | Expansion | Taedong Gate Grounds | 5,700 | new bleachers in the outfield |
 | 1910 | Shanghai Dragons | Expansion | Hongkew Grounds | 3,700 | extra seats along the foul lines |
 | 1910 | Sydney Blue Sox | New ballpark | Sydney Park | 27,900 | steel and concrete: a new home |
 | 1910 | Vancouver Canadians | New ballpark | Canadians Field | 22,800 | steel and concrete: a new home |
@@ -226,7 +226,7 @@ Club kinds: 11 lifers, 63 traditional, 34 movers.
 | 1911 | Nairobi Runners | Expansion | Nairobi River Ground | 5,100 | an expanded upper deck |
 | 1911 | New Orleans Pelicans | Expansion | Fair Grounds Base Ball Park | 5,200 | an expanded upper deck |
 | 1911 | Oklahoma City Comets | New ballpark | Oklahoma City Park | 22,800 | steel and concrete: a new home |
-| 1911 | Porto Dragões | Expansion | Parque Dragões | 4,300 | an expanded upper deck |
+| 1911 | Porto Dragões | Expansion | Campo da Arrábida | 4,300 | an expanded upper deck |
 | 1911 | Rome Gladiators | New ballpark | Stadio dei Gladiators | 24,900 | steel and concrete: a new home |
 | 1911 | San Diego Padres | New ballpark | Padres Field | 22,700 | steel and concrete: a new home |
 | 1911 | San Juan Senadores | New ballpark | Parque de los Senadores | 21,600 | steel and concrete: a new home |
@@ -277,7 +277,7 @@ Club kinds: 11 lifers, 63 traditional, 34 movers.
 | 1916 | Louisville Sluggers | New ballpark | Bluegrass Field | 21,400 | steel and concrete: a new home |
 | 1916 | Madrid Blancos | New ballpark | Estadio Madrid | 25,300 | steel and concrete: a new home |
 | 1916 | Manchester Bees | Expansion | Belle Vue Ground | 5,500 | an expanded upper deck |
-| 1916 | Marseille Corsairs | Expansion | Terrain de Marseille | 4,500 | an expanded upper deck |
+| 1916 | Marseille Corsairs | Expansion | Terrain du Prado | 4,500 | an expanded upper deck |
 | 1916 | Mexico City Diablos Rojos | Expansion | Estadio Ciudad de México | 29,000 | an expanded upper deck |
 | 1916 | Montreal Expos | Expansion | Parc Sohmer | 4,100 | new bleachers in the outfield |
 | 1916 | Philadelphia Phillies | Expansion | Philadelphia Base Ball Grounds | 4,600 | new bleachers in the outfield |
@@ -289,7 +289,7 @@ Club kinds: 11 lifers, 63 traditional, 34 movers.
 | 1917 | Milwaukee Brewers | Expansion | Milwaukee Park | 31,800 | new bleachers in the outfield |
 | 1917 | Nashville Sounds | Expansion | Sulphur Dell | 4,300 | an expanded upper deck |
 | 1917 | Perth Heat | Expansion | Esplanade Reserve | 4,700 | a second deck over the grandstand |
-| 1917 | Pyongyang Supreme Leaders | Expansion | Supreme Leaders Grounds | 6,700 | new bleachers in the outfield |
+| 1917 | Pyongyang Supreme Leaders | Expansion | Taedong Gate Grounds | 6,700 | new bleachers in the outfield |
 | 1918 | Barcelona Blaugrana | New ballpark | Estadio Barcelona | 21,100 | steel and concrete: a new home |
 | 1918 | Cairo Pharaohs | New ballpark | Pharaohs Field | 24,100 | steel and concrete: a new home |
 | 1918 | Cape Town Penguins | New ballpark | Cape Town Park | 23,100 | steel and concrete: a new home |
@@ -303,7 +303,7 @@ Club kinds: 11 lifers, 63 traditional, 34 movers.
 | 1919 | Toronto Blue Jays | Expansion | Hanlan's Point Grounds | 5,200 | an expanded upper deck |
 | 1920 | Accra Black Stars | Expansion | Victoriaborg Park | 6,100 | an expanded upper deck |
 | 1920 | Fukuoka Hawks | New ballpark | Fukuoka Stadium | 23,900 | steel and concrete: a new home |
-| 1920 | Marseille Corsairs | Expansion | Terrain de Marseille | 5,800 | a second deck over the grandstand |
+| 1920 | Marseille Corsairs | Expansion | Terrain du Prado | 5,800 | a second deck over the grandstand |
 | 1920 | Oklahoma City Comets | Expansion | Oklahoma City Park | 29,100 | new bleachers in the outfield |
 | 1921 | Baltimore Orioles | New ballpark | Orioles Field | 20,300 | steel and concrete: a new home |
 | 1921 | Dubai Falcons | New ballpark | Dubai Park | 27,700 | steel and concrete: a new home |
