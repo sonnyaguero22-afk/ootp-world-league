@@ -2,6 +2,7 @@
   "teams": {
     "21": {
       "city": "Kansas City",
+      "logo": "ger_royals.png",
       "abbr": "KCR",
       "cityId": 36925,
       "nation": 206
@@ -41,13 +42,16 @@
       "nation": 145
     },
     "70": {
-      "nick": "Swallows"
+      "nick": "Swallows",
+      "logo": "tokyo_swallos.png"
     },
     "89": {
-      "city": "Sapporo"
+      "city": "Sapporo",
+      "logo": "spporo_fighters.png"
     },
     "79": {
-      "nick": "Pharaohs"
+      "nick": "Pharaohs",
+      "logo": "cairo_pharohs.png"
     },
     "2": {
       "cityId": 4992,
@@ -82,6 +86,7 @@
     "0-6": "Pacific",
     "0-9": "South America"
   },
+  "_logos": "logo: the file name a club's logos are drawn under here, where OOTP renamed its logo file when the club's name was corrected (December 2026). The name OOTP uses is kept as ootpLogo, for copying logos into the save.",
   "_cities": "cityId and nation for clubs OOTP has without a city (city id 0), some of them also set to the wrong country (Austin in Iraq, Dallas in India, Houston in Afghanistan, Oklahoma City and San Antonio in Saudi Arabia). Tampa Bay uses Tampa, Minnesota Minneapolis, Mumbai OOTP's Bombay.",
   "_named": "Player ids of the spawns from Sonny's private name list (no names here; the repo is public). OOTP gives each a first name, usually Jim, in front of the listed name, so the site shows only the listed name (OOTP's last_name). Add each new spawn's id with every dump.",
   "named": [

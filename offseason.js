@@ -40,7 +40,7 @@ for (const [id, r] of Object.entries(rebrands)) {
   for (const y of r.logos || []) {
     const back = r.reverts?.[y];
     const file = back === undefined ? `${base}_${y}.png` : back === 0 ? `${base}.png` : `${base}_${back}.png`;
-    season(y).logos.push({ team: +id, club: club(id), copy: `logos/png/${file}`, as: teams[id].logo, drawn: png(file), ...back !== undefined ? { revert: back || 'original' } : {} });
+    season(y).logos.push({ team: +id, club: club(id), copy: `logos/png/${file}`, as: teams[id].ootpLogo || teams[id].logo, drawn: png(file), ...back !== undefined ? { revert: back || 'original' } : {} });
   }
 }
 
@@ -49,10 +49,10 @@ for (const [id, r] of Object.entries(rebrands)) {
 for (const [id, r] of Object.entries(rebrands)) {
   if (id.startsWith('_') || !teams[id]) continue;
   const done = (r.logos || []).filter(y => y <= last);
-  if (!done.length) continue;
+  if (!done.length || (r.logos || []).includes(last + 1)) continue; // a rebrand due next season replaces it anyway
   const y = done[done.length - 1], back = r.reverts?.[y], base = teams[id].logo.replace(/\.png$/, '');
   const file = back === undefined ? `${base}_${y}.png` : back === 0 ? `${base}.png` : `${base}_${back}.png`;
-  if (png(file)) season(last + 1).logos.push({ team: +id, club: club(id), copy: `logos/png/${file}`, as: teams[id].logo, drawn: true, catchup: y });
+  if (png(file)) season(last + 1).logos.push({ team: +id, club: club(id), copy: `logos/png/${file}`, as: teams[id].ootpLogo || teams[id].logo, drawn: true, catchup: y });
 }
 
 // The era check (era.js): only when the league has drifted from MLB's same years does the next offseason
@@ -68,8 +68,8 @@ for (const [logo, list] of Object.entries(renames)) {
   const id = Object.keys(teams).find(i => teams[i].logo === logo);
   for (const r of list) {
     const s = season(r.year), name = `${r.city} ${r.nick}`;
-    s.names.push({ ...id ? { team: +id } : {}, city: r.city, nick: r.nick, ...r.abbr ? { abbr: r.abbr } : {}, logoFile: logo, why: r.why });
-    if (r.logo) s.logos.push({ ...id ? { team: +id } : {}, club: name, copy: `logos/png/${r.logo}`, as: logo, drawn: png(r.logo) });
+    s.names.push({ ...id ? { team: +id } : {}, city: r.city, nick: r.nick, ...r.abbr ? { abbr: r.abbr } : {}, logoFile: teams[id]?.ootpLogo || logo, why: r.why });
+    if (r.logo) s.logos.push({ ...id ? { team: +id } : {}, club: name, copy: `logos/png/${r.logo}`, as: teams[id]?.ootpLogo || logo, drawn: png(r.logo) });
   }
 }
 

@@ -1330,14 +1330,7 @@ const LOGOS = {
     const GN = '#155918', Y = '#FFEA01', N = '#14213D', K = '#1a1a1a', R = '#C8102E';
     const JA = `font-family="WenQuanYi Zen Hei, sans-serif" font-weight="bold"`;
     return `${baseball(250, 196, 112, GN)}
-    <path d="M232,190 C268,150 300,118 352,96 C320,128 296,160 270,196 Z" fill="${N}" stroke="#fff" stroke-width="5" stroke-linejoin="round"/>
-    <path d="M240,204 C282,222 322,240 370,250 C330,252 290,240 256,222 Z" fill="${N}" stroke="#fff" stroke-width="5" stroke-linejoin="round"/>
-    <path d="M272,196 L360,170 L310,204 L366,226 L272,212 Z" fill="${N}" stroke="#fff" stroke-width="5" stroke-linejoin="round"/>
-    <ellipse cx="226" cy="200" rx="54" ry="20" fill="${N}" stroke="#fff" stroke-width="5" transform="rotate(-6 226 200)"/>
-    <path d="M186,206 C206,216 240,216 264,206 C244,220 210,222 186,206 Z" fill="#fff"/>
-    <circle cx="176" cy="194" r="18" fill="${N}" stroke="#fff" stroke-width="5"/>
-    <path d="M162,202 C168,210 178,212 186,206" fill="${R}"/>
-    <path d="M160,192 L144,196 L160,200 Z" fill="${K}"/><circle cx="174" cy="190" r="3.5" fill="#fff"/>
+    <g transform="translate(254 200) rotate(-58) scale(0.8)"><path d="M0,-76 L6,-63 C17,-58 19,-47 17,-36 C50,-44 92,-30 120,18 C86,-4 48,-4 17,12 C17,26 13,38 9,46 C18,62 27,82 36,110 C20,94 8,78 0,62 C-8,78 -20,94 -36,110 C-27,82 -18,62 -9,46 C-13,38 -17,26 -17,12 C-48,-4 -86,-4 -120,18 C-92,-30 -50,-44 -17,-36 C-19,-47 -17,-58 -6,-63 Z" fill="${N}" /><path d="M-7,-61 Q0,-66 7,-61 Q10,-54 0,-49 Q-10,-54 -7,-61 Z" fill="#C8102E"/></g>
     <text x="246" y="392" font-family="DejaVu Serif, serif" font-style="italic" font-weight="bold" font-size="98" fill="${Y}" text-anchor="middle" stroke="${GN}" stroke-width="13" paint-order="stroke">Swallows</text>
     <path d="M84,410 Q250,446 416,410" fill="none" stroke="${GN}" stroke-width="18" stroke-linecap="round"/>
     <path d="M84,410 Q250,446 416,410" fill="none" stroke="${Y}" stroke-width="8" stroke-linecap="round"/>
@@ -3212,9 +3205,7 @@ const LOGOS = {
     svg: () => { const G = '#155918', Y = '#FFEA01', P = '#F6C1D0', K = '#111', CJ = 'font-family="WenQuanYi Zen Hei, sans-serif" font-weight="bold"';
     let petals = ''; for (let k = 0; k < 5; k++) petals += `<path d="M250,190 C214,160 206,96 238,72 L250,88 L262,72 C294,96 286,160 250,190 Z" fill="${P}" stroke="${G}" stroke-width="5" stroke-linejoin="round" transform="rotate(${k * 72} 250 190)"/>`;
     return `${petals}<circle cx="250" cy="190" r="22" fill="${Y}" stroke="${G}" stroke-width="4"/>
-    <g stroke="#fff" stroke-width="4" stroke-linejoin="round"><path d="M280,188 C250,150 220,120 160,96 C200,140 226,172 248,198 Z" fill="${G}"/><path d="M276,208 C262,250 240,282 196,306 C226,264 238,238 248,212 Z" fill="${G}"/>
-    <path d="M344,180 C322,170 290,176 260,190 L170,214 L112,196 L164,226 L112,258 L190,238 C240,232 300,220 336,198 L356,188 Z" fill="${G}"/></g>
-    <path d="M318,202 C290,214 256,222 224,226 C260,228 300,220 330,200 Z" fill="#fff"/><path d="M326,184 q8,4 12,12" fill="none" stroke="#C8102E" stroke-width="5"/><circle cx="330" cy="184" r="4" fill="#fff"/>
+    <g transform="translate(248 194) rotate(52) scale(0.84)"><path d="M0,-76 L6,-63 C17,-58 19,-47 17,-36 C50,-44 92,-30 120,18 C86,-4 48,-4 17,12 C17,26 13,38 9,46 C18,62 27,82 36,110 C20,94 8,78 0,62 C-8,78 -20,94 -36,110 C-27,82 -18,62 -9,46 C-13,38 -17,26 -17,12 C-48,-4 -86,-4 -120,18 C-92,-30 -50,-44 -17,-36 C-19,-47 -17,-58 -6,-63 Z" fill="${G}" stroke="#fff" stroke-width="10" stroke-linejoin="round" paint-order="stroke"/><path d="M-7,-61 Q0,-66 7,-61 Q10,-54 0,-49 Q-10,-54 -7,-61 Z" fill="#C8102E"/></g>
     <text x="250" y="376" ${SANS} font-size="78" fill="${Y}" text-anchor="middle" stroke="${G}" stroke-width="12" paint-order="stroke" letter-spacing="2" textLength="420" lengthAdjust="spacingAndGlyphs">SWALLOWS</text>
     <text x="250" y="430" ${CJ} font-size="32" fill="${G}" text-anchor="middle" letter-spacing="8">東京 · 1871</text>`; } },
 
