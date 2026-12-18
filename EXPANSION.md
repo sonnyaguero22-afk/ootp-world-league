@@ -72,7 +72,7 @@ Generated from `data/expansion-plan.json` by `node expansion.js` (edit the JSON,
 | 1969 | Barquisimeto Crepusculares (the City of Twilights) | Andes | Kaohsiung Whales | East Asia | 180 |
 | 1969 | Medellín Paisas (derby with Bogotá) | Andes | Algiers Fennecs (the desert fox, Algeria's national animal) | Western Seas | 180 |
 | 1969 | Belo Horizonte Mineiros | Southern Cone | Stockholm Crowns | Central Europe | 180 |
-| 1970 | Chattanooga Choo-Choos | Heartland | Dhaka Rickshaws (Dacca, East Pakistan; Bangladesh from 1971, spelled Dhaka from 1982) | Arabian Sea | 182 |
+| 1970 | Knoxville Smokies (the Great Smoky Mountains; a Tennessee rival for Nashville and Memphis) | Heartland | Dhaka Rickshaws (Dacca, East Pakistan; Bangladesh from 1971, spelled Dhaka from 1982) | Arabian Sea | 182 |
 | 1972 | Culiacán Tomateros | Mexico | Karachi Kings | Arabian Sea | 184 |
 | 1974 | Columbus Clippers (Ohio derby with Cincinnati and Cleveland) | Great Lakes | Hagåtña Coconut Crabs (Guam) | Oceania | 186 |
 | 1975 | Savannah Privateers | Atlantic Coast | Bilbao Ironmen | Western Seas | 188 |
@@ -139,7 +139,7 @@ Clubs in each division once all 240 have joined; *italic* clubs are still to com
 |---|---|
 | Northeast | New York Yankees, Philadelphia Phillies, Montreal Expos, Boston Red Sox, Toronto Blue Jays, Brooklyn Robins (first the Brooklyn Bridegrooms), Buffalo Bisons, Rochester Lilacs, Newark Peppers, *Halifax Bluenoses (1984)*, *Ottawa Lynx (1991)*, *Quebec City Voltigeurs (2022)* |
 | Great Lakes | Detroit Tigers, Chicago White Sox, Pittsburgh Pirates, Milwaukee Brewers, Cleveland Guardians, Indianapolis Racers, Minnesota Twins, Cincinnati Reds (first the Cincinnati Red Stockings), Winnipeg Grain Kings, Chicago Whales, *Columbus Clippers (1974)*, *Toledo Mud Hens (1982)* |
-| Heartland | St. Louis Cardinals, Omaha Storm Chasers, Kansas City Royals, Nashville Sounds, New Orleans Pelicans, Oklahoma City Comets, Louisville Sluggers, Memphis Chicks, Little Rock Pinnacles, *Chattanooga Choo-Choos (1970)*, *Tulsa Drillers (1977)*, *Birmingham Barons (1985)* |
+| Heartland | St. Louis Cardinals, Omaha Storm Chasers, Kansas City Royals, Nashville Sounds, New Orleans Pelicans, Oklahoma City Comets, Louisville Sluggers, Memphis Chicks, Little Rock Pinnacles, *Knoxville Smokies (1970)*, *Tulsa Drillers (1977)*, *Birmingham Barons (1985)* |
 | Atlantic Coast | Washington Nationals, Raleigh Oaks, Charlotte Knights, Baltimore Orioles, Richmond Flying Squirrels, Miami Marlins, Tampa Bay Rays, Atlanta Braves, Charleston Palmettos, *Savannah Privateers (1975)*, *Jacksonville Suns (1979)*, *Orlando Manatees (1993)* |
 | Southwest | Austin Bats, Dallas Rangers, Houston Astros, San Antonio Missions, Fort Worth Cats, Denver Grizzlies, Phoenix Firebirds, Tucson Saguaros, *Salt Lake City Trappers (1980)*, *Albuquerque Roadrunners (1996)*, *Las Vegas High Rollers (1998)*, *El Paso Chihuahuas (2007)* |
 | Pacific | Seattle Mariners, Vancouver Canadians, Los Angeles Dodgers, San Diego Padres, San Francisco Giants, Hollywood Stars, Portland Beavers, Edmonton Klondikers, Oakland Acorns, Calgary Broncs, *Victoria Orcas (2013)*, *Sacramento Solons (2030)* |
