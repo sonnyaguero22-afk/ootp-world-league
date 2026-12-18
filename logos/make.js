@@ -3547,6 +3547,7 @@ const LOGOS = {
 Object.assign(LOGOS, require('./nations.js')({ ring, star, baseball, seams, gulfBadge, afroBadge, annulus, SERIF, SANS, SHIELD }));
 Object.assign(LOGOS, require('./allstars.js')({ star, baseball, SERIF, SANS }));
 Object.assign(LOGOS, require('./clubs.js')({ ring, star, baseball, SERIF, SANS }));
+Object.assign(LOGOS, require('./redesigns.js')({ star, baseball, SERIF, SANS }));
 Object.assign(LOGOS, require('./crests.js')(LOGOS, { ring, star, baseball, SERIF, SANS }));
 Object.assign(LOGOS, require('./classics.js')({ baseball, SERIF, SANS }));
 
