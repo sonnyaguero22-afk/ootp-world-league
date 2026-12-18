@@ -4,6 +4,8 @@
 //   node schedule.js --year 1896 --games 98 --div 12 [--inter 0] [--start 04-15] [--seed N] [--rest N] [--league-inter 1]
 //                    [--structure file.json] [--data data/sbl.json] [--out file.lsdl]
 //   --list also prints opening day by club name, to check an import in OOTP against
+//   --no-new (with --plan) leaves out planned clubs that are not in data/sbl.json yet, if they were not added in OOTP
+//   node schedule.js --check ours.lsdl export.lsdl    compares a file with OOTP's own export of it after the import
 //   node schedule.js --what-if          division-size and season-length table, writes nothing
 //
 // --games   games per club
@@ -36,6 +38,7 @@ for (let i = 2; i < process.argv.length; i++) {
 }
 
 if (args['what-if']) { whatIf(); process.exit(0); }
+if (args.check) { checkExport(args.check, process.argv[process.argv.indexOf('--check') + 2]); process.exit(0); }
 
 // ---------- structure ----------
 let structure;
@@ -73,8 +76,14 @@ if (args.plan) {
   for (const w of P.waves) for (const c of w.clubs) {
     stand++;
     if (w.year > year) continue;
-    structure[c.sub].divs[after ? c.divFrom1969 : c.div].teams.push(c.id || stand);
-    nameOf[c.id || stand] = `${c.city} ${c.nick}`;
+    // a club already in the league's data is not added twice
+    const full = `${c.city} ${c.nick}`;
+    if (structure.some(s => s.divs.some(d => d.teams.some(id => nameOf[id] === full)))) continue;
+    const known = Object.keys(nameOf).find(id => nameOf[id] === full);
+    if (!known && args['no-new']) continue;
+    const cid = c.id || (known ? Number(known) : stand);
+    structure[c.sub].divs[after ? c.divFrom1969 : c.div].teams.push(cid);
+    nameOf[cid] = full;
   }
   for (const s of P.seasons) if (s.year <= year) { planGames = s.games; if (s.div !== undefined) planDiv = s.div; if (s.inter !== undefined) planInter = s.inter; }
 }
@@ -342,4 +351,30 @@ function whatIf() {
     console.log(String(d).padEnd(11) + lengths.map(g =>
       `     ${String(Math.round(0.5 * g / (d - 1))).padStart(3)} ${String(Math.round(0.7 * g / (d - 1))).padStart(3)}`.padEnd(15)).join(''));
   }
+}
+
+// OOTP's export numbers the clubs in another order inside each division, so clubs are paired by their pattern of
+// days at home and away, then every game is compared.
+function checkExport(ours, theirs) {
+  const read = f => [...fs.readFileSync(f, 'latin1').matchAll(/<game\s+day="(\d+)"\s+time="\d+"\s+away="(\d+)"\s+home="(\d+)"/gi)]
+    .map(m => m.slice(1).map(Number));
+  const A = read(ours), clubIds = new Set(A.flatMap(g => [g[1], g[2]]));
+  // the export also lists the All-Star Game, between two teams numbered outside the league's clubs
+  const B = read(theirs).filter(g => clubIds.has(g[1]) || clubIds.has(g[2]));
+  if (!A.length || !B.length) fail('no games found in one of the files');
+  const patterns = games => {
+    const p = {};
+    for (const [d, a, h] of games) { (p[a] = p[a] || []).push(d * 2); (p[h] = p[h] || []).push(d * 2 + 1); }
+    const by = {};
+    for (const c of Object.keys(p)) { const k = p[c].sort((x, y) => x - y).join(); (by[k] = by[k] || []).push(c); }
+    return by;
+  };
+  const pa = patterns(A), pb = patterns(B), to = {};
+  for (const k of Object.keys(pa)) if (pa[k].length === 1 && pb[k] && pb[k].length === 1) to[pa[k][0]] = pb[k][0];
+  const theirGames = new Set(B.map(g => g.join()));
+  const same = A.filter(([d, a, h]) => theirGames.has([d, to[a], to[h]].join())).length;
+  const clubs = Object.values(pa).flat().length;
+  console.log(`${Object.keys(to).length} of ${clubs} clubs paired, ${same} of ${A.length} games match (${B.length} in the export)`);
+  if (same !== A.length || A.length !== B.length) fail('CHECK FAILED: the export is not the same schedule');
+  console.log('CHECK PASSED');
 }

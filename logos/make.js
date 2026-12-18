@@ -2742,6 +2742,38 @@ const LOGOS = {
       <rect x="150" y="300" width="200" height="60" fill="#D8C7A8" stroke="#111" stroke-width="3"/>
       ${[176, 324].map(x => `<rect x="${x - 20}" y="262" width="40" height="40" fill="#D8C7A8" stroke="#111" stroke-width="3"/><path d="M${x - 14},262 Q${x},236 ${x + 14},262 Z" fill="#C9A24A" stroke="#111" stroke-width="3"/><rect x="${x - 6}" y="272" width="12" height="20" rx="6" fill="#6B4A2A"/>`).join('')}
       <path d="M226,300 Q250,268 274,300 Z" fill="#C9A24A" stroke="#111" stroke-width="3"/><path d="M236,360 V326 Q250,310 264,326 V360 Z" fill="#6B4A2A" stroke="#111" stroke-width="2"/><rect x="60" y="360" width="380" height="140" fill="#B9A27A"/></g>`, 'shield', 'swoosh') },
+  // ---- expansion clubs, 1903 ----
+  'louisville_sluggers.png': { colors: ['#4A2412', '#E3B565'], about: 'Louisville has been turning baseball bats since the 1880s. The fleur-de-lis, the city\'s emblem since it was named for King Louis XVI of France, has a bat for its middle petal, over the club\'s name in script.',
+    svg: () => { const B = '#4A2412', G = '#E3B565', K = '#111', W = '#fff', L = '#F3D9A4';
+    const side = `<path d="M236,222 C226,168 198,112 148,106 C100,102 78,142 92,180 C104,212 144,210 150,184 C153,168 138,158 126,166 C130,146 160,144 178,170 C192,190 198,206 202,222 Z" fill="${B}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M204,242 C200,270 180,290 150,298 C178,314 220,302 238,262 L240,242 Z" fill="${B}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>`;
+    return `${side}<g transform="translate(500 0) scale(-1 1)">${side}</g>
+    <path d="M250,8 C278,8 290,26 290,54 C290,120 268,190 263,304 L271,314 Q271,328 250,328 Q229,328 229,314 L237,304 C232,190 210,120 210,54 C210,26 222,8 250,8 Z" fill="${G}" stroke="${K}" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M228,50 C230,110 242,160 245,206 M250,30 V204 M272,50 C270,110 258,160 255,206" fill="none" stroke="#B98840" stroke-width="3" stroke-linecap="round"/>
+    <path d="M222,40 C224,28 232,20 242,18" fill="none" stroke="${L}" stroke-width="6" stroke-linecap="round"/>
+    <rect x="184" y="216" width="132" height="30" rx="9" fill="${W}" stroke="${K}" stroke-width="5"/><path d="M196,226 H304 M196,236 H304" stroke="${B}" stroke-width="3"/>
+    <text x="250" y="414" font-family="DejaVu Serif, serif" font-style="italic" font-weight="bold" font-size="94" fill="${B}" text-anchor="middle" stroke="${G}" stroke-width="12" paint-order="stroke" textLength="410" lengthAdjust="spacingAndGlyphs">Sluggers</text>
+    <rect x="76" y="444" width="348" height="40" rx="8" fill="${B}" stroke="${K}" stroke-width="4"/>
+    <text x="250" y="473" ${SANS} font-size="25" fill="${G}" text-anchor="middle" textLength="310" lengthAdjust="spacing">LOUISVILLE · 1903</text>`; } },
+
+  'kobe_blue_wave.png': { colors: ['#0B4EA2', '#8FD3EE'], about: 'Kobe opened to foreign ships in 1868 and grew into one of Japan\'s great ports, on a strip of shore between the Rokko mountains and the sea. A blue wave curls over a baseball below the mountains, with the city\'s name in kanji.',
+    svg: () => { const B = '#0B4EA2', S = '#8FD3EE', N = '#0A2A5E', W = '#fff';
+    const JA = `font-family="WenQuanYi Zen Hei, sans-serif" font-weight="bold"`;
+    const HEX = 'M428,174 L339,20 H161 L72,174 L161,328 H339 Z';
+    const scale = (x, y) => [24, 15, 7].map((r, i) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${i === 1 ? S : W}" stroke="${B}" stroke-width="3.5"/>`).join('');
+    const rows = [0, 1, 2].map(j => Array.from({ length: 6 }, (_, i) => scale(120 + i * 48 + (j % 2 ? 24 : 0), 284 + j * 16)).join('')).join('');
+    const foam = [[354, 168, 13], [345, 146, 15], [326, 130, 15], [303, 124, 14], [281, 130, 14], [262, 144, 12]];
+    const dots = (grow, fill) => foam.map(([x, y, r]) => `<circle cx="${x}" cy="${y}" r="${r + grow}" fill="${fill}"/>`).join('');
+    return `<clipPath id="kbw"><path d="${HEX}"/></clipPath><path d="${HEX}" fill="#DDF1FA"/>
+    <g clip-path="url(#kbw)">
+      <path d="M210,270 L300,96 L330,130 L362,84 L440,200 V270 Z" fill="${S}" stroke="${N}" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M60,340 V176 C92,82 180,36 262,50 C328,62 366,108 358,166 C340,138 312,126 284,136 C246,150 232,188 250,222 C270,256 330,270 440,266 V340 Z" fill="${B}" stroke="${N}" stroke-width="6" stroke-linejoin="round"/>
+      <path d="M104,270 C104,180 160,98 252,84 M146,272 C144,204 178,142 240,120 M188,272 C180,226 190,188 214,166" fill="none" stroke="${S}" stroke-width="10" stroke-linecap="round"/>
+      ${baseball(316, 208, 46, N)}${dots(4, N)}${dots(0, W)}${rows}</g>
+    <path d="${HEX}" fill="none" stroke="${N}" stroke-width="16" stroke-linejoin="round"/><path d="${HEX}" fill="none" stroke="${W}" stroke-width="4" stroke-linejoin="round"/>
+    <text x="250" y="408" font-family="DejaVu Serif, serif" font-style="italic" font-weight="bold" font-size="86" fill="${B}" text-anchor="middle" stroke="${S}" stroke-width="11" paint-order="stroke" textLength="440" lengthAdjust="spacingAndGlyphs">Blue Wave</text>
+    <text x="250" y="462" ${JA} font-size="32" fill="${N}" text-anchor="middle" letter-spacing="8">神戸 · 1903</text>`; } },
+
   // ---- expansion clubs, 1901 ----
   'brooklyn_bridegrooms.png': { colors: ['#14295C', '#C8102E'], about: 'The Bridegrooms were named when several of the club\'s players married in one winter. A baseball dressed for the wedding, in a silk top hat and a bow tie with a red carnation, sits over the borough\'s name in script.',
     svg: () => { const N = '#14295C', R = '#C8102E', K = '#111', W = '#fff';

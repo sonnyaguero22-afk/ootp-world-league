@@ -669,7 +669,59 @@
      "sub": 0,
      "div": 2,
      "divFrom1969": 2,
-     "park": "wooden grandstand"
+     "park": "wooden grandstand",
+     "abbr": "LOU",
+     "logo": "louisville_sluggers.png",
+     "colors": [
+      "#4A2412",
+      "#E3B565",
+      "#FFFFFF",
+      "#4A2412"
+     ],
+     "ootp": {
+      "nation": 206,
+      "cityId": 42078
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Owensboro",
+       "nick": "Pitmasters"
+      },
+      {
+       "level": "AA",
+       "city": "Paducah",
+       "nick": "Packets"
+      },
+      {
+       "level": "A",
+       "city": "Frankfort",
+       "nick": "Statesmen"
+      }
+     ],
+     "firstPark": {
+      "park": "Eclipse Park",
+      "capacity": 4200,
+      "lines": [
+       340,
+       370,
+       405,
+       425,
+       395,
+       355,
+       320
+      ],
+      "walls": [
+       8,
+       8,
+       8,
+       8,
+       10,
+       12,
+       12
+      ],
+      "quirk": "a short walk from the bat works, with a short right field that rewards a pulled ball"
+     }
     },
     {
      "city": "Kobe",
@@ -679,7 +731,59 @@
      "div": 4,
      "divFrom1969": 4,
      "park": "wooden grandstand",
-     "note": "Kansai derby with Osaka"
+     "note": "Kansai derby with Osaka",
+     "abbr": "KOB",
+     "logo": "kobe_blue_wave.png",
+     "colors": [
+      "#0B4EA2",
+      "#8FD3EE",
+      "#FFFFFF",
+      "#0B4EA2"
+     ],
+     "ootp": {
+      "nation": 98,
+      "cityId": 35966
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Himeji",
+       "nick": "Herons"
+      },
+      {
+       "level": "AA",
+       "city": "Akashi",
+       "nick": "Octopuses"
+      },
+      {
+       "level": "A",
+       "city": "Nishinomiya",
+       "nick": "Toji"
+      }
+     ],
+     "firstPark": {
+      "park": "Kyoryuchi Kyujo",
+      "capacity": 3900,
+      "lines": [
+       320,
+       355,
+       390,
+       410,
+       400,
+       375,
+       345
+      ],
+      "walls": [
+       10,
+       10,
+       8,
+       8,
+       6,
+       6,
+       6
+      ],
+      "quirk": "beside the old foreign settlement, squeezed between the harbor and the Rokko hills, with the sea wind blowing in from left"
+     }
     }
    ]
   },

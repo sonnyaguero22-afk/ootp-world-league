@@ -114,6 +114,8 @@ Generated from `data/expansion-plan.json` by `node expansion.js` (edit the JSON,
 | 1901 | Hong Kong Junks (HKG) | East Asia | Happy Valley Ground, 3,300: inside the racecourse, with steep green hills on three sides and the rail of the track as the fence | Kowloon Nine Dragons | Macau Lanterns | Swatow Sailmakers |
 | 1901 | Rio de Janeiro Cariocas (RIO) | South America | Campo de São Cristóvão, 4,200: the old parade ground of São Cristóvão, wide and flat, with sea air that holds the ball up | Niterói Barqueiros | Petrópolis Imperiais | Juiz de Fora Tecelões |
 | 1901 | Glasgow Thistles (GLA) | Atlantic Europe | Glasgow Green, 3,800: on the common by the Clyde, with washing lines and a high drying-green wall in left | Edinburgh Reekies | Paisley Threadmakers | Greenock Riveters |
+| 1903 | Louisville Sluggers (LOU) | Heartland | Eclipse Park, 4,200: a short walk from the bat works, with a short right field that rewards a pulled ball | Owensboro Pitmasters | Paducah Packets | Frankfort Statesmen |
+| 1903 | Kobe Blue Wave (KOB) | Japan | Kyoryuchi Kyujo, 3,900: beside the old foreign settlement, squeezed between the harbor and the Rokko hills, with the sea wind blowing in from left | Himeji Herons | Akashi Octopuses | Nishinomiya Toji |
 
 ## The 1969 realignment
 
