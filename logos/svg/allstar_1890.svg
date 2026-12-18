@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4.4 6.1 487.8 487.8" width="500" height="500"><g id="art"><polygon points="28,110 474,250 28,390" fill="#003278" stroke="#111" stroke-width="6" stroke-linejoin="round"></polygon>
+    <polygon points="44,132 420,250 44,368" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="9 6"></polygon>
+    <rect x="28" y="110" width="88" height="280" fill="#E81828" stroke="#111" stroke-width="6"></rect>
+    <path d="M28,136 H12" stroke="#111" stroke-width="4"></path><circle cx="10" cy="136" r="5" fill="#F4F1EA" stroke="#111" stroke-width="2"></circle><path d="M28,364 H12" stroke="#111" stroke-width="4"></path><circle cx="10" cy="364" r="5" fill="#F4F1EA" stroke="#111" stroke-width="2"></circle>
+    <path d="M60,370 V284 H84 V370 Z" fill="#B5543A" stroke="#111" stroke-width="3"></path><rect x="56" y="262" width="32" height="22" fill="#F4F1EA" stroke="#111" stroke-width="3"></rect>
+    <circle cx="72" cy="273" r="7" fill="#fff" stroke="#111" stroke-width="2"></circle><rect x="60" y="232" width="24" height="30" fill="#F4F1EA" stroke="#111" stroke-width="3"></rect>
+    <path d="M62,232 L72,184 L82,232 Z" fill="#F4F1EA" stroke="#111" stroke-width="3" stroke-linejoin="round"></path><path d="M72,184 V160" stroke="#111" stroke-width="3"></path><circle cx="72" cy="170" r="5" fill="#E3B23C" stroke="#111" stroke-width="2"></circle><path d="M72,160 L88,154 L72,150 Z" fill="#E3B23C" stroke="#111" stroke-width="2"></path>
+    <rect x="67" y="300" width="10" height="14" fill="#fff"></rect><rect x="67" y="326" width="10" height="14" fill="#fff"></rect><rect x="67" y="352" width="10" height="14" fill="#fff"></rect>
+    <text x="236" y="262" font-family="DejaVu Serif, serif" font-style="italic" font-weight="bold" font-size="42" fill="#fff" text-anchor="middle" stroke="#E81828" stroke-width="3" paint-order="stroke" textLength="206" lengthAdjust="spacingAndGlyphs">Philadelphia</text>
+    <text x="206" y="288" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="13" fill="#F4F1EA" text-anchor="middle" letter-spacing="1.5">ALL-STAR GAME · 1890</text></g></svg>

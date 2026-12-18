@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="17.4 20.3 465.2 465.2" width="500" height="500"><g id="art"><path d="M100,70 Q175,70 250,40 Q325,70 400,70 V290 C400,380 330,432 250,466 C170,432 100,380 100,290 Z" fill="#D4AF37" transform="translate(250 255) scale(1.05) translate(-250 -255)"></path><path d="M100,70 Q175,70 250,40 Q325,70 400,70 V290 C400,380 330,432 250,466 C170,432 100,380 100,290 Z" fill="#1E1E9E"></path>
+    <polygon points="250.0,70.0 254.6,88.9 271.2,78.8 261.1,95.4 280.0,100.0 261.1,104.6 271.2,121.2 254.6,111.1 250.0,130.0 245.4,111.1 228.8,121.2 238.9,104.6 220.0,100.0 238.9,95.4 228.8,78.8 245.4,88.9" fill="#fff" stroke="#D4AF37" stroke-width="3" stroke-linejoin="round"></polygon><circle cx="250" cy="100" r="7" fill="#1E1E9E"></circle>
+    <text x="250" y="172" font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="44" fill="#fff" text-anchor="middle" letter-spacing="8">NAPOLI</text>
+    <rect x="132" y="190" width="236" height="176" rx="14" fill="#CFE3F5" stroke="#D4AF37" stroke-width="5"></rect>
+    <clipPath id="nac"><rect x="134" y="192" width="232" height="172" rx="12"></rect></clipPath><g clip-path="url(#nac)">
+    <rect x="140" y="276" width="220" height="62" fill="#C9B79C" stroke="#111" stroke-width="3"></rect>
+    <rect x="145" y="240" width="38" height="98" fill="#C9B79C" stroke="#111" stroke-width="3"></rect>
+    <path d="M142,240 V230 H150 V236 H158 V230 H166 V236 H174 V230 H186 V240 Z" fill="#C9B79C" stroke="#111" stroke-width="3"></path><rect x="195" y="226" width="38" height="112" fill="#C9B79C" stroke="#111" stroke-width="3"></rect>
+    <path d="M192,226 V216 H200 V222 H208 V216 H216 V222 H224 V216 H236 V226 Z" fill="#C9B79C" stroke="#111" stroke-width="3"></path><rect x="267" y="226" width="38" height="112" fill="#C9B79C" stroke="#111" stroke-width="3"></rect>
+    <path d="M264,226 V216 H272 V222 H280 V216 H288 V222 H296 V216 H308 V226 Z" fill="#C9B79C" stroke="#111" stroke-width="3"></path><rect x="317" y="240" width="38" height="98" fill="#C9B79C" stroke="#111" stroke-width="3"></rect>
+    <path d="M314,240 V230 H322 V236 H330 V230 H338 V236 H346 V230 H358 V240 Z" fill="#C9B79C" stroke="#111" stroke-width="3"></path>
+    <path d="M233,338 V246 H267 V338 Z" fill="#F4F1EA" stroke="#111" stroke-width="3"></path><path d="M241,338 V300 Q250,284 259,300 V338 Z" fill="#1E1E9E"></path>
+    <path d="M235,262 H265" stroke="#111" stroke-width="2"></path><path d="M235,276 H265" stroke="#111" stroke-width="2"></path>
+    <rect x="130" y="338" width="240" height="30" fill="#3D7CC9"></rect><path d="M130,344 Q150,338 170,344 T210,344 T250,344 T290,344 T330,344 T370,344" fill="none" stroke="#fff" stroke-width="3"></path></g>
+    <text x="250" y="392" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="14" fill="#fff" text-anchor="middle" letter-spacing="1.5">PARTITA DELLE STELLE</text>
+    <text x="250" y="420" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="22" fill="#D4AF37" text-anchor="middle" letter-spacing="6">1888</text></g></svg>
