@@ -2805,9 +2805,14 @@
 {
 "year": 1898,
 "type": "New ballpark",
-"park": "Cleveland Base Ball Grounds",
+"park": "League Park",
 "capacity": 3300,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: at Lexington Avenue and East 66th, where the streetcar lines meet; a short right field behind a tall wooden wall",
+"dims": {
+"lines": [375,390,420,445,400,330,290],
+"walls": [6,6,6,6,10,20,20],
+"quirk": "at Lexington Avenue and East 66th, where the streetcar lines meet; a short right field behind a tall wooden wall"
+}
 },
 {
 "year": 1910,
@@ -5176,14 +5181,19 @@
 {
 "year": 1898,
 "type": "New ballpark",
-"park": "Abu Dhabi Base Ball Grounds",
+"park": "Qasr al-Hosn Ground",
 "capacity": 3700,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: on the salt flats below the Qasr al-Hosn watchtower; a hard, flat field open to the sea wind",
+"dims": {
+"lines": [340,380,410,430,410,380,340],
+"walls": [6,6,6,6,6,6,6],
+"quirk": "on the salt flats below the Qasr al-Hosn watchtower; a hard, flat field open to the sea wind"
+}
 },
 {
 "year": 1905,
 "type": "Expansion",
-"park": "Abu Dhabi Base Ball Grounds",
+"park": "Qasr al-Hosn Ground",
 "capacity": 4800,
 "note": "a second deck over the grandstand"
 },
@@ -5758,21 +5768,26 @@
 {
 "year": 1898,
 "type": "New ballpark",
-"park": "Cairo Base Ball Grounds",
+"park": "Gezira Ground",
 "capacity": 3700,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: on Gezira island in the Nile beside the sporting club's polo lawns; lush watered turf and a short left field by the river",
+"dims": {
+"lines": [315,360,400,420,405,375,345],
+"walls": [10,10,8,8,8,8,8],
+"quirk": "on Gezira island in the Nile beside the sporting club's polo lawns; lush watered turf and a short left field by the river"
+}
 },
 {
 "year": 1903,
 "type": "Expansion",
-"park": "Cairo Base Ball Grounds",
+"park": "Gezira Ground",
 "capacity": 4900,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1914,
 "type": "Expansion",
-"park": "Cairo Base Ball Grounds",
+"park": "Gezira Ground",
 "capacity": 5800,
 "note": "a second deck over the grandstand"
 },
@@ -6547,14 +6562,19 @@
 {
 "year": 1898,
 "type": "New ballpark",
-"park": "Heroes Grounds",
+"park": "Hullyeonwon Ground",
 "capacity": 3300,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: on the old Hullyeonwon drill ground by the Dongdaemun gate; the city wall looms behind a short left field",
+"dims": {
+"lines": [320,360,400,420,400,365,330],
+"walls": [18,14,10,8,8,8,8],
+"quirk": "on the old Hullyeonwon drill ground by the Dongdaemun gate; the city wall looms behind a short left field"
+}
 },
 {
 "year": 1903,
 "type": "Expansion",
-"park": "Heroes Grounds",
+"park": "Hullyeonwon Ground",
 "capacity": 3800,
 "note": "new bleachers in the outfield"
 },
