@@ -39,7 +39,7 @@ Follow `autopilot/RESUME-PROMPT.md` and `AUTOPILOT.md`. In short:
    Do not pull or push: auto mode blocks it in unattended runs, and Sonny pushes.
 7. If `autopilot/SCHEDULE-TEST.md` says PENDING and Y is the season it names, follow it now, before simming Y.
 
-Rules: only the changes in the list (no trades, signings, settings, schedule, season length or expansion); if OOTP
+Rules: only the changes in the list (no trades, signings, settings, season length or expansion; the schedule only as step 7 says); if OOTP
 asks for something, take the automatic or AI choice; never stop auto-play mid-season unless needed (stopping saves
 the game); the playoff format is correct, don't change it.
 
