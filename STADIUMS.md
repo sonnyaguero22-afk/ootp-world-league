@@ -133,16 +133,16 @@ Club kinds: 11 lifers, 63 traditional, 34 movers.
 | 1903 | Seoul Heroes | Expansion | Hullyeonwon Ground | 3,800 | new bleachers in the outfield |
 | 1903 | St. Louis Cardinals | New ballpark | Vandeventer Lot | 3,800 | first grandstand park: on the Vandeventer Avenue streetcar line; a huge center field and a beer garden in play down the right-field side |
 | 1903 | Sydney Blue Sox | New ballpark | Moore Park | 4,100 | first grandstand park: on the common beside the tram sheds; a picket fence round a wide cricket oval |
-| 1904 | Berlin Bears | New ballpark | Bears-Platz | 3,100 | first grandstand park: a new home |
-| 1904 | Dallas Rangers | New ballpark | Dallas Base Ball Grounds | 3,000 | first grandstand park: a new home |
+| 1904 | Berlin Bears | New ballpark | Tempelhofer Feld | 3,100 | first grandstand park: on the parade ground south of the city; flat and windswept, with the widest outfield in Central Europe |
+| 1904 | Dallas Rangers | New ballpark | Gaston Park | 3,000 | first grandstand park: at the State Fair grounds east of town; baked prairie clay, and a hot south wind that carries balls to left-center |
 | 1904 | Havana Industriales | Expansion | Almendares Park | 4,400 | an expanded upper deck |
 | 1904 | Lagos Lions | Expansion | Race Course Grounds | 3,800 | an expanded upper deck |
-| 1904 | Manila Typhoons | New ballpark | Manila Base Ball Grounds | 3,300 | first grandstand park: a new home |
+| 1904 | Manila Typhoons | New ballpark | Luneta Ground | 3,300 | first grandstand park: on the Luneta by Manila Bay, beside the bandstand; the sunset sits right in the batter's eyes |
 | 1904 | Milwaukee Brewers | Expansion | Lloyd Street Grounds | 5,400 | new bleachers in the outfield |
 | 1904 | Munich Monks | Expansion | Monks-Platz | 4,600 | a second deck over the grandstand |
-| 1904 | Rome Gladiators | New ballpark | Campo dei Gladiators | 3,400 | first grandstand park: a new home |
+| 1904 | Rome Gladiators | New ballpark | Campo dei Prati | 3,400 | first grandstand park: in the Prati meadows by the Tiber, with the dome of St. Peter's beyond left field |
 | 1904 | San Diego Padres | Expansion | Old Town Grounds | 5,600 | an expanded upper deck |
-| 1904 | Sapporo Fighters | New ballpark | Sapporo Kyūjō | 3,300 | first grandstand park: a new home |
+| 1904 | Sapporo Fighters | New ballpark | Nakajima Kyujo | 3,300 | first grandstand park: in Nakajima Park beside the pond; snow on the outfield banks until April |
 | 1905 | Abu Dhabi Oryx | Expansion | Qasr al-Hosn Ground | 4,800 | a second deck over the grandstand |
 | 1905 | Accra Black Stars | Expansion | Victoriaborg Park | 4,900 | a second deck over the grandstand |
 | 1905 | Detroit Tigers | New ballpark | Haymarket Grounds | 4,200 | first grandstand park: on the old haymarket at Michigan and Trumbull; cobblestones under thin topsoil send ground balls on wild hops |

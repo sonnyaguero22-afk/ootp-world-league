@@ -1012,9 +1012,14 @@
 {
 "year": 1904,
 "type": "New ballpark",
-"park": "Dallas Base Ball Grounds",
+"park": "Gaston Park",
 "capacity": 3000,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: at the State Fair grounds east of town; baked prairie clay, and a hot south wind that carries balls to left-center",
+"dims": {
+"lines": [340,380,415,440,415,375,335],
+"walls": [10,10,10,10,10,10,10],
+"quirk": "at the State Fair grounds east of town; baked prairie clay, and a hot south wind that carries balls to left-center"
+}
 },
 {
 "year": 1912,
@@ -6440,9 +6445,14 @@
 {
 "year": 1904,
 "type": "New ballpark",
-"park": "Campo dei Gladiators",
+"park": "Campo dei Prati",
 "capacity": 3400,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: in the Prati meadows by the Tiber, with the dome of St. Peter's beyond left field",
+"dims": {
+"lines": [320,355,395,420,400,365,330],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "in the Prati meadows by the Tiber, with the dome of St. Peter's beyond left field"
+}
 },
 {
 "year": 1911,
@@ -6576,9 +6586,14 @@
 {
 "year": 1904,
 "type": "New ballpark",
-"park": "Bears-Platz",
+"park": "Tempelhofer Feld",
 "capacity": 3100,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: on the parade ground south of the city; flat and windswept, with the widest outfield in Central Europe",
+"dims": {
+"lines": [350,390,430,455,430,390,350],
+"walls": [5,5,5,5,5,5,5],
+"quirk": "on the parade ground south of the city; flat and windswept, with the widest outfield in Central Europe"
+}
 },
 {
 "year": 1911,
@@ -6630,9 +6645,14 @@
 {
 "year": 1904,
 "type": "New ballpark",
-"park": "Sapporo Kyūjō",
+"park": "Nakajima Kyujo",
 "capacity": 3300,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: in Nakajima Park beside the pond; snow on the outfield banks until April",
+"dims": {
+"lines": [335,370,400,420,400,370,335],
+"walls": [10,10,10,10,10,10,10],
+"quirk": "in Nakajima Park beside the pond; snow on the outfield banks until April"
+}
 },
 {
 "year": 1916,
@@ -6844,9 +6864,14 @@
 {
 "year": 1904,
 "type": "New ballpark",
-"park": "Manila Base Ball Grounds",
+"park": "Luneta Ground",
 "capacity": 3300,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: on the Luneta by Manila Bay, beside the bandstand; the sunset sits right in the batter's eyes",
+"dims": {
+"lines": [325,360,395,410,390,355,320],
+"walls": [5,5,5,5,5,5,5],
+"quirk": "on the Luneta by Manila Bay, beside the bandstand; the sunset sits right in the batter's eyes"
+}
 },
 {
 "year": 1909,
