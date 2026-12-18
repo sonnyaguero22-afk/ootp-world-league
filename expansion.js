@@ -1,0 +1,59 @@
+// Writes EXPANSION.md from data/expansion-plan.json (club names for the realignment from data/sbl.json).
+//   node expansion.js [--data data/sbl.json]
+const fs = require('fs');
+const path = require('path');
+const di = process.argv.indexOf('--data');
+const D = JSON.parse(fs.readFileSync(di > 0 ? process.argv[di + 1] : path.join(__dirname, 'data/sbl.json'), 'utf8'));
+const P = JSON.parse(fs.readFileSync(path.join(__dirname, 'data/expansion-plan.json'), 'utf8'));
+const { waves, seasons } = P;
+const NEW = Object.fromEntries(Object.entries(P.realignment.divisions).map(([k, d]) => [k, d.name]));
+const realign = Object.fromEntries(Object.values(P.realignment.divisions).map(d => [d.name, d.clubs]));
+const cur = {};
+for (const y of Object.keys(D.seasons)) Object.assign(cur, D.seasons[y].teams);
+
+const nm = id => cur[id].name;
+const count = y => 100 + 2 * waves.filter(w => w.year <= y).length;
+let md = `# SBL expansion plan
+
+Generated from \`data/expansion-plan.json\` by \`node expansion.js\` (edit the JSON, not this page). Agreed with Sonny December 2026, cities and nicknames included.
+
+- **Pace:** 100 new clubs in pairs, one for the Americas and one for the World, from 1897 to 2030: 100 clubs today, ${count(1913)} by 1913, ${count(1938)} by 1938, ${count(1969)} at the 1969 realignment, ${count(1998)} by 1998, 200 in 2030. No expansion during the Great War (1914-19), the early Depression or the Second World War (1939-47); a postwar boom as in the majors.
+- **Divisions:** always 20. New clubs join today's divisions until **1969**, when the league is redrawn once, as the majors were that year: the seven US and Canada divisions become six of ten, South America splits into the Andes and the Southern Cone, the Gulf clubs and India form the Arabian Sea division, and Cairo joins Africa. Every division ends with 10 clubs.
+- **Playoffs:** 10 division winners and 6 wild cards per sub-league stay as they are.
+- **Seasons:** growing as the majors did, to 154 games from 1904 and 162 from 1961 (table below). Each year's schedule comes from \`node schedule.js --plan --year Y\`, which reads this plan: about 60% of games in the division until 1969 (smaller divisions play each rival more often, up to 18 games), 70% after it. Americas against World games are not in the plan yet: the playoffs and the All-Star Game are the global stage until Sonny decides otherwise.
+- **Each new club needs, in the offseason before its first season:** the club added in OOTP (Commissioner Mode), its AAA, AA and A farm clubs in its own region, a ballpark of its era (named in the local language, added to \`data/stadium-plan.json\`), a logo in its regional style, and a new schedule file. Farm clubs, park names and logos are planned a wave or two ahead, not all now.
+- **Still to check in OOTP before 1897:** adding a club to a running save, the most clubs OOTP allows in one division, and whether to hold an expansion draft.
+
+## Season lengths
+
+| From | Games | In the division | |
+|---|---|---|---|
+${seasons.map(s => `| ${s.year} | ${s.games} | about ${s.div} | ${s.note || ''} |`).join('\n')}
+
+## Waves
+
+| Year | Americas | joins | World | joins | Clubs |
+|---|---|---|---|---|---|
+`;
+const dname = (c, pre) => pre ? D.divs[`${c.sub}-${c.div}`] : NEW[`${c.sub}-${c.divFrom1969}`];
+let lastEra = '';
+for (const w of waves) {
+  if (w.era !== lastEra) { md += `| **${w.era}** | | | | | |\n`; lastEra = w.era; }
+  const [a, b] = w.clubs;
+  const cell = c => `${c.city} ${c.nick}${c.note ? ` (${c.note})` : ''}`;
+  md += `| ${w.year} | ${cell(a)} | ${dname(a, w.year < 1969)} | ${cell(b)} | ${dname(b, w.year < 1969)} | ${count(w.year)} |\n`;
+}
+md += `\n## The 1969 realignment\n\nClubs in each division once all 200 have joined; *italic* clubs are still to come in 1969.\n\n`;
+for (const s of [0, 1]) {
+  md += `### ${D.subs[s]}\n\n| Division | Clubs |\n|---|---|\n`;
+  for (const [k, name] of Object.entries(NEW)) {
+    if (k[0] !== String(s)) continue;
+    const old = realign[name].map(nm);
+    const neu = waves.flatMap(w => w.clubs.filter(c => `${c.sub}-${c.divFrom1969}` === k).map(c => w.year <= 1969 ? `${c.city} ${c.nick}` : `*${c.city} ${c.nick} (${w.year})*`));
+    md += `| ${name} | ${[...old, ...neu].join(', ')} |\n`;
+  }
+  md += '\n';
+}
+fs.writeFileSync(path.join(__dirname, 'EXPANSION.md'), md);
+console.log('wrote EXPANSION.md');
+
