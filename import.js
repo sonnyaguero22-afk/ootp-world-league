@@ -146,14 +146,20 @@ read('league_history_all_star', r => r.league_id === LEAGUE).sort((a, b) => n(a.
 
 
 // Players: everyone who has played in the SBL. Their farm seasons come along for the career tables.
-const batRows = read('players_career_batting_stats', r => r.split_id === '1' || r.split_id === '21');
-const pitRows = read('players_career_pitching_stats', r => r.split_id === '1' || r.split_id === '21');
+// World Baseball Classic lines (level 12) are left out: classic-import.js keeps them apart, so they never count as a season.
+const batRows = read('players_career_batting_stats', r => r.level_id !== '12' && (r.split_id === '1' || r.split_id === '21'));
+const pitRows = read('players_career_pitching_stats', r => r.level_id !== '12' && (r.split_id === '1' || r.split_id === '21'));
 const sbl = new Set();
 batRows.concat(pitRows).forEach(r => { if (r.league_id === LEAGUE) sbl.add(r.player_id); });
 awards.forEach(a => sbl.add(String(a[0])));
 Object.values(allstars).flat().forEach(([, p]) => sbl.add(String(p)));
 // Sonny's custom players get pages wherever they are, even if they never reach the SBL.
 NAMED.forEach(id => sbl.add(String(id)));
+// So does everyone who has played in a World Baseball Classic (data/classic/<year>.json, saved once from the dump that holds it).
+const classic = require('./classic-import');
+const wbc = classic.saveClassic(SRC, OUT);
+if (wbc && !wbc.kept) console.log(`saved the ${wbc.year} World Baseball Classic: ${wbc.games} games`);
+classic.classicPlayers(OUT).forEach(id => sbl.add(id));
 
 const bat = {}, pit = {};
 // [year, team, level, post, g, pa, ab, r, h, 2b, 3b, hr, rbi, sb, cs, bb, k, hbp, sf, war]
