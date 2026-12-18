@@ -6,7 +6,7 @@
  {"year": 1959, "city": "Cincinnati", "nick": "Reds", "logo": "cincinnati_red_stockings_1910.png", "why": "the scare passed and the old name came back"}
 ],
 "brooklyn_bridegrooms.png": [
- {"year": 1914, "city": "Brooklyn", "nick": "Robins", "logo": "brooklyn_bridegrooms_1914.png", "why": "a new name for a new era, as the real Brooklyn club took that year"}
+ {"year": 1914, "city": "Brooklyn", "nick": "Robins", "why": "a new name for a new era, as the real Brooklyn club took that year"}
 ],
 "vienna_emperors.png": [
  {"year": 1919, "city": "Vienna", "nick": "Waltz", "why": "the Habsburg monarchy fell in November 1918 and Austria became a republic"}

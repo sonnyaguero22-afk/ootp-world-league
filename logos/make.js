@@ -3545,6 +3545,7 @@ const LOGOS = {
 
 // World Baseball Classic country crests.
 Object.assign(LOGOS, require('./nations.js')({ ring, star, baseball, seams, gulfBadge, afroBadge, annulus, SERIF, SANS, SHIELD }));
+Object.assign(LOGOS, require('./crests.js')(LOGOS, { ring, star, baseball, SERIF, SANS }));
 
 async function main() {
   const only = process.argv.slice(2);
@@ -3559,7 +3560,9 @@ async function main() {
     await page.setContent(`<html><body style="margin:0;background:transparent">${raw}</body></html>`);
     // Trim to the drawing and center it in a square with a small margin.
     const svg = await page.evaluate(() => {
-      const s = document.querySelector('svg'), bb = document.querySelector('#art').getBBox();
+      const s = document.querySelector('svg'), es = [...document.querySelectorAll('#art [data-edge]')].map(e => e.getBoundingClientRect()), o = s.getBoundingClientRect();
+      const lo = k => Math.min(...es.map(r => r[k])), hi = k => Math.max(...es.map(r => r[k]));
+      const bb = es.length ? { x: lo('left') - o.left - 6, y: lo('top') - o.top - 6, width: hi('right') - lo('left') + 12, height: hi('bottom') - lo('top') + 12 } : document.querySelector('#art').getBBox();
       const size = Math.max(bb.width, bb.height) * 1.04, x = bb.x + bb.width / 2 - size / 2, y = bb.y + bb.height / 2 - size / 2;
       s.setAttribute('viewBox', [x, y, size, size].map(v => v.toFixed(1)).join(' '));
       return s.outerHTML;

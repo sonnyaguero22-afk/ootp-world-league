@@ -986,5 +986,97 @@
  "wbc_nzl_1904.png": [
   "#00247D",
   "#CC142B"
+ ],
+ "dallas_rangers_1905.png": [
+  "#005933",
+  "#D8C18D"
+ ],
+ "atlanta_braves_1905.png": [
+  "#002D59",
+  "#D0043C"
+ ],
+ "san_diego_padres_1906.png": [
+  "#2F241D",
+  "#FFC425"
+ ],
+ "ger_royals_1907.png": [
+  "#016960",
+  "#FCB713"
+ ],
+ "houston_astros_1908.png": [
+  "#002D62",
+  "#EB6E1F"
+ ],
+ "raleigh_oaks_1909.png": [
+  "#1F4D2B",
+  "#C9A227"
+ ],
+ "cleveland_guardians_1910.png": [
+  "#E31937",
+  "#002B5C"
+ ],
+ "miami_marlins_1910.png": [
+  "#00A3E0",
+  "#EF3340"
+ ],
+ "indianapolis_racers_1911.png": [
+  "#C8102E",
+  "#111111"
+ ],
+ "pittsburgh_pirates_1911.png": [
+  "#FDB827",
+  "#000000"
+ ],
+ "charlotte_knights_1912.png": [
+  "#00AFDB",
+  "#14213D"
+ ],
+ "milwaukee_brewers_1912.png": [
+  "#0A2351",
+  "#B6922E"
+ ],
+ "santo_domingo_tigres_1912.png": [
+  "#111111",
+  "#FFC001"
+ ],
+ "toronto_blue_jays_1913.png": [
+  "#134A8E",
+  "#D50032"
+ ],
+ "washington_nationals_1914.png": [
+  "#AB0003",
+  "#11225B"
+ ],
+ "san_antonio_missions_1914.png": [
+  "#002E5F",
+  "#D5B079"
+ ],
+ "brooklyn_bridegrooms_1914.png": [
+  "#14295C",
+  "#C8102E"
+ ],
+ "detroit_tigers_1915.png": [
+  "#0C2C56",
+  "#FF6600"
+ ],
+ "ger_royals_alt_1905.png": [
+  "#016960",
+  "#FCB713"
+ ],
+ "raleigh_oaks_alt_1906.png": [
+  "#1F4D2B",
+  "#C9A227"
+ ],
+ "miami_marlins_alt_1906.png": [
+  "#00A3E0",
+  "#EF3340"
+ ],
+ "indianapolis_racers_alt_1909.png": [
+  "#C8102E",
+  "#111111"
+ ],
+ "milwaukee_brewers_alt_1914.png": [
+  "#0A2351",
+  "#B6922E"
  ]
 }
