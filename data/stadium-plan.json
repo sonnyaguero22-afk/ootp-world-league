@@ -6,14 +6,19 @@
 {
 "year": 1895,
 "type": "New ballpark",
-"park": "Washington Base Ball Grounds",
+"park": "Boundary Field",
 "capacity": 4200,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: on Florida Avenue at the city's old boundary; center field runs deep up the slope",
+"dims": {
+"lines": [340,380,425,460,400,345,315],
+"walls": [6,6,8,10,10,12,12],
+"quirk": "on Florida Avenue at the city's old boundary; center field runs deep up the slope"
+}
 },
 {
 "year": 1900,
 "type": "Expansion",
-"park": "Washington Base Ball Grounds",
+"park": "Boundary Field",
 "capacity": 5700,
 "note": "new bleachers in the outfield"
 },
@@ -876,14 +881,19 @@
 {
 "year": 1893,
 "type": "New ballpark",
-"park": "Omaha Base Ball Grounds",
+"park": "Vinton Street Grounds",
 "capacity": 3500,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: a wooden park on Vinton Street in south Omaha; the stockyard rail spur behind right field keeps it short behind a tall fence",
+"dims": {
+"lines": [326,352,398,418,372,314,292],
+"walls": [6,6,8,10,14,20,20],
+"quirk": "a wooden park on Vinton Street in south Omaha; the stockyard rail spur behind right field keeps it short behind a tall fence"
+}
 },
 {
 "year": 1899,
 "type": "Expansion",
-"park": "Omaha Base Ball Grounds",
+"park": "Vinton Street Grounds",
 "capacity": 4600,
 "note": "new bleachers in the outfield"
 },
@@ -1052,14 +1062,19 @@
 {
 "year": 1892,
 "type": "New ballpark",
-"park": "Raleigh Base Ball Grounds",
+"park": "Pullen Park Grounds",
 "capacity": 3700,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: beside Pullen Park and the railroad cut; the tracks behind right field keep it short, with a tall board fence",
+"dims": {
+"lines": [328,360,400,420,375,322,300],
+"walls": [8,8,8,10,12,16,16],
+"quirk": "beside Pullen Park and the railroad cut; the tracks behind right field keep it short, with a tall board fence"
+}
 },
 {
 "year": 1899,
 "type": "Expansion",
-"park": "Raleigh Base Ball Grounds",
+"park": "Pullen Park Grounds",
 "capacity": 4100,
 "note": "extra seats along the foul lines"
 },
@@ -1256,21 +1271,26 @@
 {
 "year": 1894,
 "type": "New ballpark",
-"park": "Dodgers Park",
+"park": "Chutes Park",
 "capacity": 3200,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: inside the Chutes amusement grounds on Washington Street; the water-slide tower looms over a short, high left field",
+"dims": {
+"lines": [312,345,398,428,405,370,342],
+"walls": [14,14,10,8,8,8,8],
+"quirk": "inside the Chutes amusement grounds on Washington Street; the water-slide tower looms over a short, high left field"
+}
 },
 {
 "year": 1899,
 "type": "Expansion",
-"park": "Dodgers Park",
+"park": "Chutes Park",
 "capacity": 3900,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1910,
 "type": "Expansion",
-"park": "Dodgers Park",
+"park": "Chutes Park",
 "capacity": 4800,
 "note": "a second deck over the grandstand"
 },
@@ -1549,21 +1569,26 @@
 {
 "year": 1893,
 "type": "New ballpark",
-"park": "Campo de Hermosillo",
+"park": "Campo La Campana",
 "capacity": 3700,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: at the foot of the Cerro de la Campana; the hillside climbs behind center field, deep and walled with stone",
+"dims": {
+"lines": [340,372,415,465,405,362,330],
+"walls": [5,5,7,16,7,5,5],
+"quirk": "at the foot of the Cerro de la Campana; the hillside climbs behind center field, deep and walled with stone"
+}
 },
 {
 "year": 1903,
 "type": "Expansion",
-"park": "Campo de Hermosillo",
+"park": "Campo La Campana",
 "capacity": 4500,
 "note": "extra seats along the foul lines"
 },
 {
 "year": 1906,
 "type": "Expansion",
-"park": "Campo de Hermosillo",
+"park": "Campo La Campana",
 "capacity": 5300,
 "note": "extra seats along the foul lines"
 },
@@ -1842,14 +1867,19 @@
 {
 "year": 1895,
 "type": "New ballpark",
-"park": "Chicago Base Ball Grounds",
+"park": "South Side Grounds",
 "capacity": 4200,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: at 39th and Princeton on the South Side: low wooden fences round a vast outfield, a pitchers' park",
+"dims": {
+"lines": [355,385,420,445,420,385,355],
+"walls": [6,6,6,6,6,6,6],
+"quirk": "at 39th and Princeton on the South Side: low wooden fences round a vast outfield, a pitchers' park"
+}
 },
 {
 "year": 1900,
 "type": "Expansion",
-"park": "Chicago Base Ball Grounds",
+"park": "South Side Grounds",
 "capacity": 5300,
 "note": "a second deck over the grandstand"
 },
@@ -2067,21 +2097,26 @@
 {
 "year": 1893,
 "type": "New ballpark",
-"park": "Padres Park",
+"park": "Old Town Grounds",
 "capacity": 3800,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: on the flats below Old Town; the sea breeze off the bay knocks down drives to left",
+"dims": {
+"lines": [330,365,400,425,390,350,322],
+"walls": [10,10,8,8,8,8,8],
+"quirk": "on the flats below Old Town; the sea breeze off the bay knocks down drives to left"
+}
 },
 {
 "year": 1900,
 "type": "Expansion",
-"park": "Padres Park",
+"park": "Old Town Grounds",
 "capacity": 4800,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1904,
 "type": "Expansion",
-"park": "Padres Park",
+"park": "Old Town Grounds",
 "capacity": 5600,
 "note": "an expanded upper deck"
 },
@@ -2278,21 +2313,26 @@
 {
 "year": 1894,
 "type": "New ballpark",
-"park": "Terrain de Montreal",
+"park": "Parc Sohmer",
 "capacity": 3300,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: in the Sohmer pleasure garden on the St. Lawrence; the river wall makes right field short, and the wind off the water knocks balls down",
+"dims": {
+"lines": [335,370,410,440,380,318,296],
+"walls": [5,5,6,8,10,14,14],
+"quirk": "in the Sohmer pleasure garden on the St. Lawrence; the river wall makes right field short, and the wind off the water knocks balls down"
+}
 },
 {
 "year": 1916,
 "type": "Expansion",
-"park": "Terrain de Montreal",
+"park": "Parc Sohmer",
 "capacity": 4100,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1921,
 "type": "Expansion",
-"park": "Terrain de Montreal",
+"park": "Parc Sohmer",
 "capacity": 5200,
 "note": "extra seats along the foul lines"
 },
@@ -2435,21 +2475,26 @@
 {
 "year": 1893,
 "type": "New ballpark",
-"park": "Milwaukee Base Ball Grounds",
+"park": "Lloyd Street Grounds",
 "capacity": 3600,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: a tight lot on Lloyd Street hemmed in by brick breweries: short, tall fences down both lines",
+"dims": {
+"lines": [296,330,388,420,385,332,300],
+"walls": [18,18,12,10,12,18,18],
+"quirk": "a tight lot on Lloyd Street hemmed in by brick breweries: short, tall fences down both lines"
+}
 },
 {
 "year": 1899,
 "type": "Expansion",
-"park": "Milwaukee Base Ball Grounds",
+"park": "Lloyd Street Grounds",
 "capacity": 4400,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1904,
 "type": "Expansion",
-"park": "Milwaukee Base Ball Grounds",
+"park": "Lloyd Street Grounds",
 "capacity": 5400,
 "note": "new bleachers in the outfield"
 },
@@ -2517,14 +2562,19 @@
 {
 "year": 1891,
 "type": "New ballpark",
-"park": "Boston Base Ball Grounds",
+"park": "Back Bay Grounds",
 "capacity": 3600,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: on filled marsh in the Back Bay; the rail yard behind left field keeps it short and walled high",
+"dims": {
+"lines": [298,322,388,436,402,360,330],
+"walls": [22,22,14,10,8,8,8],
+"quirk": "on filled marsh in the Back Bay; the rail yard behind left field keeps it short and walled high"
+}
 },
 {
 "year": 1916,
 "type": "Expansion",
-"park": "Boston Base Ball Grounds",
+"park": "Back Bay Grounds",
 "capacity": 4000,
 "note": "a second deck over the grandstand"
 },
@@ -2667,14 +2717,19 @@
 {
 "year": 1891,
 "type": "New ballpark",
-"park": "Braves Park",
+"park": "Piedmont Grounds",
 "capacity": 3800,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: laid out on the old exposition ground in Piedmont Park; a ravine in center field leaves a deep, uneven outfield",
+"dims": {
+"lines": [330,365,410,462,405,360,325],
+"walls": [6,6,8,12,8,6,6],
+"quirk": "laid out on the old exposition ground in Piedmont Park; a ravine in center field leaves a deep, uneven outfield"
+}
 },
 {
 "year": 1901,
 "type": "Expansion",
-"park": "Braves Park",
+"park": "Piedmont Grounds",
 "capacity": 4400,
 "note": "extra seats along the foul lines"
 },
@@ -2796,14 +2851,19 @@
 {
 "year": 1895,
 "type": "New ballpark",
-"park": "Minnesota Base Ball Grounds",
+"park": "Nicollet Grounds",
 "capacity": 4100,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: a cramped lot by Nicollet Avenue; a livery stable behind right field leaves one of the shortest porches anywhere",
+"dims": {
+"lines": [335,360,400,410,350,290,270],
+"walls": [6,6,8,10,16,24,30],
+"quirk": "a cramped lot by Nicollet Avenue; a livery stable behind right field leaves one of the shortest porches anywhere"
+}
 },
 {
 "year": 1902,
 "type": "Expansion",
-"park": "Minnesota Base Ball Grounds",
+"park": "Nicollet Grounds",
 "capacity": 4600,
 "note": "an expanded upper deck"
 },
@@ -2878,21 +2938,26 @@
 {
 "year": 1890,
 "type": "New ballpark",
-"park": "San Antonio Base Ball Grounds",
+"park": "San Pedro Springs Park",
 "capacity": 3400,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: built on the old picnic ground at San Pedro Springs; the spring creek behind right field means a short porch and a tall board fence",
+"dims": {
+"lines": [335,372,418,446,398,318,292],
+"walls": [8,8,8,10,12,18,18],
+"quirk": "built on the old picnic ground at San Pedro Springs; the spring creek behind right field means a short porch and a tall board fence"
+}
 },
 {
 "year": 1905,
 "type": "Expansion",
-"park": "San Antonio Base Ball Grounds",
+"park": "San Pedro Springs Park",
 "capacity": 4300,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1907,
 "type": "Expansion",
-"park": "San Antonio Base Ball Grounds",
+"park": "San Pedro Springs Park",
 "capacity": 5200,
 "note": "a second deck over the grandstand"
 },
@@ -2967,21 +3032,26 @@
 {
 "year": 1891,
 "type": "New ballpark",
-"park": "Campo de Barranquilla",
+"park": "Campo del Magdalena",
 "capacity": 3300,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: beside the Magdalena river wharves; the levee behind right field makes it short and high",
+"dims": {
+"lines": [320,350,395,420,380,315,290],
+"walls": [6,6,8,8,12,20,20],
+"quirk": "beside the Magdalena river wharves; the levee behind right field makes it short and high"
+}
 },
 {
 "year": 1901,
 "type": "Expansion",
-"park": "Campo de Barranquilla",
+"park": "Campo del Magdalena",
 "capacity": 3700,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1902,
 "type": "Expansion",
-"park": "Campo de Barranquilla",
+"park": "Campo del Magdalena",
 "capacity": 4400,
 "note": "new bleachers in the outfield"
 },
@@ -3288,14 +3358,19 @@
 {
 "year": 1893,
 "type": "New ballpark",
-"park": "Parque Sultanes",
+"park": "Parque Cerveceria",
 "capacity": 4000,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: beside the new Cuauhtemoc brewery under the Cerro de la Silla; dry air and a fair, even fence make it a hitters' park",
+"dims": {
+"lines": [325,360,400,422,398,358,320],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "beside the new Cuauhtemoc brewery under the Cerro de la Silla; dry air and a fair, even fence make it a hitters' park"
+}
 },
 {
 "year": 1907,
 "type": "Expansion",
-"park": "Parque Sultanes",
+"park": "Parque Cerveceria",
 "capacity": 4500,
 "note": "a second deck over the grandstand"
 },
@@ -3656,21 +3731,26 @@
 {
 "year": 1890,
 "type": "New ballpark",
-"park": "Parque Blaugrana",
+"park": "Camp de Gràcia",
 "capacity": 3300,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: squeezed into one block of the new Eixample grid, with stone walls of the surrounding houses all the way round",
+"dims": {
+"lines": [302,328,372,398,366,332,306],
+"walls": [14,14,14,14,14,14,14],
+"quirk": "squeezed into one block of the new Eixample grid, with stone walls of the surrounding houses all the way round"
+}
 },
 {
 "year": 1896,
 "type": "Expansion",
-"park": "Parque Blaugrana",
+"park": "Camp de Gràcia",
 "capacity": 3900,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1914,
 "type": "Expansion",
-"park": "Parque Blaugrana",
+"park": "Camp de Gràcia",
 "capacity": 4900,
 "note": "new bleachers in the outfield"
 },
@@ -3785,21 +3865,26 @@
 {
 "year": 1890,
 "type": "New ballpark",
-"park": "Melbourne Base Ball Grounds",
+"park": "Yarra Park",
 "capacity": 3400,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: laid out on a cricket oval by the Yarra: a huge outfield, low picket fence and wide foul ground",
+"dims": {
+"lines": [342,384,432,468,432,384,342],
+"walls": [4,4,4,4,4,4,4],
+"quirk": "laid out on a cricket oval by the Yarra: a huge outfield, low picket fence and wide foul ground"
+}
 },
 {
 "year": 1897,
 "type": "Expansion",
-"park": "Melbourne Base Ball Grounds",
+"park": "Yarra Park",
 "capacity": 4200,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1910,
 "type": "Expansion",
-"park": "Melbourne Base Ball Grounds",
+"park": "Yarra Park",
 "capacity": 4900,
 "note": "an expanded upper deck"
 },
@@ -3874,14 +3959,19 @@
 {
 "year": 1892,
 "type": "New ballpark",
-"park": "Brisbane Base Ball Grounds",
+"park": "Breakfast Creek Grounds",
 "capacity": 3500,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: on the river flats at Breakfast Creek: a long, low outfield that floods in the wet season",
+"dims": {
+"lines": [345,380,420,440,415,378,340],
+"walls": [4,4,6,6,6,4,4],
+"quirk": "on the river flats at Breakfast Creek: a long, low outfield that floods in the wet season"
+}
 },
 {
 "year": 1906,
 "type": "Expansion",
-"park": "Brisbane Base Ball Grounds",
+"park": "Breakfast Creek Grounds",
 "capacity": 4200,
 "note": "extra seats along the foul lines"
 },
@@ -4289,21 +4379,26 @@
 {
 "year": 1891,
 "type": "New ballpark",
-"park": "Dublin Base Ball Grounds",
+"park": "Jones's Road",
 "capacity": 3500,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: a city sports ground on Jones's Road by the Royal Canal; the canal bank behind left field rises steep and high",
+"dims": {
+"lines": [305,330,380,415,385,345,320],
+"walls": [16,16,12,8,8,8,8],
+"quirk": "a city sports ground on Jones's Road by the Royal Canal; the canal bank behind left field rises steep and high"
+}
 },
 {
 "year": 1907,
 "type": "Expansion",
-"park": "Dublin Base Ball Grounds",
+"park": "Jones's Road",
 "capacity": 4700,
 "note": "an expanded upper deck"
 },
 {
 "year": 1910,
 "type": "Expansion",
-"park": "Dublin Base Ball Grounds",
+"park": "Jones's Road",
 "capacity": 5600,
 "note": "extra seats along the foul lines"
 },
@@ -4378,14 +4473,19 @@
 {
 "year": 1892,
 "type": "New ballpark",
-"park": "London Base Ball Grounds",
+"park": "Lillie Bridge",
 "capacity": 3400,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: on the old Lillie Bridge athletics ground by the West London Railway; the cinder track left a deep, lopsided oval outfield",
+"dims": {
+"lines": [318,356,412,455,425,388,352],
+"walls": [12,12,8,8,6,6,6],
+"quirk": "on the old Lillie Bridge athletics ground by the West London Railway; the cinder track left a deep, lopsided oval outfield"
+}
 },
 {
 "year": 1910,
 "type": "Expansion",
-"park": "London Base Ball Grounds",
+"park": "Lillie Bridge",
 "capacity": 4000,
 "note": "a second deck over the grandstand"
 },
@@ -4514,21 +4614,26 @@
 {
 "year": 1891,
 "type": "New ballpark",
-"park": "Jakarta Base Ball Grounds",
+"park": "Koningsplein Grounds",
 "capacity": 3900,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: on a corner of the vast Koningsplein field in Batavia: a low bamboo rail all round and room to run in left",
+"dims": {
+"lines": [350,390,430,450,410,370,330],
+"walls": [3,3,3,5,5,5,5],
+"quirk": "on a corner of the vast Koningsplein field in Batavia: a low bamboo rail all round and room to run in left"
+}
 },
 {
 "year": 1914,
 "type": "Expansion",
-"park": "Jakarta Base Ball Grounds",
+"park": "Koningsplein Grounds",
 "capacity": 5200,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1916,
 "type": "Expansion",
-"park": "Jakarta Base Ball Grounds",
+"park": "Koningsplein Grounds",
 "capacity": 6300,
 "note": "an expanded upper deck"
 },
@@ -4671,14 +4776,19 @@
 {
 "year": 1895,
 "type": "New ballpark",
-"park": "Penguins Park",
+"park": "Green Point Common",
 "capacity": 3700,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: on Green Point Common below Signal Hill; the south-easter blows fly balls out to left",
+"dims": {
+"lines": [320,348,396,420,398,360,330],
+"walls": [8,8,8,8,10,10,10],
+"quirk": "on Green Point Common below Signal Hill; the south-easter blows fly balls out to left"
+}
 },
 {
 "year": 1902,
 "type": "Expansion",
-"park": "Penguins Park",
+"park": "Green Point Common",
 "capacity": 4600,
 "note": "new bleachers in the outfield"
 },
@@ -4800,14 +4910,19 @@
 {
 "year": 1895,
 "type": "New ballpark",
-"park": "Parque Caravels",
+"park": "Campo Grande",
 "capacity": 3100,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: in the Campo Grande gardens on the city's northern edge; rows of trees make a deep, oddly angled left-center",
+"dims": {
+"lines": [338,372,430,445,400,366,336],
+"walls": [8,8,12,8,8,6,6],
+"quirk": "in the Campo Grande gardens on the city's northern edge; rows of trees make a deep, oddly angled left-center"
+}
 },
 {
 "year": 1910,
 "type": "Expansion",
-"park": "Parque Caravels",
+"park": "Campo Grande",
 "capacity": 3800,
 "note": "new bleachers in the outfield"
 },
@@ -5215,14 +5330,19 @@
 {
 "year": 1893,
 "type": "New ballpark",
-"park": "Dragons Field",
+"park": "Hongkew Grounds",
 "capacity": 3100,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: on the Hongkew recreation ground north of Soochow Creek; the creek embankment makes a close, high left field",
+"dims": {
+"lines": [304,332,385,418,392,360,334],
+"walls": [24,22,12,9,9,9,9],
+"quirk": "on the Hongkew recreation ground north of Soochow Creek; the creek embankment makes a close, high left field"
+}
 },
 {
 "year": 1910,
 "type": "Expansion",
-"park": "Dragons Field",
+"park": "Hongkew Grounds",
 "capacity": 3700,
 "note": "extra seats along the foul lines"
 },
@@ -5726,21 +5846,26 @@
 {
 "year": 1890,
 "type": "New ballpark",
-"park": "Fukuoka Kyūjō",
+"park": "Hakata Kyujo",
 "capacity": 4300,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: on reclaimed land by Hakata Bay: the old sea wall makes a short, tall left field",
+"dims": {
+"lines": [286,314,378,418,396,352,330],
+"walls": [20,20,10,8,8,8,8],
+"quirk": "on reclaimed land by Hakata Bay: the old sea wall makes a short, tall left field"
+}
 },
 {
 "year": 1905,
 "type": "Expansion",
-"park": "Fukuoka Kyūjō",
+"park": "Hakata Kyujo",
 "capacity": 4900,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1910,
 "type": "Expansion",
-"park": "Fukuoka Kyūjō",
+"park": "Hakata Kyujo",
 "capacity": 6100,
 "note": "an expanded upper deck"
 },
@@ -5890,14 +6015,19 @@
 {
 "year": 1895,
 "type": "New ballpark",
-"park": "Auckland Base Ball Grounds",
+"park": "Auckland Domain",
 "capacity": 3900,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: on the Domain cricket ground inside an old volcanic crater: banked earth all round a wide, round outfield",
+"dims": {
+"lines": [340,370,410,430,410,370,340],
+"walls": [10,10,10,10,10,10,10],
+"quirk": "on the Domain cricket ground inside an old volcanic crater: banked earth all round a wide, round outfield"
+}
 },
 {
 "year": 1913,
 "type": "Expansion",
-"park": "Auckland Base Ball Grounds",
+"park": "Auckland Domain",
 "capacity": 4600,
 "note": "an expanded upper deck"
 },
@@ -5958,21 +6088,26 @@
 {
 "year": 1891,
 "type": "New ballpark",
-"park": "Taipei Base Ball Grounds",
+"park": "Dadaocheng Grounds",
 "capacity": 3900,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: by the tea warehouses of Dadaocheng on the Tamsui; a brick warehouse wall forms a close, tall right field",
+"dims": {
+"lines": [330,360,405,425,370,310,285],
+"walls": [8,8,8,10,16,24,24],
+"quirk": "by the tea warehouses of Dadaocheng on the Tamsui; a brick warehouse wall forms a close, tall right field"
+}
 },
 {
 "year": 1898,
 "type": "Expansion",
-"park": "Taipei Base Ball Grounds",
+"park": "Dadaocheng Grounds",
 "capacity": 4900,
 "note": "extra seats along the foul lines"
 },
 {
 "year": 1901,
 "type": "Expansion",
-"park": "Taipei Base Ball Grounds",
+"park": "Dadaocheng Grounds",
 "capacity": 6300,
 "note": "extra seats along the foul lines"
 },
@@ -6706,14 +6841,19 @@
 {
 "year": 1891,
 "type": "New ballpark",
-"park": "Lions Park",
+"park": "Race Course Grounds",
 "capacity": 3200,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: inside the Lagos race course; the track rail sets a long, even, low outfield",
+"dims": {
+"lines": [335,370,410,430,410,370,335],
+"walls": [5,5,5,5,5,5,5],
+"quirk": "inside the Lagos race course; the track rail sets a long, even, low outfield"
+}
 },
 {
 "year": 1904,
 "type": "Expansion",
-"park": "Lions Park",
+"park": "Race Course Grounds",
 "capacity": 3800,
 "note": "an expanded upper deck"
 },
@@ -6781,14 +6921,19 @@
 {
 "year": 1892,
 "type": "New ballpark",
-"park": "Emperors-Platz",
+"park": "Prater-Platz",
 "capacity": 3300,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: on the Prater meadows beside the chestnut avenue; a wall of old trees stands in for a short, tall left-field fence",
+"dims": {
+"lines": [310,338,395,430,400,365,335],
+"walls": [30,30,12,10,10,10,10],
+"quirk": "on the Prater meadows beside the chestnut avenue; a wall of old trees stands in for a short, tall left-field fence"
+}
 },
 {
 "year": 1909,
 "type": "Expansion",
-"park": "Emperors-Platz",
+"park": "Prater-Platz",
 "capacity": 3700,
 "note": "new bleachers in the outfield"
 },

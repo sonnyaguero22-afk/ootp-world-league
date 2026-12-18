@@ -26,7 +26,7 @@ for (const [id, p] of Object.entries(plan)) {
     if (e.park && e.park !== name) change.name = name = e.park;
     if (e.capacity && e.capacity !== cap) change.capacity = cap = e.capacity;
     if (!Object.keys(change).length) continue;
-    season(e.year).parks.push({ team: +id, club: club(id), type: e.type, park: name, capacity: cap, ...change.name ? { rename: true } : {} });
+    season(e.year).parks.push({ team: +id, club: club(id), type: e.type, park: name, capacity: cap, ...change.name ? { rename: true } : {}, ...e.dims ? { dims: e.dims } : {} });
   }
 }
 
@@ -61,7 +61,7 @@ const y = process.argv[2];
 if (y) {
   const s = sorted[y] || { parks: [], logos: [] };
   console.log(`Before the ${y} season:`);
-  s.parks.forEach(p => console.log(`  park  ${p.club}: ${p.park}, capacity ${p.capacity} (${p.type})`));
+  s.parks.forEach(p => console.log(`  park  ${p.club}: ${p.park}, capacity ${p.capacity} (${p.type})${p.dims ? `\n        lines ${p.dims.lines.join('/')}  walls ${p.dims.walls.join('/')}  ${p.dims.quirk}` : ''}`));
   s.logos.forEach(l => console.log(`  logo  ${l.club}: copy ${l.copy} as ${l.as}${l.drawn ? '' : '  (NOT DRAWN YET)'}`));
   if (!s.parks.length && !s.logos.length) console.log('  nothing to change');
 }
