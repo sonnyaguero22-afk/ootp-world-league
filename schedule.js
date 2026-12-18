@@ -19,10 +19,8 @@
 // --structure takes a future layout ([{name, divs:[{name, teams:[ids]}]}]) for planned expansion;
 // otherwise the clubs and divisions of the latest season in data/sbl.json are used.
 //
-// OOTP numbers the clubs in a schedule file 1..N in league-structure order (sub-league, division,
-// then the order of clubs in the division as Edit League Structure lists them). Clubs are taken in
-// team-id order inside each division: check the first day's games after loading a file into a copy
-// of the save, and give an explicit --structure if OOTP lists them differently.
+// OOTP numbers the clubs in a schedule file 1..N by sub-league and division, alphabetically by name inside each
+// division (checked against an import in the 1899 preseason).
 
 const fs = require('fs');
 const path = require('path');
@@ -40,12 +38,14 @@ if (args['what-if']) { whatIf(); process.exit(0); }
 
 // ---------- structure ----------
 let structure;
+const nameOf = {};   // club id -> full name, for OOTP's order inside a division
 if (args.structure) {
   structure = JSON.parse(fs.readFileSync(args.structure, 'utf8'));
 } else {
   const D = JSON.parse(fs.readFileSync(args.data || path.join(__dirname, 'data/sbl.json'), 'utf8'));
   const year = Object.keys(D.seasons).pop();
   const T = D.seasons[year].teams;
+  for (const [id, t] of Object.entries(T)) nameOf[id] = t.name;
   structure = Object.keys(D.subs).map(s => ({
     name: D.subs[s],
     divs: Object.keys(D.divs).filter(k => k.startsWith(s + '-')).sort((a, b) => a.split('-')[1] - b.split('-')[1])
@@ -73,9 +73,16 @@ if (args.plan) {
     stand++;
     if (w.year > year) continue;
     structure[c.sub].divs[after ? c.divFrom1969 : c.div].teams.push(c.id || stand);
+    nameOf[c.id || stand] = `${c.city} ${c.nick}`;
   }
   for (const s of P.seasons) if (s.year <= year) { planGames = s.games; if (s.div !== undefined) planDiv = s.div; if (s.inter !== undefined) planInter = s.inter; }
 }
+// OOTP numbers the clubs in a schedule file by sub-league, division, then alphabetically by name inside the division
+// (read off an import in the 1899 preseason: 1 Boston, 2 Montreal, 3 New York, 4 Philadelphia, 5 Toronto, 6 Chicago...).
+// A --structure file without names keeps its own order.
+for (const sl of structure) for (const d of sl.divs)
+  if (d.teams.every(id => nameOf[id])) d.teams.sort((a, b) => nameOf[a].localeCompare(nameOf[b], 'en'));
+
 const G = Number(args.games || planGames || 84);
 // --rest N: an off day after every N series (default 2, or 3 from 140 games)
 // --div 12: 12 games against each rival; --div 65%: about 65% of the season in the division, so smaller
