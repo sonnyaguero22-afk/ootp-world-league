@@ -79,6 +79,13 @@ fs.writeFileSync(path.join(__dirname, 'autopilot', 'offseason.json'),
   '{\n"_how": "Changes to make in OOTP in the offseason BEFORE each season (written by offseason.js; do not edit by hand). names: give the club whose logo file is logoFile this city, nickname and (if listed) abbreviation. parks: set the club\'s ballpark name and capacity. logos: copy the file over the club\'s logo in the save (drawn: false means it is not drawn yet; skip it and note it). legends: the club Hall of Famers whose plaques and statues move to a new park (site lore from hof.js; nothing to enter in OOTP). era (only when the league has drifted from real MLB two seasons running): multiply the SBL home run or strikeout modifier in the league setup by multiplyModifierBy; with no era entry, leave the modifiers alone.",\n'
   + Object.entries(sorted).map(([y, s]) => `${JSON.stringify(y)}: ${JSON.stringify(s)}`).join(',\n') + '\n}\n');
 
+// Every All-Star Game gets its own logo once its host is known: list the ones still to draw (Sonny, December 2026, after
+// 1900 to 1903 slipped by).
+const gamesDir = path.join(__dirname, 'data', 'games');
+const undrawn = fs.readdirSync(gamesDir).filter(f => /^\d{4}\.json$/.test(f)).map(f => +f.slice(0, 4)).sort((a, b) => a - b)
+  .filter(yr => !png(`allstar_${yr}.png`)).map(yr => [yr, JSON.parse(fs.readFileSync(path.join(gamesDir, `${yr}.json`), 'utf8')).allstar]).filter(([, g]) => g);
+if (undrawn.length) console.log(`${process.env.GITHUB_ACTIONS ? '::warning::' : ''}All-Star logos still to draw: ${undrawn.map(([yr, g]) => `${yr} ${teams[g.host]?.city || '?'}`).join(', ')}`);
+
 const y = process.argv[2];
 if (y) {
   const s = sorted[y] || { names: [], parks: [], logos: [] };
