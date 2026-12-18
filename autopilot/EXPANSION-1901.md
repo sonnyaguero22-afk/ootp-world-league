@@ -1,9 +1,11 @@
 # Add the six 1901 clubs to the real save (status: PENDING)
 
-Sonny, 2026-12-18, in the parent session: "if it passes, add the six clubs to the real save".
+Sonny, 2026-12-18, in the parent session: "if it passes, add the six clubs to the real save". The copy test then missed
+one rule (an old club lost 5 players, not 3) and Hong Kong's April record was not seen. Told both, Sonny answered:
+"Yes, add them". So the copy test counts as passed, and no rerun is needed.
 
 **"Passes" means all of these, on the copy (`EXPANSION-TEST.md`):** 106 clubs in the right divisions; every new club
-has a playable roster and AAA, AA and A clubs; no old club lost more than 3 players; the playoff format is unchanged;
+has a playable roster and AAA, AA and A clubs; no old club lost more than 5 players; the playoff format is unchanged;
 the 106-club schedule matches; and games play normally to April 15. If any of them fails or is unclear, do not touch
 the real save: leave it at 1901-01-15 and message the parent session.
 
@@ -12,7 +14,8 @@ the real save: leave it at 1901-01-15 and message the parent session.
 3. Copy the six logos from `logos/png/` into the save's team logo folder.
 4. Run the expansion wizard as on the copy: six clubs, three per sub-league, the same expansion draft settings. Use the
    names, abbreviations, colors, cities, divisions and logos below, and **our farm names instead of OOTP's random ones**.
-5. Check before going on: 106 clubs, six divisions of 6, rosters and farm clubs present. If anything is wrong, quit
+5. Check before going on: 106 clubs, six divisions of 6, rosters and farm clubs present, no old club down more than 5
+   players (export before and after the draft, and log who moved). If anything is wrong, quit
    without saving, restore the backup, and message the parent session.
 6. Enter each first ballpark (name, capacity, the 7 distances and 7 walls, Auto-Calculate), checking the ballpark id.
 7. Auto-play to 1901-01-20, import `schedules/sbl_1901_84g_106clubs.lsdl`, and compare OOTP's re-export with the file
