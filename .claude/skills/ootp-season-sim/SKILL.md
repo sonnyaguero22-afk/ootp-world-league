@@ -34,12 +34,9 @@ Follow `autopilot/RESUME-PROMPT.md` and `AUTOPILOT.md`. In short:
    dimensions and Auto-Calculate, as `autopilot/local/notes.md` describes.
 5. Save the game (File > Save Game), write the season's log entry, and run `.\upload-dump.ps1` (it only sends a dump
    10+ minutes old; rerun it later in the next season if it skipped one).
-6. Commit the park edits and push them (Sonny wants the site kept current): `git add data/stadium-plan.json
-   autopilot/offseason.json offseason.js` and `git commit -m "Name the Y ballparks"` ending with the line
-   `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`, then `git pull --no-edit` (GitHub's import commits
-   each dump) and `git push`. If the pull conflicts, `git merge --abort`, skip the push and note it in the log.
-   Push nothing else, and never force-push.
-
+6. Commit the park edits locally: `git add data/stadium-plan.json autopilot/offseason.json offseason.js` and
+   `git commit -m "Name the Y ballparks"` ending with the line `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`.
+   Do not pull or push: auto mode blocks it in unattended runs, and Sonny pushes.
 7. If `autopilot/SCHEDULE-TEST.md` says PENDING and Y is the season it names, follow it now, before simming Y.
 
 Rules: only the changes in the list (no trades, signings, settings, schedule, season length or expansion); if OOTP
