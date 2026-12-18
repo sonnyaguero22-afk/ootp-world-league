@@ -820,9 +820,14 @@
 {
 "year": 1900,
 "type": "New ballpark",
-"park": "Parque Algodoneros",
+"park": "Campo del Ferrocarril",
 "capacity": 4000,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: beside the rail junction the town grew up around; a hard, sun-baked desert field",
+"dims": {
+"lines": [335,375,410,430,410,375,335],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "beside the rail junction the town grew up around; a hard, sun-baked desert field"
+}
 },
 {
 "year": 1913,
@@ -2427,21 +2432,26 @@
 {
 "year": 1900,
 "type": "New ballpark",
-"park": "Tampa Bay Base Ball Grounds",
+"park": "Plant Field",
 "capacity": 3800,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: on the Tampa Bay Hotel grounds by the Hillsborough River, inside a racetrack; a vast center field",
+"dims": {
+"lines": [330,380,420,450,415,375,330],
+"walls": [6,6,6,6,6,6,6],
+"quirk": "on the Tampa Bay Hotel grounds by the Hillsborough River, inside a racetrack; a vast center field"
+}
 },
 {
 "year": 1911,
 "type": "Expansion",
-"park": "Tampa Bay Base Ball Grounds",
+"park": "Plant Field",
 "capacity": 4900,
 "note": "an expanded upper deck"
 },
 {
 "year": 1913,
 "type": "Expansion",
-"park": "Tampa Bay Base Ball Grounds",
+"park": "Plant Field",
 "capacity": 5600,
 "note": "extra seats along the foul lines"
 },
@@ -3633,9 +3643,14 @@
 {
 "year": 1900,
 "type": "New ballpark",
-"park": "Richmond Base Ball Grounds",
+"park": "Broad Street Park",
 "capacity": 3500,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: on West Broad Street by the streetcar barns; a short left field against the car barn wall",
+"dims": {
+"lines": [300,350,400,420,400,365,330],
+"walls": [16,12,8,8,8,8,8],
+"quirk": "on West Broad Street by the streetcar barns; a short left field against the car barn wall"
+}
 },
 {
 "year": 1909,
@@ -5851,14 +5866,19 @@
 {
 "year": 1900,
 "type": "New ballpark",
-"park": "Hřiště Praha",
+"park": "Letná Ground",
 "capacity": 3400,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: on the Letná plain above the Vltava; the wind sweeps across the open plateau",
+"dims": {
+"lines": [330,370,405,425,405,370,330],
+"walls": [6,6,6,6,6,6,6],
+"quirk": "on the Letná plain above the Vltava; the wind sweeps across the open plateau"
+}
 },
 {
 "year": 1907,
 "type": "Expansion",
-"park": "Hřiště Praha",
+"park": "Letná Ground",
 "capacity": 4000,
 "note": "an expanded upper deck"
 },
