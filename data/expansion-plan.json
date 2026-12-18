@@ -798,7 +798,59 @@
      "sub": 0,
      "div": 7,
      "divFrom1969": 6,
-     "park": "wooden grandstand"
+     "park": "wooden grandstand",
+     "abbr": "PUE",
+     "logo": "puebla_pericos.png",
+     "colors": [
+      "#0B7A3B",
+      "#F4C20D",
+      "#FFFFFF",
+      "#0B7A3B"
+     ],
+     "ootp": {
+      "nation": 124,
+      "cityId": 61279
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Tlaxcala",
+       "nick": "Tejedores"
+      },
+      {
+       "level": "AA",
+       "city": "Oaxaca",
+       "nick": "Zapotecas"
+      },
+      {
+       "level": "A",
+       "city": "Cholula",
+       "nick": "Piramides"
+      }
+     ],
+     "firstPark": {
+      "park": "Campo de los Fuertes",
+      "capacity": 3600,
+      "lines": [
+       345,
+       385,
+       425,
+       445,
+       425,
+       385,
+       345
+      ],
+      "walls": [
+       9,
+       9,
+       9,
+       9,
+       9,
+       9,
+       9
+      ],
+      "quirk": "on the hill of the forts of Loreto and Guadalupe, 7,000 feet up, where fly balls carry in the thin air"
+     }
     },
     {
      "city": "Valencia",
@@ -808,7 +860,59 @@
      "div": 0,
      "divFrom1969": 0,
      "park": "wooden grandstand",
-     "note": "the bat on the city's arms"
+     "note": "the bat on the city's arms",
+     "abbr": "VLC",
+     "logo": "valencia_ratpenats.png",
+     "colors": [
+      "#C8102E",
+      "#F6B40E",
+      "#FFFFFF",
+      "#C8102E"
+     ],
+     "ootp": {
+      "nation": 178,
+      "cityId": 83926
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Alicante",
+       "nick": "Turroneros"
+      },
+      {
+       "level": "AA",
+       "city": "Castellon",
+       "nick": "Ceramistas"
+      },
+      {
+       "level": "A",
+       "city": "Jativa",
+       "nick": "Papeleros"
+      }
+     ],
+     "firstPark": {
+      "park": "Camp del Turia",
+      "capacity": 3600,
+      "lines": [
+       330,
+       365,
+       400,
+       420,
+       405,
+       375,
+       340
+      ],
+      "walls": [
+       7,
+       7,
+       7,
+       7,
+       7,
+       7,
+       7
+      ],
+      "quirk": "on the bank of the Turia among the orange groves, flat and soft underfoot after rain"
+     }
     }
    ]
   },
@@ -823,7 +927,59 @@
      "sub": 0,
      "div": 1,
      "divFrom1969": 0,
-     "park": "wooden grandstand"
+     "park": "wooden grandstand",
+     "abbr": "BUF",
+     "logo": "buffalo_bisons.png",
+     "colors": [
+      "#1D4F91",
+      "#F2A900",
+      "#FFFFFF",
+      "#1D4F91"
+     ],
+     "ootp": {
+      "nation": 206,
+      "cityId": 12314
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Erie",
+       "nick": "Commodores"
+      },
+      {
+       "level": "AA",
+       "city": "Niagara Falls",
+       "nick": "Barrelers"
+      },
+      {
+       "level": "A",
+       "city": "Jamestown",
+       "nick": "Cabinetmakers"
+      }
+     ],
+     "firstPark": {
+      "park": "Olympic Park",
+      "capacity": 4100,
+      "lines": [
+       330,
+       370,
+       410,
+       430,
+       400,
+       350,
+       300
+      ],
+      "walls": [
+       8,
+       8,
+       8,
+       8,
+       12,
+       14,
+       14
+      ],
+      "quirk": "at Michigan and Ferry, with a short right field and a wind off Lake Erie that turns in the sixth inning"
+     }
     },
     {
      "city": "Hamburg",
@@ -832,7 +988,59 @@
      "sub": 1,
      "div": 2,
      "divFrom1969": 2,
-     "park": "wooden grandstand"
+     "park": "wooden grandstand",
+     "abbr": "HAM",
+     "logo": "hamburg_hanseatics.png",
+     "colors": [
+      "#C1121F",
+      "#12263F",
+      "#FFFFFF",
+      "#C1121F"
+     ],
+     "ootp": {
+      "nation": 74,
+      "cityId": 29971
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Bremen",
+       "nick": "Musicians"
+      },
+      {
+       "level": "AA",
+       "city": "Lubeck",
+       "nick": "Marzipans"
+      },
+      {
+       "level": "A",
+       "city": "Kiel",
+       "nick": "Shipwrights"
+      }
+     ],
+     "firstPark": {
+      "park": "Heiligengeistfeld",
+      "capacity": 4100,
+      "lines": [
+       340,
+       375,
+       410,
+       430,
+       410,
+       375,
+       340
+      ],
+      "walls": [
+       8,
+       8,
+       8,
+       8,
+       8,
+       8,
+       8
+      ],
+      "quirk": "the Holy Ghost Field by St. Pauli, shared with the Dom fair, whose rides stand beyond the outfield"
+     }
     }
    ]
   },
@@ -849,7 +1057,59 @@
      "divFrom1969": 0,
      "park": "steel and concrete",
      "note": "the Flower City",
-     "added": "240-club plan"
+     "added": "240-club plan",
+     "abbr": "ROC",
+     "logo": "rochester_lilacs.png",
+     "colors": [
+      "#6B3FA0",
+      "#2F7D4A",
+      "#FFFFFF",
+      "#6B3FA0"
+     ],
+     "ootp": {
+      "nation": 206,
+      "cityId": 66478
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Syracuse",
+       "nick": "Salters"
+      },
+      {
+       "level": "AA",
+       "city": "Utica",
+       "nick": "Loomers"
+      },
+      {
+       "level": "A",
+       "city": "Elmira",
+       "nick": "Twains"
+      }
+     ],
+     "firstPark": {
+      "park": "Bay Street Park",
+      "capacity": 21100,
+      "lines": [
+       325,
+       365,
+       405,
+       420,
+       395,
+       360,
+       330
+      ],
+      "walls": [
+       8,
+       8,
+       8,
+       8,
+       8,
+       8,
+       8
+      ],
+      "quirk": "near the lilac slopes of Highland Park, with hedges along both foul lines"
+     }
     },
     {
      "city": "St. Petersburg",
@@ -860,7 +1120,59 @@
      "divFrom1969": 2,
      "park": "steel and concrete",
      "note": "the Bronze Horseman; Petrograd from 1914, Leningrad from 1924, St. Petersburg again from 1991",
-     "added": "240-club plan"
+     "added": "240-club plan",
+     "abbr": "SPB",
+     "logo": "st_petersburg_horsemen.png",
+     "colors": [
+      "#1E5F74",
+      "#D4AF37",
+      "#FFFFFF",
+      "#1E5F74"
+     ],
+     "ootp": {
+      "nation": 156,
+      "cityId": 69138
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Novgorod",
+       "nick": "Bells"
+      },
+      {
+       "level": "AA",
+       "city": "Tver",
+       "nick": "Goats"
+      },
+      {
+       "level": "A",
+       "city": "Pskov",
+       "nick": "Leopards"
+      }
+     ],
+     "firstPark": {
+      "park": "Krestovsky Field",
+      "capacity": 25700,
+      "lines": [
+       340,
+       380,
+       415,
+       435,
+       415,
+       380,
+       340
+      ],
+      "walls": [
+       10,
+       10,
+       10,
+       10,
+       10,
+       10,
+       10
+      ],
+      "quirk": "on Krestovsky Island in the Neva, where summer games finish in the white nights"
+     }
     }
    ]
   },
@@ -875,7 +1187,59 @@
      "sub": 0,
      "div": 4,
      "divFrom1969": 2,
-     "park": "steel and concrete"
+     "park": "steel and concrete",
+     "abbr": "MEM",
+     "logo": "memphis_chicks.png",
+     "colors": [
+      "#14295C",
+      "#F7C52B",
+      "#FFFFFF",
+      "#14295C"
+     ],
+     "ootp": {
+      "nation": 206,
+      "cityId": 49583
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Jackson",
+       "nick": "Engineers"
+      },
+      {
+       "level": "AA",
+       "city": "Tupelo",
+       "nick": "Honeybees"
+      },
+      {
+       "level": "A",
+       "city": "Helena",
+       "nick": "Levees"
+      }
+     ],
+     "firstPark": {
+      "park": "Red Elm Park",
+      "capacity": 20900,
+      "lines": [
+       380,
+       405,
+       420,
+       425,
+       380,
+       330,
+       301
+      ],
+      "walls": [
+       8,
+       8,
+       8,
+       8,
+       12,
+       15,
+       15
+      ],
+      "quirk": "named for the elm left standing by the grandstand; deep in left and very short in right"
+     }
     },
     {
      "city": "Adelaide",
@@ -884,7 +1248,59 @@
      "sub": 1,
      "div": 9,
      "divFrom1969": 9,
-     "park": "steel and concrete"
+     "park": "steel and concrete",
+     "abbr": "ADL",
+     "logo": "adelaide_magpies.png",
+     "colors": [
+      "#111111",
+      "#1FA6A0",
+      "#FFFFFF",
+      "#111111"
+     ],
+     "ootp": {
+      "nation": 12,
+      "cityId": 2254
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Port Pirie",
+       "nick": "Smokestacks"
+      },
+      {
+       "level": "AA",
+       "city": "Mount Gambier",
+       "nick": "Blue Lakes"
+      },
+      {
+       "level": "A",
+       "city": "Port Augusta",
+       "nick": "Cameleers"
+      }
+     ],
+     "firstPark": {
+      "park": "Jubilee Oval",
+      "capacity": 20900,
+      "lines": [
+       350,
+       375,
+       395,
+       400,
+       395,
+       375,
+       350
+      ],
+      "walls": [
+       5,
+       5,
+       5,
+       5,
+       5,
+       5,
+       5
+      ],
+      "quirk": "an oval by the Torrens, built for cricket, with a low picket fence at an even distance all around"
+     }
     }
    ]
   },
@@ -900,7 +1316,59 @@
      "div": 9,
      "divFrom1969": 9,
      "park": "steel and concrete",
-     "note": "a River Plate derby with Buenos Aires"
+     "note": "a River Plate derby with Buenos Aires",
+     "abbr": "MVD",
+     "logo": "montevideo_charruas.png",
+     "colors": [
+      "#6CB4E4",
+      "#0B2A5B",
+      "#FFFFFF",
+      "#6CB4E4"
+     ],
+     "ootp": {
+      "nation": 207,
+      "cityId": 51516
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Salto",
+       "nick": "Naranjos"
+      },
+      {
+       "level": "AA",
+       "city": "Paysandu",
+       "nick": "Heroicos"
+      },
+      {
+       "level": "A",
+       "city": "Colonia",
+       "nick": "Fareros"
+      }
+     ],
+     "firstPark": {
+      "park": "Parque Capurro",
+      "capacity": 23000,
+      "lines": [
+       335,
+       370,
+       400,
+       415,
+       405,
+       375,
+       345
+      ],
+      "walls": [
+       8,
+       8,
+       8,
+       8,
+       8,
+       8,
+       8
+      ],
+      "quirk": "in the park of Capurro above the bay, with the Cerro and its fortress in view past center field"
+     }
     },
     {
      "city": "Dakar",
@@ -909,7 +1377,59 @@
      "sub": 1,
      "div": 7,
      "divFrom1969": 7,
-     "park": "steel and concrete"
+     "park": "steel and concrete",
+     "abbr": "DKR",
+     "logo": "dakar_baobabs.png",
+     "colors": [
+      "#12813F",
+      "#F2B705",
+      "#FFFFFF",
+      "#12813F"
+     ],
+     "ootp": {
+      "nation": 165,
+      "cityId": 21715
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Saint-Louis",
+       "nick": "Pirogues"
+      },
+      {
+       "level": "AA",
+       "city": "Thies",
+       "nick": "Cheminots"
+      },
+      {
+       "level": "A",
+       "city": "Rufisque",
+       "nick": "Arachides"
+      }
+     ],
+     "firstPark": {
+      "park": "Terrain du Plateau",
+      "capacity": 19600,
+      "lines": [
+       330,
+       365,
+       400,
+       415,
+       400,
+       365,
+       330
+      ],
+      "walls": [
+       7,
+       7,
+       7,
+       7,
+       7,
+       7,
+       7
+      ],
+      "quirk": "on the Plateau at the tip of the Cape Verde peninsula, with trade winds blowing across from left"
+     }
     }
    ]
   },
@@ -926,7 +1446,59 @@
      "divFrom1969": 1,
      "park": "steel and concrete",
      "note": "the wheat capital of the prairies",
-     "added": "240-club plan"
+     "added": "240-club plan",
+     "abbr": "WPG",
+     "logo": "winnipeg_grain_kings.png",
+     "colors": [
+      "#1B3F8B",
+      "#E0A526",
+      "#FFFFFF",
+      "#1B3F8B"
+     ],
+     "ootp": {
+      "nation": 36,
+      "cityId": 86862
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Regina",
+       "nick": "Mounties"
+      },
+      {
+       "level": "AA",
+       "city": "Brandon",
+       "nick": "Threshers"
+      },
+      {
+       "level": "A",
+       "city": "Kenora",
+       "nick": "Muskies"
+      }
+     ],
+     "firstPark": {
+      "park": "Happyland Park",
+      "capacity": 21200,
+      "lines": [
+       340,
+       380,
+       420,
+       440,
+       415,
+       370,
+       335
+      ],
+      "walls": [
+       8,
+       8,
+       8,
+       8,
+       8,
+       8,
+       8
+      ],
+      "quirk": "beside the Happyland amusement park, wide open to the prairie wind"
+     }
     },
     {
      "city": "Edinburgh",
@@ -937,7 +1509,59 @@
      "divFrom1969": 1,
      "park": "steel and concrete",
      "note": "derby with Glasgow",
-     "added": "240-club plan"
+     "added": "240-club plan",
+     "abbr": "EDI",
+     "logo": "edinburgh_unicorns.png",
+     "colors": [
+      "#5B1A3A",
+      "#B9C0C8",
+      "#FFFFFF",
+      "#5B1A3A"
+     ],
+     "ootp": {
+      "nation": 164,
+      "cityId": 22779
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Dundee",
+       "nick": "Jutes"
+      },
+      {
+       "level": "AA",
+       "city": "Stirling",
+       "nick": "Wallaces"
+      },
+      {
+       "level": "A",
+       "city": "Kirkcaldy",
+       "nick": "Potters"
+      }
+     ],
+     "firstPark": {
+      "park": "Powderhall Park",
+      "capacity": 22400,
+      "lines": [
+       320,
+       355,
+       395,
+       415,
+       405,
+       380,
+       350
+      ],
+      "walls": [
+       12,
+       12,
+       10,
+       8,
+       8,
+       8,
+       8
+      ],
+      "quirk": "by the Water of Leith, on the old gunpowder ground, with a running track around the field"
+     }
     }
    ]
   },

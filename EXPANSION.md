@@ -116,6 +116,18 @@ Generated from `data/expansion-plan.json` by `node expansion.js` (edit the JSON,
 | 1901 | Glasgow Thistles (GLA) | Atlantic Europe | Glasgow Green, 3,800: on the common by the Clyde, with washing lines and a high drying-green wall in left | Edinburgh Reekies | Paisley Threadmakers | Greenock Riveters |
 | 1903 | Louisville Sluggers (LOU) | Heartland | Eclipse Park, 4,200: a short walk from the bat works, with a short right field that rewards a pulled ball | Owensboro Pitmasters | Paducah Packets | Frankfort Statesmen |
 | 1903 | Kobe Blue Wave (KOB) | Japan | Kyoryuchi Kyujo, 3,900: beside the old foreign settlement, squeezed between the harbor and the Rokko hills, with the sea wind blowing in from left | Himeji Herons | Akashi Octopuses | Nishinomiya Toji |
+| 1905 | Puebla Pericos (PUE) | Mexico | Campo de los Fuertes, 3,600: on the hill of the forts of Loreto and Guadalupe, 7,000 feet up, where fly balls carry in the thin air | Tlaxcala Tejedores | Oaxaca Zapotecas | Cholula Piramides |
+| 1905 | Valencia Ratpenats (VLC) | Iberia | Camp del Turia, 3,600: on the bank of the Turia among the orange groves, flat and soft underfoot after rain | Alicante Turroneros | Castellon Ceramistas | Jativa Papeleros |
+| 1907 | Buffalo Bisons (BUF) | Great Lakes | Olympic Park, 4,100: at Michigan and Ferry, with a short right field and a wind off Lake Erie that turns in the sixth inning | Erie Commodores | Niagara Falls Barrelers | Jamestown Cabinetmakers |
+| 1907 | Hamburg Hanseatics (HAM) | Central Europe | Heiligengeistfeld, 4,100: the Holy Ghost Field by St. Pauli, shared with the Dom fair, whose rides stand beyond the outfield | Bremen Musicians | Lubeck Marzipans | Kiel Shipwrights |
+| 1909 | Rochester Lilacs (ROC) | Northeast | Bay Street Park, 21,100: near the lilac slopes of Highland Park, with hedges along both foul lines | Syracuse Salters | Utica Loomers | Elmira Twains |
+| 1909 | St. Petersburg Horsemen (SPB) | Central Europe | Krestovsky Field, 25,700: on Krestovsky Island in the Neva, where summer games finish in the white nights | Novgorod Bells | Tver Goats | Pskov Leopards |
+| 1910 | Memphis Chicks (MEM) | Southeast | Red Elm Park, 20,900: named for the elm left standing by the grandstand; deep in left and very short in right | Jackson Engineers | Tupelo Honeybees | Helena Levees |
+| 1910 | Adelaide Magpies (ADL) | Oceania | Jubilee Oval, 20,900: an oval by the Torrens, built for cricket, with a low picket fence at an even distance all around | Port Pirie Smokestacks | Mount Gambier Blue Lakes | Port Augusta Cameleers |
+| 1912 | Montevideo Charrúas (MVD) | South America | Parque Capurro, 23,000: in the park of Capurro above the bay, with the Cerro and its fortress in view past center field | Salto Naranjos | Paysandu Heroicos | Colonia Fareros |
+| 1912 | Dakar Baobabs (DKR) | Africa | Terrain du Plateau, 19,600: on the Plateau at the tip of the Cape Verde peninsula, with trade winds blowing across from left | Saint-Louis Pirogues | Thies Cheminots | Rufisque Arachides |
+| 1913 | Winnipeg Grain Kings (WPG) | Great Lakes | Happyland Park, 21,200: beside the Happyland amusement park, wide open to the prairie wind | Regina Mounties | Brandon Threshers | Kenora Muskies |
+| 1913 | Edinburgh Unicorns (EDI) | Atlantic Europe | Powderhall Park, 22,400: by the Water of Leith, on the old gunpowder ground, with a running track around the field | Dundee Jutes | Stirling Wallaces | Kirkcaldy Potters |
 
 ## The 1969 realignment
 
