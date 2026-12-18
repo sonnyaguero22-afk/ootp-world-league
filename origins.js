@@ -48,7 +48,7 @@ fs.writeFileSync(path.join(__dirname, 'data', 'player-origins.json'), JSON.strin
 const R = Object.keys(BASE);
 fs.writeFileSync(path.join(__dirname, 'PLAYER-POOL.md'), `# Player pool plan
 
-Written by \`node origins.js\` from the expansion plan (edit the rule there, not this page). As the league reaches new places, the draft and the created players follow. **Not yet in OOTP:** the setting has to be found and tried on a copy of the save first.
+Written by \`node origins.js\` from the expansion plan (edit the rule there, not this page). As the league reaches new places, the draft and the created players follow. **In OOTP since January 1904** (League Settings > PLAYERS > Amateur Draft Pool Origin), after a test on a copy: 1,421 new players came out 20.6% from the United States against 20.7% set.
 
 - Each region outside the United States gets the average of today's mix and its share of the clubs, never less than today's mix. The United States gets the rest.
 - Half of a region's players go to its countries with clubs, by number of clubs (\`data/player-origins.json\` has each country's floor); OOTP spreads the other half.
