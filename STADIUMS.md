@@ -152,18 +152,18 @@ Club kinds: 11 lifers, 63 traditional, 34 movers.
 | 1905 | Milan Vipers | New ballpark | Campo del Trotter | 3,500 | first grandstand park: on the trotting track by the old central station; the curve of the track pulls right field in and leaves left long |
 | 1905 | Porto Dragões | New ballpark | Campo da Arrábida | 3,800 | first grandstand park: on a terrace above the mouth of the Douro; the Atlantic wind blows in from left and knocks fly balls down |
 | 1905 | Pyongyang Supreme Leaders | New ballpark | Taedong Gate Grounds | 4,200 | first grandstand park: inside the old city wall by the Taedong Gate; the stone wall itself stands behind right field |
-| 1906 | Athens Olympians | New ballpark | Athens Base Ball Grounds | 3,900 | first grandstand park: a new home |
+| 1906 | Athens Olympians | New ballpark | Faliro Ground | 3,900 | first grandstand park: by the sea at Faliro, at the end of the steam railway; the afternoon breeze off the gulf blows in from center |
 | 1906 | Brisbane Bandits | Expansion | Breakfast Creek Grounds | 4,200 | extra seats along the foul lines |
 | 1906 | Cincinnati Red Stockings | Expansion | Western Avenue Grounds | 5,200 | new bleachers in the outfield |
 | 1906 | Dublin Shamrocks | Expansion | Jones's Road | 4,700 | an expanded upper deck |
 | 1906 | Maracaibo Águilas | Expansion | Campo Bella Vista | 4,300 | extra seats along the foul lines |
 | 1906 | Mumbai Monsoon | Expansion | Esplanade Grounds | 4,100 | new bleachers in the outfield |
 | 1906 | New Orleans Pelicans | Expansion | Fair Grounds Base Ball Park | 4,300 | new bleachers in the outfield |
-| 1906 | Oklahoma City Comets | New ballpark | Comets Park | 3,900 | first grandstand park: a new home |
-| 1906 | Osaka Buffaloes | New ballpark | Osaka Kyūjō | 3,500 | first grandstand park: a new home |
+| 1906 | Oklahoma City Comets | New ballpark | Colcord Park | 3,900 | first grandstand park: open prairie by the North Canadian River; the south wind blows out to left all summer |
+| 1906 | Osaka Buffaloes | New ballpark | Tennoji Kyujo | 3,500 | first grandstand park: on the grounds of the 1903 National Industrial Exposition at Tennoji; an even outfield on the old exhibition lawns |
 | 1906 | Pittsburgh Pirates | Expansion | Exposition Park | 4,700 | an expanded upper deck |
-| 1906 | Seattle Mariners | New ballpark | Mariners Park | 3,900 | first grandstand park: a new home |
-| 1906 | Zurich Gnomes | New ballpark | Gnomes-Platz | 3,800 | first grandstand park: a new home |
+| 1906 | Seattle Mariners | New ballpark | Madison Park Grounds | 3,900 | first grandstand park: at the end of the cable car line on Lake Washington; right field stops short at the lake shore behind a tall screen |
+| 1906 | Zurich Gnomes | New ballpark | Hardau-Platz | 3,800 | first grandstand park: beside the Hardau cycling track; the banked track leaves the corners short and the center deep |
 | 1907 | Brooklyn Bridegrooms | Expansion | Washington Park | 5,900 | new bleachers in the outfield |
 | 1907 | Doha Pearls | Expansion | Al-Bidda Ground | 5,600 | extra seats along the foul lines |
 | 1907 | Glasgow Thistles | Expansion | Glasgow Green | 5,000 | extra seats along the foul lines |
