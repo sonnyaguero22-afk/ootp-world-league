@@ -18,5 +18,22 @@ module.exports = ({ baseball, SERIF, SANS }) => {
       <path d="M26,338 Q250,400 474,338 L456,374 L474,424 Q250,486 26,424 L44,374 Z" fill="${N}" stroke="${G}" stroke-width="8" stroke-linejoin="round"/>
       ${on('WORLD BASEBALL', 'M50,376 Q250,430 450,376', 'c1', 30, C, 4)}${on('CLASSIC', 'M50,412 Q250,466 450,412', 'c2', 31, G, 12)}
       <path d="M190,24 H310 L298,50 L310,76 H190 L202,50 Z" fill="${R}" stroke="${K}" stroke-width="6" stroke-linejoin="round"/><text x="250" y="60" ${SERIF} font-size="29" fill="${C}" text-anchor="middle" letter-spacing="2">1904</text>`; } };
+
+  out['classic_1908.png'] = { colors: ['#B5532F', '#1F4E5F'],
+    about: 'Rome, the host of 1908, gave the second Classic a triumphal arch, the kind the city raised for its returning victors. The tournament\'s name is cut into the attic like an old inscription, a baseball rises in the great arch, umbrella pines stand in the side ones, and the year is in Roman numerals at the foot.',
+    svg: () => { const T = '#EBDCBD', TD = '#C9B187', D = '#4A2A18', R = '#B5532F', B = '#1F4E5F', G = '#E0A83A', P = '#3F6B3A';
+      const r = (x, y, w, h, c, sw = 5) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${c}" stroke="${D}" stroke-width="${sw}" stroke-linejoin="round"/>`;
+      const t = (x, y, txt, size, c, sp, len) => `<text x="${x + sp / 2}" y="${y}" ${SERIF} font-size="${size}" fill="${c}" text-anchor="middle" letter-spacing="${sp}"${len ? ` textLength="${len}" lengthAdjust="spacingAndGlyphs"` : ''}>${txt}</text>`;
+      const col = x => r(x - 6, 412, 40, 16, T) + r(x, 206, 28, 206, T) + `<path d="M${x + 9},212 V406 M${x + 19},212 V406" stroke="${TD}" stroke-width="3"/>` + r(x - 6, 190, 40, 17, G);
+      const side = x => `<path d="M${x - 25},428 V330 A25,25 0 0 1 ${x + 25},330 V428 Z" fill="${B}" stroke="${D}" stroke-width="5"/><path d="M${x - 3},428 L${x - 2},352 H${x + 2} L${x + 3},428 Z" fill="${R}"/><path d="M${x - 21},352 Q${x - 18},326 ${x},324 Q${x + 18},326 ${x + 21},352 Q${x},360 ${x - 21},352 Z" fill="${P}" stroke="${D}" stroke-width="3"/>`;
+      const disc = (x, n) => `<circle cx="${x}" cy="256" r="27" fill="${R}" stroke="${D}" stroke-width="5"/><circle cx="${x}" cy="256" r="20" fill="none" stroke="${G}" stroke-width="2.5"/>` + t(x, 265, n, 25, T, 0);
+      const rays = Array.from({ length: 13 }, (_, i) => { const a = Math.PI * (1 + i / 12), q = (b, d) => `${(250 + d * Math.cos(b)).toFixed(1)},${(330 + d * Math.sin(b)).toFixed(1)}`; return `<path d="M${q(a - 0.06, 40)} L${q(a - 0.1, 200)} L${q(a + 0.1, 200)} L${q(a + 0.06, 40)} Z" fill="${G}"/>`; }).join('');
+      return `${r(58, 40, 384, 116, T, 7)}${r(70, 52, 360, 92, R, 3)}${t(250, 91, 'WORLD BASEBALL', 33, T, 2, 330)}${t(250, 133, 'CLASSIC', 37, G, 10, 250)}
+      ${r(38, 22, 424, 20, G, 7)}${r(62, 190, 376, 238, TD, 7)}${r(38, 154, 424, 26, T, 7)}${r(50, 178, 400, 14, G, 5)}
+      ${disc(120, '19')}${disc(380, '08')}${side(120)}${side(380)}
+      <clipPath id="ra"><path d="M184,428 V270 A66,66 0 0 1 316,270 V428 Z"/></clipPath><g clip-path="url(#ra)"><rect x="180" y="196" width="140" height="236" fill="${B}"/>${rays}</g>
+      <path d="M184,428 V270 A66,66 0 0 1 316,270 V428" fill="none" stroke="${D}" stroke-width="18"/><path d="M184,428 V270 A66,66 0 0 1 316,270 V428" fill="none" stroke="${T}" stroke-width="9"/><path d="M236,194 H264 L258,216 H242 Z" fill="${G}" stroke="${D}" stroke-width="4" stroke-linejoin="round"/>
+      ${baseball(250, 322, 57, D)}${col(64)}${col(149)}${col(323)}${col(408)}
+      ${r(40, 426, 420, 52, B, 7)}${t(250, 463, 'ROMA · MCMVIII', 31, T, 3, 350)}`; } };
   return out;
 };
