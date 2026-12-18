@@ -199,5 +199,115 @@
     ["Apr", "The Exposition Universelle opens in Paris; the city also holds the second Olympic Games.", "culture"],
     ["Jun", "The Boxer Rebellion besieges the foreign legations in Beijing.", "world"],
     ["Sep", "A hurricane destroys Galveston, Texas, the deadliest natural disaster in American history.", "world"]
+  ],
+  "1901": [
+    ["Jan", "The six Australian colonies join as the Commonwealth of Australia.", "world"],
+    ["Jan", "Queen Victoria dies after a reign of 63 years.", "world"],
+    ["Apr", "The American League plays its first season as a major league.", "sport"],
+    ["Sep", "President William McKinley is shot at the Pan-American Exposition in Buffalo and dies eight days later; Theodore Roosevelt succeeds him.", "world"],
+    ["Dec", "The first Nobel Prizes are awarded.", "culture"],
+    ["Dec", "Guglielmo Marconi picks up a radio signal sent across the Atlantic at St. John's, Newfoundland.", "science"]
+  ],
+  "1902": [
+    ["Mar", "Madrid Football Club, later Real Madrid, is founded.", "sport"],
+    ["May", "Mount Pelée erupts on Martinique and destroys the town of Saint-Pierre, killing about 28,000 people.", "world"],
+    ["May", "Cuba becomes an independent republic.", "world"],
+    ["May", "The Boer War ends in South Africa.", "world"],
+    ["Sep", "Georges Méliès releases A Trip to the Moon.", "culture"],
+    ["Dec", "The first Aswan Dam opens on the Nile.", "science"]
+  ],
+  "1903": [
+    ["Jul", "Maurice Garin wins the first Tour de France.", "sport"],
+    ["Oct", "Boston beats Pittsburgh in the first modern World Series.", "sport"],
+    ["Nov", "Panama declares its independence from Colombia.", "world"],
+    ["Dec", "Marie Curie shares the Nobel Prize in Physics, the first woman to win a Nobel.", "science"],
+    ["Dec", "The Wright brothers make the first powered, controlled airplane flights at Kitty Hawk.", "science"],
+    ["Dec", "The Great Train Robbery is released, one of the first Westerns on film.", "culture"]
+  ],
+  "1904": [
+    ["Feb", "The Russo-Japanese War begins with an attack on Port Arthur.", "world"],
+    ["Apr", "Britain and France sign the Entente Cordiale.", "world"],
+    ["May", "FIFA, the world governing body of football, is founded in Paris.", "sport"],
+    ["Jul", "St. Louis hosts the first Olympic Games held in the Americas.", "sport"],
+    ["Oct", "The first line of the New York City Subway opens.", "science"],
+    ["Dec", "Peter Pan opens on the London stage.", "culture"]
+  ],
+  "1905": [
+    ["Jan", "Troops fire on marchers in St. Petersburg on Bloody Sunday, and revolution spreads across Russia.", "world"],
+    ["May", "Japan destroys the Russian fleet at the Battle of Tsushima.", "world"],
+    ["Jun", "Norway ends its union with Sweden.", "world"],
+    ["Aug", "Ty Cobb plays his first major league game, for Detroit.", "sport"],
+    ["Sep", "Albert Einstein publishes the special theory of relativity.", "science"],
+    ["Oct", "Henri Matisse and his friends show in Paris and are nicknamed the Fauves, the wild beasts.", "culture"]
+  ],
+  "1906": [
+    ["Apr", "Mount Vesuvius erupts above Naples.", "world"],
+    ["Apr", "An earthquake and the fires after it destroy most of San Francisco.", "world"],
+    ["May", "The Simplon Tunnel through the Alps opens between Switzerland and Italy.", "science"],
+    ["Jun", "The first Grand Prix motor race is run at Le Mans.", "sport"],
+    ["Aug", "An earthquake devastates Valparaíso in Chile.", "world"],
+    ["Oct", "Alberto Santos-Dumont flies his 14-bis airplane in Paris.", "science"]
+  ],
+  "1907": [
+    ["Jan", "An earthquake levels much of Kingston, Jamaica.", "world"],
+    ["Jul", "Pablo Picasso finishes Les Demoiselles d'Avignon.", "culture"],
+    ["Aug", "Robert Baden-Powell holds the first Scout camp, on Brownsea Island.", "culture"],
+    ["Sep", "The liner Lusitania makes her maiden voyage.", "science"],
+    ["Sep", "New Zealand becomes a dominion.", "world"],
+    ["Oct", "The Chicago Cubs win their first World Series.", "sport"]
+  ],
+  "1908": [
+    ["Apr", "The Olympic Games open in London.", "sport"],
+    ["Jun", "An explosion from space flattens the forest around the Tunguska River in Siberia.", "science"],
+    ["Jul", "The Young Turk Revolution restores the constitution of the Ottoman Empire.", "world"],
+    ["Oct", "Ford puts the Model T on sale.", "science"],
+    ["Dec", "Jack Johnson beats Tommy Burns in Sydney to become the first Black heavyweight champion of the world.", "sport"],
+    ["Dec", "An earthquake and tsunami destroy Messina in Sicily.", "world"]
+  ],
+  "1909": [
+    ["Feb", "F. T. Marinetti publishes the Futurist Manifesto.", "culture"],
+    ["Apr", "Robert Peary claims to have reached the North Pole.", "world"],
+    ["May", "Sergei Diaghilev's Ballets Russes dance their first season in Paris.", "culture"],
+    ["Jul", "Louis Blériot flies across the English Channel.", "science"],
+    ["Aug", "The Indianapolis Motor Speedway opens.", "sport"]
+  ],
+  "1910": [
+    ["May", "Halley's Comet passes close to the Earth.", "science"],
+    ["May", "Four British colonies form the Union of South Africa.", "world"],
+    ["Jun", "Igor Stravinsky's The Firebird premieres in Paris.", "culture"],
+    ["Aug", "Japan annexes Korea.", "world"],
+    ["Sep", "Corinthians is founded by workers in São Paulo.", "sport"],
+    ["Oct", "Portugal becomes a republic.", "world"],
+    ["Nov", "The Mexican Revolution begins.", "world"]
+  ],
+  "1911": [
+    ["Jan", "The first Monte Carlo Rally is run.", "sport"],
+    ["May", "Ray Harroun wins the first Indianapolis 500.", "sport"],
+    ["Jul", "Hiram Bingham is led to the ruins of Machu Picchu.", "science"],
+    ["Aug", "The Mona Lisa is stolen from the Louvre.", "culture"],
+    ["Oct", "An uprising at Wuchang starts the revolution that ends imperial rule in China.", "world"],
+    ["Dec", "Roald Amundsen's party is the first to reach the South Pole.", "world"]
+  ],
+  "1912": [
+    ["Jan", "The Republic of China is proclaimed.", "world"],
+    ["Apr", "The Titanic strikes an iceberg and sinks on her maiden voyage, with the loss of about 1,500 lives.", "world"],
+    ["Jul", "Jim Thorpe wins the pentathlon and decathlon at the Stockholm Olympics.", "sport"],
+    ["Oct", "The First Balkan War begins.", "world"],
+    ["Dec", "The painted bust of Nefertiti is found at Amarna in Egypt.", "culture"]
+  ],
+  "1913": [
+    ["Feb", "The Armory Show brings modern European art to New York.", "culture"],
+    ["May", "The Rite of Spring causes an uproar at its premiere in Paris.", "culture"],
+    ["Sep", "Francis Ouimet, a 20-year-old amateur, wins the U.S. Open golf championship.", "sport"],
+    ["Oct", "The last dike holding back the Panama Canal is blown open.", "science"],
+    ["Dec", "Ford runs its first moving assembly line for whole cars.", "science"]
+  ],
+  "1914": [
+    ["Feb", "Charlie Chaplin's Tramp appears on screen for the first time.", "culture"],
+    ["Jun", "Archduke Franz Ferdinand is assassinated in Sarajevo.", "world"],
+    ["Jul", "Austria-Hungary declares war on Serbia, and the First World War begins.", "world"],
+    ["Jul", "Babe Ruth pitches his first major league game, for Boston.", "sport"],
+    ["Aug", "The Panama Canal opens to ships.", "science"],
+    ["Dec", "Soldiers on parts of the Western Front stop fighting for a Christmas truce.", "world"]
   ]
 }

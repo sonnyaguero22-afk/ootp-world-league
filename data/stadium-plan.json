@@ -8142,5 +8142,137 @@
 }
 ]
 },
-"_how": "Planned changes to each club's ballpark, by season (open from that season; Sonny enters them in OOTP the offseason before). kind: lifer (one great park kept forever, only expanded and modernized), traditional, mover. See STADIUMS.md."
+"_how": "Planned changes to each club's ballpark, by season (open from that season; Sonny enters them in OOTP the offseason before). kind: lifer (one great park kept forever, only expanded and modernized), traditional, mover. See STADIUMS.md.",
+"513": {
+"kind": "mover",
+"events": [
+{
+"year": 1905,
+"type": "New ballpark",
+"park": "Campo de los Fuertes",
+"capacity": 3600,
+"note": "first grandstand park: on the hill of the forts of Loreto and Guadalupe, 7,000 feet up, where fly balls carry in the thin air",
+"dims": {
+"lines": [345,385,425,445,425,385,345],
+"walls": [9,9,9,9,9,9,9],
+"quirk": "on the hill of the forts of Loreto and Guadalupe, 7,000 feet up, where fly balls carry in the thin air"
+}
+},
+{
+"year": 1912,
+"type": "Expansion",
+"park": "Campo de los Fuertes",
+"capacity": 5000,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1919,
+"type": "New ballpark",
+"park": "Estadio Zaragoza",
+"capacity": 21800,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1934,
+"type": "Expansion",
+"park": "Estadio Zaragoza",
+"capacity": 26400,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1944,
+"type": "Lights",
+"park": "Estadio Zaragoza",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1962,
+"type": "New ballpark",
+"park": "Estadio Municipal de Puebla",
+"capacity": 44200,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1978,
+"type": "Expansion",
+"park": "Estadio Municipal de Puebla",
+"capacity": 50900,
+"note": "an expanded upper deck"
+},
+{
+"year": 2001,
+"type": "New ballpark",
+"park": "Parque de los Volcanes",
+"capacity": 39600,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"514": {
+"kind": "traditional",
+"events": [
+{
+"year": 1905,
+"type": "New ballpark",
+"park": "Camp del Turia",
+"capacity": 3600,
+"note": "first grandstand park: on the bank of the Turia among the orange groves, flat and soft underfoot after rain",
+"dims": {
+"lines": [330,365,400,420,405,375,340],
+"walls": [7,7,7,7,7,7,7],
+"quirk": "on the bank of the Turia among the orange groves, flat and soft underfoot after rain"
+}
+},
+{
+"year": 1911,
+"type": "Expansion",
+"park": "Camp del Turia",
+"capacity": 4900,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1923,
+"type": "New ballpark",
+"park": "Estadi de la Llotja",
+"capacity": 22600,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1939,
+"type": "Expansion",
+"park": "Estadi de la Llotja",
+"capacity": 28100,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1946,
+"type": "Lights",
+"park": "Estadi de la Llotja",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1970,
+"type": "New ballpark",
+"park": "Estadi Municipal de València",
+"capacity": 41300,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1992,
+"type": "Renovation",
+"park": "Estadi Municipal de València",
+"capacity": 39900,
+"note": "rebuilt in place, same name"
+},
+{
+"year": 2010,
+"type": "Modernization",
+"park": "Estadi Municipal de València",
+"capacity": 38700,
+"note": "new seats, scoreboard and concourses"
+}
+]
+}
 }
