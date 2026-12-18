@@ -351,21 +351,26 @@
 {
 "year": 1901,
 "type": "New ballpark",
-"park": "Parque Gauchos",
+"park": "Campo de Palermo",
 "capacity": 3300,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: in the Palermo woods beside the racecourse; wide, flat pampas turf and a deep left-center field",
+"dims": {
+"lines": [340,380,415,435,410,370,330],
+"walls": [6,6,6,6,6,6,6],
+"quirk": "in the Palermo woods beside the racecourse; wide, flat pampas turf and a deep left-center field"
+}
 },
 {
 "year": 1912,
 "type": "Expansion",
-"park": "Parque Gauchos",
+"park": "Campo de Palermo",
 "capacity": 3700,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1915,
 "type": "Expansion",
-"park": "Parque Gauchos",
+"park": "Campo de Palermo",
 "capacity": 4600,
 "note": "new bleachers in the outfield"
 },
@@ -480,9 +485,14 @@
 {
 "year": 1901,
 "type": "New ballpark",
-"park": "Yankees Park",
+"park": "Manhattan Field",
 "capacity": 3500,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: under Coogan's Bluff at 155th Street, where fans watch free from the heights; a long center field and a short right",
+"dims": {
+"lines": [335,380,425,450,405,350,300],
+"walls": [8,8,8,8,10,12,12],
+"quirk": "under Coogan's Bluff at 155th Street, where fans watch free from the heights; a long center field and a short right"
+}
 },
 {
 "year": 1912,
@@ -752,9 +762,14 @@
 {
 "year": 1901,
 "type": "New ballpark",
-"park": "Vancouver Base Ball Grounds",
+"park": "Powell Street Grounds",
 "capacity": 3600,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: on Powell Street by the sawmills and the harbor; a small city block with rain-heavy turf",
+"dims": {
+"lines": [315,355,390,405,385,350,310],
+"walls": [12,10,10,10,10,10,12],
+"quirk": "on Powell Street by the sawmills and the harbor; a small city block with rain-heavy turf"
+}
 },
 {
 "year": 1910,
@@ -2202,14 +2217,19 @@
 {
 "year": 1901,
 "type": "New ballpark",
-"park": "Miami Base Ball Grounds",
+"park": "Royal Palm Field",
 "capacity": 4100,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: on the Royal Palm Hotel grounds at the mouth of the Miami River; coconut palms ring the outfield and the bay breeze blows out to left",
+"dims": {
+"lines": [325,370,410,430,415,380,345],
+"walls": [6,6,6,6,6,6,6],
+"quirk": "on the Royal Palm Hotel grounds at the mouth of the Miami River; coconut palms ring the outfield and the bay breeze blows out to left"
+}
 },
 {
 "year": 1909,
 "type": "Expansion",
-"park": "Miami Base Ball Grounds",
+"park": "Royal Palm Field",
 "capacity": 4900,
 "note": "new bleachers in the outfield"
 },
@@ -3869,9 +3889,14 @@
 {
 "year": 1901,
 "type": "New ballpark",
-"park": "Singapore Base Ball Grounds",
+"park": "Padang Ground",
 "capacity": 3400,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: on the Padang between the cricket club and the sea; a low rope-and-board fence round a cricket-square outfield",
+"dims": {
+"lines": [350,385,405,415,405,385,350],
+"walls": [4,4,4,4,4,4,4],
+"quirk": "on the Padang between the cricket club and the sea; a low rope-and-board fence round a cricket-square outfield"
+}
 },
 {
 "year": 1914,
