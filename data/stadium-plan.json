@@ -1724,14 +1724,19 @@
 {
 "year": 1897,
 "type": "New ballpark",
-"park": "Sounds Park",
+"park": "Sulphur Dell",
 "capacity": 3800,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: in the sulphur-spring hollow north of the Capitol; right field is short and runs up a steep embankment",
+"dims": {
+"lines": [325,365,405,420,375,310,265],
+"walls": [8,8,8,8,10,16,16],
+"quirk": "in the sulphur-spring hollow north of the Capitol; right field is short and runs up a steep embankment"
+}
 },
 {
 "year": 1917,
 "type": "Expansion",
-"park": "Sounds Park",
+"park": "Sulphur Dell",
 "capacity": 4300,
 "note": "an expanded upper deck"
 },
@@ -3129,21 +3134,26 @@
 {
 "year": 1897,
 "type": "New ballpark",
-"park": "Parque Diablos Rojos",
+"park": "Parque Tívoli del Eliseo",
 "capacity": 4100,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: in the old Tívoli pleasure gardens off the Paseo de la Reforma; the thin air at 7,350 feet lifts fly balls",
+"dims": {
+"lines": [340,380,410,430,410,380,340],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "in the old Tívoli pleasure gardens off the Paseo de la Reforma; the thin air at 7,350 feet lifts fly balls"
+}
 },
 {
 "year": 1902,
 "type": "Expansion",
-"park": "Parque Diablos Rojos",
+"park": "Parque Tívoli del Eliseo",
 "capacity": 4900,
 "note": "an expanded upper deck"
 },
 {
 "year": 1907,
 "type": "Expansion",
-"park": "Parque Diablos Rojos",
+"park": "Parque Tívoli del Eliseo",
 "capacity": 6500,
 "note": "a second deck over the grandstand"
 },
@@ -3521,21 +3531,26 @@
 {
 "year": 1897,
 "type": "New ballpark",
-"park": "Blue Jays Park",
+"park": "Hanlan's Point Grounds",
 "capacity": 3600,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: on Toronto Island, reached by ferry; the wind off the lake blows in from right field",
+"dims": {
+"lines": [325,365,400,415,395,360,320],
+"walls": [10,10,10,10,10,10,10],
+"quirk": "on Toronto Island, reached by ferry; the wind off the lake blows in from right field"
+}
 },
 {
 "year": 1909,
 "type": "Expansion",
-"park": "Blue Jays Park",
+"park": "Hanlan's Point Grounds",
 "capacity": 4400,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1919,
 "type": "Expansion",
-"park": "Blue Jays Park",
+"park": "Hanlan's Point Grounds",
 "capacity": 5200,
 "note": "an expanded upper deck"
 },
@@ -3671,21 +3686,26 @@
 {
 "year": 1897,
 "type": "New ballpark",
-"park": "Pearls Park",
+"park": "Al-Bidda Ground",
 "capacity": 3500,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: by the old Al-Bidda fort on the bay shore; a hard coral-sand field and long fences",
+"dims": {
+"lines": [340,385,415,435,415,385,340],
+"walls": [6,6,6,6,6,6,6],
+"quirk": "by the old Al-Bidda fort on the bay shore; a hard coral-sand field and long fences"
+}
 },
 {
 "year": 1903,
 "type": "Expansion",
-"park": "Pearls Park",
+"park": "Al-Bidda Ground",
 "capacity": 4600,
 "note": "extra seats along the foul lines"
 },
 {
 "year": 1905,
 "type": "Expansion",
-"park": "Pearls Park",
+"park": "Al-Bidda Ground",
 "capacity": 5600,
 "note": "extra seats along the foul lines"
 },
@@ -4040,14 +4060,19 @@
 {
 "year": 1897,
 "type": "New ballpark",
-"park": "Mumbai Base Ball Grounds",
+"park": "Esplanade Grounds",
 "capacity": 3700,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: on the Esplanade maidan beside the Fort's cricket pitches; monsoon-soaked turf and a deep, square outfield",
+"dims": {
+"lines": [330,370,405,420,405,370,330],
+"walls": [4,4,4,4,4,4,4],
+"quirk": "on the Esplanade maidan beside the Fort's cricket pitches; monsoon-soaked turf and a deep, square outfield"
+}
 },
 {
 "year": 1906,
 "type": "Expansion",
-"park": "Mumbai Base Ball Grounds",
+"park": "Esplanade Grounds",
 "capacity": 4100,
 "note": "new bleachers in the outfield"
 },
@@ -4857,21 +4882,26 @@
 {
 "year": 1897,
 "type": "New ballpark",
-"park": "Accra Base Ball Grounds",
+"park": "Victoriaborg Park",
 "capacity": 3800,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: on the Victoriaborg flats by the Christiansborg road; the breeze off the Gulf of Guinea blows in toward the plate",
+"dims": {
+"lines": [335,375,405,425,400,370,330],
+"walls": [6,6,6,6,6,6,6],
+"quirk": "on the Victoriaborg flats by the Christiansborg road; the breeze off the Gulf of Guinea blows in toward the plate"
+}
 },
 {
 "year": 1905,
 "type": "Expansion",
-"park": "Accra Base Ball Grounds",
+"park": "Victoriaborg Park",
 "capacity": 4900,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1920,
 "type": "Expansion",
-"park": "Accra Base Ball Grounds",
+"park": "Victoriaborg Park",
 "capacity": 6100,
 "note": "an expanded upper deck"
 },
@@ -5587,9 +5617,14 @@
 {
 "year": 1897,
 "type": "New ballpark",
-"park": "Terrain de Paris",
+"park": "Parc des Princes",
 "capacity": 3900,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: inside the new cycle track by the Bois de Boulogne; the banked track wraps the outfield and cuts the corners short",
+"dims": {
+"lines": [320,360,400,425,400,360,320],
+"walls": [10,10,10,10,10,10,10],
+"quirk": "inside the new cycle track by the Bois de Boulogne; the banked track wraps the outfield and cuts the corners short"
+}
 },
 {
 "year": 1909,
@@ -7024,21 +7059,26 @@
 {
 "year": 1897,
 "type": "New ballpark",
-"park": "Nairobi Base Ball Grounds",
+"park": "Nairobi River Ground",
 "capacity": 3500,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: on the high plain by the Nairobi River, before the railway came; at 5,500 feet the ball carries",
+"dims": {
+"lines": [345,385,415,435,410,380,340],
+"walls": [6,6,6,6,6,6,6],
+"quirk": "on the high plain by the Nairobi River, before the railway came; at 5,500 feet the ball carries"
+}
 },
 {
 "year": 1903,
 "type": "Expansion",
-"park": "Nairobi Base Ball Grounds",
+"park": "Nairobi River Ground",
 "capacity": 3900,
 "note": "an expanded upper deck"
 },
 {
 "year": 1911,
 "type": "Expansion",
-"park": "Nairobi Base Ball Grounds",
+"park": "Nairobi River Ground",
 "capacity": 5100,
 "note": "an expanded upper deck"
 },
@@ -7106,21 +7146,26 @@
 {
 "year": 1897,
 "type": "New ballpark",
-"park": "Perth Base Ball Grounds",
+"park": "Esplanade Reserve",
 "capacity": 3400,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: on reclaimed land along the Swan River; the afternoon sea breeze, the Fremantle Doctor, blows in from right",
+"dims": {
+"lines": [330,370,405,420,400,365,325],
+"walls": [6,6,6,6,6,6,6],
+"quirk": "on reclaimed land along the Swan River; the afternoon sea breeze, the Fremantle Doctor, blows in from right"
+}
 },
 {
 "year": 1910,
 "type": "Expansion",
-"park": "Perth Base Ball Grounds",
+"park": "Esplanade Reserve",
 "capacity": 4000,
 "note": "extra seats along the foul lines"
 },
 {
 "year": 1917,
 "type": "Expansion",
-"park": "Perth Base Ball Grounds",
+"park": "Esplanade Reserve",
 "capacity": 4700,
 "note": "a second deck over the grandstand"
 },
@@ -7256,9 +7301,14 @@
 {
 "year": 1897,
 "type": "New ballpark",
-"park": "Parque Naranjas",
+"park": "Prado de San Sebastián",
 "capacity": 3400,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: on the Prado de San Sebastián fairground beside the tobacco factory; a short left field against the factory wall",
+"dims": {
+"lines": [310,355,395,415,400,370,340],
+"walls": [14,12,10,8,8,8,8],
+"quirk": "on the Prado de San Sebastián fairground beside the tobacco factory; a short left field against the factory wall"
+}
 },
 {
 "year": 1909,
