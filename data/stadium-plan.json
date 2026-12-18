@@ -281,9 +281,14 @@
 {
 "year": 1903,
 "type": "New ballpark",
-"park": "Cardinals Park",
+"park": "Vandeventer Lot",
 "capacity": 3800,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: on the Vandeventer Avenue streetcar line; a huge center field and a beer garden in play down the right-field side",
+"dims": {
+"lines": [345,385,430,460,425,370,325],
+"walls": [8,8,8,8,10,10,10],
+"quirk": "on the Vandeventer Avenue streetcar line; a huge center field and a beer garden in play down the right-field side"
+}
 },
 {
 "year": 1909,
@@ -436,9 +441,14 @@
 {
 "year": 1903,
 "type": "New ballpark",
-"park": "Campo de San Juan",
+"park": "Parque de Puerta de Tierra",
 "capacity": 3900,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: on the narrow neck outside the old city walls; the Atlantic trade wind blows in from left field",
+"dims": {
+"lines": [325,360,395,405,390,365,330],
+"walls": [6,6,6,6,6,6,6],
+"quirk": "on the narrow neck outside the old city walls; the Atlantic trade wind blows in from left field"
+}
 },
 {
 "year": 1911,
@@ -1038,9 +1048,14 @@
 {
 "year": 1903,
 "type": "New ballpark",
-"park": "Parque Leones",
+"park": "Campo de El Paraíso",
 "capacity": 4200,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: in the fields of El Paraíso under the Ávila mountain; thin valley air, and a deep left-center gap",
+"dims": {
+"lines": [335,375,410,430,405,365,325],
+"walls": [10,10,8,8,8,8,8],
+"quirk": "in the fields of El Paraíso under the Ávila mountain; thin valley air, and a deep left-center gap"
+}
 },
 {
 "year": 1915,
@@ -1379,21 +1394,26 @@
 {
 "year": 1903,
 "type": "New ballpark",
-"park": "Royals Park",
+"park": "Exposition Driving Park",
 "capacity": 4000,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: inside an old trotting track on the east side; the infield of the track makes an outfield nobody can reach",
+"dims": {
+"lines": [350,390,425,445,420,380,340],
+"walls": [6,6,6,6,6,6,6],
+"quirk": "inside an old trotting track on the east side; the infield of the track makes an outfield nobody can reach"
+}
 },
 {
 "year": 1912,
 "type": "Expansion",
-"park": "Royals Park",
+"park": "Exposition Driving Park",
 "capacity": 4400,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1913,
 "type": "Expansion",
-"park": "Royals Park",
+"park": "Exposition Driving Park",
 "capacity": 5200,
 "note": "new bleachers in the outfield"
 },
@@ -1454,21 +1474,26 @@
 {
 "year": 1903,
 "type": "New ballpark",
-"park": "Parque Volcanes",
+"park": "Campo del Malecón",
 "capacity": 4100,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: on the shore of Lake Managua with the volcanoes across the water; black volcanic sand on the base paths",
+"dims": {
+"lines": [330,365,400,425,405,375,340],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "on the shore of Lake Managua with the volcanoes across the water; black volcanic sand on the base paths"
+}
 },
 {
 "year": 1912,
 "type": "Expansion",
-"park": "Parque Volcanes",
+"park": "Campo del Malecón",
 "capacity": 4700,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1914,
 "type": "Expansion",
-"park": "Parque Volcanes",
+"park": "Campo del Malecón",
 "capacity": 6300,
 "note": "new bleachers in the outfield"
 },
@@ -1529,14 +1554,19 @@
 {
 "year": 1903,
 "type": "New ballpark",
-"park": "Campo de Santo Domingo",
+"park": "Campo del Ozama",
 "capacity": 3600,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: above the Ozama River by the old colonial walls; a short left field with a high coral-stone wall",
+"dims": {
+"lines": [320,350,385,405,395,370,335],
+"walls": [12,12,10,8,8,8,8],
+"quirk": "above the Ozama River by the old colonial walls; a short left field with a high coral-stone wall"
+}
 },
 {
 "year": 1909,
 "type": "Expansion",
-"park": "Campo de Santo Domingo",
+"park": "Campo del Ozama",
 "capacity": 4400,
 "note": "an expanded upper deck"
 },
@@ -4339,21 +4369,26 @@
 {
 "year": 1903,
 "type": "New ballpark",
-"park": "Bees Park",
+"park": "Belle Vue Ground",
 "capacity": 3600,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: at the Belle Vue pleasure gardens; an even, tidy oval, with fireworks over the lake after Saturday games",
+"dims": {
+"lines": [330,360,390,400,390,360,330],
+"walls": [7,7,7,7,7,7,7],
+"quirk": "at the Belle Vue pleasure gardens; an even, tidy oval, with fireworks over the lake after Saturday games"
+}
 },
 {
 "year": 1915,
 "type": "Expansion",
-"park": "Bees Park",
+"park": "Belle Vue Ground",
 "capacity": 4300,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1916,
 "type": "Expansion",
-"park": "Bees Park",
+"park": "Belle Vue Ground",
 "capacity": 5500,
 "note": "an expanded upper deck"
 },
@@ -5392,9 +5427,14 @@
 {
 "year": 1903,
 "type": "New ballpark",
-"park": "Sydney Base Ball Grounds",
+"park": "Moore Park",
 "capacity": 4100,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: on the common beside the tram sheds; a picket fence round a wide cricket oval",
+"dims": {
+"lines": [345,380,410,425,410,380,345],
+"walls": [4,4,4,4,4,4,4],
+"quirk": "on the common beside the tram sheds; a picket fence round a wide cricket oval"
+}
 },
 {
 "year": 1910,
@@ -5763,21 +5803,26 @@
 {
 "year": 1903,
 "type": "New ballpark",
-"park": "Campo dei Vesuvians",
+"park": "Campo di Bagnoli",
 "capacity": 3700,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: by the sea at Bagnoli, west of the city; a sandy field tucked between the railway and the beach",
+"dims": {
+"lines": [315,350,390,415,405,375,345],
+"walls": [9,9,8,8,8,8,8],
+"quirk": "by the sea at Bagnoli, west of the city; a sandy field tucked between the railway and the beach"
+}
 },
 {
 "year": 1910,
 "type": "Expansion",
-"park": "Campo dei Vesuvians",
+"park": "Campo di Bagnoli",
 "capacity": 4400,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1922,
 "type": "Expansion",
-"park": "Campo dei Vesuvians",
+"park": "Campo di Bagnoli",
 "capacity": 5000,
 "note": "extra seats along the foul lines"
 },
