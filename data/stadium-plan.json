@@ -1,5 +1,4 @@
 {
-"_how": "Planned changes to each club's ballpark, by season (open from that season; Sonny enters them in OOTP the offseason before). kind: lifer (one great park kept forever, only expanded and modernized), traditional, mover. See STADIUMS.md.",
 "1": {
 "kind": "traditional",
 "events": [
@@ -65,7 +64,7 @@
 "note": "municipal stadium: a new home"
 },
 {
-"year": 1988,
+"year": 1986,
 "type": "Expansion",
 "park": "Washington Stadium",
 "capacity": 57400,
@@ -371,7 +370,7 @@
 }
 },
 {
-"year": 1912,
+"year": 1911,
 "type": "Expansion",
 "park": "Campo de Palermo",
 "capacity": 3700,
@@ -576,7 +575,7 @@
 }
 },
 {
-"year": 1912,
+"year": 1909,
 "type": "Expansion",
 "park": "Washington Street Grounds",
 "capacity": 4200,
@@ -625,7 +624,7 @@
 "note": "municipal stadium: a new home"
 },
 {
-"year": 1984,
+"year": 1981,
 "type": "Expansion",
 "park": "Indianapolis Memorial Stadium",
 "capacity": 54100,
@@ -655,6 +654,25 @@
 "type": "Expansion",
 "park": "Comerica Park",
 "capacity": 1300,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1905,
+"type": "New ballpark",
+"park": "Haymarket Grounds",
+"capacity": 4200,
+"note": "first grandstand park: on the old haymarket at Michigan and Trumbull; cobblestones under thin topsoil send ground balls on wild hops",
+"dims": {
+"lines": [345,375,410,450,405,365,340],
+"walls": [10,10,8,8,8,8,8],
+"quirk": "on the old haymarket at Michigan and Trumbull; cobblestones under thin topsoil send ground balls on wild hops"
+}
+},
+{
+"year": 1913,
+"type": "Expansion",
+"park": "Haymarket Grounds",
+"capacity": 5800,
 "note": "new bleachers in the outfield"
 },
 {
@@ -994,9 +1012,14 @@
 {
 "year": 1904,
 "type": "New ballpark",
-"park": "Dallas Base Ball Grounds",
+"park": "Gaston Park",
 "capacity": 3000,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: at the State Fair grounds east of town; baked prairie clay, and a hot south wind that carries balls to left-center",
+"dims": {
+"lines": [340,380,415,440,415,375,335],
+"walls": [10,10,10,10,10,10,10],
+"quirk": "at the State Fair grounds east of town; baked prairie clay, and a hot south wind that carries balls to left-center"
+}
 },
 {
 "year": 1912,
@@ -1220,7 +1243,7 @@
 "note": "municipal stadium: a new home"
 },
 {
-"year": 1977,
+"year": 1976,
 "type": "Expansion",
 "park": "Oklahoma City Memorial Stadium",
 "capacity": 53200,
@@ -1404,7 +1427,7 @@
 }
 },
 {
-"year": 1912,
+"year": 1909,
 "type": "Expansion",
 "park": "Exposition Driving Park",
 "capacity": 4400,
@@ -1484,7 +1507,7 @@
 }
 },
 {
-"year": 1912,
+"year": 1910,
 "type": "Expansion",
 "park": "Campo del Malecón",
 "capacity": 4700,
@@ -1606,7 +1629,7 @@
 "note": "municipal stadium: a new home"
 },
 {
-"year": 1972,
+"year": 1971,
 "type": "Expansion",
 "park": "Estadio Municipal de Santo Domingo",
 "capacity": 44600,
@@ -1648,13 +1671,6 @@
 "type": "Expansion",
 "park": "Campo La Campana",
 "capacity": 4500,
-"note": "extra seats along the foul lines"
-},
-{
-"year": 1906,
-"type": "Expansion",
-"park": "Campo La Campana",
-"capacity": 5300,
 "note": "extra seats along the foul lines"
 },
 {
@@ -1841,7 +1857,7 @@
 "note": "municipal stadium: a new home"
 },
 {
-"year": 1998,
+"year": 1995,
 "type": "Expansion",
 "park": "Nashville Stadium",
 "capacity": 49500,
@@ -1982,7 +1998,7 @@
 "note": "a second deck over the grandstand"
 },
 {
-"year": 1950,
+"year": 1951,
 "type": "Expansion",
 "park": "White Sox Field",
 "capacity": 37500,
@@ -2069,7 +2085,7 @@
 "note": "new clubhouses and press box, a few seats removed"
 },
 {
-"year": 1990,
+"year": 1988,
 "type": "Expansion",
 "park": "Pirates Field",
 "capacity": 30100,
@@ -2229,7 +2245,7 @@
 "note": "suites added, the outfield rebuilt"
 },
 {
-"year": 1985,
+"year": 1983,
 "type": "Expansion",
 "park": "Padres Field",
 "capacity": 35600,
@@ -2349,7 +2365,7 @@
 "note": "steel and concrete: a new home"
 },
 {
-"year": 1931,
+"year": 1928,
 "type": "Expansion",
 "park": "Charlotte Park",
 "capacity": 28800,
@@ -2464,7 +2480,7 @@
 "note": "municipal stadium: a new home"
 },
 {
-"year": 1987,
+"year": 1985,
 "type": "Expansion",
 "park": "Stade olympique de Montreal",
 "capacity": 53300,
@@ -2502,7 +2518,7 @@
 }
 },
 {
-"year": 1911,
+"year": 1909,
 "type": "Expansion",
 "park": "Plant Field",
 "capacity": 4900,
@@ -2730,7 +2746,7 @@
 "note": "first grandstand park: a new home"
 },
 {
-"year": 1908,
+"year": 1907,
 "type": "Expansion",
 "park": "Houston Base Ball Grounds",
 "capacity": 4100,
@@ -3005,7 +3021,7 @@
 "note": "municipal stadium: a new home"
 },
 {
-"year": 1981,
+"year": 1980,
 "type": "Expansion",
 "park": "Minnesota Memorial Stadium",
 "capacity": 51700,
@@ -3043,13 +3059,6 @@
 }
 },
 {
-"year": 1905,
-"type": "Expansion",
-"park": "San Pedro Springs Park",
-"capacity": 4300,
-"note": "new bleachers in the outfield"
-},
-{
 "year": 1907,
 "type": "Expansion",
 "park": "San Pedro Springs Park",
@@ -3064,7 +3073,7 @@
 "note": "steel and concrete: a new home"
 },
 {
-"year": 1928,
+"year": 1927,
 "type": "Expansion",
 "park": "San Antonio Park",
 "capacity": 27100,
@@ -3099,7 +3108,7 @@
 "note": "rebuilt in place, same name"
 },
 {
-"year": 1979,
+"year": 1977,
 "type": "Expansion",
 "park": "San Antonio Park",
 "capacity": 47900,
@@ -3172,7 +3181,7 @@
 "note": "an expanded upper deck"
 },
 {
-"year": 1957,
+"year": 1956,
 "type": "Expansion",
 "park": "Parque de los Caimanes",
 "capacity": 29300,
@@ -3360,14 +3369,14 @@
 "note": "rebuilt in place, same name"
 },
 {
-"year": 1962,
+"year": 1961,
 "type": "Expansion",
 "park": "Orioles Field",
 "capacity": 45800,
 "note": "extra seats along the foul lines"
 },
 {
-"year": 1964,
+"year": 1965,
 "type": "Expansion",
 "park": "Orioles Field",
 "capacity": 59600,
@@ -3513,7 +3522,7 @@
 "note": "rebuilt in place, same name"
 },
 {
-"year": 1964,
+"year": 1963,
 "type": "Expansion",
 "park": "Parque de los Sultanes",
 "capacity": 51100,
@@ -3798,7 +3807,7 @@
 "note": "extra seats along the foul lines"
 },
 {
-"year": 1905,
+"year": 1907,
 "type": "Expansion",
 "park": "Al-Bidda Ground",
 "capacity": 5600,
@@ -4059,7 +4068,7 @@
 "note": "rebuilt in place, same name"
 },
 {
-"year": 1966,
+"year": 1965,
 "type": "Expansion",
 "park": "Melbourne Park",
 "capacity": 56500,
@@ -4341,7 +4350,7 @@
 "note": "municipal stadium: a new home"
 },
 {
-"year": 1985,
+"year": 1983,
 "type": "Expansion",
 "park": "Athens Stadium",
 "capacity": 57700,
@@ -4379,7 +4388,7 @@
 }
 },
 {
-"year": 1915,
+"year": 1912,
 "type": "Expansion",
 "park": "Belle Vue Ground",
 "capacity": 4300,
@@ -4421,14 +4430,14 @@
 "note": "municipal stadium: a new home"
 },
 {
-"year": 1962,
+"year": 1961,
 "type": "Expansion",
 "park": "Manchester Stadium",
 "capacity": 53500,
 "note": "a second deck over the grandstand"
 },
 {
-"year": 1964,
+"year": 1965,
 "type": "Expansion",
 "park": "Manchester Stadium",
 "capacity": 65500,
@@ -4496,7 +4505,7 @@
 "note": "a second deck over the grandstand"
 },
 {
-"year": 1990,
+"year": 1988,
 "type": "Expansion",
 "park": "Stadio dei Vipers",
 "capacity": 44300,
@@ -4534,7 +4543,7 @@
 }
 },
 {
-"year": 1907,
+"year": 1906,
 "type": "Expansion",
 "park": "Jones's Road",
 "capacity": 4700,
@@ -4555,7 +4564,7 @@
 "note": "steel and concrete: a new home"
 },
 {
-"year": 1932,
+"year": 1929,
 "type": "Expansion",
 "park": "Dublin Park",
 "capacity": 26800,
@@ -4569,7 +4578,7 @@
 "note": "an expanded upper deck"
 },
 {
-"year": 1936,
+"year": 1937,
 "type": "Expansion",
 "park": "Dublin Park",
 "capacity": 32300,
@@ -4769,7 +4778,7 @@
 }
 },
 {
-"year": 1914,
+"year": 1912,
 "type": "Expansion",
 "park": "Koningsplein Grounds",
 "capacity": 5200,
@@ -5444,7 +5453,7 @@
 "note": "steel and concrete: a new home"
 },
 {
-"year": 1929,
+"year": 1928,
 "type": "Expansion",
 "park": "Sydney Park",
 "capacity": 34100,
@@ -5472,7 +5481,7 @@
 "note": "new seats, scoreboard and concourses"
 },
 {
-"year": 1999,
+"year": 1996,
 "type": "Expansion",
 "park": "Sydney Park",
 "capacity": 44600,
@@ -6074,7 +6083,7 @@
 "note": "lights installed for night games"
 },
 {
-"year": 1954,
+"year": 1952,
 "type": "Expansion",
 "park": "Fukuoka Stadium",
 "capacity": 29300,
@@ -6088,7 +6097,7 @@
 "note": "a second deck over the grandstand"
 },
 {
-"year": 1958,
+"year": 1960,
 "type": "Expansion",
 "park": "Fukuoka Stadium",
 "capacity": 38200,
@@ -6314,7 +6323,7 @@
 "note": "steel and concrete: a new home"
 },
 {
-"year": 1944,
+"year": 1942,
 "type": "Expansion",
 "park": "Brothers Field",
 "capacity": 30900,
@@ -6436,9 +6445,14 @@
 {
 "year": 1904,
 "type": "New ballpark",
-"park": "Campo dei Gladiators",
+"park": "Campo dei Prati",
 "capacity": 3400,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: in the Prati meadows by the Tiber, with the dome of St. Peter's beyond left field",
+"dims": {
+"lines": [320,355,395,420,400,365,330],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "in the Prati meadows by the Tiber, with the dome of St. Peter's beyond left field"
+}
 },
 {
 "year": 1911,
@@ -6502,7 +6516,7 @@
 "note": "first grandstand park: a new home"
 },
 {
-"year": 1917,
+"year": 1916,
 "type": "Expansion",
 "park": "Terrain de Marseille",
 "capacity": 4500,
@@ -6572,9 +6586,14 @@
 {
 "year": 1904,
 "type": "New ballpark",
-"park": "Bears-Platz",
+"park": "Tempelhofer Feld",
 "capacity": 3100,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: on the parade ground south of the city; flat and windswept, with the widest outfield in Central Europe",
+"dims": {
+"lines": [350,390,430,455,430,390,350],
+"walls": [5,5,5,5,5,5,5],
+"quirk": "on the parade ground south of the city; flat and windswept, with the widest outfield in Central Europe"
+}
 },
 {
 "year": 1911,
@@ -6626,9 +6645,14 @@
 {
 "year": 1904,
 "type": "New ballpark",
-"park": "Sapporo Kyūjō",
+"park": "Nakajima Kyujo",
 "capacity": 3300,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: in Nakajima Park beside the pond; snow on the outfield banks until April",
+"dims": {
+"lines": [335,370,400,420,400,370,335],
+"walls": [10,10,10,10,10,10,10],
+"quirk": "in Nakajima Park beside the pond; snow on the outfield banks until April"
+}
 },
 {
 "year": 1916,
@@ -6840,9 +6864,14 @@
 {
 "year": 1904,
 "type": "New ballpark",
-"park": "Manila Base Ball Grounds",
+"park": "Luneta Ground",
 "capacity": 3300,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: on the Luneta by Manila Bay, beside the bandstand; the sunset sits right in the batter's eyes",
+"dims": {
+"lines": [325,360,395,410,390,355,320],
+"walls": [5,5,5,5,5,5,5],
+"quirk": "on the Luneta by Manila Bay, beside the bandstand; the sunset sits right in the batter's eyes"
+}
 },
 {
 "year": 1909,
@@ -6913,11 +6942,23 @@
 "note": "an expanded upper deck"
 },
 {
-"year": 1907,
+"year": 1905,
+"type": "New ballpark",
+"park": "Campo del Hipódromo",
+"capacity": 4100,
+"note": "first grandstand park: beside the racecourse at the top of the Castellana; high, dry air off the sierra carries the ball to left",
+"dims": {
+"lines": [335,370,410,435,415,380,345],
+"walls": [7,7,7,7,7,7,7],
+"quirk": "beside the racecourse at the top of the Castellana; high, dry air off the sierra carries the ball to left"
+}
+},
+{
+"year": 1910,
 "type": "Expansion",
-"park": "Blancos Field",
-"capacity": 1700,
-"note": "an expanded upper deck"
+"park": "Campo del Hipódromo",
+"capacity": 5400,
+"note": "a second deck over the grandstand"
 },
 {
 "year": 1916,
@@ -7176,7 +7217,7 @@
 "note": "municipal stadium: a new home"
 },
 {
-"year": 1982,
+"year": 1979,
 "type": "Expansion",
 "park": "Volksparkstadion Wien",
 "capacity": 47400,
@@ -7510,5 +7551,576 @@
 "note": "new clubhouses and press box, a few seats removed"
 }
 ]
+},
+"417": {
+"kind": "traditional",
+"events": [
+{
+"year": 1901,
+"type": "New ballpark",
+"park": "Washington Park",
+"capacity": 4300,
+"note": "first grandstand park: by the Gowanus Canal, with smoke from the factories drifting over a short right field",
+"dims": {
+"lines": [335,375,425,440,390,330,300],
+"walls": [10,10,10,10,12,13,13],
+"quirk": "by the Gowanus Canal, with smoke from the factories drifting over a short right field"
 }
+},
+{
+"year": 1907,
+"type": "Expansion",
+"park": "Washington Park",
+"capacity": 5900,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1913,
+"type": "New ballpark",
+"park": "Flatbush Field",
+"capacity": 25200,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1931,
+"type": "Expansion",
+"park": "Flatbush Field",
+"capacity": 31400,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1938,
+"type": "Lights",
+"park": "Flatbush Field",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1960,
+"type": "New ballpark",
+"park": "Brooklyn Municipal Stadium",
+"capacity": 45600,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1976,
+"type": "Expansion",
+"park": "Brooklyn Municipal Stadium",
+"capacity": 51800,
+"note": "an expanded upper deck"
+},
+{
+"year": 1990,
+"type": "Expansion",
+"park": "Brooklyn Municipal Stadium",
+"capacity": 56300,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 2009,
+"type": "New ballpark",
+"park": "Gowanus Yards",
+"capacity": 41900,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"418": {
+"kind": "traditional",
+"events": [
+{
+"year": 1901,
+"type": "New ballpark",
+"park": "Western Avenue Grounds",
+"capacity": 4000,
+"note": "first grandstand park: in the brickyards of the West End; the outfield climbs a terrace to the fence",
+"dims": {
+"lines": [360,385,400,410,400,385,360],
+"walls": [8,8,10,10,10,8,8],
+"quirk": "in the brickyards of the West End; the outfield climbs a terrace to the fence"
+}
+},
+{
+"year": 1906,
+"type": "Expansion",
+"park": "Western Avenue Grounds",
+"capacity": 5200,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1912,
+"type": "New ballpark",
+"park": "Queen City Field",
+"capacity": 22600,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1927,
+"type": "Expansion",
+"park": "Queen City Field",
+"capacity": 27300,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1935,
+"type": "Lights",
+"park": "Queen City Field",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1948,
+"type": "Expansion",
+"park": "Queen City Field",
+"capacity": 31200,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1970,
+"type": "New ballpark",
+"park": "Ohio River Stadium",
+"capacity": 48700,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1984,
+"type": "Expansion",
+"park": "Ohio River Stadium",
+"capacity": 53100,
+"note": "an expanded upper deck"
+},
+{
+"year": 2003,
+"type": "New ballpark",
+"park": "Cincinnati Landing",
+"capacity": 42300,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"419": {
+"kind": "mover",
+"events": [
+{
+"year": 1901,
+"type": "New ballpark",
+"park": "Campo de São Cristóvão",
+"capacity": 4200,
+"note": "first grandstand park: the old parade ground of São Cristóvão, wide and flat, with sea air that holds the ball up",
+"dims": {
+"lines": [350,385,425,450,425,385,350],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "the old parade ground of São Cristóvão, wide and flat, with sea air that holds the ball up"
+}
+},
+{
+"year": 1908,
+"type": "Expansion",
+"park": "Campo de São Cristóvão",
+"capacity": 5700,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1915,
+"type": "New ballpark",
+"park": "Estádio Carioca",
+"capacity": 23400,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1930,
+"type": "Expansion",
+"park": "Estádio Carioca",
+"capacity": 29200,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1941,
+"type": "Lights",
+"park": "Estádio Carioca",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1955,
+"type": "New ballpark",
+"park": "Estádio Municipal do Rio",
+"capacity": 52400,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1968,
+"type": "Expansion",
+"park": "Estádio Municipal do Rio",
+"capacity": 60100,
+"note": "an expanded upper deck"
+},
+{
+"year": 1981,
+"type": "Expansion",
+"park": "Estádio Municipal do Rio",
+"capacity": 66500,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1999,
+"type": "New ballpark",
+"park": "Arena Guanabara",
+"capacity": 47800,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"420": {
+"kind": "traditional",
+"events": [
+{
+"year": 1901,
+"type": "New ballpark",
+"park": "Papazin Cayiri",
+"capacity": 3700,
+"note": "first grandstand park: the Priest's Meadow at Kadikoy on the Asian shore, an open field reached by ferry",
+"dims": {
+"lines": [345,380,420,445,420,380,345],
+"walls": [7,7,7,7,7,7,7],
+"quirk": "the Priest's Meadow at Kadikoy on the Asian shore, an open field reached by ferry"
+}
+},
+{
+"year": 1910,
+"type": "Expansion",
+"park": "Papazin Cayiri",
+"capacity": 4900,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1923,
+"type": "New ballpark",
+"park": "Haliç Park",
+"capacity": 21300,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1937,
+"type": "Expansion",
+"park": "Haliç Park",
+"capacity": 25800,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1945,
+"type": "Lights",
+"park": "Haliç Park",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1957,
+"type": "Expansion",
+"park": "Haliç Park",
+"capacity": 30600,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1973,
+"type": "New ballpark",
+"park": "Istanbul Stadyumu",
+"capacity": 43700,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1988,
+"type": "Expansion",
+"park": "Istanbul Stadyumu",
+"capacity": 49900,
+"note": "an expanded upper deck"
+},
+{
+"year": 2011,
+"type": "New ballpark",
+"park": "Bosfor Park",
+"capacity": 42100,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"421": {
+"kind": "lifer",
+"events": [
+{
+"year": 1901,
+"type": "New ballpark",
+"park": "Happy Valley Ground",
+"capacity": 3300,
+"note": "first grandstand park: inside the racecourse, with steep green hills on three sides and the rail of the track as the fence",
+"dims": {
+"lines": [325,360,395,405,395,360,325],
+"walls": [6,6,6,6,6,6,6],
+"quirk": "inside the racecourse, with steep green hills on three sides and the rail of the track as the fence"
+}
+},
+{
+"year": 1909,
+"type": "Expansion",
+"park": "Happy Valley Ground",
+"capacity": 4400,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1924,
+"type": "New ballpark",
+"park": "Causeway Bay Ground",
+"capacity": 20900,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1939,
+"type": "Lights",
+"park": "Causeway Bay Ground",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1952,
+"type": "Expansion",
+"park": "Causeway Bay Ground",
+"capacity": 26300,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1965,
+"type": "Expansion",
+"park": "Causeway Bay Ground",
+"capacity": 30800,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1983,
+"type": "Expansion",
+"park": "Causeway Bay Ground",
+"capacity": 33400,
+"note": "an expanded upper deck"
+},
+{
+"year": 1997,
+"type": "Modernization",
+"park": "Causeway Bay Ground",
+"capacity": 32100,
+"note": "new seats, scoreboard and concourses"
+}
+]
+},
+"422": {
+"kind": "traditional",
+"events": [
+{
+"year": 1901,
+"type": "New ballpark",
+"park": "Glasgow Green",
+"capacity": 3800,
+"note": "first grandstand park: on the common by the Clyde, with washing lines and a high drying-green wall in left",
+"dims": {
+"lines": [315,350,400,430,415,385,360],
+"walls": [12,10,8,8,8,8,8],
+"quirk": "on the common by the Clyde, with washing lines and a high drying-green wall in left"
+}
+},
+{
+"year": 1907,
+"type": "Expansion",
+"park": "Glasgow Green",
+"capacity": 5000,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1911,
+"type": "New ballpark",
+"park": "Clydeside Park",
+"capacity": 23700,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1925,
+"type": "Expansion",
+"park": "Clydeside Park",
+"capacity": 29400,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1946,
+"type": "Lights",
+"park": "Clydeside Park",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1949,
+"type": "Expansion",
+"park": "Clydeside Park",
+"capacity": 34100,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1974,
+"type": "Renovation",
+"park": "Clydeside Park",
+"capacity": 36200,
+"note": "rebuilt in place, same name"
+},
+{
+"year": 1991,
+"type": "Modernization",
+"park": "Clydeside Park",
+"capacity": 34800,
+"note": "new seats, scoreboard and concourses"
+},
+{
+"year": 2007,
+"type": "New ballpark",
+"park": "Broomielaw Park",
+"capacity": 41300,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"441": {
+"kind": "traditional",
+"events": [
+{
+"year": 1903,
+"type": "New ballpark",
+"park": "Eclipse Park",
+"capacity": 4200,
+"note": "first grandstand park: a short walk from the bat works, with a short right field that rewards a pulled ball",
+"dims": {
+"lines": [340,370,405,425,395,355,320],
+"walls": [8,8,8,8,10,12,12],
+"quirk": "a short walk from the bat works, with a short right field that rewards a pulled ball"
+}
+},
+{
+"year": 1909,
+"type": "Expansion",
+"park": "Eclipse Park",
+"capacity": 5500,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1916,
+"type": "New ballpark",
+"park": "Bluegrass Field",
+"capacity": 21400,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1934,
+"type": "Expansion",
+"park": "Bluegrass Field",
+"capacity": 26100,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1940,
+"type": "Lights",
+"park": "Bluegrass Field",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1953,
+"type": "Expansion",
+"park": "Bluegrass Field",
+"capacity": 30500,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1971,
+"type": "New ballpark",
+"park": "Louisville Municipal Stadium",
+"capacity": 43900,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 2000,
+"type": "New ballpark",
+"park": "Falls of the Ohio Park",
+"capacity": 39800,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"442": {
+"kind": "mover",
+"events": [
+{
+"year": 1903,
+"type": "New ballpark",
+"park": "Kyoryuchi Kyujo",
+"capacity": 3900,
+"note": "first grandstand park: beside the old foreign settlement, squeezed between the harbor and the Rokko hills, with the sea wind blowing in from left",
+"dims": {
+"lines": [320,355,390,410,400,375,345],
+"walls": [10,10,8,8,6,6,6],
+"quirk": "beside the old foreign settlement, squeezed between the harbor and the Rokko hills, with the sea wind blowing in from left"
+}
+},
+{
+"year": 1910,
+"type": "Expansion",
+"park": "Kyoryuchi Kyujo",
+"capacity": 5300,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1921,
+"type": "New ballpark",
+"park": "Rokko Field",
+"capacity": 22200,
+"note": "steel and concrete: a new home"
+},
+{
+"year": 1936,
+"type": "Expansion",
+"park": "Rokko Field",
+"capacity": 27000,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1947,
+"type": "Lights",
+"park": "Rokko Field",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1959,
+"type": "New ballpark",
+"park": "Kobe Shimin Kyujo",
+"capacity": 40700,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1972,
+"type": "Expansion",
+"park": "Kobe Shimin Kyujo",
+"capacity": 46500,
+"note": "an expanded upper deck"
+},
+{
+"year": 1995,
+"type": "Renovation",
+"park": "Kobe Shimin Kyujo",
+"capacity": 44800,
+"note": "rebuilt in place, same name"
+},
+{
+"year": 2012,
+"type": "New ballpark",
+"park": "Port Island Park",
+"capacity": 41000,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"_how": "Planned changes to each club's ballpark, by season (open from that season; Sonny enters them in OOTP the offseason before). kind: lifer (one great park kept forever, only expanded and modernized), traditional, mover. See STADIUMS.md."
 }

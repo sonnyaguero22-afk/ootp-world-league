@@ -1,4 +1,4 @@
-# Add the two 1903 clubs to the real save (status: PENDING)
+# Add the two 1903 clubs to the real save (status: DONE 2026-12-18)
 
 Sonny said yes on 2026-12-18 to adding the Louisville Sluggers and Kobe Blue Wave to the real save at 1903-01-15, after a backup and with the same expansion draft rules as 1901.
 
