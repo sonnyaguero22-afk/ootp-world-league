@@ -20,7 +20,7 @@ const REGION = {
   'South and Southeast Asia': ['India', 'Pakistan', 'Bangladesh', 'Sri Lanka', 'Singapore', 'Malaysia', 'Thailand', 'Cambodia', 'Myanmar', 'Vietnam', 'Indonesia', 'Philippines'],
   Africa: ['Egypt', 'Morocco', 'Algeria', 'Tunisia', 'Cape Verde', 'Senegal', 'Ivory Coast', 'Ghana', 'Nigeria', 'DR Congo', 'Uganda', 'Kenya', 'Tanzania', 'South Africa'],
   'Middle East': ['Qatar', 'Saudi Arabia', 'United Arab Emirates', 'Iran', 'Israel'],
-  Oceania: ['Australia', 'New Zealand', 'Guam', 'Fiji'],
+  Oceania: ['Australia', 'New Zealand', 'Guam', 'Fiji', 'Papua New Guinea'],
 };
 const regionOf = Object.fromEntries(Object.entries(REGION).flatMap(([r, l]) => l.map(c => [c, r])));
 const land = (country, city) => { const c = CITY[city] || SAME[country] || country; if (!regionOf[c]) throw new Error(`no region for ${c}`); return c; };

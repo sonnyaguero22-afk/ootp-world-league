@@ -22,7 +22,7 @@ The clubs of 1901 to 1905 came out far too strong: .531 on average in year one, 
 protected only 10 players. Sonny asked for weaker new clubs and, offered a test on a copy first, answered: "Nah I trust you can do it
 right here, we've run too many saves". So set these in the real save, on the wizard's last page, after the backup:
 
-- Number of protected Players: **20**. If 20 is not offered, the nearest value above it, up to 25; otherwise the highest below it.
+- Number of protected Players: **30** (20 in 1907 still gave 72 and 74 wins; the target is 50 to 65). OOTP offers 1 to 38 and more.
 - Auto-protect Players with less than X Pro Service Years: **3**, or the nearest value offered.
 - Limit of Picks from a single Team: **1**. With 1, check that the page still allows at least 35 picks per new club; if not, use 2.
 - "Expanded teams draft first in the Rookie Draft": **on**.

@@ -703,7 +703,7 @@ function notFound() { page('Not found', '', '<p>There is no page here. <a href="
 const CL = D.classics || {}, CLY = Object.keys(CL).map(Number).filter(y => y <= LAST + 1).sort((a, b) => a - b);
 const CLN = 'World Baseball Classic';
 // The name a country played under, where it differs from today's (crest timeline: data/classic-crests.json).
-const CLERA = { THA: [[0, 'Siam'], [1939, 'Thailand']], GHA: [[0, 'Gold Coast'], [1957, 'Ghana']], TPE: [[0, 'Formosa'], [1945, 'Taiwan'], [1981, 'Chinese Taipei']], KOR: [[0, 'Korea'], [1948, 'South Korea']], CZE: [[0, 'Bohemia'], [1920, 'Czechoslovakia'], [1993, 'Czech Republic']], IDN: [[0, 'Dutch East Indies'], [1945, 'Indonesia']] };
+const CLERA = { KSA: [[0, 'Nejd'], [1932, 'Saudi Arabia']], THA: [[0, 'Siam'], [1939, 'Thailand']], GHA: [[0, 'Gold Coast'], [1957, 'Ghana']], TPE: [[0, 'Formosa'], [1945, 'Taiwan'], [1981, 'Chinese Taipei']], KOR: [[0, 'Korea'], [1948, 'South Korea']], CZE: [[0, 'Bohemia'], [1920, 'Czechoslovakia'], [1993, 'Czech Republic']], IDN: [[0, 'Dutch East Indies'], [1945, 'Indonesia']] };
 const CLORD = n => ['', 'first', 'second', 'third', 'fourth', 'fifth', 'sixth', 'seventh', 'eighth', 'ninth', 'tenth'][n] || ORD(n);
 const CLDAY = Math.max(LAST, ...CLY);
 const ntName = (n, y = CLDAY) => { const e = (CLERA[(D.nations[n] || [])[1]] || []).filter(x => x[0] <= y).pop(); return e ? e[1] : natName(n); };

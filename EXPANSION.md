@@ -98,7 +98,7 @@ Generated from `data/expansion-plan.json` by `node expansion.js` (edit the JSON,
 | 2012 | Ushuaia Fueguinos (Tierra del Fuego, often called the southernmost city in the world) | Southern Cone | Kampala Cranes (Uganda's Little League pioneers) | Africa | 226 |
 | 2013 | Victoria Orcas (derby with Vancouver) | Pacific | Bangalore Blasters | Arabian Sea | 228 |
 | 2016 | Tijuana Toros | Mexico | Reykjavík Puffins (the northernmost club) | Western Seas | 230 |
-| 2019 | Quito Cóndores | Andes | Christchurch Keas | Oceania | 232 |
+| 2019 | Quito Cóndores | Andes | Port Moresby Raggianas (the Raggiana bird-of-paradise, the national bird, on the flag) | Oceania | 232 |
 | 2022 | Quebec City Voltigeurs (a Quebec derby with Montreal) | Northeast | Yangon Pagodas | Southeast Asia | 234 |
 | 2025 | Kingston Doctorbirds (Jamaica's national bird) | Caribbean | Tunis Carthaginians (Carthage lies beside the city; an old enemy for Rome) | Mediterranean | 236 |
 | 2028 | Córdoba Serranos | Southern Cone | Praia Mornas (the islands' own music) | Africa | 238 |
@@ -161,7 +161,7 @@ Clubs in each division once all 240 have joined; *italic* clubs are still to com
 | Southeast Asia | Singapore Merlions, Jakarta Komodos, Bangkok Elephants, Manila Typhoons, Saigon Rivermen, Kuala Lumpur Harimau, Surabaya Sharks, Davao Durians, *Cebu Navigators (1998)*, *Phnom Penh Nagas (2005)*, *Hanoi Turtles (2010)*, *Yangon Pagodas (2022)* |
 | Africa | Cape Town Penguins, Accra Black Stars, Lagos Lions, Nairobi Runners, Johannesburg Goldminers, Cairo Pharaohs, Dakar Baobabs, Léopoldville Leopards, Abidjan Lagunaires, *Dar es Salaam Dhows (2007)*, *Kampala Cranes (2012)*, *Praia Mornas (2028)* |
 | Arabian Sea | Doha Pearls, Abu Dhabi Oryx, Dubai Falcons, Riyadh Stallions, Mumbai Monsoon, Calcutta Royal Bengals, Tehran Simurghs, Delhi Rajas, *Dhaka Rickshaws (1970)*, *Karachi Kings (1972)*, *Colombo Cobras (1988)*, *Bangalore Blasters (2013)* |
-| Oceania | Melbourne Aces, Brisbane Bandits, Sydney Blue Sox, Auckland Tuatara, Perth Heat, Adelaide Magpies, Sydney Waratahs, Wellington Gales, *Hagåtña Coconut Crabs (1974)*, *Suva Iguanas (1980)*, *Honolulu Islanders (1993)*, *Christchurch Keas (2019)* |
+| Oceania | Melbourne Aces, Brisbane Bandits, Sydney Blue Sox, Auckland Tuatara, Perth Heat, Adelaide Magpies, Sydney Waratahs, Wellington Gales, *Hagåtña Coconut Crabs (1974)*, *Suva Iguanas (1980)*, *Honolulu Islanders (1993)*, *Port Moresby Raggianas (2019)* |
 
 ## Name changes
 

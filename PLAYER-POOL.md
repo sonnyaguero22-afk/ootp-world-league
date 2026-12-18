@@ -66,6 +66,7 @@ Written by `node origins.js` from the expansion plan (edit the rule there, not t
 | 2005 | Suriname | 2010 |
 | 2007 | Uganda | 2012 |
 | 2011 | Iceland | 2016 |
+| 2014 | Papua New Guinea | 2019 |
 | 2017 | Myanmar | 2022 |
 | 2020 | Jamaica | 2025 |
 | 2020 | Tunisia | 2025 |
