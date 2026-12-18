@@ -1,4 +1,5 @@
 {
-  "1904": ["San Miguelito",145],
+  "1904": ["San Miguelito", 145],
+  "1908": ["Rome", 95],
   "_how": "Host city of each World Baseball Classic, as set in OOTP when the tournament was added (its export leaves the host out): \"year\": [\"city\", OOTP nation id]."
 }
