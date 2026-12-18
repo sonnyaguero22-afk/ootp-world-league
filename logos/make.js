@@ -3316,6 +3316,9 @@ const LOGOS = {
     ${[186, 250, 314].map((x, i) => `<circle cx="${x}" cy="${i === 1 ? 62 : 74}" r="7" fill="${G}" stroke="${K}" stroke-width="3"/>`).join('')}`; } },
 };
 
+// World Baseball Classic country crests.
+Object.assign(LOGOS, require('./nations.js')({ ring, star, baseball, seams, gulfBadge, SERIF, SANS, SHIELD }));
+
 async function main() {
   const only = process.argv.slice(2);
   const names = Object.keys(LOGOS).filter(f => !only.length || only.includes(f));
