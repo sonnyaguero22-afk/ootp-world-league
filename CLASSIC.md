@@ -20,8 +20,8 @@ time and redrawn when the flag changes. Countries not yet independent play too, 
 flag of their own. Check each flag and its dates before drawing it.
 
 - **Timeline**: `data/classic-crests.json` lists each country's crests by year, with the name it plays under (Gold Coast, then Ghana in 1957;
-  Siam, then Thailand in 1939). Drawn in `logos/nations.js` as `logos/png/wbc_<abbr>_<year>.png`; all 32 for 1904 are drawn (December 2026).
-  Draw the next ones before the Classic that needs them: the United States, Venezuela, Nicaragua, Australia and the Philippines change by 1908.
+  Siam, then Thailand in 1939). Drawn in `logos/nations.js` as `logos/png/wbc_<abbr>_<year>.png`; 37 are drawn for 1904 (December 2026), the whole 1904 field among them.
+  Draw the next ones before the Classic that needs them: the United States, Venezuela, Nicaragua, Australia, Panama and the Philippines change by 1908.
 - **Germany in the Nazi years** (Sonny: it is history, so do not leave it off). The 1936 Classic falls under the regime,
   and the crest shows its real emblem, swastika included. Keep it a record, not a decoration: used only for those
   years, never as the country's main crest or on general pages and lists, and its page and `about` note say plainly
