@@ -53,6 +53,15 @@ if (fs.existsSync(gDir)) fs.readdirSync(gDir).filter(f => f.endsWith('.json')).f
   const ts = (D.seasons[g.year] || {}).teams || {};
   const inDiv = g.reg.filter(([, , a, b]) => ts[a] && ts[b] && ts[a].sub === ts[b].sub && ts[a].div === ts[b].div).length;
   D.seasons[g.year] && (D.seasons[g.year].divShare = g.reg.length ? inDiv / g.reg.length : null);
+  // One-game tiebreakers: games between two clubs that had both already played the full schedule
+  // (the length most clubs finished with). [MM-DD, away, home, away runs, home runs].
+  const lens = {}; Object.values(ts).forEach(t => { const k = t.w + t.l; lens[k] = (lens[k] || 0) + 1; });
+  const full = +(Object.entries(lens).sort((x, z) => z[1] - x[1])[0] || [Infinity])[0], played = {}, tb = [];
+  g.reg.slice().sort((x, z) => x[1].localeCompare(z[1]) || x[0] - z[0]).forEach(([, d, a, b, ra, rb]) => {
+    if ((played[a] || 0) >= full && (played[b] || 0) >= full) tb.push([d, a, b, ra, rb]);
+    played[a] = (played[a] || 0) + 1; played[b] = (played[b] || 0) + 1;
+  });
+  if (tb.length) (D.tiebreaks = D.tiebreaks || {})[g.year] = tb;
   // Each club's longest winning and losing streaks: [wins, from, to, losses, from, to] (dates MM-DD).
   const runs = {};
   g.reg.slice().sort((x, z) => x[1].localeCompare(z[1]) || x[0] - z[0]).forEach(([, d, a, b, ra, rb]) => {

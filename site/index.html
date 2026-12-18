@@ -56,7 +56,7 @@ h3{font-size:16px;margin:18px 0 6px}
 .wt th{background:var(--head);text-align:center}
 .wt td.n,.wt th.n{text-align:right;font-variant-numeric:tabular-nums}
 .wt tr.tot td{font-weight:700;background:var(--head)}
-.wt tr.po td{background:var(--win)}
+.wt tr.po td{background:var(--win)}.wt tr.cut td{border-top:3px solid var(--muted)}
 .wt tr.champ td{background:color-mix(in srgb,var(--gold) 22%,var(--soft))}
 .scroll{overflow-x:auto;max-width:100%}
 .lede{font-size:15.5px}
@@ -109,7 +109,7 @@ table.linescore td.n,table.linescore th{min-width:22px;text-align:center}.boxcol
 .tree{display:flex;flex-direction:column;gap:14px;align-items:center;margin:8px 0}.gen{display:flex;gap:14px;flex-wrap:wrap;justify-content:center}.node{border:1px solid var(--line,#ccc);border-radius:6px;padding:6px 12px;text-align:center;background:var(--soft,#f8f9fa)}.node small{display:block;color:#666}
 details summary{cursor:pointer;color:var(--link);margin:6px 0}
 footer{color:var(--muted);font-size:12px;text-align:center;padding:20px}
-@media (max-width:760px){.infobox{float:none;width:auto;margin:0 0 14px}.mp{grid-template-columns:1fr}.search{margin-left:0;width:100%}.search input{width:100%;max-width:none}.see{columns:1}h1{font-size:25px}}
+@media (max-width:760px){.wcr{font-size:12.5px;width:100%}.wt.wcr th,.wt.wcr td{padding:3px 4px}.wcr .tm{white-space:normal}.infobox{float:none;width:auto;margin:0 0 14px}.mp{grid-template-columns:1fr}.search{margin-left:0;width:100%}.search input{width:100%;max-width:none}.see{columns:1}h1{font-size:25px}}
 </style>
 </head>
 <body>
@@ -398,6 +398,30 @@ function standings(y) {
     }).join('')}</div>`;
   }).join('') + `<p class="muted" style="font-size:12.5px">Green: reached the postseason. Gold: won the championship.</p>`;
 }
+// The wild card race in each sub-league: every club that did not win its division, by record, with games
+// behind the last spot (a plus sign is games clear of the first club to miss out), then the tiebreaker games.
+function wildCards(y) {
+  const s = D.seasons[y].teams, gap = (a, b) => ((s[a].w - s[b].w) + (s[b].l - s[a].l)) / 2, half = x => x.toFixed(1).replace('.0', '');
+  const wc = Object.keys(s).filter(id => s[id].po && s[id].pos !== 1), tb = D.tiebreaks?.[y] || [];
+  const same = (a, b) => s[a].sub === s[b].sub && s[a].div === s[b].div;
+  const games = tb.map(([d, a, b, ra, rb]) => ({ d, w: ra > rb ? a : b, l: ra > rb ? b : a, hi: Math.max(ra, rb), lo: Math.min(ra, rb) }));
+  // A game is for the division title if its winner took the division, or went on to the game that settled it.
+  const forDiv = (g, i) => same(g.w, g.l) && (s[g.w].pos === 1 || games.slice(i + 1).some(h => same(h.w, h.l) && s[h.w].pos === 1 && h.l === g.w));
+  const tbList = sub => { const gs = games.map((g, i) => [g, forDiv(g, i)]).filter(([g]) => s[g.w].sub === sub);
+    return gs.length ? `<p style="margin:8px 0 2px"><b>Tiebreaker games</b></p><ul style="margin-top:2px">${gs.map(([g, dv]) => `<li><span class="muted">${dateStr(y + '-' + g.d).replace(/, \d+$/, '')}:</span> ${tsLink(g.w, y)} ${g.hi}, ${tsLink(g.l, y)} ${g.lo} <span class="muted">(${dv ? `${dLink(s[g.w].sub, s[g.w].div, 0)} title` : 'wild card'})</span></li>`).join('')}</ul>` : ''; };
+  const cols = h => `<div class="cols" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr))">${h}</div>`;
+  if (!wc.length) return `<p>There were no wild cards in ${y}: only division winners reached the postseason.</p>` + (games.length ? cols(Object.entries(D.subs).map(([k]) => `<div>${tbList(+k)}</div>`).join('')) : '');
+  return cols(Object.entries(D.subs).map(([k, name]) => {
+    const sub = +k, ids = Object.keys(s).filter(id => s[id].sub === sub && s[id].pos !== 1)
+      .sort((a, b) => winPct(b, y) - winPct(a, y) || s[b].po - s[a].po || (s[b].rs - s[b].ra) - (s[a].rs - s[a].ra));
+    const inn = ids.filter(id => s[id].po), out = ids.filter(id => !s[id].po);
+    if (!inn.length) return '';
+    const last = inn[inn.length - 1], near = out.filter((id, i) => i < 10 && (i < 4 || gap(last, id) <= 5));
+    const row = (id, i) => { const t = s[id], g = t.po ? gap(id, out[0]) : gap(last, id);
+      return tr([[i + 1], `${tsLink(id, y)} <span class="muted">${ORD(t.pos)}, ${dLink(sub, t.div, 0)}</span>`, [t.w], [t.l], [pct(winPct(id, y))], [t.po ? (g > 0 ? '+' + half(g) : '—') : g > 0 ? half(g) : '—']], (t.champ ? 'champ' : t.po ? 'po' : '') + (id === near[0] ? ' cut' : '')); };
+    return `<div><h3>${subLogo(sub, 30)} ${subLink(sub)}</h3>${table(['#', 'Club', 'W', 'L', 'Pct', 'GB'], [...inn, ...near].map(row), "wcr")}${tbList(sub)}</div>`;
+  }).join('')) + `<p class="muted" style="font-size:12.5px">Clubs that did not win their division. Above the line: wild cards, with games ahead of the first club to miss out. Below it: games behind the last spot. Records include tiebreaker games. Gold: won the championship.</p>`;
+}
 function bracket(y) {
   const p = D.playoffs[y];
   if (!p) {
@@ -453,9 +477,10 @@ function season(y) {
   ]);
   const nav = `<p class="muted">${idx > 0 ? `← <a href="#season-${YEARS[idx - 1]}">${YEARS[idx - 1]} season</a>` : ''}${idx < YEARS.length - 1 ? ` · <a href="#season-${YEARS[idx + 1]}">${YEARS[idx + 1]} season</a> →` : ''}</p>`;
   page(`${y} ${D.league.name} season`, `From the ${LG} encyclopedia`, ib + `<p class="lede">${lede}</p>` + nav + worldBox(y)
-    + toc([['sl', 'Storylines'], ['st', 'Standings'], ['ps', 'Postseason'], ['aw', 'Awards'], ['ld', 'League leaders'], ['tr', 'Trades'], Object.entries(D.died || {}).some(([id, d]) => +d.slice(0, 4) === y && notableDead(id)) && ['de', 'Deaths']].filter(Boolean))
+    + toc([['sl', 'Storylines'], ['st', 'Standings'], ['wc', 'Wild card races'], ['ps', 'Postseason'], ['aw', 'Awards'], ['ld', 'League leaders'], ['tr', 'Trades'], Object.entries(D.died || {}).some(([id, d]) => +d.slice(0, 4) === y && notableDead(id)) && ['de', 'Deaths']].filter(Boolean))
     + h2('sl', 'Storylines') + seasonStories(y) + `<p class="muted" style="font-size:12.5px"><a href="#storylines">All-time storylines</a></p>`
     + h2('st', 'Standings') + standings(y)
+    + h2('wc', 'Wild card races') + wildCards(y)
     + h2('ps', 'Postseason') + (D.playoffs[y] ? bracketTree(y) + `<p><b><a href="#postseason-${y}">${y} postseason: every series, game and box score »</a></b></p>` : bracket(y))
     + h2('aw', 'Awards') + awardTable(y)
     + h2('ld', 'League leaders') + `<h3>Batting</h3>${leaderBoxes(y, BATSEASONS, BATSTATS, qualB, g)}<h3>Pitching</h3>${leaderBoxes(y, PITSEASONS, PITSTATS, qualP, g)}<p class="muted" style="font-size:12.5px">Rate stats need ${(3.1 * g).toFixed(0)} plate appearances or ${g} innings.</p>`
