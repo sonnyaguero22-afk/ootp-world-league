@@ -1,5 +1,5 @@
 {
-"_about": "Real Major League Baseball, per team per game, for the era check (era.js): [home runs, strikeouts, runs, batting average]. Summed from the Lahman Baseball Database's Teams table (SABR, CC BY-SA 3.0; github.com/chadwickbureau/baseballdatabank), every major league each year, 1871-2021. Extend it when the sim nears 2021.",
+"_about": "Real Major League Baseball, per team per game, for the era check (era.js): [home runs, strikeouts, runs, batting average]. 1871-2021 summed from the Lahman Baseball Database's Teams table (SABR, CC BY-SA 3.0; github.com/chadwickbureau/baseballdatabank), every major league each year, strikeouts over the teams that have them (some early leagues have none); 2022-2026 from Baseball-Reference's league averages. Lahman is kept for the earlier years because it leaves out the Negro Leagues, which Baseball-Reference now counts from 1920 to 1948, and OOTP's historical totals follow the white major leagues (the SBL matched Lahman's 1884 strikeouts, 4.53 a game to 4.83, against Baseball-Reference's 1.41). Add each new MLB season.",
 "years": {
 "1871": [0.19, 0.69, 10.47, 0.287],
 "1872": [0.1, 0.72, 9.26, 0.285],
@@ -41,8 +41,8 @@
 "1908": [0.11, 3.65, 3.39, 0.239],
 "1909": [0.1, 3.78, 3.55, 0.244],
 "1910": [0.14, 3.87, 3.84, 0.249],
-"1911": [0.21, 1.94, 4.51, 0.266],
-"1912": [0.18, 1.88, 4.53, 0.269],
+"1911": [0.21, 3.85, 4.51, 0.266],
+"1912": [0.18, 3.77, 4.53, 0.269],
 "1913": [0.19, 3.76, 4.04, 0.259],
 "1914": [0.19, 3.97, 3.86, 0.254],
 "1915": [0.17, 3.8, 3.81, 0.25],
@@ -151,6 +151,11 @@
 "2018": [1.15, 8.48, 4.45, 0.248],
 "2019": [1.39, 8.81, 4.83, 0.252],
 "2020": [1.28, 8.68, 4.65, 0.245],
-"2021": [1.22, 8.68, 4.53, 0.244]
+"2021": [1.22, 8.68, 4.53, 0.244],
+"2022": [1.07, 8.4, 4.28, 0.243],
+"2023": [1.21, 8.61, 4.62, 0.248],
+"2024": [1.12, 8.48, 4.39, 0.243],
+"2025": [1.16, 8.36, 4.45, 0.245],
+"2026": [1.15, 8.38, 4.48, 0.244]
 }
 }
