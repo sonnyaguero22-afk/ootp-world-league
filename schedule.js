@@ -1,7 +1,7 @@
 // Builds an OOTP custom schedule file (.lsdl) for the SBL from its league structure.
 //
 //   node schedule.js --plan --year 1898 [--start 04-05]     the season as data/expansion-plan.json has it
-//   node schedule.js --year 1896 --games 98 --div 12 [--inter 0] [--start 04-15] [--seed N] [--rest N]
+//   node schedule.js --year 1896 --games 98 --div 12 [--inter 0] [--start 04-15] [--seed N] [--rest N] [--league-inter 1]
 //                    [--structure file.json] [--data data/sbl.json] [--out file.lsdl]
 //   node schedule.js --what-if          division-size and season-length table, writes nothing
 //
@@ -9,6 +9,7 @@
 // --div     games against each division rival, or a share of the season such as 60% (smaller divisions
 //           then meet each rival more often, up to --max-rival 18); some rivals meet once more so the
 //           numbers come out even
+// --league-inter  the league's interleague setting in OOTP (default 1, the SBL's); the file must match it
 // --inter   series (3 games) against each club of one paired division in the other sub-league;
 //           the pairing rotates every year (Northeast meets Japan one year, East Asia the next)
 // The rest of each club's games are 3-game series against clubs of its own sub-league outside its
@@ -85,6 +86,9 @@ const perRival = divShare ? 0 : Number(divArg);
 const maxRival = Number(args['max-rival'] || 18);
 const rest = Number(args.rest || (G >= 140 ? 3 : 2));   // series between off days
 const interSeries = Number(args.inter ?? planInter ?? 0);
+// The file's interleague flag must match the league's own setting in OOTP (leagues.csv rules_schedule_inter_league),
+// or OOTP refuses the import. The SBL has it on (1) even while it plays no interleague games.
+const leagueInter = Number(args['league-inter'] ?? 1);
 const seed = Number(args.seed || year);
 const [startM, startD] = String(args.start || '04-15').split('-').map(Number);
 
@@ -301,11 +305,11 @@ console.log(`  ${fmt(start)} to ${fmt(end)}, All-Star game ${fmt(new Date(start.
 console.log(`  home games per club ${homeMin} to ${homeMax}`);
 
 // ---------- file ----------
-const type = 'IL' + (interSeries ? 'Y' : 'N') + '_BGN_G' + G + '_' +
+const type = 'IL' + (leagueInter ? 'Y' : 'N') + '_BGN_G' + G + '_' +
   structure.map((s, si) => `SL${si + 1}_` + s.divs.map((d, di) => `D${di + 1}_T${d.teams.length}`).join('_')).join('_') + '_C_';
 const xml = [
   '<?xml version="1.0" encoding="ISO-8859-1"?>',
-  `<SCHEDULE type="${type}" inter_league="${interSeries ? 1 : 0}" balanced_games="0" games_per_team="${G}" ` +
+  `<SCHEDULE type="${type}" inter_league="${leagueInter}" balanced_games="0" games_per_team="${G}" ` +
     `start_day_of_week="${start.getUTCDay() + 1}" start_month="${startM}" start_day="${startD}" allstar_game_day="${allstarDay}">`,
   '<GAMES>',
   ...out.sort((x, y) => x[0] - y[0] || x[3] - y[3]).map(([d, t, a, h]) => `<Game day="${d}" time="${t}" away="${a}" home="${h}" />`),
