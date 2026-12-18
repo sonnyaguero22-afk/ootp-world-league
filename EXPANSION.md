@@ -3,7 +3,7 @@
 Generated from `data/expansion-plan.json` by `node expansion.js` (edit the JSON, not this page). Agreed with Sonny December 2026, cities and nicknames included; grown from 200 to 240 clubs the same month, to reach the places still missing (Russia among them) without dropping any planned club.
 
 - **Pace:** 140 new clubs in pairs, one for the Americas and one for the World, from 1901 to 2030: 100 clubs at first, 120 by 1913, 144 by 1938, 180 at the 1969 realignment, 214 by 1998, 240 in 2030. The pairs meant for 1897 and 1899 join with 1901's, so the New Century wave is six clubs. No expansion during the Great War (1914-19), the early Depression or the Second World War (1939-47); a postwar boom as in the majors.
-- **Divisions:** always 20. New clubs join today's divisions until **1969**, when the league is redrawn once, as the majors were that year: the seven US and Canada divisions become six, South America splits into the Andes and the Southern Cone, the Gulf clubs and India form the Arabian Sea division, Cairo joins Africa, and Iberia takes in Bordeaux as Western Seas, later with Algiers, Reykjavík and Praia. Every division ends with 12 clubs.
+- **Divisions:** always 20. New clubs join today's divisions until **1969**, when the league is redrawn once, as the majors were that year: the seven US and Canada divisions become six, South America splits into the Andes and the Southern Cone, the Gulf clubs and India form the Arabian Sea division, Cairo joins Africa, and Iberia takes in Bordeaux as Western Seas, later with Algiers, Reykjavík and Praia. Eight clubs join that year, so every division starts it with 8 to 10 clubs, and every one ends with 12.
 - **Playoffs:** 10 division winners and 6 wild cards per sub-league stay as they are.
 - **Seasons:** growing as the majors did, to 154 games from 1904 and 162 from 1961 (table below). Each year's schedule comes from `node schedule.js --plan --year Y`, which reads this plan: about 60% of games in the division until 1969 (smaller divisions play each rival more often, up to 18 games), 70% after it. Americas against World games are not in the plan yet: the playoffs and the All-Star Game are the global stage until Sonny decides otherwise.
 - **Each new club needs, in the offseason before its first season:** the club added in OOTP (Commissioner Mode), its AAA, AA and A farm clubs in its own region, a ballpark of its era (named in the local language, added to `data/stadium-plan.json`), a logo in its regional style, and a new schedule file. Farm clubs, park names and logos are planned a wave or two ahead, not all now.
@@ -51,7 +51,7 @@ Generated from `data/expansion-plan.json` by `node expansion.js` (edit the JSON,
 | 1929 | Newark Peppers | Mid-Atlantic | Peking Phoenix (Beijing) | East Asia | 138 |
 | **Depression years** | | | | | |
 | 1934 | Veracruz Jarochos | Mexico | Calcutta Royal Bengals (Kolkata) | Southeast Asia | 140 |
-| 1936 | Dayton Aviators (home of the Wright brothers) | Great Lakes | Shizuoka Fujiyamas | Japan | 142 |
+| 1936 | Santiago de los Caballeros Cibaeños | Mexico | Shizuoka Fujiyamas | Japan | 142 |
 | 1938 | Bogotá Libertadores | South America | Saigon Rivermen (Ho Chi Minh City from 1976) | Southeast Asia | 144 |
 | **Postwar boom** | | | | | |
 | 1948 | Fort Worth Cats (a rival for Dallas) | Texas | Nagoya Shachi (the golden shachihoko of Nagoya Castle) | Japan | 146 |
@@ -60,29 +60,29 @@ Generated from `data/expansion-plan.json` by `node expansion.js` (edit the JSON,
 | 1952 | Oakland Acorns (Bay Bridge derby with San Francisco) | Pacific | Casablanca Atlas | Africa | 152 |
 | 1953 | Guatemala City Quetzales | Caribbean | Tel Aviv Sabras | Mediterranean | 154 |
 | 1954 | Ponce Caciques (derby with San Juan) | Caribbean | Kuala Lumpur Harimau | Southeast Asia | 156 |
-| 1955 | Calgary Broncs (the Stampede city) | Pacific | Matsuyama Mandarins (Ehime mikan country) | Japan | 158 |
+| 1955 | Calgary Broncs (the Stampede city) | Pacific | Surabaya Sharks | Southeast Asia | 158 |
 | 1956 | Denver Grizzlies | Heartland | Copenhagen Vikings | Central Europe | 160 |
 | 1957 | Mazatlán Faroleros (the lighthouse on Cerro del Crestón) | Mexico | Davao Durians | Southeast Asia | 162 |
 | 1958 | Lima Incas | South America | Wellington Gales | Oceania | 164 |
-| 1960 | Birmingham Barons | Southeast | Delhi Rajas (an Indian derby with Mumbai and Calcutta) | Southeast Asia | 166 |
+| 1960 | Valencia Navegantes | Caribbean | Delhi Rajas (an Indian derby with Mumbai and Calcutta) | Southeast Asia | 166 |
 | 1961 | Phoenix Firebirds (first season of 162 games) | Texas | Hiroshima Carp | Japan | 168 |
-| 1962 | Jacksonville Suns | Southeast | Léopoldville Leopards (Kinshasa from 1966) | Africa | 170 |
+| 1962 | Porto Alegre Farrapos | South America | Léopoldville Leopards (Kinshasa from 1966) | Africa | 170 |
 | 1963 | Tucson Saguaros | Texas | Abidjan Lagunaires (the lagoon city) | Africa | 172 |
-| 1964 | Culiacán Tomateros | Mexico | Turin Bulls (derby with Milan) | Mediterranean | 174 |
-| 1966 | Columbus Clippers (Ohio derby with Cincinnati and Cleveland) | Great Lakes | Kaohsiung Whales | East Asia | 176 |
-| 1967 | Savannah Privateers | Southeast | Algiers Fennecs (the desert fox, Algeria's national animal) | Iberia | 178 |
-| 1969 | Salt Lake City Trappers (joins in the realignment year) | Southwest | Stockholm Crowns (joins in the realignment year) | Central Europe | 180 |
+| 1969 | Rosario Canallas | Southern Cone | Turin Bulls (derby with Milan) | Mediterranean | 180 |
+| 1969 | Barquisimeto Crepusculares (the City of Twilights) | Andes | Kaohsiung Whales | East Asia | 180 |
+| 1969 | Medellín Paisas (derby with Bogotá) | Andes | Algiers Fennecs (the desert fox, Algeria's national animal) | Western Seas | 180 |
+| 1969 | Belo Horizonte Mineiros | Southern Cone | Stockholm Crowns | Central Europe | 180 |
 | 1970 | Chattanooga Choo-Choos | Heartland | Dhaka Rickshaws (Dacca, East Pakistan; Bangladesh from 1971, spelled Dhaka from 1982) | Arabian Sea | 182 |
-| 1972 | Rosario Canallas | Southern Cone | Karachi Kings | Arabian Sea | 184 |
-| 1974 | Barquisimeto Crepusculares (the City of Twilights) | Andes | Hagåtña Coconut Crabs (Guam) | Oceania | 186 |
-| 1975 | Medellín Paisas (derby with Bogotá) | Andes | Bilbao Ironmen | Western Seas | 188 |
+| 1972 | Culiacán Tomateros | Mexico | Karachi Kings | Arabian Sea | 184 |
+| 1974 | Columbus Clippers (Ohio derby with Cincinnati and Cleveland) | Great Lakes | Hagåtña Coconut Crabs (Guam) | Oceania | 186 |
+| 1975 | Savannah Privateers | Atlantic Coast | Bilbao Ironmen | Western Seas | 188 |
 | **New markets** | | | | | |
-| 1977 | Tulsa Drillers (Oklahoma derby) | Heartland | Surabaya Sharks | Southeast Asia | 190 |
-| 1979 | Porto Alegre Farrapos | Southern Cone | Paris Gargoyles (derby with the Musketeers) | Atlantic Europe | 192 |
-| 1980 | Belo Horizonte Mineiros | Southern Cone | Suva Iguanas (the Fiji crested iguana) | Oceania | 194 |
-| 1982 | Santiago de los Caballeros Cibaeños | Caribbean | Daegu Thunder | East Asia | 196 |
+| 1977 | Tulsa Drillers (Oklahoma derby) | Heartland | Matsuyama Mandarins (Ehime mikan country) | Japan | 190 |
+| 1979 | Jacksonville Suns | Atlantic Coast | Paris Gargoyles (derby with the Musketeers) | Atlantic Europe | 192 |
+| 1980 | Salt Lake City Trappers | Southwest | Suva Iguanas (the Fiji crested iguana) | Oceania | 194 |
+| 1982 | Toledo Mud Hens (the most famous name in the minor leagues; rivals in Detroit and Cleveland) | Great Lakes | Daegu Thunder | East Asia | 196 |
 | 1984 | Halifax Bluenoses (the Bluenose schooner) | Northeast | Chengdu Pandas | East Asia | 198 |
-| 1985 | Valencia Navegantes | Andes | Lyon Canuts (derby with Marseille) | Mediterranean | 200 |
+| 1985 | Birmingham Barons | Heartland | Lyon Canuts (derby with Marseille) | Mediterranean | 200 |
 | 1988 | Asunción Guaraníes | Southern Cone | Colombo Cobras | Arabian Sea | 202 |
 | 1990 | Willemstad Flamingos (Curaçao, a cradle of big-league talent; Netherlands Antilles until 2010) | Caribbean | Moscow Cosmonauts (the Soviets take up baseball for the Olympics; Russia from 1992) | Central Europe | 204 |
 | 1991 | Ottawa Lynx | Northeast | Budapest Hussars (after the Iron Curtain falls) | Central Europe | 206 |
@@ -138,15 +138,15 @@ Clubs in each division once all 240 have joined; *italic* clubs are still to com
 | Division | Clubs |
 |---|---|
 | Northeast | New York Yankees, Philadelphia Phillies, Montreal Expos, Boston Red Sox, Toronto Blue Jays, Brooklyn Robins (first the Brooklyn Bridegrooms), Buffalo Bisons, Rochester Lilacs, Newark Peppers, *Halifax Bluenoses (1984)*, *Ottawa Lynx (1991)*, *Quebec City Voltigeurs (2022)* |
-| Great Lakes | Detroit Tigers, Chicago White Sox, Pittsburgh Pirates, Milwaukee Brewers, Cleveland Guardians, Indianapolis Racers, Minnesota Twins, Cincinnati Reds (first the Cincinnati Red Stockings), Winnipeg Grain Kings, Chicago Whales, Dayton Aviators, Columbus Clippers |
-| Heartland | St. Louis Cardinals, Omaha Storm Chasers, Kansas City Royals, Nashville Sounds, New Orleans Pelicans, Oklahoma City Comets, Louisville Sluggers, Memphis Chicks, Little Rock Pinnacles, Birmingham Barons, *Chattanooga Choo-Choos (1970)*, *Tulsa Drillers (1977)* |
-| Atlantic Coast | Washington Nationals, Raleigh Oaks, Charlotte Knights, Baltimore Orioles, Richmond Flying Squirrels, Miami Marlins, Tampa Bay Rays, Atlanta Braves, Charleston Palmettos, Jacksonville Suns, Savannah Privateers, *Orlando Manatees (1993)* |
-| Southwest | Austin Bats, Dallas Rangers, Houston Astros, San Antonio Missions, Fort Worth Cats, Denver Grizzlies, Phoenix Firebirds, Tucson Saguaros, Salt Lake City Trappers, *Albuquerque Roadrunners (1996)*, *Las Vegas High Rollers (1998)*, *El Paso Chihuahuas (2007)* |
+| Great Lakes | Detroit Tigers, Chicago White Sox, Pittsburgh Pirates, Milwaukee Brewers, Cleveland Guardians, Indianapolis Racers, Minnesota Twins, Cincinnati Reds (first the Cincinnati Red Stockings), Winnipeg Grain Kings, Chicago Whales, *Columbus Clippers (1974)*, *Toledo Mud Hens (1982)* |
+| Heartland | St. Louis Cardinals, Omaha Storm Chasers, Kansas City Royals, Nashville Sounds, New Orleans Pelicans, Oklahoma City Comets, Louisville Sluggers, Memphis Chicks, Little Rock Pinnacles, *Chattanooga Choo-Choos (1970)*, *Tulsa Drillers (1977)*, *Birmingham Barons (1985)* |
+| Atlantic Coast | Washington Nationals, Raleigh Oaks, Charlotte Knights, Baltimore Orioles, Richmond Flying Squirrels, Miami Marlins, Tampa Bay Rays, Atlanta Braves, Charleston Palmettos, *Savannah Privateers (1975)*, *Jacksonville Suns (1979)*, *Orlando Manatees (1993)* |
+| Southwest | Austin Bats, Dallas Rangers, Houston Astros, San Antonio Missions, Fort Worth Cats, Denver Grizzlies, Phoenix Firebirds, Tucson Saguaros, *Salt Lake City Trappers (1980)*, *Albuquerque Roadrunners (1996)*, *Las Vegas High Rollers (1998)*, *El Paso Chihuahuas (2007)* |
 | Pacific | Seattle Mariners, Vancouver Canadians, Los Angeles Dodgers, San Diego Padres, San Francisco Giants, Hollywood Stars, Portland Beavers, Edmonton Klondikers, Oakland Acorns, Calgary Broncs, *Victoria Orcas (2013)*, *Sacramento Solons (2030)* |
-| Mexico | Torreón Algodoneros, Hermosillo Naranjeros, Guadalajara Mariachis, Mexico City Diablos Rojos, Monterrey Sultanes, Puebla Pericos, Chihuahua Revolucionarios, Veracruz Jarochos, Mérida Henequeneros, Mazatlán Faroleros, Culiacán Tomateros, *Tijuana Toros (2016)* |
-| Caribbean | Panama City Canaleros, San Juan Senadores, Havana Industriales, Managua Volcanes, Santo Domingo Tigres, Havana Almendares Alacranes, Guatemala City Quetzales, Ponce Caciques, *Santiago de los Caballeros Cibaeños (1982)*, *Willemstad Flamingos (1990)*, *San Pedro de Macorís Estrellas (2001)*, *Kingston Doctorbirds (2025)* |
-| Andes | Caracas Leones, Barranquilla Caimanes, Maracaibo Águilas, Bogotá Libertadores, Lima Incas, *Barquisimeto Crepusculares (1974)*, *Medellín Paisas (1975)*, *Valencia Navegantes (1985)*, *Guayaquil Astilleros (1995)*, *La Paz Alturas (2005)*, *Paramaribo Toucans (2010)*, *Quito Cóndores (2019)* |
-| Southern Cone | Buenos Aires Gauchos, São Paulo Jaguares, Rio de Janeiro Cariocas, Montevideo Charrúas, Santiago Huasos, *Rosario Canallas (1972)*, *Porto Alegre Farrapos (1979)*, *Belo Horizonte Mineiros (1980)*, *Asunción Guaraníes (1988)*, *Curitiba Pinheiros (2004)*, *Ushuaia Fueguinos (2012)*, *Córdoba Serranos (2028)* |
+| Mexico | Torreón Algodoneros, Hermosillo Naranjeros, Guadalajara Mariachis, Mexico City Diablos Rojos, Monterrey Sultanes, Puebla Pericos, Chihuahua Revolucionarios, Veracruz Jarochos, Mérida Henequeneros, Mazatlán Faroleros, *Culiacán Tomateros (1972)*, *Tijuana Toros (2016)* |
+| Caribbean | Panama City Canaleros, San Juan Senadores, Havana Industriales, Managua Volcanes, Santo Domingo Tigres, Havana Almendares Alacranes, Santiago de los Caballeros Cibaeños, Guatemala City Quetzales, Ponce Caciques, *Willemstad Flamingos (1990)*, *San Pedro de Macorís Estrellas (2001)*, *Kingston Doctorbirds (2025)* |
+| Andes | Caracas Leones, Barranquilla Caimanes, Maracaibo Águilas, Bogotá Libertadores, Lima Incas, Valencia Navegantes, Barquisimeto Crepusculares, Medellín Paisas, *Guayaquil Astilleros (1995)*, *La Paz Alturas (2005)*, *Paramaribo Toucans (2010)*, *Quito Cóndores (2019)* |
+| Southern Cone | Buenos Aires Gauchos, São Paulo Jaguares, Rio de Janeiro Cariocas, Montevideo Charrúas, Santiago Huasos, Porto Alegre Farrapos, Rosario Canallas, Belo Horizonte Mineiros, *Asunción Guaraníes (1988)*, *Curitiba Pinheiros (2004)*, *Ushuaia Fueguinos (2012)*, *Córdoba Serranos (2028)* |
 
 ### World
 
@@ -156,9 +156,9 @@ Clubs in each division once all 240 have joined; *italic* clubs are still to com
 | Atlantic Europe | Manchester Bees, Dublin Shamrocks, London Monarchs, Paris Musketeers, Amsterdam Ajax, Glasgow Thistles, Edinburgh Unicorns, London Ravens, Cologne Heinzels, Liverpool Liverbirds, *Paris Gargoyles (1979)*, *Brussels Atoms (2001)* |
 | Central Europe | Zurich Gnomes, Munich Monks, Prague Golems, Berlin Bears, Vienna Waltz (first the Vienna Emperors), Hamburg Hanseatics, St. Petersburg Horsemen, Copenhagen Vikings, Stockholm Crowns, *Moscow Cosmonauts (1990)*, *Budapest Hussars (1991)*, *Warsaw Sirens (1995)* |
 | Mediterranean | Athens Olympians, Milan Vipers, Naples Vesuvians, Rome Gladiators, Marseille Corsairs, Istanbul Janissaries (first the Constantinople Janissaries), Rome Eagles, Belgrade Wolves, Tel Aviv Sabras, Turin Bulls, *Lyon Canuts (1985)*, *Tunis Carthaginians (2025)* |
-| Japan | Yokohama BayStars, Tokyo Swallows, Fukuoka Hawks, Sapporo Fighters, Osaka Buffaloes, Kobe Blue Wave, Tokyo Kyojin, Shizuoka Fujiyamas, Nagoya Shachi, Matsuyama Mandarins, Hiroshima Carp, *Sendai Crescents (2030)* |
+| Japan | Yokohama BayStars, Tokyo Swallows, Fukuoka Hawks, Sapporo Fighters, Osaka Buffaloes, Kobe Blue Wave, Tokyo Kyojin, Shizuoka Fujiyamas, Nagoya Shachi, Hiroshima Carp, *Matsuyama Mandarins (1977)*, *Sendai Crescents (2030)* |
 | East Asia | Pyongyang Supreme Leaders, Busan Seagulls, Shanghai Dragons, Taipei Brothers, Seoul Heroes, Hong Kong Junks, Peking Phoenix, Kaohsiung Whales, *Daegu Thunder (1982)*, *Chengdu Pandas (1984)*, *Ulaanbaatar Khans (1996)*, *Guangzhou Rams (2004)* |
-| Southeast Asia | Singapore Merlions, Jakarta Komodos, Bangkok Elephants, Manila Typhoons, Saigon Rivermen, Kuala Lumpur Harimau, Davao Durians, *Surabaya Sharks (1977)*, *Cebu Navigators (1998)*, *Phnom Penh Nagas (2005)*, *Hanoi Turtles (2010)*, *Yangon Pagodas (2022)* |
+| Southeast Asia | Singapore Merlions, Jakarta Komodos, Bangkok Elephants, Manila Typhoons, Saigon Rivermen, Kuala Lumpur Harimau, Surabaya Sharks, Davao Durians, *Cebu Navigators (1998)*, *Phnom Penh Nagas (2005)*, *Hanoi Turtles (2010)*, *Yangon Pagodas (2022)* |
 | Africa | Cape Town Penguins, Accra Black Stars, Lagos Lions, Nairobi Runners, Johannesburg Goldminers, Cairo Pharaohs, Dakar Baobabs, Casablanca Atlas, Léopoldville Leopards, Abidjan Lagunaires, *Dar es Salaam Dhows (2007)*, *Kampala Cranes (2012)* |
 | Arabian Sea | Doha Pearls, Abu Dhabi Oryx, Dubai Falcons, Riyadh Stallions, Mumbai Monsoon, Calcutta Royal Bengals, Tehran Simurghs, Delhi Rajas, *Dhaka Rickshaws (1970)*, *Karachi Kings (1972)*, *Colombo Cobras (1988)*, *Bangalore Blasters (2013)* |
 | Oceania | Melbourne Aces, Brisbane Bandits, Sydney Blue Sox, Auckland Tuatara, Perth Heat, Adelaide Magpies, Sydney Waratahs, Wellington Gales, *Hagåtña Coconut Crabs (1974)*, *Suva Iguanas (1980)*, *Honolulu Islanders (1993)*, *Christchurch Keas (2019)* |

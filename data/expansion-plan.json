@@ -1,5 +1,5 @@
 {
- "about": "SBL expansion plan, agreed with Sonny December 2026, cities and nicknames included: 140 new clubs in pairs (one Americas, one World), 1901-2030, 20 divisions kept throughout and redrawn once in the 1969 realignment so each ends with 12 clubs (the plan grew from 200 to 240 in December 2026, Sonny: to be all inclusive; then 11 swaps the same month, fewer Spanish clubs and more Canada, Germany and far-off places: each swapped-in club names the one it replaced; Iberia becomes Western Seas in 1969). div is the division a club joins (today's numbering before 1969); divFrom1969 its division after the realignment. park is the kind of ballpark it opens in; names, capacities, farm clubs and logos are set when its wave comes.",
+ "about": "SBL expansion plan, agreed with Sonny December 2026, cities and nicknames included: 140 new clubs in pairs (one Americas, one World), 1901-2030, 20 divisions kept throughout and redrawn once in the 1969 realignment so each ends with 12 clubs (the plan grew from 200 to 240 in December 2026, Sonny: to be all inclusive; then 11 swaps the same month, fewer Spanish clubs and more Canada, Germany and far-off places: each swapped-in club names the one it replaced; Iberia becomes Western Seas in 1969). div is the division a club joins (today's numbering before 1969); divFrom1969 its division after the realignment. park is the kind of ballpark it opens in; names, capacities, farm clubs and logos are set when its wave comes. Balanced December 2026 (Sonny): some clubs traded the years they join and eight join in 1969 together, so every division starts the realignment with 8 to 10 clubs; the Toledo Mud Hens took the place of the Dayton Aviators. Before Toledo joins in 1982, move Cleveland's farm club, the Toledo Glassblowers.",
  "seasons": [
   {
    "year": 1895,
@@ -1830,15 +1830,13 @@
    "era": "Depression years",
    "clubs": [
     {
-     "city": "Dayton",
-     "nick": "Aviators",
-     "country": "United States",
+     "city": "Santiago de los Caballeros",
+     "nick": "Cibaeños",
+     "country": "Dominican Republic",
      "sub": 0,
-     "div": 1,
-     "divFrom1969": 1,
-     "park": "concrete (lights from opening)",
-     "note": "home of the Wright brothers",
-     "added": "240-club plan"
+     "div": 7,
+     "divFrom1969": 7,
+     "park": "concrete (lights from opening)"
     },
     {
      "city": "Shizuoka",
@@ -2048,15 +2046,13 @@
      "added": "240-club plan"
     },
     {
-     "city": "Matsuyama",
-     "nick": "Mandarins",
-     "country": "Japan",
+     "city": "Surabaya",
+     "nick": "Sharks",
+     "country": "Indonesia",
      "sub": 1,
-     "div": 4,
-     "divFrom1969": 4,
-     "park": "municipal stadium",
-     "note": "Ehime mikan country",
-     "added": "240-club plan"
+     "div": 6,
+     "divFrom1969": 6,
+     "park": "municipal stadium"
     }
    ]
   },
@@ -2140,12 +2136,12 @@
    "era": "Postwar boom",
    "clubs": [
     {
-     "city": "Birmingham",
-     "nick": "Barons",
-     "country": "United States",
+     "city": "Valencia",
+     "nick": "Navegantes",
+     "country": "Venezuela",
      "sub": 0,
-     "div": 4,
-     "divFrom1969": 2,
+     "div": 8,
+     "divFrom1969": 8,
      "park": "municipal stadium"
     },
     {
@@ -2190,12 +2186,12 @@
    "era": "Postwar boom",
    "clubs": [
     {
-     "city": "Jacksonville",
-     "nick": "Suns",
-     "country": "United States",
+     "city": "Porto Alegre",
+     "nick": "Farrapos",
+     "country": "Brazil",
      "sub": 0,
-     "div": 4,
-     "divFrom1969": 3,
+     "div": 9,
+     "divFrom1969": 9,
      "park": "municipal stadium"
     },
     {
@@ -2238,16 +2234,16 @@
    ]
   },
   {
-   "year": 1964,
+   "year": 1969,
    "era": "Postwar boom",
    "clubs": [
     {
-     "city": "Culiacán",
-     "nick": "Tomateros",
-     "country": "Mexico",
+     "city": "Rosario",
+     "nick": "Canallas",
+     "country": "Argentina",
      "sub": 0,
-     "div": 7,
-     "divFrom1969": 6,
+     "div": 9,
+     "divFrom1969": 9,
      "park": "municipal stadium"
     },
     {
@@ -2263,18 +2259,19 @@
    ]
   },
   {
-   "year": 1966,
+   "year": 1969,
    "era": "Postwar boom",
    "clubs": [
     {
-     "city": "Columbus",
-     "nick": "Clippers",
-     "country": "United States",
+     "city": "Barquisimeto",
+     "nick": "Crepusculares",
+     "country": "Venezuela",
      "sub": 0,
-     "div": 1,
-     "divFrom1969": 1,
+     "div": 8,
+     "divFrom1969": 8,
      "park": "municipal stadium",
-     "note": "Ohio derby with Cincinnati and Cleveland"
+     "note": "the City of Twilights",
+     "added": "240-club plan"
     },
     {
      "city": "Kaohsiung",
@@ -2288,18 +2285,18 @@
    ]
   },
   {
-   "year": 1967,
+   "year": 1969,
    "era": "Postwar boom",
    "clubs": [
     {
-     "city": "Savannah",
-     "nick": "Privateers",
-     "country": "United States",
+     "city": "Medellín",
+     "nick": "Paisas",
+     "country": "Colombia",
      "sub": 0,
-     "div": 4,
-     "divFrom1969": 3,
+     "div": 8,
+     "divFrom1969": 8,
      "park": "municipal stadium",
-     "added": "240-club plan"
+     "note": "derby with Bogotá"
     },
     {
      "city": "Algiers",
@@ -2320,14 +2317,14 @@
    "era": "Postwar boom",
    "clubs": [
     {
-     "city": "Salt Lake City",
-     "nick": "Trappers",
-     "country": "United States",
+     "city": "Belo Horizonte",
+     "nick": "Mineiros",
+     "country": "Brazil",
      "sub": 0,
-     "div": 4,
-     "divFrom1969": 4,
+     "div": 9,
+     "divFrom1969": 9,
      "park": "municipal stadium",
-     "note": "joins in the realignment year"
+     "added": "240-club plan"
     },
     {
      "city": "Stockholm",
@@ -2336,8 +2333,7 @@
      "sub": 1,
      "div": 2,
      "divFrom1969": 2,
-     "park": "municipal stadium",
-     "note": "joins in the realignment year"
+     "park": "municipal stadium"
     }
    ]
   },
@@ -2373,12 +2369,12 @@
    "era": "Postwar boom",
    "clubs": [
     {
-     "city": "Rosario",
-     "nick": "Canallas",
-     "country": "Argentina",
+     "city": "Culiacán",
+     "nick": "Tomateros",
+     "country": "Mexico",
      "sub": 0,
-     "div": 9,
-     "divFrom1969": 9,
+     "div": 7,
+     "divFrom1969": 6,
      "park": "municipal stadium"
     },
     {
@@ -2397,15 +2393,14 @@
    "era": "Postwar boom",
    "clubs": [
     {
-     "city": "Barquisimeto",
-     "nick": "Crepusculares",
-     "country": "Venezuela",
+     "city": "Columbus",
+     "nick": "Clippers",
+     "country": "United States",
      "sub": 0,
-     "div": 8,
-     "divFrom1969": 8,
+     "div": 1,
+     "divFrom1969": 1,
      "park": "municipal stadium",
-     "note": "the City of Twilights",
-     "added": "240-club plan"
+     "note": "Ohio derby with Cincinnati and Cleveland"
     },
     {
      "city": "Hagåtña",
@@ -2425,14 +2420,14 @@
    "era": "Postwar boom",
    "clubs": [
     {
-     "city": "Medellín",
-     "nick": "Paisas",
-     "country": "Colombia",
+     "city": "Savannah",
+     "nick": "Privateers",
+     "country": "United States",
      "sub": 0,
-     "div": 8,
-     "divFrom1969": 8,
+     "div": 4,
+     "divFrom1969": 3,
      "park": "municipal stadium",
-     "note": "derby with Bogotá"
+     "added": "240-club plan"
     },
     {
      "city": "Bilbao",
@@ -2460,13 +2455,15 @@
      "note": "Oklahoma derby"
     },
     {
-     "city": "Surabaya",
-     "nick": "Sharks",
-     "country": "Indonesia",
+     "city": "Matsuyama",
+     "nick": "Mandarins",
+     "country": "Japan",
      "sub": 1,
-     "div": 6,
-     "divFrom1969": 6,
-     "park": "municipal stadium"
+     "div": 4,
+     "divFrom1969": 4,
+     "park": "municipal stadium",
+     "note": "Ehime mikan country",
+     "added": "240-club plan"
     }
    ]
   },
@@ -2475,12 +2472,12 @@
    "era": "New markets",
    "clubs": [
     {
-     "city": "Porto Alegre",
-     "nick": "Farrapos",
-     "country": "Brazil",
+     "city": "Jacksonville",
+     "nick": "Suns",
+     "country": "United States",
      "sub": 0,
-     "div": 9,
-     "divFrom1969": 9,
+     "div": 4,
+     "divFrom1969": 3,
      "park": "municipal stadium"
     },
     {
@@ -2500,14 +2497,13 @@
    "era": "New markets",
    "clubs": [
     {
-     "city": "Belo Horizonte",
-     "nick": "Mineiros",
-     "country": "Brazil",
+     "city": "Salt Lake City",
+     "nick": "Trappers",
+     "country": "United States",
      "sub": 0,
-     "div": 9,
-     "divFrom1969": 9,
-     "park": "municipal stadium",
-     "added": "240-club plan"
+     "div": 4,
+     "divFrom1969": 4,
+     "park": "municipal stadium"
     },
     {
      "city": "Suva",
@@ -2527,13 +2523,16 @@
    "era": "New markets",
    "clubs": [
     {
-     "city": "Santiago de los Caballeros",
-     "nick": "Cibaeños",
-     "country": "Dominican Republic",
+     "city": "Toledo",
+     "nick": "Mud Hens",
+     "country": "United States",
      "sub": 0,
-     "div": 7,
-     "divFrom1969": 7,
-     "park": "municipal stadium"
+     "div": 1,
+     "divFrom1969": 1,
+     "park": "municipal stadium",
+     "note": "the most famous name in the minor leagues; rivals in Detroit and Cleveland",
+     "added": "240-club plan",
+     "replaced": "Dayton Aviators"
     },
     {
      "city": "Daegu",
@@ -2578,12 +2577,12 @@
    "era": "New markets",
    "clubs": [
     {
-     "city": "Valencia",
-     "nick": "Navegantes",
-     "country": "Venezuela",
+     "city": "Birmingham",
+     "nick": "Barons",
+     "country": "United States",
      "sub": 0,
-     "div": 8,
-     "divFrom1969": 8,
+     "div": 4,
+     "divFrom1969": 2,
      "park": "municipal stadium"
     },
     {
