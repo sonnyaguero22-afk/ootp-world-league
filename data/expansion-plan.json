@@ -1,0 +1,1510 @@
+{
+ "about": "SBL expansion plan, agreed with Sonny December 2026, cities and nicknames included: 100 new clubs in pairs (one Americas, one World), 1897-2030, 20 divisions kept throughout and redrawn once in the 1969 realignment so each ends with 10 clubs. div is the division a club joins (today's numbering before 1969); divFrom1969 its division after the realignment. park is the kind of ballpark it opens in; names, capacities, farm clubs and logos are set when its wave comes.",
+ "seasons": [
+  {
+   "year": 1895,
+   "games": 84,
+   "div": "60%",
+   "note": "first divisional season: the touring era ends"
+  },
+  {
+   "year": 1896,
+   "games": 98,
+   "div": "60%"
+  },
+  {
+   "year": 1898,
+   "games": 112,
+   "div": "60%"
+  },
+  {
+   "year": 1900,
+   "games": 126,
+   "div": "60%"
+  },
+  {
+   "year": 1901,
+   "games": 140,
+   "div": "60%",
+   "note": "New Century"
+  },
+  {
+   "year": 1904,
+   "games": 154,
+   "div": "60%",
+   "note": "as in the majors from 1904"
+  },
+  {
+   "year": 1918,
+   "games": 126,
+   "div": "60%",
+   "note": "shortened by the Great War and the flu"
+  },
+  {
+   "year": 1920,
+   "games": 154,
+   "div": "62%"
+  },
+  {
+   "year": 1961,
+   "games": 162,
+   "div": "62%",
+   "note": "as in the majors from 1961"
+  },
+  {
+   "year": 1969,
+   "games": 162,
+   "div": "70%",
+   "note": "the realignment: the division becomes the heart of the season"
+  }
+ ],
+ "realignment": {
+  "year": 1969,
+  "divisions": {
+   "0-0": {
+    "name": "Northeast",
+    "clubs": [
+     8,
+     11,
+     34,
+     37,
+     49
+    ]
+   },
+   "0-1": {
+    "name": "Great Lakes",
+    "clubs": [
+     10,
+     28,
+     29,
+     36,
+     40,
+     9,
+     41
+    ]
+   },
+   "0-2": {
+    "name": "Heartland",
+    "clubs": [
+     5,
+     14,
+     21,
+     26,
+     30,
+     18
+    ]
+   },
+   "0-3": {
+    "name": "Atlantic Coast",
+    "clubs": [
+     1,
+     17,
+     33,
+     45,
+     50,
+     32,
+     35,
+     39
+    ]
+   },
+   "0-4": {
+    "name": "Southwest",
+    "clubs": [
+     2,
+     15,
+     38,
+     42
+    ]
+   },
+   "0-5": {
+    "name": "Pacific",
+    "clubs": [
+     4,
+     12,
+     20,
+     31,
+     48
+    ]
+   },
+   "0-6": {
+    "name": "Mexico",
+    "clubs": [
+     13,
+     24,
+     27,
+     44,
+     47
+    ]
+   },
+   "0-7": {
+    "name": "Caribbean",
+    "clubs": [
+     3,
+     7,
+     19,
+     22,
+     23
+    ]
+   },
+   "0-8": {
+    "name": "Andes",
+    "clubs": [
+     16,
+     43,
+     46
+    ]
+   },
+   "0-9": {
+    "name": "Southern Cone",
+    "clubs": [
+     6,
+     25
+    ]
+   },
+   "1-0": {
+    "name": "Iberia",
+    "clubs": [
+     52,
+     68,
+     76,
+     93,
+     100
+    ]
+   },
+   "1-1": {
+    "name": "Atlantic Europe",
+    "clubs": [
+     59,
+     61,
+     62,
+     77,
+     85
+    ]
+   },
+   "1-2": {
+    "name": "Central Europe",
+    "clubs": [
+     72,
+     75,
+     80,
+     88,
+     96
+    ]
+   },
+   "1-3": {
+    "name": "Mediterranean",
+    "clubs": [
+     58,
+     60,
+     78,
+     86,
+     87
+    ]
+   },
+   "1-4": {
+    "name": "Japan",
+    "clubs": [
+     63,
+     70,
+     81,
+     89,
+     94
+    ]
+   },
+   "1-5": {
+    "name": "East Asia",
+    "clubs": [
+     57,
+     69,
+     74,
+     84,
+     90
+    ]
+   },
+   "1-6": {
+    "name": "Southeast Asia",
+    "clubs": [
+     53,
+     64,
+     65,
+     92
+    ]
+   },
+   "1-7": {
+    "name": "Africa",
+    "clubs": [
+     66,
+     67,
+     95,
+     97,
+     99,
+     79
+    ]
+   },
+   "1-8": {
+    "name": "Arabian Sea",
+    "clubs": [
+     51,
+     71,
+     82,
+     91,
+     56
+    ]
+   },
+   "1-9": {
+    "name": "Oceania",
+    "clubs": [
+     54,
+     55,
+     73,
+     83,
+     98
+    ]
+   }
+  }
+ },
+ "waves": [
+  {
+   "year": 1897,
+   "era": "Before the Great War",
+   "clubs": [
+    {
+     "city": "Brooklyn",
+     "nick": "Bridegrooms",
+     "country": "United States",
+     "sub": 0,
+     "div": 0,
+     "divFrom1969": 0,
+     "park": "wooden grandstand",
+     "note": "New York's second club, across the river"
+    },
+    {
+     "city": "Constantinople",
+     "nick": "Janissaries",
+     "country": "Ottoman Empire",
+     "sub": 1,
+     "div": 3,
+     "divFrom1969": 3,
+     "park": "wooden grandstand",
+     "note": "Istanbul from 1930"
+    }
+   ]
+  },
+  {
+   "year": 1899,
+   "era": "Before the Great War",
+   "clubs": [
+    {
+     "city": "Cincinnati",
+     "nick": "Red Stockings",
+     "country": "United States",
+     "sub": 0,
+     "div": 1,
+     "divFrom1969": 1,
+     "park": "wooden grandstand",
+     "note": "the first professional city returns"
+    },
+    {
+     "city": "Hong Kong",
+     "nick": "Junks",
+     "country": "Hong Kong",
+     "sub": 1,
+     "div": 5,
+     "divFrom1969": 5,
+     "park": "wooden grandstand"
+    }
+   ]
+  },
+  {
+   "year": 1901,
+   "era": "Before the Great War",
+   "clubs": [
+    {
+     "city": "Rio de Janeiro",
+     "nick": "Cariocas",
+     "country": "Brazil",
+     "sub": 0,
+     "div": 9,
+     "divFrom1969": 9,
+     "park": "wooden grandstand",
+     "note": "New Century wave; a Rio–São Paulo rivalry"
+    },
+    {
+     "city": "Glasgow",
+     "nick": "Thistles",
+     "country": "United Kingdom",
+     "sub": 1,
+     "div": 1,
+     "divFrom1969": 1,
+     "park": "wooden grandstand",
+     "note": "New Century wave"
+    }
+   ]
+  },
+  {
+   "year": 1903,
+   "era": "Before the Great War",
+   "clubs": [
+    {
+     "city": "Louisville",
+     "nick": "Colonels",
+     "country": "United States",
+     "sub": 0,
+     "div": 2,
+     "divFrom1969": 2,
+     "park": "wooden grandstand"
+    },
+    {
+     "city": "Kobe",
+     "nick": "Blue Wave",
+     "country": "Japan",
+     "sub": 1,
+     "div": 4,
+     "divFrom1969": 4,
+     "park": "wooden grandstand",
+     "note": "Kansai derby with Osaka"
+    }
+   ]
+  },
+  {
+   "year": 1905,
+   "era": "Before the Great War",
+   "clubs": [
+    {
+     "city": "Puebla",
+     "nick": "Pericos",
+     "country": "Mexico",
+     "sub": 0,
+     "div": 7,
+     "divFrom1969": 6,
+     "park": "wooden grandstand"
+    },
+    {
+     "city": "Valencia",
+     "nick": "Ratpenats",
+     "country": "Spain",
+     "sub": 1,
+     "div": 0,
+     "divFrom1969": 0,
+     "park": "wooden grandstand",
+     "note": "the bat on the city's arms"
+    }
+   ]
+  },
+  {
+   "year": 1907,
+   "era": "Before the Great War",
+   "clubs": [
+    {
+     "city": "Buffalo",
+     "nick": "Bisons",
+     "country": "United States",
+     "sub": 0,
+     "div": 1,
+     "divFrom1969": 0,
+     "park": "wooden grandstand"
+    },
+    {
+     "city": "Hamburg",
+     "nick": "Hanseatics",
+     "country": "Germany",
+     "sub": 1,
+     "div": 2,
+     "divFrom1969": 2,
+     "park": "wooden grandstand"
+    }
+   ]
+  },
+  {
+   "year": 1910,
+   "era": "Before the Great War",
+   "clubs": [
+    {
+     "city": "Memphis",
+     "nick": "Chicks",
+     "country": "United States",
+     "sub": 0,
+     "div": 4,
+     "divFrom1969": 2,
+     "park": "steel and concrete"
+    },
+    {
+     "city": "Adelaide",
+     "nick": "Magpies",
+     "country": "Australia",
+     "sub": 1,
+     "div": 9,
+     "divFrom1969": 9,
+     "park": "steel and concrete"
+    }
+   ]
+  },
+  {
+   "year": 1912,
+   "era": "Before the Great War",
+   "clubs": [
+    {
+     "city": "Montevideo",
+     "nick": "Charrúas",
+     "country": "Uruguay",
+     "sub": 0,
+     "div": 9,
+     "divFrom1969": 9,
+     "park": "steel and concrete",
+     "note": "a River Plate derby with Buenos Aires"
+    },
+    {
+     "city": "Dakar",
+     "nick": "Baobabs",
+     "country": "Senegal",
+     "sub": 1,
+     "div": 7,
+     "divFrom1969": 7,
+     "park": "steel and concrete"
+    }
+   ]
+  },
+  {
+   "year": 1920,
+   "era": "The Twenties: second clubs",
+   "clubs": [
+    {
+     "city": "Chicago",
+     "nick": "Whales",
+     "country": "United States",
+     "sub": 0,
+     "div": 1,
+     "divFrom1969": 1,
+     "park": "steel and concrete",
+     "note": "North Side club; derby with the White Sox"
+    },
+    {
+     "city": "Tokyo",
+     "nick": "Kyojin",
+     "country": "Japan",
+     "sub": 1,
+     "div": 4,
+     "divFrom1969": 4,
+     "park": "steel and concrete",
+     "note": "derby with the Swallows"
+    }
+   ]
+  },
+  {
+   "year": 1922,
+   "era": "The Twenties: second clubs",
+   "clubs": [
+    {
+     "city": "Hollywood",
+     "nick": "Stars",
+     "country": "United States",
+     "sub": 0,
+     "div": 6,
+     "divFrom1969": 5,
+     "park": "steel and concrete",
+     "note": "derby with the Dodgers"
+    },
+    {
+     "city": "London",
+     "nick": "Ravens",
+     "country": "United Kingdom",
+     "sub": 1,
+     "div": 1,
+     "divFrom1969": 1,
+     "park": "steel and concrete",
+     "note": "derby with the Monarchs"
+    }
+   ]
+  },
+  {
+   "year": 1924,
+   "era": "The Twenties: second clubs",
+   "clubs": [
+    {
+     "city": "Havana",
+     "nick": "Almendares Alacranes",
+     "country": "Cuba",
+     "sub": 0,
+     "div": 8,
+     "divFrom1969": 7,
+     "park": "steel and concrete",
+     "note": "the Habana–Almendares rivalry"
+    },
+    {
+     "city": "Rome",
+     "nick": "Eagles",
+     "country": "Italy",
+     "sub": 1,
+     "div": 3,
+     "divFrom1969": 3,
+     "park": "steel and concrete",
+     "note": "derby with the Gladiators"
+    }
+   ]
+  },
+  {
+   "year": 1926,
+   "era": "The Twenties: second clubs",
+   "clubs": [
+    {
+     "city": "Santiago",
+     "nick": "Huasos",
+     "country": "Chile",
+     "sub": 0,
+     "div": 9,
+     "divFrom1969": 9,
+     "park": "steel and concrete"
+    },
+    {
+     "city": "Madrid",
+     "nick": "Gatos",
+     "country": "Spain",
+     "sub": 1,
+     "div": 0,
+     "divFrom1969": 0,
+     "park": "steel and concrete",
+     "note": "derby with the Blancos"
+    }
+   ]
+  },
+  {
+   "year": 1927,
+   "era": "The Twenties: second clubs",
+   "clubs": [
+    {
+     "city": "Portland",
+     "nick": "Beavers",
+     "country": "United States",
+     "sub": 0,
+     "div": 6,
+     "divFrom1969": 5,
+     "park": "steel and concrete"
+    },
+    {
+     "city": "Sydney",
+     "nick": "Waratahs",
+     "country": "Australia",
+     "sub": 1,
+     "div": 9,
+     "divFrom1969": 9,
+     "park": "steel and concrete",
+     "note": "derby with the Blue Sox"
+    }
+   ]
+  },
+  {
+   "year": 1929,
+   "era": "The Twenties: second clubs",
+   "clubs": [
+    {
+     "city": "Newark",
+     "nick": "Peppers",
+     "country": "United States",
+     "sub": 0,
+     "div": 3,
+     "divFrom1969": 0,
+     "park": "steel and concrete"
+    },
+    {
+     "city": "Peking",
+     "nick": "Phoenix",
+     "country": "China",
+     "sub": 1,
+     "div": 5,
+     "divFrom1969": 5,
+     "park": "steel and concrete",
+     "note": "Beijing"
+    }
+   ]
+  },
+  {
+   "year": 1934,
+   "era": "Depression years",
+   "clubs": [
+    {
+     "city": "Veracruz",
+     "nick": "Jarochos",
+     "country": "Mexico",
+     "sub": 0,
+     "div": 7,
+     "divFrom1969": 6,
+     "park": "concrete (lights from opening)"
+    },
+    {
+     "city": "Calcutta",
+     "nick": "Royal Bengals",
+     "country": "India",
+     "sub": 1,
+     "div": 6,
+     "divFrom1969": 8,
+     "park": "concrete (lights from opening)",
+     "note": "Kolkata"
+    }
+   ]
+  },
+  {
+   "year": 1938,
+   "era": "Depression years",
+   "clubs": [
+    {
+     "city": "Bogotá",
+     "nick": "Libertadores",
+     "country": "Colombia",
+     "sub": 0,
+     "div": 9,
+     "divFrom1969": 8,
+     "park": "concrete (lights from opening)"
+    },
+    {
+     "city": "Saigon",
+     "nick": "Rivermen",
+     "country": "Vietnam",
+     "sub": 1,
+     "div": 6,
+     "divFrom1969": 6,
+     "park": "concrete (lights from opening)",
+     "note": "Ho Chi Minh City from 1976"
+    }
+   ]
+  },
+  {
+   "year": 1948,
+   "era": "Postwar boom",
+   "clubs": [
+    {
+     "city": "Fort Worth",
+     "nick": "Cats",
+     "country": "United States",
+     "sub": 0,
+     "div": 5,
+     "divFrom1969": 4,
+     "park": "concrete (lights from opening)",
+     "note": "a rival for Dallas"
+    },
+    {
+     "city": "Nagoya",
+     "nick": "Shachi",
+     "country": "Japan",
+     "sub": 1,
+     "div": 4,
+     "divFrom1969": 4,
+     "park": "concrete (lights from opening)",
+     "note": "the golden shachihoko of Nagoya Castle"
+    }
+   ]
+  },
+  {
+   "year": 1950,
+   "era": "Postwar boom",
+   "clubs": [
+    {
+     "city": "Mérida",
+     "nick": "Henequeneros",
+     "country": "Mexico",
+     "sub": 0,
+     "div": 7,
+     "divFrom1969": 6,
+     "park": "municipal stadium"
+    },
+    {
+     "city": "Liverpool",
+     "nick": "Liverbirds",
+     "country": "United Kingdom",
+     "sub": 1,
+     "div": 1,
+     "divFrom1969": 1,
+     "park": "municipal stadium",
+     "note": "derby with Manchester"
+    }
+   ]
+  },
+  {
+   "year": 1952,
+   "era": "Postwar boom",
+   "clubs": [
+    {
+     "city": "Oakland",
+     "nick": "Acorns",
+     "country": "United States",
+     "sub": 0,
+     "div": 6,
+     "divFrom1969": 5,
+     "park": "municipal stadium",
+     "note": "Bay Bridge derby with San Francisco"
+    },
+    {
+     "city": "Casablanca",
+     "nick": "Atlas",
+     "country": "Morocco",
+     "sub": 1,
+     "div": 7,
+     "divFrom1969": 7,
+     "park": "municipal stadium"
+    }
+   ]
+  },
+  {
+   "year": 1954,
+   "era": "Postwar boom",
+   "clubs": [
+    {
+     "city": "Ponce",
+     "nick": "Caciques",
+     "country": "Puerto Rico",
+     "sub": 0,
+     "div": 8,
+     "divFrom1969": 7,
+     "park": "municipal stadium",
+     "note": "derby with San Juan"
+    },
+    {
+     "city": "Kuala Lumpur",
+     "nick": "Harimau",
+     "country": "Malaysia",
+     "sub": 1,
+     "div": 6,
+     "divFrom1969": 6,
+     "park": "municipal stadium"
+    }
+   ]
+  },
+  {
+   "year": 1956,
+   "era": "Postwar boom",
+   "clubs": [
+    {
+     "city": "Denver",
+     "nick": "Grizzlies",
+     "country": "United States",
+     "sub": 0,
+     "div": 2,
+     "divFrom1969": 4,
+     "park": "municipal stadium"
+    },
+    {
+     "city": "Copenhagen",
+     "nick": "Vikings",
+     "country": "Denmark",
+     "sub": 1,
+     "div": 2,
+     "divFrom1969": 2,
+     "park": "municipal stadium"
+    }
+   ]
+  },
+  {
+   "year": 1958,
+   "era": "Postwar boom",
+   "clubs": [
+    {
+     "city": "Lima",
+     "nick": "Incas",
+     "country": "Peru",
+     "sub": 0,
+     "div": 9,
+     "divFrom1969": 8,
+     "park": "municipal stadium"
+    },
+    {
+     "city": "Wellington",
+     "nick": "Gales",
+     "country": "New Zealand",
+     "sub": 1,
+     "div": 9,
+     "divFrom1969": 9,
+     "park": "municipal stadium"
+    }
+   ]
+  },
+  {
+   "year": 1960,
+   "era": "Postwar boom",
+   "clubs": [
+    {
+     "city": "Birmingham",
+     "nick": "Barons",
+     "country": "United States",
+     "sub": 0,
+     "div": 4,
+     "divFrom1969": 2,
+     "park": "municipal stadium"
+    },
+    {
+     "city": "Delhi",
+     "nick": "Rajas",
+     "country": "India",
+     "sub": 1,
+     "div": 6,
+     "divFrom1969": 8,
+     "park": "municipal stadium",
+     "note": "an Indian derby with Mumbai and Calcutta"
+    }
+   ]
+  },
+  {
+   "year": 1961,
+   "era": "Postwar boom",
+   "clubs": [
+    {
+     "city": "Phoenix",
+     "nick": "Firebirds",
+     "country": "United States",
+     "sub": 0,
+     "div": 5,
+     "divFrom1969": 4,
+     "park": "municipal stadium",
+     "note": "first season of 162 games"
+    },
+    {
+     "city": "Hiroshima",
+     "nick": "Carp",
+     "country": "Japan",
+     "sub": 1,
+     "div": 4,
+     "divFrom1969": 4,
+     "park": "municipal stadium"
+    }
+   ]
+  },
+  {
+   "year": 1962,
+   "era": "Postwar boom",
+   "clubs": [
+    {
+     "city": "Jacksonville",
+     "nick": "Suns",
+     "country": "United States",
+     "sub": 0,
+     "div": 4,
+     "divFrom1969": 3,
+     "park": "municipal stadium"
+    },
+    {
+     "city": "Léopoldville",
+     "nick": "Leopards",
+     "country": "Congo",
+     "sub": 1,
+     "div": 7,
+     "divFrom1969": 7,
+     "park": "municipal stadium",
+     "note": "Kinshasa from 1966"
+    }
+   ]
+  },
+  {
+   "year": 1964,
+   "era": "Postwar boom",
+   "clubs": [
+    {
+     "city": "Culiacán",
+     "nick": "Tomateros",
+     "country": "Mexico",
+     "sub": 0,
+     "div": 7,
+     "divFrom1969": 6,
+     "park": "municipal stadium"
+    },
+    {
+     "city": "Turin",
+     "nick": "Bulls",
+     "country": "Italy",
+     "sub": 1,
+     "div": 3,
+     "divFrom1969": 3,
+     "park": "municipal stadium",
+     "note": "derby with Milan"
+    }
+   ]
+  },
+  {
+   "year": 1966,
+   "era": "Postwar boom",
+   "clubs": [
+    {
+     "city": "Columbus",
+     "nick": "Clippers",
+     "country": "United States",
+     "sub": 0,
+     "div": 1,
+     "divFrom1969": 1,
+     "park": "municipal stadium",
+     "note": "Ohio derby with Cincinnati and Cleveland"
+    },
+    {
+     "city": "Kaohsiung",
+     "nick": "Whales",
+     "country": "Taiwan",
+     "sub": 1,
+     "div": 5,
+     "divFrom1969": 5,
+     "park": "municipal stadium"
+    }
+   ]
+  },
+  {
+   "year": 1969,
+   "era": "Postwar boom",
+   "clubs": [
+    {
+     "city": "Salt Lake City",
+     "nick": "Trappers",
+     "country": "United States",
+     "sub": 0,
+     "div": 4,
+     "divFrom1969": 4,
+     "park": "municipal stadium",
+     "note": "joins in the realignment year"
+    },
+    {
+     "city": "Stockholm",
+     "nick": "Crowns",
+     "country": "Sweden",
+     "sub": 1,
+     "div": 2,
+     "divFrom1969": 2,
+     "park": "municipal stadium",
+     "note": "joins in the realignment year"
+    }
+   ]
+  },
+  {
+   "year": 1972,
+   "era": "Postwar boom",
+   "clubs": [
+    {
+     "city": "Rosario",
+     "nick": "Canallas",
+     "country": "Argentina",
+     "sub": 0,
+     "div": 9,
+     "divFrom1969": 9,
+     "park": "municipal stadium"
+    },
+    {
+     "city": "Karachi",
+     "nick": "Kings",
+     "country": "Pakistan",
+     "sub": 1,
+     "div": 8,
+     "divFrom1969": 8,
+     "park": "municipal stadium"
+    }
+   ]
+  },
+  {
+   "year": 1975,
+   "era": "Postwar boom",
+   "clubs": [
+    {
+     "city": "Medellín",
+     "nick": "Paisas",
+     "country": "Colombia",
+     "sub": 0,
+     "div": 8,
+     "divFrom1969": 8,
+     "park": "municipal stadium",
+     "note": "derby with Bogotá"
+    },
+    {
+     "city": "Bilbao",
+     "nick": "Ironmen",
+     "country": "Spain",
+     "sub": 1,
+     "div": 0,
+     "divFrom1969": 0,
+     "park": "municipal stadium"
+    }
+   ]
+  },
+  {
+   "year": 1977,
+   "era": "New markets",
+   "clubs": [
+    {
+     "city": "Tulsa",
+     "nick": "Drillers",
+     "country": "United States",
+     "sub": 0,
+     "div": 2,
+     "divFrom1969": 2,
+     "park": "municipal stadium",
+     "note": "Oklahoma derby"
+    },
+    {
+     "city": "Surabaya",
+     "nick": "Sharks",
+     "country": "Indonesia",
+     "sub": 1,
+     "div": 6,
+     "divFrom1969": 6,
+     "park": "municipal stadium"
+    }
+   ]
+  },
+  {
+   "year": 1979,
+   "era": "New markets",
+   "clubs": [
+    {
+     "city": "Porto Alegre",
+     "nick": "Farrapos",
+     "country": "Brazil",
+     "sub": 0,
+     "div": 9,
+     "divFrom1969": 9,
+     "park": "municipal stadium"
+    },
+    {
+     "city": "Paris",
+     "nick": "Gargoyles",
+     "country": "France",
+     "sub": 1,
+     "div": 1,
+     "divFrom1969": 1,
+     "park": "municipal stadium",
+     "note": "derby with the Musketeers"
+    }
+   ]
+  },
+  {
+   "year": 1982,
+   "era": "New markets",
+   "clubs": [
+    {
+     "city": "Santiago de los Caballeros",
+     "nick": "Cibaeños",
+     "country": "Dominican Republic",
+     "sub": 0,
+     "div": 7,
+     "divFrom1969": 7,
+     "park": "municipal stadium"
+    },
+    {
+     "city": "Daegu",
+     "nick": "Thunder",
+     "country": "South Korea",
+     "sub": 1,
+     "div": 5,
+     "divFrom1969": 5,
+     "park": "municipal stadium"
+    }
+   ]
+  },
+  {
+   "year": 1985,
+   "era": "New markets",
+   "clubs": [
+    {
+     "city": "Valencia",
+     "nick": "Navegantes",
+     "country": "Venezuela",
+     "sub": 0,
+     "div": 8,
+     "divFrom1969": 8,
+     "park": "municipal stadium"
+    },
+    {
+     "city": "Lyon",
+     "nick": "Canuts",
+     "country": "France",
+     "sub": 1,
+     "div": 3,
+     "divFrom1969": 3,
+     "park": "municipal stadium",
+     "note": "derby with Marseille"
+    }
+   ]
+  },
+  {
+   "year": 1988,
+   "era": "New markets",
+   "clubs": [
+    {
+     "city": "Asunción",
+     "nick": "Guaraníes",
+     "country": "Paraguay",
+     "sub": 0,
+     "div": 9,
+     "divFrom1969": 9,
+     "park": "municipal stadium"
+    },
+    {
+     "city": "Colombo",
+     "nick": "Cobras",
+     "country": "Sri Lanka",
+     "sub": 1,
+     "div": 8,
+     "divFrom1969": 8,
+     "park": "municipal stadium"
+    }
+   ]
+  },
+  {
+   "year": 1991,
+   "era": "New markets",
+   "clubs": [
+    {
+     "city": "Ottawa",
+     "nick": "Lynx",
+     "country": "Canada",
+     "sub": 0,
+     "div": 0,
+     "divFrom1969": 0,
+     "park": "modern ballpark"
+    },
+    {
+     "city": "Budapest",
+     "nick": "Hussars",
+     "country": "Hungary",
+     "sub": 1,
+     "div": 2,
+     "divFrom1969": 2,
+     "park": "modern ballpark",
+     "note": "after the Iron Curtain falls"
+    }
+   ]
+  },
+  {
+   "year": 1993,
+   "era": "New markets",
+   "clubs": [
+    {
+     "city": "Orlando",
+     "nick": "Manatees",
+     "country": "United States",
+     "sub": 0,
+     "div": 3,
+     "divFrom1969": 3,
+     "park": "modern ballpark",
+     "note": "Florida derby"
+    },
+    {
+     "city": "Honolulu",
+     "nick": "Islanders",
+     "country": "United States",
+     "sub": 1,
+     "div": 9,
+     "divFrom1969": 9,
+     "park": "modern ballpark"
+    }
+   ]
+  },
+  {
+   "year": 1995,
+   "era": "New markets",
+   "clubs": [
+    {
+     "city": "Guayaquil",
+     "nick": "Astilleros",
+     "country": "Ecuador",
+     "sub": 0,
+     "div": 8,
+     "divFrom1969": 8,
+     "park": "modern ballpark"
+    },
+    {
+     "city": "Warsaw",
+     "nick": "Sirens",
+     "country": "Poland",
+     "sub": 1,
+     "div": 2,
+     "divFrom1969": 2,
+     "park": "modern ballpark"
+    }
+   ]
+  },
+  {
+   "year": 1998,
+   "era": "New markets",
+   "clubs": [
+    {
+     "city": "Las Vegas",
+     "nick": "High Rollers",
+     "country": "United States",
+     "sub": 0,
+     "div": 4,
+     "divFrom1969": 4,
+     "park": "modern ballpark"
+    },
+    {
+     "city": "Cebu",
+     "nick": "Navigators",
+     "country": "Philippines",
+     "sub": 1,
+     "div": 6,
+     "divFrom1969": 6,
+     "park": "modern ballpark"
+    }
+   ]
+  },
+  {
+   "year": 2001,
+   "era": "New markets",
+   "clubs": [
+    {
+     "city": "San Pedro de Macorís",
+     "nick": "Estrellas",
+     "country": "Dominican Republic",
+     "sub": 0,
+     "div": 7,
+     "divFrom1969": 7,
+     "park": "modern ballpark",
+     "note": "Dominican derby"
+    },
+    {
+     "city": "Brussels",
+     "nick": "Atoms",
+     "country": "Belgium",
+     "sub": 1,
+     "div": 1,
+     "divFrom1969": 1,
+     "park": "modern ballpark"
+    }
+   ]
+  },
+  {
+   "year": 2004,
+   "era": "New markets",
+   "clubs": [
+    {
+     "city": "Curitiba",
+     "nick": "Pinheiros",
+     "country": "Brazil",
+     "sub": 0,
+     "div": 9,
+     "divFrom1969": 9,
+     "park": "modern ballpark"
+    },
+    {
+     "city": "Guangzhou",
+     "nick": "Rams",
+     "country": "China",
+     "sub": 1,
+     "div": 5,
+     "divFrom1969": 5,
+     "park": "modern ballpark",
+     "note": "the five rams of the city legend"
+    }
+   ]
+  },
+  {
+   "year": 2007,
+   "era": "New markets",
+   "clubs": [
+    {
+     "city": "El Paso",
+     "nick": "Chihuahuas",
+     "country": "United States",
+     "sub": 0,
+     "div": 4,
+     "divFrom1969": 4,
+     "park": "modern ballpark"
+    },
+    {
+     "city": "Dar es Salaam",
+     "nick": "Dhows",
+     "country": "Tanzania",
+     "sub": 1,
+     "div": 7,
+     "divFrom1969": 7,
+     "park": "modern ballpark"
+    }
+   ]
+  },
+  {
+   "year": 2010,
+   "era": "New markets",
+   "clubs": [
+    {
+     "city": "Cartagena",
+     "nick": "Murallas",
+     "country": "Colombia",
+     "sub": 0,
+     "div": 8,
+     "divFrom1969": 8,
+     "park": "modern ballpark"
+    },
+    {
+     "city": "Hanoi",
+     "nick": "Turtles",
+     "country": "Vietnam",
+     "sub": 1,
+     "div": 6,
+     "divFrom1969": 6,
+     "park": "modern ballpark",
+     "note": "derby with Saigon"
+    }
+   ]
+  },
+  {
+   "year": 2013,
+   "era": "New markets",
+   "clubs": [
+    {
+     "city": "San Jose",
+     "nick": "Prunes",
+     "country": "United States",
+     "sub": 0,
+     "div": 5,
+     "divFrom1969": 5,
+     "park": "modern ballpark"
+    },
+    {
+     "city": "Bangalore",
+     "nick": "Blasters",
+     "country": "India",
+     "sub": 1,
+     "div": 8,
+     "divFrom1969": 8,
+     "park": "modern ballpark"
+    }
+   ]
+  },
+  {
+   "year": 2016,
+   "era": "New markets",
+   "clubs": [
+    {
+     "city": "Tijuana",
+     "nick": "Toros",
+     "country": "Mexico",
+     "sub": 0,
+     "div": 6,
+     "divFrom1969": 6,
+     "park": "modern ballpark"
+    },
+    {
+     "city": "Málaga",
+     "nick": "Boquerones",
+     "country": "Spain",
+     "sub": 1,
+     "div": 0,
+     "divFrom1969": 0,
+     "park": "modern ballpark"
+    }
+   ]
+  },
+  {
+   "year": 2019,
+   "era": "New markets",
+   "clubs": [
+    {
+     "city": "Quito",
+     "nick": "Cóndores",
+     "country": "Ecuador",
+     "sub": 0,
+     "div": 8,
+     "divFrom1969": 8,
+     "park": "modern ballpark"
+    },
+    {
+     "city": "Christchurch",
+     "nick": "Keas",
+     "country": "New Zealand",
+     "sub": 1,
+     "div": 9,
+     "divFrom1969": 9,
+     "park": "modern ballpark"
+    }
+   ]
+  },
+  {
+   "year": 2022,
+   "era": "New markets",
+   "clubs": [
+    {
+     "city": "Hartford",
+     "nick": "Yard Goats",
+     "country": "United States",
+     "sub": 0,
+     "div": 0,
+     "divFrom1969": 0,
+     "park": "modern ballpark"
+    },
+    {
+     "city": "Yangon",
+     "nick": "Pagodas",
+     "country": "Myanmar",
+     "sub": 1,
+     "div": 6,
+     "divFrom1969": 6,
+     "park": "modern ballpark"
+    }
+   ]
+  },
+  {
+   "year": 2025,
+   "era": "New markets",
+   "clubs": [
+    {
+     "city": "Santiago de Cuba",
+     "nick": "Avispas",
+     "country": "Cuba",
+     "sub": 0,
+     "div": 7,
+     "divFrom1969": 7,
+     "park": "modern ballpark"
+    },
+    {
+     "city": "Genoa",
+     "nick": "Griffins",
+     "country": "Italy",
+     "sub": 1,
+     "div": 3,
+     "divFrom1969": 3,
+     "park": "modern ballpark"
+    }
+   ]
+  },
+  {
+   "year": 2028,
+   "era": "New markets",
+   "clubs": [
+    {
+     "city": "Córdoba",
+     "nick": "Serranos",
+     "country": "Argentina",
+     "sub": 0,
+     "div": 9,
+     "divFrom1969": 9,
+     "park": "modern ballpark"
+    },
+    {
+     "city": "Zaragoza",
+     "nick": "Maños",
+     "country": "Spain",
+     "sub": 1,
+     "div": 0,
+     "divFrom1969": 0,
+     "park": "modern ballpark"
+    }
+   ]
+  },
+  {
+   "year": 2030,
+   "era": "New markets",
+   "clubs": [
+    {
+     "city": "Sacramento",
+     "nick": "Solons",
+     "country": "United States",
+     "sub": 0,
+     "div": 5,
+     "divFrom1969": 5,
+     "park": "modern ballpark",
+     "note": "the 200th club"
+    },
+    {
+     "city": "Sendai",
+     "nick": "Crescents",
+     "country": "Japan",
+     "sub": 1,
+     "div": 4,
+     "divFrom1969": 4,
+     "park": "modern ballpark",
+     "note": "Date Masamune's crescent"
+    }
+   ]
+  }
+ ]
+}

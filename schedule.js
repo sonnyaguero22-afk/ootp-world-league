@@ -1,0 +1,331 @@
+// Builds an OOTP custom schedule file (.lsdl) for the SBL from its league structure.
+//
+//   node schedule.js --plan --year 1898 [--start 04-05]     the season as data/expansion-plan.json has it
+//   node schedule.js --year 1896 --games 98 --div 12 [--inter 0] [--start 04-15] [--seed N] [--rest N]
+//                    [--structure file.json] [--data data/sbl.json] [--out file.lsdl]
+//   node schedule.js --what-if          division-size and season-length table, writes nothing
+//
+// --games   games per club
+// --div     games against each division rival, or a share of the season such as 60% (smaller divisions
+//           then meet each rival more often, up to --max-rival 18); some rivals meet once more so the
+//           numbers come out even
+// --inter   series (3 games) against each club of one paired division in the other sub-league;
+//           the pairing rotates every year (Northeast meets Japan one year, East Asia the next)
+// The rest of each club's games are 3-game series against clubs of its own sub-league outside its
+// division, spread so no pair meets twice until every pair has met once (one series may cross to the other
+// sub-league when the numbers leave a sub-league one short).
+//
+// --structure takes a future layout ([{name, divs:[{name, teams:[ids]}]}]) for planned expansion;
+// otherwise the clubs and divisions of the latest season in data/sbl.json are used.
+//
+// OOTP numbers the clubs in a schedule file 1..N in league-structure order (sub-league, division,
+// then the order of clubs in the division as Edit League Structure lists them). Clubs are taken in
+// team-id order inside each division: check the first day's games after loading a file into a copy
+// of the save, and give an explicit --structure if OOTP lists them differently.
+
+const fs = require('fs');
+const path = require('path');
+
+const args = {};
+for (let i = 2; i < process.argv.length; i++) {
+  const a = process.argv[i];
+  if (!a.startsWith('--')) continue;
+  const next = process.argv[i + 1];
+  if (next === undefined || next.startsWith('--')) args[a.slice(2)] = true;
+  else { args[a.slice(2)] = next; i++; }
+}
+
+if (args['what-if']) { whatIf(); process.exit(0); }
+
+// ---------- structure ----------
+let structure;
+if (args.structure) {
+  structure = JSON.parse(fs.readFileSync(args.structure, 'utf8'));
+} else {
+  const D = JSON.parse(fs.readFileSync(args.data || path.join(__dirname, 'data/sbl.json'), 'utf8'));
+  const year = Object.keys(D.seasons).pop();
+  const T = D.seasons[year].teams;
+  structure = Object.keys(D.subs).map(s => ({
+    name: D.subs[s],
+    divs: Object.keys(D.divs).filter(k => k.startsWith(s + '-')).sort((a, b) => a.split('-')[1] - b.split('-')[1])
+      .map(k => ({
+        name: D.divs[k],
+        teams: Object.keys(T).filter(id => `${T[id].sub}-${T[id].div}` === k).map(Number).sort((a, b) => a - b),
+      })),
+  }));
+}
+
+const year = Number(args.year || new Date().getFullYear());
+
+// --plan: the season as data/expansion-plan.json has it (clubs joined by that year, divisions after the
+// realignment, its season length). Clubs not yet in OOTP get stand-in ids from 9001 until the plan gives an "id".
+let planGames, planDiv, planInter;
+if (args.plan) {
+  const P = JSON.parse(fs.readFileSync(args.plan === true ? path.join(__dirname, 'data/expansion-plan.json') : args.plan, 'utf8'));
+  const after = year >= P.realignment.year;
+  if (after) {
+    const R = P.realignment.divisions;
+    structure.forEach((s, si) => s.divs.forEach((d, di) => { d.name = R[`${si}-${di}`].name; d.teams = [...R[`${si}-${di}`].clubs]; }));
+  }
+  let stand = 9000;
+  for (const w of P.waves) for (const c of w.clubs) {
+    stand++;
+    if (w.year > year) continue;
+    structure[c.sub].divs[after ? c.divFrom1969 : c.div].teams.push(c.id || stand);
+  }
+  for (const s of P.seasons) if (s.year <= year) { planGames = s.games; if (s.div !== undefined) planDiv = s.div; if (s.inter !== undefined) planInter = s.inter; }
+}
+const G = Number(args.games || planGames || 84);
+// --rest N: an off day after every N series (default 2, or 3 from 140 games)
+// --div 12: 12 games against each rival; --div 65%: about 65% of the season in the division, so smaller
+// divisions play each rival more often, up to --max-rival (18, as in the majors' 1969 schedule)
+const divArg = String(args.div ?? planDiv ?? 12);
+const divShare = divArg.endsWith('%') ? parseFloat(divArg) / 100 : 0;
+const perRival = divShare ? 0 : Number(divArg);
+const maxRival = Number(args['max-rival'] || 18);
+const rest = Number(args.rest || (G >= 140 ? 3 : 2));   // series between off days
+const interSeries = Number(args.inter ?? planInter ?? 0);
+const seed = Number(args.seed || year);
+const [startM, startD] = String(args.start || '04-15').split('-').map(Number);
+
+// ---------- seeded random ----------
+let rs = seed >>> 0 || 1;
+const rand = () => { rs ^= rs << 13; rs >>>= 0; rs ^= rs >> 17; rs ^= rs << 5; rs >>>= 0; return rs / 4294967296; };
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rand() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+
+// ---------- clubs ----------
+const clubs = [];        // index -> {id, sub, div, slot}
+structure.forEach((s, si) => s.divs.forEach((d, di) => d.teams.forEach(id => clubs.push({ id, sub: si, div: di }))));
+clubs.forEach((c, i) => { c.slot = i + 1; });
+const N = clubs.length;
+const divOf = i => `${clubs[i].sub}-${clubs[i].div}`;
+
+// ---------- series ----------
+const series = [];       // {a, b, len, home: index|null, kind}
+const games = new Array(N).fill(0);
+const key = (a, b) => (a < b ? `${a}-${b}` : `${b}-${a}`);
+const addSeries = (a, b, len, home, kind) => { series.push({ a, b, len, home, kind }); games[a] += len; games[b] += len; };
+
+// split a pair's games into series of 3 (2-game series for what is left over), home alternating
+function addPair(a, b, total, kind) {
+  const n3 = Math.floor(total / 3), rem = total % 3;
+  const lens = total === 1 ? [1] : rem === 1 ? [...Array(n3 - 1).fill(3), 2, 2] : [...Array(n3).fill(3), ...(rem ? [2] : [])];
+  // equal pairs go home and away; a series left over is oriented later with all the others
+  lens.sort((x, y) => y - x);
+  const byLen = {};
+  lens.forEach(l => (byLen[l] = byLen[l] || []).push(l));
+  for (const l of Object.keys(byLen)) {
+    const arr = byLen[l];
+    for (let k = 0; k + 1 < arr.length; k += 2) { addSeries(a, b, +l, a, kind); addSeries(a, b, +l, b, kind); }
+    if (arr.length % 2) addSeries(a, b, +l, null, kind);
+  }
+}
+
+// division
+const byDiv = {};
+clubs.forEach((c, i) => (byDiv[divOf(i)] = byDiv[divOf(i)] || []).push(i));
+// Each club's division games must leave a multiple of 3 for the 3-game series outside it, so some rivals
+// meet once more than the rest: a regular pattern (every club gets the same number of these), rotating by year.
+const rivalGames = new Set();
+for (const m0 of Object.values(byDiv)) {
+  const d = m0.length;
+  if (d < 2) continue;
+  const p = divShare ? Math.min(maxRival, Math.round(divShare * G / (d - 1))) : perRival;
+  const r = (((G - p * (d - 1)) % 3) + 3) % 3;
+  let k = r;
+  while (k <= d - 1 && (d * k) % 2) k += 3;
+  if (k > d - 1) fail(`a division of ${d} clubs cannot fit ${G} games with ${p} against each rival; try another --games`);
+  const m = shuffle([...m0]);
+  const extra = new Set();
+  for (let o = 1; o <= Math.floor(k / 2); o++) for (let i = 0; i < d; i++) extra.add(key(m[i], m[(i + o) % d]));
+  if (k % 2) for (let i = 0; i < d / 2; i++) extra.add(key(m[i], m[i + d / 2]));
+  for (let x = 0; x < d; x++) for (let y = x + 1; y < d; y++) {
+    const g = p + (extra.has(key(m0[x], m0[y])) ? 1 : 0);
+    rivalGames.add(g);
+    addPair(m0[x], m0[y], g, 'div');
+  }
+}
+
+// interleague: division k of the first sub-league meets division (k + year) of the second
+const met = new Set();
+if (interSeries > 0) {
+  if (structure.length !== 2) throw new Error('--inter needs two sub-leagues');
+  const n0 = structure[0].divs.length, n1 = structure[1].divs.length;
+  for (let k = 0; k < n0; k++) {
+    const partner = (k + year) % n1;
+    for (const a of byDiv[`0-${k}`]) for (const b of byDiv[`1-${partner}`])
+      for (let r = 0; r < interSeries; r++) { addSeries(a, b, 3, null, 'inter'); met.add(key(a, b)); }
+  }
+}
+
+// rest of the sub-league: 3-game series, each club's count = what it still needs
+const need = clubs.map((c, i) => G - games[i]);
+for (let i = 0; i < N; i++) {
+  if (need[i] < 0) fail(`${clubs[i].id} already has ${games[i]} games from division and interleague play, more than ${G}`);
+  if (need[i] % 3) fail(`${clubs[i].id} needs ${need[i]} more games, not a multiple of 3: try --games ${G - (need[i] % 3)} or ${G + 3 - (need[i] % 3)}`);
+}
+const want = need.map(n => n / 3);
+const pairCount = new Map();
+// Havel-Hakimi style: the club needing most series takes opponents that have met it least, then need most,
+// so every pair meets once before any pair meets twice. When a sub-league's count of series comes out odd,
+// one series goes to the other sub-league. Retried with a new shuffle if it gets stuck.
+let filled = null;
+for (let attempt = 0; attempt < 200 && !filled; attempt++) {
+  const w = [...want], pc = new Map(pairCount), add = [];
+  let ok = true;
+  for (;;) {
+    const order = shuffle([...Array(N).keys()]).filter(i => w[i] > 0).sort((x, y) => w[y] - w[x]);
+    if (!order.length) break;
+    const t = order[0];
+    let opts = order.slice(1).filter(o => clubs[o].sub === clubs[t].sub && divOf(o) !== divOf(t));
+    if (!opts.length) opts = order.slice(1).filter(o => clubs[o].sub !== clubs[t].sub);
+    if (!opts.length) { ok = false; break; }
+    opts.sort((x, y) => (pc.get(key(t, x)) || 0) - (pc.get(key(t, y)) || 0) || w[y] - w[x]);
+    const o = opts[0];
+    pc.set(key(t, o), (pc.get(key(t, o)) || 0) + 1);
+    add.push([t, o]); w[t]--; w[o]--;
+  }
+  if (ok) filled = add;
+}
+if (!filled) fail(`could not fill every club's schedule; change --games or --div`);
+for (const [t, o] of filled) addSeries(t, o, 3, null, clubs[t].sub === clubs[o].sub ? 'sub' : 'inter');
+
+// ---------- home and away ----------
+// Free series are oriented along an Euler circuit, one series length at a time, so each club's free home and
+// road series of each length differ by at most one.
+for (const len of [...new Set(series.map(s => s.len))]) {
+  const free = series.filter(s => s.home === null && s.len === len);
+  const adj = Array.from({ length: N + 1 }, () => []);  // N = dummy vertex for odd-degree clubs
+  free.forEach((s, e) => { adj[s.a].push([s.b, e]); adj[s.b].push([s.a, e]); });
+  const dummy = [];
+  for (let i = 0; i < N; i++) if (adj[i].length % 2) { const e = free.length + dummy.length; dummy.push(i); adj[i].push([N, e]); adj[N].push([i, e]); }
+  const used = new Array(free.length + dummy.length).fill(false);
+  const ptr = new Array(N + 1).fill(0);
+  for (let v0 = 0; v0 <= N; v0++) {
+    const stack = [[v0, -1]];
+    while (stack.length) {
+      const [v] = stack[stack.length - 1];
+      while (ptr[v] < adj[v].length && used[adj[v][ptr[v]][1]]) ptr[v]++;
+      if (ptr[v] === adj[v].length) { stack.pop(); continue; }
+      const [w, e] = adj[v][ptr[v]];
+      used[e] = true;
+      if (e < free.length) free[e].home = w;   // walking v -> w: v travels, w is home
+      stack.push([w, e]);
+    }
+  }
+}
+
+// ---------- calendar ----------
+// Rounds of one series per club; two rounds a week and an off day, an All-Star break in the middle.
+const left = series.map((s, i) => i);
+const byClub = Array.from({ length: N }, () => new Set());
+series.forEach((s, i) => { byClub[s.a].add(i); byClub[s.b].add(i); });
+const streak = new Array(N).fill(0);      // + home series in a row, - road
+const lastOpp = new Array(N).fill(-1);
+const rounds = [];
+let remaining = series.length;
+while (remaining > 0) {
+  let best = null, bestScore = -1;
+  for (let attempt = 0; attempt < 40; attempt++) {
+    const taken = new Set(), pick = [];
+    const order = shuffle([...Array(N).keys()]).sort((x, y) => byClub[y].size - byClub[x].size);
+    for (const t of order) {
+      if (taken.has(t) || !byClub[t].size) continue;
+      let choice = null, cs = -Infinity;
+      for (const si of byClub[t]) {
+        const s = series[si], o = s.a === t ? s.b : s.a;
+        if (taken.has(o)) continue;
+        let sc = byClub[o].size * 10 + rand();
+        if (lastOpp[t] === o) sc -= 15;
+        for (const c of [s.a, s.b]) {
+          const h = s.home === c;
+          if ((h && streak[c] >= 3) || (!h && streak[c] <= -3)) sc -= 8;
+        }
+        if (sc > cs) { cs = sc; choice = si; }
+      }
+      if (choice !== null) { const s = series[choice]; taken.add(s.a); taken.add(s.b); pick.push(choice); }
+    }
+    const score = pick.reduce((n, si) => n + byClub[series[si].a].size + byClub[series[si].b].size, 0);
+    if (score > bestScore) { bestScore = score; best = pick; }
+  }
+  for (const si of best) {
+    const s = series[si];
+    byClub[s.a].delete(si); byClub[s.b].delete(si);
+    for (const c of [s.a, s.b]) {
+      const h = s.home === c;
+      streak[c] = h ? Math.max(0, streak[c]) + 1 : Math.min(0, streak[c]) - 1;
+    }
+    lastOpp[s.a] = s.b; lastOpp[s.b] = s.a;
+  }
+  remaining -= best.length;
+  rounds.push(best);
+}
+
+const out = [];
+let day = 1, inWeek = 0, allstarDay = 0, played = 0;
+const half = series.reduce((n, s) => n + s.len, 0) / 2;
+const start = new Date(Date.UTC(year, startM - 1, startD));
+for (const r of rounds) {
+  const len = Math.max(...r.map(si => series[si].len));
+  for (const si of r) {
+    const s = series[si], away = s.home === s.a ? s.b : s.a;
+    for (let g = 0; g < s.len; g++) {
+      const dow = new Date(start.getTime() + (day + g - 1) * 864e5).getUTCDay();
+      out.push([day + g, dow === 0 ? '1400' : '1530', clubs[away].slot, clubs[s.home].slot]);
+    }
+    played += s.len;
+  }
+  day += len;
+  if (++inWeek === rest) { day++; inWeek = 0; }
+  if (!allstarDay && played >= half) { allstarDay = day + 1; day += 3; inWeek = 0; }
+}
+
+// ---------- checks ----------
+const tot = new Array(N).fill(0), home = new Array(N).fill(0), perDay = new Map();
+let nDiv = 0, nSub = 0, nInter = 0;
+for (const [d, , a, h] of out) {
+  const ai = a - 1, hi = h - 1;
+  tot[ai]++; tot[hi]++; home[hi]++;
+  for (const c of [ai, hi]) { const k = `${d}-${c}`; if (perDay.has(k)) fail(`club ${clubs[c].id} plays twice on day ${d}`); perDay.set(k, 1); }
+  if (clubs[ai].sub !== clubs[hi].sub) nInter++; else if (divOf(ai) === divOf(hi)) nDiv++; else nSub++;
+}
+tot.forEach((n, i) => { if (n !== G) fail(`club ${clubs[i].id} has ${n} games, not ${G}`); });
+const homeMin = Math.min(...home), homeMax = Math.max(...home);
+const minRounds = Math.max(...clubs.map((c, i) => series.filter(s => s.a === i || s.b === i).length));
+const end = new Date(start.getTime() + (out.reduce((m, g) => Math.max(m, g[0]), 0) - 1) * 864e5);
+const fmt = d => d.toISOString().slice(5, 10);
+const nG = out.length, pct = n => `${(100 * n / nG).toFixed(0)}%`;
+console.log(`${year}: ${N} clubs, ${G} games each, ${nG} games`);
+console.log(`  division ${pct(nDiv)} (${[Math.min(...rivalGames), Math.max(...rivalGames)].filter((v, i, a) => a.indexOf(v) === i).join('-')} vs each rival), rest of sub-league ${pct(nSub)}, interleague ${pct(nInter)}`);
+console.log(`  ${fmt(start)} to ${fmt(end)}, All-Star game ${fmt(new Date(start.getTime() + (allstarDay - 1) * 864e5))}; ${rounds.length} series rounds (${minRounds} the least possible)`);
+console.log(`  home games per club ${homeMin} to ${homeMax}`);
+
+// ---------- file ----------
+const type = 'IL' + (interSeries ? 'Y' : 'N') + '_BGN_G' + G + '_' +
+  structure.map((s, si) => `SL${si + 1}_` + s.divs.map((d, di) => `D${di + 1}_T${d.teams.length}`).join('_')).join('_') + '_C_';
+const xml = [
+  '<?xml version="1.0" encoding="ISO-8859-1"?>',
+  `<SCHEDULE type="${type}" inter_league="${interSeries ? 1 : 0}" balanced_games="0" games_per_team="${G}" ` +
+    `start_day_of_week="${start.getUTCDay() + 1}" start_month="${startM}" start_day="${startD}" allstar_game_day="${allstarDay}">`,
+  '<GAMES>',
+  ...out.sort((x, y) => x[0] - y[0] || x[3] - y[3]).map(([d, t, a, h]) => `<Game day="${d}" time="${t}" away="${a}" home="${h}" />`),
+  '</GAMES>',
+  '</SCHEDULE>',
+  '',
+].join('\r\n');
+const file = args.out || path.join(__dirname, 'schedules', `sbl_${year}_${G}g.lsdl`);
+fs.mkdirSync(path.dirname(file), { recursive: true });
+fs.writeFileSync(file, xml, 'latin1');
+console.log(`  wrote ${path.relative(process.cwd(), file)}`);
+
+function fail(msg) { console.error(`schedule.js: ${msg}`); process.exit(1); }
+
+function whatIf() {
+  console.log('Games against each division rival, for a share of the season in the division\n');
+  const lengths = [84, 98, 112, 126, 140, 154];
+  console.log('clubs/div  ' + lengths.map(g => `${g}g: 50% 70%`.padEnd(15)).join(''));
+  for (let d = 5; d <= 10; d++) {
+    console.log(String(d).padEnd(11) + lengths.map(g =>
+      `     ${String(Math.round(0.5 * g / (d - 1))).padStart(3)} ${String(Math.round(0.7 * g / (d - 1))).padStart(3)}`.padEnd(15)).join(''));
+  }
+}

@@ -29,7 +29,7 @@ for (const [id, p] of Object.entries(plan)) {
     if (!Object.keys(change).length) continue;
     // A new park takes the club's Hall of Fame along: its plaques and statues (site lore, nothing to enter in OOTP).
     const legends = e.type === 'New ballpark' ? (halls[id] || []).filter(h => h.y < e.year).map(h => ({ player: sbl.players[h.p].n, inducted: h.y, ...h.statue ? { statue: true } : {} })) : [];
-    season(e.year).parks.push({ team: +id, club: club(id), type: e.type, park: name, capacity: cap, ...change.name ? { rename: true } : {}, ...legends.length ? { legends } : {} });
+    season(e.year).parks.push({ team: +id, club: club(id), type: e.type, park: name, capacity: cap, ...change.name ? { rename: true } : {}, ...e.dims ? { dims: e.dims } : {}, ...legends.length ? { legends } : {} });
   }
 }
 
@@ -64,7 +64,7 @@ const y = process.argv[2];
 if (y) {
   const s = sorted[y] || { parks: [], logos: [] };
   console.log(`Before the ${y} season:`);
-  s.parks.forEach(p => console.log(`  park  ${p.club}: ${p.park}, capacity ${p.capacity} (${p.type})${p.legends ? `; moving the club Hall of Fame: ${p.legends.map(l => l.player + (l.statue ? ' (statue)' : '')).join(', ')}` : ''}`));
+  s.parks.forEach(p => console.log(`  park  ${p.club}: ${p.park}, capacity ${p.capacity} (${p.type})${p.legends ? `; moving the club Hall of Fame: ${p.legends.map(l => l.player + (l.statue ? ' (statue)' : '')).join(', ')}` : ''}${p.dims ? `\n        lines ${p.dims.lines.join('/')}  walls ${p.dims.walls.join('/')}  ${p.dims.quirk}` : ''}`));
   s.logos.forEach(l => console.log(`  logo  ${l.club}: copy ${l.copy} as ${l.as}${l.drawn ? '' : '  (NOT DRAWN YET)'}`));
   if (!s.parks.length && !s.logos.length) console.log('  nothing to change');
 }

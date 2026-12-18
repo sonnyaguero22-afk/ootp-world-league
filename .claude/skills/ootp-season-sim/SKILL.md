@@ -1,0 +1,57 @@
+---
+name: ootp-season-sim
+description: Run the Strawhat Baseball League autopilot in OOTP season by season, stopping cleanly near the usage limit and scheduling its own restart after the 5-hour window resets.
+---
+
+# OOTP season sim (SBL autopilot)
+
+Work in `C:\Users\sonny\SBL\ootp-world-league`. This runs unattended while Sonny is away or asleep: never wait on
+him for anything. If something needs him, stop at a clean point and write it in the log's to-do list.
+
+## Start
+
+1. **One run at a time.** If `autopilot/local/run.lock` exists and its time is less than 90 minutes old, another run
+   is going: stop now without doing anything. Otherwise write the current time (ISO) to it.
+2. **Usage.** Check the plan limits with the get_usage tool (`mcp__ccd_session_mgmt__get_usage`; load it with
+   ToolSearch first if it is deferred). If the 5-hour limit or the weekly limit is at 90% or more, go to *Stop*.
+3. Keep the PC awake: `mcp__ccd_host__request_keep_awake` with until `session_idle`.
+4. Read `AUTOPILOT.md`, `autopilot/RESUME-PROMPT.md`, `autopilot/local/notes.md` and the end of
+   `autopilot/local/log.md` to find where the last run stopped (the game date and the next season to sim).
+5. `git pull --no-edit`. If it stops on a conflict, abort the merge (`git merge --abort`), note it in the log and
+   carry on without pulling.
+
+## Each season Y
+
+Follow `autopilot/RESUME-PROMPT.md` and `AUTOPILOT.md`. In short:
+
+1. Before starting the season, check usage again (as in *Start*, step 2). At 90% or more on either limit, go to *Stop*.
+   Then refresh `autopilot/local/run.lock` with the current time.
+2. Give each "New ballpark" listed for Y its own period name, dimensions and quirk in `data/stadium-plan.json`
+   (same style as the 1890-1895 entries), then run `node offseason.js Y`.
+3. Sim OOTP to January 15 of Y. While it sims, wait in a background shell loop for `dump_<Y-1>_yearly/csv` to hold
+   70+ files instead of taking screenshots.
+4. Copy the logos for Y (shell copies, from `autopilot/offseason.json`) and enter each park's name, capacity,
+   dimensions and Auto-Calculate, as `autopilot/local/notes.md` describes.
+5. Save the game (File > Save Game), write the season's log entry, and run `.\upload-dump.ps1` (it only sends a dump
+   10+ minutes old; rerun it later in the next season if it skipped one).
+6. Commit the park edits and push them (Sonny wants the site kept current): `git add data/stadium-plan.json
+   autopilot/offseason.json offseason.js` and `git commit -m "Name the Y ballparks"` ending with the line
+   `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`, then `git pull --no-edit` (GitHub's import commits
+   each dump) and `git push`. If the pull conflicts, `git merge --abort`, skip the push and note it in the log.
+   Push nothing else, and never force-push.
+
+Rules: only the changes in the list (no trades, signings, settings, schedule, season length or expansion); if OOTP
+asks for something, take the automatic or AI choice; never stop auto-play mid-season unless needed (stopping saves
+the game); the playoff format is correct, don't change it.
+
+## Stop
+
+Stop only at a clean point: game saved, log written, upload started.
+
+1. Write in the log why the run stopped (usage numbers, or what went wrong) and where to pick up.
+2. If it stopped for the **5-hour** limit and the weekly limit is under 90%: schedule the next run with
+   `mcp__scheduled-tasks__create_scheduled_task`, one-time (`fireAt` = the 5-hour reset time from get_usage plus
+   10 minutes), taskId `ootp-season-sim-restart` (add `-2`, `-3`... if taken), prompt:
+   `Work in C:\Users\sonny\SBL\ootp-world-league and run the /ootp-season-sim skill (.claude/skills/ootp-season-sim/SKILL.md).`
+   If it stopped for the weekly limit, schedule nothing and say so in the log.
+3. Delete `autopilot/local/run.lock`.

@@ -2631,6 +2631,117 @@ const LOGOS = {
     <path d="M94,346 Q250,370 406,346 L406,408 Q250,432 94,408 Z" fill="${G}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
     <text x="250" y="384" ${SERIF} font-size="34" fill="${B}" text-anchor="middle" letter-spacing="6">ACCRA</text>
     <text x="250" y="404" ${SANS} font-size="13" fill="${B}" text-anchor="middle" letter-spacing="2">ALL-STAR GAME · 1887</text>`; } },
+
+  'allstar_1888.png': { colors: ['#1E1E9E', '#D4AF37'], about: 'Naples hosted the 1888 All-Star Game. Castel Nuovo, the castle of the Angevin and Aragonese kings, stands on the harbor with its white marble triumphal arch between two round towers, under an eight-pointed star like those on Neapolitan majolica tiles, on an Italian football shield with the game\'s name in Italian: Partita delle Stelle.',
+    svg: () => { const B = '#1E1E9E', G = '#D4AF37', S = '#CFE3F5', T = '#C9B79C', W = '#F4F1EA', K = '#111';
+    const sh = 'M100,70 Q175,70 250,40 Q325,70 400,70 V290 C400,380 330,432 250,466 C170,432 100,380 100,290 Z';
+    return `<path d="${sh}" fill="${G}" transform="translate(250 255) scale(1.05) translate(-250 -255)"/><path d="${sh}" fill="${B}"/>
+    <polygon points="${starPath(250, 100, 30).split(' ').map((p, i) => { const [x, y] = p.split(',').map(Number); return i % 2 ? `${(250 + (x - 250) * 0.5).toFixed(1)},${(100 + (y - 100) * 0.5).toFixed(1)}` : p; }).join(' ')}" fill="#fff" stroke="${G}" stroke-width="3" stroke-linejoin="round"/><circle cx="250" cy="100" r="7" fill="${B}"/>
+    <text x="250" y="172" ${SERIF} font-size="44" fill="#fff" text-anchor="middle" letter-spacing="8">NAPOLI</text>
+    <rect x="132" y="190" width="236" height="176" rx="14" fill="${S}" stroke="${G}" stroke-width="5"/>
+    <clipPath id="nac"><rect x="134" y="192" width="232" height="172" rx="12"/></clipPath><g clip-path="url(#nac)">
+    <rect x="140" y="276" width="220" height="62" fill="${T}" stroke="${K}" stroke-width="3"/>
+    ${[[164, 240], [214, 226], [286, 226], [336, 240]].map(([x, y]) => `<rect x="${x - 19}" y="${y}" width="38" height="${338 - y}" fill="${T}" stroke="${K}" stroke-width="3"/>
+    <path d="M${x - 22},${y} V${y - 10} H${x - 14} V${y - 4} H${x - 6} V${y - 10} H${x + 2} V${y - 4} H${x + 10} V${y - 10} H${x + 22} V${y} Z" fill="${T}" stroke="${K}" stroke-width="3"/>`).join('')}
+    <path d="M233,338 V246 H267 V338 Z" fill="${W}" stroke="${K}" stroke-width="3"/><path d="M241,338 V300 Q250,284 259,300 V338 Z" fill="${B}"/>
+    ${[262, 276].map(y => `<path d="M235,${y} H265" stroke="${K}" stroke-width="2"/>`).join('')}
+    <rect x="130" y="338" width="240" height="30" fill="#3D7CC9"/><path d="M130,344 Q150,338 170,344 T210,344 T250,344 T290,344 T330,344 T370,344" fill="none" stroke="#fff" stroke-width="3"/></g>
+    <text x="250" y="392" ${SANS} font-size="14" fill="#fff" text-anchor="middle" letter-spacing="1.5">PARTITA DELLE STELLE</text>
+    <text x="250" y="420" ${SANS} font-size="22" fill="${G}" text-anchor="middle" letter-spacing="6">1888</text>`; } },
+
+  'allstar_1889.png': { colors: ['#B8BCC2', '#203468'], about: 'Athens hosted the 1889 All-Star Game. Its logo is struck like an Athenian tetradrachm, the silver coin of the ancient city: Athena\'s owl with an olive sprig, the waning crescent and the letters ΑΘΕ, with the game\'s name in Greek: Αγώνας των Αστέρων.',
+    svg: () => { const S = '#B8BCC2', D = '#6E737A', N = '#203468', G = '#D4AF37', K = '#2B2E33';
+    const edge = Array.from({ length: 72 }, (_, i) => { const a = i * Math.PI / 36, r = 234 + 5 * Math.sin(7 * a) + 3 * Math.cos(11 * a); return `${(250 + r * Math.cos(a)).toFixed(1)},${(250 + r * Math.sin(a)).toFixed(1)}`; }).join(' ');
+    const leaves = [[160, 190, -40], [174, 214, -20], [150, 222, -70], [182, 240, -10], [160, 250, -60]].map(([x, y, r]) => `<ellipse cx="${x}" cy="${y}" rx="7" ry="16" fill="${D}" stroke="${K}" stroke-width="2" transform="rotate(${r} ${x} ${y})"/>`).join('');
+    return `<polygon points="${edge}" fill="${S}" stroke="${D}" stroke-width="6" stroke-linejoin="round"/>
+    <circle cx="250" cy="250" r="166" fill="#A7ACB3" stroke="${D}" stroke-width="4"/>
+    ${ring('ΑΓΩΝΑΣ ΤΩΝ ΑΣΤΕΡΩΝ', 190, { size: 28, spacing: 4, fill: N })}${ring('ATHENS · 1889', 190, { size: 28, spacing: 8, fill: N, bottom: true })}
+    <path d="M146,170 A26,26 0 1 0 172,128 A20,20 0 1 1 146,170 Z" fill="${D}" stroke="${K}" stroke-width="2.5"/>
+    <path d="M170,256 Q190,226 200,196" fill="none" stroke="${K}" stroke-width="3"/>${leaves}<circle cx="196" cy="204" r="6" fill="${D}" stroke="${K}" stroke-width="2"/>
+    <path d="M250,176 C306,176 322,236 314,296 C308,336 284,356 250,358 C216,356 192,336 186,296 C178,236 194,176 250,176 Z" fill="#9097A0" stroke="${K}" stroke-width="4"/>
+    <path d="M212,186 L206,156 L230,176 Z M288,186 L294,156 L270,176 Z" fill="#9097A0" stroke="${K}" stroke-width="3" stroke-linejoin="round"/>
+    ${[230, 270].map(x => `<circle cx="${x}" cy="206" r="18" fill="#DADDE1" stroke="${K}" stroke-width="3"/><circle cx="${x}" cy="206" r="8" fill="${K}"/>`).join('')}
+    <path d="M244,222 L256,222 L250,238 Z" fill="${D}" stroke="${K}" stroke-width="2"/>
+    ${[262, 284, 306, 328].map(y => `<path d="M${214 + (y - 262) / 6},${y} Q250,${y + 12} ${286 - (y - 262) / 6},${y}" fill="none" stroke="${K}" stroke-width="2.5"/>`).join('')}
+    <path d="M226,358 V370 M238,358 V370 M262,358 V370 M274,358 V370 M206,370 H296" stroke="${K}" stroke-width="3"/>
+    ${['Α', 'Θ', 'Ε'].map((c, k) => `<text x="356" y="${232 + k * 40}" ${SERIF} font-size="36" fill="${K}" text-anchor="middle">${c}</text>`).join('')}`; } },
+
+  'allstar_1890.png': { colors: ['#003278', '#E81828'], about: 'Philadelphia hosted the 1890 All-Star Game. The steeple of Independence Hall, where the Declaration and the Constitution were signed, rises on a felt pennant, with the city in script.',
+    svg: () => { const N = '#003278', R = '#E81828', G = '#E3B23C', C = '#F4F1EA', K = '#111';
+    return `<polygon points="28,110 474,250 28,390" fill="${N}" stroke="${K}" stroke-width="6" stroke-linejoin="round"/>
+    <polygon points="44,132 420,250 44,368" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="9 6"/>
+    <rect x="28" y="110" width="88" height="280" fill="${R}" stroke="${K}" stroke-width="6"/>
+    ${[136, 364].map(y => `<path d="M28,${y} H12" stroke="${K}" stroke-width="4"/><circle cx="10" cy="${y}" r="5" fill="${C}" stroke="${K}" stroke-width="2"/>`).join('')}
+    <path d="M60,370 V284 H84 V370 Z" fill="#B5543A" stroke="${K}" stroke-width="3"/><rect x="56" y="262" width="32" height="22" fill="${C}" stroke="${K}" stroke-width="3"/>
+    <circle cx="72" cy="273" r="7" fill="#fff" stroke="${K}" stroke-width="2"/><rect x="60" y="232" width="24" height="30" fill="${C}" stroke="${K}" stroke-width="3"/>
+    <path d="M62,232 L72,184 L82,232 Z" fill="${C}" stroke="${K}" stroke-width="3" stroke-linejoin="round"/><path d="M72,184 V160" stroke="${K}" stroke-width="3"/><circle cx="72" cy="170" r="5" fill="${G}" stroke="${K}" stroke-width="2"/><path d="M72,160 L88,154 L72,150 Z" fill="${G}" stroke="${K}" stroke-width="2"/>
+    ${[300, 326, 352].map(y => `<rect x="67" y="${y}" width="10" height="14" fill="#fff"/>`).join('')}
+    <text x="236" y="262" font-family="DejaVu Serif, serif" font-style="italic" font-weight="bold" font-size="42" fill="#fff" text-anchor="middle" stroke="${R}" stroke-width="3" paint-order="stroke" textLength="206" lengthAdjust="spacingAndGlyphs">Philadelphia</text>
+    <text x="206" y="288" ${SANS} font-size="13" fill="${C}" text-anchor="middle" letter-spacing="1.5">ALL-STAR GAME · 1890</text>`; } },
+
+  'allstar_1891.png': { colors: ['#1B3A8C', '#8E1B2B'], about: 'Madrid hosted the 1891 All-Star Game. The bear reaching up into the strawberry tree, the old arms of the city, stands on a Spanish shield inside the blue border of seven stars from Madrid\'s arms, the Great Bear in the sky over the city, with its name in Spanish: Partido de las Estrellas.',
+    svg: () => { const B = '#1B3A8C', R = '#8E1B2B', G = '#D4AF37', W = '#F4F1EA', BR = '#5A3A1E', GN = '#2F7D4A', K = '#111';
+    const sh = 'M100,56 H400 V290 C400,380 330,446 250,452 C170,446 100,380 100,290 Z';
+    const inner = 'M140,100 H360 V285 C360,352 310,404 250,410 C190,404 140,352 140,285 Z';
+    return `<path d="${sh}" fill="${G}" transform="translate(250 254) scale(1.04) translate(-250 -254)"/><path d="${sh}" fill="${B}"/>
+    <path d="${inner}" fill="${W}" stroke="${G}" stroke-width="4"/>
+    ${star(250, 79, 16, '#fff')}
+    ${[[120, 140], [120, 230], [146, 330], [380, 140], [380, 230], [354, 330]].map(([x, y]) => star(x, y, 15, '#fff')).join('')}
+    <clipPath id="mdc"><path d="${inner}"/></clipPath><g clip-path="url(#mdc)">
+    <rect x="130" y="352" width="240" height="70" fill="#8FB15A"/>
+    <rect x="282" y="230" width="16" height="126" fill="${BR}" stroke="${K}" stroke-width="3"/>
+    ${[[290, 186, 44], [250, 214, 30], [330, 214, 30], [290, 236, 30]].map(([x, y, r]) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${GN}" stroke="${K}" stroke-width="3"/>`).join('')}
+    ${[[268, 170], [300, 160], [318, 196], [258, 216], [300, 222], [334, 228], [282, 198]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="5" fill="#D21034" stroke="${K}" stroke-width="1.5"/>`).join('')}
+    <path d="M190,356 C186,320 194,290 212,270 C220,256 232,250 244,252 L262,226 L272,232 L256,262 C262,282 258,316 246,356 Z" fill="${BR}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="232" cy="242" r="20" fill="${BR}" stroke="${K}" stroke-width="4"/><circle cx="222" cy="225" r="7" fill="${BR}" stroke="${K}" stroke-width="3"/><circle cx="242" cy="224" r="7" fill="${BR}" stroke="${K}" stroke-width="3"/>
+    <path d="M248,236 Q262,238 266,246 Q256,252 246,250 Z" fill="${BR}" stroke="${K}" stroke-width="3"/><circle cx="265" cy="245" r="3" fill="${K}"/><circle cx="240" cy="236" r="3" fill="#fff"/></g>
+    <path d="M60,404 L98,388 V446 L60,462 L80,432 Z M440,404 L402,388 V446 L440,462 L420,432 Z" fill="${B}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M92,386 Q250,410 408,386 V446 Q250,470 92,446 Z" fill="${R}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
+    <text x="250" y="426" ${SERIF} font-size="30" fill="#fff" text-anchor="middle" letter-spacing="8">MADRID</text>
+    <text x="250" y="450" ${SANS} font-size="12" fill="${G}" text-anchor="middle" letter-spacing="1.5">PARTIDO DE LAS ESTRELLAS · 1891</text>`; } },
+
+  'allstar_1892.png': { colors: ['#072357', '#DA121A'], about: 'Panama City hosted the 1892 All-Star Game. The Arco Chato, the nearly flat brick arch of the ruined Santo Domingo convent, still standing after two centuries and offered as proof that the isthmus was steady enough for a canal, spans an octagonal winter-league badge before the morning sun over the Pacific, with the game\'s name in Spanish.',
+    svg: () => { const N = '#072357', R = '#DA121A', G = '#F2B705', C = '#F3EAD3', BRK = '#B5643A', K = '#111';
+    const oct = r => Array.from({ length: 8 }, (_, i) => { const a = (i * 45 + 22.5) * Math.PI / 180; return `${(250 + r * Math.cos(a)).toFixed(1)},${(232 + r * Math.sin(a)).toFixed(1)}`; }).join(' ');
+    const bricks = (x, y, w, h) => { let s = ''; for (let yy = y + 12; yy < y + h; yy += 12) s += `<path d="M${x},${yy} H${x + w}" stroke="#7A3B22" stroke-width="1.5"/>`; return s; };
+    return latBadge(N, R, C, 'PANAMÁ · 1892', 'Juego de Estrellas',
+      `<polygon points="${oct(222)}" fill="${R}" stroke="${K}" stroke-width="6" stroke-linejoin="round"/><polygon points="${oct(204)}" fill="${N}"/>
+      <polygon points="${oct(176)}" fill="${C}" stroke="${G}" stroke-width="6"/>
+      ${Array.from({ length: 12 }, (_, k) => { const a = Math.PI + k * Math.PI / 11; return `<path d="M${(250 + 46 * Math.cos(a)).toFixed(1)},${(190 + 46 * Math.sin(a)).toFixed(1)} L${(250 + 84 * Math.cos(a)).toFixed(1)},${(190 + 84 * Math.sin(a)).toFixed(1)}" stroke="${G}" stroke-width="6" stroke-linecap="round"/>`; }).join('')}<path d="M210,190 A40,40 0 0 1 290,190 Z" fill="${G}" stroke="${K}" stroke-width="3"/>
+      <path d="M150,330 V178 L166,164 H194 V330 Z M306,330 V164 H334 L350,178 V330 Z" fill="${BRK}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+      ${bricks(152, 178, 40, 150)}${bricks(308, 178, 40, 150)}
+      <path d="M194,206 Q250,196 306,206 V230 Q250,220 194,230 Z" fill="${BRK}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+      ${[206, 222, 238, 254, 270, 286].map(x => `<path d="M${x},${203 - (x > 250 ? 300 - x : x - 200) * 0.05} V${226 - (x > 250 ? 300 - x : x - 200) * 0.05}" stroke="#7A3B22" stroke-width="2"/>`).join('')}
+      <path d="M140,330 H360" stroke="#6B8E3A" stroke-width="8"/>`, 'free', 'plate'); } },
+
+  'allstar_1893.png': { colors: ['#791730', '#D4AF37'], about: 'Rome hosted the 1893 All-Star Game. The Pantheon, its portico and dome standing since the emperor Hadrian, is worked on a vexillum, the banner of a Roman legion, hung from a crossbar under a victor\'s laurel wreath, with the game\'s name in Italian and the year in Roman numerals: MDCCCXCIII.',
+    svg: () => { const R = '#791730', G = '#D4AF37', W = '#F4F1EA', ST = '#E8D5B0', BR = '#6B4A2A', K = '#111';
+    return `<rect x="244" y="60" width="12" height="430" fill="${BR}" stroke="${K}" stroke-width="3"/>
+    <rect x="104" y="84" width="292" height="12" rx="6" fill="${BR}" stroke="${K}" stroke-width="3"/>${[104, 396].map(x => `<circle cx="${x}" cy="90" r="11" fill="${G}" stroke="${K}" stroke-width="3"/>`).join('')}
+    <circle cx="250" cy="42" r="28" fill="none" stroke="#2F6B2F" stroke-width="9"/>${Array.from({ length: 14 }, (_, k) => { const a = k * Math.PI / 7; return `<ellipse cx="${(250 + 28 * Math.cos(a)).toFixed(1)}" cy="${(42 + 28 * Math.sin(a)).toFixed(1)}" rx="5" ry="10" fill="#3E8E3E" stroke="${K}" stroke-width="1.5" transform="rotate(${(k * 180 / 7 + 90).toFixed(1)} ${(250 + 28 * Math.cos(a)).toFixed(1)} ${(42 + 28 * Math.sin(a)).toFixed(1)})"/>`; }).join('')}
+    <path d="M140,96 L150,108 M360,96 L350,108" stroke="${G}" stroke-width="4"/>
+    <rect x="120" y="104" width="260" height="300" fill="${R}" stroke="${K}" stroke-width="5"/><rect x="132" y="116" width="236" height="276" fill="none" stroke="${G}" stroke-width="4"/>
+    ${Array.from({ length: 13 }, (_, i) => `<path d="M${130 + i * 20},404 V430" stroke="${G}" stroke-width="7" stroke-linecap="round"/>`).join('')}
+    <text x="250" y="166" ${SERIF} font-size="50" fill="${G}" text-anchor="middle" letter-spacing="10">ROMA</text>
+    <path d="M176,252 A74,54 0 0 1 324,252 Z" fill="${ST}" stroke="${K}" stroke-width="3"/><rect x="172" y="252" width="156" height="10" fill="${ST}" stroke="${K}" stroke-width="3"/>
+    <path d="M164,276 L250,236 L336,276 Z" fill="${ST}" stroke="${K}" stroke-width="3" stroke-linejoin="round"/>
+    <rect x="164" y="276" width="172" height="12" fill="${ST}" stroke="${K}" stroke-width="3"/>
+    ${Array.from({ length: 8 }, (_, i) => `<rect x="${172 + i * 21.4}" y="288" width="10" height="38" fill="${W}" stroke="${K}" stroke-width="2"/>`).join('')}
+    <rect x="160" y="326" width="180" height="10" fill="${ST}" stroke="${K}" stroke-width="3"/>
+    <text x="250" y="362" ${SANS} font-size="15" fill="${W}" text-anchor="middle" letter-spacing="2">PARTITA DELLE STELLE</text>
+    <text x="250" y="386" ${SERIF} font-size="20" fill="${G}" text-anchor="middle" letter-spacing="3">MDCCCXCIII</text>`; } },
+
+  'allstar_1894.png': { colors: ['#006847', '#CE1126'], about: 'Mexico City hosted the 1894 All-Star Game. The towers of the Metropolitan Cathedral stand before the two volcanoes over the Valley of Mexico, smoking Popocatépetl and Iztaccíhuatl, the sleeping woman, under the morning star, on a winter-league shield with the game\'s name in Spanish.',
+    svg: () => latBadge('#006847', '#CE1126', '#DDEBF7', 'MÉXICO · 1894', 'Juego de Estrellas',
+      `<g transform="translate(0 -62)"><rect x="60" y="140" width="380" height="320" fill="#DDEBF7"/><path d="M366,178 Q370,202 394,206 Q370,210 366,234 Q362,210 338,206 Q362,202 366,178 Z" fill="#F2B705" stroke="#111" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M80,330 L166,214 L184,206 L200,218 L270,300 Z" fill="#6E6A7A" stroke="#111" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M150,236 L166,214 L184,206 L200,218 L214,236 L194,230 L180,242 L166,232 Z" fill="#fff"/>
+      <path d="M180,204 q10,-18 26,-24 q12,-6 26,-2" fill="none" stroke="#9AA4AE" stroke-width="9" stroke-linecap="round" opacity="0.85"/>
+      <path d="M232,330 L290,256 Q312,240 334,248 L366,240 Q396,250 430,300 L440,330 Z" fill="#7C7889" stroke="#111" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M296,252 Q312,240 334,248 L366,240 Q384,246 400,262 L370,258 L340,264 L310,262 Z" fill="#fff"/>
+      <rect x="150" y="300" width="200" height="60" fill="#D8C7A8" stroke="#111" stroke-width="3"/>
+      ${[176, 324].map(x => `<rect x="${x - 20}" y="262" width="40" height="40" fill="#D8C7A8" stroke="#111" stroke-width="3"/><path d="M${x - 14},262 Q${x},236 ${x + 14},262 Z" fill="#C9A24A" stroke="#111" stroke-width="3"/><rect x="${x - 6}" y="272" width="12" height="20" rx="6" fill="#6B4A2A"/>`).join('')}
+      <path d="M226,300 Q250,268 274,300 Z" fill="#C9A24A" stroke="#111" stroke-width="3"/><path d="M236,360 V326 Q250,310 264,326 V360 Z" fill="#6B4A2A" stroke="#111" stroke-width="2"/><rect x="60" y="360" width="380" height="140" fill="#B9A27A"/></g>`, 'shield', 'swoosh') },
   // ---- rebrands: a club's later logos, named <logo>_<year>.png, drawn when the schedule (data/rebrands.json) reaches
   // them. Site only: OOTP keeps the original. Same region, colors and city symbol; a new frame, lettering and art.
   'buenos_aires_gauchos_1885.png': { colors: ['#791730', '#FFE300'], about: 'The 1885 redesign put the gaucho\'s flat-brimmed hat under the Sun of May, the golden sun of Argentina, on a crowned winter-league shield.',
@@ -3128,6 +3239,201 @@ const LOGOS = {
     ${tower(176)}${tower(324)}</g>
     <path d="M196,118 L186,74 L218,96 L250,62 L282,96 L314,74 L304,118 Z" fill="${G}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/><rect x="194" y="116" width="112" height="14" rx="3" fill="${R}" stroke="${K}" stroke-width="4"/>
     ${[186, 250, 314].map((x, i) => `<circle cx="${x}" cy="${i === 1 ? 62 : 74}" r="7" fill="${G}" stroke="${K}" stroke-width="3"/>`).join('')}`; } },
+  'ger_royals_1900.png': { colors: ['#016960', '#FCB713'], about: 'The 1900 redesign traded the cameo for a script wordmark with a tail under a royal crown whose points are the jets of a fountain, for the City of Fountains.',
+    svg: () => { const GN = '#016960', G = '#FCB713', WT = '#7FC8E8', K = '#111';
+    const jet = (x, h, d) => `<path d="M${x},200 Q${x + d * 0.4},${200 - h} ${x + d},${200 - h * 0.35}" fill="none" stroke="${WT}" stroke-width="8" stroke-linecap="round"/>${[0.55, 0.75, 0.95].map(t => `<circle cx="${x + d * (t + 0.1)}" cy="${200 - h * 0.35 + 18 * t}" r="${5 - t * 2}" fill="${WT}"/>`).join('')}`;
+    return `${jet(250, 150, -120)}${jet(250, 150, 120)}${jet(250, 100, -70)}${jet(250, 100, 70)}<path d="M250,200 V40" stroke="${WT}" stroke-width="10" stroke-linecap="round"/><circle cx="250" cy="32" r="9" fill="${WT}"/>
+    <path d="M140,250 L160,150 L208,206 L250,118 L292,206 L340,150 L360,250 Z" fill="${G}" stroke="${K}" stroke-width="6" stroke-linejoin="round" opacity="0.92"/>
+    <rect x="136" y="246" width="228" height="34" rx="6" fill="${GN}" stroke="${K}" stroke-width="5"/>${[176, 218, 250, 282, 324].map(x => `<circle cx="${x}" cy="263" r="6" fill="${G}"/>`).join('')}
+    <text x="250" y="384" font-family="DejaVu Serif, serif" font-style="italic" font-weight="bold" font-size="104" fill="${GN}" text-anchor="middle" stroke="${G}" stroke-width="10" paint-order="stroke">Royals</text>
+    <path d="M330,394 Q250,428 92,410" fill="none" stroke="${G}" stroke-width="12" stroke-linecap="round"/>
+    <text x="250" y="456" ${SANS} font-size="22" fill="${GN}" text-anchor="middle" letter-spacing="6">KANSAS CITY · 1871</text>`; } },
+
+  'são_paulo_jaguares_1900.png': { colors: ['#B50514', '#111111'], about: 'The 1900 redesign set the jaguar leaping over a branch of coffee, the crop that made São Paulo rich in the 1890s, on a shield-shaped winter-league badge.',
+    svg: () => latBadge('#B50514', '#111111', '#FFF3E2', 'SÃO PAULO', 'Jaguares',
+      `<path d="M90,300 C140,280 180,292 220,276 C260,262 300,284 340,270 C370,262 396,270 420,262" fill="none" stroke="#5B3A1F" stroke-width="10" stroke-linecap="round"/>
+      ${[[150, 286], [210, 278], [270, 272], [330, 272], [390, 266]].map(([x, y], i) => `<ellipse cx="${x}" cy="${y + (i % 2 ? 18 : -16)}" rx="22" ry="10" fill="#2E7D32" stroke="#111" stroke-width="3" transform="rotate(${i % 2 ? 20 : -20} ${x} ${y})"/><circle cx="${x + 10}" cy="${y + 4}" r="7" fill="#B50514" stroke="#111" stroke-width="2"/>`).join('')}
+      <path d="M100,236 C130,200 180,186 230,190 C262,170 300,160 330,166 L360,150 L362,170 C384,176 398,192 396,208 L372,214 C356,224 330,226 310,222 C290,240 250,250 210,246 C180,262 150,262 120,252 Z" fill="#E8A33D" stroke="#111" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M100,236 C80,226 70,206 76,190" fill="none" stroke="#E8A33D" stroke-width="12" stroke-linecap="round"/><path d="M100,236 C80,226 70,206 76,190" fill="none" stroke="#111" stroke-width="3" stroke-dasharray="6 8"/>
+      ${[[170, 214], [200, 206], [230, 214], [260, 196], [290, 190], [210, 232], [150, 234], [280, 214]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="7" fill="none" stroke="#111" stroke-width="4"/>`).join('')}
+      <path d="M300,218 L340,250 L356,248 M300,218 L326,262 L340,264" fill="none" stroke="#E8A33D" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M140,246 L104,274 L90,272 M170,252 L150,286 L136,288" fill="none" stroke="#E8A33D" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M140,246 L104,274 L90,272 M170,252 L150,286 L136,288 M300,218 L340,250 L356,248 M300,218 L326,262 L340,264" fill="none" stroke="#111" stroke-width="3" stroke-dasharray="2 0" opacity="0.35"/>
+      <path d="M338,168 L346,146 L358,164 Z" fill="#E8A33D" stroke="#111" stroke-width="4" stroke-linejoin="round"/>
+      <circle cx="362" cy="182" r="5" fill="#111"/><path d="M380,204 L396,208 M372,212 C380,218 390,216 396,210" fill="none" stroke="#111" stroke-width="3"/>`, 'shield', 'plate') },
+
+  'pittsburgh_pirates_1900.png': { colors: ['#FDB827', '#000000'], about: 'The 1900 redesign put a ship\'s wheel at the Point, where the Allegheny and the Monongahela meet to form the Ohio, the three rivers of Pittsburgh, under an arched name and over a script nickname.',
+    svg: () => { const Y = '#FDB827', K = '#111', B = '#4A90C8', W = '#F4F1EA';
+    let spokes = ''; for (let i = 0; i < 8; i++) { const a = i * Math.PI / 4; spokes += `<path d="M${(250 + 70 * Math.cos(a)).toFixed(1)},${(220 + 70 * Math.sin(a)).toFixed(1)} L${(250 + 134 * Math.cos(a)).toFixed(1)},${(220 + 134 * Math.sin(a)).toFixed(1)}" stroke="${Y}" stroke-width="14" stroke-linecap="round"/><circle cx="${(250 + 138 * Math.cos(a)).toFixed(1)}" cy="${(220 + 138 * Math.sin(a)).toFixed(1)}" r="12" fill="${Y}" stroke="${K}" stroke-width="4"/>`; }
+    return `<defs><path id="ppa" d="M70,190 A190,190 0 0 1 430,190"/></defs>
+    ${spokes}<circle cx="250" cy="220" r="112" fill="none" stroke="${K}" stroke-width="26"/><circle cx="250" cy="220" r="112" fill="none" stroke="${Y}" stroke-width="16"/>
+    <circle cx="250" cy="220" r="76" fill="${W}" stroke="${K}" stroke-width="6"/>
+    <clipPath id="ppc"><circle cx="250" cy="220" r="72"/></clipPath><g clip-path="url(#ppc)">
+    <path d="M178,170 L250,232 L322,170" fill="none" stroke="${B}" stroke-width="22" stroke-linejoin="round"/><path d="M250,226 V300" stroke="${B}" stroke-width="30"/>
+    <path d="M200,160 L250,206 L300,160 L300,148 L200,148 Z" fill="#3A5A2A"/></g>
+    <circle cx="250" cy="220" r="14" fill="${Y}" stroke="${K}" stroke-width="4"/>
+    <text ${SERIF} font-size="38" fill="${K}" text-anchor="middle" letter-spacing="5" stroke="${Y}" stroke-width="7" paint-order="stroke"><textPath href="#ppa" startOffset="50%">PITTSBURGH</textPath></text>
+    <text x="250" y="412" font-family="DejaVu Serif, serif" font-style="italic" font-weight="bold" font-size="96" fill="${Y}" text-anchor="middle" stroke="${K}" stroke-width="12" paint-order="stroke">Pirates</text>
+    <path d="M100,428 Q250,448 400,424" fill="none" stroke="${K}" stroke-width="10" stroke-linecap="round"/>
+    <text x="250" y="474" ${SANS} font-size="22" fill="${K}" text-anchor="middle" letter-spacing="8">1871</text>`; } },
+
+  'barranquilla_caimanes_1900.png': { colors: ['#008253', '#FFFFFF'], about: 'The 1900 redesign drew the caiman head-on with its jaws open at the mouth of the Magdalena, the Caribbean sun behind it, on a diamond winter-league badge with the nickname arched across it.',
+    svg: () => latBadge('#008253', '#F2C200', '#EAF4FB', 'BARRANQUILLA', 'Caimanes',
+      `<circle cx="250" cy="180" r="70" fill="#F2C200"/>${Array.from({ length: 12 }, (_, i) => { const a = i * Math.PI / 6; return `<path d="M${(250 + 80 * Math.cos(a)).toFixed(1)},${(180 + 80 * Math.sin(a)).toFixed(1)} L${(250 + 104 * Math.cos(a)).toFixed(1)},${(180 + 104 * Math.sin(a)).toFixed(1)}" stroke="#F2C200" stroke-width="8" stroke-linecap="round"/>`; }).join('')}
+      <rect x="60" y="250" width="380" height="200" fill="#3A7BD5"/>
+      <path d="M120,262 C130,224 170,204 214,200 L246,176 C262,170 280,176 284,190 L404,160 C414,160 418,170 410,176 L300,214 L410,214 C420,218 418,230 406,232 L290,240 C260,262 200,272 120,270 Z" fill="#5E8C3A" stroke="#111" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M300,214 L410,214 L406,232 L290,240 Z" fill="#C0392B" opacity="0.85"/><path d="M290,206 L404,168" stroke="#C0392B" stroke-width="10" stroke-linecap="round"/>
+      ${[310, 334, 358, 382].map(x => `<path d="M${x},${204 - (x - 300) * 0.31} l6,12 l6,-14" fill="#fff" stroke="#111" stroke-width="2"/><path d="M${x},216 l6,-12 l6,12" fill="#fff" stroke="#111" stroke-width="2"/>`).join('')}
+      <circle cx="258" cy="184" r="12" fill="#F2C200" stroke="#111" stroke-width="4"/><path d="M258,176 V192" stroke="#111" stroke-width="4"/>
+      ${[150, 180, 210].map(x => `<path d="M${x},${238 - (x - 150) * 0.3} l10,-14 l10,14" fill="#3D6B26" stroke="#111" stroke-width="2"/>`).join('')}
+      <path d="M70,270 q20,-10 40,0 t40,0 t40,0 M310,270 q20,-10 40,0 t40,0 t40,0" fill="none" stroke="#fff" stroke-width="5"/>`, 'diamond', 'arch') },
+
+  'dublin_shamrocks_1900.png': { colors: ['#169B62', '#FF883E'], about: 'The 1900 redesign moved the shamrock into a football roundel ringed with Celtic knotwork, beside the harp of Ireland, with the city\'s Irish name, Baile Átha Cliath.',
+    svg: () => { const GR = '#169B62', O = '#FF883E', W = '#F7F4EC', K = '#111';
+    let knot = ''; for (let i = 0; i < 24; i++) { const a = i * Math.PI / 12; knot += `<circle cx="${(250 + 176 * Math.cos(a)).toFixed(1)}" cy="${(250 + 176 * Math.sin(a)).toFixed(1)}" r="16" fill="none" stroke="${O}" stroke-width="4"/>`; }
+    const leaf = r => `<path d="M0,0 C-44,-34 -22,-74 0,-50 C22,-74 44,-34 0,0 Z" fill="${GR}" stroke="${K}" stroke-width="3" transform="translate(270 246) rotate(${r})"/>`;
+    return `<circle cx="250" cy="250" r="240" fill="${GR}"/><circle cx="250" cy="250" r="230" fill="none" stroke="${O}" stroke-width="4"/>
+    ${ring('DUBLIN SHAMROCKS', 200, { size: 30, spacing: 6, fill: W })}${ring('BAILE ÁTHA CLIATH · 1871', 202, { size: 17, spacing: 3, fill: W, bottom: true })}
+    <circle cx="250" cy="250" r="176" fill="none" stroke="${GR}" stroke-width="30"/>${knot}
+    <circle cx="250" cy="250" r="156" fill="${W}" stroke="${O}" stroke-width="6"/>
+    <path d="M150,330 C148,250 164,190 196,160 L214,168 C190,200 178,258 180,330 Z" fill="#C9A227" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M196,160 C230,140 262,150 286,180" fill="none" stroke="#C9A227" stroke-width="12" stroke-linecap="round"/>
+    ${[0, 1, 2, 3, 4].map(i => `<path d="M${186 + i * 8},${178 + i * 4} L${180 + i * 6},${320}" stroke="#8B6B1E" stroke-width="2"/>`).join('')}
+    <path d="M272,250 C282,290 300,318 322,336" fill="none" stroke="${GR}" stroke-width="12" stroke-linecap="round"/>
+    ${leaf(0)}${leaf(-115)}${leaf(115)}<circle cx="270" cy="246" r="8" fill="${O}"/>`; } },
+
+  'naples_vesuvians_1900.png': { colors: ['#1E1E9E', '#F37A03'], about: 'The 1900 redesign squared Vesuvius into a bold modern peak with its lava running, under the smoke plume that became the club\'s calling card, inside an octagonal Italian football badge.',
+    svg: () => { const B = '#1E1E9E', O = '#F37A03', W = '#F4F1EA', K = '#111';
+    const oct = r => Array.from({ length: 8 }, (_, i) => { const a = Math.PI / 8 + i * Math.PI / 4; return `${(250 + r * Math.cos(a)).toFixed(1)},${(250 + r * Math.sin(a)).toFixed(1)}`; }).join(' ');
+    return `<polygon points="${oct(240)}" fill="${O}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/><polygon points="${oct(224)}" fill="${B}"/>
+    <rect x="130" y="70" width="240" height="56" rx="6" fill="${W}" stroke="${O}" stroke-width="5"/><text x="250" y="112" ${SERIF} font-size="42" fill="${B}" text-anchor="middle" letter-spacing="10">NAPOLI</text>
+    <path d="M250,250 C230,226 254,206 240,184 C262,190 276,170 300,178 C320,164 344,176 340,196" fill="none" stroke="#B9BEC8" stroke-width="22" stroke-linecap="round"/>
+    <path d="M110,350 L216,236 H284 L390,350 Z" fill="#3B2A26" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M216,236 H284 L270,252 L262,244 L254,270 L246,248 L238,262 L230,250 Z" fill="${O}"/><path d="M254,268 L262,300 L250,330 L262,350" fill="none" stroke="${O}" stroke-width="8" stroke-linejoin="round"/>
+    <path d="M110,350 H390" stroke="${O}" stroke-width="6"/>${[366, 384].map(y => `<path d="M130,${y} q15,-8 30,0 t30,0 t30,0 t30,0 t30,0 t30,0 t30,0 t30,0" fill="none" stroke="#6FA8DC" stroke-width="4"/>`).join('')}
+    <text x="250" y="430" ${SANS} font-size="20" fill="${W}" text-anchor="middle" letter-spacing="4">VESUVIANS · 1871</text>`; } },
+
+  'spporo_fighters_1900.png': { colors: ['#0071BC', '#EE9C21'], about: 'The 1900 redesign took Sapporo\'s snow for its emblem: a six-armed snow crystal around a baseball, over a script wordmark with a tail and the city\'s name in kanji.',
+    svg: () => { const B = '#0071BC', O = '#EE9C21', K = '#111', JA = 'font-family="WenQuanYi Zen Hei, sans-serif" font-weight="bold"';
+    const arm = a => `<g transform="rotate(${a} 250 180)"><path d="M250,180 V64" stroke="${B}" stroke-width="16" stroke-linecap="round"/><path d="M250,104 L226,84 M250,104 L274,84 M250,130 L218,104 M250,130 L282,104" stroke="${B}" stroke-width="10" stroke-linecap="round"/></g>`;
+    return `${[0, 60, 120, 180, 240, 300].map(arm).join('')}
+    <polygon points="${Array.from({ length: 6 }, (_, i) => { const a = Math.PI / 6 + i * Math.PI / 3; return `${(250 + 62 * Math.cos(a)).toFixed(1)},${(180 + 62 * Math.sin(a)).toFixed(1)}`; }).join(' ')}" fill="${O}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
+    ${baseball(250, 180, 38, K)}
+    <text x="250" y="392" font-family="DejaVu Serif, serif" font-style="italic" font-weight="bold" font-size="92" fill="${B}" text-anchor="middle" stroke="${O}" stroke-width="10" paint-order="stroke">Fighters</text>
+    <path d="M110,408 Q250,430 420,398" fill="none" stroke="${O}" stroke-width="10" stroke-linecap="round"/>
+    <text x="250" y="462" ${JA} font-size="30" fill="${B}" text-anchor="middle" letter-spacing="8">札幌 · 1871</text>`; } },
+
+  'johannesburg_goldminers_1900.png': { colors: ['#FFD700', '#9B0101'], about: 'The 1900 redesign raised a mine\'s headframe over the reef, its wheel turning against a gold sunburst, inside a ring of Ndebele house painting, for eGoli, the place of gold.',
+    svg: () => { const G = '#FFD700', M = '#9B0101', K = '#111', S = '#6B3E1F';
+    let rays = ''; for (let i = 0; i < 16; i++) { const a = i * Math.PI / 8; rays += `<path d="M250,250 L${(250 + 170 * Math.cos(a - 0.09)).toFixed(1)},${(250 + 170 * Math.sin(a - 0.09)).toFixed(1)} L${(250 + 170 * Math.cos(a + 0.09)).toFixed(1)},${(250 + 170 * Math.sin(a + 0.09)).toFixed(1)} Z" fill="${G}" opacity="0.55"/>`; }
+    return afroBadge('ndebele', [M, G, '#1F6FB2', '#2E9A4E', '#fff'], G, M, 'JOHANNESBURG', 'GOLDMINERS', `
+    <circle cx="250" cy="250" r="170" fill="${M}"/>${rays}
+    <path d="M190,340 L232,176 H268 L310,340" fill="none" stroke="${S}" stroke-width="12" stroke-linejoin="round"/><path d="M204,290 H296 M216,240 H284 M228,206 H272 M204,290 L284,240 M296,290 L216,240" stroke="${S}" stroke-width="7"/>
+    <circle cx="250" cy="170" r="30" fill="none" stroke="${K}" stroke-width="7"/><circle cx="250" cy="170" r="30" fill="none" stroke="${G}" stroke-width="3"/>${[0, 45, 90, 135].map(a => `<path d="M250,170 m${(-28 * Math.cos(a * Math.PI / 180)).toFixed(1)},${(-28 * Math.sin(a * Math.PI / 180)).toFixed(1)} l${(56 * Math.cos(a * Math.PI / 180)).toFixed(1)},${(56 * Math.sin(a * Math.PI / 180)).toFixed(1)}" stroke="${K}" stroke-width="4"/>`).join('')}
+    <path d="M140,340 H360 L340,372 H160 Z" fill="${G}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>`); } },
+
+  'sevilla_naranjas_1900.png': { colors: ['#F28C00', '#1E6B3A'], about: 'The 1900 redesign split a Spanish football shield between the Giralda, the old minaret that is Seville\'s bell tower, and a bitter-orange branch, under a crown and the city\'s motto, NO8DO.',
+    svg: () => { const O = '#F28C00', GN = '#1E6B3A', C = '#FFF6E5', K = '#111', sh = 'M100,120 H400 V280 C400,380 330,432 250,462 C170,432 100,380 100,280 Z';
+    return `<path d="M150,112 L136,56 L194,84 L250,40 L306,84 L364,56 L350,112 Z" fill="${O}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
+    <path d="${sh}" fill="${O}" ${shieldAt(1.05)}/><path d="${sh}" fill="${GN}"/>
+    <clipPath id="svc"><path d="${sh}"/></clipPath><g clip-path="url(#svc)"><rect x="250" y="120" width="160" height="350" fill="${C}"/></g>
+    <path d="M150,380 V230 H172 V180 H184 L188,150 L194,180 H206 V230 H228 V380 Z" fill="${C}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>${[250, 290, 330].map(y => `<rect x="180" y="${y}" width="18" height="24" rx="9" fill="${GN}"/>`).join('')}<rect x="174" y="196" width="30" height="20" rx="4" fill="${O}"/>
+    <path d="M270,210 C300,220 330,250 352,300" fill="none" stroke="#5B3A1F" stroke-width="8" stroke-linecap="round"/>
+    <ellipse cx="300" cy="214" rx="20" ry="9" fill="#2E8B47" transform="rotate(-20 300 214)"/><ellipse cx="350" cy="262" rx="20" ry="9" fill="#2E8B47" transform="rotate(40 350 262)"/>
+    <circle cx="320" cy="268" r="34" fill="${O}" stroke="#C46200" stroke-width="4"/>${seams(320, 268, 34, '#fff')}<circle cx="360" cy="320" r="22" fill="${O}" stroke="#C46200" stroke-width="4"/>
+    <text x="250" y="166" ${SERIF} font-size="30" fill="${C}" text-anchor="middle" letter-spacing="8" stroke="${GN}" stroke-width="6" paint-order="stroke">SEVILLA</text>
+    <rect x="150" y="390" width="200" height="34" rx="4" fill="${O}" stroke="${K}" stroke-width="4"/><text x="250" y="414" ${SANS} font-size="17" fill="${K}" text-anchor="middle" letter-spacing="3">NARANJAS 1871</text>
+    <text x="300" y="370" ${SERIF} font-size="20" fill="${GN}" text-anchor="middle" letter-spacing="2">NO8DO</text>`; } },
+
+  'washington_nationals_alt_1900.png': { colors: ['#AB0003', '#11225B'], about: 'The club\'s first alternate mark, a sleeve patch from 1900: three red stars over two red bars, the District\'s own emblem, taken from the arms of George Washington\'s family.',
+    svg: () => { const R = '#AB0003', N = '#11225B', W = '#F4F1EA', sh = 'M110,70 H390 V250 C390,350 320,410 250,440 C180,410 110,350 110,250 Z';
+    return `<path d="${sh}" fill="${N}" ${shieldAt(1.07)}/><path d="${sh}" fill="${W}"/>
+    ${[170, 250, 330].map(x => star(x, 140, 36, R)).join('')}
+    <clipPath id="wac"><path d="${sh}"/></clipPath><g clip-path="url(#wac)"><rect x="100" y="210" width="300" height="50" fill="${R}"/><rect x="100" y="300" width="300" height="50" fill="${R}"/></g>
+    <text x="250" y="406" ${SANS} font-size="26" fill="${N}" text-anchor="middle" letter-spacing="8">DC</text>`; } },
+
+  'allstar_1895.png': { colors: ['#0B3C7A', '#C8102E'], about: 'Yokohama hosted the 1895 All-Star Game. The great wave off Kanagawa, the prefecture around the port, curls on an uchiwa, a round Japanese fan, with a baseball for the sun, over a script wordmark and the game\'s name in Japanese: 横浜オールスター.',
+    svg: () => { const B = '#0B3C7A', R = '#C8102E', C = '#F6EFDF', K = '#111', JA = 'font-family="WenQuanYi Zen Hei, sans-serif" font-weight="bold"';
+    return `<rect x="238" y="236" width="24" height="96" rx="8" fill="#8B5A2B" stroke="${K}" stroke-width="4"/>
+    <circle cx="250" cy="150" r="124" fill="${B}" stroke="${K}" stroke-width="6"/><circle cx="250" cy="150" r="112" fill="${C}"/>
+    <clipPath id="a95"><circle cx="250" cy="150" r="112"/></clipPath><g clip-path="url(#a95)">
+    ${[-60, -30, 0, 30, 60].map(a => `<path d="M250,272 L${(250 + 200 * Math.sin(a * Math.PI / 180)).toFixed(1)},${(272 - 200 * Math.cos(a * Math.PI / 180)).toFixed(1)}" stroke="#E4D6B8" stroke-width="3"/>`).join('')}
+    ${baseball(300, 100, 30, K)}
+    <path d="M130,262 C150,196 196,150 250,146 C300,142 330,170 324,198 C316,224 284,222 284,202 C284,188 300,186 304,196 C300,170 262,166 240,190 C216,216 230,250 262,262 Z" fill="${B}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M150,248 C170,206 206,180 246,176 M176,252 C194,222 220,206 248,204" fill="none" stroke="#fff" stroke-width="5"/>
+    ${[[314, 196], [298, 186], [324, 210]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="5" fill="#fff"/>`).join('')}
+    <path d="M120,262 C200,250 300,262 380,250 V280 H120 Z" fill="${B}"/></g>
+    <text x="250" y="400" font-family="DejaVu Serif, serif" font-style="italic" font-weight="bold" font-size="82" fill="${R}" text-anchor="middle" stroke="${B}" stroke-width="10" paint-order="stroke">All-Star</text>
+    <path d="M100,416 Q250,438 404,410" fill="none" stroke="${B}" stroke-width="10" stroke-linecap="round"/>
+    <text x="250" y="468" ${JA} font-size="28" fill="${B}" text-anchor="middle" letter-spacing="3">横浜オールスター · 1895</text>`; } },
+
+  'allstar_1896.png': { colors: ['#DA121A', '#072357'], about: 'Panama City hosted the 1896 All-Star Game, its third. The stone tower of the old cathedral of Panamá Viejo, the first city, left in ruins after the pirate Henry Morgan sacked it in 1671, stands by the Pacific inside a mola, the layered cut-cloth panels sewn by the Guna women of Panama, between the blue and red stars of the isthmus, with the game\'s name in Spanish.',
+    svg: () => { const R = '#DA121A', N = '#072357', O = '#F28C28', K = '#111', C = '#F4EAD5';
+    const zig = (y, w, col) => { let d = `M${250 - w},${y}`; for (let x = -w; x < w; x += 20) d += ` l10,-10 l10,10`; return `<path d="${d}" fill="none" stroke="${col}" stroke-width="5"/>`; };
+    return `<rect x="30" y="50" width="440" height="400" rx="40" fill="${R}" stroke="${K}" stroke-width="6"/>
+    <rect x="50" y="70" width="400" height="360" rx="30" fill="${K}"/><rect x="62" y="82" width="376" height="336" rx="26" fill="${O}"/>
+    <rect x="76" y="96" width="348" height="308" rx="22" fill="${K}"/><rect x="88" y="108" width="324" height="284" rx="18" fill="${C}"/>
+    ${[66, 434].map(x => [120, 250, 380].map(y => `<rect x="${x - 4}" y="${y - 22}" width="8" height="44" rx="4" fill="${C}"/>`).join('')).join('')}
+    ${star(128, 230, 22, N)}${star(372, 230, 22, R)}
+    <text x="250" y="156" ${SERIF} font-size="40" fill="${N}" text-anchor="middle" letter-spacing="6">PANAMÁ</text>
+    <path d="M206,330 V206 L214,196 L222,206 V188 H236 V176 L250,166 L264,176 V188 H278 V206 L286,198 L294,212 V330 Z" fill="#A89A80" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    ${[214, 250, 286].map(y => `<path d="M238,${y + 30} V${y + 14} Q250,${y} 262,${y + 14} V${y + 30} Z" fill="${K}"/>`).join('').replace(/286\+/g, '')}
+    <path d="M100,330 H400 V392 H100 Z" fill="#2F7EC4"/>${zig(348, 140, '#fff')}${zig(370, 140, '#fff')}
+    <rect x="110" y="392" width="280" height="40" rx="6" fill="${N}" stroke="${K}" stroke-width="4"/>
+    <text x="250" y="418" ${SANS} font-size="16" fill="#fff" text-anchor="middle" letter-spacing="1" textLength="256" lengthAdjust="spacingAndGlyphs">JUEGO DE ESTRELLAS · 1896</text>`; } },
+
+  'allstar_1897.png': { colors: ['#7A4E2D', '#1E6B3A'], about: 'Riyadh hosted the 1897 All-Star Game. Masmak, the mud-brick fortress of the old walled town, rises with its tapering watchtowers inside the frame of a painted Najdi door, bright with the triangles of the region\'s house painting, with the game\'s name in Arabic: مباراة النجوم.',
+    svg: () => { const M = '#C9A27A', BR = '#7A4E2D', GN = '#1E6B3A', R = '#B5261E', Y = '#E3B23C', K = '#111', W = '#F6EFE0';
+    let tri = ''; for (let i = 0; i < 12; i++) { tri += `<path d="M${74 + i * 30},96 l15,-26 l15,26 Z" fill="${[R, GN, Y][i % 3]}" stroke="${K}" stroke-width="2"/>`; }
+    let side = ''; for (let j = 0; j < 9; j++) for (const x of [54, 422]) side += `<path d="M${x},${130 + j * 34} h24 l-12,24 Z" fill="${[GN, Y, R][j % 3]}" stroke="${K}" stroke-width="2"/>`;
+    return `<path d="M40,470 V100 Q40,40 250,30 Q460,40 460,100 V470 Z" fill="${BR}" stroke="${K}" stroke-width="6"/>
+    <path d="M90,450 V140 Q90,100 250,96 Q410,100 410,140 V450 Z" fill="${W}" stroke="${K}" stroke-width="4"/>${tri}${side}
+    <text x="250" y="150" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="34" fill="${GN}" text-anchor="middle">مباراة النجوم</text>
+    <path d="M130,340 L140,220 H176 L184,250 H222 L226,206 H274 L278,250 H316 L324,220 H360 L370,340 Z" fill="${M}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    ${[[140, 176, 220], [226, 274, 206], [324, 360, 220]].map(([a, b, y]) => { let c = ''; for (let x = a; x < b; x += 12) c += `<path d="M${x},${y} l6,-10 l6,10" fill="${M}" stroke="${K}" stroke-width="2"/>`; return c; }).join('')}
+    ${[[158, 260], [250, 240], [342, 260], [200, 290], [300, 290]].map(([x, y]) => `<path d="M${x - 5},${y} l5,-10 l5,10 Z" fill="${BR}"/>`).join('')}
+    <path d="M234,340 V300 Q250,282 266,300 V340 Z" fill="${BR}" stroke="${K}" stroke-width="3"/>
+    <path d="M100,340 H400" stroke="${BR}" stroke-width="6"/>
+    <text x="250" y="390" ${SERIF} font-size="40" fill="${BR}" text-anchor="middle" letter-spacing="8">RIYADH</text>
+    <text x="250" y="420" ${SANS} font-size="16" fill="${GN}" text-anchor="middle" letter-spacing="2">ALL-STAR GAME · 1897</text>`; } },
+
+  'allstar_1898.png': { colors: ['#008253', '#F2C200'], about: 'Barranquilla hosted the 1898 All-Star Game. The Torito, the bull mask of the city\'s great Carnival, decked with flowers and mirrors, is set on the head of a tambora, the drum of cumbia, laced around its rim, with the game\'s name in Spanish.',
+    svg: () => { const GN = '#008253', Y = '#F2C200', R = '#C8102E', K = '#111', C = '#F4E2C0';
+    let lace = ''; for (let i = 0; i < 20; i++) { const a = i * Math.PI / 10, b = a + Math.PI / 20, p = (q, r) => `${(250 + r * Math.cos(q)).toFixed(1)},${(250 + r * Math.sin(q)).toFixed(1)}`; lace += `<path d="M${p(a, 200)} L${p(b, 236)} L${p(a + Math.PI / 10, 200)}" fill="none" stroke="${Y}" stroke-width="5"/>`; }
+    return `<circle cx="250" cy="250" r="240" fill="${GN}" stroke="${K}" stroke-width="6"/>${lace}<circle cx="250" cy="250" r="236" fill="none" stroke="${R}" stroke-width="6"/>
+    <circle cx="250" cy="250" r="196" fill="${C}" stroke="${K}" stroke-width="6"/>
+    <path d="M168,180 C130,170 110,130 120,96 C140,130 166,146 196,150 Z M332,180 C370,170 390,130 380,96 C360,130 334,146 304,150 Z" fill="#F4F1EA" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M180,150 C180,130 320,130 320,150 L310,250 C300,300 280,320 250,322 C220,320 200,300 190,250 Z" fill="#3B2A26" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
+    <ellipse cx="250" cy="290" rx="40" ry="28" fill="${R}" stroke="${K}" stroke-width="4"/><circle cx="236" cy="290" r="6" fill="${K}"/><circle cx="264" cy="290" r="6" fill="${K}"/>
+    <circle cx="214" cy="206" r="14" fill="#fff" stroke="${K}" stroke-width="4"/><circle cx="286" cy="206" r="14" fill="#fff" stroke="${K}" stroke-width="4"/><circle cx="216" cy="208" r="6" fill="${K}"/><circle cx="284" cy="208" r="6" fill="${K}"/>
+    ${[[250, 160, R], [212, 168, Y], [288, 168, '#1F6FB2']].map(([x, y, c]) => `<g transform="translate(${x} ${y})">${[0, 72, 144, 216, 288].map(a => `<ellipse cx="0" cy="-9" rx="6" ry="9" fill="${c}" stroke="${K}" stroke-width="2" transform="rotate(${a})"/>`).join('')}<circle r="5" fill="#fff"/></g>`).join('')}
+    <path d="M200,244 l8,-8 l8,8 l-8,8 Z M284,244 l8,-8 l8,8 l-8,8 Z" fill="#CFE6F7" stroke="${K}" stroke-width="2"/>
+    <defs><path id="a98" d="M86,250 A164,164 0 0 1 414,250"/></defs>
+    <path d="M58,350 L98,330 L98,392 L58,412 L78,380 Z M442,350 L402,330 L402,392 L442,412 L422,380 Z" fill="${R}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M94,326 Q250,356 406,326 L406,388 Q250,418 94,388 Z" fill="${Y}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
+    <text x="250" y="366" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="30" fill="${GN}" text-anchor="middle" textLength="290" lengthAdjust="spacingAndGlyphs">Juego de Estrellas</text>
+    <text x="250" y="384" ${SANS} font-size="13" fill="${K}" text-anchor="middle" letter-spacing="3">BARRANQUILLA · 1898</text>`; } },
+
+  'allstar_1899.png': { colors: ['#14315C', '#C98A2B'], about: 'Cape Town hosted the 1899 All-Star Game. The Castle of Good Hope, the five-pointed star fort the Dutch built on the shore of Table Bay in the 1660s, seen from above, is the game\'s star, inside a ring of the beadwork of the Cape\'s Xhosa people.',
+    svg: () => { const N = '#14315C', O = '#C98A2B', K = '#111', S = '#3D7CC9';
+    const pt = (i, r) => { const a = -Math.PI / 2 + i * 2 * Math.PI / 5; return [250 + r * Math.cos(a), 236 + r * Math.sin(a)]; };
+    const P = (a, r) => [250 + r * Math.cos(a), 236 + r * Math.sin(a)], ang = i => -Math.PI / 2 + i * 2 * Math.PI / 5;
+    const poly = pts => pts.map(([x, y]) => `${x.toFixed(1)},${y.toFixed(1)}`).join(' ');
+    const wall = [0, 1, 2, 3, 4].map(i => P(ang(i), 86));
+    const bastion = i => poly([P(ang(i) - 0.2, 78), P(ang(i) - 0.34, 108), P(ang(i), 136), P(ang(i) + 0.34, 108), P(ang(i) + 0.2, 78)]);
+    return `${afroRing('beads', ['#fff', S, '#C8102E', K, O])}
+    <circle cx="250" cy="250" r="172" fill="#7FB86A"/><path d="M78,300 H422 V430 H78 Z" fill="${S}"/><clipPath id="a99"><circle cx="250" cy="250" r="170"/></clipPath>
+    <g clip-path="url(#a99)"><path d="M78,300 Q150,292 220,300 T360,300 T430,300 V440 H78 Z" fill="${S}"/>${[326, 352].map(y => `<path d="M90,${y} q20,-8 40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0" fill="none" stroke="#fff" stroke-width="4"/>`).join('')}</g>
+    <path d="M${poly(wall).replace(/ /g, ' L')} Z" fill="none" stroke="#5B3A1F" stroke-width="30" stroke-linejoin="round"/>
+    <polygon points="${poly(wall)}" fill="#E9C98E" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    ${[0, 1, 2, 3, 4].map(i => `<polygon points="${bastion(i)}" fill="${O}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>`).join('')}
+    <path d="M${P(ang(1), 86).map(v => v.toFixed(1)).join(',')} L${P(ang(4), 86).map(v => v.toFixed(1)).join(',')}" stroke="#5B3A1F" stroke-width="10"/>
+    <rect x="226" y="244" width="48" height="28" fill="${N}" stroke="${K}" stroke-width="3"/><path d="M226,244 L250,230 L274,244" fill="${N}" stroke="${K}" stroke-width="3"/>
+    <path d="M66,390 L104,370 L104,432 L66,452 L88,422 Z M434,390 L396,370 L396,432 L434,452 L412,422 Z" fill="${N}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M100,366 Q250,390 400,366 L400,428 Q250,452 100,428 Z" fill="${O}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
+    <text x="250" y="404" ${SERIF} font-size="30" fill="${N}" text-anchor="middle" letter-spacing="4">CAPE TOWN</text>
+    <text x="250" y="424" ${SANS} font-size="13" fill="${N}" text-anchor="middle" letter-spacing="2">ALL-STAR GAME · 1899</text>`; } },
+
 };
 
 async function main() {
