@@ -1,5 +1,9 @@
 {
  "_how": "How each country's World Baseball Classic crest changes: [year, name on the crest, what it shows]. A crest is drawn as logos/png/wbc_<abbr>_<year>.png and first worn at the next Classic on or after its year. Only the 1904 crests are checked against sources: check every later flag and date before drawing it. Where the flag never changes, a redesign is listed as a team would do it.",
+ "IRL": [[1904, "Ireland", "gold harp on green, the nationalists' unofficial flag, under British rule"], [1922, "Ireland", "green, white and orange of the Free State"]],
+ "COL": [[1904, "Colombia", "the tricolor of 1861 and the condor of the arms"]],
+ "PAN": [[1904, "Panamá", "the first flag of November 1903, blue by the pole"], [1905, "Panamá", "today's order of quarters, from the law of June 1904"]],
+ "RSA": [[1904, "South Africa", "springbok; four British colonies, no shared flag"], [1910, "South Africa", "the Union: check its flag"], [1928, "South Africa", "orange, white and blue"], [1994, "South Africa", "the flag of democracy"]],
  "USA": [[1904, "United States", "45-star flag (1896)"], [1908, "United States", "46 stars, Oklahoma"], [1912, "United States", "48 stars"], [1960, "United States", "50 stars"]],
  "CAN": [[1904, "Canada", "Red Ensign and maple leaf, a British dominion"], [1922, "Canada", "Red Ensign with the arms granted in 1921"], [1965, "Canada", "the Maple Leaf flag"]],
  "MEX": [[1904, "México", "Porfirian front-facing eagle"], [1916, "México", "Carranza's eagle in profile"], [1934, "México", "eagle redrawn"], [1968, "México", "today's eagle"]],
@@ -28,7 +32,7 @@
  "PHI": [[1904, "Filipinas", "the sun and stars of 1898, under the United States"], [1908, "Filipinas", "the flag is banned (1907 to 1919): a local symbol instead"], [1920, "Philippines", "the sun and stars are legal again"], [1946, "Pilipinas", "independence"]],
  "JPN": [[1904, "Japan", "the red sun"], [1948, "Japan", "under Allied occupation, a local symbol such as the cherry blossom"], [1952, "Japan", "the red sun again"], [1999, "Japan", "the flag set in law"]],
  "KOR": [[1904, "Korea", "the Taegukgi of the Korean Empire"], [1910, "Korea", "under Japanese rule, the flag suppressed: the rose of Sharon"], [1948, "Korea", "the Taegukgi of the Republic of Korea"]],
- "PRK": [[1948, "North Korea", "the North's own flag; before 1948 a local symbol, if it qualifies"]],
+ "PRK": [[1904, "North Korea", "the Taedong Gate of Pyongyang; one Korea under the empire, whose flag the other side wears"], [1948, "North Korea", "the North's own flag; before 1948 a local symbol, if it qualifies"]],
  "CHN": [[1904, "China", "the Qing dragon flag"], [1912, "China", "five colors of the Republic"], [1928, "China", "blue sky, white sun and red earth"], [1949, "China", "the red flag with five stars"]],
  "TPE": [[1904, "Formosa", "the yellow tiger of 1895, under Japan"], [1945, "Taiwan", "under the Republic of China: blue sky, white sun and red earth"], [1981, "Chinese Taipei", "the plum blossom used at the Olympics"]],
  "AUS": [[1904, "Australia", "six-pointed Commonwealth Star"], [1908, "Australia", "seven-pointed star"], [1984, "Australia", "same flag, green and gold redesign"]],
