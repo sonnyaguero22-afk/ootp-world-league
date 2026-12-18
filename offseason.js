@@ -54,10 +54,16 @@ for (const [id, r] of Object.entries(rebrands)) {
   if (png(file)) season(last + 1).logos.push({ team: +id, club: club(id), copy: `logos/png/${file}`, as: teams[id].logo, drawn: true, catchup: y });
 }
 
+// The era check (era.js): only when the league has drifted from MLB's same years does the next offseason
+// get an `era` entry with the modifiers to change; while it tracks, nothing is listed.
+const eraCheck = require('./era')(sbl);
+if (eraCheck.hr?.multiplyModifierBy || eraCheck.k?.multiplyModifierBy) season(last + 1).era = eraCheck;
+console.log(`${process.env.GITHUB_ACTIONS ? (eraCheck.status.startsWith("drifting") ? "::warning::" : "::notice::") : ""}era check ${eraCheck.years?.join('-') || ''}: ${eraCheck.status} (HR/G ${eraCheck.hr?.sbl} vs MLB ${eraCheck.hr?.mlb}, K/G ${eraCheck.k?.sbl} vs MLB ${eraCheck.k?.mlb})`);
+
 const sorted = Object.fromEntries(Object.keys(out).sort().map(y => [y, out[y]]));
 fs.mkdirSync(path.join(__dirname, 'autopilot'), { recursive: true });
 fs.writeFileSync(path.join(__dirname, 'autopilot', 'offseason.json'),
-  '{\n"_how": "Changes to make in OOTP in the offseason BEFORE each season (written by offseason.js; do not edit by hand). parks: set the club\'s ballpark name and capacity. logos: copy the file over the club\'s logo in the save (drawn: false means it is not drawn yet; skip it and note it). legends: the club Hall of Famers whose plaques and statues move to a new park (site lore from hof.js; nothing to enter in OOTP).",\n'
+  '{\n"_how": "Changes to make in OOTP in the offseason BEFORE each season (written by offseason.js; do not edit by hand). parks: set the club\'s ballpark name and capacity. logos: copy the file over the club\'s logo in the save (drawn: false means it is not drawn yet; skip it and note it). legends: the club Hall of Famers whose plaques and statues move to a new park (site lore from hof.js; nothing to enter in OOTP). era (only when the league has drifted from real MLB two seasons running): multiply the SBL home run or strikeout modifier in the league setup by multiplyModifierBy; with no era entry, leave the modifiers alone.",\n'
   + Object.entries(sorted).map(([y, s]) => `${JSON.stringify(y)}: ${JSON.stringify(s)}`).join(',\n') + '\n}\n');
 
 const y = process.argv[2];
@@ -66,5 +72,6 @@ if (y) {
   console.log(`Before the ${y} season:`);
   s.parks.forEach(p => console.log(`  park  ${p.club}: ${p.park}, capacity ${p.capacity} (${p.type})${p.legends ? `; moving the club Hall of Fame: ${p.legends.map(l => l.player + (l.statue ? ' (statue)' : '')).join(', ')}` : ''}${p.dims ? `\n        lines ${p.dims.lines.join('/')}  walls ${p.dims.walls.join('/')}  ${p.dims.quirk}` : ''}`));
   s.logos.forEach(l => console.log(`  logo  ${l.club}: copy ${l.copy} as ${l.as}${l.drawn ? '' : '  (NOT DRAWN YET)'}`));
-  if (!s.parks.length && !s.logos.length) console.log('  nothing to change');
+  if (s.era) for (const [k, n] of [['hr', 'home run'], ['k', 'strikeout']]) if (s.era[k].multiplyModifierBy) console.log(`  era   multiply the SBL ${n} modifier by ${s.era[k].multiplyModifierBy} (${s.era[k].sbl} a game vs MLB's ${s.era[k].mlb})`);
+  if (!s.parks.length && !s.logos.length && !s.era) console.log('  nothing to change');
 }

@@ -12,17 +12,18 @@ const cur = {};
 for (const y of Object.keys(D.seasons)) Object.assign(cur, D.seasons[y].teams);
 
 const nm = id => cur[id].name;
-const count = y => 100 + 2 * waves.filter(w => w.year <= y).length;
+const count = y => 100 + waves.filter(w => w.year <= y).reduce((n, w) => n + w.clubs.length, 0);
+const total = count(Infinity), perDiv = total / 20;
 let md = `# SBL expansion plan
 
-Generated from \`data/expansion-plan.json\` by \`node expansion.js\` (edit the JSON, not this page). Agreed with Sonny December 2026, cities and nicknames included.
+Generated from \`data/expansion-plan.json\` by \`node expansion.js\` (edit the JSON, not this page). Agreed with Sonny December 2026, cities and nicknames included; grown from 200 to ${total} clubs the same month, to reach the places still missing (Russia among them) without dropping any planned club.
 
-- **Pace:** 100 new clubs in pairs, one for the Americas and one for the World, from 1901 to 2030: 100 clubs at first, ${count(1913)} by 1913, ${count(1938)} by 1938, ${count(1969)} at the 1969 realignment, ${count(1998)} by 1998, 200 in 2030. The pairs meant for 1897 and 1899 join with 1901's, so the New Century wave is six clubs. No expansion during the Great War (1914-19), the early Depression or the Second World War (1939-47); a postwar boom as in the majors.
-- **Divisions:** always 20. New clubs join today's divisions until **1969**, when the league is redrawn once, as the majors were that year: the seven US and Canada divisions become six of ten, South America splits into the Andes and the Southern Cone, the Gulf clubs and India form the Arabian Sea division, and Cairo joins Africa. Every division ends with 10 clubs.
+- **Pace:** ${total - 100} new clubs in pairs, one for the Americas and one for the World, from 1901 to 2030: 100 clubs at first, ${count(1913)} by 1913, ${count(1938)} by 1938, ${count(1969)} at the 1969 realignment, ${count(1998)} by 1998, ${total} in 2030. The pairs meant for 1897 and 1899 join with 1901's, so the New Century wave is six clubs. No expansion during the Great War (1914-19), the early Depression or the Second World War (1939-47); a postwar boom as in the majors.
+- **Divisions:** always 20. New clubs join today's divisions until **1969**, when the league is redrawn once, as the majors were that year: the seven US and Canada divisions become six, South America splits into the Andes and the Southern Cone, the Gulf clubs and India form the Arabian Sea division, and Cairo joins Africa. Every division ends with ${perDiv} clubs.
 - **Playoffs:** 10 division winners and 6 wild cards per sub-league stay as they are.
 - **Seasons:** growing as the majors did, to 154 games from 1904 and 162 from 1961 (table below). Each year's schedule comes from \`node schedule.js --plan --year Y\`, which reads this plan: about 60% of games in the division until 1969 (smaller divisions play each rival more often, up to 18 games), 70% after it. Americas against World games are not in the plan yet: the playoffs and the All-Star Game are the global stage until Sonny decides otherwise.
 - **Each new club needs, in the offseason before its first season:** the club added in OOTP (Commissioner Mode), its AAA, AA and A farm clubs in its own region, a ballpark of its era (named in the local language, added to \`data/stadium-plan.json\`), a logo in its regional style, and a new schedule file. Farm clubs, park names and logos are planned a wave or two ahead, not all now.
-- **Still to check in OOTP before 1901 (\`autopilot/EXPANSION-TEST.md\`):** adding a club to a running save, the most clubs OOTP allows in one division, and whether to hold an expansion draft.
+- **Checked in OOTP (December 2026):** adding clubs to a running save works through the expansion wizard, with an expansion draft (\`autopilot/EXPANSION-TEST.md\`, \`autopilot/EXPANSION-1901.md\`). Not yet checked: the most clubs OOTP allows in one division.
 
 ## Season lengths
 
@@ -48,7 +49,7 @@ if (ready.length) {
   md += `\n## Clubs ready to add\n\n| Season | Club | Division | First ballpark | AAA | AA | A |\n|---|---|---|---|---|---|---|\n`;
   for (const c of ready) md += `| ${c.year} | ${c.city} ${c.nick} (${c.abbr}) | ${D.divs[`${c.sub}-${c.div}`]} | ${c.firstPark.park}, ${c.firstPark.capacity.toLocaleString('en-US')}: ${c.firstPark.quirk} | ${c.farm.map(f => `${f.city} ${f.nick}`).join(' | ')} |\n`;
 }
-md += `\n## The 1969 realignment\n\nClubs in each division once all 200 have joined; *italic* clubs are still to come in 1969.\n\n`;
+md += `\n## The 1969 realignment\n\nClubs in each division once all ${total} have joined; *italic* clubs are still to come in 1969.\n\n`;
 for (const s of [0, 1]) {
   md += `### ${D.subs[s]}\n\n| Division | Clubs |\n|---|---|\n`;
   for (const [k, name] of Object.entries(NEW)) {

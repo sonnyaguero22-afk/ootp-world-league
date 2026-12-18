@@ -15,6 +15,11 @@ the offseason before it:
   there yet (not drawn) and note it in the log. The first list (1888) also puts in the rebrands drawn for 1885-87,
   which were site-only until now.
 
+- `era` (rare): appears only when the league's home runs or strikeouts have drifted from real MLB's same years two
+  seasons running (`era.js`). Multiply the SBL's home run or strikeout modifier in the league setup by
+  `multiplyModifierBy` and note the old and new values in the log. No `era` entry means leave the modifiers alone: the
+  league follows MLB's year-by-year totals by itself.
+
 `node offseason.js 1890` prints one season's list.
 
 ## Rules for the run
@@ -40,7 +45,8 @@ settings, working in this repo's folder:
 > The loop, for each season Y:
 > 1. Sim OOTP to January 15 of Y (Play, sim to a date). The yearly dump of Y-1 is written on December 31 on the way.
 > 2. Make the changes listed for Y in autopilot/offseason.json: each park's name and capacity (Commissioner Mode,
->    the club's ballpark), and copy each logo file over the club's logo in the save's team logo folder.
+>    the club's ballpark), and copy each logo file over the club's logo in the save's team logo folder. If Y has an
+>    `era` entry, change the listed modifiers in the SBL's league setup.
 > 3. Save the game, write the season's log entry, and run `.\upload-dump.ps1` (it's fine if it says nothing new).
 > 4. Go on to Y+1.
 >
