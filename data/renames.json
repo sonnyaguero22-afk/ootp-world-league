@@ -1,0 +1,17 @@
+{
+"_how": "Clubs that change their name, agreed with Sonny December 2026: rare (a handful in 150 years), for a reason a real club would have, and never the classic clubs. Keyed by the club's OOTP logo file, which stays the same. year: the first season under the new name, entered in OOTP in the offseason before it (never earlier: seasons keep the name they were played under). logo: the file in logos/png that comes with it, when data/rebrands.json does not already list that year. Run node offseason.js and node expansion.js after editing.",
+"cincinnati_red_stockings.png": [
+ {"year": 1910, "city": "Cincinnati", "nick": "Reds", "logo": "cincinnati_red_stockings_1910.png", "why": "the old name shortened, as fans and newspapers already said it"},
+ {"year": 1954, "city": "Cincinnati", "nick": "Redlegs", "logo": "cincinnati_red_stockings_1954.png", "why": "the Red Scare: nobody wanted to be called a Red"},
+ {"year": 1959, "city": "Cincinnati", "nick": "Reds", "logo": "cincinnati_red_stockings_1910.png", "why": "the scare passed and the old name came back"}
+],
+"brooklyn_bridegrooms.png": [
+ {"year": 1914, "city": "Brooklyn", "nick": "Robins", "logo": "brooklyn_bridegrooms_1914.png", "why": "a new name for a new era, as the real Brooklyn club took that year"}
+],
+"vienna_emperors.png": [
+ {"year": 1919, "city": "Vienna", "nick": "Waltz", "why": "the Habsburg monarchy fell in November 1918 and Austria became a republic"}
+],
+"constantinople_janissaries.png": [
+ {"year": 1930, "city": "Istanbul", "nick": "Janissaries", "abbr": "IST", "logo": "constantinople_janissaries_1930.png", "why": "the city's name became Istanbul abroad too in 1930"}
+]
+}

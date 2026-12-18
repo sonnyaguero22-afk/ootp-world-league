@@ -790,5 +790,65 @@
  "london_monarchs_1897.png": [
   "#0B1F4B",
   "#C8102E"
+ ],
+ "ger_royals_1900.png": [
+  "#016960",
+  "#FCB713"
+ ],
+ "são_paulo_jaguares_1900.png": [
+  "#B50514",
+  "#111111"
+ ],
+ "pittsburgh_pirates_1900.png": [
+  "#FDB827",
+  "#000000"
+ ],
+ "barranquilla_caimanes_1900.png": [
+  "#008253",
+  "#FFFFFF"
+ ],
+ "dublin_shamrocks_1900.png": [
+  "#169B62",
+  "#FF883E"
+ ],
+ "naples_vesuvians_1900.png": [
+  "#1E1E9E",
+  "#F37A03"
+ ],
+ "spporo_fighters_1900.png": [
+  "#0071BC",
+  "#EE9C21"
+ ],
+ "johannesburg_goldminers_1900.png": [
+  "#FFD700",
+  "#9B0101"
+ ],
+ "sevilla_naranjas_1900.png": [
+  "#F28C00",
+  "#1E6B3A"
+ ],
+ "washington_nationals_alt_1900.png": [
+  "#AB0003",
+  "#11225B"
+ ],
+ "allstar_1895.png": [
+  "#0B3C7A",
+  "#C8102E"
+ ],
+ "allstar_1896.png": [
+  "#DA121A",
+  "#072357"
+ ],
+ "allstar_1897.png": [
+  "#7A4E2D",
+  "#1E6B3A"
+ ],
+ "allstar_1898.png": [
+  "#008253",
+  "#F2C200"
+ ],
+ "allstar_1899.png": [
+  "#14315C",
+  "#C98A2B"
  ]
 }

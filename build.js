@@ -88,6 +88,13 @@ D.rebrands = fs.existsSync(rb) ? JSON.parse(fs.readFileSync(rb, 'utf8')) : {}; d
 D.parkHist = {};
 const phDir = path.join(ROOT, 'data', 'parks');
 if (fs.existsSync(phDir)) fs.readdirSync(phDir).filter(f => f.endsWith('.json')).forEach(f => { const x = JSON.parse(fs.readFileSync(path.join(phDir, f), 'utf8')); D.parkHist[x.year] = x.parks; });
+// Coaching staffs by season (data/staff, staff.js), kept for former players and SBL managers only:
+// { year: [[coach, team, occupation], ...] }.
+const coachIds = new Set([...Object.values(D.players).map(p => p.coach).filter(Boolean), ...Object.keys(D.managers).map(Number)]);
+D.staff = {};
+const stDir = path.join(ROOT, 'data', 'staff');
+if (fs.existsSync(stDir)) fs.readdirSync(stDir).filter(f => f.endsWith('.json')).forEach(f => { const x = JSON.parse(fs.readFileSync(path.join(stDir, f), 'utf8')); D.staff[x.year] = x.staff.filter(r => coachIds.has(r[0])); });
+D.mgrFarm = Object.fromEntries(Object.entries(D.mgrFarm || {}).filter(([c]) => coachIds.has(+c)));
 // Halls of Fame: the league's (OOTP's) and each club's own (hof.js).
 D.hof = require('./hof')(D);
 // Death dates (deaths.js): drawn, site only; a player's shows once the league reaches it.

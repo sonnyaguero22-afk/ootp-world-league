@@ -30,7 +30,8 @@ Follow `autopilot/RESUME-PROMPT.md` and `AUTOPILOT.md`. In short:
    (same style as the 1890-1895 entries), then run `node offseason.js Y`.
 3. Sim OOTP to January 15 of Y. While it sims, wait in a background shell loop for `dump_<Y-1>_yearly/csv` to hold
    70+ files instead of taking screenshots.
-4. Copy the logos for Y (shell copies, from `autopilot/offseason.json`) and enter each park's name, capacity,
+4. Copy the logos for Y (shell copies, from `autopilot/offseason.json`), enter any new club name listed under `names`
+   (see `AUTOPILOT.md`), and enter each park's name, capacity,
    dimensions and Auto-Calculate, as `autopilot/local/notes.md` describes.
 5. Save the game (File > Save Game), write the season's log entry, and run `.\upload-dump.ps1` (it only sends a dump
    10+ minutes old; rerun it later in the next season if it skipped one).
