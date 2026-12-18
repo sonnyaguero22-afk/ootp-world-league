@@ -58,4 +58,6 @@ ${games.map(g => `<GAME day="${g.day}" time="-1" away="${g.a.num}" home="${g.h.n
 console.log(`Field from the ${last} season; ${out}`);
 groups.forEach((g, k) => console.log(`| ${'ABCDEFGH'[k]} | ${g.map(t => `${t.name} (${t.abbr}, ${t.nat})`).join(' | ')} |`));
 console.log('Opening day: ' + games.filter(g => g.day == 1).map(g => `${g.a.name} at ${g.h.name}`).join('; '));
+const need = require('./crest-check').crestsToDraw(field.map(t => t.nat), Y, D.nations);
+console.log(`Crests to draw before ${Y}: no crest yet: ${need.none.join(', ') || 'none'}; due to change: ${need.change.join('; ') || 'none'}`);
 console.log('Thinnest: ' + [...field].sort((a, b) => a.n - b.n).slice(0, 8).map(t => `${t.name} ${t.n} active, ${t.P} P, ${t.C} C`).join('; '));

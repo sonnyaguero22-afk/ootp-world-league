@@ -86,6 +86,9 @@ const undrawn = fs.readdirSync(gamesDir).filter(f => /^\d{4}\.json$/.test(f)).ma
   .filter(yr => !png(`allstar_${yr}.png`)).map(yr => [yr, JSON.parse(fs.readFileSync(path.join(gamesDir, `${yr}.json`), 'utf8')).allstar]).filter(([, g]) => g);
 if (undrawn.length) console.log(`${process.env.GITHUB_ACTIONS ? '::warning::' : ''}All-Star logos still to draw: ${undrawn.map(([yr, g]) => `${yr} ${teams[g.host]?.city || '?'}`).join(', ')}`);
 
+// Every team that plays in a World Baseball Classic gets a crest, and the ones whose flags change get a new one.
+for (const c of require('./crest-check').crestReport(last, sbl.nations)) console.log(`${process.env.GITHUB_ACTIONS && c.urgent ? '::warning::' : ''}National crests: ${c.text}`);
+
 const y = process.argv[2];
 if (y) {
   const s = sorted[y] || { names: [], parks: [], logos: [] };
