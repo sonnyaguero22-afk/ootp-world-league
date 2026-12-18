@@ -1,5 +1,5 @@
 {
- "about": "SBL expansion plan, agreed with Sonny December 2026, cities and nicknames included: 100 new clubs in pairs (one Americas, one World), 1897-2030, 20 divisions kept throughout and redrawn once in the 1969 realignment so each ends with 10 clubs. div is the division a club joins (today's numbering before 1969); divFrom1969 its division after the realignment. park is the kind of ballpark it opens in; names, capacities, farm clubs and logos are set when its wave comes.",
+ "about": "SBL expansion plan, agreed with Sonny December 2026, cities and nicknames included: 140 new clubs in pairs (one Americas, one World), 1897-2030, 20 divisions kept throughout and redrawn once in the 1969 realignment so each ends with 12 clubs (the plan grew from 200 to 240 clubs in December 2026, Sonny: to reach the places still missing, Russia among them, without dropping any planned club). div is the division a club joins (today's numbering before 1969); divFrom1969 its division after the realignment. park is the kind of ballpark it opens in; names, capacities, farm clubs and logos are set when its wave comes.",
  "seasons": [
   {
    "year": 1895,
@@ -416,6 +416,34 @@
    ]
   },
   {
+   "year": 1909,
+   "era": "Before the Great War",
+   "clubs": [
+    {
+     "city": "Rochester",
+     "nick": "Lilacs",
+     "country": "United States",
+     "sub": 0,
+     "div": 0,
+     "divFrom1969": 0,
+     "park": "steel and concrete",
+     "note": "the Flower City",
+     "added": "240-club plan"
+    },
+    {
+     "city": "St. Petersburg",
+     "nick": "Horsemen",
+     "country": "Russian Empire",
+     "sub": 1,
+     "div": 2,
+     "divFrom1969": 2,
+     "park": "steel and concrete",
+     "note": "the Bronze Horseman; Petrograd from 1914, Leningrad from 1924, St. Petersburg again from 1991",
+     "added": "240-club plan"
+    }
+   ]
+  },
+  {
    "year": 1910,
    "era": "Before the Great War",
    "clubs": [
@@ -465,6 +493,34 @@
    ]
   },
   {
+   "year": 1913,
+   "era": "Before the Great War",
+   "clubs": [
+    {
+     "city": "Winnipeg",
+     "nick": "Grain Kings",
+     "country": "Canada",
+     "sub": 0,
+     "div": 1,
+     "divFrom1969": 1,
+     "park": "steel and concrete",
+     "note": "the wheat capital of the prairies",
+     "added": "240-club plan"
+    },
+    {
+     "city": "Edinburgh",
+     "nick": "Unicorns",
+     "country": "United Kingdom",
+     "sub": 1,
+     "div": 1,
+     "divFrom1969": 1,
+     "park": "steel and concrete",
+     "note": "derby with Glasgow",
+     "added": "240-club plan"
+    }
+   ]
+  },
+  {
    "year": 1920,
    "era": "The Twenties: second clubs",
    "clubs": [
@@ -487,6 +543,32 @@
      "divFrom1969": 4,
      "park": "steel and concrete",
      "note": "derby with the Swallows"
+    }
+   ]
+  },
+  {
+   "year": 1921,
+   "era": "The Twenties: second clubs",
+   "clubs": [
+    {
+     "city": "Little Rock",
+     "nick": "Pinnacles",
+     "country": "United States",
+     "sub": 0,
+     "div": 4,
+     "divFrom1969": 2,
+     "park": "steel and concrete",
+     "added": "240-club plan"
+    },
+    {
+     "city": "Bordeaux",
+     "nick": "Vignerons",
+     "country": "France",
+     "sub": 1,
+     "div": 1,
+     "divFrom1969": 1,
+     "park": "steel and concrete",
+     "added": "240-club plan"
     }
    ]
   },
@@ -543,6 +625,33 @@
    ]
   },
   {
+   "year": 1925,
+   "era": "The Twenties: second clubs",
+   "clubs": [
+    {
+     "city": "Charleston",
+     "nick": "Palmettos",
+     "country": "United States",
+     "sub": 0,
+     "div": 4,
+     "divFrom1969": 3,
+     "park": "steel and concrete",
+     "added": "240-club plan"
+    },
+    {
+     "city": "Belgrade",
+     "nick": "Wolves",
+     "country": "Kingdom of Serbs, Croats and Slovenes",
+     "sub": 1,
+     "div": 3,
+     "divFrom1969": 3,
+     "park": "steel and concrete",
+     "note": "Yugoslavia from 1929, Serbia from 2006",
+     "added": "240-club plan"
+    }
+   ]
+  },
+  {
    "year": 1926,
    "era": "The Twenties: second clubs",
    "clubs": [
@@ -593,6 +702,33 @@
    ]
   },
   {
+   "year": 1928,
+   "era": "The Twenties: second clubs",
+   "clubs": [
+    {
+     "city": "Chihuahua",
+     "nick": "Revolucionarios",
+     "country": "Mexico",
+     "sub": 0,
+     "div": 7,
+     "divFrom1969": 6,
+     "park": "steel and concrete",
+     "note": "Pancho Villa's city",
+     "added": "240-club plan"
+    },
+    {
+     "city": "Valladolid",
+     "nick": "Pucelanos",
+     "country": "Spain",
+     "sub": 1,
+     "div": 0,
+     "divFrom1969": 0,
+     "park": "steel and concrete",
+     "added": "240-club plan"
+    }
+   ]
+  },
+  {
    "year": 1929,
    "era": "The Twenties: second clubs",
    "clubs": [
@@ -639,6 +775,33 @@
      "divFrom1969": 8,
      "park": "concrete (lights from opening)",
      "note": "Kolkata"
+    }
+   ]
+  },
+  {
+   "year": 1936,
+   "era": "Depression years",
+   "clubs": [
+    {
+     "city": "Dayton",
+     "nick": "Aviators",
+     "country": "United States",
+     "sub": 0,
+     "div": 1,
+     "divFrom1969": 1,
+     "park": "concrete (lights from opening)",
+     "note": "home of the Wright brothers",
+     "added": "240-club plan"
+    },
+    {
+     "city": "Shizuoka",
+     "nick": "Fujiyamas",
+     "country": "Japan",
+     "sub": 1,
+     "div": 4,
+     "divFrom1969": 4,
+     "park": "concrete (lights from opening)",
+     "added": "240-club plan"
     }
    ]
   },
@@ -694,6 +857,34 @@
    ]
   },
   {
+   "year": 1949,
+   "era": "Postwar boom",
+   "clubs": [
+    {
+     "city": "Edmonton",
+     "nick": "Klondikers",
+     "country": "Canada",
+     "sub": 0,
+     "div": 6,
+     "divFrom1969": 5,
+     "park": "concrete (lights from opening)",
+     "note": "gateway to the Klondike",
+     "added": "240-club plan"
+    },
+    {
+     "city": "Tehran",
+     "nick": "Simurghs",
+     "country": "Iran",
+     "sub": 1,
+     "div": 8,
+     "divFrom1969": 8,
+     "park": "concrete (lights from opening)",
+     "note": "the mythic bird of Persian legend",
+     "added": "240-club plan"
+    }
+   ]
+  },
+  {
    "year": 1950,
    "era": "Postwar boom",
    "clubs": [
@@ -744,6 +935,32 @@
    ]
   },
   {
+   "year": 1953,
+   "era": "Postwar boom",
+   "clubs": [
+    {
+     "city": "Guatemala City",
+     "nick": "Quetzales",
+     "country": "Guatemala",
+     "sub": 0,
+     "div": 8,
+     "divFrom1969": 7,
+     "park": "municipal stadium",
+     "added": "240-club plan"
+    },
+    {
+     "city": "Tel Aviv",
+     "nick": "Sabras",
+     "country": "Israel",
+     "sub": 1,
+     "div": 3,
+     "divFrom1969": 3,
+     "park": "municipal stadium",
+     "added": "240-club plan"
+    }
+   ]
+  },
+  {
    "year": 1954,
    "era": "Postwar boom",
    "clubs": [
@@ -769,6 +986,34 @@
    ]
   },
   {
+   "year": 1955,
+   "era": "Postwar boom",
+   "clubs": [
+    {
+     "city": "Calgary",
+     "nick": "Broncs",
+     "country": "Canada",
+     "sub": 0,
+     "div": 6,
+     "divFrom1969": 5,
+     "park": "municipal stadium",
+     "note": "the Stampede city",
+     "added": "240-club plan"
+    },
+    {
+     "city": "Matsuyama",
+     "nick": "Mandarins",
+     "country": "Japan",
+     "sub": 1,
+     "div": 4,
+     "divFrom1969": 4,
+     "park": "municipal stadium",
+     "note": "Ehime mikan country",
+     "added": "240-club plan"
+    }
+   ]
+  },
+  {
    "year": 1956,
    "era": "Postwar boom",
    "clubs": [
@@ -789,6 +1034,33 @@
      "div": 2,
      "divFrom1969": 2,
      "park": "municipal stadium"
+    }
+   ]
+  },
+  {
+   "year": 1957,
+   "era": "Postwar boom",
+   "clubs": [
+    {
+     "city": "Mazatlán",
+     "nick": "Faroleros",
+     "country": "Mexico",
+     "sub": 0,
+     "div": 7,
+     "divFrom1969": 6,
+     "park": "municipal stadium",
+     "note": "the lighthouse on Cerro del Crestón",
+     "added": "240-club plan"
+    },
+    {
+     "city": "Davao",
+     "nick": "Durians",
+     "country": "Philippines",
+     "sub": 1,
+     "div": 6,
+     "divFrom1969": 6,
+     "park": "municipal stadium",
+     "added": "240-club plan"
     }
    ]
   },
@@ -892,6 +1164,33 @@
    ]
   },
   {
+   "year": 1963,
+   "era": "Postwar boom",
+   "clubs": [
+    {
+     "city": "Tucson",
+     "nick": "Saguaros",
+     "country": "United States",
+     "sub": 0,
+     "div": 5,
+     "divFrom1969": 4,
+     "park": "municipal stadium",
+     "added": "240-club plan"
+    },
+    {
+     "city": "Abidjan",
+     "nick": "Lagunaires",
+     "country": "Ivory Coast",
+     "sub": 1,
+     "div": 7,
+     "divFrom1969": 7,
+     "park": "municipal stadium",
+     "note": "the lagoon city",
+     "added": "240-club plan"
+    }
+   ]
+  },
+  {
    "year": 1964,
    "era": "Postwar boom",
    "clubs": [
@@ -942,6 +1241,33 @@
    ]
   },
   {
+   "year": 1967,
+   "era": "Postwar boom",
+   "clubs": [
+    {
+     "city": "Savannah",
+     "nick": "Privateers",
+     "country": "United States",
+     "sub": 0,
+     "div": 4,
+     "divFrom1969": 3,
+     "park": "municipal stadium",
+     "added": "240-club plan"
+    },
+    {
+     "city": "Palma",
+     "nick": "Ensaïmadas",
+     "country": "Spain",
+     "sub": 1,
+     "div": 0,
+     "divFrom1969": 0,
+     "park": "municipal stadium",
+     "note": "Mallorca's pastry, as Málaga's Boquerones are its anchovies",
+     "added": "240-club plan"
+    }
+   ]
+  },
+  {
    "year": 1969,
    "era": "Postwar boom",
    "clubs": [
@@ -968,6 +1294,33 @@
    ]
   },
   {
+   "year": 1970,
+   "era": "Postwar boom",
+   "clubs": [
+    {
+     "city": "Chattanooga",
+     "nick": "Choo-Choos",
+     "country": "United States",
+     "sub": 0,
+     "div": 2,
+     "divFrom1969": 2,
+     "park": "municipal stadium",
+     "added": "240-club plan"
+    },
+    {
+     "city": "Dhaka",
+     "nick": "Rickshaws",
+     "country": "Pakistan",
+     "sub": 1,
+     "div": 8,
+     "divFrom1969": 8,
+     "park": "municipal stadium",
+     "note": "Dacca, East Pakistan; Bangladesh from 1971, spelled Dhaka from 1982",
+     "added": "240-club plan"
+    }
+   ]
+  },
+  {
    "year": 1972,
    "era": "Postwar boom",
    "clubs": [
@@ -988,6 +1341,34 @@
      "div": 8,
      "divFrom1969": 8,
      "park": "municipal stadium"
+    }
+   ]
+  },
+  {
+   "year": 1974,
+   "era": "Postwar boom",
+   "clubs": [
+    {
+     "city": "Barquisimeto",
+     "nick": "Crepusculares",
+     "country": "Venezuela",
+     "sub": 0,
+     "div": 8,
+     "divFrom1969": 8,
+     "park": "municipal stadium",
+     "note": "the City of Twilights",
+     "added": "240-club plan"
+    },
+    {
+     "city": "Hagåtña",
+     "nick": "Coconut Crabs",
+     "country": "Guam (United States)",
+     "sub": 1,
+     "div": 9,
+     "divFrom1969": 9,
+     "park": "municipal stadium",
+     "note": "Guam",
+     "added": "240-club plan"
     }
    ]
   },
@@ -1067,6 +1448,33 @@
    ]
   },
   {
+   "year": 1980,
+   "era": "New markets",
+   "clubs": [
+    {
+     "city": "Belo Horizonte",
+     "nick": "Mineiros",
+     "country": "Brazil",
+     "sub": 0,
+     "div": 9,
+     "divFrom1969": 9,
+     "park": "municipal stadium",
+     "added": "240-club plan"
+    },
+    {
+     "city": "Suva",
+     "nick": "Iguanas",
+     "country": "Fiji",
+     "sub": 1,
+     "div": 9,
+     "divFrom1969": 9,
+     "park": "municipal stadium",
+     "note": "the Fiji crested iguana",
+     "added": "240-club plan"
+    }
+   ]
+  },
+  {
    "year": 1982,
    "era": "New markets",
    "clubs": [
@@ -1087,6 +1495,33 @@
      "div": 5,
      "divFrom1969": 5,
      "park": "municipal stadium"
+    }
+   ]
+  },
+  {
+   "year": 1984,
+   "era": "New markets",
+   "clubs": [
+    {
+     "city": "Halifax",
+     "nick": "Bluenoses",
+     "country": "Canada",
+     "sub": 0,
+     "div": 0,
+     "divFrom1969": 0,
+     "park": "municipal stadium",
+     "note": "the Bluenose schooner",
+     "added": "240-club plan"
+    },
+    {
+     "city": "Chengdu",
+     "nick": "Pandas",
+     "country": "China",
+     "sub": 1,
+     "div": 5,
+     "divFrom1969": 5,
+     "park": "municipal stadium",
+     "added": "240-club plan"
     }
    ]
   },
@@ -1136,6 +1571,34 @@
      "div": 8,
      "divFrom1969": 8,
      "park": "municipal stadium"
+    }
+   ]
+  },
+  {
+   "year": 1990,
+   "era": "New markets",
+   "clubs": [
+    {
+     "city": "Willemstad",
+     "nick": "Flamingos",
+     "country": "Netherlands Antilles",
+     "sub": 0,
+     "div": 7,
+     "divFrom1969": 7,
+     "park": "municipal stadium",
+     "note": "Curaçao, a cradle of big-league talent; Netherlands Antilles until 2010",
+     "added": "240-club plan"
+    },
+    {
+     "city": "Moscow",
+     "nick": "Cosmonauts",
+     "country": "Soviet Union",
+     "sub": 1,
+     "div": 2,
+     "divFrom1969": 2,
+     "park": "municipal stadium",
+     "note": "the Soviets take up baseball for the Olympics; Russia from 1992",
+     "added": "240-club plan"
     }
    ]
   },
@@ -1214,6 +1677,33 @@
    ]
   },
   {
+   "year": 1996,
+   "era": "New markets",
+   "clubs": [
+    {
+     "city": "Albuquerque",
+     "nick": "Roadrunners",
+     "country": "United States",
+     "sub": 0,
+     "div": 4,
+     "divFrom1969": 4,
+     "park": "modern ballpark",
+     "added": "240-club plan"
+    },
+    {
+     "city": "Gwangju",
+     "nick": "Lights",
+     "country": "South Korea",
+     "sub": 1,
+     "div": 5,
+     "divFrom1969": 5,
+     "park": "modern ballpark",
+     "note": "the City of Light",
+     "added": "240-club plan"
+    }
+   ]
+  },
+  {
    "year": 1998,
    "era": "New markets",
    "clubs": [
@@ -1288,6 +1778,33 @@
    ]
   },
   {
+   "year": 2005,
+   "era": "New markets",
+   "clubs": [
+    {
+     "city": "La Paz",
+     "nick": "Alturas",
+     "country": "Bolivia",
+     "sub": 0,
+     "div": 8,
+     "divFrom1969": 8,
+     "park": "modern ballpark",
+     "note": "the highest ballpark in the league",
+     "added": "240-club plan"
+    },
+    {
+     "city": "Phnom Penh",
+     "nick": "Nagas",
+     "country": "Cambodia",
+     "sub": 1,
+     "div": 6,
+     "divFrom1969": 6,
+     "park": "modern ballpark",
+     "added": "240-club plan"
+    }
+   ]
+  },
+  {
    "year": 2007,
    "era": "New markets",
    "clubs": [
@@ -1333,6 +1850,34 @@
      "divFrom1969": 6,
      "park": "modern ballpark",
      "note": "derby with Saigon"
+    }
+   ]
+  },
+  {
+   "year": 2012,
+   "era": "New markets",
+   "clubs": [
+    {
+     "city": "Mendoza",
+     "nick": "Andinos",
+     "country": "Argentina",
+     "sub": 0,
+     "div": 9,
+     "divFrom1969": 9,
+     "park": "modern ballpark",
+     "note": "wine country under Aconcagua",
+     "added": "240-club plan"
+    },
+    {
+     "city": "Kampala",
+     "nick": "Cranes",
+     "country": "Uganda",
+     "sub": 1,
+     "div": 7,
+     "divFrom1969": 7,
+     "park": "modern ballpark",
+     "note": "Uganda's Little League pioneers",
+     "added": "240-club plan"
     }
    ]
   },
