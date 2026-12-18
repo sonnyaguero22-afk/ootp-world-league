@@ -35,7 +35,7 @@ Generated from `data/expansion-plan.json` by `node expansion.js` (edit the JSON,
 | 1903 | Louisville Sluggers (the city of the Louisville Slugger bat) | Heartland | Kobe Blue Wave (Kansai derby with Osaka) | Japan | 108 |
 | 1905 | Puebla Pericos | Mexico | Valencia Ratpenats (the bat on the city's arms) | Iberia | 110 |
 | 1907 | Buffalo Bisons | Great Lakes | Hamburg Hanseatics | Central Europe | 112 |
-| 1909 | Rochester Lilacs (the Flower City) | Northeast | St. Petersburg Horsemen (the Bronze Horseman; Petrograd from 1914, Leningrad from 1924, St. Petersburg again from 1991) | Central Europe | 114 |
+| 1909 | Rochester Lilacs (the Flower City) | Northeast | St. Petersburg Horsemen (the Bronze Horseman; Petrograd from 1915, Leningrad from 1924, St. Petersburg again from 1992) | Central Europe | 114 |
 | 1910 | Memphis Chicks | Southeast | Adelaide Magpies | Oceania | 116 |
 | 1912 | Montevideo Charrúas (a River Plate derby with Buenos Aires) | South America | Dakar Baobabs | Africa | 118 |
 | 1913 | Winnipeg Grain Kings (the wheat capital of the prairies) | Great Lakes | Edinburgh Unicorns (derby with Glasgow) | Atlantic Europe | 120 |
@@ -171,7 +171,10 @@ From `data/renames.json`: rare, and never the classic clubs.
 |---|---|---|
 | 1910 | Cincinnati Reds | the old name shortened, as fans and newspapers already said it |
 | 1914 | Brooklyn Robins | a new name for a new era, as the real Brooklyn club took that year |
+| 1915 | Petrograd Horsemen | at war with Germany, Russia in 1914 gave its capital a Russian name in place of a German-sounding one |
 | 1919 | Vienna Waltz | the Habsburg monarchy fell in November 1918 and Austria became a republic |
+| 1924 | Leningrad Horsemen | the city was renamed for Lenin days after his death in January 1924 |
 | 1930 | Istanbul Janissaries | the city's name became Istanbul abroad too in 1930 |
 | 1954 | Cincinnati Redlegs | the Red Scare: nobody wanted to be called a Red |
 | 1959 | Cincinnati Reds | the scare passed and the old name came back |
+| 1992 | St. Petersburg Horsemen | in 1991 the city voted to take its old name back as the Soviet Union came apart |

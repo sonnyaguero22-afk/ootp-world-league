@@ -10,7 +10,8 @@ const { waves, seasons } = P;
 // A club's last planned name, with the names before it.
 const finalName = (name, logo) => {
   const l = renames[logo];
-  return l ? `${l[l.length - 1].city} ${l[l.length - 1].nick} (first the ${name})` : name;
+  const last = l && `${l[l.length - 1].city} ${l[l.length - 1].nick}`;
+  return l && last !== name ? `${last} (first the ${name})` : name; // a club can end up back at its first name
 };
 const NEW = Object.fromEntries(Object.entries(P.realignment.divisions).map(([k, d]) => [k, d.name]));
 const realign = Object.fromEntries(Object.values(P.realignment.divisions).map(d => [d.name, d.clubs]));
