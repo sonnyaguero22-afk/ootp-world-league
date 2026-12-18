@@ -238,35 +238,40 @@
 {
 "year": 1912,
 "type": "New ballpark",
-"park": "Seattle Park",
+"park": "Rainier Valley Park",
 "capacity": 25500,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: on the Rainier Valley car line; a wooded hillside crowds right field, and the mountain shows beyond center on clear days",
+"dims": {
+"lines": [330,370,405,425,390,345,305],
+"walls": [10,10,10,10,12,16,16],
+"quirk": "on the Rainier Valley car line; a wooded hillside crowds right field, and the mountain shows beyond center on clear days"
+}
 },
 {
 "year": 1921,
 "type": "Expansion",
-"park": "Seattle Park",
+"park": "Rainier Valley Park",
 "capacity": 33300,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1940,
 "type": "Lights",
-"park": "Seattle Park",
+"park": "Rainier Valley Park",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1970,
 "type": "Modernization",
-"park": "Seattle Park",
+"park": "Rainier Valley Park",
 "capacity": 34400,
 "note": "new clubhouses and press box, a few seats removed"
 },
 {
 "year": 1990,
 "type": "Expansion",
-"park": "Seattle Park",
+"park": "Rainier Valley Park",
 "capacity": 40800,
 "note": "new bleachers in the outfield"
 },
@@ -462,42 +467,47 @@
 {
 "year": 1911,
 "type": "New ballpark",
-"park": "Parque de los Senadores",
+"park": "Parque del Condado",
 "capacity": 21600,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: near the Condado lagoon; the trade wind off the Atlantic blows straight in from left",
+"dims": {
+"lines": [325,365,400,420,400,370,335],
+"walls": [9,9,9,9,9,9,9],
+"quirk": "near the Condado lagoon; the trade wind off the Atlantic blows straight in from left"
+}
 },
 {
 "year": 1945,
 "type": "Expansion",
-"park": "Parque de los Senadores",
+"park": "Parque del Condado",
 "capacity": 28500,
 "note": "extra seats along the foul lines"
 },
 {
 "year": 1945,
 "type": "Lights",
-"park": "Parque de los Senadores",
+"park": "Parque del Condado",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1956,
 "type": "Renovation",
-"park": "Parque de los Senadores",
+"park": "Parque del Condado",
 "capacity": 36900,
 "note": "rebuilt in place, same name"
 },
 {
 "year": 1969,
 "type": "Expansion",
-"park": "Parque de los Senadores",
+"park": "Parque del Condado",
 "capacity": 48000,
 "note": "an expanded upper deck"
 },
 {
 "year": 2009,
 "type": "Renovation",
-"park": "Parque de los Senadores",
+"park": "Parque del Condado",
 "capacity": 56000,
 "note": "rebuilt in place, same name"
 }
@@ -521,28 +531,33 @@
 {
 "year": 1912,
 "type": "New ballpark",
-"park": "Yankees Field",
+"park": "Harlem River Field",
 "capacity": 24800,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: on landfill by the Harlem River; a vast left-center and a short right field that suits left-handed hitters",
+"dims": {
+"lines": [335,395,445,470,415,345,295],
+"walls": [8,8,8,8,8,10,12],
+"quirk": "on landfill by the Harlem River; a vast left-center and a short right field that suits left-handed hitters"
+}
 },
 {
 "year": 1919,
 "type": "Expansion",
-"park": "Yankees Field",
+"park": "Harlem River Field",
 "capacity": 30100,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1939,
 "type": "Lights",
-"park": "Yankees Field",
+"park": "Harlem River Field",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1956,
 "type": "Expansion",
-"park": "Yankees Field",
+"park": "Harlem River Field",
 "capacity": 35100,
 "note": "an expanded upper deck"
 },
@@ -900,28 +915,33 @@
 {
 "year": 1913,
 "type": "New ballpark",
-"park": "Estadio Torreón",
+"park": "Estadio del Nazas",
 "capacity": 23000,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: by the dry bed of the Nazas; desert heat and a rock-hard infield make it a park for triples",
+"dims": {
+"lines": [345,385,425,450,425,385,345],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "by the dry bed of the Nazas; desert heat and a rock-hard infield make it a park for triples"
+}
 },
 {
 "year": 1942,
 "type": "Lights",
-"park": "Estadio Torreón",
+"park": "Estadio del Nazas",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1947,
 "type": "Expansion",
-"park": "Estadio Torreón",
+"park": "Estadio del Nazas",
 "capacity": 26900,
 "note": "extra seats along the foul lines"
 },
 {
 "year": 1966,
 "type": "Expansion",
-"park": "Estadio Torreón",
+"park": "Estadio del Nazas",
 "capacity": 32000,
 "note": "a second deck over the grandstand"
 },
@@ -1039,21 +1059,26 @@
 {
 "year": 1912,
 "type": "New ballpark",
-"park": "Dallas Park",
+"park": "Trinity Field",
 "capacity": 22200,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: across the viaduct in the Trinity bottoms; the levee runs behind left field",
+"dims": {
+"lines": [340,375,410,435,410,375,330],
+"walls": [9,9,9,9,9,9,9],
+"quirk": "across the viaduct in the Trinity bottoms; the levee runs behind left field"
+}
 },
 {
 "year": 1943,
 "type": "Expansion",
-"park": "Dallas Park",
+"park": "Trinity Field",
 "capacity": 25500,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1945,
 "type": "Lights",
-"park": "Dallas Park",
+"park": "Trinity Field",
 "capacity": null,
 "note": "lights installed for night games"
 },
@@ -1235,28 +1260,33 @@
 {
 "year": 1911,
 "type": "New ballpark",
-"park": "Oklahoma City Park",
+"park": "Belle Isle Field",
 "capacity": 22800,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: at the Belle Isle end of the streetcar line; a wide prairie outfield where the south wind rolls balls to the fence",
+"dims": {
+"lines": [345,385,425,450,425,385,345],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "at the Belle Isle end of the streetcar line; a wide prairie outfield where the south wind rolls balls to the fence"
+}
 },
 {
 "year": 1920,
 "type": "Expansion",
-"park": "Oklahoma City Park",
+"park": "Belle Isle Field",
 "capacity": 29100,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1940,
 "type": "Lights",
-"park": "Oklahoma City Park",
+"park": "Belle Isle Field",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1951,
 "type": "Expansion",
-"park": "Oklahoma City Park",
+"park": "Belle Isle Field",
 "capacity": 36500,
 "note": "extra seats along the foul lines"
 },
@@ -1781,21 +1811,26 @@
 {
 "year": 1912,
 "type": "New ballpark",
-"park": "Estádio dos Jaguares",
+"park": "Estádio da Ponte Grande",
 "capacity": 23000,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: beside the Tietê at the Ponte Grande, next to the rowing clubs; heavy river air keeps fly balls in the park",
+"dims": {
+"lines": [335,370,405,425,405,370,335],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "beside the Tietê at the Ponte Grande, next to the rowing clubs; heavy river air keeps fly balls in the park"
+}
 },
 {
 "year": 1940,
 "type": "Lights",
-"park": "Estádio dos Jaguares",
+"park": "Estádio da Ponte Grande",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1943,
 "type": "Expansion",
-"park": "Estádio dos Jaguares",
+"park": "Estádio da Ponte Grande",
 "capacity": 27600,
 "note": "new bleachers in the outfield"
 },
@@ -2249,42 +2284,47 @@
 {
 "year": 1911,
 "type": "New ballpark",
-"park": "Padres Field",
+"park": "Balboa Field",
 "capacity": 22700,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: on the edge of the new Balboa Park; a canyon drops away behind the center field fence",
+"dims": {
+"lines": [335,370,400,420,395,360,325],
+"walls": [10,10,10,8,8,8,8],
+"quirk": "on the edge of the new Balboa Park; a canyon drops away behind the center field fence"
+}
 },
 {
 "year": 1948,
 "type": "Lights",
-"park": "Padres Field",
+"park": "Balboa Field",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1955,
 "type": "Expansion",
-"park": "Padres Field",
+"park": "Balboa Field",
 "capacity": 30100,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1960,
 "type": "Modernization",
-"park": "Padres Field",
+"park": "Balboa Field",
 "capacity": 30000,
 "note": "suites added, the outfield rebuilt"
 },
 {
 "year": 1983,
 "type": "Expansion",
-"park": "Padres Field",
+"park": "Balboa Field",
 "capacity": 35600,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1987,
 "type": "Expansion",
-"park": "Padres Field",
+"park": "Balboa Field",
 "capacity": 36300,
 "note": "an expanded upper deck"
 },
@@ -2637,49 +2677,54 @@
 {
 "year": 1912,
 "type": "New ballpark",
-"park": "Milwaukee Park",
+"park": "Menomonee Field",
 "capacity": 24200,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: in the Menomonee Valley below the breweries; both corners are short, and the gaps run deep",
+"dims": {
+"lines": [320,370,405,420,405,370,320],
+"walls": [12,12,10,10,10,12,12],
+"quirk": "in the Menomonee Valley below the breweries; both corners are short, and the gaps run deep"
+}
 },
 {
 "year": 1917,
 "type": "Expansion",
-"park": "Milwaukee Park",
+"park": "Menomonee Field",
 "capacity": 31800,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1921,
 "type": "Expansion",
-"park": "Milwaukee Park",
+"park": "Menomonee Field",
 "capacity": 38800,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1937,
 "type": "Lights",
-"park": "Milwaukee Park",
+"park": "Menomonee Field",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1953,
 "type": "Expansion",
-"park": "Milwaukee Park",
+"park": "Menomonee Field",
 "capacity": 38800,
 "note": "extra seats along the foul lines"
 },
 {
 "year": 1970,
 "type": "Renovation",
-"park": "Milwaukee Park",
+"park": "Menomonee Field",
 "capacity": 47400,
 "note": "rebuilt in place, same name"
 },
 {
 "year": 1993,
 "type": "Expansion",
-"park": "Milwaukee Park",
+"park": "Menomonee Field",
 "capacity": 53800,
 "note": "a second deck over the grandstand"
 },
@@ -3016,35 +3061,40 @@
 {
 "year": 1913,
 "type": "New ballpark",
-"park": "Twins Field",
+"park": "Lake Street Park",
 "capacity": 24200,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: on the Lake Street car line; a 25-foot wall stands over a very short right field",
+"dims": {
+"lines": [330,375,410,430,380,325,280],
+"walls": [10,10,10,10,16,25,25],
+"quirk": "on the Lake Street car line; a 25-foot wall stands over a very short right field"
+}
 },
 {
 "year": 1932,
 "type": "Expansion",
-"park": "Twins Field",
+"park": "Lake Street Park",
 "capacity": 29700,
 "note": "extra seats along the foul lines"
 },
 {
 "year": 1946,
 "type": "Lights",
-"park": "Twins Field",
+"park": "Lake Street Park",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1954,
 "type": "Expansion",
-"park": "Twins Field",
+"park": "Lake Street Park",
 "capacity": 32800,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1965,
 "type": "Expansion",
-"park": "Twins Field",
+"park": "Lake Street Park",
 "capacity": 36300,
 "note": "extra seats along the foul lines"
 },
@@ -3103,63 +3153,68 @@
 {
 "year": 1912,
 "type": "New ballpark",
-"park": "San Antonio Park",
+"park": "Mission Road Park",
 "capacity": 20500,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: on the road to the missions south of town; a limestone wall in right, and shade on only one side",
+"dims": {
+"lines": [345,380,415,440,405,360,325],
+"walls": [8,8,8,8,10,14,14],
+"quirk": "on the road to the missions south of town; a limestone wall in right, and shade on only one side"
+}
 },
 {
 "year": 1927,
 "type": "Expansion",
-"park": "San Antonio Park",
+"park": "Mission Road Park",
 "capacity": 27100,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1931,
 "type": "Expansion",
-"park": "San Antonio Park",
+"park": "Mission Road Park",
 "capacity": 32800,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1932,
 "type": "Lights",
-"park": "San Antonio Park",
+"park": "Mission Road Park",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1950,
 "type": "Expansion",
-"park": "San Antonio Park",
+"park": "Mission Road Park",
 "capacity": 32800,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1964,
 "type": "Renovation",
-"park": "San Antonio Park",
+"park": "Mission Road Park",
 "capacity": 42000,
 "note": "rebuilt in place, same name"
 },
 {
 "year": 1977,
 "type": "Expansion",
-"park": "San Antonio Park",
+"park": "Mission Road Park",
 "capacity": 47900,
 "note": "an expanded upper deck"
 },
 {
 "year": 1981,
 "type": "Expansion",
-"park": "San Antonio Park",
+"park": "Mission Road Park",
 "capacity": 60400,
 "note": "an expanded upper deck"
 },
 {
 "year": 2003,
 "type": "Modernization",
-"park": "San Antonio Park",
+"park": "Mission Road Park",
 "capacity": 58400,
 "note": "new seats, scoreboard and concourses"
 }
@@ -3284,56 +3339,61 @@
 {
 "year": 1911,
 "type": "New ballpark",
-"park": "Estadio Ciudad de México",
+"park": "Estadio de la Condesa",
 "capacity": 23600,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: on the old Condesa racecourse; deep fences all round to answer the thin air",
+"dims": {
+"lines": [350,390,425,455,425,390,350],
+"walls": [10,10,10,10,10,10,10],
+"quirk": "on the old Condesa racecourse; deep fences all round to answer the thin air"
+}
 },
 {
 "year": 1916,
 "type": "Expansion",
-"park": "Estadio Ciudad de México",
+"park": "Estadio de la Condesa",
 "capacity": 29000,
 "note": "an expanded upper deck"
 },
 {
 "year": 1938,
 "type": "Expansion",
-"park": "Estadio Ciudad de México",
+"park": "Estadio de la Condesa",
 "capacity": 37800,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1943,
 "type": "Lights",
-"park": "Estadio Ciudad de México",
+"park": "Estadio de la Condesa",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1946,
 "type": "Expansion",
-"park": "Estadio Ciudad de México",
+"park": "Estadio de la Condesa",
 "capacity": 37800,
 "note": "an expanded upper deck"
 },
 {
 "year": 1955,
 "type": "Modernization",
-"park": "Estadio Ciudad de México",
+"park": "Estadio de la Condesa",
 "capacity": 37800,
 "note": "suites added, the outfield rebuilt"
 },
 {
 "year": 1980,
 "type": "Expansion",
-"park": "Estadio Ciudad de México",
+"park": "Estadio de la Condesa",
 "capacity": 37800,
 "note": "extra seats along the foul lines"
 },
 {
 "year": 1987,
 "type": "Expansion",
-"park": "Estadio Ciudad de México",
+"park": "Estadio de la Condesa",
 "capacity": 37800,
 "note": "an expanded upper deck"
 },
@@ -3861,49 +3921,54 @@
 {
 "year": 1911,
 "type": "New ballpark",
-"park": "Doha Park",
+"park": "Al-Rumaila Ground",
 "capacity": 21600,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: on the flats at Al-Rumaila above the bay; sand drifts against a low fence, and the shamal blows toward right",
+"dims": {
+"lines": [335,375,415,440,415,375,335],
+"walls": [6,6,6,6,6,6,6],
+"quirk": "on the flats at Al-Rumaila above the bay; sand drifts against a low fence, and the shamal blows toward right"
+}
 },
 {
 "year": 1925,
 "type": "Expansion",
-"park": "Doha Park",
+"park": "Al-Rumaila Ground",
 "capacity": 27800,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1939,
 "type": "Lights",
-"park": "Doha Park",
+"park": "Al-Rumaila Ground",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1955,
 "type": "Expansion",
-"park": "Doha Park",
+"park": "Al-Rumaila Ground",
 "capacity": 34600,
 "note": "extra seats along the foul lines"
 },
 {
 "year": 1968,
 "type": "Modernization",
-"park": "Doha Park",
+"park": "Al-Rumaila Ground",
 "capacity": 32800,
 "note": "new clubhouses and press box, a few seats removed"
 },
 {
 "year": 1978,
 "type": "Expansion",
-"park": "Doha Park",
+"park": "Al-Rumaila Ground",
 "capacity": 34600,
 "note": "extra seats along the foul lines"
 },
 {
 "year": 1996,
 "type": "Renovation",
-"park": "Doha Park",
+"park": "Al-Rumaila Ground",
 "capacity": 43700,
 "note": "rebuilt in place, same name"
 }
@@ -4941,49 +5006,54 @@
 {
 "year": 1912,
 "type": "New ballpark",
-"park": "Elephants Field",
+"park": "Sa Pathum Field",
 "capacity": 23700,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: on the racecourse meadows at Sa Pathum, ringed by canals; a wet, slow outfield in the rains",
+"dims": {
+"lines": [325,360,395,415,395,360,325],
+"walls": [7,7,7,7,7,7,7],
+"quirk": "on the racecourse meadows at Sa Pathum, ringed by canals; a wet, slow outfield in the rains"
+}
 },
 {
 "year": 1937,
 "type": "Lights",
-"park": "Elephants Field",
+"park": "Sa Pathum Field",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1944,
 "type": "Expansion",
-"park": "Elephants Field",
+"park": "Sa Pathum Field",
 "capacity": 28800,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1950,
 "type": "Expansion",
-"park": "Elephants Field",
+"park": "Sa Pathum Field",
 "capacity": 37500,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1965,
 "type": "Modernization",
-"park": "Elephants Field",
+"park": "Sa Pathum Field",
 "capacity": 36800,
 "note": "suites added, the outfield rebuilt"
 },
 {
 "year": 1977,
 "type": "Expansion",
-"park": "Elephants Field",
+"park": "Sa Pathum Field",
 "capacity": 38000,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1990,
 "type": "Modernization",
-"park": "Elephants Field",
+"park": "Sa Pathum Field",
 "capacity": 37000,
 "note": "new clubhouses and press box, a few seats removed"
 }
@@ -6542,49 +6612,54 @@
 {
 "year": 1911,
 "type": "New ballpark",
-"park": "Stadio dei Gladiators",
+"park": "Stadio della Rondinella",
 "capacity": 24900,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: at the foot of the Parioli hills by the Via Flaminia; a steep bank behind center holds extra standing fans",
+"dims": {
+"lines": [330,375,410,425,405,365,325],
+"walls": [8,8,8,10,10,8,8],
+"quirk": "at the foot of the Parioli hills by the Via Flaminia; a steep bank behind center holds extra standing fans"
+}
 },
 {
 "year": 1926,
 "type": "Expansion",
-"park": "Stadio dei Gladiators",
+"park": "Stadio della Rondinella",
 "capacity": 28500,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1944,
 "type": "Lights",
-"park": "Stadio dei Gladiators",
+"park": "Stadio della Rondinella",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1957,
 "type": "Renovation",
-"park": "Stadio dei Gladiators",
+"park": "Stadio della Rondinella",
 "capacity": 32800,
 "note": "rebuilt in place, same name"
 },
 {
 "year": 1984,
 "type": "Expansion",
-"park": "Stadio dei Gladiators",
+"park": "Stadio della Rondinella",
 "capacity": 37600,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1992,
 "type": "Expansion",
-"park": "Stadio dei Gladiators",
+"park": "Stadio della Rondinella",
 "capacity": 46300,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1998,
 "type": "Renovation",
-"park": "Stadio dei Gladiators",
+"park": "Stadio della Rondinella",
 "capacity": 59000,
 "note": "rebuilt in place, same name"
 }
@@ -6688,21 +6763,26 @@
 {
 "year": 1911,
 "type": "New ballpark",
-"park": "Stadion Berlin",
+"park": "Stadion Grunewald",
 "capacity": 22600,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: sunk into the infield of the Grunewald racecourse; a perfect, sheltered oval with no wind at field level",
+"dims": {
+"lines": [340,380,415,435,415,380,340],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "sunk into the infield of the Grunewald racecourse; a perfect, sheltered oval with no wind at field level"
+}
 },
 {
 "year": 1936,
 "type": "Lights",
-"park": "Stadion Berlin",
+"park": "Stadion Grunewald",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1944,
 "type": "Expansion",
-"park": "Stadion Berlin",
+"park": "Stadion Grunewald",
 "capacity": 27100,
 "note": "extra seats along the foul lines"
 },
@@ -6820,28 +6900,33 @@
 {
 "year": 1913,
 "type": "New ballpark",
-"park": "Heroes Stadium",
+"park": "Yongsan Stadium",
 "capacity": 21200,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: on the plain at Yongsan below Namsan; cold spring wind off the Han River blows in from center",
+"dims": {
+"lines": [330,365,400,420,400,365,330],
+"walls": [9,9,9,9,9,9,9],
+"quirk": "on the plain at Yongsan below Namsan; cold spring wind off the Han River blows in from center"
+}
 },
 {
 "year": 1922,
 "type": "Expansion",
-"park": "Heroes Stadium",
+"park": "Yongsan Stadium",
 "capacity": 27700,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1935,
 "type": "Expansion",
-"park": "Heroes Stadium",
+"park": "Yongsan Stadium",
 "capacity": 33900,
 "note": "an expanded upper deck"
 },
 {
 "year": 1936,
 "type": "Lights",
-"park": "Heroes Stadium",
+"park": "Yongsan Stadium",
 "capacity": null,
 "note": "lights installed for night games"
 },
@@ -7138,49 +7223,54 @@
 {
 "year": 1912,
 "type": "New ballpark",
-"park": "Buffaloes Stadium",
+"park": "Sakuranomiya Kyujo",
 "capacity": 20400,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: on the river bank at Sakuranomiya; cherry trees stand along the outfield fence and bloom in the first weeks of the season",
+"dims": {
+"lines": [315,355,390,410,390,355,315],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "on the river bank at Sakuranomiya; cherry trees stand along the outfield fence and bloom in the first weeks of the season"
+}
 },
 {
 "year": 1934,
 "type": "Expansion",
-"park": "Buffaloes Stadium",
+"park": "Sakuranomiya Kyujo",
 "capacity": 27500,
 "note": "extra seats along the foul lines"
 },
 {
 "year": 1943,
 "type": "Lights",
-"park": "Buffaloes Stadium",
+"park": "Sakuranomiya Kyujo",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1947,
 "type": "Expansion",
-"park": "Buffaloes Stadium",
+"park": "Sakuranomiya Kyujo",
 "capacity": 32600,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1962,
 "type": "Modernization",
-"park": "Buffaloes Stadium",
+"park": "Sakuranomiya Kyujo",
 "capacity": 32600,
 "note": "new seats, scoreboard and concourses"
 },
 {
 "year": 1996,
 "type": "Expansion",
-"park": "Buffaloes Stadium",
+"park": "Sakuranomiya Kyujo",
 "capacity": 32600,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 2000,
 "type": "Renovation",
-"park": "Buffaloes Stadium",
+"park": "Sakuranomiya Kyujo",
 "capacity": 35600,
 "note": "rebuilt in place, same name"
 }
@@ -7684,7 +7774,12 @@
 "type": "New ballpark",
 "park": "Flatbush Field",
 "capacity": 25200,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: among the new row houses of Flatbush; deep in left, with an angled eighteen-foot wall close in right",
+"dims": {
+"lines": [365,390,420,445,385,335,300],
+"walls": [10,10,10,10,18,18,18],
+"quirk": "among the new row houses of Flatbush; deep in left, with an angled eighteen-foot wall close in right"
+}
 },
 {
 "year": 1931,
@@ -7757,7 +7852,12 @@
 "type": "New ballpark",
 "park": "Queen City Field",
 "capacity": 22600,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: on the old West End brickyard; the ground still rises to the fence in left, so fielders run uphill",
+"dims": {
+"lines": [350,385,410,425,395,365,340],
+"walls": [10,10,10,10,10,10,10],
+"quirk": "on the old West End brickyard; the ground still rises to the fence in left, so fielders run uphill"
+}
 },
 {
 "year": 1927,
@@ -8042,7 +8142,12 @@
 "type": "New ballpark",
 "park": "Clydeside Park",
 "capacity": 23700,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: between the river and the shipyards; cranes look in over a taller left field wall",
+"dims": {
+"lines": [320,355,395,430,400,365,330],
+"walls": [14,14,10,8,8,8,8],
+"quirk": "between the river and the shipyards; cranes look in over a taller left field wall"
+}
 },
 {
 "year": 1925,

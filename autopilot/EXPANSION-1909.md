@@ -1,4 +1,4 @@
-# Add the two 1909 clubs to the real save (status: PENDING)
+# Add the two 1909 clubs to the real save (status: DONE 2026-12-18: Rochester team 531, park 493; St. Petersburg team 532, park 494)
 
 Sonny, 2026-12-18: "Lets run the real save until the start of ww1 and see where we're at!", on the agreed expansion plan, which has these
 two clubs join in 1909. Do it as for 1903 (`EXPANSION-1903.md`, and `autopilot/local/notes.md` for the click paths).
