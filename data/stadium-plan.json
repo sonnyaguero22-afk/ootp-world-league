@@ -1954,14 +1954,19 @@
 {
 "year": 1896,
 "type": "New ballpark",
-"park": "Pittsburgh Base Ball Grounds",
+"park": "Exposition Park",
 "capacity": 3600,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: on the Allegheny riverbank below the Point; the outfield floods most springs and the fences sit far back",
+"dims": {
+"lines": [400,415,435,450,430,410,395],
+"walls": [6,6,8,8,8,6,6],
+"quirk": "on the Allegheny riverbank below the Point; the outfield floods most springs and the fences sit far back"
+}
 },
 {
 "year": 1906,
 "type": "Expansion",
-"park": "Pittsburgh Base Ball Grounds",
+"park": "Exposition Park",
 "capacity": 4700,
 "note": "an expanded upper deck"
 },
@@ -2022,21 +2027,26 @@
 {
 "year": 1896,
 "type": "New ballpark",
-"park": "New Orleans Base Ball Grounds",
+"park": "Fair Grounds Base Ball Park",
 "capacity": 3400,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: inside the Fair Grounds racetrack on Gentilly Road; the track's rail cuts the corners short",
+"dims": {
+"lines": [330,370,410,430,405,365,320],
+"walls": [5,5,6,6,6,5,5],
+"quirk": "inside the Fair Grounds racetrack on Gentilly Road; the track's rail cuts the corners short"
+}
 },
 {
 "year": 1906,
 "type": "Expansion",
-"park": "New Orleans Base Ball Grounds",
+"park": "Fair Grounds Base Ball Park",
 "capacity": 4300,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1911,
 "type": "Expansion",
-"park": "New Orleans Base Ball Grounds",
+"park": "Fair Grounds Base Ball Park",
 "capacity": 5200,
 "note": "an expanded upper deck"
 },
@@ -3290,14 +3300,19 @@
 {
 "year": 1896,
 "type": "New ballpark",
-"park": "Campo de Maracaibo",
+"park": "Campo Bella Vista",
 "capacity": 3700,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: in the Bella Vista district above the lake shore; the hot wind off Lake Maracaibo carries fly balls to left",
+"dims": {
+"lines": [335,375,410,425,405,370,330],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "in the Bella Vista district above the lake shore; the hot wind off Lake Maracaibo carries fly balls to left"
+}
 },
 {
 "year": 1906,
 "type": "Expansion",
-"park": "Campo de Maracaibo",
+"park": "Campo Bella Vista",
 "capacity": 4300,
 "note": "extra seats along the foul lines"
 },
@@ -5058,14 +5073,19 @@
 {
 "year": 1896,
 "type": "New ballpark",
-"park": "Swallows Grounds",
+"park": "Shinbashi Kyujo",
 "capacity": 3800,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: by the Shinbashi railway yards where Japan's first club played; a tall wall against the rail embankment in short left",
+"dims": {
+"lines": [300,345,390,410,385,350,325],
+"walls": [16,14,10,8,8,8,8],
+"quirk": "by the Shinbashi railway yards where Japan's first club played; a tall wall against the rail embankment in short left"
+}
 },
 {
 "year": 1908,
 "type": "Expansion",
-"park": "Swallows Grounds",
+"park": "Shinbashi Kyujo",
 "capacity": 5000,
 "note": "an expanded upper deck"
 },
@@ -6175,14 +6195,19 @@
 {
 "year": 1896,
 "type": "New ballpark",
-"park": "Ajax Park",
+"park": "Het Houten Stadion",
 "capacity": 4100,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: a wooden grandstand on reclaimed polder by the Middenweg; soft wet turf and a canal behind a short right field",
+"dims": {
+"lines": [345,380,405,420,390,355,305],
+"walls": [6,6,6,6,8,10,12],
+"quirk": "a wooden grandstand on reclaimed polder by the Middenweg; soft wet turf and a canal behind a short right field"
+}
 },
 {
 "year": 1903,
 "type": "Expansion",
-"park": "Ajax Park",
+"park": "Het Houten Stadion",
 "capacity": 4900,
 "note": "a second deck over the grandstand"
 },
@@ -6555,14 +6580,19 @@
 {
 "year": 1896,
 "type": "New ballpark",
-"park": "Stallions Park",
+"park": "Al-Batha Ground",
 "capacity": 3300,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: on the dry bed of Wadi al-Batha outside the town walls; a hard sand infield and the ball carries in the dry heat",
+"dims": {
+"lines": [350,390,425,445,425,390,350],
+"walls": [6,6,6,6,6,6,6],
+"quirk": "on the dry bed of Wadi al-Batha outside the town walls; a hard sand infield and the ball carries in the dry heat"
+}
 },
 {
 "year": 1903,
 "type": "Expansion",
-"park": "Stallions Park",
+"park": "Al-Batha Ground",
 "capacity": 3900,
 "note": "an expanded upper deck"
 },
