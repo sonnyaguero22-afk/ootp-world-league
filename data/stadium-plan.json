@@ -297,35 +297,40 @@
 {
 "year": 1909,
 "type": "New ballpark",
-"park": "Cardinals Field",
+"park": "Grand Avenue Park",
 "capacity": 25400,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: on Grand Avenue at Dodier Street; the streetcar yard behind right field keeps that corner short",
+"dims": {
+"lines": [350,380,420,445,405,360,320],
+"walls": [11,11,11,11,11,11,11],
+"quirk": "on Grand Avenue at Dodier Street; the streetcar yard behind right field keeps that corner short"
+}
 },
 {
 "year": 1923,
 "type": "Expansion",
-"park": "Cardinals Field",
+"park": "Grand Avenue Park",
 "capacity": 28700,
 "note": "an expanded upper deck"
 },
 {
 "year": 1941,
 "type": "Expansion",
-"park": "Cardinals Field",
+"park": "Grand Avenue Park",
 "capacity": 37400,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1942,
 "type": "Lights",
-"park": "Cardinals Field",
+"park": "Grand Avenue Park",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1945,
 "type": "Expansion",
-"park": "Cardinals Field",
+"park": "Grand Avenue Park",
 "capacity": 40700,
 "note": "extra seats along the foul lines"
 },
@@ -817,56 +822,61 @@
 {
 "year": 1910,
 "type": "New ballpark",
-"park": "Canadians Field",
+"park": "Athletic Park",
 "capacity": 22800,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: at the south end of the Granville bridge; sawmills behind right field leave a short porch under a tall wall",
+"dims": {
+"lines": [335,365,395,415,385,345,310],
+"walls": [10,10,10,10,15,15,15],
+"quirk": "at the south end of the Granville bridge; sawmills behind right field leave a short porch under a tall wall"
+}
 },
 {
 "year": 1925,
 "type": "Expansion",
-"park": "Canadians Field",
+"park": "Athletic Park",
 "capacity": 26200,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1943,
 "type": "Expansion",
-"park": "Canadians Field",
+"park": "Athletic Park",
 "capacity": 33100,
 "note": "extra seats along the foul lines"
 },
 {
 "year": 1948,
 "type": "Lights",
-"park": "Canadians Field",
+"park": "Athletic Park",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1962,
 "type": "Expansion",
-"park": "Canadians Field",
+"park": "Athletic Park",
 "capacity": 36500,
 "note": "an expanded upper deck"
 },
 {
 "year": 1975,
 "type": "Modernization",
-"park": "Canadians Field",
+"park": "Athletic Park",
 "capacity": 34400,
 "note": "new seats, scoreboard and concourses"
 },
 {
 "year": 1982,
 "type": "Expansion",
-"park": "Canadians Field",
+"park": "Athletic Park",
 "capacity": 36500,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1999,
 "type": "Modernization",
-"park": "Canadians Field",
+"park": "Athletic Park",
 "capacity": 36500,
 "note": "new seats, scoreboard and concourses"
 }
@@ -1154,28 +1164,33 @@
 {
 "year": 1909,
 "type": "New ballpark",
-"park": "Raleigh Park",
+"park": "Oakwood Park",
 "capacity": 23100,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: among the oaks east of the Capitol; one old oak was left standing just outside the left-center wall",
+"dims": {
+"lines": [335,375,410,440,410,370,330],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "among the oaks east of the Capitol; one old oak was left standing just outside the left-center wall"
+}
 },
 {
 "year": 1924,
 "type": "Expansion",
-"park": "Raleigh Park",
+"park": "Oakwood Park",
 "capacity": 29300,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1946,
 "type": "Expansion",
-"park": "Raleigh Park",
+"park": "Oakwood Park",
 "capacity": 32400,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1947,
 "type": "Lights",
-"park": "Raleigh Park",
+"park": "Oakwood Park",
 "capacity": null,
 "note": "lights installed for night games"
 },
@@ -1686,42 +1701,47 @@
 {
 "year": 1910,
 "type": "New ballpark",
-"park": "Estadio Hermosillo",
+"park": "Estadio de la Alameda",
 "capacity": 23900,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: beside the Alameda; desert air carries the ball, so the fences were set deep",
+"dims": {
+"lines": [340,380,420,445,420,380,340],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "beside the Alameda; desert air carries the ball, so the fences were set deep"
+}
 },
 {
 "year": 1932,
 "type": "Expansion",
-"park": "Estadio Hermosillo",
+"park": "Estadio de la Alameda",
 "capacity": 30700,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1935,
 "type": "Lights",
-"park": "Estadio Hermosillo",
+"park": "Estadio de la Alameda",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1959,
 "type": "Expansion",
-"park": "Estadio Hermosillo",
+"park": "Estadio de la Alameda",
 "capacity": 37200,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1964,
 "type": "Modernization",
-"park": "Estadio Hermosillo",
+"park": "Estadio de la Alameda",
 "capacity": 38200,
 "note": "suites added, the outfield rebuilt"
 },
 {
 "year": 1993,
 "type": "Expansion",
-"park": "Estadio Hermosillo",
+"park": "Estadio de la Alameda",
 "capacity": 38200,
 "note": "a second deck over the grandstand"
 },
@@ -2918,28 +2938,33 @@
 {
 "year": 1910,
 "type": "New ballpark",
-"park": "Guardians Field",
+"park": "Lexington Avenue Park",
 "capacity": 20500,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: squeezed into the block at Lexington Avenue and East 66th; a forty-foot wall and screen guards the short right field",
+"dims": {
+"lines": [375,400,425,450,395,340,290],
+"walls": [10,10,10,10,20,40,40],
+"quirk": "squeezed into the block at Lexington Avenue and East 66th; a forty-foot wall and screen guards the short right field"
+}
 },
 {
 "year": 1937,
 "type": "Expansion",
-"park": "Guardians Field",
+"park": "Lexington Avenue Park",
 "capacity": 24900,
 "note": "extra seats along the foul lines"
 },
 {
 "year": 1937,
 "type": "Lights",
-"park": "Guardians Field",
+"park": "Lexington Avenue Park",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1945,
 "type": "Expansion",
-"park": "Guardians Field",
+"park": "Lexington Avenue Park",
 "capacity": 31900,
 "note": "a second deck over the grandstand"
 },
@@ -3433,28 +3458,33 @@
 {
 "year": 1910,
 "type": "New ballpark",
-"park": "Estadio Maracaibo",
+"park": "Estadio del Milagro",
 "capacity": 23200,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: on the lakefront at El Milagro; the afternoon wind off Lake Maracaibo blows in from right",
+"dims": {
+"lines": [330,365,400,425,400,365,330],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "on the lakefront at El Milagro; the afternoon wind off Lake Maracaibo blows in from right"
+}
 },
 {
 "year": 1940,
 "type": "Expansion",
-"park": "Estadio Maracaibo",
+"park": "Estadio del Milagro",
 "capacity": 27200,
 "note": "an expanded upper deck"
 },
 {
 "year": 1941,
 "type": "Lights",
-"park": "Estadio Maracaibo",
+"park": "Estadio del Milagro",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1949,
 "type": "Expansion",
-"park": "Estadio Maracaibo",
+"park": "Estadio del Milagro",
 "capacity": 31900,
 "note": "new bleachers in the outfield"
 },
@@ -3739,49 +3769,54 @@
 {
 "year": 1909,
 "type": "New ballpark",
-"park": "Richmond Park",
+"park": "Boulevard Field",
 "capacity": 23400,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: out on the Boulevard by the railway cut; a taller right field wall keeps balls off the tracks",
+"dims": {
+"lines": [345,380,415,440,400,355,325],
+"walls": [9,9,9,9,12,12,12],
+"quirk": "out on the Boulevard by the railway cut; a taller right field wall keeps balls off the tracks"
+}
 },
 {
 "year": 1928,
 "type": "Expansion",
-"park": "Richmond Park",
+"park": "Boulevard Field",
 "capacity": 27100,
 "note": "extra seats along the foul lines"
 },
 {
 "year": 1940,
 "type": "Expansion",
-"park": "Richmond Park",
+"park": "Boulevard Field",
 "capacity": 30600,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1946,
 "type": "Lights",
-"park": "Richmond Park",
+"park": "Boulevard Field",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1951,
 "type": "Expansion",
-"park": "Richmond Park",
+"park": "Boulevard Field",
 "capacity": 34300,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1965,
 "type": "Renovation",
-"park": "Richmond Park",
+"park": "Boulevard Field",
 "capacity": 42200,
 "note": "rebuilt in place, same name"
 },
 {
 "year": 1978,
 "type": "Expansion",
-"park": "Richmond Park",
+"park": "Boulevard Field",
 "capacity": 48100,
 "note": "an expanded upper deck"
 },
@@ -4490,56 +4525,61 @@
 {
 "year": 1910,
 "type": "New ballpark",
-"park": "Stadio dei Vipers",
+"park": "Stadio del Sempione",
 "capacity": 19500,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: by the Arena in the Parco Sempione; a wide foul ground left from the old exhibition site",
+"dims": {
+"lines": [345,375,405,425,400,370,340],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "by the Arena in the Parco Sempione; a wide foul ground left from the old exhibition site"
+}
 },
 {
 "year": 1919,
 "type": "Expansion",
-"park": "Stadio dei Vipers",
+"park": "Stadio del Sempione",
 "capacity": 21500,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1932,
 "type": "Expansion",
-"park": "Stadio dei Vipers",
+"park": "Stadio del Sempione",
 "capacity": 26400,
 "note": "extra seats along the foul lines"
 },
 {
 "year": 1933,
 "type": "Lights",
-"park": "Stadio dei Vipers",
+"park": "Stadio del Sempione",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1961,
 "type": "Renovation",
-"park": "Stadio dei Vipers",
+"park": "Stadio del Sempione",
 "capacity": 30400,
 "note": "rebuilt in place, same name"
 },
 {
 "year": 1982,
 "type": "Expansion",
-"park": "Stadio dei Vipers",
+"park": "Stadio del Sempione",
 "capacity": 39500,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1988,
 "type": "Expansion",
-"park": "Stadio dei Vipers",
+"park": "Stadio del Sempione",
 "capacity": 44300,
 "note": "extra seats along the foul lines"
 },
 {
 "year": 1992,
 "type": "Expansion",
-"park": "Stadio dei Vipers",
+"park": "Stadio del Sempione",
 "capacity": 48600,
 "note": "an expanded upper deck"
 },
@@ -5478,49 +5518,54 @@
 {
 "year": 1910,
 "type": "New ballpark",
-"park": "Sydney Park",
+"park": "Rushcutters Bay Ground",
 "capacity": 27900,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: on reclaimed land at Rushcutters Bay; a low fence and a deep center open to the harbour wind",
+"dims": {
+"lines": [325,365,410,440,410,365,325],
+"walls": [6,6,6,6,6,6,6],
+"quirk": "on reclaimed land at Rushcutters Bay; a low fence and a deep center open to the harbour wind"
+}
 },
 {
 "year": 1928,
 "type": "Expansion",
-"park": "Sydney Park",
+"park": "Rushcutters Bay Ground",
 "capacity": 34100,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1932,
 "type": "Expansion",
-"park": "Sydney Park",
+"park": "Rushcutters Bay Ground",
 "capacity": 40200,
 "note": "an expanded upper deck"
 },
 {
 "year": 1944,
 "type": "Lights",
-"park": "Sydney Park",
+"park": "Rushcutters Bay Ground",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1966,
 "type": "Modernization",
-"park": "Sydney Park",
+"park": "Rushcutters Bay Ground",
 "capacity": 41800,
 "note": "new seats, scoreboard and concourses"
 },
 {
 "year": 1996,
 "type": "Expansion",
-"park": "Sydney Park",
+"park": "Rushcutters Bay Ground",
 "capacity": 44600,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 2000,
 "type": "Expansion",
-"park": "Sydney Park",
+"park": "Rushcutters Bay Ground",
 "capacity": 44600,
 "note": "new bleachers in the outfield"
 },
@@ -5793,28 +5838,33 @@
 {
 "year": 1909,
 "type": "New ballpark",
-"park": "Stade de Paris",
+"park": "Stade de Vincennes",
 "capacity": 24800,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: at the edge of the Bois de Vincennes; a symmetrical field inside a running track",
+"dims": {
+"lines": [340,375,405,430,405,375,340],
+"walls": [7,7,7,7,7,7,7],
+"quirk": "at the edge of the Bois de Vincennes; a symmetrical field inside a running track"
+}
 },
 {
 "year": 1926,
 "type": "Expansion",
-"park": "Stade de Paris",
+"park": "Stade de Vincennes",
 "capacity": 29600,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1938,
 "type": "Lights",
-"park": "Stade de Paris",
+"park": "Stade de Vincennes",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1943,
 "type": "Expansion",
-"park": "Stade de Paris",
+"park": "Stade de Vincennes",
 "capacity": 36300,
 "note": "an expanded upper deck"
 },
@@ -6916,35 +6966,40 @@
 {
 "year": 1909,
 "type": "New ballpark",
-"park": "Typhoons Field",
+"park": "Wallace Field",
 "capacity": 23900,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: between the old walls of Intramuros and the bay; the sea breeze holds up fly balls to left",
+"dims": {
+"lines": [330,365,405,430,410,375,345],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "between the old walls of Intramuros and the bay; the sea breeze holds up fly balls to left"
+}
 },
 {
 "year": 1928,
 "type": "Expansion",
-"park": "Typhoons Field",
+"park": "Wallace Field",
 "capacity": 29100,
 "note": "an expanded upper deck"
 },
 {
 "year": 1944,
 "type": "Lights",
-"park": "Typhoons Field",
+"park": "Wallace Field",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1947,
 "type": "Expansion",
-"park": "Typhoons Field",
+"park": "Wallace Field",
 "capacity": 35000,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1951,
 "type": "Expansion",
-"park": "Typhoons Field",
+"park": "Wallace Field",
 "capacity": 38200,
 "note": "new bleachers in the outfield"
 },
@@ -7549,49 +7604,54 @@
 {
 "year": 1909,
 "type": "New ballpark",
-"park": "Parque de los Naranjas",
+"park": "Campo de Tablada",
 "capacity": 22800,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: on the Tablada meadows below the city; dry heat and a hard infield make it a park for line drives",
+"dims": {
+"lines": [345,385,420,440,420,385,345],
+"walls": [7,7,7,7,7,7,7],
+"quirk": "on the Tablada meadows below the city; dry heat and a hard infield make it a park for line drives"
+}
 },
 {
 "year": 1940,
 "type": "Lights",
-"park": "Parque de los Naranjas",
+"park": "Campo de Tablada",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1948,
 "type": "Expansion",
-"park": "Parque de los Naranjas",
+"park": "Campo de Tablada",
 "capacity": 28200,
 "note": "extra seats along the foul lines"
 },
 {
 "year": 1962,
 "type": "Renovation",
-"park": "Parque de los Naranjas",
+"park": "Campo de Tablada",
 "capacity": 29700,
 "note": "rebuilt in place, same name"
 },
 {
 "year": 1976,
 "type": "Expansion",
-"park": "Parque de los Naranjas",
+"park": "Campo de Tablada",
 "capacity": 35300,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1985,
 "type": "Expansion",
-"park": "Parque de los Naranjas",
+"park": "Campo de Tablada",
 "capacity": 39700,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1992,
 "type": "Modernization",
-"park": "Parque de los Naranjas",
+"park": "Campo de Tablada",
 "capacity": 37000,
 "note": "new clubhouses and press box, a few seats removed"
 }
