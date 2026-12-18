@@ -4,6 +4,8 @@ How each club's home changes over the years, as in real baseball: most clubs exp
 
 Enter each change in OOTP (the autopilot does it from `autopilot/offseason.json`, see AUTOPILOT.md; or by hand: Commissioner Mode, the team's ballpark: name, capacity, dimensions for a new park) in the offseason before the season listed. The site picks it up from the next dump and keeps the earlier park in its history.
 
+Club legends go with the club: each park holds the club's Hall of Fame gallery and statues (`hof.js`), which move to a new park when it opens; `autopilot/offseason.json` lists them as `legends` on each new park. When naming a future park or part of one, a club legend already in its hall is a good name.
+
 Club kinds: 10 lifers, 58 traditional, 32 movers.
 
 | Season | Club | Change | Park | Capacity | Notes |
