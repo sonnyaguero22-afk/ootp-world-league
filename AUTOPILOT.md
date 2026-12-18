@@ -12,6 +12,9 @@ the offseason before it:
 - `names`: clubs that change their name (from `data/renames.json`, the first in 1910): in the club's OOTP page give
   it the new city, nickname and, if listed, abbreviation. Find it by its logo file, which keeps its name. Never before
   that offseason, so earlier seasons keep the old name.
+- `allstar`: the club to set as All-Star Game Location (League Settings > OPTIONS), so no city hosts again too soon
+  (`allstar-hosts.js`). Set it in preseason, from January 20, when the season shown is the new one: a value seen on January 15,
+  1904 was not the club that hosted. Keep "Hold All-Star Game" and the automatic date on. After the game, check who hosted.
 - `parks`: set the club's ballpark name and capacity (from `data/stadium-plan.json`). Lights and similar notes have
   nothing to enter and are left out. A new park keeps the old dimensions; that's fine.
 - `logos`: copy `copy` (a file in this repo) over `as` in the save's team logo folder. Skip a file that isn't

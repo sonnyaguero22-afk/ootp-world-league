@@ -73,10 +73,13 @@ for (const [logo, list] of Object.entries(renames)) {
   }
 }
 
+// Who hosts the All-Star Game, for the next ten seasons (allstar-hosts.js).
+for (const [y, id] of Object.entries(require('./allstar-hosts').planHosts(last + 1, last + 10, sbl, plan))) season(y).allstar = { team: id, club: club(id) };
+
 const sorted = Object.fromEntries(Object.keys(out).sort().map(y => [y, out[y]]));
 fs.mkdirSync(path.join(__dirname, 'autopilot'), { recursive: true });
 fs.writeFileSync(path.join(__dirname, 'autopilot', 'offseason.json'),
-  '{\n"_how": "Changes to make in OOTP in the offseason BEFORE each season (written by offseason.js; do not edit by hand). names: give the club whose logo file is logoFile this city, nickname and (if listed) abbreviation. parks: set the club\'s ballpark name and capacity. logos: copy the file over the club\'s logo in the save (drawn: false means it is not drawn yet; skip it and note it). legends: the club Hall of Famers whose plaques and statues move to a new park (site lore from hof.js; nothing to enter in OOTP). era (only when the league has drifted from real MLB two seasons running): multiply the SBL home run or strikeout modifier in the league setup by multiplyModifierBy; with no era entry, leave the modifiers alone.",\n'
+  '{\n"_how": "Changes to make in OOTP in the offseason BEFORE each season (written by offseason.js; do not edit by hand). allstar: set this club as the All-Star Game location. names: give the club whose logo file is logoFile this city, nickname and (if listed) abbreviation. parks: set the club\'s ballpark name and capacity. logos: copy the file over the club\'s logo in the save (drawn: false means it is not drawn yet; skip it and note it). legends: the club Hall of Famers whose plaques and statues move to a new park (site lore from hof.js; nothing to enter in OOTP). era (only when the league has drifted from real MLB two seasons running): multiply the SBL home run or strikeout modifier in the league setup by multiplyModifierBy; with no era entry, leave the modifiers alone.",\n'
   + Object.entries(sorted).map(([y, s]) => `${JSON.stringify(y)}: ${JSON.stringify(s)}`).join(',\n') + '\n}\n');
 
 // Every All-Star Game gets its own logo once its host is known: list the ones still to draw (Sonny, December 2026, after
@@ -93,9 +96,10 @@ const y = process.argv[2];
 if (y) {
   const s = sorted[y] || { names: [], parks: [], logos: [] };
   console.log(`Before the ${y} season:`);
+  if (s.allstar) console.log(`  all-star game at ${s.allstar.club}`);
   s.names.forEach(r => console.log(`  name  the club with logo ${r.logoFile} becomes the ${r.city} ${r.nick}${r.abbr ? ` (${r.abbr})` : ''}: ${r.why}`));
   s.parks.forEach(p => console.log(`  park  ${p.club}: ${p.park}, capacity ${p.capacity} (${p.type})${p.legends ? `; moving the club Hall of Fame: ${p.legends.map(l => l.player + (l.statue ? ' (statue)' : '')).join(', ')}` : ''}${p.dims ? `\n        lines ${p.dims.lines.join('/')}  walls ${p.dims.walls.join('/')}  ${p.dims.quirk}` : ''}`));
   s.logos.forEach(l => console.log(`  logo  ${l.club}: copy ${l.copy} as ${l.as}${l.drawn ? '' : '  (NOT DRAWN YET)'}`));
   if (s.era) for (const [k, n] of [['hr', 'home run'], ['k', 'strikeout']]) if (s.era[k].multiplyModifierBy) console.log(`  era   multiply the SBL ${n} modifier by ${s.era[k].multiplyModifierBy} (${s.era[k].sbl} a game vs MLB's ${s.era[k].mlb})`);
-  if (!s.names.length && !s.parks.length && !s.logos.length && !s.era) console.log('  nothing to change');
+  if (!s.allstar && !s.names.length && !s.parks.length && !s.logos.length && !s.era) console.log('  nothing to change');
 }
