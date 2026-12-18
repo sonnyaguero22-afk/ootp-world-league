@@ -93,14 +93,19 @@
 {
 "year": 1902,
 "type": "New ballpark",
-"park": "Austin Base Ball Grounds",
+"park": "Riverside Park",
 "capacity": 3200,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: on the flats by the Colorado River; live oaks along the left-field fence and bats over the outfield at dusk",
+"dims": {
+"lines": [330,370,405,425,400,365,325],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "on the flats by the Colorado River; live oaks along the left-field fence and bats over the outfield at dusk"
+}
 },
 {
 "year": 1912,
 "type": "Expansion",
-"park": "Austin Base Ball Grounds",
+"park": "Riverside Park",
 "capacity": 3900,
 "note": "extra seats along the foul lines"
 },
@@ -551,21 +556,26 @@
 {
 "year": 1902,
 "type": "New ballpark",
-"park": "Racers Park",
+"park": "Washington Street Grounds",
 "capacity": 3400,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: on West Washington Street by the White River; a vast center field where home runs are run out, not hit out",
+"dims": {
+"lines": [345,385,425,455,425,380,340],
+"walls": [10,10,10,10,10,10,10],
+"quirk": "on West Washington Street by the White River; a vast center field where home runs are run out, not hit out"
+}
 },
 {
 "year": 1912,
 "type": "Expansion",
-"park": "Racers Park",
+"park": "Washington Street Grounds",
 "capacity": 4200,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1913,
 "type": "Expansion",
-"park": "Racers Park",
+"park": "Washington Street Grounds",
 "capacity": 5300,
 "note": "extra seats along the foul lines"
 },
@@ -3268,14 +3278,19 @@
 {
 "year": 1902,
 "type": "New ballpark",
-"park": "Baltimore Base Ball Grounds",
+"park": "Union Park",
 "capacity": 3100,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: at Huntingdon Avenue and Barclay Street; a short left line behind a tall board fence, and grass left long for the bunt",
+"dims": {
+"lines": [310,355,400,420,410,375,345],
+"walls": [14,12,10,10,8,8,8],
+"quirk": "at Huntingdon Avenue and Barclay Street; a short left line behind a tall board fence, and grass left long for the bunt"
+}
 },
 {
 "year": 1911,
 "type": "Expansion",
-"park": "Baltimore Base Ball Grounds",
+"park": "Union Park",
 "capacity": 3600,
 "note": "an expanded upper deck"
 },
@@ -5083,14 +5098,19 @@
 {
 "year": 1902,
 "type": "New ballpark",
-"park": "Seagulls Grounds",
+"park": "Choryang Ground",
 "capacity": 4400,
-"note": "first grandstand park: a new home"
+"note": "first grandstand park: on the Choryang hillside above the harbor; a tight field where the sea wind pushes flies back toward the plate",
+"dims": {
+"lines": [320,355,390,400,385,350,315],
+"walls": [10,10,8,8,8,10,10],
+"quirk": "on the Choryang hillside above the harbor; a tight field where the sea wind pushes flies back toward the plate"
+}
 },
 {
 "year": 1912,
 "type": "Expansion",
-"park": "Seagulls Grounds",
+"park": "Choryang Ground",
 "capacity": 5400,
 "note": "a second deck over the grandstand"
 },
