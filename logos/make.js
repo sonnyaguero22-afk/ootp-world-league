@@ -2742,6 +2742,81 @@ const LOGOS = {
       <rect x="150" y="300" width="200" height="60" fill="#D8C7A8" stroke="#111" stroke-width="3"/>
       ${[176, 324].map(x => `<rect x="${x - 20}" y="262" width="40" height="40" fill="#D8C7A8" stroke="#111" stroke-width="3"/><path d="M${x - 14},262 Q${x},236 ${x + 14},262 Z" fill="#C9A24A" stroke="#111" stroke-width="3"/><rect x="${x - 6}" y="272" width="12" height="20" rx="6" fill="#6B4A2A"/>`).join('')}
       <path d="M226,300 Q250,268 274,300 Z" fill="#C9A24A" stroke="#111" stroke-width="3"/><path d="M236,360 V326 Q250,310 264,326 V360 Z" fill="#6B4A2A" stroke="#111" stroke-width="2"/><rect x="60" y="360" width="380" height="140" fill="#B9A27A"/></g>`, 'shield', 'swoosh') },
+  // ---- expansion clubs, 1901 ----
+  'brooklyn_bridegrooms.png': { colors: ['#14295C', '#C8102E'], about: 'The Bridegrooms were named when several of the club\'s players married in one winter. A baseball dressed for the wedding, in a silk top hat and a bow tie with a red carnation, sits over the borough\'s name in script.',
+    svg: () => { const N = '#14295C', R = '#C8102E', K = '#111', W = '#fff';
+    return `${baseball(250, 220, 112, N)}
+    <path d="M170,136 L178,30 Q250,14 322,30 L330,136 Z" fill="${N}" stroke="${K}" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M173,108 Q250,126 327,108 L330,136 Q250,154 170,136 Z" fill="${R}" stroke="${K}" stroke-width="4"/>
+    <path d="M118,136 Q250,176 382,136 Q374,166 250,170 Q126,166 118,136 Z" fill="${N}" stroke="${K}" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M246,298 L196,272 V332 Z M254,298 L304,272 V332 Z" fill="${N}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/><circle cx="250" cy="300" r="13" fill="${N}" stroke="${K}" stroke-width="5"/>
+    ${[0, 60, 120, 180, 240, 300].map(a => `<circle cx="334" cy="262" r="10" fill="${R}" stroke="${K}" stroke-width="2.5" transform="rotate(${a} 334 274)"/>`).join('')}<circle cx="334" cy="274" r="8" fill="#E8556A" stroke="${K}" stroke-width="2"/>
+    <text x="250" y="412" font-family="DejaVu Serif, serif" font-style="italic" font-weight="bold" font-size="92" fill="${N}" text-anchor="middle" stroke="${W}" stroke-width="10" paint-order="stroke" textLength="400" lengthAdjust="spacingAndGlyphs">Brooklyn</text>
+    <path d="M70,434 Q250,462 436,426 Q420,462 250,470 Q120,470 70,434 Z" fill="${R}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+    <text x="250" y="500" ${SANS} font-size="26" fill="${N}" text-anchor="middle" letter-spacing="5">BRIDEGROOMS · 1901</text>`; } },
+
+  'cincinnati_red_stockings.png': { colors: ['#C6011F', '#FFFFFF'], about: 'Cincinnati fielded the first openly professional baseball club in 1869. The Roebling Suspension Bridge, the longest in the world when it opened over the Ohio River in 1866, stands on a sign banded in red and white like the stockings that gave the club its name.',
+    svg: () => { const R = '#C6011F', W = '#fff', K = '#111', T = '#C9B08A', B = '#3D7CC9';
+    const tower = x => `<path d="M${x - 22},300 V166 H${x + 22} V300 H${x + 9} V214 Q${x},198 ${x - 9},214 V300 Z" fill="${T}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/><rect x="${x - 27}" y="154" width="54" height="13" fill="${T}" stroke="${K}" stroke-width="4"/><path d="M${x - 14},154 Q${x},132 ${x + 14},154 Z" fill="${R}" stroke="${K}" stroke-width="3"/>`;
+    const hang = []; for (let x = 186; x <= 314; x += 16) { const t = (x - 250) / 86; hang.push(`M${x},${(246 - 76 * t * t).toFixed(1)} V262`); }
+    return `<rect x="30" y="50" width="440" height="400" rx="44" fill="${R}" stroke="${K}" stroke-width="7"/><rect x="46" y="66" width="408" height="368" rx="32" fill="${W}"/><rect x="58" y="78" width="384" height="344" rx="24" fill="${R}"/>
+    <clipPath id="cnc"><rect x="72" y="124" width="356" height="200"/></clipPath><rect x="72" y="124" width="356" height="200" fill="#E7EEF5" stroke="${K}" stroke-width="4"/>
+    <g clip-path="url(#cnc)"><rect x="72" y="286" width="356" height="40" fill="${B}"/><path d="M72,296 Q92,288 112,296 T152,296 T192,296 T232,296 T272,296 T312,296 T352,296 T392,296 T432,296" fill="none" stroke="${W}" stroke-width="4"/>
+    <path d="M60,250 Q120,226 164,170 Q250,322 336,170 Q380,226 440,250" fill="none" stroke="${K}" stroke-width="6"/><path d="${hang.join(' ')}" stroke="${K}" stroke-width="2.5"/>
+    <rect x="66" y="260" width="368" height="12" fill="${R}" stroke="${K}" stroke-width="3"/>${tower(164)}${tower(336)}</g>
+    <text x="250" y="114" ${SERIF} font-size="36" fill="${W}" text-anchor="middle" letter-spacing="4" textLength="320" lengthAdjust="spacingAndGlyphs">CINCINNATI</text>
+    <text x="250" y="370" ${SANS} font-size="36" fill="${W}" text-anchor="middle" textLength="340" lengthAdjust="spacingAndGlyphs">RED STOCKINGS</text>
+    <text x="250" y="406" ${SANS} font-size="22" fill="${W}" text-anchor="middle" letter-spacing="8">1901</text>`; } },
+
+  'rio_de_janeiro_cariocas.png': { colors: ['#00508F', '#F2B705'], about: 'Cariocas are the people of Rio de Janeiro. Sugarloaf Mountain, the Pão de Açúcar, rises from Guanabara Bay beside the morning sun.',
+    svg: () => latBadge('#00508F', '#F2B705', '#CFE8F7', 'RIO DE JANEIRO', 'Cariocas',
+      `<rect x="60" y="140" width="380" height="320" fill="#CFE8F7"/><circle cx="168" cy="216" r="34" fill="#F2B705" stroke="#111" stroke-width="3"/>
+      <path d="M90,296 Q130,246 176,262 Q206,272 222,296 Z" fill="#5FA36B" stroke="#111" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M206,296 C214,232 236,176 276,174 C318,176 336,236 350,296 Z" fill="#6B5B4B" stroke="#111" stroke-width="4" stroke-linejoin="round"/><path d="M228,296 C232,274 252,262 276,272 C302,258 326,274 332,296 Z" fill="#2F7D4A"/>
+      <path d="M338,296 Q372,262 420,296 Z" fill="#5FA36B" stroke="#111" stroke-width="4"/>
+      <rect x="60" y="294" width="380" height="180" fill="#1F78B4"/><path d="M70,310 Q90,300 110,310 T150,310 T190,310 T230,310 T270,310 T310,310 T350,310 T390,310 T430,310" fill="none" stroke="#fff" stroke-width="5"/>
+      ${[396, 416].map(y => `<path d="M60,${y} Q95,${y - 18} 130,${y} T200,${y} T270,${y} T340,${y} T410,${y} T480,${y}" fill="none" stroke="#fff" stroke-width="7"/>`).join('')}`, 'shield', 'ribbon') },
+
+  'constantinople_janissaries.png': { colors: ['#A6192E', '#D4AF37'], about: 'The Galata Tower, built by the Genoese in 1348, looks over the Golden Horn at Constantinople. It stands on a football-club crest between two crossed yatagans, the curved swords carried by the Janissaries, the sultan\'s household troops.',
+    svg: () => { const R = '#A6192E', G = '#D4AF37', C = '#F4E9D2', K = '#111', S = '#C9CED6', T = '#D9C29A';
+    const sh = 'M84,70 H416 V262 C416,352 338,414 250,470 C162,414 84,352 84,262 Z';
+    const sword = f => `<g transform="${f ? 'translate(500 0) scale(-1 1)' : ''}"><path d="M150,352 C176,300 190,268 232,226 C262,196 300,186 330,168 C316,206 286,222 258,246 C218,282 200,318 170,362 Z" fill="${S}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/><path d="M166,344 L136,384 L150,396 L182,358 Z" fill="${G}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/></g>`;
+    return `<path d="${sh}" fill="${G}" stroke="${K}" stroke-width="6" transform="translate(250 260) scale(1.07) translate(-250 -260)"/><path d="${sh}" fill="${R}"/>
+    <path d="M104,140 H396 V260 C396,338 326,394 250,442 C174,394 104,338 104,260 Z" fill="${C}" stroke="${G}" stroke-width="5"/>
+    <text x="250" y="120" ${SERIF} font-size="32" fill="${C}" text-anchor="middle" textLength="304" lengthAdjust="spacingAndGlyphs">CONSTANTINOPLE</text>
+    ${sword(false)}${sword(true)}
+    <path d="M212,350 V228 H288 V350 Z" fill="${T}" stroke="${K}" stroke-width="5"/><rect x="202" y="212" width="96" height="18" fill="${T}" stroke="${K}" stroke-width="4"/>
+    <path d="M206,212 L250,152 L294,212 Z" fill="#4A5D73" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
+    ${[[230, 248], [250, 248], [270, 248], [230, 286], [270, 286]].map(([x, y]) => `<path d="M${x - 6},${y + 18} V${y + 6} Q${x},${y - 4} ${x + 6},${y + 6} V${y + 18} Z" fill="${K}"/>`).join('')}<path d="M238,350 V322 Q250,306 262,322 V350 Z" fill="${K}"/>
+    <rect x="112" y="346" width="276" height="40" rx="6" fill="${R}" stroke="${K}" stroke-width="4"/><text x="250" y="375" ${SANS} font-size="27" fill="#fff" text-anchor="middle" textLength="250" lengthAdjust="spacingAndGlyphs">JANISSARIES</text>
+    <text x="250" y="414" ${SANS} font-size="20" fill="${R}" text-anchor="middle" letter-spacing="4">1901</text>`; } },
+
+  'hong_kong_junks.png': { colors: ['#B3202A', '#F2B705'], about: 'Junks, the battened-sail ships of the South China coast, have filled Hong Kong\'s harbor since before the city was built. A red-sailed junk crosses a baseball over a bold wordmark, with the city\'s name in Chinese: 香港.',
+    svg: () => { const R = '#B3202A', Y = '#F2B705', N = '#12355B', K = '#111', W = '#fff', ZH = `font-family="WenQuanYi Zen Hei, Microsoft YaHei, sans-serif" font-weight="bold"`;
+    const sail = (d, bat) => `<path d="${d}" fill="${R}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/><path d="${bat}" stroke="${Y}" stroke-width="4" fill="none"/>`;
+    return `${baseball(250, 196, 172, N)}
+    <path d="M246,290 V58 M166,292 V116 M330,290 V132" stroke="#5A3A1E" stroke-width="8"/>
+    ${sail('M252,64 C306,84 322,160 312,250 L252,258 Z', 'M252,102 L299,112 M252,140 L311,148 M252,178 L316,184 M252,218 L315,220')}
+    ${sail('M170,122 C208,138 222,190 214,252 L170,258 Z', 'M170,156 L206,162 M170,190 L215,194 M170,224 L217,226')}
+    ${sail('M334,138 C364,152 374,200 366,250 L334,254 Z', 'M334,168 L363,174 M334,200 L370,204 M334,230 L369,230')}
+    <path d="M100,262 L136,282 H362 L404,246 L384,322 H150 Z" fill="#7A4A26" stroke="${K}" stroke-width="6" stroke-linejoin="round"/><path d="M144,298 H388" stroke="${Y}" stroke-width="5"/>
+    <path d="M78,328 Q104,312 130,328 T182,328 T234,328 T286,328 T338,328 T390,328 T424,328" fill="none" stroke="#3D7CC9" stroke-width="10" stroke-linecap="round"/>
+    <text x="250" y="408" ${SANS} font-size="74" fill="${R}" text-anchor="middle" stroke="${K}" stroke-width="12" paint-order="stroke" stroke-linejoin="round" textLength="420" lengthAdjust="spacingAndGlyphs">HONG KONG</text>
+    <text x="160" y="466" ${SANS} font-size="44" fill="${N}" text-anchor="middle" textLength="180" lengthAdjust="spacingAndGlyphs">JUNKS</text>
+    <text x="318" y="467" ${ZH} font-size="46" fill="${N}" text-anchor="middle">香港</text><text x="412" y="462" ${SANS} font-size="26" fill="${R}" text-anchor="middle">1901</text>`; } },
+
+  'glasgow_thistles.png': { colors: ['#4B2E83', '#2F7D4A'], about: 'The thistle is the flower of Scotland. It grows here over the Clyde, whose shipyards built a fifth of the world\'s ships around 1900, on a lozenge crest in the manner of a Scottish football club.',
+    svg: () => { const P = '#4B2E83', GN = '#2F7D4A', W = '#F6F3EA', K = '#111', L = '#8E63C7', B = '#3D7CC9';
+    const leaf = f => `<path d="M250,318 C228,300 206,304 190,286 L198,276 L172,270 L184,256 L156,242 C190,236 206,250 220,262 L222,248 C238,266 246,288 250,318 Z" fill="${GN}" stroke="${K}" stroke-width="4" stroke-linejoin="round" ${f ? 'transform="translate(500 0) scale(-1 1)"' : ''}/>`;
+    const petals = [-60, -40, -20, 0, 20, 40, 60].map(a => `<path d="M238,178 L232,104 L250,124 L268,104 L262,178 Z" fill="${a % 40 ? L : P}" stroke="${K}" stroke-width="3" stroke-linejoin="round" transform="rotate(${a * 0.75} 250 190)"/>`).join('');
+    return `<polygon points="250,8 492,250 250,492 8,250" fill="${GN}" stroke="${K}" stroke-width="7" stroke-linejoin="round"/><polygon points="250,34 466,250 250,466 34,250" fill="${W}"/><polygon points="250,46 454,250 250,454 46,250" fill="${P}"/><polygon points="250,70 430,250 250,430 70,250" fill="${W}"/>
+    <clipPath id="glc"><polygon points="250,70 430,250 250,430 70,250"/></clipPath><g clip-path="url(#glc)"><rect x="60" y="318" width="380" height="120" fill="${B}"/><path d="M60,328 Q84,318 108,328 T156,328 T204,328 T252,328 T300,328 T348,328 T396,328 T444,328" fill="none" stroke="#fff" stroke-width="5"/></g>
+    <path d="M250,336 V230" stroke="${GN}" stroke-width="13"/><path d="M250,336 V230" stroke="${K}" stroke-width="2" opacity="0.4"/>${leaf(false)}${leaf(true)}
+    ${petals}<ellipse cx="250" cy="206" rx="42" ry="38" fill="${GN}" stroke="${K}" stroke-width="5"/><path d="M218,192 L282,226 M214,212 L264,240 M236,172 L288,202 M282,192 L218,226 M286,212 L236,240 M264,172 L212,202" stroke="${K}" stroke-width="2.5"/>
+    <path d="M40,340 L82,322 V388 L40,406 L62,372 Z M460,340 L418,322 V388 L460,406 L438,372 Z" fill="${GN}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/><path d="M76,318 Q250,344 424,318 V388 Q250,414 76,388 Z" fill="${P}" stroke="${K}" stroke-width="6" stroke-linejoin="round"/>
+    <text x="250" y="370" ${SERIF} font-size="38" fill="#fff" text-anchor="middle" letter-spacing="5" textLength="260" lengthAdjust="spacingAndGlyphs">GLASGOW</text>
+    <text x="250" y="392" ${SANS} font-size="17" fill="#fff" text-anchor="middle" letter-spacing="4">THISTLES · 1901</text>`; } },
+
   // ---- rebrands: a club's later logos, named <logo>_<year>.png, drawn when the schedule (data/rebrands.json) reaches
   // them. Site only: OOTP keeps the original. Same region, colors and city symbol; a new frame, lettering and art.
   'buenos_aires_gauchos_1885.png': { colors: ['#791730', '#FFE300'], about: 'The 1885 redesign put the gaucho\'s flat-brimmed hat under the Sun of May, the golden sun of Argentina, on a crowned winter-league shield.',

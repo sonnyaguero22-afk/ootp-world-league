@@ -3,6 +3,7 @@
 //   node schedule.js --plan --year 1898 [--start 04-05]     the season as data/expansion-plan.json has it
 //   node schedule.js --year 1896 --games 98 --div 12 [--inter 0] [--start 04-15] [--seed N] [--rest N] [--league-inter 1]
 //                    [--structure file.json] [--data data/sbl.json] [--out file.lsdl]
+//   --list also prints opening day by club name, to check an import in OOTP against
 //   node schedule.js --what-if          division-size and season-length table, writes nothing
 //
 // --games   games per club
@@ -328,6 +329,8 @@ const file = args.out || path.join(__dirname, 'schedules', `sbl_${year}_${G}g.ls
 fs.mkdirSync(path.dirname(file), { recursive: true });
 fs.writeFileSync(file, xml, 'latin1');
 console.log(`  wrote ${path.relative(process.cwd(), file)}`);
+
+if (args.list) for (const [d, , a, h] of out) if (d === 1) console.log(`- ${nameOf[clubs[a - 1].id]} at ${nameOf[clubs[h - 1].id]}`);
 
 function fail(msg) { console.error(`schedule.js: ${msg}`); process.exit(1); }
 

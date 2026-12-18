@@ -38,8 +38,9 @@ Follow `autopilot/RESUME-PROMPT.md` and `AUTOPILOT.md`. In short:
    `git commit -m "Name the Y ballparks"` ending with the line `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`.
    Do not pull or push: auto mode blocks it in unattended runs, and Sonny pushes.
 7. If `autopilot/SCHEDULE-TEST.md` says PENDING and Y is the season it names, follow it now, before simming Y.
+8. If `autopilot/EXPANSION-TEST.md` says PENDING and Y is the season it names, follow it now, before simming Y.
 
-Rules: only the changes in the list (no trades, signings, settings, season length or expansion; the schedule only as step 7 says); if OOTP
+Rules: only the changes in the list (no trades, signings, settings, season length or expansion, apart from what steps 7 and 8 say); if OOTP
 asks for something, take the automatic or AI choice; never stop auto-play mid-season unless needed (stopping saves
 the game); the playoff format is correct, don't change it.
 

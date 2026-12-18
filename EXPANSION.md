@@ -2,12 +2,12 @@
 
 Generated from `data/expansion-plan.json` by `node expansion.js` (edit the JSON, not this page). Agreed with Sonny December 2026, cities and nicknames included.
 
-- **Pace:** 100 new clubs in pairs, one for the Americas and one for the World, from 1897 to 2030: 100 clubs today, 116 by 1913, 132 by 1938, 156 at the 1969 realignment, 178 by 1998, 200 in 2030. No expansion during the Great War (1914-19), the early Depression or the Second World War (1939-47); a postwar boom as in the majors.
+- **Pace:** 100 new clubs in pairs, one for the Americas and one for the World, from 1901 to 2030: 100 clubs at first, 116 by 1913, 132 by 1938, 156 at the 1969 realignment, 178 by 1998, 200 in 2030. The pairs meant for 1897 and 1899 join with 1901's, so the New Century wave is six clubs. No expansion during the Great War (1914-19), the early Depression or the Second World War (1939-47); a postwar boom as in the majors.
 - **Divisions:** always 20. New clubs join today's divisions until **1969**, when the league is redrawn once, as the majors were that year: the seven US and Canada divisions become six of ten, South America splits into the Andes and the Southern Cone, the Gulf clubs and India form the Arabian Sea division, and Cairo joins Africa. Every division ends with 10 clubs.
 - **Playoffs:** 10 division winners and 6 wild cards per sub-league stay as they are.
 - **Seasons:** growing as the majors did, to 154 games from 1904 and 162 from 1961 (table below). Each year's schedule comes from `node schedule.js --plan --year Y`, which reads this plan: about 60% of games in the division until 1969 (smaller divisions play each rival more often, up to 18 games), 70% after it. Americas against World games are not in the plan yet: the playoffs and the All-Star Game are the global stage until Sonny decides otherwise.
 - **Each new club needs, in the offseason before its first season:** the club added in OOTP (Commissioner Mode), its AAA, AA and A farm clubs in its own region, a ballpark of its era (named in the local language, added to `data/stadium-plan.json`), a logo in its regional style, and a new schedule file. Farm clubs, park names and logos are planned a wave or two ahead, not all now.
-- **Still to check in OOTP before 1897:** adding a club to a running save, the most clubs OOTP allows in one division, and whether to hold an expansion draft.
+- **Still to check in OOTP before 1901 (`autopilot/EXPANSION-TEST.md`):** adding a club to a running save, the most clubs OOTP allows in one division, and whether to hold an expansion draft.
 
 ## Season lengths
 
@@ -29,8 +29,8 @@ Generated from `data/expansion-plan.json` by `node expansion.js` (edit the JSON,
 | Year | Americas | joins | World | joins | Clubs |
 |---|---|---|---|---|---|
 | **Before the Great War** | | | | | |
-| 1897 | Brooklyn Bridegrooms (New York's second club, across the river) | Northeast | Constantinople Janissaries (Istanbul from 1930) | Mediterranean | 102 |
-| 1899 | Cincinnati Red Stockings (the first professional city returns) | Great Lakes | Hong Kong Junks | East Asia | 104 |
+| 1901 | Brooklyn Bridegrooms (New York's second club, across the river) | Northeast | Constantinople Janissaries (Istanbul from 1930) | Mediterranean | 106 |
+| 1901 | Cincinnati Red Stockings (the first professional city returns) | Great Lakes | Hong Kong Junks | East Asia | 106 |
 | 1901 | Rio de Janeiro Cariocas (New Century wave; a Rio–São Paulo rivalry) | South America | Glasgow Thistles (New Century wave) | Atlantic Europe | 106 |
 | 1903 | Louisville Colonels | Heartland | Kobe Blue Wave (Kansai derby with Osaka) | Japan | 108 |
 | 1905 | Puebla Pericos | Mexico | Valencia Ratpenats (the bat on the city's arms) | Iberia | 110 |
@@ -83,6 +83,17 @@ Generated from `data/expansion-plan.json` by `node expansion.js` (edit the JSON,
 | 2025 | Santiago de Cuba Avispas | Caribbean | Genoa Griffins | Mediterranean | 196 |
 | 2028 | Córdoba Serranos | Southern Cone | Zaragoza Maños | Iberia | 198 |
 | 2030 | Sacramento Solons (the 200th club) | Pacific | Sendai Crescents (Date Masamune's crescent) | Japan | 200 |
+
+## Clubs ready to add
+
+| Season | Club | Division | First ballpark | AAA | AA | A |
+|---|---|---|---|---|---|---|
+| 1901 | Brooklyn Bridegrooms (BKN) | Northeast | Washington Park, 4,300: by the Gowanus Canal, with smoke from the factories drifting over a short right field | Yonkers Carpetmakers | Bridgeport Showmen | Paterson Silks |
+| 1901 | Constantinople Janissaries (CON) | Mediterranean | Papazin Cayiri, 3,700: the Priest's Meadow at Kadikoy on the Asian shore, an open field reached by ferry | Smyrna Figs | Bursa Cutlers | Adrianople Wrestlers |
+| 1901 | Cincinnati Red Stockings (CIN) | Great Lakes | Western Avenue Grounds, 4,000: in the brickyards of the West End; the outfield climbs a terrace to the fence | Dayton Gems | Lexington Thoroughbreds | Covington Bridgemen |
+| 1901 | Hong Kong Junks (HKG) | East Asia | Happy Valley Ground, 3,300: inside the racecourse, with steep green hills on three sides and the rail of the track as the fence | Kowloon Nine Dragons | Macau Lanterns | Swatow Sailmakers |
+| 1901 | Rio de Janeiro Cariocas (RIO) | South America | Campo de São Cristóvão, 4,200: the old parade ground of São Cristóvão, wide and flat, with sea air that holds the ball up | Niterói Barqueiros | Petrópolis Imperiais | Juiz de Fora Tecelões |
+| 1901 | Glasgow Thistles (GLA) | Atlantic Europe | Glasgow Green, 3,800: on the common by the Clyde, with washing lines and a high drying-green wall in left | Edinburgh Reekies | Paisley Threadmakers | Greenock Riveters |
 
 ## The 1969 realignment
 

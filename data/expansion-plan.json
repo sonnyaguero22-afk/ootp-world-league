@@ -1,5 +1,5 @@
 {
- "about": "SBL expansion plan, agreed with Sonny December 2026, cities and nicknames included: 100 new clubs in pairs (one Americas, one World), 1897-2030, 20 divisions kept throughout and redrawn once in the 1969 realignment so each ends with 10 clubs. div is the division a club joins (today's numbering before 1969); divFrom1969 its division after the realignment. park is the kind of ballpark it opens in; names, capacities, farm clubs and logos are set when its wave comes.",
+ "about": "SBL expansion plan, agreed with Sonny December 2026, cities and nicknames included: 100 new clubs in pairs (one Americas, one World), 1901-2030, 20 divisions kept throughout and redrawn once in the 1969 realignment so each ends with 10 clubs. div is the division a club joins (today's numbering before 1969); divFrom1969 its division after the realignment. park is the kind of ballpark it opens in; names, capacities, farm clubs and logos are set when its wave comes.",
  "seasons": [
   {
    "year": 1895,
@@ -265,7 +265,7 @@
  },
  "waves": [
   {
-   "year": 1897,
+   "year": 1901,
    "era": "Before the Great War",
    "clubs": [
     {
@@ -276,7 +276,60 @@
      "div": 0,
      "divFrom1969": 0,
      "park": "wooden grandstand",
-     "note": "New York's second club, across the river"
+     "note": "New York's second club, across the river",
+     "planned": 1897,
+     "abbr": "BKN",
+     "logo": "brooklyn_bridegrooms.png",
+     "colors": [
+      "#14295C",
+      "#FFFFFF",
+      "#FFFFFF",
+      "#C8102E"
+     ],
+     "ootp": {
+      "nation": 206,
+      "cityId": 12985
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Yonkers",
+       "nick": "Carpetmakers"
+      },
+      {
+       "level": "AA",
+       "city": "Bridgeport",
+       "nick": "Showmen"
+      },
+      {
+       "level": "A",
+       "city": "Paterson",
+       "nick": "Silks"
+      }
+     ],
+     "firstPark": {
+      "park": "Washington Park",
+      "capacity": 4300,
+      "lines": [
+       335,
+       375,
+       425,
+       440,
+       390,
+       330,
+       300
+      ],
+      "walls": [
+       10,
+       10,
+       10,
+       10,
+       12,
+       13,
+       13
+      ],
+      "quirk": "by the Gowanus Canal, with smoke from the factories drifting over a short right field"
+     }
     },
     {
      "city": "Constantinople",
@@ -286,12 +339,65 @@
      "div": 3,
      "divFrom1969": 3,
      "park": "wooden grandstand",
-     "note": "Istanbul from 1930"
+     "note": "Istanbul from 1930",
+     "planned": 1897,
+     "abbr": "CON",
+     "logo": "constantinople_janissaries.png",
+     "colors": [
+      "#A6192E",
+      "#D4AF37",
+      "#FFFFFF",
+      "#A6192E"
+     ],
+     "ootp": {
+      "nation": 199,
+      "cityId": 33200
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Smyrna",
+       "nick": "Figs"
+      },
+      {
+       "level": "AA",
+       "city": "Bursa",
+       "nick": "Cutlers"
+      },
+      {
+       "level": "A",
+       "city": "Adrianople",
+       "nick": "Wrestlers"
+      }
+     ],
+     "firstPark": {
+      "park": "Papazin Cayiri",
+      "capacity": 3700,
+      "lines": [
+       345,
+       380,
+       420,
+       445,
+       420,
+       380,
+       345
+      ],
+      "walls": [
+       7,
+       7,
+       7,
+       7,
+       7,
+       7,
+       7
+      ],
+      "quirk": "the Priest's Meadow at Kadikoy on the Asian shore, an open field reached by ferry"
+     }
     }
    ]
   },
   {
-   "year": 1899,
+   "year": 1901,
    "era": "Before the Great War",
    "clubs": [
     {
@@ -302,7 +408,60 @@
      "div": 1,
      "divFrom1969": 1,
      "park": "wooden grandstand",
-     "note": "the first professional city returns"
+     "note": "the first professional city returns",
+     "planned": 1899,
+     "abbr": "CIN",
+     "logo": "cincinnati_red_stockings.png",
+     "colors": [
+      "#C6011F",
+      "#FFFFFF",
+      "#FFFFFF",
+      "#C6011F"
+     ],
+     "ootp": {
+      "nation": 206,
+      "cityId": 13776
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Dayton",
+       "nick": "Gems"
+      },
+      {
+       "level": "AA",
+       "city": "Lexington",
+       "nick": "Thoroughbreds"
+      },
+      {
+       "level": "A",
+       "city": "Covington",
+       "nick": "Bridgemen"
+      }
+     ],
+     "firstPark": {
+      "park": "Western Avenue Grounds",
+      "capacity": 4000,
+      "lines": [
+       360,
+       385,
+       400,
+       410,
+       400,
+       385,
+       360
+      ],
+      "walls": [
+       8,
+       8,
+       10,
+       10,
+       10,
+       8,
+       8
+      ],
+      "quirk": "in the brickyards of the West End; the outfield climbs a terrace to the fence"
+     }
     },
     {
      "city": "Hong Kong",
@@ -311,7 +470,60 @@
      "sub": 1,
      "div": 5,
      "divFrom1969": 5,
-     "park": "wooden grandstand"
+     "park": "wooden grandstand",
+     "planned": 1899,
+     "abbr": "HKG",
+     "logo": "hong_kong_junks.png",
+     "colors": [
+      "#B3202A",
+      "#F2B705",
+      "#FFFFFF",
+      "#12355B"
+     ],
+     "ootp": {
+      "nation": 237,
+      "cityId": 35493
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Kowloon",
+       "nick": "Nine Dragons"
+      },
+      {
+       "level": "AA",
+       "city": "Macau",
+       "nick": "Lanterns"
+      },
+      {
+       "level": "A",
+       "city": "Swatow",
+       "nick": "Sailmakers"
+      }
+     ],
+     "firstPark": {
+      "park": "Happy Valley Ground",
+      "capacity": 3300,
+      "lines": [
+       325,
+       360,
+       395,
+       405,
+       395,
+       360,
+       325
+      ],
+      "walls": [
+       6,
+       6,
+       6,
+       6,
+       6,
+       6,
+       6
+      ],
+      "quirk": "inside the racecourse, with steep green hills on three sides and the rail of the track as the fence"
+     }
     }
    ]
   },
@@ -327,7 +539,59 @@
      "div": 9,
      "divFrom1969": 9,
      "park": "wooden grandstand",
-     "note": "New Century wave; a Rio–São Paulo rivalry"
+     "note": "New Century wave; a Rio–São Paulo rivalry",
+     "abbr": "RIO",
+     "logo": "rio_de_janeiro_cariocas.png",
+     "colors": [
+      "#00508F",
+      "#F2B705",
+      "#FFFFFF",
+      "#00508F"
+     ],
+     "ootp": {
+      "nation": 28,
+      "cityId": 64337
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Niterói",
+       "nick": "Barqueiros"
+      },
+      {
+       "level": "AA",
+       "city": "Petrópolis",
+       "nick": "Imperiais"
+      },
+      {
+       "level": "A",
+       "city": "Juiz de Fora",
+       "nick": "Tecelões"
+      }
+     ],
+     "firstPark": {
+      "park": "Campo de São Cristóvão",
+      "capacity": 4200,
+      "lines": [
+       350,
+       385,
+       425,
+       450,
+       425,
+       385,
+       350
+      ],
+      "walls": [
+       8,
+       8,
+       8,
+       8,
+       8,
+       8,
+       8
+      ],
+      "quirk": "the old parade ground of São Cristóvão, wide and flat, with sea air that holds the ball up"
+     }
     },
     {
      "city": "Glasgow",
@@ -337,7 +601,59 @@
      "div": 1,
      "divFrom1969": 1,
      "park": "wooden grandstand",
-     "note": "New Century wave"
+     "note": "New Century wave",
+     "abbr": "GLA",
+     "logo": "glasgow_thistles.png",
+     "colors": [
+      "#4B2E83",
+      "#2F7D4A",
+      "#FFFFFF",
+      "#4B2E83"
+     ],
+     "ootp": {
+      "nation": 164,
+      "cityId": 28654
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Edinburgh",
+       "nick": "Reekies"
+      },
+      {
+       "level": "AA",
+       "city": "Paisley",
+       "nick": "Threadmakers"
+      },
+      {
+       "level": "A",
+       "city": "Greenock",
+       "nick": "Riveters"
+      }
+     ],
+     "firstPark": {
+      "park": "Glasgow Green",
+      "capacity": 3800,
+      "lines": [
+       315,
+       350,
+       400,
+       430,
+       415,
+       385,
+       360
+      ],
+      "walls": [
+       12,
+       10,
+       8,
+       8,
+       8,
+       8,
+       8
+      ],
+      "quirk": "on the common by the Clyde, with washing lines and a high drying-green wall in left"
+     }
     }
    ]
   },
