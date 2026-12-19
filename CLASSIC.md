@@ -28,9 +28,10 @@ flag of their own. Check each flag and its dates before drawing it.
   and the crest shows its real emblem, swastika included. Keep it a record, not a decoration: used only for those
   years, never as the country's main crest or on general pages and lists, and its page and `about` note say plainly
   what the regime was and did, including the exclusion of Jewish players and clubs.
-- **German and Austrian clubs, 1933-45**: Berlin's 1934 logo, Vienna's 1936 logo and 1938 alternate and Munich's 1933
-  alternate can show what the regime imposed on clubs, under the same rule. Look up what real clubs wore first.
-  Add a 1946 redesign for Berlin (next one is otherwise 1967) and Vienna (1954); Munich has one in 1948. Check
+- **German and Austrian clubs, 1933-45**: Berlin's 1934 logo is plain, with the expulsion of Jewish members told in its
+  note (clubs began it in spring 1933; real club badges carried the swastika later, Bayern's from 1938). Vienna's 1938 alternate and
+  Munich's 1933 alternate can show what the regime imposed on clubs, under the same rule. Look up what real clubs wore first.
+  Berlin and Vienna get a 1946 redesign (in `data/rebrands.json`); Munich has one in 1948. Check
   Hamburg once it has joined (1907).
 - Austria has no team from the 1938 annexation to 1945.
 

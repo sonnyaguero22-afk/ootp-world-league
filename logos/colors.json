@@ -1344,6 +1344,14 @@
   "#1F4FA3",
   "#D8402F"
  ],
+ "allstar_1933.png": [
+  "#17365C",
+  "#D9A441"
+ ],
+ "allstar_1934.png": [
+  "#C8202F",
+  "#F3E3C3"
+ ],
  "puebla_pericos.png": [
   "#0B7A3B",
   "#F4C20D"
@@ -1471,6 +1479,14 @@
  "calcutta_royal_bengals.png": [
   "#E8792A",
   "#0F4D3A"
+ ],
+ "santiago_cibaenos.png": [
+  "#0F6B4F",
+  "#F2A33A"
+ ],
+ "shizuoka_fujiyamas.png": [
+  "#2B3F8C",
+  "#7DB342"
  ],
  "charlotte_knights_1903.png": [
   "#00AFDB",
@@ -1871,6 +1887,30 @@
  "berlin_bears_1934.png": [
   "#7DC3D9",
   "#091F40"
+ ],
+ "seattle_mariners_1935.png": [
+  "#0C2C56",
+  "#005C5C"
+ ],
+ "pittsburgh_pirates_1935.png": [
+  "#FDB827",
+  "#000000"
+ ],
+ "barranquilla_caimanes_1935.png": [
+  "#008253",
+  "#F2B632"
+ ],
+ "dublin_shamrocks_1935.png": [
+  "#169B62",
+  "#FF883E"
+ ],
+ "sydney_blue_sox_1935.png": [
+  "#233F94",
+  "#D8C18D"
+ ],
+ "rome_gladiators_1935.png": [
+  "#791730",
+  "#A1A9AD"
  ],
  "dallas_rangers_1905.png": [
   "#005933",

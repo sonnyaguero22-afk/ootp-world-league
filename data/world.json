@@ -463,5 +463,82 @@
     ["Jun", "Italy wins the football World Cup at home.", "sport"],
     ["Oct", "The Long March begins in China.", "world"],
     ["Nov", "Babe Ruth and an all-star team tour Japan.", "sport"]
+  ],
+  "1935": [
+    ["Mar", "Germany announces that it is rearming, against the Treaty of Versailles.", "world"],
+    ["May", "Cincinnati plays the first night game in major league history.", "sport"],
+    ["Sep", "The Nuremberg Laws strip German Jews of their citizenship.", "world"],
+    ["Oct", "Italy invades Ethiopia.", "world"],
+    ["Nov", "Monopoly reaches stores across the United States in its first Christmas season.", "culture"],
+    ["Nov", "The Commonwealth of the Philippines is inaugurated.", "world"]
+  ],
+  "1936": [
+    ["Feb", "The first five players are elected to the Baseball Hall of Fame.", "sport"],
+    ["Mar", "Hoover Dam is completed on the Colorado River.", "science"],
+    ["Jul", "The Spanish Civil War begins.", "world"],
+    ["Aug", "Jesse Owens wins four gold medals at the Berlin Olympics.", "sport"],
+    ["Nov", "The BBC begins regular high-definition television broadcasts.", "science"],
+    ["Dec", "King Edward VIII gives up the British throne.", "world"]
+  ],
+  "1937": [
+    ["Apr", "German and Italian planes bomb the Basque town of Guernica.", "world"],
+    ["May", "The airship Hindenburg burns at Lakehurst, New Jersey.", "world"],
+    ["May", "The Golden Gate Bridge opens in San Francisco.", "culture"],
+    ["Jul", "Amelia Earhart disappears over the Pacific.", "world"],
+    ["Jul", "Full-scale war begins between Japan and China.", "world"],
+    ["Dec", "Snow White and the Seven Dwarfs premieres in Hollywood.", "culture"]
+  ],
+  "1938": [
+    ["Mar", "Germany annexes Austria.", "world"],
+    ["Jun", "Superman appears in the first issue of Action Comics.", "culture"],
+    ["Jun", "Johnny Vander Meer pitches his second no-hitter in a row.", "sport"],
+    ["Jun", "Italy wins the football World Cup again, in France.", "sport"],
+    ["Oct", "Orson Welles broadcasts The War of the Worlds on the radio.", "culture"],
+    ["Nov", "Nazi mobs attack Jewish homes, shops and synagogues across Germany on Kristallnacht.", "world"]
+  ],
+  "1939": [
+    ["Apr", "The New York World's Fair opens.", "culture"],
+    ["Jun", "The National Baseball Hall of Fame opens in Cooperstown.", "sport"],
+    ["Jul", "Lou Gehrig says farewell at Yankee Stadium.", "sport"],
+    ["Aug", "The Wizard of Oz opens in theaters.", "culture"],
+    ["Sep", "Germany invades Poland, and the Second World War begins.", "world"],
+    ["Dec", "Gone with the Wind premieres in Atlanta.", "culture"]
+  ],
+  "1940": [
+    ["May", "Winston Churchill becomes prime minister of the United Kingdom.", "world"],
+    ["Jun", "Paris falls to the German army.", "world"],
+    ["Jul", "Bugs Bunny makes his debut in A Wild Hare.", "culture"],
+    ["Sep", "The Blitz begins as German bombers attack London.", "world"],
+    ["Sep", "Teenagers discover the cave paintings of Lascaux in France.", "science"]
+  ],
+  "1941": [
+    ["May", "Citizen Kane opens in New York.", "culture"],
+    ["Jun", "Germany invades the Soviet Union.", "world"],
+    ["Jul", "Joe DiMaggio's hitting streak ends at 56 games.", "sport"],
+    ["Sep", "Ted Williams finishes the season batting .406.", "sport"],
+    ["Oct", "The carving of Mount Rushmore comes to an end.", "culture"],
+    ["Dec", "Japan attacks Pearl Harbor, and the United States enters the war.", "world"]
+  ],
+  "1942": [
+    ["Jan", "Nazi officials meet at Wannsee to plan the murder of Europe's Jews.", "world"],
+    ["Jan", "President Roosevelt writes that baseball should go on during the war.", "sport"],
+    ["Jun", "The United States Navy wins the Battle of Midway.", "world"],
+    ["Nov", "Casablanca premieres in New York.", "culture"],
+    ["Dec", "Enrico Fermi's team in Chicago sets off the first controlled nuclear chain reaction.", "science"]
+  ],
+  "1943": [
+    ["Feb", "The last German troops at Stalingrad surrender.", "world"],
+    ["Mar", "Oklahoma! opens on Broadway.", "culture"],
+    ["Apr", "Jewish fighters rise up in the Warsaw Ghetto.", "world"],
+    ["May", "The All-American Girls Professional Baseball League plays its first games.", "sport"],
+    ["Sep", "Italy surrenders to the Allies.", "world"]
+  ],
+  "1944": [
+    ["Jun", "Allied troops land in Normandy on D-Day.", "world"],
+    ["Jun", "Joe Nuxhall pitches in the major leagues at the age of 15.", "sport"],
+    ["Jul", "Delegates at Bretton Woods plan the International Monetary Fund and the World Bank.", "world"],
+    ["Aug", "Paris is liberated.", "world"],
+    ["Oct", "The Cardinals beat the Browns in an all-St. Louis World Series.", "sport"],
+    ["Dec", "The bandleader Glenn Miller disappears over the English Channel.", "culture"]
   ]
 }

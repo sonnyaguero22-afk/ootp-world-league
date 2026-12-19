@@ -2876,7 +2876,59 @@
      "sub": 0,
      "div": 7,
      "divFrom1969": 7,
-     "park": "concrete (lights from opening)"
+     "park": "concrete (lights from opening)",
+     "abbr": "CIB",
+     "logo": "santiago_cibaenos.png",
+     "colors": [
+      "#0F6B4F",
+      "#F2A33A",
+      "#FFFFFF",
+      "#0F6B4F"
+     ],
+     "ootp": {
+      "nation": 56,
+      "cityId": 71389
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Puerto Plata",
+       "nick": "Ambareros"
+      },
+      {
+       "level": "AA",
+       "city": "La Vega",
+       "nick": "Carnavaleros"
+      },
+      {
+       "level": "A",
+       "city": "Moca",
+       "nick": "Cafeteros"
+      }
+     ],
+     "firstPark": {
+      "park": "Parque del Yaque",
+      "capacity": 21800,
+      "lines": [
+       325,
+       365,
+       395,
+       410,
+       395,
+       365,
+       325
+      ],
+      "walls": [
+       10,
+       10,
+       10,
+       10,
+       10,
+       10,
+       10
+      ],
+      "quirk": "on the bank of the Yaque del Norte with the Cordillera behind it; the evening breeze off the mountains blows in, and the merengue bands play between innings"
+     }
     },
     {
      "city": "Shizuoka",
@@ -2886,7 +2938,59 @@
      "div": 4,
      "divFrom1969": 4,
      "park": "concrete (lights from opening)",
-     "added": "240-club plan"
+     "added": "240-club plan",
+     "abbr": "SZO",
+     "logo": "shizuoka_fujiyamas.png",
+     "colors": [
+      "#2B3F8C",
+      "#7DB342",
+      "#FFFFFF",
+      "#2B3F8C"
+     ],
+     "ootp": {
+      "nation": 98,
+      "cityId": 73661
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Hamamatsu",
+       "nick": "Kites"
+      },
+      {
+       "level": "AA",
+       "city": "Numazu",
+       "nick": "Fishermen"
+      },
+      {
+       "level": "A",
+       "city": "Shimizu",
+       "nick": "Pilots"
+      }
+     ],
+     "firstPark": {
+      "park": "Sunpu Field",
+      "capacity": 22200,
+      "lines": [
+       320,
+       360,
+       390,
+       400,
+       390,
+       360,
+       320
+      ],
+      "walls": [
+       8,
+       8,
+       8,
+       8,
+       8,
+       8,
+       8
+      ],
+      "quirk": "beside the moat of the old Sunpu Castle, with Fuji over the left-field wall on a clear day and tea fields on the hills behind"
+     }
     }
    ]
   },
