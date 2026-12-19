@@ -6204,49 +6204,54 @@
 {
 "year": 1916,
 "type": "New ballpark",
-"park": "Stadion Praha",
+"park": "Stadion Vinohrady",
 "capacity": 24700,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: on the slope of the old royal vineyards at Vinohrady; a terrace wall runs close behind left field, and right opens out downhill",
+"dims": {
+"lines": [320,360,400,425,405,375,345],
+"walls": [12,12,10,10,8,8,8],
+"quirk": "on the slope of the old royal vineyards at Vinohrady; a terrace wall runs close behind left field, and right opens out downhill"
+}
 },
 {
 "year": 1930,
 "type": "Expansion",
-"park": "Stadion Praha",
+"park": "Stadion Vinohrady",
 "capacity": 27200,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1934,
 "type": "Lights",
-"park": "Stadion Praha",
+"park": "Stadion Vinohrady",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1948,
 "type": "Expansion",
-"park": "Stadion Praha",
+"park": "Stadion Vinohrady",
 "capacity": 35200,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1956,
 "type": "Renovation",
-"park": "Stadion Praha",
+"park": "Stadion Vinohrady",
 "capacity": 43900,
 "note": "rebuilt in place, same name"
 },
 {
 "year": 1988,
 "type": "Expansion",
-"park": "Stadion Praha",
+"park": "Stadion Vinohrady",
 "capacity": 59200,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 2000,
 "type": "Expansion",
-"park": "Stadion Praha",
+"park": "Stadion Vinohrady",
 "capacity": 64800,
 "note": "an expanded upper deck"
 },
@@ -6892,42 +6897,47 @@
 {
 "year": 1916,
 "type": "New ballpark",
-"park": "Sapporo Stadium",
+"park": "Maruyama Kyujo",
 "capacity": 25000,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: in the trees at the foot of Maruyama hill; cold, heavy spring air, with snow stacked past the fence into May",
+"dims": {
+"lines": [335,370,400,420,400,370,335],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "in the trees at the foot of Maruyama hill; cold, heavy spring air, with snow stacked past the fence into May"
+}
 },
 {
 "year": 1933,
 "type": "Lights",
-"park": "Sapporo Stadium",
+"park": "Maruyama Kyujo",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1951,
 "type": "Expansion",
-"park": "Sapporo Stadium",
+"park": "Maruyama Kyujo",
 "capacity": 27900,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1957,
 "type": "Expansion",
-"park": "Sapporo Stadium",
+"park": "Maruyama Kyujo",
 "capacity": 35300,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1966,
 "type": "Modernization",
-"park": "Sapporo Stadium",
+"park": "Maruyama Kyujo",
 "capacity": 32900,
 "note": "new seats, scoreboard and concourses"
 },
 {
 "year": 1977,
 "type": "Expansion",
-"park": "Sapporo Stadium",
+"park": "Maruyama Kyujo",
 "capacity": 39200,
 "note": "an expanded upper deck"
 },
@@ -7043,28 +7053,33 @@
 {
 "year": 1916,
 "type": "New ballpark",
-"park": "Riyadh Park",
+"park": "Manfuhah Ground",
 "capacity": 25400,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: among the palm groves of Manfuhah south of the walls; hot dry air carries the ball, so the fences stand deep",
+"dims": {
+"lines": [345,385,420,440,420,385,345],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "among the palm groves of Manfuhah south of the walls; hot dry air carries the ball, so the fences stand deep"
+}
 },
 {
 "year": 1922,
 "type": "Expansion",
-"park": "Riyadh Park",
+"park": "Manfuhah Ground",
 "capacity": 31200,
 "note": "an expanded upper deck"
 },
 {
 "year": 1933,
 "type": "Lights",
-"park": "Riyadh Park",
+"park": "Manfuhah Ground",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1951,
 "type": "Expansion",
-"park": "Riyadh Park",
+"park": "Manfuhah Ground",
 "capacity": 34700,
 "note": "new bleachers in the outfield"
 },
@@ -7208,63 +7223,68 @@
 {
 "year": 1916,
 "type": "New ballpark",
-"park": "Estadio Madrid",
+"park": "Estadio de la Castellana",
 "capacity": 25300,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: at the far end of the Castellana, open to the sierra; thin dry air, a high brick wall in left and a short line in right",
+"dims": {
+"lines": [325,370,410,430,400,350,315],
+"walls": [14,14,10,10,10,12,12],
+"quirk": "at the far end of the Castellana, open to the sierra; thin dry air, a high brick wall in left and a short line in right"
+}
 },
 {
 "year": 1940,
 "type": "Expansion",
-"park": "Estadio Madrid",
+"park": "Estadio de la Castellana",
 "capacity": 28300,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1947,
 "type": "Expansion",
-"park": "Estadio Madrid",
+"park": "Estadio de la Castellana",
 "capacity": 33600,
 "note": "extra seats along the foul lines"
 },
 {
 "year": 1948,
 "type": "Lights",
-"park": "Estadio Madrid",
+"park": "Estadio de la Castellana",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1956,
 "type": "Modernization",
-"park": "Estadio Madrid",
+"park": "Estadio de la Castellana",
 "capacity": 32300,
 "note": "new seats, scoreboard and concourses"
 },
 {
 "year": 1963,
 "type": "Expansion",
-"park": "Estadio Madrid",
+"park": "Estadio de la Castellana",
 "capacity": 40300,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1967,
 "type": "Expansion",
-"park": "Estadio Madrid",
+"park": "Estadio de la Castellana",
 "capacity": 40400,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1986,
 "type": "Expansion",
-"park": "Estadio Madrid",
+"park": "Estadio de la Castellana",
 "capacity": 40400,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 2009,
 "type": "Modernization",
-"park": "Estadio Madrid",
+"park": "Estadio de la Castellana",
 "capacity": 39000,
 "note": "new seats, scoreboard and concourses"
 }
@@ -8288,28 +8308,33 @@
 {
 "year": 1916,
 "type": "New ballpark",
-"park": "Bluegrass Field",
+"park": "Beargrass Field",
 "capacity": 21400,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: beside Beargrass Creek; the creek bends in behind right field, so that fence is short and high",
+"dims": {
+"lines": [350,390,420,435,385,335,305],
+"walls": [8,8,8,10,14,18,18],
+"quirk": "beside Beargrass Creek; the creek bends in behind right field, so that fence is short and high"
+}
 },
 {
 "year": 1934,
 "type": "Expansion",
-"park": "Bluegrass Field",
+"park": "Beargrass Field",
 "capacity": 26100,
 "note": "extra seats along the foul lines"
 },
 {
 "year": 1940,
 "type": "Lights",
-"park": "Bluegrass Field",
+"park": "Beargrass Field",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1953,
 "type": "Expansion",
-"park": "Bluegrass Field",
+"park": "Beargrass Field",
 "capacity": 30500,
 "note": "a second deck over the grandstand"
 },
