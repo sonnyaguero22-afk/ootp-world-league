@@ -1,7 +1,9 @@
 # World Baseball Classic
 
 A 32-country tournament every four years from 1904, in March before the season (Sonny, 2026-12-18). Not played in
-1916, 1940 and 1944, the World War years.
+1940 and 1944, the Second World War years. 1916 was to be skipped too, but OOTP played it by itself, since the tournament repeats
+every four years: Panama beat China 7-4 in the final, and Sonny chose to keep it (December 2026). Switch the repeat off before 1940
+and 1944, with Sonny's OK.
 
 - **In OOTP if it works** (Sonny's first choice): `autopilot/CLASSIC-TEST.md` tries it on a copy of the save. If OOTP
   cannot do it, or it limits the format or hurts the season, a script on our side plays it from the players' real

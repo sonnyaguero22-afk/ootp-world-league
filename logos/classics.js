@@ -108,5 +108,17 @@ module.exports = ({ baseball, SERIF, SANS }) => {
       ${baseball(364, 198, 34, D)}
       <path data-edge="" d="M10,334 H490 V402 H10 Z" fill="${N}" stroke="${D}" stroke-width="11" stroke-linejoin="round"/><path d="M24,346 H476 M24,390 H476" stroke="${Y}" stroke-width="3.5"/>${t('WORLD BASEBALL CLASSIC', 250, 379, 30, C, 430)}
       <path data-edge="" d="M46,402 H454 V474 H46 Z" fill="${R}" stroke="${D}" stroke-width="11" stroke-linejoin="round"/><path d="M252,416 V460" stroke="${Y}" stroke-width="4"/>${t('CAPE TOWN', 150, 449, 31, C, 172)}${t('KAAPSTAD', 350, 449, 31, C, 168)}`; } };
+
+  out['classic_1932.png'] = { colors: ['#14204A', '#F0B93A'],
+    about: 'Los Angeles, the first host in the United States, staged the Classic a few months before its first Olympic Games. Searchlights cross the night sky as they did for every Hollywood premiere, with a baseball for a moon, and the city\'s name stands on the hill in tall white letters, like the Hollywoodland sign that went up in 1923.',
+    svg: () => { const N = '#14204A', Y = '#F0B93A', C = '#FFF6DC', D = '#15131C', H = '#8A5A34', G = '#4E6B3A', R = '#C8402F', P = 'M250,12 C392,12 484,108 484,232 V330 H16 V232 C16,108 108,12 250,12 Z';
+      const t = (s, x, y, size, fill, len, f = SERIF) => `<text x="${x}" y="${y}" ${f} font-size="${size}" fill="${fill}" text-anchor="middle" textLength="${len}" lengthAdjust="spacingAndGlyphs">${s}</text>`;
+      const beam = (x, a, w, o) => `<path d="M${x},330 L${x + 430 * Math.sin(a - w)},${330 - 430 * Math.cos(a - w)} L${x + 430 * Math.sin(a + w)},${330 - 430 * Math.cos(a + w)} Z" fill="${Y}" fill-opacity="${o}"/>`;
+      const letters = [...'LOSANGELES'].map((c, i) => { const x = 66 + i * 38 + (i > 2 ? 26 : 0), y = 262 - Math.round(26 * Math.sin((x - 40) / 420 * Math.PI)), r = [-3, 2, -2, 3, -2, 2, -3, 2, -2, 3][i]; return `<g transform="translate(${x} ${y}) rotate(${r})"><path d="M-9,0 V24 M9,0 V24" stroke="${D}" stroke-width="5"/><text x="0" y="4" ${SANS} font-size="48" fill="${C}" stroke="${D}" stroke-width="9" stroke-linejoin="round" paint-order="stroke" text-anchor="middle">${c}</text></g>`; }).join('');
+      return `<clipPath id="cl32"><path d="${P}"/></clipPath><g clip-path="url(#cl32)"><rect width="500" height="340" fill="${N}"/>${beam(70, 0.62, 0.1, 0.55)}${beam(430, -0.62, 0.1, 0.55)}${beam(150, -0.2, 0.08, 0.4)}${beam(350, 0.2, 0.08, 0.4)}${[[80, 130], [132, 74], [420, 130], [368, 74], [52, 196], [448, 196], [300, 34], [200, 34]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="4.5" fill="${C}"/>`).join('')}
+        <path d="M0,286 C70,232 150,222 220,214 C300,206 420,222 500,276 V350 H0 Z" fill="${H}" stroke="${D}" stroke-width="7"/><path d="M0,322 C100,284 180,300 250,292 C330,286 420,296 500,318 V350 H0 Z" fill="${G}" stroke="${D}" stroke-width="6"/></g><path data-edge="" d="${P}" fill="none" stroke="${D}" stroke-width="19" stroke-linejoin="round"/><path d="${P}" fill="none" stroke="${Y}" stroke-width="7" stroke-linejoin="round"/>
+        ${baseball(250, 120, 74, D)}${letters}
+        <path data-edge="" d="M8,318 H492 V392 H8 Z" fill="${R}" stroke="${D}" stroke-width="11" stroke-linejoin="round"/><path d="M22,331 H478 M22,379 H478" stroke="${Y}" stroke-width="3.5"/>${t('WORLD BASEBALL CLASSIC', 250, 366, 31, C, 434)}
+        <path data-edge="" d="M150,392 H350 L330,462 H170 Z" fill="${N}" stroke="${D}" stroke-width="11" stroke-linejoin="round"/>${t('1932', 250, 444, 47, Y, 122)}`; } };
   return out;
 };

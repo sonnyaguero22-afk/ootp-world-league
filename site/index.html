@@ -75,6 +75,7 @@ table.linescore td.n,table.linescore th{min-width:22px;text-align:center}.cols.b
 .tm{display:inline-flex;align-items:center;gap:6px;vertical-align:middle;white-space:nowrap}
 .sw{display:inline-block;width:18px;height:18px;border:1px solid var(--line);vertical-align:middle;margin-right:4px}
 .crest{display:inline-flex;flex-direction:column;align-items:center;gap:2px}.stars{color:var(--gold);letter-spacing:2px;line-height:1}.dstars{color:var(--silver);letter-spacing:1px;line-height:1}
+.crest.arc{display:inline-block;line-height:0}.crest.arc>div{position:relative}.arc i{position:absolute;background:currentColor;clip-path:polygon(50% 2%,61.2% 36.6%,97.6% 36.6%,68.1% 57.9%,79.4% 92.5%,50% 71.1%,20.6% 92.5%,31.9% 57.9%,2.4% 36.6%,38.8% 36.6%)}
 .muted{color:var(--muted)}.gold{color:var(--gold)}
 .box{border:1px solid var(--line);background:var(--soft);padding:10px 14px;margin:10px 0}
 .mp{display:grid;grid-template-columns:1fr 1fr;gap:16px}
@@ -180,12 +181,45 @@ const REALIGN = 1969;
 const divTitlesOf = (id, upTo = LAST) => YEARS.filter(y => y <= upTo && tSeason(id, y)?.pos === 1);
 const silverOf = (id, upTo) => { const y = upTo ?? LAST, now = y >= REALIGN, per = now ? 3 : 10, n = divTitlesOf(id, y).filter(x => !now || x >= REALIGN).length; return { n, per, now, stars: Math.floor(n / per) }; };
 const titlesOf = (id, upTo = LAST) => YEARS.filter(y => y <= upTo && tSeason(id, y)?.champ);
+// Stars round a crest. Each row follows the logo's own edge (D.outlines, read from the art by logos/outline.js): an arc
+// over a round or domed crest, a straight row over a flat or ragged one, always clear of the art. Tiny crests keep a plain row.
+function starArc(edge, n, px, size, below) {
+  const N = 33, at = edge.map((v, i) => [(i / (N - 1) - .5) * size, v < 0 ? null : (below ? 100 - v : v) / 100 * size]).filter(p => p[1] !== null);
+  const step = px * 1.12, half = step * (n - 1) / 2, reach = Math.max(half + px / 2, size * .2);
+  const near = at.filter(p => Math.abs(p[0]) <= reach), top = Math.min(...near.map(p => p[1]));
+  // How far the edge falls away from its middle to the ends of the row, as y = a + b x², by least squares.
+  const mx = sum(near, p => p[0] ** 2) / near.length, my = sum(near, p => p[1]) / near.length;
+  const b = sum(near, p => (p[0] ** 2 - mx) * (p[1] - my)) / (sum(near, p => (p[0] ** 2 - mx) ** 2) || 1);
+  const R = b > 0 ? Math.max(size * .56, 1 / (2 * b)) : Infinity;
+  const curved = n > 1 && half * half / (2 * R) >= px * .12;
+  // Never wrap past 68 degrees a side: more stars than that sit closer together.
+  const da = curved ? Math.min(step / R, 1.19 * 2 / (n - 1)) : 0;
+  const pts = [...Array(n)].map((_, i) => { const k = i - (n - 1) / 2; return curved ? [R * Math.sin(k * da), R * (1 - Math.cos(k * da)), k * da] : [k * step, 0, 0]; });
+  // Slide the row out until every star clears the art under it.
+  const r = px * .5, gap = Math.max(1.5, size * .02);
+  let y0 = Infinity;
+  pts.forEach(([x, y]) => at.forEach(([ex, ey]) => { const dx = Math.abs(ex - x); if (dx <= r) y0 = Math.min(y0, ey - y - Math.sqrt(r * r - dx * dx) - gap); }));
+  if (y0 === Infinity) y0 = top - r - gap;
+  return pts.map(([x, y, t]) => [x, y + y0, (below ? -t : t) * 180 / Math.PI]);
+}
+const ROUND_EDGE = [0, 1].map(s => [...Array(33)].map((_, i) => { const d = 50 * Math.sqrt(1 - (i / 16 - 1) ** 2); return s ? 50 + d : 50 - d; }));
+function starCrest(img, file, size, gold, silver) {
+  const edge = D.outlines?.[file] || ROUND_EDGE;
+  const row = (s, below) => {
+    if (!s?.n) return { html: '', out: 0, wide: 0 };
+    const pts = starArc(edge[below ? 1 : 0], s.n, s.px, size, below);
+    return { out: Math.max(0, ...pts.map(p => s.px * .55 - p[1])), wide: Math.max(...pts.map(p => Math.abs(p[0]))) + s.px * .55 - size / 2,
+      html: `<span class="${below ? 'dstars' : 'stars'}" role="img" aria-label="${s.title}" title="${s.title}">${pts.map(([x, y, t]) => `<i style="left:${(size / 2 + x).toFixed(1)}px;top:${(below ? size - y : y).toFixed(1)}px;width:${s.px}px;height:${s.px}px;transform:translate(-50%,-50%) rotate(${t.toFixed(1)}deg)"></i>`).join('')}</span>` };
+  };
+  const g = row(gold, false), v = row(silver, true), side = Math.max(0, g.wide, v.wide);
+  return `<div class="crest arc" style="padding:${Math.ceil(g.out)}px ${Math.ceil(side)}px ${Math.ceil(v.out)}px"><div style="width:${size}px;height:${size}px">${img}${g.html}${v.html}</div></div>`;
+}
 function crest(id, size, upTo) {
-  const n = titlesOf(id, upTo).length;
-  const stars = n ? `<div class="stars" style="font-size:${Math.max(12, size / 7)}px" title="${plural(n, 'championship')}">${'★'.repeat(n)}</div>` : '';
-  const sv = size >= 60 ? silverOf(id, upTo) : { stars: 0 };
-  const silver = sv.stars ? `<div class="dstars" style="font-size:${Math.max(9, Math.round(size / 11))}px" title="${plural(sv.n, 'division title')}${sv.now ? ` since ${REALIGN}` : ''}">${'★'.repeat(sv.stars)}</div>` : '';
-  return `<div class="crest">${stars}${logo(id, size, upTo)}${silver}</div>`;
+  const n = titlesOf(id, upTo).length, title = plural(n, 'championship');
+  if (size < 60) return `<div class="crest">${n ? `<div class="stars" style="font-size:${Math.max(12, size / 7)}px" title="${title}">${'★'.repeat(n)}</div>` : ''}${logo(id, size, upTo)}</div>`;
+  const sv = silverOf(id, upTo);
+  return starCrest(logo(id, size, upTo), hasLogo(id) ? logoFile(id, upTo) : '', size, { n, px: Math.max(12, size / 7), title },
+    { n: sv.stars, px: Math.max(9, Math.round(size / 11)), title: plural(sv.n, 'division title') + (sv.now ? ` since ${REALIGN}` : '') });
 }
 const tLink = (id, y, short) => T[id] ? `<a class="tm" href="#team-${id}">${logo(id, 18, y ?? undefined)}${esc(short ? tAbbr(id, y) : tName(id, y))}</a>` : esc(tName(id, y));
 const divName = (s, d) => D.divs[s + '-' + d] || 'Division ' + (d + 1);
@@ -718,7 +752,8 @@ const ntCrests = n => { const a = 'wbc_' + ntAbbr(n).toLowerCase() + '_'; return
 const ntCrest = (n, size, y) => { const c = ntCrests(n).filter(x => y ? x[0] <= y : !(ntAbbr(n) === 'GER' && x[0] === 1935)).pop();
   return c ? `<img src="${logoSrc(c[1], size)}" ${IMG} width="${size}" height="${size}" alt="" style="object-fit:contain;flex:none">` : `<span class="chip" style="width:${size}px;height:${size}px;background:var(--head);color:var(--fg);font-size:${Math.max(7, size / 3)}px">${esc(ntAbbr(n))}</span>`; };
 // A national team's crest with a gold star over it for each Classic it has won, as football countries wear for World Cups.
-const ntStarCrest = (n, size) => { const t = CLY.filter(y => clChamp(y) === +n).length; return `<div class="crest">${t ? `<div class="stars" style="font-size:${Math.max(12, size / 7)}px" title="${plural(t, CLN + ' title')}">${'★'.repeat(t)}</div>` : ''}${ntCrest(n, size)}</div>`; };
+const ntStarCrest = (n, size) => { const t = CLY.filter(y => clChamp(y) === +n).length;
+  return starCrest(ntCrest(n, size), ntCrests(n).filter(x => !(ntAbbr(n) === 'GER' && x[0] === 1935)).pop()?.[1], size, { n: t, px: Math.max(12, size / 7), title: plural(t, CLN + ' title') }); };
 const ntLink = (n, y, short) => `<a class="tm" href="#nt-${n}">${ntCrest(n, 18, y)}${esc(short ? ntAbbr(n) : ntName(n, y))}</a>`;
 const ntText = (n, y) => { const s = ntName(n, y), t = ntThe(s); return (t === s ? '' : 'the ') + ntLink(n, y); };
 const clLink = (y, text) => `<a href="#classic-${y}">${text || `${y} ${CLN}`}</a>`;
