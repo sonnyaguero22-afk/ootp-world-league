@@ -43,13 +43,14 @@ if (args.check) { checkExport(args.check, process.argv[process.argv.indexOf('--c
 // ---------- structure ----------
 let structure;
 const nameOf = {};   // club id -> full name, for OOTP's order inside a division
+const logoOf = {};   // club id -> logo file, which stays the same when a club changes its name
 if (args.structure) {
   structure = JSON.parse(fs.readFileSync(args.structure, 'utf8'));
 } else {
   const D = JSON.parse(fs.readFileSync(args.data || path.join(__dirname, 'data/sbl.json'), 'utf8'));
   const year = Object.keys(D.seasons).pop();
   const T = D.seasons[year].teams;
-  for (const [id, t] of Object.entries(T)) nameOf[id] = t.name;
+  for (const [id, t] of Object.entries(T)) { nameOf[id] = t.name; logoOf[id] = D.teams[id]?.logo; }
   structure = Object.keys(D.subs).map(s => ({
     name: D.subs[s],
     divs: Object.keys(D.divs).filter(k => k.startsWith(s + '-')).sort((a, b) => a.split('-')[1] - b.split('-')[1])
@@ -76,16 +77,22 @@ if (args.plan) {
   for (const w of P.waves) for (const c of w.clubs) {
     stand++;
     if (w.year > year) continue;
-    // a club already in the league's data is not added twice
+    // a club already in the league's data is not added twice, whatever it is called now (data/renames.json)
     const full = `${c.city} ${c.nick}`;
-    if (structure.some(s => s.divs.some(d => d.teams.some(id => nameOf[id] === full)))) continue;
-    const known = Object.keys(nameOf).find(id => nameOf[id] === full);
+    const known = Object.keys(nameOf).find(id => nameOf[id] === full || (c.logo && logoOf[id] === c.logo));
+    if (known && structure.some(s => s.divs.some(d => d.teams.includes(Number(known))))) continue;
     if (!known && args['no-new']) continue;
     const cid = c.id || (known ? Number(known) : stand);
     structure[c.sub].divs[after ? c.divFrom1969 : c.div].teams.push(cid);
-    nameOf[cid] = full;
+    if (!known) nameOf[cid] = full;
   }
   for (const s of P.seasons) if (s.year <= year) { planGames = s.games; if (s.div !== undefined) planDiv = s.div; if (s.inter !== undefined) planInter = s.inter; }
+}
+// A club that takes a new name for this season already has it in OOTP, while the data still has last season's.
+const renames = JSON.parse(fs.readFileSync(path.join(__dirname, 'data/renames.json'), 'utf8'));
+for (const [id, logo] of Object.entries(logoOf)) {
+  const r = (renames[logo] || []).filter(x => x.year <= year).sort((a, b) => a.year - b.year).pop();
+  if (r) nameOf[id] = `${r.city} ${r.nick}`;
 }
 // OOTP numbers the clubs in a schedule file by sub-league, division, then alphabetically by name inside the division
 // (read off an import in the 1899 preseason: 1 Boston, 2 Montreal, 3 New York, 4 Philadelphia, 5 Toronto, 6 Chicago...).
