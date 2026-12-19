@@ -2618,7 +2618,59 @@
      "sub": 0,
      "div": 3,
      "divFrom1969": 0,
-     "park": "steel and concrete"
+     "park": "steel and concrete",
+     "abbr": "NWK",
+     "logo": "newark_peppers.png",
+     "colors": [
+      "#C9202B",
+      "#2E7A3C",
+      "#FFFFFF",
+      "#C9202B"
+     ],
+     "ootp": {
+      "nation": 206,
+      "cityId": 55218
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Trenton",
+       "nick": "Potters"
+      },
+      {
+       "level": "AA",
+       "city": "Asbury Park",
+       "nick": "Boardwalkers"
+      },
+      {
+       "level": "A",
+       "city": "New Brunswick",
+       "nick": "Canalers"
+      }
+     ],
+     "firstPark": {
+      "park": "Ironbound Park",
+      "capacity": 23200,
+      "lines": [
+       315,
+       360,
+       395,
+       425,
+       385,
+       345,
+       300
+      ],
+      "walls": [
+       10,
+       10,
+       8,
+       8,
+       8,
+       12,
+       18
+      ],
+      "quirk": "boxed in by the railroad tracks that gave the Ironbound its name; the embankment behind right field is close, so a tall fence stands on it"
+     }
     },
     {
      "city": "Peking",
@@ -2628,7 +2680,59 @@
      "div": 5,
      "divFrom1969": 5,
      "park": "steel and concrete",
-     "note": "Beijing"
+     "note": "Beijing",
+     "abbr": "PEK",
+     "logo": "peking_phoenix.png",
+     "colors": [
+      "#A3182D",
+      "#F2B01E",
+      "#FFFFFF",
+      "#A3182D"
+     ],
+     "ootp": {
+      "nation": 42,
+      "cityId": 63480
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Tientsin",
+       "nick": "Kitemakers"
+      },
+      {
+       "level": "AA",
+       "city": "Paoting",
+       "nick": "Cadets"
+      },
+      {
+       "level": "A",
+       "city": "Kalgan",
+       "nick": "Caravans"
+      }
+     ],
+     "firstPark": {
+      "park": "Tianqiao Field",
+      "capacity": 22600,
+      "lines": [
+       335,
+       375,
+       400,
+       420,
+       400,
+       375,
+       335
+      ],
+      "walls": [
+       8,
+       8,
+       8,
+       8,
+       8,
+       8,
+       8
+      ],
+      "quirk": "in the old entertainment district beside the Temple of Heaven, among acrobats and storytellers; spring dust storms off the Gobi can turn the sky yellow"
+     }
     }
    ]
   },

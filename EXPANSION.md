@@ -144,6 +144,8 @@ Generated from `data/expansion-plan.json` by `node expansion.js` (edit the JSON,
 | 1927 | Sydney Waratahs (SYW) | Oceania | Birchgrove Ground, 21,000: on a harbor point in Balmain, with water on two sides; the southerly that ends a hot day blows in from center field | Bathurst Gold Panners | Orange Orchardists | Goulburn Merinos |
 | 1928 | Chihuahua Revolucionarios (CUU) | Mexico | Parque Nombre de Dios, 20,400: by the old mission north of town, 4,600 feet up in the desert; the outfield is deep because the thin, dry air carries everything | Ciudad Juárez Puentes | Parral Dulceros | Casas Grandes Guacamayas |
 | 1928 | Cologne Heinzels (CGN) | Atlantic Europe | Poller Wiesen, 21,900: on the Rhine meadows across from the cathedral; the river has come over the right-field grass in a wet spring, and barges sound their horns behind the wall | Düsseldorf Cartwheelers | Aachen Gingerbreads | Bonn Sonatas |
+| 1929 | Newark Peppers (NWK) | Mid-Atlantic | Ironbound Park, 23,200: boxed in by the railroad tracks that gave the Ironbound its name; the embankment behind right field is close, so a tall fence stands on it | Trenton Potters | Asbury Park Boardwalkers | New Brunswick Canalers |
+| 1929 | Peking Phoenix (PEK) | East Asia | Tianqiao Field, 22,600: in the old entertainment district beside the Temple of Heaven, among acrobats and storytellers; spring dust storms off the Gobi can turn the sky yellow | Tientsin Kitemakers | Paoting Cadets | Kalgan Caravans |
 
 ## The 1969 realignment
 
