@@ -9,8 +9,24 @@
 "capacity": 4200,
 "note": "first grandstand park: on Florida Avenue at the city's old boundary; center field runs deep up the slope",
 "dims": {
-"lines": [340,380,425,460,400,345,315],
-"walls": [6,6,8,10,10,12,12],
+"lines": [
+340,
+380,
+425,
+460,
+400,
+345,
+315
+],
+"walls": [
+6,
+6,
+8,
+10,
+10,
+12,
+12
+],
 "quirk": "on Florida Avenue at the city's old boundary; center field runs deep up the slope"
 }
 },
@@ -28,8 +44,24 @@
 "capacity": 25800,
 "note": "steel and concrete: out Seventh Street at the end of the streetcar line; the center field fence bends in around a row of houses, and right field has a high wall",
 "dims": {
-"lines": [370,400,420,435,395,355,325],
-"walls": [10,10,10,12,16,20,20],
+"lines": [
+370,
+400,
+420,
+435,
+395,
+355,
+325
+],
+"walls": [
+10,
+10,
+10,
+12,
+16,
+20,
+20
+],
 "quirk": "out Seventh Street at the end of the streetcar line; the center field fence bends in around a row of houses, and right field has a high wall"
 }
 },
@@ -101,8 +133,24 @@
 "capacity": 3200,
 "note": "first grandstand park: on the flats by the Colorado River; live oaks along the left-field fence and bats over the outfield at dusk",
 "dims": {
-"lines": [330,370,405,425,400,365,325],
-"walls": [8,8,8,8,8,8,8],
+"lines": [
+330,
+370,
+405,
+425,
+400,
+365,
+325
+],
+"walls": [
+8,
+8,
+8,
+8,
+8,
+8,
+8
+],
 "quirk": "on the flats by the Colorado River; live oaks along the left-field fence and bats over the outfield at dusk"
 }
 },
@@ -120,8 +168,24 @@
 "capacity": 19100,
 "note": "steel and concrete: on the bank of Shoal Creek; a limestone bluff stands behind left field, and the bats come out over center at dusk",
 "dims": {
-"lines": [325,365,410,445,415,370,330],
-"walls": [12,12,10,8,8,8,8],
+"lines": [
+325,
+365,
+410,
+445,
+415,
+370,
+330
+],
+"walls": [
+12,
+12,
+10,
+8,
+8,
+8,
+8
+],
 "quirk": "on the bank of Shoal Creek; a limestone bluff stands behind left field, and the bats come out over center at dusk"
 }
 },
@@ -240,8 +304,24 @@
 "capacity": 3900,
 "note": "first grandstand park: at the end of the cable car line on Lake Washington; right field stops short at the lake shore behind a tall screen",
 "dims": {
-"lines": [330,370,410,435,400,350,315],
-"walls": [8,8,8,8,10,14,14],
+"lines": [
+330,
+370,
+410,
+435,
+400,
+350,
+315
+],
+"walls": [
+8,
+8,
+8,
+8,
+10,
+14,
+14
+],
 "quirk": "at the end of the cable car line on Lake Washington; right field stops short at the lake shore behind a tall screen"
 }
 },
@@ -252,8 +332,24 @@
 "capacity": 25500,
 "note": "steel and concrete: on the Rainier Valley car line; a wooded hillside crowds right field, and the mountain shows beyond center on clear days",
 "dims": {
-"lines": [330,370,405,425,390,345,305],
-"walls": [10,10,10,10,12,16,16],
+"lines": [
+330,
+370,
+405,
+425,
+390,
+345,
+305
+],
+"walls": [
+10,
+10,
+10,
+10,
+12,
+16,
+16
+],
 "quirk": "on the Rainier Valley car line; a wooded hillside crowds right field, and the mountain shows beyond center on clear days"
 }
 },
@@ -304,8 +400,24 @@
 "capacity": 3800,
 "note": "first grandstand park: on the Vandeventer Avenue streetcar line; a huge center field and a beer garden in play down the right-field side",
 "dims": {
-"lines": [345,385,430,460,425,370,325],
-"walls": [8,8,8,8,10,10,10],
+"lines": [
+345,
+385,
+430,
+460,
+425,
+370,
+325
+],
+"walls": [
+8,
+8,
+8,
+8,
+10,
+10,
+10
+],
 "quirk": "on the Vandeventer Avenue streetcar line; a huge center field and a beer garden in play down the right-field side"
 }
 },
@@ -316,8 +428,24 @@
 "capacity": 25400,
 "note": "steel and concrete: on Grand Avenue at Dodier Street; the streetcar yard behind right field keeps that corner short",
 "dims": {
-"lines": [350,380,420,445,405,360,320],
-"walls": [11,11,11,11,11,11,11],
+"lines": [
+350,
+380,
+420,
+445,
+405,
+360,
+320
+],
+"walls": [
+11,
+11,
+11,
+11,
+11,
+11,
+11
+],
 "quirk": "on Grand Avenue at Dodier Street; the streetcar yard behind right field keeps that corner short"
 }
 },
@@ -389,8 +517,24 @@
 "capacity": 3300,
 "note": "first grandstand park: in the Palermo woods beside the racecourse; wide, flat pampas turf and a deep left-center field",
 "dims": {
-"lines": [340,380,415,435,410,370,330],
-"walls": [6,6,6,6,6,6,6],
+"lines": [
+340,
+380,
+415,
+435,
+410,
+370,
+330
+],
+"walls": [
+6,
+6,
+6,
+6,
+6,
+6,
+6
+],
 "quirk": "in the Palermo woods beside the racecourse; wide, flat pampas turf and a deep left-center field"
 }
 },
@@ -469,8 +613,24 @@
 "capacity": 3900,
 "note": "first grandstand park: on the narrow neck outside the old city walls; the Atlantic trade wind blows in from left field",
 "dims": {
-"lines": [325,360,395,405,390,365,330],
-"walls": [6,6,6,6,6,6,6],
+"lines": [
+325,
+360,
+395,
+405,
+390,
+365,
+330
+],
+"walls": [
+6,
+6,
+6,
+6,
+6,
+6,
+6
+],
 "quirk": "on the narrow neck outside the old city walls; the Atlantic trade wind blows in from left field"
 }
 },
@@ -481,8 +641,24 @@
 "capacity": 21600,
 "note": "steel and concrete: near the Condado lagoon; the trade wind off the Atlantic blows straight in from left",
 "dims": {
-"lines": [325,365,400,420,400,370,335],
-"walls": [9,9,9,9,9,9,9],
+"lines": [
+325,
+365,
+400,
+420,
+400,
+370,
+335
+],
+"walls": [
+9,
+9,
+9,
+9,
+9,
+9,
+9
+],
 "quirk": "near the Condado lagoon; the trade wind off the Atlantic blows straight in from left"
 }
 },
@@ -533,8 +709,24 @@
 "capacity": 3500,
 "note": "first grandstand park: under Coogan's Bluff at 155th Street, where fans watch free from the heights; a long center field and a short right",
 "dims": {
-"lines": [335,380,425,450,405,350,300],
-"walls": [8,8,8,8,10,12,12],
+"lines": [
+335,
+380,
+425,
+450,
+405,
+350,
+300
+],
+"walls": [
+8,
+8,
+8,
+8,
+10,
+12,
+12
+],
 "quirk": "under Coogan's Bluff at 155th Street, where fans watch free from the heights; a long center field and a short right"
 }
 },
@@ -545,8 +737,24 @@
 "capacity": 24800,
 "note": "steel and concrete: on landfill by the Harlem River; a vast left-center and a short right field that suits left-handed hitters",
 "dims": {
-"lines": [335,395,445,470,415,345,295],
-"walls": [8,8,8,8,8,10,12],
+"lines": [
+335,
+395,
+445,
+470,
+415,
+345,
+295
+],
+"walls": [
+8,
+8,
+8,
+8,
+8,
+10,
+12
+],
 "quirk": "on landfill by the Harlem River; a vast left-center and a short right field that suits left-handed hitters"
 }
 },
@@ -604,8 +812,24 @@
 "capacity": 3400,
 "note": "first grandstand park: on West Washington Street by the White River; a vast center field where home runs are run out, not hit out",
 "dims": {
-"lines": [345,385,425,455,425,380,340],
-"walls": [10,10,10,10,10,10,10],
+"lines": [
+345,
+385,
+425,
+455,
+425,
+380,
+340
+],
+"walls": [
+10,
+10,
+10,
+10,
+10,
+10,
+10
+],
 "quirk": "on West Washington Street by the White River; a vast center field where home runs are run out, not hit out"
 }
 },
@@ -630,8 +854,24 @@
 "capacity": 20400,
 "note": "steel and concrete: in the bend of Fall Creek; the levee squeezes right field short behind a tall wooden fence",
 "dims": {
-"lines": [345,385,415,435,395,350,315],
-"walls": [8,8,8,10,12,16,16],
+"lines": [
+345,
+385,
+415,
+435,
+395,
+350,
+315
+],
+"walls": [
+8,
+8,
+8,
+10,
+12,
+16,
+16
+],
 "quirk": "in the bend of Fall Creek; the levee squeezes right field short behind a tall wooden fence"
 }
 },
@@ -703,8 +943,24 @@
 "capacity": 4200,
 "note": "first grandstand park: on the old haymarket at Michigan and Trumbull; cobblestones under thin topsoil send ground balls on wild hops",
 "dims": {
-"lines": [345,375,410,450,405,365,340],
-"walls": [10,10,8,8,8,8,8],
+"lines": [
+345,
+375,
+410,
+450,
+405,
+365,
+340
+],
+"walls": [
+10,
+10,
+8,
+8,
+8,
+8,
+8
+],
 "quirk": "on the old haymarket at Michigan and Trumbull; cobblestones under thin topsoil send ground balls on wild hops"
 }
 },
@@ -844,8 +1100,24 @@
 "capacity": 3600,
 "note": "first grandstand park: on Powell Street by the sawmills and the harbor; a small city block with rain-heavy turf",
 "dims": {
-"lines": [315,355,390,405,385,350,310],
-"walls": [12,10,10,10,10,10,12],
+"lines": [
+315,
+355,
+390,
+405,
+385,
+350,
+310
+],
+"walls": [
+12,
+10,
+10,
+10,
+10,
+10,
+12
+],
 "quirk": "on Powell Street by the sawmills and the harbor; a small city block with rain-heavy turf"
 }
 },
@@ -856,8 +1128,24 @@
 "capacity": 22800,
 "note": "steel and concrete: at the south end of the Granville bridge; sawmills behind right field leave a short porch under a tall wall",
 "dims": {
-"lines": [335,365,395,415,385,345,310],
-"walls": [10,10,10,10,15,15,15],
+"lines": [
+335,
+365,
+395,
+415,
+385,
+345,
+310
+],
+"walls": [
+10,
+10,
+10,
+10,
+15,
+15,
+15
+],
 "quirk": "at the south end of the Granville bridge; sawmills behind right field leave a short porch under a tall wall"
 }
 },
@@ -922,8 +1210,24 @@
 "capacity": 4000,
 "note": "first grandstand park: beside the rail junction the town grew up around; a hard, sun-baked desert field",
 "dims": {
-"lines": [335,375,410,430,410,375,335],
-"walls": [8,8,8,8,8,8,8],
+"lines": [
+335,
+375,
+410,
+430,
+410,
+375,
+335
+],
+"walls": [
+8,
+8,
+8,
+8,
+8,
+8,
+8
+],
 "quirk": "beside the rail junction the town grew up around; a hard, sun-baked desert field"
 }
 },
@@ -934,8 +1238,24 @@
 "capacity": 23000,
 "note": "steel and concrete: by the dry bed of the Nazas; desert heat and a rock-hard infield make it a park for triples",
 "dims": {
-"lines": [345,385,425,450,425,385,345],
-"walls": [8,8,8,8,8,8,8],
+"lines": [
+345,
+385,
+425,
+450,
+425,
+385,
+345
+],
+"walls": [
+8,
+8,
+8,
+8,
+8,
+8,
+8
+],
 "quirk": "by the dry bed of the Nazas; desert heat and a rock-hard infield make it a park for triples"
 }
 },
@@ -993,8 +1313,24 @@
 "capacity": 3500,
 "note": "first grandstand park: a wooden park on Vinton Street in south Omaha; the stockyard rail spur behind right field keeps it short behind a tall fence",
 "dims": {
-"lines": [326,352,398,418,372,314,292],
-"walls": [6,6,8,10,14,20,20],
+"lines": [
+326,
+352,
+398,
+418,
+372,
+314,
+292
+],
+"walls": [
+6,
+6,
+8,
+10,
+14,
+20,
+20
+],
 "quirk": "a wooden park on Vinton Street in south Omaha; the stockyard rail spur behind right field keeps it short behind a tall fence"
 }
 },
@@ -1012,8 +1348,24 @@
 "capacity": 22900,
 "note": "steel and concrete: on the bluffs over the Missouri; prairie wind pours out toward right in summer, and storms come up fast behind left",
 "dims": {
-"lines": [330,375,415,440,410,360,320],
-"walls": [10,10,10,10,10,12,12],
+"lines": [
+330,
+375,
+415,
+440,
+410,
+360,
+320
+],
+"walls": [
+10,
+10,
+10,
+10,
+10,
+12,
+12
+],
 "quirk": "on the bluffs over the Missouri; prairie wind pours out toward right in summer, and storms come up fast behind left"
 }
 },
@@ -1071,8 +1423,24 @@
 "capacity": 3000,
 "note": "first grandstand park: at the State Fair grounds east of town; baked prairie clay, and a hot south wind that carries balls to left-center",
 "dims": {
-"lines": [340,380,415,440,415,375,335],
-"walls": [10,10,10,10,10,10,10],
+"lines": [
+340,
+380,
+415,
+440,
+415,
+375,
+335
+],
+"walls": [
+10,
+10,
+10,
+10,
+10,
+10,
+10
+],
 "quirk": "at the State Fair grounds east of town; baked prairie clay, and a hot south wind that carries balls to left-center"
 }
 },
@@ -1083,8 +1451,24 @@
 "capacity": 22200,
 "note": "steel and concrete: across the viaduct in the Trinity bottoms; the levee runs behind left field",
 "dims": {
-"lines": [340,375,410,435,410,375,330],
-"walls": [9,9,9,9,9,9,9],
+"lines": [
+340,
+375,
+410,
+435,
+410,
+375,
+330
+],
+"walls": [
+9,
+9,
+9,
+9,
+9,
+9,
+9
+],
 "quirk": "across the viaduct in the Trinity bottoms; the levee runs behind left field"
 }
 },
@@ -1135,8 +1519,24 @@
 "capacity": 4200,
 "note": "first grandstand park: in the fields of El Paraíso under the Ávila mountain; thin valley air, and a deep left-center gap",
 "dims": {
-"lines": [335,375,410,430,405,365,325],
-"walls": [10,10,8,8,8,8,8],
+"lines": [
+335,
+375,
+410,
+430,
+405,
+365,
+325
+],
+"walls": [
+10,
+10,
+8,
+8,
+8,
+8,
+8
+],
 "quirk": "in the fields of El Paraíso under the Ávila mountain; thin valley air, and a deep left-center gap"
 }
 },
@@ -1147,8 +1547,24 @@
 "capacity": 27800,
 "note": "steel and concrete: on the old coffee estates of Sabana Grande, east of the city; thin valley air carries the ball, and the Ávila stands over left field",
 "dims": {
-"lines": [340,380,415,435,405,365,330],
-"walls": [8,8,8,10,10,10,10],
+"lines": [
+340,
+380,
+415,
+435,
+405,
+365,
+330
+],
+"walls": [
+8,
+8,
+8,
+10,
+10,
+10,
+10
+],
 "quirk": "on the old coffee estates of Sabana Grande, east of the city; thin valley air carries the ball, and the Ávila stands over left field"
 }
 },
@@ -1199,8 +1615,24 @@
 "capacity": 3700,
 "note": "first grandstand park: beside Pullen Park and the railroad cut; the tracks behind right field keep it short, with a tall board fence",
 "dims": {
-"lines": [328,360,400,420,375,322,300],
-"walls": [8,8,8,10,12,16,16],
+"lines": [
+328,
+360,
+400,
+420,
+375,
+322,
+300
+],
+"walls": [
+8,
+8,
+8,
+10,
+12,
+16,
+16
+],
 "quirk": "beside Pullen Park and the railroad cut; the tracks behind right field keep it short, with a tall board fence"
 }
 },
@@ -1218,8 +1650,24 @@
 "capacity": 23100,
 "note": "steel and concrete: among the oaks east of the Capitol; one old oak was left standing just outside the left-center wall",
 "dims": {
-"lines": [335,375,410,440,410,370,330],
-"walls": [8,8,8,8,8,8,8],
+"lines": [
+335,
+375,
+410,
+440,
+410,
+370,
+330
+],
+"walls": [
+8,
+8,
+8,
+8,
+8,
+8,
+8
+],
 "quirk": "among the oaks east of the Capitol; one old oak was left standing just outside the left-center wall"
 }
 },
@@ -1277,8 +1725,24 @@
 "capacity": 3900,
 "note": "first grandstand park: open prairie by the North Canadian River; the south wind blows out to left all summer",
 "dims": {
-"lines": [345,385,425,450,425,385,345],
-"walls": [6,6,6,6,6,6,6],
+"lines": [
+345,
+385,
+425,
+450,
+425,
+385,
+345
+],
+"walls": [
+6,
+6,
+6,
+6,
+6,
+6,
+6
+],
 "quirk": "open prairie by the North Canadian River; the south wind blows out to left all summer"
 }
 },
@@ -1289,8 +1753,24 @@
 "capacity": 22800,
 "note": "steel and concrete: at the Belle Isle end of the streetcar line; a wide prairie outfield where the south wind rolls balls to the fence",
 "dims": {
-"lines": [345,385,425,450,425,385,345],
-"walls": [8,8,8,8,8,8,8],
+"lines": [
+345,
+385,
+425,
+450,
+425,
+385,
+345
+],
+"walls": [
+8,
+8,
+8,
+8,
+8,
+8,
+8
+],
 "quirk": "at the Belle Isle end of the streetcar line; a wide prairie outfield where the south wind rolls balls to the fence"
 }
 },
@@ -1355,8 +1835,24 @@
 "capacity": 3900,
 "note": "first grandstand park: by the Almendares river next to the Quinta de los Molinos gardens; a deep, palm-lined outfield",
 "dims": {
-"lines": [340,385,420,440,415,380,340],
-"walls": [8,8,8,8,8,8,8],
+"lines": [
+340,
+385,
+420,
+440,
+415,
+380,
+340
+],
+"walls": [
+8,
+8,
+8,
+8,
+8,
+8,
+8
+],
 "quirk": "by the Almendares river next to the Quinta de los Molinos gardens; a deep, palm-lined outfield"
 }
 },
@@ -1374,8 +1870,24 @@
 "capacity": 21200,
 "note": "steel and concrete: in the Cerro district; heavy afternoon air and a deep center keep scores down",
 "dims": {
-"lines": [340,375,415,445,415,375,340],
-"walls": [9,9,9,9,9,9,9],
+"lines": [
+340,
+375,
+415,
+445,
+415,
+375,
+340
+],
+"walls": [
+9,
+9,
+9,
+9,
+9,
+9,
+9
+],
 "quirk": "in the Cerro district; heavy afternoon air and a deep center keep scores down"
 }
 },
@@ -1433,8 +1945,24 @@
 "capacity": 3200,
 "note": "first grandstand park: inside the Chutes amusement grounds on Washington Street; the water-slide tower looms over a short, high left field",
 "dims": {
-"lines": [312,345,398,428,405,370,342],
-"walls": [14,14,10,8,8,8,8],
+"lines": [
+312,
+345,
+398,
+428,
+405,
+370,
+342
+],
+"walls": [
+14,
+14,
+10,
+8,
+8,
+8,
+8
+],
 "quirk": "inside the Chutes amusement grounds on Washington Street; the water-slide tower looms over a short, high left field"
 }
 },
@@ -1459,8 +1987,24 @@
 "capacity": 19200,
 "note": "steel and concrete: in the dry wash of the Arroyo Seco; warm, still afternoons, with the mountains in view past center",
 "dims": {
-"lines": [335,370,400,425,400,370,335],
-"walls": [10,10,10,10,10,10,10],
+"lines": [
+335,
+370,
+400,
+425,
+400,
+370,
+335
+],
+"walls": [
+10,
+10,
+10,
+10,
+10,
+10,
+10
+],
 "quirk": "in the dry wash of the Arroyo Seco; warm, still afternoons, with the mountains in view past center"
 }
 },
@@ -1511,8 +2055,24 @@
 "capacity": 4000,
 "note": "first grandstand park: inside an old trotting track on the east side; the infield of the track makes an outfield nobody can reach",
 "dims": {
-"lines": [350,390,425,445,420,380,340],
-"walls": [6,6,6,6,6,6,6],
+"lines": [
+350,
+390,
+425,
+445,
+420,
+380,
+340
+],
+"walls": [
+6,
+6,
+6,
+6,
+6,
+6,
+6
+],
 "quirk": "inside an old trotting track on the east side; the infield of the track makes an outfield nobody can reach"
 }
 },
@@ -1591,8 +2151,24 @@
 "capacity": 4100,
 "note": "first grandstand park: on the shore of Lake Managua with the volcanoes across the water; black volcanic sand on the base paths",
 "dims": {
-"lines": [330,365,400,425,405,375,340],
-"walls": [8,8,8,8,8,8,8],
+"lines": [
+330,
+365,
+400,
+425,
+405,
+375,
+340
+],
+"walls": [
+8,
+8,
+8,
+8,
+8,
+8,
+8
+],
 "quirk": "on the shore of Lake Managua with the volcanoes across the water; black volcanic sand on the base paths"
 }
 },
@@ -1671,8 +2247,24 @@
 "capacity": 3600,
 "note": "first grandstand park: above the Ozama River by the old colonial walls; a short left field with a high coral-stone wall",
 "dims": {
-"lines": [320,350,385,405,395,370,335],
-"walls": [12,12,10,8,8,8,8],
+"lines": [
+320,
+350,
+385,
+405,
+395,
+370,
+335
+],
+"walls": [
+12,
+12,
+10,
+8,
+8,
+8,
+8
+],
 "quirk": "above the Ozama River by the old colonial walls; a short left field with a high coral-stone wall"
 }
 },
@@ -1690,8 +2282,24 @@
 "capacity": 19300,
 "note": "steel and concrete: under the royal palms of Gazcue, two streets from the sea; a steady trade wind blows in from right",
 "dims": {
-"lines": [335,380,420,445,415,370,330],
-"walls": [8,8,8,10,10,10,10],
+"lines": [
+335,
+380,
+420,
+445,
+415,
+370,
+330
+],
+"walls": [
+8,
+8,
+8,
+10,
+10,
+10,
+10
+],
 "quirk": "under the royal palms of Gazcue, two streets from the sea; a steady trade wind blows in from right"
 }
 },
@@ -1756,8 +2364,24 @@
 "capacity": 3700,
 "note": "first grandstand park: at the foot of the Cerro de la Campana; the hillside climbs behind center field, deep and walled with stone",
 "dims": {
-"lines": [340,372,415,465,405,362,330],
-"walls": [5,5,7,16,7,5,5],
+"lines": [
+340,
+372,
+415,
+465,
+405,
+362,
+330
+],
+"walls": [
+5,
+5,
+7,
+16,
+7,
+5,
+5
+],
 "quirk": "at the foot of the Cerro de la Campana; the hillside climbs behind center field, deep and walled with stone"
 }
 },
@@ -1775,8 +2399,24 @@
 "capacity": 23900,
 "note": "steel and concrete: beside the Alameda; desert air carries the ball, so the fences were set deep",
 "dims": {
-"lines": [340,380,420,445,420,380,340],
-"walls": [8,8,8,8,8,8,8],
+"lines": [
+340,
+380,
+420,
+445,
+420,
+380,
+340
+],
+"walls": [
+8,
+8,
+8,
+8,
+8,
+8,
+8
+],
 "quirk": "beside the Alameda; desert air carries the ball, so the fences were set deep"
 }
 },
@@ -1855,8 +2495,24 @@
 "capacity": 23000,
 "note": "steel and concrete: beside the Tietê at the Ponte Grande, next to the rowing clubs; heavy river air keeps fly balls in the park",
 "dims": {
-"lines": [335,370,405,425,405,370,335],
-"walls": [8,8,8,8,8,8,8],
+"lines": [
+335,
+370,
+405,
+425,
+405,
+370,
+335
+],
+"walls": [
+8,
+8,
+8,
+8,
+8,
+8,
+8
+],
 "quirk": "beside the Tietê at the Ponte Grande, next to the rowing clubs; heavy river air keeps fly balls in the park"
 }
 },
@@ -1914,8 +2570,24 @@
 "capacity": 3800,
 "note": "first grandstand park: in the sulphur-spring hollow north of the Capitol; right field is short and runs up a steep embankment",
 "dims": {
-"lines": [325,365,405,420,375,310,265],
-"walls": [8,8,8,8,10,16,16],
+"lines": [
+325,
+365,
+405,
+420,
+375,
+310,
+265
+],
+"walls": [
+8,
+8,
+8,
+8,
+10,
+16,
+16
+],
 "quirk": "in the sulphur-spring hollow north of the Capitol; right field is short and runs up a steep embankment"
 }
 },
@@ -2008,8 +2680,24 @@
 "capacity": 25100,
 "note": "steel and concrete: by the springs and willows of Agua Azul; high, dry air makes the ball jump, and the fences stand deep to answer it",
 "dims": {
-"lines": [335,375,410,435,410,375,335],
-"walls": [8,8,8,8,8,8,8],
+"lines": [
+335,
+375,
+410,
+435,
+410,
+375,
+335
+],
+"walls": [
+8,
+8,
+8,
+8,
+8,
+8,
+8
+],
 "quirk": "by the springs and willows of Agua Azul; high, dry air makes the ball jump, and the fences stand deep to answer it"
 }
 },
@@ -2067,8 +2755,24 @@
 "capacity": 4200,
 "note": "first grandstand park: at 39th and Princeton on the South Side: low wooden fences round a vast outfield, a pitchers' park",
 "dims": {
-"lines": [355,385,420,445,420,385,355],
-"walls": [6,6,6,6,6,6,6],
+"lines": [
+355,
+385,
+420,
+445,
+420,
+385,
+355
+],
+"walls": [
+6,
+6,
+6,
+6,
+6,
+6,
+6
+],
 "quirk": "at 39th and Princeton on the South Side: low wooden fences round a vast outfield, a pitchers' park"
 }
 },
@@ -2154,8 +2858,24 @@
 "capacity": 3600,
 "note": "first grandstand park: on the Allegheny riverbank below the Point; the outfield floods most springs and the fences sit far back",
 "dims": {
-"lines": [400,415,435,450,430,410,395],
-"walls": [6,6,8,8,8,6,6],
+"lines": [
+400,
+415,
+435,
+450,
+430,
+410,
+395
+],
+"walls": [
+6,
+6,
+8,
+8,
+8,
+6,
+6
+],
 "quirk": "on the Allegheny riverbank below the Point; the outfield floods most springs and the fences sit far back"
 }
 },
@@ -2227,8 +2947,24 @@
 "capacity": 3400,
 "note": "first grandstand park: inside the Fair Grounds racetrack on Gentilly Road; the track's rail cuts the corners short",
 "dims": {
-"lines": [330,370,410,430,405,365,320],
-"walls": [5,5,6,6,6,5,5],
+"lines": [
+330,
+370,
+410,
+430,
+405,
+365,
+320
+],
+"walls": [
+5,
+5,
+6,
+6,
+6,
+5,
+5
+],
 "quirk": "inside the Fair Grounds racetrack on Gentilly Road; the track's rail cuts the corners short"
 }
 },
@@ -2253,8 +2989,24 @@
 "capacity": 24400,
 "note": "steel and concrete: on the back of town side of Tulane Avenue along the New Basin Canal; a tall billboard wall in right, and thick, wet air",
 "dims": {
-"lines": [365,400,425,440,390,340,310],
-"walls": [8,8,10,10,14,20,20],
+"lines": [
+365,
+400,
+425,
+440,
+390,
+340,
+310
+],
+"walls": [
+8,
+8,
+10,
+10,
+14,
+20,
+20
+],
 "quirk": "on the back of town side of Tulane Avenue along the New Basin Canal; a tall billboard wall in right, and thick, wet air"
 }
 },
@@ -2312,8 +3064,24 @@
 "capacity": 3800,
 "note": "first grandstand park: on the flats below Old Town; the sea breeze off the bay knocks down drives to left",
 "dims": {
-"lines": [330,365,400,425,390,350,322],
-"walls": [10,10,8,8,8,8,8],
+"lines": [
+330,
+365,
+400,
+425,
+390,
+350,
+322
+],
+"walls": [
+10,
+10,
+8,
+8,
+8,
+8,
+8
+],
 "quirk": "on the flats below Old Town; the sea breeze off the bay knocks down drives to left"
 }
 },
@@ -2338,8 +3106,24 @@
 "capacity": 22700,
 "note": "steel and concrete: on the edge of the new Balboa Park; a canyon drops away behind the center field fence",
 "dims": {
-"lines": [335,370,400,420,395,360,325],
-"walls": [10,10,10,8,8,8,8],
+"lines": [
+335,
+370,
+400,
+420,
+395,
+360,
+325
+],
+"walls": [
+10,
+10,
+10,
+8,
+8,
+8,
+8
+],
 "quirk": "on the edge of the new Balboa Park; a canyon drops away behind the center field fence"
 }
 },
@@ -2397,8 +3181,24 @@
 "capacity": 4100,
 "note": "first grandstand park: on the Royal Palm Hotel grounds at the mouth of the Miami River; coconut palms ring the outfield and the bay breeze blows out to left",
 "dims": {
-"lines": [325,370,410,430,415,380,345],
-"walls": [6,6,6,6,6,6,6],
+"lines": [
+325,
+370,
+410,
+430,
+415,
+380,
+345
+],
+"walls": [
+6,
+6,
+6,
+6,
+6,
+6,
+6
+],
 "quirk": "on the Royal Palm Hotel grounds at the mouth of the Miami River; coconut palms ring the outfield and the bay breeze blows out to left"
 }
 },
@@ -2484,8 +3284,24 @@
 "capacity": 22500,
 "note": "steel and concrete: out the trolley line in Dilworth; a red clay infield, pines beyond left, and the streetcar loop close behind right",
 "dims": {
-"lines": [355,390,415,430,390,340,315],
-"walls": [8,8,8,8,10,12,12],
+"lines": [
+355,
+390,
+415,
+430,
+390,
+340,
+315
+],
+"walls": [
+8,
+8,
+8,
+8,
+10,
+12,
+12
+],
 "quirk": "out the trolley line in Dilworth; a red clay infield, pines beyond left, and the streetcar loop close behind right"
 }
 },
@@ -2543,8 +3359,24 @@
 "capacity": 3300,
 "note": "first grandstand park: in the Sohmer pleasure garden on the St. Lawrence; the river wall makes right field short, and the wind off the water knocks balls down",
 "dims": {
-"lines": [335,370,410,440,380,318,296],
-"walls": [5,5,6,8,10,14,14],
+"lines": [
+335,
+370,
+410,
+440,
+380,
+318,
+296
+],
+"walls": [
+5,
+5,
+6,
+8,
+10,
+14,
+14
+],
 "quirk": "in the Sohmer pleasure garden on the St. Lawrence; the river wall makes right field short, and the wind off the water knocks balls down"
 }
 },
@@ -2637,8 +3469,24 @@
 "capacity": 3800,
 "note": "first grandstand park: on the Tampa Bay Hotel grounds by the Hillsborough River, inside a racetrack; a vast center field",
 "dims": {
-"lines": [330,380,420,450,415,375,330],
-"walls": [6,6,6,6,6,6,6],
+"lines": [
+330,
+380,
+420,
+450,
+415,
+375,
+330
+],
+"walls": [
+6,
+6,
+6,
+6,
+6,
+6,
+6
+],
 "quirk": "on the Tampa Bay Hotel grounds by the Hillsborough River, inside a racetrack; a vast center field"
 }
 },
@@ -2710,8 +3558,24 @@
 "capacity": 3600,
 "note": "first grandstand park: a tight lot on Lloyd Street hemmed in by brick breweries: short, tall fences down both lines",
 "dims": {
-"lines": [296,330,388,420,385,332,300],
-"walls": [18,18,12,10,12,18,18],
+"lines": [
+296,
+330,
+388,
+420,
+385,
+332,
+300
+],
+"walls": [
+18,
+18,
+12,
+10,
+12,
+18,
+18
+],
 "quirk": "a tight lot on Lloyd Street hemmed in by brick breweries: short, tall fences down both lines"
 }
 },
@@ -2736,8 +3600,24 @@
 "capacity": 24200,
 "note": "steel and concrete: in the Menomonee Valley below the breweries; both corners are short, and the gaps run deep",
 "dims": {
-"lines": [320,370,405,420,405,370,320],
-"walls": [12,12,10,10,10,12,12],
+"lines": [
+320,
+370,
+405,
+420,
+405,
+370,
+320
+],
+"walls": [
+12,
+12,
+10,
+10,
+10,
+12,
+12
+],
 "quirk": "in the Menomonee Valley below the breweries; both corners are short, and the gaps run deep"
 }
 },
@@ -2802,8 +3682,24 @@
 "capacity": 3600,
 "note": "first grandstand park: on filled marsh in the Back Bay; the rail yard behind left field keeps it short and walled high",
 "dims": {
-"lines": [298,322,388,436,402,360,330],
-"walls": [22,22,14,10,8,8,8],
+"lines": [
+298,
+322,
+388,
+436,
+402,
+360,
+330
+],
+"walls": [
+22,
+22,
+14,
+10,
+8,
+8,
+8
+],
 "quirk": "on filled marsh in the Back Bay; the rail yard behind left field keeps it short and walled high"
 }
 },
@@ -2896,8 +3792,24 @@
 "capacity": 24300,
 "note": "steel and concrete: in a bend of Buffalo Bayou; heavy Gulf air knocks down long flies, and the water runs close behind right field",
 "dims": {
-"lines": [340,385,430,455,420,370,325],
-"walls": [10,10,10,12,12,14,14],
+"lines": [
+340,
+385,
+430,
+455,
+420,
+370,
+325
+],
+"walls": [
+10,
+10,
+10,
+12,
+12,
+14,
+14
+],
 "quirk": "in a bend of Buffalo Bayou; heavy Gulf air knocks down long flies, and the water runs close behind right field"
 }
 },
@@ -2962,8 +3874,24 @@
 "capacity": 3800,
 "note": "first grandstand park: laid out on the old exposition ground in Piedmont Park; a ravine in center field leaves a deep, uneven outfield",
 "dims": {
-"lines": [330,365,410,462,405,360,325],
-"walls": [6,6,8,12,8,6,6],
+"lines": [
+330,
+365,
+410,
+462,
+405,
+360,
+325
+],
+"walls": [
+6,
+6,
+8,
+12,
+8,
+6,
+6
+],
 "quirk": "laid out on the old exposition ground in Piedmont Park; a ravine in center field leaves a deep, uneven outfield"
 }
 },
@@ -2981,8 +3909,24 @@
 "capacity": 23800,
 "note": "steel and concrete: in the hollow by the Ponce de Leon springs; the railroad embankment behind right is close and steep",
 "dims": {
-"lines": [360,395,425,460,405,355,320],
-"walls": [8,8,8,6,10,12,12],
+"lines": [
+360,
+395,
+425,
+460,
+405,
+355,
+320
+],
+"walls": [
+8,
+8,
+8,
+6,
+10,
+12,
+12
+],
 "quirk": "in the hollow by the Ponce de Leon springs; the railroad embankment behind right is close and steep"
 }
 },
@@ -3040,8 +3984,24 @@
 "capacity": 3300,
 "note": "first grandstand park: at Lexington Avenue and East 66th, where the streetcar lines meet; a short right field behind a tall wooden wall",
 "dims": {
-"lines": [375,390,420,445,400,330,290],
-"walls": [6,6,6,6,10,20,20],
+"lines": [
+375,
+390,
+420,
+445,
+400,
+330,
+290
+],
+"walls": [
+6,
+6,
+6,
+6,
+10,
+20,
+20
+],
 "quirk": "at Lexington Avenue and East 66th, where the streetcar lines meet; a short right field behind a tall wooden wall"
 }
 },
@@ -3052,8 +4012,24 @@
 "capacity": 20500,
 "note": "steel and concrete: squeezed into the block at Lexington Avenue and East 66th; a forty-foot wall and screen guards the short right field",
 "dims": {
-"lines": [375,400,425,450,395,340,290],
-"walls": [10,10,10,10,20,40,40],
+"lines": [
+375,
+400,
+425,
+450,
+395,
+340,
+290
+],
+"walls": [
+10,
+10,
+10,
+10,
+20,
+40,
+40
+],
 "quirk": "squeezed into the block at Lexington Avenue and East 66th; a forty-foot wall and screen guards the short right field"
 }
 },
@@ -3111,8 +4087,24 @@
 "capacity": 4100,
 "note": "first grandstand park: a cramped lot by Nicollet Avenue; a livery stable behind right field leaves one of the shortest porches anywhere",
 "dims": {
-"lines": [335,360,400,410,350,290,270],
-"walls": [6,6,8,10,16,24,30],
+"lines": [
+335,
+360,
+400,
+410,
+350,
+290,
+270
+],
+"walls": [
+6,
+6,
+8,
+10,
+16,
+24,
+30
+],
 "quirk": "a cramped lot by Nicollet Avenue; a livery stable behind right field leaves one of the shortest porches anywhere"
 }
 },
@@ -3130,8 +4122,24 @@
 "capacity": 24200,
 "note": "steel and concrete: on the Lake Street car line; a 25-foot wall stands over a very short right field",
 "dims": {
-"lines": [330,375,410,430,380,325,280],
-"walls": [10,10,10,10,16,25,25],
+"lines": [
+330,
+375,
+410,
+430,
+380,
+325,
+280
+],
+"walls": [
+10,
+10,
+10,
+10,
+16,
+25,
+25
+],
 "quirk": "on the Lake Street car line; a 25-foot wall stands over a very short right field"
 }
 },
@@ -3203,8 +4211,24 @@
 "capacity": 3400,
 "note": "first grandstand park: built on the old picnic ground at San Pedro Springs; the spring creek behind right field means a short porch and a tall board fence",
 "dims": {
-"lines": [335,372,418,446,398,318,292],
-"walls": [8,8,8,10,12,18,18],
+"lines": [
+335,
+372,
+418,
+446,
+398,
+318,
+292
+],
+"walls": [
+8,
+8,
+8,
+10,
+12,
+18,
+18
+],
 "quirk": "built on the old picnic ground at San Pedro Springs; the spring creek behind right field means a short porch and a tall board fence"
 }
 },
@@ -3222,8 +4246,24 @@
 "capacity": 20500,
 "note": "steel and concrete: on the road to the missions south of town; a limestone wall in right, and shade on only one side",
 "dims": {
-"lines": [345,380,415,440,405,360,325],
-"walls": [8,8,8,8,10,14,14],
+"lines": [
+345,
+380,
+415,
+440,
+405,
+360,
+325
+],
+"walls": [
+8,
+8,
+8,
+8,
+10,
+14,
+14
+],
 "quirk": "on the road to the missions south of town; a limestone wall in right, and shade on only one side"
 }
 },
@@ -3295,8 +4335,24 @@
 "capacity": 3300,
 "note": "first grandstand park: beside the Magdalena river wharves; the levee behind right field makes it short and high",
 "dims": {
-"lines": [320,350,395,420,380,315,290],
-"walls": [6,6,8,8,12,20,20],
+"lines": [
+320,
+350,
+395,
+420,
+380,
+315,
+290
+],
+"walls": [
+6,
+6,
+8,
+8,
+12,
+20,
+20
+],
 "quirk": "beside the Magdalena river wharves; the levee behind right field makes it short and high"
 }
 },
@@ -3382,8 +4438,24 @@
 "capacity": 4100,
 "note": "first grandstand park: in the old Tívoli pleasure gardens off the Paseo de la Reforma; the thin air at 7,350 feet lifts fly balls",
 "dims": {
-"lines": [340,380,410,430,410,380,340],
-"walls": [8,8,8,8,8,8,8],
+"lines": [
+340,
+380,
+410,
+430,
+410,
+380,
+340
+],
+"walls": [
+8,
+8,
+8,
+8,
+8,
+8,
+8
+],
 "quirk": "in the old Tívoli pleasure gardens off the Paseo de la Reforma; the thin air at 7,350 feet lifts fly balls"
 }
 },
@@ -3408,8 +4480,24 @@
 "capacity": 23600,
 "note": "steel and concrete: on the old Condesa racecourse; deep fences all round to answer the thin air",
 "dims": {
-"lines": [350,390,425,455,425,390,350],
-"walls": [10,10,10,10,10,10,10],
+"lines": [
+350,
+390,
+425,
+455,
+425,
+390,
+350
+],
+"walls": [
+10,
+10,
+10,
+10,
+10,
+10,
+10
+],
 "quirk": "on the old Condesa racecourse; deep fences all round to answer the thin air"
 }
 },
@@ -3481,8 +4569,24 @@
 "capacity": 3100,
 "note": "first grandstand park: at Huntingdon Avenue and Barclay Street; a short left line behind a tall board fence, and grass left long for the bunt",
 "dims": {
-"lines": [310,355,400,420,410,375,345],
-"walls": [14,12,10,10,8,8,8],
+"lines": [
+310,
+355,
+400,
+420,
+410,
+375,
+345
+],
+"walls": [
+14,
+12,
+10,
+10,
+8,
+8,
+8
+],
 "quirk": "at Huntingdon Avenue and Barclay Street; a short left line behind a tall board fence, and grass left long for the bunt"
 }
 },
@@ -3500,8 +4604,24 @@
 "capacity": 20300,
 "note": "steel and concrete: against the wooded slope of Druid Hill; a stone retaining wall holds back the hill behind a short left field",
 "dims": {
-"lines": [315,355,400,430,410,370,335],
-"walls": [16,16,12,10,8,8,8],
+"lines": [
+315,
+355,
+400,
+430,
+410,
+370,
+335
+],
+"walls": [
+16,
+16,
+12,
+10,
+8,
+8,
+8
+],
 "quirk": "against the wooded slope of Druid Hill; a stone retaining wall holds back the hill behind a short left field"
 }
 },
@@ -3573,8 +4693,24 @@
 "capacity": 3700,
 "note": "first grandstand park: in the Bella Vista district above the lake shore; the hot wind off Lake Maracaibo carries fly balls to left",
 "dims": {
-"lines": [335,375,410,425,405,370,330],
-"walls": [8,8,8,8,8,8,8],
+"lines": [
+335,
+375,
+410,
+425,
+405,
+370,
+330
+],
+"walls": [
+8,
+8,
+8,
+8,
+8,
+8,
+8
+],
 "quirk": "in the Bella Vista district above the lake shore; the hot wind off Lake Maracaibo carries fly balls to left"
 }
 },
@@ -3592,8 +4728,24 @@
 "capacity": 23200,
 "note": "steel and concrete: on the lakefront at El Milagro; the afternoon wind off Lake Maracaibo blows in from right",
 "dims": {
-"lines": [330,365,400,425,400,365,330],
-"walls": [8,8,8,8,8,8,8],
+"lines": [
+330,
+365,
+400,
+425,
+400,
+365,
+330
+],
+"walls": [
+8,
+8,
+8,
+8,
+8,
+8,
+8
+],
 "quirk": "on the lakefront at El Milagro; the afternoon wind off Lake Maracaibo blows in from right"
 }
 },
@@ -3651,8 +4803,24 @@
 "capacity": 4000,
 "note": "first grandstand park: beside the new Cuauhtemoc brewery under the Cerro de la Silla; dry air and a fair, even fence make it a hitters' park",
 "dims": {
-"lines": [325,360,400,422,398,358,320],
-"walls": [8,8,8,8,8,8,8],
+"lines": [
+325,
+360,
+400,
+422,
+398,
+358,
+320
+],
+"walls": [
+8,
+8,
+8,
+8,
+8,
+8,
+8
+],
 "quirk": "beside the new Cuauhtemoc brewery under the Cerro de la Silla; dry air and a fair, even fence make it a hitters' park"
 }
 },
@@ -3670,8 +4838,24 @@
 "capacity": 26800,
 "note": "steel and concrete: below the Bishop's Palace on Obispado hill; the slope behind left field is held back by a high stone wall",
 "dims": {
-"lines": [330,365,400,430,405,370,335],
-"walls": [12,12,10,8,8,8,8],
+"lines": [
+330,
+365,
+400,
+430,
+405,
+370,
+335
+],
+"walls": [
+12,
+12,
+10,
+8,
+8,
+8,
+8
+],
 "quirk": "below the Bishop's Palace on Obispado hill; the slope behind left field is held back by a high stone wall"
 }
 },
@@ -3736,8 +4920,24 @@
 "capacity": 3800,
 "note": "first grandstand park: at Eighth and Harrison; the cold wind off the bay knocks down fly balls, and right field is short",
 "dims": {
-"lines": [320,365,400,420,390,345,300],
-"walls": [10,10,10,10,12,14,14],
+"lines": [
+320,
+365,
+400,
+420,
+390,
+345,
+300
+],
+"walls": [
+10,
+10,
+10,
+10,
+12,
+14,
+14
+],
 "quirk": "at Eighth and Harrison; the cold wind off the bay knocks down fly balls, and right field is short"
 }
 },
@@ -3755,8 +4955,24 @@
 "capacity": 23600,
 "note": "steel and concrete: at the foot of Potrero Hill; the summer wind off Twin Peaks pushes everything toward right",
 "dims": {
-"lines": [325,365,405,425,395,350,315],
-"walls": [12,12,10,10,10,14,14],
+"lines": [
+325,
+365,
+405,
+425,
+395,
+350,
+315
+],
+"walls": [
+12,
+12,
+10,
+10,
+10,
+14,
+14
+],
 "quirk": "at the foot of Potrero Hill; the summer wind off Twin Peaks pushes everything toward right"
 }
 },
@@ -3814,8 +5030,24 @@
 "capacity": 3600,
 "note": "first grandstand park: on Toronto Island, reached by ferry; the wind off the lake blows in from right field",
 "dims": {
-"lines": [325,365,400,415,395,360,320],
-"walls": [10,10,10,10,10,10,10],
+"lines": [
+325,
+365,
+400,
+415,
+395,
+360,
+320
+],
+"walls": [
+10,
+10,
+10,
+10,
+10,
+10,
+10
+],
 "quirk": "on Toronto Island, reached by ferry; the wind off the lake blows in from right field"
 }
 },
@@ -3840,8 +5072,24 @@
 "capacity": 24900,
 "note": "steel and concrete: on the flats of the Don Valley; a steep bank behind right field, and lake fog on spring nights",
 "dims": {
-"lines": [340,375,410,445,405,355,315],
-"walls": [8,8,8,8,10,14,14],
+"lines": [
+340,
+375,
+410,
+445,
+405,
+355,
+315
+],
+"walls": [
+8,
+8,
+8,
+8,
+10,
+14,
+14
+],
 "quirk": "on the flats of the Don Valley; a steep bank behind right field, and lake fog on spring nights"
 }
 },
@@ -3906,8 +5154,24 @@
 "capacity": 3500,
 "note": "first grandstand park: on West Broad Street by the streetcar barns; a short left field against the car barn wall",
 "dims": {
-"lines": [300,350,400,420,400,365,330],
-"walls": [16,12,8,8,8,8,8],
+"lines": [
+300,
+350,
+400,
+420,
+400,
+365,
+330
+],
+"walls": [
+16,
+12,
+8,
+8,
+8,
+8,
+8
+],
 "quirk": "on West Broad Street by the streetcar barns; a short left field against the car barn wall"
 }
 },
@@ -3918,8 +5182,24 @@
 "capacity": 23400,
 "note": "steel and concrete: out on the Boulevard by the railway cut; a taller right field wall keeps balls off the tracks",
 "dims": {
-"lines": [345,380,415,440,400,355,325],
-"walls": [9,9,9,9,12,12,12],
+"lines": [
+345,
+380,
+415,
+440,
+400,
+355,
+325
+],
+"walls": [
+9,
+9,
+9,
+9,
+12,
+12,
+12
+],
 "quirk": "out on the Boulevard by the railway cut; a taller right field wall keeps balls off the tracks"
 }
 },
@@ -3984,8 +5264,24 @@
 "capacity": 3500,
 "note": "first grandstand park: by the old Al-Bidda fort on the bay shore; a hard coral-sand field and long fences",
 "dims": {
-"lines": [340,385,415,435,415,385,340],
-"walls": [6,6,6,6,6,6,6],
+"lines": [
+340,
+385,
+415,
+435,
+415,
+385,
+340
+],
+"walls": [
+6,
+6,
+6,
+6,
+6,
+6,
+6
+],
 "quirk": "by the old Al-Bidda fort on the bay shore; a hard coral-sand field and long fences"
 }
 },
@@ -4010,8 +5306,24 @@
 "capacity": 21600,
 "note": "steel and concrete: on the flats at Al-Rumaila above the bay; sand drifts against a low fence, and the shamal blows toward right",
 "dims": {
-"lines": [335,375,415,440,415,375,335],
-"walls": [6,6,6,6,6,6,6],
+"lines": [
+335,
+375,
+415,
+440,
+415,
+375,
+335
+],
+"walls": [
+6,
+6,
+6,
+6,
+6,
+6,
+6
+],
 "quirk": "on the flats at Al-Rumaila above the bay; sand drifts against a low fence, and the shamal blows toward right"
 }
 },
@@ -4069,8 +5381,24 @@
 "capacity": 3300,
 "note": "first grandstand park: squeezed into one block of the new Eixample grid, with stone walls of the surrounding houses all the way round",
 "dims": {
-"lines": [302,328,372,398,366,332,306],
-"walls": [14,14,14,14,14,14,14],
+"lines": [
+302,
+328,
+372,
+398,
+366,
+332,
+306
+],
+"walls": [
+14,
+14,
+14,
+14,
+14,
+14,
+14
+],
 "quirk": "squeezed into one block of the new Eixample grid, with stone walls of the surrounding houses all the way round"
 }
 },
@@ -4095,8 +5423,24 @@
 "capacity": 21100,
 "note": "steel and concrete: cut into the hillside at Guinardó; the bank behind left field is walled in stone, and the sea shows over right",
 "dims": {
-"lines": [315,350,390,415,400,365,335],
-"walls": [16,16,12,10,10,10,10],
+"lines": [
+315,
+350,
+390,
+415,
+400,
+365,
+335
+],
+"walls": [
+16,
+16,
+12,
+10,
+10,
+10,
+10
+],
 "quirk": "cut into the hillside at Guinardó; the bank behind left field is walled in stone, and the sea shows over right"
 }
 },
@@ -4147,8 +5491,24 @@
 "capacity": 3400,
 "note": "first grandstand park: on the Padang between the cricket club and the sea; a low rope-and-board fence round a cricket-square outfield",
 "dims": {
-"lines": [350,385,405,415,405,385,350],
-"walls": [4,4,4,4,4,4,4],
+"lines": [
+350,
+385,
+405,
+415,
+405,
+385,
+350
+],
+"walls": [
+4,
+4,
+4,
+4,
+4,
+4,
+4
+],
 "quirk": "on the Padang between the cricket club and the sea; a low rope-and-board fence round a cricket-square outfield"
 }
 },
@@ -4159,8 +5519,24 @@
 "capacity": 22400,
 "note": "steel and concrete: on the Balestier plain, a former sugar estate; sudden rain leaves the outfield slow most evenings",
 "dims": {
-"lines": [330,365,395,410,395,365,330],
-"walls": [8,8,8,8,8,8,8],
+"lines": [
+330,
+365,
+395,
+410,
+395,
+365,
+330
+],
+"walls": [
+8,
+8,
+8,
+8,
+8,
+8,
+8
+],
 "quirk": "on the Balestier plain, a former sugar estate; sudden rain leaves the outfield slow most evenings"
 }
 },
@@ -4218,8 +5594,24 @@
 "capacity": 3400,
 "note": "first grandstand park: laid out on a cricket oval by the Yarra: a huge outfield, low picket fence and wide foul ground",
 "dims": {
-"lines": [342,384,432,468,432,384,342],
-"walls": [4,4,4,4,4,4,4],
+"lines": [
+342,
+384,
+432,
+468,
+432,
+384,
+342
+],
+"walls": [
+4,
+4,
+4,
+4,
+4,
+4,
+4
+],
 "quirk": "laid out on a cricket oval by the Yarra: a huge outfield, low picket fence and wide foul ground"
 }
 },
@@ -4244,8 +5636,24 @@
 "capacity": 22700,
 "note": "steel and concrete: across the railway from the old Yarra Park oval at Jolimont; still a wide outfield, with a cold southerly and a sudden change of wind",
 "dims": {
-"lines": [340,380,420,450,420,380,340],
-"walls": [6,6,6,6,6,6,6],
+"lines": [
+340,
+380,
+420,
+450,
+420,
+380,
+340
+],
+"walls": [
+6,
+6,
+6,
+6,
+6,
+6,
+6
+],
 "quirk": "across the railway from the old Yarra Park oval at Jolimont; still a wide outfield, with a cold southerly and a sudden change of wind"
 }
 },
@@ -4317,8 +5725,24 @@
 "capacity": 3500,
 "note": "first grandstand park: on the river flats at Breakfast Creek: a long, low outfield that floods in the wet season",
 "dims": {
-"lines": [345,380,420,440,415,378,340],
-"walls": [4,4,6,6,6,4,4],
+"lines": [
+345,
+380,
+420,
+440,
+415,
+378,
+340
+],
+"walls": [
+4,
+4,
+6,
+6,
+6,
+4,
+4
+],
 "quirk": "on the river flats at Breakfast Creek: a long, low outfield that floods in the wet season"
 }
 },
@@ -4336,8 +5760,24 @@
 "capacity": 21800,
 "note": "steel and concrete: on the Kangaroo Point peninsula with the river on three sides; the cliffs squeeze right field short",
 "dims": {
-"lines": [350,385,410,425,395,350,310],
-"walls": [6,6,6,8,10,14,14],
+"lines": [
+350,
+385,
+410,
+425,
+395,
+350,
+310
+],
+"walls": [
+6,
+6,
+6,
+8,
+10,
+14,
+14
+],
 "quirk": "on the Kangaroo Point peninsula with the river on three sides; the cliffs squeeze right field short"
 }
 },
@@ -4388,8 +5828,24 @@
 "capacity": 3700,
 "note": "first grandstand park: on the Esplanade maidan beside the Fort's cricket pitches; monsoon-soaked turf and a deep, square outfield",
 "dims": {
-"lines": [330,370,405,420,405,370,330],
-"walls": [4,4,4,4,4,4,4],
+"lines": [
+330,
+370,
+405,
+420,
+405,
+370,
+330
+],
+"walls": [
+4,
+4,
+4,
+4,
+4,
+4,
+4
+],
 "quirk": "on the Esplanade maidan beside the Fort's cricket pitches; monsoon-soaked turf and a deep, square outfield"
 }
 },
@@ -4407,8 +5863,24 @@
 "capacity": 25400,
 "note": "steel and concrete: among the new garden streets of Dadar; palms ring the outfield, and the sea breeze blows in every afternoon",
 "dims": {
-"lines": [335,375,405,415,405,375,335],
-"walls": [8,8,8,8,8,8,8],
+"lines": [
+335,
+375,
+405,
+415,
+405,
+375,
+335
+],
+"walls": [
+8,
+8,
+8,
+8,
+8,
+8,
+8
+],
 "quirk": "among the new garden streets of Dadar; palms ring the outfield, and the sea breeze blows in every afternoon"
 }
 },
@@ -4466,8 +5938,24 @@
 "capacity": 4200,
 "note": "first grandstand park: inside the old city wall by the Taedong Gate; the stone wall itself stands behind right field",
 "dims": {
-"lines": [335,375,415,440,410,365,330],
-"walls": [8,8,8,8,8,11,11],
+"lines": [
+335,
+375,
+415,
+440,
+410,
+365,
+330
+],
+"walls": [
+8,
+8,
+8,
+8,
+8,
+11,
+11
+],
 "quirk": "inside the old city wall by the Taedong Gate; the stone wall itself stands behind right field"
 }
 },
@@ -4492,8 +5980,24 @@
 "capacity": 26300,
 "note": "steel and concrete: at the foot of Moran Hill by the Taedong; willow trees along the river and a cold, dry spring",
 "dims": {
-"lines": [330,370,410,435,410,370,330],
-"walls": [12,12,10,8,10,12,12],
+"lines": [
+330,
+370,
+410,
+435,
+410,
+370,
+330
+],
+"walls": [
+12,
+12,
+10,
+8,
+10,
+12,
+12
+],
 "quirk": "at the foot of Moran Hill by the Taedong; willow trees along the river and a cold, dry spring"
 }
 },
@@ -4551,8 +6055,24 @@
 "capacity": 3900,
 "note": "first grandstand park: by the sea at Faliro, at the end of the steam railway; the afternoon breeze off the gulf blows in from center",
 "dims": {
-"lines": [335,365,395,415,400,375,345],
-"walls": [7,7,7,7,7,7,7],
+"lines": [
+335,
+365,
+395,
+415,
+400,
+375,
+345
+],
+"walls": [
+7,
+7,
+7,
+7,
+7,
+7,
+7
+],
 "quirk": "by the sea at Faliro, at the end of the steam railway; the afternoon breeze off the gulf blows in from center"
 }
 },
@@ -4563,8 +6083,24 @@
 "capacity": 25400,
 "note": "steel and concrete: at Goudi under Mount Hymettus; bright, dry afternoons and a hard, quick outfield",
 "dims": {
-"lines": [345,380,415,440,415,380,345],
-"walls": [8,8,8,8,8,8,8],
+"lines": [
+345,
+380,
+415,
+440,
+415,
+380,
+345
+],
+"walls": [
+8,
+8,
+8,
+8,
+8,
+8,
+8
+],
 "quirk": "at Goudi under Mount Hymettus; bright, dry afternoons and a hard, quick outfield"
 }
 },
@@ -4622,8 +6158,24 @@
 "capacity": 3600,
 "note": "first grandstand park: at the Belle Vue pleasure gardens; an even, tidy oval, with fireworks over the lake after Saturday games",
 "dims": {
-"lines": [330,360,390,400,390,360,330],
-"walls": [7,7,7,7,7,7,7],
+"lines": [
+330,
+360,
+390,
+400,
+390,
+360,
+330
+],
+"walls": [
+7,
+7,
+7,
+7,
+7,
+7,
+7
+],
 "quirk": "at the Belle Vue pleasure gardens; an even, tidy oval, with fireworks over the lake after Saturday games"
 }
 },
@@ -4648,8 +6200,24 @@
 "capacity": 23400,
 "note": "steel and concrete: among the mill terraces of Moss Side; brick walls all the way round, soft turf and low cloud",
 "dims": {
-"lines": [325,360,395,420,400,365,330],
-"walls": [12,12,12,12,12,12,12],
+"lines": [
+325,
+360,
+395,
+420,
+400,
+365,
+330
+],
+"walls": [
+12,
+12,
+12,
+12,
+12,
+12,
+12
+],
 "quirk": "among the mill terraces of Moss Side; brick walls all the way round, soft turf and low cloud"
 }
 },
@@ -4707,8 +6275,24 @@
 "capacity": 3500,
 "note": "first grandstand park: on the trotting track by the old central station; the curve of the track pulls right field in and leaves left long",
 "dims": {
-"lines": [350,385,420,440,405,360,325],
-"walls": [7,7,7,7,7,9,9],
+"lines": [
+350,
+385,
+420,
+440,
+405,
+360,
+325
+],
+"walls": [
+7,
+7,
+7,
+7,
+7,
+9,
+9
+],
 "quirk": "on the trotting track by the old central station; the curve of the track pulls right field in and leaves left long"
 }
 },
@@ -4719,8 +6303,24 @@
 "capacity": 19500,
 "note": "steel and concrete: by the Arena in the Parco Sempione; a wide foul ground left from the old exhibition site",
 "dims": {
-"lines": [345,375,405,425,400,370,340],
-"walls": [8,8,8,8,8,8,8],
+"lines": [
+345,
+375,
+405,
+425,
+400,
+370,
+340
+],
+"walls": [
+8,
+8,
+8,
+8,
+8,
+8,
+8
+],
 "quirk": "by the Arena in the Parco Sempione; a wide foul ground left from the old exhibition site"
 }
 },
@@ -4792,8 +6392,24 @@
 "capacity": 3500,
 "note": "first grandstand park: a city sports ground on Jones's Road by the Royal Canal; the canal bank behind left field rises steep and high",
 "dims": {
-"lines": [305,330,380,415,385,345,320],
-"walls": [16,16,12,8,8,8,8],
+"lines": [
+305,
+330,
+380,
+415,
+385,
+345,
+320
+],
+"walls": [
+16,
+16,
+12,
+8,
+8,
+8,
+8
+],
 "quirk": "a city sports ground on Jones's Road by the Royal Canal; the canal bank behind left field rises steep and high"
 }
 },
@@ -4818,8 +6434,24 @@
 "capacity": 20200,
 "note": "steel and concrete: by the Dodder at Ballsbridge, beside the show grounds; soft wet turf and a cold wind from the bay",
 "dims": {
-"lines": [325,355,390,420,400,370,340],
-"walls": [10,10,10,10,8,8,8],
+"lines": [
+325,
+355,
+390,
+420,
+400,
+370,
+340
+],
+"walls": [
+10,
+10,
+10,
+10,
+8,
+8,
+8
+],
 "quirk": "by the Dodder at Ballsbridge, beside the show grounds; soft wet turf and a cold wind from the bay"
 }
 },
@@ -4891,8 +6523,24 @@
 "capacity": 3400,
 "note": "first grandstand park: on the old Lillie Bridge athletics ground by the West London Railway; the cinder track left a deep, lopsided oval outfield",
 "dims": {
-"lines": [318,356,412,455,425,388,352],
-"walls": [12,12,8,8,6,6,6],
+"lines": [
+318,
+356,
+412,
+455,
+425,
+388,
+352
+],
+"walls": [
+12,
+12,
+8,
+8,
+6,
+6,
+6
+],
 "quirk": "on the old Lillie Bridge athletics ground by the West London Railway; the cinder track left a deep, lopsided oval outfield"
 }
 },
@@ -5032,8 +6680,24 @@
 "capacity": 3900,
 "note": "first grandstand park: on a corner of the vast Koningsplein field in Batavia: a low bamboo rail all round and room to run in left",
 "dims": {
-"lines": [350,390,430,450,410,370,330],
-"walls": [3,3,3,5,5,5,5],
+"lines": [
+350,
+390,
+430,
+450,
+410,
+370,
+330
+],
+"walls": [
+3,
+3,
+3,
+5,
+5,
+5,
+5
+],
 "quirk": "on a corner of the vast Koningsplein field in Batavia: a low bamboo rail all round and room to run in left"
 }
 },
@@ -5140,8 +6804,24 @@
 "capacity": 23700,
 "note": "steel and concrete: on the racecourse meadows at Sa Pathum, ringed by canals; a wet, slow outfield in the rains",
 "dims": {
-"lines": [325,360,395,415,395,360,325],
-"walls": [7,7,7,7,7,7,7],
+"lines": [
+325,
+360,
+395,
+415,
+395,
+360,
+325
+],
+"walls": [
+7,
+7,
+7,
+7,
+7,
+7,
+7
+],
 "quirk": "on the racecourse meadows at Sa Pathum, ringed by canals; a wet, slow outfield in the rains"
 }
 },
@@ -5199,8 +6879,24 @@
 "capacity": 3700,
 "note": "first grandstand park: on Green Point Common below Signal Hill; the south-easter blows fly balls out to left",
 "dims": {
-"lines": [320,348,396,420,398,360,330],
-"walls": [8,8,8,8,10,10,10],
+"lines": [
+320,
+348,
+396,
+420,
+398,
+360,
+330
+],
+"walls": [
+8,
+8,
+8,
+8,
+10,
+10,
+10
+],
 "quirk": "on Green Point Common below Signal Hill; the south-easter blows fly balls out to left"
 }
 },
@@ -5218,8 +6914,24 @@
 "capacity": 23100,
 "note": "steel and concrete: under Devil's Peak at Rondebosch; the summer south-easter blows hard across the field from right to left",
 "dims": {
-"lines": [345,380,405,425,405,365,330],
-"walls": [6,6,6,8,10,10,10],
+"lines": [
+345,
+380,
+405,
+425,
+405,
+365,
+330
+],
+"walls": [
+6,
+6,
+6,
+8,
+10,
+10,
+10
+],
 "quirk": "under Devil's Peak at Rondebosch; the summer south-easter blows hard across the field from right to left"
 }
 },
@@ -5270,8 +6982,24 @@
 "capacity": 3800,
 "note": "first grandstand park: on the Victoriaborg flats by the Christiansborg road; the breeze off the Gulf of Guinea blows in toward the plate",
 "dims": {
-"lines": [335,375,405,425,400,370,330],
-"walls": [6,6,6,6,6,6,6],
+"lines": [
+335,
+375,
+405,
+425,
+400,
+370,
+330
+],
+"walls": [
+6,
+6,
+6,
+6,
+6,
+6,
+6
+],
 "quirk": "on the Victoriaborg flats by the Christiansborg road; the breeze off the Gulf of Guinea blows in toward the plate"
 }
 },
@@ -5343,8 +7071,24 @@
 "capacity": 3100,
 "note": "first grandstand park: in the Campo Grande gardens on the city's northern edge; rows of trees make a deep, oddly angled left-center",
 "dims": {
-"lines": [338,372,430,445,400,366,336],
-"walls": [8,8,12,8,8,6,6],
+"lines": [
+338,
+372,
+430,
+445,
+400,
+366,
+336
+],
+"walls": [
+8,
+8,
+12,
+8,
+8,
+6,
+6
+],
 "quirk": "in the Campo Grande gardens on the city's northern edge; rows of trees make a deep, oddly angled left-center"
 }
 },
@@ -5362,8 +7106,24 @@
 "capacity": 20200,
 "note": "steel and concrete: on the Ajuda hill above the Tagus; the palace wall closes off left, and the river wind cools every evening",
 "dims": {
-"lines": [325,360,400,430,410,375,340],
-"walls": [12,12,10,8,8,8,8],
+"lines": [
+325,
+360,
+400,
+430,
+410,
+375,
+340
+],
+"walls": [
+12,
+12,
+10,
+8,
+8,
+8,
+8
+],
 "quirk": "on the Ajuda hill above the Tagus; the palace wall closes off left, and the river wind cools every evening"
 }
 },
@@ -5421,8 +7181,24 @@
 "capacity": 4400,
 "note": "first grandstand park: on the Choryang hillside above the harbor; a tight field where the sea wind pushes flies back toward the plate",
 "dims": {
-"lines": [320,355,390,400,385,350,315],
-"walls": [10,10,8,8,8,10,10],
+"lines": [
+320,
+355,
+390,
+400,
+385,
+350,
+315
+],
+"walls": [
+10,
+10,
+8,
+8,
+8,
+10,
+10
+],
 "quirk": "on the Choryang hillside above the harbor; a tight field where the sea wind pushes flies back toward the plate"
 }
 },
@@ -5501,8 +7277,24 @@
 "capacity": 3800,
 "note": "first grandstand park: by the Shinbashi railway yards where Japan's first club played; a tall wall against the rail embankment in short left",
 "dims": {
-"lines": [300,345,390,410,385,350,325],
-"walls": [16,14,10,8,8,8,8],
+"lines": [
+300,
+345,
+390,
+410,
+385,
+350,
+325
+],
+"walls": [
+16,
+14,
+10,
+8,
+8,
+8,
+8
+],
 "quirk": "by the Shinbashi railway yards where Japan's first club played; a tall wall against the rail embankment in short left"
 }
 },
@@ -5520,8 +7312,24 @@
 "capacity": 23200,
 "note": "steel and concrete: on the Ueno hill by Shinobazu pond; a tight, tall-walled park with cherry trees over the left-field seats",
 "dims": {
-"lines": [325,360,395,415,395,360,325],
-"walls": [12,12,10,10,10,12,12],
+"lines": [
+325,
+360,
+395,
+415,
+395,
+360,
+325
+],
+"walls": [
+12,
+12,
+10,
+10,
+10,
+12,
+12
+],
 "quirk": "on the Ueno hill by Shinobazu pond; a tight, tall-walled park with cherry trees over the left-field seats"
 }
 },
@@ -5579,8 +7387,24 @@
 "capacity": 3700,
 "note": "first grandstand park: on the salt flats below the Qasr al-Hosn watchtower; a hard, flat field open to the sea wind",
 "dims": {
-"lines": [340,380,410,430,410,380,340],
-"walls": [6,6,6,6,6,6,6],
+"lines": [
+340,
+380,
+410,
+430,
+410,
+380,
+340
+],
+"walls": [
+6,
+6,
+6,
+6,
+6,
+6,
+6
+],
 "quirk": "on the salt flats below the Qasr al-Hosn watchtower; a hard, flat field open to the sea wind"
 }
 },
@@ -5645,8 +7469,24 @@
 "capacity": 3800,
 "note": "first grandstand park: beside the Hardau cycling track; the banked track leaves the corners short and the center deep",
 "dims": {
-"lines": [320,355,395,425,405,365,330],
-"walls": [10,10,8,8,8,10,10],
+"lines": [
+320,
+355,
+395,
+425,
+405,
+365,
+330
+],
+"walls": [
+10,
+10,
+8,
+8,
+8,
+10,
+10
+],
 "quirk": "beside the Hardau cycling track; the banked track leaves the corners short and the center deep"
 }
 },
@@ -5657,8 +7497,24 @@
 "capacity": 25500,
 "note": "steel and concrete: on the Sihlfeld west of the old town; thin hill air helps the ball, and the Uetliberg stands over left field",
 "dims": {
-"lines": [335,370,405,425,400,360,325],
-"walls": [9,9,9,9,9,9,9],
+"lines": [
+335,
+370,
+405,
+425,
+400,
+360,
+325
+],
+"walls": [
+9,
+9,
+9,
+9,
+9,
+9,
+9
+],
 "quirk": "on the Sihlfeld west of the old town; thin hill air helps the ball, and the Uetliberg stands over left field"
 }
 },
@@ -5730,8 +7586,24 @@
 "capacity": 4100,
 "note": "first grandstand park: on the common beside the tram sheds; a picket fence round a wide cricket oval",
 "dims": {
-"lines": [345,380,410,425,410,380,345],
-"walls": [4,4,4,4,4,4,4],
+"lines": [
+345,
+380,
+410,
+425,
+410,
+380,
+345
+],
+"walls": [
+4,
+4,
+4,
+4,
+4,
+4,
+4
+],
 "quirk": "on the common beside the tram sheds; a picket fence round a wide cricket oval"
 }
 },
@@ -5742,8 +7614,24 @@
 "capacity": 27900,
 "note": "steel and concrete: on reclaimed land at Rushcutters Bay; a low fence and a deep center open to the harbour wind",
 "dims": {
-"lines": [325,365,410,440,410,365,325],
-"walls": [6,6,6,6,6,6,6],
+"lines": [
+325,
+365,
+410,
+440,
+410,
+365,
+325
+],
+"walls": [
+6,
+6,
+6,
+6,
+6,
+6,
+6
+],
 "quirk": "on reclaimed land at Rushcutters Bay; a low fence and a deep center open to the harbour wind"
 }
 },
@@ -5808,8 +7696,24 @@
 "capacity": 3100,
 "note": "first grandstand park: on the Hongkew recreation ground north of Soochow Creek; the creek embankment makes a close, high left field",
 "dims": {
-"lines": [304,332,385,418,392,360,334],
-"walls": [24,22,12,9,9,9,9],
+"lines": [
+304,
+332,
+385,
+418,
+392,
+360,
+334
+],
+"walls": [
+24,
+22,
+12,
+9,
+9,
+9,
+9
+],
 "quirk": "on the Hongkew recreation ground north of Soochow Creek; the creek embankment makes a close, high left field"
 }
 },
@@ -5827,8 +7731,24 @@
 "capacity": 22700,
 "note": "steel and concrete: out at Kiangwan beside the racecourse; a wide, flat field with room for carriages along the foul lines",
 "dims": {
-"lines": [345,380,410,430,410,380,345],
-"walls": [7,7,7,7,7,7,7],
+"lines": [
+345,
+380,
+410,
+430,
+410,
+380,
+345
+],
+"walls": [
+7,
+7,
+7,
+7,
+7,
+7,
+7
+],
 "quirk": "out at Kiangwan beside the racecourse; a wide, flat field with room for carriages along the foul lines"
 }
 },
@@ -5914,8 +7834,24 @@
 "capacity": 21800,
 "note": "steel and concrete: on the Sendling fields south of the old town; the Föhn wind off the Alps can carry a fly ball out to left",
 "dims": {
-"lines": [340,380,410,430,400,360,325],
-"walls": [8,8,8,8,10,10,10],
+"lines": [
+340,
+380,
+410,
+430,
+400,
+360,
+325
+],
+"walls": [
+8,
+8,
+8,
+8,
+10,
+10,
+10
+],
 "quirk": "on the Sendling fields south of the old town; the Föhn wind off the Alps can carry a fly ball out to left"
 }
 },
@@ -5987,8 +7923,24 @@
 "capacity": 3800,
 "note": "first grandstand park: on a terrace above the mouth of the Douro; the Atlantic wind blows in from left and knocks fly balls down",
 "dims": {
-"lines": [325,365,405,430,420,385,350],
-"walls": [9,9,7,7,7,7,7],
+"lines": [
+325,
+365,
+405,
+430,
+420,
+385,
+350
+],
+"walls": [
+9,
+9,
+7,
+7,
+7,
+7,
+7
+],
 "quirk": "on a terrace above the mouth of the Douro; the Atlantic wind blows in from left and knocks fly balls down"
 }
 },
@@ -6060,8 +8012,24 @@
 "capacity": 3900,
 "note": "first grandstand park: inside the new cycle track by the Bois de Boulogne; the banked track wraps the outfield and cuts the corners short",
 "dims": {
-"lines": [320,360,400,425,400,360,320],
-"walls": [10,10,10,10,10,10,10],
+"lines": [
+320,
+360,
+400,
+425,
+400,
+360,
+320
+],
+"walls": [
+10,
+10,
+10,
+10,
+10,
+10,
+10
+],
 "quirk": "inside the new cycle track by the Bois de Boulogne; the banked track wraps the outfield and cuts the corners short"
 }
 },
@@ -6072,8 +8040,24 @@
 "capacity": 24800,
 "note": "steel and concrete: at the edge of the Bois de Vincennes; a symmetrical field inside a running track",
 "dims": {
-"lines": [340,375,405,430,405,375,340],
-"walls": [7,7,7,7,7,7,7],
+"lines": [
+340,
+375,
+405,
+430,
+405,
+375,
+340
+],
+"walls": [
+7,
+7,
+7,
+7,
+7,
+7,
+7
+],
 "quirk": "at the edge of the Bois de Vincennes; a symmetrical field inside a running track"
 }
 },
@@ -6131,8 +8115,24 @@
 "capacity": 3700,
 "note": "first grandstand park: by the sea at Bagnoli, west of the city; a sandy field tucked between the railway and the beach",
 "dims": {
-"lines": [315,350,390,415,405,375,345],
-"walls": [9,9,8,8,8,8,8],
+"lines": [
+315,
+350,
+390,
+415,
+405,
+375,
+345
+],
+"walls": [
+9,
+9,
+8,
+8,
+8,
+8,
+8
+],
 "quirk": "by the sea at Bagnoli, west of the city; a sandy field tucked between the railway and the beach"
 }
 },
@@ -6211,8 +8211,24 @@
 "capacity": 3700,
 "note": "first grandstand park: on Gezira island in the Nile beside the sporting club's polo lawns; lush watered turf and a short left field by the river",
 "dims": {
-"lines": [315,360,400,420,405,375,345],
-"walls": [10,10,8,8,8,8,8],
+"lines": [
+315,
+360,
+400,
+420,
+405,
+375,
+345
+],
+"walls": [
+10,
+10,
+8,
+8,
+8,
+8,
+8
+],
 "quirk": "on Gezira island in the Nile beside the sporting club's polo lawns; lush watered turf and a short left field by the river"
 }
 },
@@ -6237,8 +8253,24 @@
 "capacity": 24100,
 "note": "steel and concrete: in the old palace gardens at Shubra; dry heat, a fast infield and acacias beyond an even fence",
 "dims": {
-"lines": [350,390,420,435,420,390,350],
-"walls": [8,8,8,8,8,8,8],
+"lines": [
+350,
+390,
+420,
+435,
+420,
+390,
+350
+],
+"walls": [
+8,
+8,
+8,
+8,
+8,
+8,
+8
+],
 "quirk": "in the old palace gardens at Shubra; dry heat, a fast infield and acacias beyond an even fence"
 }
 },
@@ -6289,8 +8321,24 @@
 "capacity": 3400,
 "note": "first grandstand park: on the Letná plain above the Vltava; the wind sweeps across the open plateau",
 "dims": {
-"lines": [330,370,405,425,405,370,330],
-"walls": [6,6,6,6,6,6,6],
+"lines": [
+330,
+370,
+405,
+425,
+405,
+370,
+330
+],
+"walls": [
+6,
+6,
+6,
+6,
+6,
+6,
+6
+],
 "quirk": "on the Letná plain above the Vltava; the wind sweeps across the open plateau"
 }
 },
@@ -6308,8 +8356,24 @@
 "capacity": 24700,
 "note": "steel and concrete: on the slope of the old royal vineyards at Vinohrady; a terrace wall runs close behind left field, and right opens out downhill",
 "dims": {
-"lines": [320,360,400,425,405,375,345],
-"walls": [12,12,10,10,8,8,8],
+"lines": [
+320,
+360,
+400,
+425,
+405,
+375,
+345
+],
+"walls": [
+12,
+12,
+10,
+10,
+8,
+8,
+8
+],
 "quirk": "on the slope of the old royal vineyards at Vinohrady; a terrace wall runs close behind left field, and right opens out downhill"
 }
 },
@@ -6374,8 +8438,24 @@
 "capacity": 4300,
 "note": "first grandstand park: on reclaimed land by Hakata Bay: the old sea wall makes a short, tall left field",
 "dims": {
-"lines": [286,314,378,418,396,352,330],
-"walls": [20,20,10,8,8,8,8],
+"lines": [
+286,
+314,
+378,
+418,
+396,
+352,
+330
+],
+"walls": [
+20,
+20,
+10,
+8,
+8,
+8,
+8
+],
 "quirk": "on reclaimed land by Hakata Bay: the old sea wall makes a short, tall left field"
 }
 },
@@ -6400,8 +8480,24 @@
 "capacity": 23900,
 "note": "steel and concrete: among the pines at Nishijin near the old Mongol wall; a steady wind off Hakata Bay holds up flies to left",
 "dims": {
-"lines": [335,370,395,415,395,370,335],
-"walls": [10,10,10,8,10,10,10],
+"lines": [
+335,
+370,
+395,
+415,
+395,
+370,
+335
+],
+"walls": [
+10,
+10,
+10,
+8,
+10,
+10,
+10
+],
 "quirk": "among the pines at Nishijin near the old Mongol wall; a steady wind off Hakata Bay holds up flies to left"
 }
 },
@@ -6473,8 +8569,24 @@
 "capacity": 3900,
 "note": "first grandstand park: on the Shindagha spit at the mouth of the Creek; dhows ride at anchor beyond left field",
 "dims": {
-"lines": [320,360,400,420,410,375,345],
-"walls": [10,8,8,8,8,8,8],
+"lines": [
+320,
+360,
+400,
+420,
+410,
+375,
+345
+],
+"walls": [
+10,
+8,
+8,
+8,
+8,
+8,
+8
+],
 "quirk": "on the Shindagha spit at the mouth of the Creek; dhows ride at anchor beyond left field"
 }
 },
@@ -6492,8 +8604,24 @@
 "capacity": 27700,
 "note": "steel and concrete: across the Creek at Deira; hard, sandy ground, a low rail fence and triples to every corner",
 "dims": {
-"lines": [350,390,415,425,415,390,350],
-"walls": [6,6,6,6,6,6,6],
+"lines": [
+350,
+390,
+415,
+425,
+415,
+390,
+350
+],
+"walls": [
+6,
+6,
+6,
+6,
+6,
+6,
+6
+],
 "quirk": "across the Creek at Deira; hard, sandy ground, a low rail fence and triples to every corner"
 }
 },
@@ -6558,8 +8686,24 @@
 "capacity": 3900,
 "note": "first grandstand park: on the Domain cricket ground inside an old volcanic crater: banked earth all round a wide, round outfield",
 "dims": {
-"lines": [340,370,410,430,410,370,340],
-"walls": [10,10,10,10,10,10,10],
+"lines": [
+340,
+370,
+410,
+430,
+410,
+370,
+340
+],
+"walls": [
+10,
+10,
+10,
+10,
+10,
+10,
+10
+],
 "quirk": "on the Domain cricket ground inside an old volcanic crater: banked earth all round a wide, round outfield"
 }
 },
@@ -6631,8 +8775,24 @@
 "capacity": 3900,
 "note": "first grandstand park: by the tea warehouses of Dadaocheng on the Tamsui; a brick warehouse wall forms a close, tall right field",
 "dims": {
-"lines": [330,360,405,425,370,310,285],
-"walls": [8,8,8,10,16,24,24],
+"lines": [
+330,
+360,
+405,
+425,
+370,
+310,
+285
+],
+"walls": [
+8,
+8,
+8,
+10,
+16,
+24,
+24
+],
 "quirk": "by the tea warehouses of Dadaocheng on the Tamsui; a brick warehouse wall forms a close, tall right field"
 }
 },
@@ -6657,8 +8817,24 @@
 "capacity": 24800,
 "note": "steel and concrete: below Yuanshan hill by the Keelung River; summer typhoon rain, heavy air and an even fence",
 "dims": {
-"lines": [340,375,400,420,400,375,340],
-"walls": [8,8,8,8,8,8,8],
+"lines": [
+340,
+375,
+400,
+420,
+400,
+375,
+340
+],
+"walls": [
+8,
+8,
+8,
+8,
+8,
+8,
+8
+],
 "quirk": "below Yuanshan hill by the Keelung River; summer typhoon rain, heavy air and an even fence"
 }
 },
@@ -6723,8 +8899,24 @@
 "capacity": 4100,
 "note": "first grandstand park: a wooden grandstand on reclaimed polder by the Middenweg; soft wet turf and a canal behind a short right field",
 "dims": {
-"lines": [345,380,405,420,390,355,305],
-"walls": [6,6,6,6,8,10,12],
+"lines": [
+345,
+380,
+405,
+420,
+390,
+355,
+305
+],
+"walls": [
+6,
+6,
+6,
+6,
+8,
+10,
+12
+],
 "quirk": "a wooden grandstand on reclaimed polder by the Middenweg; soft wet turf and a canal behind a short right field"
 }
 },
@@ -6789,8 +8981,24 @@
 "capacity": 3400,
 "note": "first grandstand park: in the Prati meadows by the Tiber, with the dome of St. Peter's beyond left field",
 "dims": {
-"lines": [320,355,395,420,400,365,330],
-"walls": [8,8,8,8,8,8,8],
+"lines": [
+320,
+355,
+395,
+420,
+400,
+365,
+330
+],
+"walls": [
+8,
+8,
+8,
+8,
+8,
+8,
+8
+],
 "quirk": "in the Prati meadows by the Tiber, with the dome of St. Peter's beyond left field"
 }
 },
@@ -6801,8 +9009,24 @@
 "capacity": 24900,
 "note": "steel and concrete: at the foot of the Parioli hills by the Via Flaminia; a steep bank behind center holds extra standing fans",
 "dims": {
-"lines": [330,375,410,425,405,365,325],
-"walls": [8,8,8,10,10,8,8],
+"lines": [
+330,
+375,
+410,
+425,
+405,
+365,
+325
+],
+"walls": [
+8,
+8,
+8,
+10,
+10,
+8,
+8
+],
 "quirk": "at the foot of the Parioli hills by the Via Flaminia; a steep bank behind center holds extra standing fans"
 }
 },
@@ -6860,8 +9084,24 @@
 "capacity": 3700,
 "note": "first grandstand park: at the end of the Prado avenue by the sea; the mistral blows straight out to center on dry days",
 "dims": {
-"lines": [340,370,400,425,400,370,335],
-"walls": [8,8,8,8,8,8,8],
+"lines": [
+340,
+370,
+400,
+425,
+400,
+370,
+335
+],
+"walls": [
+8,
+8,
+8,
+8,
+8,
+8,
+8
+],
 "quirk": "at the end of the Prado avenue by the sea; the mistral blows straight out to center on dry days"
 }
 },
@@ -6940,8 +9180,24 @@
 "capacity": 3100,
 "note": "first grandstand park: on the parade ground south of the city; flat and windswept, with the widest outfield in Central Europe",
 "dims": {
-"lines": [350,390,430,455,430,390,350],
-"walls": [5,5,5,5,5,5,5],
+"lines": [
+350,
+390,
+430,
+455,
+430,
+390,
+350
+],
+"walls": [
+5,
+5,
+5,
+5,
+5,
+5,
+5
+],
 "quirk": "on the parade ground south of the city; flat and windswept, with the widest outfield in Central Europe"
 }
 },
@@ -6952,8 +9208,24 @@
 "capacity": 22600,
 "note": "steel and concrete: sunk into the infield of the Grunewald racecourse; a perfect, sheltered oval with no wind at field level",
 "dims": {
-"lines": [340,380,415,435,415,380,340],
-"walls": [8,8,8,8,8,8,8],
+"lines": [
+340,
+380,
+415,
+435,
+415,
+380,
+340
+],
+"walls": [
+8,
+8,
+8,
+8,
+8,
+8,
+8
+],
 "quirk": "sunk into the infield of the Grunewald racecourse; a perfect, sheltered oval with no wind at field level"
 }
 },
@@ -7004,8 +9276,24 @@
 "capacity": 3300,
 "note": "first grandstand park: in Nakajima Park beside the pond; snow on the outfield banks until April",
 "dims": {
-"lines": [335,370,400,420,400,370,335],
-"walls": [10,10,10,10,10,10,10],
+"lines": [
+335,
+370,
+400,
+420,
+400,
+370,
+335
+],
+"walls": [
+10,
+10,
+10,
+10,
+10,
+10,
+10
+],
 "quirk": "in Nakajima Park beside the pond; snow on the outfield banks until April"
 }
 },
@@ -7016,8 +9304,24 @@
 "capacity": 25000,
 "note": "steel and concrete: in the trees at the foot of Maruyama hill; cold, heavy spring air, with snow stacked past the fence into May",
 "dims": {
-"lines": [335,370,400,420,400,370,335],
-"walls": [8,8,8,8,8,8,8],
+"lines": [
+335,
+370,
+400,
+420,
+400,
+370,
+335
+],
+"walls": [
+8,
+8,
+8,
+8,
+8,
+8,
+8
+],
 "quirk": "in the trees at the foot of Maruyama hill; cold, heavy spring air, with snow stacked past the fence into May"
 }
 },
@@ -7075,8 +9379,24 @@
 "capacity": 3300,
 "note": "first grandstand park: on the old Hullyeonwon drill ground by the Dongdaemun gate; the city wall looms behind a short left field",
 "dims": {
-"lines": [320,360,400,420,400,365,330],
-"walls": [18,14,10,8,8,8,8],
+"lines": [
+320,
+360,
+400,
+420,
+400,
+365,
+330
+],
+"walls": [
+18,
+14,
+10,
+8,
+8,
+8,
+8
+],
 "quirk": "on the old Hullyeonwon drill ground by the Dongdaemun gate; the city wall looms behind a short left field"
 }
 },
@@ -7094,8 +9414,24 @@
 "capacity": 21200,
 "note": "steel and concrete: on the plain at Yongsan below Namsan; cold spring wind off the Han River blows in from center",
 "dims": {
-"lines": [330,365,400,420,400,365,330],
-"walls": [9,9,9,9,9,9,9],
+"lines": [
+330,
+365,
+400,
+420,
+400,
+365,
+330
+],
+"walls": [
+9,
+9,
+9,
+9,
+9,
+9,
+9
+],
 "quirk": "on the plain at Yongsan below Namsan; cold spring wind off the Han River blows in from center"
 }
 },
@@ -7153,8 +9489,24 @@
 "capacity": 3300,
 "note": "first grandstand park: on the dry bed of Wadi al-Batha outside the town walls; a hard sand infield and the ball carries in the dry heat",
 "dims": {
-"lines": [350,390,425,445,425,390,350],
-"walls": [6,6,6,6,6,6,6],
+"lines": [
+350,
+390,
+425,
+445,
+425,
+390,
+350
+],
+"walls": [
+6,
+6,
+6,
+6,
+6,
+6,
+6
+],
 "quirk": "on the dry bed of Wadi al-Batha outside the town walls; a hard sand infield and the ball carries in the dry heat"
 }
 },
@@ -7172,8 +9524,24 @@
 "capacity": 25400,
 "note": "steel and concrete: among the palm groves of Manfuhah south of the walls; hot dry air carries the ball, so the fences stand deep",
 "dims": {
-"lines": [345,385,420,440,420,385,345],
-"walls": [8,8,8,8,8,8,8],
+"lines": [
+345,
+385,
+420,
+440,
+420,
+385,
+345
+],
+"walls": [
+8,
+8,
+8,
+8,
+8,
+8,
+8
+],
 "quirk": "among the palm groves of Manfuhah south of the walls; hot dry air carries the ball, so the fences stand deep"
 }
 },
@@ -7238,8 +9606,24 @@
 "capacity": 3300,
 "note": "first grandstand park: on the Luneta by Manila Bay, beside the bandstand; the sunset sits right in the batter's eyes",
 "dims": {
-"lines": [325,360,395,410,390,355,320],
-"walls": [5,5,5,5,5,5,5],
+"lines": [
+325,
+360,
+395,
+410,
+390,
+355,
+320
+],
+"walls": [
+5,
+5,
+5,
+5,
+5,
+5,
+5
+],
 "quirk": "on the Luneta by Manila Bay, beside the bandstand; the sunset sits right in the batter's eyes"
 }
 },
@@ -7250,8 +9634,24 @@
 "capacity": 23900,
 "note": "steel and concrete: between the old walls of Intramuros and the bay; the sea breeze holds up fly balls to left",
 "dims": {
-"lines": [330,365,405,430,410,375,345],
-"walls": [8,8,8,8,8,8,8],
+"lines": [
+330,
+365,
+405,
+430,
+410,
+375,
+345
+],
+"walls": [
+8,
+8,
+8,
+8,
+8,
+8,
+8
+],
 "quirk": "between the old walls of Intramuros and the bay; the sea breeze holds up fly balls to left"
 }
 },
@@ -7323,8 +9723,24 @@
 "capacity": 4100,
 "note": "first grandstand park: beside the racecourse at the top of the Castellana; high, dry air off the sierra carries the ball to left",
 "dims": {
-"lines": [335,370,410,435,415,380,345],
-"walls": [7,7,7,7,7,7,7],
+"lines": [
+335,
+370,
+410,
+435,
+415,
+380,
+345
+],
+"walls": [
+7,
+7,
+7,
+7,
+7,
+7,
+7
+],
 "quirk": "beside the racecourse at the top of the Castellana; high, dry air off the sierra carries the ball to left"
 }
 },
@@ -7342,8 +9758,24 @@
 "capacity": 25300,
 "note": "steel and concrete: at the far end of the Castellana, open to the sierra; thin dry air, a high brick wall in left and a short line in right",
 "dims": {
-"lines": [325,370,410,430,400,350,315],
-"walls": [14,14,10,10,10,12,12],
+"lines": [
+325,
+370,
+410,
+430,
+400,
+350,
+315
+],
+"walls": [
+14,
+14,
+10,
+10,
+10,
+12,
+12
+],
 "quirk": "at the far end of the Castellana, open to the sierra; thin dry air, a high brick wall in left and a short line in right"
 }
 },
@@ -7415,8 +9847,24 @@
 "capacity": 3500,
 "note": "first grandstand park: on the grounds of the 1903 National Industrial Exposition at Tennoji; an even outfield on the old exhibition lawns",
 "dims": {
-"lines": [330,360,390,410,390,360,330],
-"walls": [8,8,8,8,8,8,8],
+"lines": [
+330,
+360,
+390,
+410,
+390,
+360,
+330
+],
+"walls": [
+8,
+8,
+8,
+8,
+8,
+8,
+8
+],
 "quirk": "on the grounds of the 1903 National Industrial Exposition at Tennoji; an even outfield on the old exhibition lawns"
 }
 },
@@ -7427,8 +9875,24 @@
 "capacity": 20400,
 "note": "steel and concrete: on the river bank at Sakuranomiya; cherry trees stand along the outfield fence and bloom in the first weeks of the season",
 "dims": {
-"lines": [315,355,390,410,390,355,315],
-"walls": [8,8,8,8,8,8,8],
+"lines": [
+315,
+355,
+390,
+410,
+390,
+355,
+315
+],
+"walls": [
+8,
+8,
+8,
+8,
+8,
+8,
+8
+],
 "quirk": "on the river bank at Sakuranomiya; cherry trees stand along the outfield fence and bloom in the first weeks of the season"
 }
 },
@@ -7486,8 +9950,24 @@
 "capacity": 3200,
 "note": "first grandstand park: inside the Lagos race course; the track rail sets a long, even, low outfield",
 "dims": {
-"lines": [335,370,410,430,410,370,335],
-"walls": [5,5,5,5,5,5,5],
+"lines": [
+335,
+370,
+410,
+430,
+410,
+370,
+335
+],
+"walls": [
+5,
+5,
+5,
+5,
+5,
+5,
+5
+],
 "quirk": "inside the Lagos race course; the track rail sets a long, even, low outfield"
 }
 },
@@ -7505,8 +9985,24 @@
 "capacity": 23100,
 "note": "steel and concrete: on the mainland at Yaba beside the railway line; thick coastal air and a slow infield in the rains",
 "dims": {
-"lines": [345,380,410,430,410,380,345],
-"walls": [7,7,7,7,7,7,7],
+"lines": [
+345,
+380,
+410,
+430,
+410,
+380,
+345
+],
+"walls": [
+7,
+7,
+7,
+7,
+7,
+7,
+7
+],
 "quirk": "on the mainland at Yaba beside the railway line; thick coastal air and a slow infield in the rains"
 }
 },
@@ -7571,8 +10067,24 @@
 "capacity": 3300,
 "note": "first grandstand park: on the Prater meadows beside the chestnut avenue; a wall of old trees stands in for a short, tall left-field fence",
 "dims": {
-"lines": [310,338,395,430,400,365,335],
-"walls": [30,30,12,10,10,10,10],
+"lines": [
+310,
+338,
+395,
+430,
+400,
+365,
+335
+],
+"walls": [
+30,
+30,
+12,
+10,
+10,
+10,
+10
+],
 "quirk": "on the Prater meadows beside the chestnut avenue; a wall of old trees stands in for a short, tall left-field fence"
 }
 },
@@ -7590,8 +10102,24 @@
 "capacity": 19200,
 "note": "steel and concrete: on the Simmering heath beside the gasworks; the round gas tanks look over a high right-field wall",
 "dims": {
-"lines": [320,365,405,435,395,345,310],
-"walls": [10,10,10,10,14,18,18],
+"lines": [
+320,
+365,
+405,
+435,
+395,
+345,
+310
+],
+"walls": [
+10,
+10,
+10,
+10,
+14,
+18,
+18
+],
 "quirk": "on the Simmering heath beside the gasworks; the round gas tanks look over a high right-field wall"
 }
 },
@@ -7649,8 +10177,24 @@
 "capacity": 3500,
 "note": "first grandstand park: on the high plain by the Nairobi River, before the railway came; at 5,500 feet the ball carries",
 "dims": {
-"lines": [345,385,415,435,410,380,340],
-"walls": [6,6,6,6,6,6,6],
+"lines": [
+345,
+385,
+415,
+435,
+410,
+380,
+340
+],
+"walls": [
+6,
+6,
+6,
+6,
+6,
+6,
+6
+],
 "quirk": "on the high plain by the Nairobi River, before the railway came; at 5,500 feet the ball carries"
 }
 },
@@ -7675,8 +10219,24 @@
 "capacity": 22700,
 "note": "steel and concrete: out on the Ngong Road at 5,900 feet; deep fences, since the ball flies in the thin highland air",
 "dims": {
-"lines": [355,395,430,450,430,395,355],
-"walls": [8,8,8,8,8,8,8],
+"lines": [
+355,
+395,
+430,
+450,
+430,
+395,
+355
+],
+"walls": [
+8,
+8,
+8,
+8,
+8,
+8,
+8
+],
 "quirk": "out on the Ngong Road at 5,900 feet; deep fences, since the ball flies in the thin highland air"
 }
 },
@@ -7741,8 +10301,24 @@
 "capacity": 3400,
 "note": "first grandstand park: on reclaimed land along the Swan River; the afternoon sea breeze, the Fremantle Doctor, blows in from right",
 "dims": {
-"lines": [330,370,405,420,400,365,325],
-"walls": [6,6,6,6,6,6,6],
+"lines": [
+330,
+370,
+405,
+420,
+400,
+365,
+325
+],
+"walls": [
+6,
+6,
+6,
+6,
+6,
+6,
+6
+],
 "quirk": "on reclaimed land along the Swan River; the afternoon sea breeze, the Fremantle Doctor, blows in from right"
 }
 },
@@ -7828,8 +10404,24 @@
 "capacity": 3300,
 "note": "first grandstand park: on the Wanderers' grounds by Park Station; at 5,750 feet the ball flies",
 "dims": {
-"lines": [340,380,410,430,410,380,340],
-"walls": [6,6,6,6,6,6,6],
+"lines": [
+340,
+380,
+410,
+430,
+410,
+380,
+340
+],
+"walls": [
+6,
+6,
+6,
+6,
+6,
+6,
+6
+],
 "quirk": "on the Wanderers' grounds by Park Station; at 5,750 feet the ball flies"
 }
 },
@@ -7854,8 +10446,24 @@
 "capacity": 21500,
 "note": "steel and concrete: on the Braamfontein ridge at 5,800 feet; the fences are the deepest of their day because the ball flies",
 "dims": {
-"lines": [360,400,435,460,435,400,360],
-"walls": [10,10,10,10,10,10,10],
+"lines": [
+360,
+400,
+435,
+460,
+435,
+400,
+360
+],
+"walls": [
+10,
+10,
+10,
+10,
+10,
+10,
+10
+],
 "quirk": "on the Braamfontein ridge at 5,800 feet; the fences are the deepest of their day because the ball flies"
 }
 },
@@ -7906,8 +10514,24 @@
 "capacity": 3400,
 "note": "first grandstand park: on the Prado de San Sebastián fairground beside the tobacco factory; a short left field against the factory wall",
 "dims": {
-"lines": [310,355,395,415,400,370,340],
-"walls": [14,12,10,8,8,8,8],
+"lines": [
+310,
+355,
+395,
+415,
+400,
+370,
+340
+],
+"walls": [
+14,
+12,
+10,
+8,
+8,
+8,
+8
+],
 "quirk": "on the Prado de San Sebastián fairground beside the tobacco factory; a short left field against the factory wall"
 }
 },
@@ -7918,8 +10542,24 @@
 "capacity": 22800,
 "note": "steel and concrete: on the Tablada meadows below the city; dry heat and a hard infield make it a park for line drives",
 "dims": {
-"lines": [345,385,420,440,420,385,345],
-"walls": [7,7,7,7,7,7,7],
+"lines": [
+345,
+385,
+420,
+440,
+420,
+385,
+345
+],
+"walls": [
+7,
+7,
+7,
+7,
+7,
+7,
+7
+],
 "quirk": "on the Tablada meadows below the city; dry heat and a hard infield make it a park for line drives"
 }
 },
@@ -7977,8 +10617,24 @@
 "capacity": 4300,
 "note": "first grandstand park: by the Gowanus Canal, with smoke from the factories drifting over a short right field",
 "dims": {
-"lines": [335,375,425,440,390,330,300],
-"walls": [10,10,10,10,12,13,13],
+"lines": [
+335,
+375,
+425,
+440,
+390,
+330,
+300
+],
+"walls": [
+10,
+10,
+10,
+10,
+12,
+13,
+13
+],
 "quirk": "by the Gowanus Canal, with smoke from the factories drifting over a short right field"
 }
 },
@@ -7996,8 +10652,24 @@
 "capacity": 25200,
 "note": "steel and concrete: among the new row houses of Flatbush; deep in left, with an angled eighteen-foot wall close in right",
 "dims": {
-"lines": [365,390,420,445,385,335,300],
-"walls": [10,10,10,10,18,18,18],
+"lines": [
+365,
+390,
+420,
+445,
+385,
+335,
+300
+],
+"walls": [
+10,
+10,
+10,
+10,
+18,
+18,
+18
+],
 "quirk": "among the new row houses of Flatbush; deep in left, with an angled eighteen-foot wall close in right"
 }
 },
@@ -8055,8 +10727,24 @@
 "capacity": 4000,
 "note": "first grandstand park: in the brickyards of the West End; the outfield climbs a terrace to the fence",
 "dims": {
-"lines": [360,385,400,410,400,385,360],
-"walls": [8,8,10,10,10,8,8],
+"lines": [
+360,
+385,
+400,
+410,
+400,
+385,
+360
+],
+"walls": [
+8,
+8,
+10,
+10,
+10,
+8,
+8
+],
 "quirk": "in the brickyards of the West End; the outfield climbs a terrace to the fence"
 }
 },
@@ -8074,8 +10762,24 @@
 "capacity": 22600,
 "note": "steel and concrete: on the old West End brickyard; the ground still rises to the fence in left, so fielders run uphill",
 "dims": {
-"lines": [350,385,410,425,395,365,340],
-"walls": [10,10,10,10,10,10,10],
+"lines": [
+350,
+385,
+410,
+425,
+395,
+365,
+340
+],
+"walls": [
+10,
+10,
+10,
+10,
+10,
+10,
+10
+],
 "quirk": "on the old West End brickyard; the ground still rises to the fence in left, so fielders run uphill"
 }
 },
@@ -8133,8 +10837,24 @@
 "capacity": 4200,
 "note": "first grandstand park: the old parade ground of São Cristóvão, wide and flat, with sea air that holds the ball up",
 "dims": {
-"lines": [350,385,425,450,425,385,350],
-"walls": [8,8,8,8,8,8,8],
+"lines": [
+350,
+385,
+425,
+450,
+425,
+385,
+350
+],
+"walls": [
+8,
+8,
+8,
+8,
+8,
+8,
+8
+],
 "quirk": "the old parade ground of São Cristóvão, wide and flat, with sea air that holds the ball up"
 }
 },
@@ -8152,8 +10872,24 @@
 "capacity": 23400,
 "note": "steel and concrete: under the Tijuca forest; humid mountain air, quick afternoon storms, and a hillside of standing room past right",
 "dims": {
-"lines": [345,375,405,440,415,360,320],
-"walls": [10,10,10,10,10,12,12],
+"lines": [
+345,
+375,
+405,
+440,
+415,
+360,
+320
+],
+"walls": [
+10,
+10,
+10,
+10,
+10,
+12,
+12
+],
 "quirk": "under the Tijuca forest; humid mountain air, quick afternoon storms, and a hillside of standing room past right"
 }
 },
@@ -8211,8 +10947,24 @@
 "capacity": 3700,
 "note": "first grandstand park: the Priest's Meadow at Kadikoy on the Asian shore, an open field reached by ferry",
 "dims": {
-"lines": [345,380,420,445,420,380,345],
-"walls": [7,7,7,7,7,7,7],
+"lines": [
+345,
+380,
+420,
+445,
+420,
+380,
+345
+],
+"walls": [
+7,
+7,
+7,
+7,
+7,
+7,
+7
+],
 "quirk": "the Priest's Meadow at Kadikoy on the Asian shore, an open field reached by ferry"
 }
 },
@@ -8230,8 +10982,24 @@
 "capacity": 21300,
 "note": "steel and concrete: on the shore of the Golden Horn; an old sea wall behind left, and the poyraz wind blowing in from center",
 "dims": {
-"lines": [320,355,400,440,415,375,340],
-"walls": [14,14,10,8,8,8,8],
+"lines": [
+320,
+355,
+400,
+440,
+415,
+375,
+340
+],
+"walls": [
+14,
+14,
+10,
+8,
+8,
+8,
+8
+],
 "quirk": "on the shore of the Golden Horn; an old sea wall behind left, and the poyraz wind blowing in from center"
 }
 },
@@ -8289,8 +11057,24 @@
 "capacity": 3300,
 "note": "first grandstand park: inside the racecourse, with steep green hills on three sides and the rail of the track as the fence",
 "dims": {
-"lines": [325,360,395,405,395,360,325],
-"walls": [6,6,6,6,6,6,6],
+"lines": [
+325,
+360,
+395,
+405,
+395,
+360,
+325
+],
+"walls": [
+6,
+6,
+6,
+6,
+6,
+6,
+6
+],
 "quirk": "inside the racecourse, with steep green hills on three sides and the rail of the track as the fence"
 }
 },
@@ -8355,8 +11139,24 @@
 "capacity": 3800,
 "note": "first grandstand park: on the common by the Clyde, with washing lines and a high drying-green wall in left",
 "dims": {
-"lines": [315,350,400,430,415,385,360],
-"walls": [12,10,8,8,8,8,8],
+"lines": [
+315,
+350,
+400,
+430,
+415,
+385,
+360
+],
+"walls": [
+12,
+10,
+8,
+8,
+8,
+8,
+8
+],
 "quirk": "on the common by the Clyde, with washing lines and a high drying-green wall in left"
 }
 },
@@ -8374,8 +11174,24 @@
 "capacity": 23700,
 "note": "steel and concrete: between the river and the shipyards; cranes look in over a taller left field wall",
 "dims": {
-"lines": [320,355,395,430,400,365,330],
-"walls": [14,14,10,8,8,8,8],
+"lines": [
+320,
+355,
+395,
+430,
+400,
+365,
+330
+],
+"walls": [
+14,
+14,
+10,
+8,
+8,
+8,
+8
+],
 "quirk": "between the river and the shipyards; cranes look in over a taller left field wall"
 }
 },
@@ -8433,8 +11249,24 @@
 "capacity": 4200,
 "note": "first grandstand park: a short walk from the bat works, with a short right field that rewards a pulled ball",
 "dims": {
-"lines": [340,370,405,425,395,355,320],
-"walls": [8,8,8,8,10,12,12],
+"lines": [
+340,
+370,
+405,
+425,
+395,
+355,
+320
+],
+"walls": [
+8,
+8,
+8,
+8,
+10,
+12,
+12
+],
 "quirk": "a short walk from the bat works, with a short right field that rewards a pulled ball"
 }
 },
@@ -8452,8 +11284,24 @@
 "capacity": 21400,
 "note": "steel and concrete: beside Beargrass Creek; the creek bends in behind right field, so that fence is short and high",
 "dims": {
-"lines": [350,390,420,435,385,335,305],
-"walls": [8,8,8,10,14,18,18],
+"lines": [
+350,
+390,
+420,
+435,
+385,
+335,
+305
+],
+"walls": [
+8,
+8,
+8,
+10,
+14,
+18,
+18
+],
 "quirk": "beside Beargrass Creek; the creek bends in behind right field, so that fence is short and high"
 }
 },
@@ -8504,8 +11352,24 @@
 "capacity": 3900,
 "note": "first grandstand park: beside the old foreign settlement, squeezed between the harbor and the Rokko hills, with the sea wind blowing in from left",
 "dims": {
-"lines": [320,355,390,410,400,375,345],
-"walls": [10,10,8,8,6,6,6],
+"lines": [
+320,
+355,
+390,
+410,
+400,
+375,
+345
+],
+"walls": [
+10,
+10,
+8,
+8,
+6,
+6,
+6
+],
 "quirk": "beside the old foreign settlement, squeezed between the harbor and the Rokko hills, with the sea wind blowing in from left"
 }
 },
@@ -8523,8 +11387,24 @@
 "capacity": 22200,
 "note": "steel and concrete: on the lower slopes of Mount Rokko; the mountain wind blows down over a high left-field wall toward the harbor",
 "dims": {
-"lines": [335,365,395,420,405,375,345],
-"walls": [14,14,10,8,8,8,8],
+"lines": [
+335,
+365,
+395,
+420,
+405,
+375,
+345
+],
+"walls": [
+14,
+14,
+10,
+8,
+8,
+8,
+8
+],
 "quirk": "on the lower slopes of Mount Rokko; the mountain wind blows down over a high left-field wall toward the harbor"
 }
 },
@@ -8572,7 +11452,6 @@
 }
 ]
 },
-"_how": "Planned changes to each club's ballpark, by season (open from that season; Sonny enters them in OOTP the offseason before). kind: lifer (one great park kept forever, only expanded and modernized), traditional, mover. See STADIUMS.md.",
 "513": {
 "kind": "mover",
 "events": [
@@ -8583,8 +11462,24 @@
 "capacity": 3600,
 "note": "first grandstand park: on the hill of the forts of Loreto and Guadalupe, 7,000 feet up, where fly balls carry in the thin air",
 "dims": {
-"lines": [345,385,425,445,425,385,345],
-"walls": [9,9,9,9,9,9,9],
+"lines": [
+345,
+385,
+425,
+445,
+425,
+385,
+345
+],
+"walls": [
+9,
+9,
+9,
+9,
+9,
+9,
+9
+],
 "quirk": "on the hill of the forts of Loreto and Guadalupe, 7,000 feet up, where fly balls carry in the thin air"
 }
 },
@@ -8602,8 +11497,24 @@
 "capacity": 21800,
 "note": "steel and concrete: beside the Paseo Bravo, with Popocatépetl beyond left field; thin air and a short, walled right field",
 "dims": {
-"lines": [340,375,405,430,400,355,320],
-"walls": [10,10,10,10,12,14,14],
+"lines": [
+340,
+375,
+405,
+430,
+400,
+355,
+320
+],
+"walls": [
+10,
+10,
+10,
+10,
+12,
+14,
+14
+],
 "quirk": "beside the Paseo Bravo, with Popocatépetl beyond left field; thin air and a short, walled right field"
 }
 },
@@ -8654,8 +11565,24 @@
 "capacity": 3600,
 "note": "first grandstand park: on the bank of the Turia among the orange groves, flat and soft underfoot after rain",
 "dims": {
-"lines": [330,365,400,420,405,375,340],
-"walls": [7,7,7,7,7,7,7],
+"lines": [
+330,
+365,
+400,
+420,
+405,
+375,
+340
+],
+"walls": [
+7,
+7,
+7,
+7,
+7,
+7,
+7
+],
 "quirk": "on the bank of the Turia among the orange groves, flat and soft underfoot after rain"
 }
 },
@@ -8673,8 +11600,24 @@
 "capacity": 22600,
 "note": "steel and concrete: down by the port at El Grau; sea breeze every afternoon, and orange crates stacked behind right field",
 "dims": {
-"lines": [345,380,405,425,400,365,330],
-"walls": [8,8,8,8,8,10,10],
+"lines": [
+345,
+380,
+405,
+425,
+400,
+365,
+330
+],
+"walls": [
+8,
+8,
+8,
+8,
+8,
+10,
+10
+],
 "quirk": "down by the port at El Grau; sea breeze every afternoon, and orange crates stacked behind right field"
 }
 },
@@ -8725,8 +11668,24 @@
 "capacity": 4100,
 "note": "first grandstand park: at Michigan and Ferry, with a short right field and a wind off Lake Erie that turns in the sixth inning",
 "dims": {
-"lines": [330,370,410,430,400,350,300],
-"walls": [8,8,8,8,12,14,14],
+"lines": [
+330,
+370,
+410,
+430,
+400,
+350,
+300
+],
+"walls": [
+8,
+8,
+8,
+8,
+12,
+14,
+14
+],
 "quirk": "at Michigan and Ferry, with a short right field and a wind off Lake Erie that turns in the sixth inning"
 }
 },
@@ -8744,8 +11703,24 @@
 "capacity": 22800,
 "note": "steel and concrete: fitted into the streets off Elmwood Avenue; right field is short under a high screen, and the lake wind is cold into June",
 "dims": {
-"lines": [330,370,410,440,400,345,305],
-"walls": [10,10,10,10,14,22,22],
+"lines": [
+330,
+370,
+410,
+440,
+400,
+345,
+305
+],
+"walls": [
+10,
+10,
+10,
+10,
+14,
+22,
+22
+],
 "quirk": "fitted into the streets off Elmwood Avenue; right field is short under a high screen, and the lake wind is cold into June"
 }
 },
@@ -8796,8 +11771,24 @@
 "capacity": 4100,
 "note": "first grandstand park: the Holy Ghost Field by St. Pauli, shared with the Dom fair, whose rides stand beyond the outfield",
 "dims": {
-"lines": [340,375,410,430,410,375,340],
-"walls": [8,8,8,8,8,8,8],
+"lines": [
+340,
+375,
+410,
+430,
+410,
+375,
+340
+],
+"walls": [
+8,
+8,
+8,
+8,
+8,
+8,
+8
+],
 "quirk": "the Holy Ghost Field by St. Pauli, shared with the Dom fair, whose rides stand beyond the outfield"
 }
 },
@@ -8808,8 +11799,24 @@
 "capacity": 23900,
 "note": "steel and concrete: near the Outer Alster; damp wind off the lake blows in from left field",
 "dims": {
-"lines": [330,370,400,415,390,355,320],
-"walls": [10,10,10,10,10,10,10],
+"lines": [
+330,
+370,
+400,
+415,
+390,
+355,
+320
+],
+"walls": [
+10,
+10,
+10,
+10,
+10,
+10,
+10
+],
 "quirk": "near the Outer Alster; damp wind off the lake blows in from left field"
 }
 },
@@ -8850,12 +11857,706 @@
 }
 ]
 },
-"531":{"kind":"traditional","events":[{"year":1909,"type":"New ballpark","park":"Bay Street Park","capacity":21100,"note":"steel and concrete: near the lilac slopes of Highland Park, with hedges along both foul lines","dims":{"lines":[325,365,405,420,395,360,330],"walls":[8,8,8,8,8,8,8],"quirk":"near the lilac slopes of Highland Park, with hedges along both foul lines"}},{"year":1924,"type":"Expansion","park":"Bay Street Park","capacity":26800,"note":"new bleachers in the outfield"},{"year":1936,"type":"Lights","park":"Bay Street Park","capacity":null,"note":"lights installed for night games"},{"year":1951,"type":"Expansion","park":"Bay Street Park","capacity":31200,"note":"extra seats along the foul lines"},{"year":1966,"type":"New ballpark","park":"Genesee Stadium","capacity":42300,"note":"municipal stadium: a new home"},{"year":2001,"type":"New ballpark","park":"High Falls Park","capacity":38400,"note":"modern ballpark: a new home"}]},
-"532":{"kind":"mover","events":[{"year":1909,"type":"New ballpark","park":"Krestovsky Field","capacity":25700,"note":"steel and concrete: on Krestovsky Island in the Neva, where summer games finish in the white nights","dims":{"lines":[340,380,415,435,415,380,340],"walls":[10,10,10,10,10,10,10],"quirk":"on Krestovsky Island in the Neva, where summer games finish in the white nights"}},{"year":1926,"type":"Expansion","park":"Krestovsky Field","capacity":33400,"note":"a second deck over the grandstand"},{"year":1947,"type":"Lights","park":"Krestovsky Field","capacity":null,"note":"lights installed for night games"},{"year":1957,"type":"New ballpark","park":"Nevsky Stadion","capacity":51600,"note":"municipal stadium: a new home"},{"year":1974,"type":"Expansion","park":"Nevsky Stadion","capacity":58900,"note":"an expanded upper deck"},{"year":2008,"type":"New ballpark","park":"Park Belye Nochi","capacity":45800,"note":"modern ballpark: a new home"}]},
-"539":{"kind":"mover","events":[{"year":1910,"type":"New ballpark","park":"Red Elm Park","capacity":20900,"note":"steel and concrete: named for the elm left standing by the grandstand; deep in left and very short in right","dims":{"lines":[380,405,420,425,380,330,301],"walls":[8,8,8,8,12,15,15],"quirk":"named for the elm left standing by the grandstand; deep in left and very short in right"}},{"year":1923,"type":"Expansion","park":"Red Elm Park","capacity":27300,"note":"a second deck over the grandstand"},{"year":1936,"type":"Lights","park":"Red Elm Park","capacity":null,"note":"lights installed for night games"},{"year":1960,"type":"New ballpark","park":"Mid-South Stadium","capacity":43800,"note":"municipal stadium: a new home"},{"year":1979,"type":"Modernization","park":"Mid-South Stadium","capacity":42600,"note":"new clubhouses and press box, a few seats removed"},{"year":2000,"type":"New ballpark","park":"Union Avenue Park","capacity":39200,"note":"modern ballpark: a new home"}]},
-"540":{"kind":"lifer","events":[{"year":1910,"type":"New ballpark","park":"Jubilee Oval","capacity":20900,"note":"steel and concrete: an oval by the Torrens, built for cricket, with a low picket fence at an even distance all around","dims":{"lines":[350,375,395,400,395,375,350],"walls":[5,5,5,5,5,5,5],"quirk":"an oval by the Torrens, built for cricket, with a low picket fence at an even distance all around"}},{"year":1925,"type":"Expansion","park":"Jubilee Oval","capacity":25800,"note":"new bleachers in the outfield"},{"year":1939,"type":"Lights","park":"Jubilee Oval","capacity":null,"note":"lights installed for night games"},{"year":1956,"type":"Expansion","park":"Jubilee Oval","capacity":31400,"note":"extra seats along the foul lines"},{"year":1978,"type":"Renovation","park":"Jubilee Oval","capacity":33400,"note":"rebuilt in place, same name"},{"year":2012,"type":"Renovation","park":"Jubilee Oval","capacity":33400,"note":"rebuilt in place, same name"}]},
-"547":{"kind":"mover","events":[{"year":1912,"type":"New ballpark","park":"Parque Capurro","capacity":23000,"note":"steel and concrete: in the park of Capurro above the bay, with the Cerro and its fortress in view past center field","dims":{"lines":[335,370,400,415,405,375,345],"walls":[8,8,8,8,8,8,8],"quirk":"in the park of Capurro above the bay, with the Cerro and its fortress in view past center field"}},{"year":1926,"type":"Expansion","park":"Parque Capurro","capacity":30200,"note":"a second deck over the grandstand"},{"year":1938,"type":"Lights","park":"Parque Capurro","capacity":null,"note":"lights installed for night games"},{"year":1962,"type":"New ballpark","park":"Estadio del Cerro","capacity":44100,"note":"municipal stadium: a new home"},{"year":1983,"type":"Expansion","park":"Estadio del Cerro","capacity":49800,"note":"an expanded upper deck"},{"year":2006,"type":"New ballpark","park":"Parque de la Rambla","capacity":39600,"note":"modern ballpark: a new home"}]},
-"548":{"kind":"traditional","events":[{"year":1912,"type":"New ballpark","park":"Terrain du Plateau","capacity":19600,"note":"steel and concrete: on the Plateau at the tip of the Cape Verde peninsula, with trade winds blowing across from left","dims":{"lines":[330,365,400,415,400,365,330],"walls":[7,7,7,7,7,7,7],"quirk":"on the Plateau at the tip of the Cape Verde peninsula, with trade winds blowing across from left"}},{"year":1930,"type":"Expansion","park":"Terrain du Plateau","capacity":25400,"note":"new bleachers in the outfield"},{"year":1947,"type":"Lights","park":"Terrain du Plateau","capacity":null,"note":"lights installed for night games"},{"year":1963,"type":"New ballpark","park":"Stade de la Teranga","capacity":41700,"note":"municipal stadium: a new home"},{"year":1985,"type":"Expansion","park":"Stade de la Teranga","capacity":47300,"note":"extra seats along the foul lines"},{"year":2013,"type":"New ballpark","park":"Parc des Baobabs","capacity":37900,"note":"modern ballpark: a new home"}]},
-"559":{"kind":"traditional","events":[{"year":1913,"type":"New ballpark","park":"Happyland Park","capacity":21200,"note":"steel and concrete: beside the Happyland amusement park, wide open to the prairie wind","dims":{"lines":[340,380,420,440,415,370,335],"walls":[8,8,8,8,8,8,8],"quirk":"beside the Happyland amusement park, wide open to the prairie wind"}},{"year":1928,"type":"Expansion","park":"Happyland Park","capacity":26900,"note":"new bleachers in the outfield"},{"year":1937,"type":"Lights","park":"Happyland Park","capacity":null,"note":"lights installed for night games"},{"year":1958,"type":"New ballpark","park":"Red River Stadium","capacity":40300,"note":"municipal stadium: a new home"},{"year":1977,"type":"Modernization","park":"Red River Stadium","capacity":39200,"note":"new clubhouses and press box, a few seats removed"},{"year":2000,"type":"New ballpark","park":"The Forks Park","capacity":36800,"note":"modern ballpark: a new home"}]},
-"560":{"kind":"lifer","events":[{"year":1913,"type":"New ballpark","park":"Powderhall Park","capacity":22400,"note":"steel and concrete: by the Water of Leith, on the old gunpowder ground, with a running track around the field","dims":{"lines":[320,355,395,415,405,380,350],"walls":[12,12,10,8,8,8,8],"quirk":"by the Water of Leith, on the old gunpowder ground, with a running track around the field"}},{"year":1927,"type":"Expansion","park":"Powderhall Park","capacity":28300,"note":"a second deck over the grandstand"},{"year":1946,"type":"Lights","park":"Powderhall Park","capacity":null,"note":"lights installed for night games"},{"year":1961,"type":"Renovation","park":"Powderhall Park","capacity":32600,"note":"rebuilt in place, same name"},{"year":1988,"type":"Modernization","park":"Powderhall Park","capacity":31800,"note":"new seats, scoreboard and concourses"},{"year":2010,"type":"Renovation","park":"Powderhall Park","capacity":35400,"note":"rebuilt in place, same name"}]}
+"531": {
+"kind": "traditional",
+"events": [
+{
+"year": 1909,
+"type": "New ballpark",
+"park": "Bay Street Park",
+"capacity": 21100,
+"note": "steel and concrete: near the lilac slopes of Highland Park, with hedges along both foul lines",
+"dims": {
+"lines": [
+325,
+365,
+405,
+420,
+395,
+360,
+330
+],
+"walls": [
+8,
+8,
+8,
+8,
+8,
+8,
+8
+],
+"quirk": "near the lilac slopes of Highland Park, with hedges along both foul lines"
+}
+},
+{
+"year": 1924,
+"type": "Expansion",
+"park": "Bay Street Park",
+"capacity": 26800,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1936,
+"type": "Lights",
+"park": "Bay Street Park",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1951,
+"type": "Expansion",
+"park": "Bay Street Park",
+"capacity": 31200,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1966,
+"type": "New ballpark",
+"park": "Genesee Stadium",
+"capacity": 42300,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 2001,
+"type": "New ballpark",
+"park": "High Falls Park",
+"capacity": 38400,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"532": {
+"kind": "mover",
+"events": [
+{
+"year": 1909,
+"type": "New ballpark",
+"park": "Krestovsky Field",
+"capacity": 25700,
+"note": "steel and concrete: on Krestovsky Island in the Neva, where summer games finish in the white nights",
+"dims": {
+"lines": [
+340,
+380,
+415,
+435,
+415,
+380,
+340
+],
+"walls": [
+10,
+10,
+10,
+10,
+10,
+10,
+10
+],
+"quirk": "on Krestovsky Island in the Neva, where summer games finish in the white nights"
+}
+},
+{
+"year": 1926,
+"type": "Expansion",
+"park": "Krestovsky Field",
+"capacity": 33400,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1947,
+"type": "Lights",
+"park": "Krestovsky Field",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1957,
+"type": "New ballpark",
+"park": "Nevsky Stadion",
+"capacity": 51600,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1974,
+"type": "Expansion",
+"park": "Nevsky Stadion",
+"capacity": 58900,
+"note": "an expanded upper deck"
+},
+{
+"year": 2008,
+"type": "New ballpark",
+"park": "Park Belye Nochi",
+"capacity": 45800,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"539": {
+"kind": "mover",
+"events": [
+{
+"year": 1910,
+"type": "New ballpark",
+"park": "Red Elm Park",
+"capacity": 20900,
+"note": "steel and concrete: named for the elm left standing by the grandstand; deep in left and very short in right",
+"dims": {
+"lines": [
+380,
+405,
+420,
+425,
+380,
+330,
+301
+],
+"walls": [
+8,
+8,
+8,
+8,
+12,
+15,
+15
+],
+"quirk": "named for the elm left standing by the grandstand; deep in left and very short in right"
+}
+},
+{
+"year": 1923,
+"type": "Expansion",
+"park": "Red Elm Park",
+"capacity": 27300,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1936,
+"type": "Lights",
+"park": "Red Elm Park",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1960,
+"type": "New ballpark",
+"park": "Mid-South Stadium",
+"capacity": 43800,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1979,
+"type": "Modernization",
+"park": "Mid-South Stadium",
+"capacity": 42600,
+"note": "new clubhouses and press box, a few seats removed"
+},
+{
+"year": 2000,
+"type": "New ballpark",
+"park": "Union Avenue Park",
+"capacity": 39200,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"540": {
+"kind": "lifer",
+"events": [
+{
+"year": 1910,
+"type": "New ballpark",
+"park": "Jubilee Oval",
+"capacity": 20900,
+"note": "steel and concrete: an oval by the Torrens, built for cricket, with a low picket fence at an even distance all around",
+"dims": {
+"lines": [
+350,
+375,
+395,
+400,
+395,
+375,
+350
+],
+"walls": [
+5,
+5,
+5,
+5,
+5,
+5,
+5
+],
+"quirk": "an oval by the Torrens, built for cricket, with a low picket fence at an even distance all around"
+}
+},
+{
+"year": 1925,
+"type": "Expansion",
+"park": "Jubilee Oval",
+"capacity": 25800,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1939,
+"type": "Lights",
+"park": "Jubilee Oval",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1956,
+"type": "Expansion",
+"park": "Jubilee Oval",
+"capacity": 31400,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 1978,
+"type": "Renovation",
+"park": "Jubilee Oval",
+"capacity": 33400,
+"note": "rebuilt in place, same name"
+},
+{
+"year": 2012,
+"type": "Renovation",
+"park": "Jubilee Oval",
+"capacity": 33400,
+"note": "rebuilt in place, same name"
+}
+]
+},
+"547": {
+"kind": "mover",
+"events": [
+{
+"year": 1912,
+"type": "New ballpark",
+"park": "Parque Capurro",
+"capacity": 23000,
+"note": "steel and concrete: in the park of Capurro above the bay, with the Cerro and its fortress in view past center field",
+"dims": {
+"lines": [
+335,
+370,
+400,
+415,
+405,
+375,
+345
+],
+"walls": [
+8,
+8,
+8,
+8,
+8,
+8,
+8
+],
+"quirk": "in the park of Capurro above the bay, with the Cerro and its fortress in view past center field"
+}
+},
+{
+"year": 1926,
+"type": "Expansion",
+"park": "Parque Capurro",
+"capacity": 30200,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1938,
+"type": "Lights",
+"park": "Parque Capurro",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1962,
+"type": "New ballpark",
+"park": "Estadio del Cerro",
+"capacity": 44100,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1983,
+"type": "Expansion",
+"park": "Estadio del Cerro",
+"capacity": 49800,
+"note": "an expanded upper deck"
+},
+{
+"year": 2006,
+"type": "New ballpark",
+"park": "Parque de la Rambla",
+"capacity": 39600,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"548": {
+"kind": "traditional",
+"events": [
+{
+"year": 1912,
+"type": "New ballpark",
+"park": "Terrain du Plateau",
+"capacity": 19600,
+"note": "steel and concrete: on the Plateau at the tip of the Cape Verde peninsula, with trade winds blowing across from left",
+"dims": {
+"lines": [
+330,
+365,
+400,
+415,
+400,
+365,
+330
+],
+"walls": [
+7,
+7,
+7,
+7,
+7,
+7,
+7
+],
+"quirk": "on the Plateau at the tip of the Cape Verde peninsula, with trade winds blowing across from left"
+}
+},
+{
+"year": 1930,
+"type": "Expansion",
+"park": "Terrain du Plateau",
+"capacity": 25400,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1947,
+"type": "Lights",
+"park": "Terrain du Plateau",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1963,
+"type": "New ballpark",
+"park": "Stade de la Teranga",
+"capacity": 41700,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1985,
+"type": "Expansion",
+"park": "Stade de la Teranga",
+"capacity": 47300,
+"note": "extra seats along the foul lines"
+},
+{
+"year": 2013,
+"type": "New ballpark",
+"park": "Parc des Baobabs",
+"capacity": 37900,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"559": {
+"kind": "traditional",
+"events": [
+{
+"year": 1913,
+"type": "New ballpark",
+"park": "Happyland Park",
+"capacity": 21200,
+"note": "steel and concrete: beside the Happyland amusement park, wide open to the prairie wind",
+"dims": {
+"lines": [
+340,
+380,
+420,
+440,
+415,
+370,
+335
+],
+"walls": [
+8,
+8,
+8,
+8,
+8,
+8,
+8
+],
+"quirk": "beside the Happyland amusement park, wide open to the prairie wind"
+}
+},
+{
+"year": 1928,
+"type": "Expansion",
+"park": "Happyland Park",
+"capacity": 26900,
+"note": "new bleachers in the outfield"
+},
+{
+"year": 1937,
+"type": "Lights",
+"park": "Happyland Park",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1958,
+"type": "New ballpark",
+"park": "Red River Stadium",
+"capacity": 40300,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1977,
+"type": "Modernization",
+"park": "Red River Stadium",
+"capacity": 39200,
+"note": "new clubhouses and press box, a few seats removed"
+},
+{
+"year": 2000,
+"type": "New ballpark",
+"park": "The Forks Park",
+"capacity": 36800,
+"note": "modern ballpark: a new home"
+}
+]
+},
+"560": {
+"kind": "lifer",
+"events": [
+{
+"year": 1913,
+"type": "New ballpark",
+"park": "Powderhall Park",
+"capacity": 22400,
+"note": "steel and concrete: by the Water of Leith, on the old gunpowder ground, with a running track around the field",
+"dims": {
+"lines": [
+320,
+355,
+395,
+415,
+405,
+380,
+350
+],
+"walls": [
+12,
+12,
+10,
+8,
+8,
+8,
+8
+],
+"quirk": "by the Water of Leith, on the old gunpowder ground, with a running track around the field"
+}
+},
+{
+"year": 1927,
+"type": "Expansion",
+"park": "Powderhall Park",
+"capacity": 28300,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1946,
+"type": "Lights",
+"park": "Powderhall Park",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1961,
+"type": "Renovation",
+"park": "Powderhall Park",
+"capacity": 32600,
+"note": "rebuilt in place, same name"
+},
+{
+"year": 1988,
+"type": "Modernization",
+"park": "Powderhall Park",
+"capacity": 31800,
+"note": "new seats, scoreboard and concourses"
+},
+{
+"year": 2010,
+"type": "Renovation",
+"park": "Powderhall Park",
+"capacity": 35400,
+"note": "rebuilt in place, same name"
+}
+]
+},
+"567": {
+"kind": "lifer",
+"events": [
+{
+"year": 1920,
+"type": "New ballpark",
+"park": "Weeghman Park",
+"capacity": 21800,
+"note": "steel and concrete: at Clark and Addison on the North Side, hemmed in by city streets, with the rooftops across the way looking over the right-field fence",
+"dims": {
+"lines": [
+345,
+375,
+400,
+440,
+395,
+365,
+320
+],
+"walls": [
+8,
+8,
+8,
+8,
+8,
+8,
+8
+],
+"quirk": "at Clark and Addison on the North Side, hemmed in by city streets, with the rooftops across the way looking over the right-field fence"
+}
+},
+{
+"year": 1927,
+"type": "Expansion",
+"park": "Weeghman Park",
+"capacity": 27600,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1937,
+"type": "Expansion",
+"park": "Weeghman Park",
+"capacity": 31400,
+"note": "new bleachers and a hand-turned scoreboard in the outfield"
+},
+{
+"year": 1948,
+"type": "Lights",
+"park": "Weeghman Park",
+"capacity": null,
+"note": "lights installed for night games, among the last in the league"
+},
+{
+"year": 1965,
+"type": "Modernization",
+"park": "Weeghman Park",
+"capacity": 30900,
+"note": "new clubhouses and press box, a few seats removed"
+},
+{
+"year": 1989,
+"type": "Renovation",
+"park": "Weeghman Park",
+"capacity": 33800,
+"note": "rebuilt in place, same name"
+},
+{
+"year": 2015,
+"type": "Modernization",
+"park": "Weeghman Park",
+"capacity": 34600,
+"note": "new seats, scoreboard and concourses"
+}
+]
+},
+"568": {
+"kind": "mover",
+"events": [
+{
+"year": 1920,
+"type": "New ballpark",
+"park": "Shibaura Kyujo",
+"capacity": 20600,
+"note": "steel and concrete: on reclaimed land by Tokyo Bay, flat and open, with the sea breeze blowing in from left",
+"dims": {
+"lines": [
+330,
+365,
+405,
+425,
+400,
+360,
+325
+],
+"walls": [
+8,
+8,
+8,
+8,
+8,
+8,
+8
+],
+"quirk": "on reclaimed land by Tokyo Bay, flat and open, with the sea breeze blowing in from left"
+}
+},
+{
+"year": 1924,
+"type": "Renovation",
+"park": "Shibaura Kyujo",
+"capacity": 21500,
+"note": "rebuilt in place after the Great Kanto Earthquake of September 1923"
+},
+{
+"year": 1931,
+"type": "Expansion",
+"park": "Shibaura Kyujo",
+"capacity": 28200,
+"note": "a second deck over the grandstand"
+},
+{
+"year": 1936,
+"type": "Lights",
+"park": "Shibaura Kyujo",
+"capacity": null,
+"note": "lights installed for night games"
+},
+{
+"year": 1958,
+"type": "New ballpark",
+"park": "Korakuen Kyujo",
+"capacity": 45800,
+"note": "municipal stadium: a new home"
+},
+{
+"year": 1976,
+"type": "Expansion",
+"park": "Korakuen Kyujo",
+"capacity": 51600,
+"note": "an expanded upper deck"
+},
+{
+"year": 1997,
+"type": "New ballpark",
+"park": "Odaiba Kyujo",
+"capacity": 44900,
+"note": "modern ballpark: a new home, back on the bay"
+},
+{
+"year": 2017,
+"type": "Modernization",
+"park": "Odaiba Kyujo",
+"capacity": 44100,
+"note": "new seats, scoreboard and concourses"
+}
+]
+},
+"_how": "Planned changes to each club's ballpark, by season (open from that season; Sonny enters them in OOTP the offseason before). kind: lifer (one great park kept forever, only expanded and modernized), traditional, mover. See STADIUMS.md."
 }
