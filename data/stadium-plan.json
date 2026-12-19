@@ -2445,49 +2445,54 @@
 {
 "year": 1917,
 "type": "New ballpark",
-"park": "Charlotte Park",
+"park": "Dilworth Park",
 "capacity": 22500,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: out the trolley line in Dilworth; a red clay infield, pines beyond left, and the streetcar loop close behind right",
+"dims": {
+"lines": [355,390,415,430,390,340,315],
+"walls": [8,8,8,8,10,12,12],
+"quirk": "out the trolley line in Dilworth; a red clay infield, pines beyond left, and the streetcar loop close behind right"
+}
 },
 {
 "year": 1928,
 "type": "Expansion",
-"park": "Charlotte Park",
+"park": "Dilworth Park",
 "capacity": 28800,
 "note": "extra seats along the foul lines"
 },
 {
 "year": 1932,
 "type": "Expansion",
-"park": "Charlotte Park",
+"park": "Dilworth Park",
 "capacity": 35900,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1947,
 "type": "Lights",
-"park": "Charlotte Park",
+"park": "Dilworth Park",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1965,
 "type": "Renovation",
-"park": "Charlotte Park",
+"park": "Dilworth Park",
 "capacity": 46500,
 "note": "rebuilt in place, same name"
 },
 {
 "year": 1973,
 "type": "Expansion",
-"park": "Charlotte Park",
+"park": "Dilworth Park",
 "capacity": 55000,
 "note": "extra seats along the foul lines"
 },
 {
 "year": 2001,
 "type": "Renovation",
-"park": "Charlotte Park",
+"park": "Dilworth Park",
 "capacity": 71400,
 "note": "rebuilt in place, same name"
 }
@@ -4185,63 +4190,68 @@
 {
 "year": 1917,
 "type": "New ballpark",
-"park": "Melbourne Park",
+"park": "Jolimont Park",
 "capacity": 22700,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: across the railway from the old Yarra Park oval at Jolimont; still a wide outfield, with a cold southerly and a sudden change of wind",
+"dims": {
+"lines": [340,380,420,450,420,380,340],
+"walls": [6,6,6,6,6,6,6],
+"quirk": "across the railway from the old Yarra Park oval at Jolimont; still a wide outfield, with a cold southerly and a sudden change of wind"
+}
 },
 {
 "year": 1925,
 "type": "Expansion",
-"park": "Melbourne Park",
+"park": "Jolimont Park",
 "capacity": 28200,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1936,
 "type": "Lights",
-"park": "Melbourne Park",
+"park": "Jolimont Park",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1950,
 "type": "Expansion",
-"park": "Melbourne Park",
+"park": "Jolimont Park",
 "capacity": 36300,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1959,
 "type": "Renovation",
-"park": "Melbourne Park",
+"park": "Jolimont Park",
 "capacity": 43800,
 "note": "rebuilt in place, same name"
 },
 {
 "year": 1965,
 "type": "Expansion",
-"park": "Melbourne Park",
+"park": "Jolimont Park",
 "capacity": 56500,
 "note": "an expanded upper deck"
 },
 {
 "year": 1969,
 "type": "Expansion",
-"park": "Melbourne Park",
+"park": "Jolimont Park",
 "capacity": 66800,
 "note": "an expanded upper deck"
 },
 {
 "year": 1992,
 "type": "Expansion",
-"park": "Melbourne Park",
+"park": "Jolimont Park",
 "capacity": 66800,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 2006,
 "type": "Modernization",
-"park": "Melbourne Park",
+"park": "Jolimont Park",
 "capacity": 66800,
 "note": "new clubhouses and press box, a few seats removed"
 }
