@@ -1,5 +1,5 @@
 {
- "about": "SBL expansion plan, agreed with Sonny December 2026, cities and nicknames included: 140 new clubs in pairs (one Americas, one World), 1901-2030, 20 divisions kept throughout and redrawn once in the 1969 realignment so each ends with 12 clubs (the plan grew from 200 to 240 in December 2026, Sonny: to be all inclusive; then 11 swaps the same month, fewer Spanish clubs and more Canada, Germany and far-off places: each swapped-in club names the one it replaced; Iberia becomes Western Seas in 1969). div is the division a club joins (today's numbering before 1969); divFrom1969 its division after the realignment. park is the kind of ballpark it opens in; names, capacities, farm clubs and logos are set when its wave comes. Balanced December 2026 (Sonny): some clubs traded the years they join and eight join in 1969 together, so every division starts the realignment with 8 to 10 clubs; the Toledo Mud Hens took the place of the Dayton Aviators. Before Toledo joins in 1982, move Cleveland's farm club, the Toledo Glassblowers. The Knoxville Smokies took the place of the Chattanooga Choo-Choos (1970): before then, move Nashville's farm club, the Knoxville Marble Cutters. The Anchorage Midnight Suns took the place of the Sacramento Solons (2030). The Amarillo Armadillos took the place of the Fort Worth Cats (1948) and the Boise Spuds of the Tucson Saguaros (1963). Mexico stays as it is. Casablanca moves to the Western Seas in 1969 and Praia joins Africa (2028). The Port Moresby Raggianas took the place of the Christchurch Keas (2019). Three more swaps the same month, for more countries: the San José Cafetaleros took the place of the Ponce Caciques (1954), the Port of Spain Steelpans of the Barquisimeto Crepusculares (1969) and the Oslo Trolls of the Bilbao Ironmen (1975).",
+ "about": "SBL expansion plan, agreed with Sonny December 2026, cities and nicknames included: 140 new clubs in pairs (one Americas, one World), 1901-2030, 20 divisions kept throughout and redrawn once in the 1969 realignment so each ends with 12 clubs (the plan grew from 200 to 240 in December 2026, Sonny: to be all inclusive; then 11 swaps the same month, fewer Spanish clubs and more Canada, Germany and far-off places: each swapped-in club names the one it replaced; Iberia becomes Western Seas in 1969). div is the division a club joins (today's numbering before 1969); divFrom1969 its division after the realignment. park is the kind of ballpark it opens in; names, capacities, farm clubs and logos are set when its wave comes. Balanced December 2026 (Sonny): some clubs traded the years they join and eight join in 1969 together, so every division starts the realignment with 8 to 10 clubs; the Toledo Mud Hens took the place of the Dayton Aviators. Before Toledo joins in 1982, move Cleveland's farm club, the Toledo Glassblowers. The Knoxville Smokies took the place of the Chattanooga Choo-Choos (1970): before then, move Nashville's farm club, the Knoxville Marble Cutters. The Anchorage Midnight Suns took the place of the Sacramento Solons (2030). The Amarillo Armadillos took the place of the Fort Worth Cats (1948) and the Boise Spuds of the Tucson Saguaros (1963). Mexico stays as it is. Casablanca moves to the Western Seas in 1969 and Praia joins Africa (2028). The Port Moresby Raggianas took the place of the Christchurch Keas (2019). Three more swaps the same month, for more countries: the San José Cafetaleros took the place of the Ponce Caciques (1954), the Port of Spain Steelpans of the Barquisimeto Crepusculares (1969) and the Oslo Trolls of the Bilbao Ironmen (1975). Then five more: the Addis Ababa Walias for the Turin Bulls (1969), the Bucharest Haiduks for the Lyon Canuts (1985), the Chennai Catamarans for the Cebu Navigators (1998), the Baghdad Scribes for the Hanoi Turtles (2010) and the Georgetown Harpies for the Quito Cóndores (2019). In 1969 Cairo moves to the Mediterranean, Calcutta stays in Southeast Asia, the Andes division is called the Northern Cone and the Arabian Sea the Indian Ocean. Sonny keeps Liverpool for its football link with Manchester.",
  "seasons": [
   {
    "year": 1895,
@@ -147,7 +147,7 @@
     ]
    },
    "0-8": {
-    "name": "Andes",
+    "name": "Northern Cone",
     "clubs": [
      16,
      43,
@@ -197,6 +197,7 @@
      58,
      60,
      78,
+     79,
      86,
      87
     ]
@@ -237,12 +238,11 @@
      67,
      95,
      97,
-     99,
-     79
+     99
     ]
    },
    "1-8": {
-    "name": "Arabian Sea",
+    "name": "Indian Ocean",
     "clubs": [
      51,
      71,
@@ -2807,7 +2807,7 @@
      "country": "India",
      "sub": 1,
      "div": 6,
-     "divFrom1969": 8,
+     "divFrom1969": 6,
      "park": "concrete (lights from opening)",
      "note": "Kolkata",
      "abbr": "CCU",
@@ -3396,14 +3396,16 @@
      "park": "municipal stadium"
     },
     {
-     "city": "Turin",
-     "nick": "Bulls",
-     "country": "Italy",
+     "city": "Addis Ababa",
+     "nick": "Walias",
+     "country": "Ethiopia",
      "sub": 1,
-     "div": 3,
-     "divFrom1969": 3,
+     "div": 7,
+     "divFrom1969": 7,
      "park": "municipal stadium",
-     "note": "derby with Milan"
+     "note": "the walia ibex, found only in the Ethiopian highlands",
+     "added": "swap, December 2026",
+     "replaced": "Turin Bulls"
     }
    ]
   },
@@ -3740,14 +3742,16 @@
      "park": "municipal stadium"
     },
     {
-     "city": "Lyon",
-     "nick": "Canuts",
-     "country": "France",
+     "city": "Bucharest",
+     "nick": "Haiduks",
+     "country": "Romania",
      "sub": 1,
      "div": 3,
      "divFrom1969": 3,
      "park": "municipal stadium",
-     "note": "derby with Marseille"
+     "note": "the outlaws of Romanian ballads; Romania has its own bat-and-ball game, oină",
+     "added": "swap, December 2026",
+     "replaced": "Lyon Canuts"
     }
    ]
   },
@@ -3919,13 +3923,16 @@
      "park": "modern ballpark"
     },
     {
-     "city": "Cebu",
-     "nick": "Navigators",
-     "country": "Philippines",
+     "city": "Chennai",
+     "nick": "Catamarans",
+     "country": "India",
      "sub": 1,
      "div": 6,
      "divFrom1969": 6,
-     "park": "modern ballpark"
+     "park": "modern ballpark",
+     "note": "the word catamaran comes from Tamil; Madras until 1996",
+     "added": "swap, December 2026",
+     "replaced": "Cebu Navigators"
     }
    ]
   },
@@ -4047,14 +4054,16 @@
      "replaced": "Cartagena Murallas"
     },
     {
-     "city": "Hanoi",
-     "nick": "Turtles",
-     "country": "Vietnam",
+     "city": "Baghdad",
+     "nick": "Scribes",
+     "country": "Iraq",
      "sub": 1,
-     "div": 6,
-     "divFrom1969": 6,
+     "div": 8,
+     "divFrom1969": 8,
      "park": "modern ballpark",
-     "note": "derby with Saigon"
+     "note": "writing began in Mesopotamia",
+     "added": "swap, December 2026",
+     "replaced": "Hanoi Turtles"
     }
    ]
   },
@@ -4146,13 +4155,16 @@
    "era": "New markets",
    "clubs": [
     {
-     "city": "Quito",
-     "nick": "Cóndores",
-     "country": "Ecuador",
+     "city": "Georgetown",
+     "nick": "Harpies",
+     "country": "Guyana",
      "sub": 0,
      "div": 8,
      "divFrom1969": 8,
-     "park": "modern ballpark"
+     "park": "modern ballpark",
+     "note": "the harpy eagle; every independent country of South America now has a club",
+     "added": "swap, December 2026",
+     "replaced": "Quito Cóndores"
     },
     {
      "city": "Port Moresby",

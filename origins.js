@@ -14,20 +14,21 @@ const SAME = { 'The United States': 'United States', 'Guam (United States)': 'Gu
 const CITY = { Dhaka: 'Bangladesh' };
 const REGION = {
   'United States': ['United States'], Canada: ['Canada'],
-  'Latin America': ['Mexico', 'Cuba', 'Dominican Republic', 'Puerto Rico', 'Panama', 'Nicaragua', 'Guatemala', 'Costa Rica', 'Curaçao', 'Jamaica', 'Trinidad & Tobago', 'Venezuela', 'Colombia', 'Ecuador', 'Peru', 'Bolivia', 'Suriname', 'Brazil', 'Argentina', 'Chile', 'Uruguay', 'Paraguay'],
+  'Latin America': ['Mexico', 'Cuba', 'Dominican Republic', 'Puerto Rico', 'Panama', 'Nicaragua', 'Guatemala', 'Costa Rica', 'Curaçao', 'Jamaica', 'Trinidad & Tobago', 'Venezuela', 'Colombia', 'Ecuador', 'Peru', 'Bolivia', 'Suriname', 'Guyana', 'Brazil', 'Argentina', 'Chile', 'Uruguay', 'Paraguay'],
   'East Asia': ['Japan', 'South Korea', 'North Korea', 'China', 'Taiwan', 'Hong Kong', 'Mongolia'],
-  Europe: ['United Kingdom', 'Ireland', 'France', 'Spain', 'Portugal', 'Italy', 'Germany', 'Netherlands', 'Belgium', 'Switzerland', 'Austria', 'Czech Republic', 'Hungary', 'Poland', 'Denmark', 'Sweden', 'Norway', 'Iceland', 'Serbia', 'Greece', 'Turkey', 'Russia'],
+  Europe: ['United Kingdom', 'Ireland', 'France', 'Spain', 'Portugal', 'Italy', 'Germany', 'Netherlands', 'Belgium', 'Switzerland', 'Austria', 'Czech Republic', 'Hungary', 'Poland', 'Denmark', 'Sweden', 'Norway', 'Iceland', 'Serbia', 'Romania', 'Greece', 'Turkey', 'Russia'],
   'South and Southeast Asia': ['India', 'Pakistan', 'Bangladesh', 'Sri Lanka', 'Singapore', 'Malaysia', 'Thailand', 'Cambodia', 'Myanmar', 'Vietnam', 'Indonesia', 'Philippines'],
-  Africa: ['Egypt', 'Morocco', 'Algeria', 'Tunisia', 'Cape Verde', 'Senegal', 'Ivory Coast', 'Ghana', 'Nigeria', 'DR Congo', 'Uganda', 'Kenya', 'Tanzania', 'South Africa'],
-  'Middle East': ['Qatar', 'Saudi Arabia', 'United Arab Emirates', 'Iran', 'Israel'],
+  Africa: ['Egypt', 'Morocco', 'Algeria', 'Tunisia', 'Cape Verde', 'Senegal', 'Ivory Coast', 'Ghana', 'Nigeria', 'DR Congo', 'Uganda', 'Ethiopia', 'Kenya', 'Tanzania', 'South Africa'],
+  'Middle East': ['Qatar', 'Saudi Arabia', 'United Arab Emirates', 'Iran', 'Iraq', 'Israel'],
   Oceania: ['Australia', 'New Zealand', 'Guam', 'Fiji', 'Papua New Guinea'],
 };
 const regionOf = Object.fromEntries(Object.entries(REGION).flatMap(([r, l]) => l.map(c => [c, r])));
 const land = (country, city) => { const c = CITY[city] || SAME[country] || country; if (!regionOf[c]) throw new Error(`no region for ${c}`); return c; };
 // The original 100 clubs, then the plan's (clubs already in the save are counted once, from the plan).
 const planned = new Set(P.waves.flatMap(w => w.clubs.map(c => `${c.city} ${c.nick}`)));
+const plannedLogos = new Set(P.waves.flatMap(w => w.clubs.map(c => c.logo).filter(Boolean))); // a club keeps its logo name when it is renamed
 const clubs = [
-  ...Object.values(D.teams).filter(t => !planned.has(`${t.city} ${t.nick}`)).map(t => { const n = D.nations[t.nation]; return { year: 1871, c: land(n.name || n.n || n[0] || n, t.city) }; }),
+  ...Object.values(D.teams).filter(t => !planned.has(`${t.city} ${t.nick}`) && !plannedLogos.has(t.logo)).map(t => { const n = D.nations[t.nation]; return { year: 1871, c: land(n.name || n.n || n[0] || n, t.city) }; }),
   ...P.waves.flatMap(w => w.clubs.map(c => ({ year: w.year, c: land(c.country, c.city) }))),
 ];
 const round = x => Math.round(x * 10) / 10;
