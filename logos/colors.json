@@ -1135,6 +1135,14 @@
   "#B5402A",
   "#D99A2B"
  ],
+ "wbc_nca_1908.png": [
+  "#0067C6",
+  "#FFFFFF"
+ ],
+ "wbc_gre_1925.png": [
+  "#0D5EAF",
+  "#FFFFFF"
+ ],
  "allstar_1900.png": [
   "#22252B",
   "#F28C28"
@@ -1339,6 +1347,14 @@
  "sydney_waratahs.png": [
   "#B3122F",
   "#0F4F46"
+ ],
+ "chihuahua_revolucionarios.png": [
+  "#4F5A2A",
+  "#B3261E"
+ ],
+ "cologne_heinzels.png": [
+  "#2F6B4F",
+  "#C8322B"
  ],
  "charlotte_knights_1903.png": [
   "#00AFDB",
@@ -1640,6 +1656,14 @@
   "#9B0101",
   "#000000"
  ],
+ "philadelphia_phillies_1928.png": [
+  "#E81828",
+  "#003278"
+ ],
+ "prague_golems_1928.png": [
+  "#20D0C6",
+  "#0F4F4B"
+ ],
  "dallas_rangers_1905.png": [
   "#005933",
   "#D8C18D"
@@ -1747,5 +1771,9 @@
  "classic_1920.png": [
   "#A3242B",
   "#1F5C8B"
+ ],
+ "classic_1924.png": [
+  "#1F5C73",
+  "#E2B13C"
  ]
 }

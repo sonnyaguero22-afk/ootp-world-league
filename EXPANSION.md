@@ -142,6 +142,8 @@ Generated from `data/expansion-plan.json` by `node expansion.js` (edit the JSON,
 | 1926 | Madrid Gatos (MDG) | Iberia | Campo de Vallecas, 22,400: among the workshops and tile kilns of Vallecas, with a street tight behind the high left-field wall; the summer heat on the plateau makes the ball fly | Aranjuez Fresones | Cuenca Colgadas | Ávila Murallas |
 | 1927 | Portland Beavers (PDX) | Pacific | Willamette Heights Park, 20,700: below the fir-covered hills of the northwest side, with a tall fence over a short right field and a damp outfield until June | Salem Cherry Pickers | Eugene Millrunners | Astoria Canners |
 | 1927 | Sydney Waratahs (SYW) | Oceania | Birchgrove Ground, 21,000: on a harbor point in Balmain, with water on two sides; the southerly that ends a hot day blows in from center field | Bathurst Gold Panners | Orange Orchardists | Goulburn Merinos |
+| 1928 | Chihuahua Revolucionarios (CUU) | Mexico | Parque Nombre de Dios, 20,400: by the old mission north of town, 4,600 feet up in the desert; the outfield is deep because the thin, dry air carries everything | Ciudad Juárez Puentes | Parral Dulceros | Casas Grandes Guacamayas |
+| 1928 | Cologne Heinzels (CGN) | Atlantic Europe | Poller Wiesen, 21,900: on the Rhine meadows across from the cathedral; the river has come over the right-field grass in a wet spring, and barges sound their horns behind the wall | Düsseldorf Cartwheelers | Aachen Gingerbreads | Bonn Sonatas |
 
 ## The 1969 realignment
 
