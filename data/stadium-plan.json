@@ -48,6 +48,18 @@
 "note": "lights installed for night games"
 },
 {
+"year": 1943,
+"type": "Fences",
+"park": "Seventh Street Park",
+"capacity": null,
+"note": "an inner fence goes up, with the bullpens behind it: center comes in from 435 feet to 405; the tall wall stays where it is",
+"dims": {
+"lines": [370,370,375,405,395,355,325],
+"walls": [10,10,8,8,16,20,20],
+"quirk": "the fences moved in; everything else about the park, its ground rule included, stays"
+}
+},
+{
 "year": 1961,
 "type": "Expansion",
 "park": "Seventh Street Park",
@@ -66,7 +78,13 @@
 "type": "New ballpark",
 "park": "Washington Stadium",
 "capacity": 50300,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [335,360,375,400,375,360,335],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 1986,
@@ -87,7 +105,13 @@
 "type": "New ballpark",
 "park": "Washington Yards",
 "capacity": 43000,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [335,365,380,400,365,345,315],
+"walls": [8,8,8,8,8,20,20],
+"quirk": "shaped to recall Seventh Street Park: a short right field, a 20-foot wall in right",
+"draft": true
+}
 }
 ]
 },
@@ -138,6 +162,18 @@
 "park": "Shoal Creek Park",
 "capacity": null,
 "note": "lights installed for night games"
+},
+{
+"year": 1945,
+"type": "Fences",
+"park": "Shoal Creek Park",
+"capacity": null,
+"note": "an inner fence goes up, with the bullpens behind it: center comes in from 445 feet to 405; the tall wall stays where it is",
+"dims": {
+"lines": [325,365,380,405,380,370,330],
+"walls": [12,12,8,8,8,8,8],
+"quirk": "the fences moved in; everything else about the park, its ground rule included, stays"
+}
 },
 {
 "year": 1960,
@@ -206,11 +242,41 @@
 "note": "lights installed for night games"
 },
 {
+"year": 1948,
+"type": "Fences",
+"park": "Parque de Bellavista",
+"capacity": null,
+"note": "new bleachers are built in front of the old wall: center comes in from 425 feet to 415",
+"dims": {
+"lines": [335,370,380,415,380,370,340],
+"walls": [10,10,8,8,8,8,8],
+"quirk": "the fences moved in; everything else about the park, its ground rule included, stays"
+}
+},
+{
+"year": 1953,
+"type": "Fences",
+"park": "Parque de Bellavista",
+"capacity": null,
+"note": "the new fence comes down after 5 seasons, and center is 425 feet again",
+"dims": {
+"lines": [335,370,400,425,405,375,340],
+"walls": [10,10,8,8,8,8,8],
+"quirk": "the old distances are back"
+}
+},
+{
 "year": 1968,
 "type": "New ballpark",
 "park": "Estadio Municipal de Panamá",
 "capacity": 44500,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [330,360,380,405,380,360,330],
+"walls": [10,10,10,10,10,10,10],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 1993,
@@ -231,7 +297,13 @@
 "type": "New ballpark",
 "park": "Estadio de los Canaleros",
 "capacity": 42700,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [335,360,375,400,380,365,335],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "shaped to recall Parque de Bellavista, with the same easy, even fence",
+"draft": true
+}
 }
 ]
 },
@@ -277,6 +349,18 @@
 "note": "lights installed for night games"
 },
 {
+"year": 1941,
+"type": "Fences",
+"park": "Rainier Valley Park",
+"capacity": null,
+"note": "a row of box seats goes in where the outfield was deepest: center comes in from 425 feet to 415; the tall wall stays where it is",
+"dims": {
+"lines": [330,370,390,415,390,345,305],
+"walls": [10,10,8,8,12,16,16],
+"quirk": "the fences moved in; everything else about the park, its ground rule included, stays"
+}
+},
+{
 "year": 1970,
 "type": "Modernization",
 "park": "Rainier Valley Park",
@@ -295,7 +379,13 @@
 "type": "New ballpark",
 "park": "Seattle Yards",
 "capacity": 43000,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [330,360,380,405,365,345,315],
+"walls": [10,10,10,10,10,16,16],
+"quirk": "shaped to recall Rainier Valley Park: a short right field, a 16-foot wall in right",
+"draft": true
+}
 }
 ]
 },
@@ -355,11 +445,29 @@
 "note": "extra seats along the foul lines"
 },
 {
+"year": 1959,
+"type": "Fences",
+"park": "Grand Avenue Park",
+"capacity": null,
+"note": "an inner fence goes up, with the bullpens behind it: center comes in from 445 feet to 400",
+"dims": {
+"lines": [350,375,385,400,385,360,320],
+"walls": [11,11,8,8,8,11,11],
+"quirk": "the fences moved in; everything else about the park, its ground rule included, stays"
+}
+},
+{
 "year": 1970,
 "type": "New ballpark",
 "park": "St. Louis Memorial Stadium",
 "capacity": 40600,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [330,360,380,400,380,360,330],
+"walls": [10,10,10,10,10,10,10],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 1980,
@@ -380,7 +488,13 @@
 "type": "New ballpark",
 "park": "Cardinals Ballpark",
 "capacity": 45900,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [330,365,385,405,375,355,320],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "shaped to recall Grand Avenue Park: a short right field",
+"draft": true
+}
 }
 ]
 },
@@ -440,6 +554,18 @@
 "note": "an expanded upper deck"
 },
 {
+"year": 1942,
+"type": "Fences",
+"park": "Campo de Belgrano",
+"capacity": null,
+"note": "a row of box seats goes in where the outfield was deepest: center comes in from 440 feet to 415",
+"dims": {
+"lines": [335,370,380,415,380,370,335],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "the fences moved in; everything else about the park, its ground rule included, stays"
+}
+},
+{
 "year": 1949,
 "type": "Expansion",
 "park": "Campo de Belgrano",
@@ -465,7 +591,13 @@
 "type": "New ballpark",
 "park": "Nuevo Estadio Buenos Aires",
 "capacity": 40200,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [330,365,385,405,380,360,330],
+"walls": [10,10,10,10,10,10,10],
+"quirk": "shaped to recall Campo de Belgrano, with the same easy, even fence",
+"draft": true
+}
 }
 ]
 },
@@ -494,6 +626,18 @@
 "lines": [325,365,400,420,400,370,335],
 "walls": [9,9,9,9,9,9,9],
 "quirk": "near the Condado lagoon; the trade wind off the Atlantic blows straight in from left"
+}
+},
+{
+"year": 1939,
+"type": "Fences",
+"park": "Parque del Condado",
+"capacity": null,
+"note": "new bleachers are built in front of the old wall: center comes in from 420 feet to 405",
+"dims": {
+"lines": [325,365,390,405,390,370,335],
+"walls": [9,9,8,8,8,9,9],
+"quirk": "the fences moved in; everything else about the park, its ground rule included, stays"
 }
 },
 {
@@ -586,7 +730,13 @@
 "type": "New ballpark",
 "park": "New York Stadium",
 "capacity": 45300,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [325,355,375,405,375,355,325],
+"walls": [10,10,10,10,10,10,10],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 1984,
@@ -600,7 +750,13 @@
 "type": "New ballpark",
 "park": "Yankees Ballpark",
 "capacity": 45200,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [335,365,380,420,365,350,320],
+"walls": [10,10,10,10,10,12,12],
+"quirk": "shaped to recall Harlem River Field: a short right field, a 12-foot wall in right, a center field deeper than the fashion",
+"draft": true
+}
 }
 ]
 },
@@ -660,6 +816,18 @@
 "note": "lights installed for night games"
 },
 {
+"year": 1950,
+"type": "Fences",
+"park": "Fall Creek Park",
+"capacity": null,
+"note": "new bleachers are built in front of the old wall: center comes in from 435 feet to 415; the tall wall stays where it is",
+"dims": {
+"lines": [345,365,375,415,395,350,315],
+"walls": [8,8,8,8,12,16,16],
+"quirk": "the fences moved in; everything else about the park, its ground rule included, stays"
+}
+},
+{
 "year": 1968,
 "type": "Expansion",
 "park": "Fall Creek Park",
@@ -671,7 +839,13 @@
 "type": "New ballpark",
 "park": "Indianapolis Memorial Stadium",
 "capacity": 41900,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [330,360,380,405,380,360,330],
+"walls": [10,10,10,10,10,10,10],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 1981,
@@ -692,7 +866,13 @@
 "type": "New ballpark",
 "park": "Indianapolis Yards",
 "capacity": 39700,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [330,360,380,400,365,350,320],
+"walls": [7,7,7,7,7,16,16],
+"quirk": "shaped to recall Fall Creek Park: a short right field, a 16-foot wall in right",
+"draft": true
+}
 }
 ]
 },
@@ -985,7 +1165,13 @@
 "type": "New ballpark",
 "park": "Estadio Municipal de Torreón",
 "capacity": 46300,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [325,355,370,405,370,355,325],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 1998,
@@ -999,7 +1185,13 @@
 "type": "New ballpark",
 "park": "Estadio de los Algodoneros",
 "capacity": 45600,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [330,360,375,415,385,365,330],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "shaped to recall Estadio del Nazas: a center field deeper than the fashion",
+"draft": true
+}
 }
 ]
 },
@@ -1052,6 +1244,18 @@
 "note": "lights installed for night games"
 },
 {
+"year": 1945,
+"type": "Fences",
+"park": "Riverview Field",
+"capacity": null,
+"note": "an inner fence goes up, with the bullpens behind it: center comes in from 440 feet to 415; the tall wall stays where it is",
+"dims": {
+"lines": [330,365,375,415,375,360,320],
+"walls": [10,10,8,8,8,12,12],
+"quirk": "the fences moved in; everything else about the park, its ground rule included, stays"
+}
+},
+{
 "year": 1952,
 "type": "Expansion",
 "park": "Riverview Field",
@@ -1063,7 +1267,13 @@
 "type": "New ballpark",
 "park": "Omaha Stadium",
 "capacity": 40700,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [330,360,380,405,380,360,330],
+"walls": [10,10,10,10,10,10,10],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 1966,
@@ -1077,7 +1287,13 @@
 "type": "New ballpark",
 "park": "Storm Chasers Ballpark",
 "capacity": 39400,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [330,365,385,405,365,350,320],
+"walls": [8,8,8,8,8,12,12],
+"quirk": "shaped to recall Riverview Field: a short right field, a 12-foot wall in right",
+"draft": true
+}
 }
 ]
 },
@@ -1123,11 +1339,29 @@
 "note": "lights installed for night games"
 },
 {
+"year": 1948,
+"type": "Fences",
+"park": "Trinity Field",
+"capacity": null,
+"note": "a wire fence cuts off the deepest part of the outfield: center comes in from 435 feet to 410",
+"dims": {
+"lines": [340,375,385,410,385,375,330],
+"walls": [9,9,8,8,8,9,9],
+"quirk": "the fences moved in; everything else about the park, its ground rule included, stays"
+}
+},
+{
 "year": 1970,
 "type": "New ballpark",
 "park": "Dallas Memorial Stadium",
 "capacity": 37200,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [330,360,375,405,375,360,330],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 1977,
@@ -1141,7 +1375,13 @@
 "type": "New ballpark",
 "park": "Dallas Yards",
 "capacity": 43100,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [335,365,380,405,375,360,330],
+"walls": [10,10,10,10,10,10,10],
+"quirk": "shaped to recall Trinity Field, with the same easy, even fence",
+"draft": true
+}
 }
 ]
 },
@@ -1187,11 +1427,29 @@
 "note": "lights installed for night games"
 },
 {
+"year": 1945,
+"type": "Fences",
+"park": "Parque Sabana Grande",
+"capacity": null,
+"note": "an inner fence goes up, with the bullpens behind it: center comes in from 435 feet to 405",
+"dims": {
+"lines": [340,365,375,405,375,365,330],
+"walls": [8,8,8,8,8,10,10],
+"quirk": "the fences moved in; everything else about the park, its ground rule included, stays"
+}
+},
+{
 "year": 1958,
 "type": "New ballpark",
 "park": "Estadio Nacional de Béisbol",
 "capacity": 49400,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [330,360,380,410,380,360,330],
+"walls": [10,10,10,10,10,10,10],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 1995,
@@ -1251,6 +1509,18 @@
 "note": "new bleachers in the outfield"
 },
 {
+"year": 1944,
+"type": "Fences",
+"park": "Oakwood Park",
+"capacity": null,
+"note": "a row of box seats goes in where the outfield was deepest: center comes in from 440 feet to 400",
+"dims": {
+"lines": [335,375,385,400,385,370,330],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "the fences moved in; everything else about the park, its ground rule included, stays"
+}
+},
+{
 "year": 1946,
 "type": "Expansion",
 "park": "Oakwood Park",
@@ -1269,7 +1539,13 @@
 "type": "New ballpark",
 "park": "Raleigh Stadium",
 "capacity": 42400,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [325,355,370,400,370,355,325],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 1966,
@@ -1283,7 +1559,13 @@
 "type": "New ballpark",
 "park": "Raleigh Yards",
 "capacity": 38700,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [330,365,385,405,380,360,330],
+"walls": [7,7,7,7,7,7,7],
+"quirk": "shaped to recall Oakwood Park, with the same easy, even fence",
+"draft": true
+}
 }
 ]
 },
@@ -1329,6 +1611,18 @@
 "note": "lights installed for night games"
 },
 {
+"year": 1947,
+"type": "Fences",
+"park": "Belle Isle Field",
+"capacity": null,
+"note": "new bleachers are built in front of the old wall: center comes in from 450 feet to 405",
+"dims": {
+"lines": [345,370,380,405,380,370,345],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "the fences moved in; everything else about the park, its ground rule included, stays"
+}
+},
+{
 "year": 1951,
 "type": "Expansion",
 "park": "Belle Isle Field",
@@ -1340,7 +1634,13 @@
 "type": "New ballpark",
 "park": "Oklahoma City Memorial Stadium",
 "capacity": 44100,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [330,360,375,410,375,360,330],
+"walls": [10,10,10,10,10,10,10],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 1976,
@@ -1361,7 +1661,13 @@
 "type": "New ballpark",
 "park": "Comets Ballpark",
 "capacity": 39400,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [330,365,385,400,380,365,335],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "shaped to recall Belle Isle Field, with the same easy, even fence",
+"draft": true
+}
 }
 ]
 },
@@ -1407,6 +1713,18 @@
 "note": "lights installed for night games"
 },
 {
+"year": 1952,
+"type": "Fences",
+"park": "Parque del Cerro",
+"capacity": null,
+"note": "a row of box seats goes in where the outfield was deepest: center comes in from 445 feet to 415",
+"dims": {
+"lines": [340,365,375,415,375,365,340],
+"walls": [9,9,8,8,8,9,9],
+"quirk": "the fences moved in; everything else about the park, its ground rule included, stays"
+}
+},
+{
 "year": 1957,
 "type": "Expansion",
 "park": "Parque del Cerro",
@@ -1439,7 +1757,12 @@
 "type": "Renovation",
 "park": "Parque del Cerro",
 "capacity": 38200,
-"note": "rebuilt in place, same name"
+"note": "rebuilt in place, same name; center comes in from 415 feet to 400",
+"dims": {
+"lines": [340,365,375,400,375,365,340],
+"walls": [9,9,8,8,8,9,9],
+"quirk": "rebuilt in place with shorter fences; the walls, the corners and the ground rule stay"
+}
 }
 ]
 },
@@ -1503,7 +1826,13 @@
 "type": "New ballpark",
 "park": "Los Angeles Stadium",
 "capacity": 43600,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [335,365,385,410,385,365,335],
+"walls": [10,10,10,10,10,10,10],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 1976,
@@ -1517,7 +1846,13 @@
 "type": "New ballpark",
 "park": "Los Angeles Yards",
 "capacity": 42900,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [335,365,385,405,385,365,330],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "shaped to recall Arroyo Seco Field, with the same easy, even fence",
+"draft": true
+}
 }
 ]
 },
@@ -1582,6 +1917,18 @@
 "park": "Blue Valley Park",
 "capacity": 40100,
 "note": "new bleachers in the outfield"
+},
+{
+"year": 1948,
+"type": "Fences",
+"park": "Blue Valley Park",
+"capacity": null,
+"note": "a wire fence cuts off the deepest part of the outfield: center comes in from 440 feet to 400; the tall wall stays where it is",
+"dims": {
+"lines": [340,375,385,400,385,365,330],
+"walls": [8,8,8,8,8,12,12],
+"quirk": "the fences moved in; everything else about the park, its ground rule included, stays"
+}
 },
 {
 "year": 1962,
@@ -1673,7 +2020,13 @@
 "type": "New ballpark",
 "park": "Estadio Municipal de Managua",
 "capacity": 49000,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [335,365,385,405,385,365,335],
+"walls": [12,12,12,12,12,12,12],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 1980,
@@ -1687,7 +2040,13 @@
 "type": "New ballpark",
 "park": "Nuevo Estadio Managua",
 "capacity": 48500,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [335,365,380,405,375,350,315],
+"walls": [7,7,7,7,7,7,7],
+"quirk": "shaped to recall Parque Tiscapa: a short right field",
+"draft": true
+}
 }
 ]
 },
@@ -1751,7 +2110,13 @@
 "type": "New ballpark",
 "park": "Estadio Municipal de Santo Domingo",
 "capacity": 39700,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [330,360,375,400,375,360,330],
+"walls": [10,10,10,10,10,10,10],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 1971,
@@ -1772,7 +2137,13 @@
 "type": "New ballpark",
 "park": "Estadio de los Tigres",
 "capacity": 41200,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [330,360,380,410,375,350,315],
+"walls": [7,7,7,7,7,7,7],
+"quirk": "shaped to recall Parque Gazcue: a short right field",
+"draft": true
+}
 }
 ]
 },
@@ -1825,6 +2196,18 @@
 "note": "lights installed for night games"
 },
 {
+"year": 1945,
+"type": "Fences",
+"park": "Estadio de la Alameda",
+"capacity": null,
+"note": "a low board fence goes up in front of the old one: center comes in from 445 feet to 415",
+"dims": {
+"lines": [340,370,380,415,380,370,340],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "the fences moved in; everything else about the park, its ground rule included, stays"
+}
+},
+{
 "year": 1959,
 "type": "Expansion",
 "park": "Estadio de la Alameda",
@@ -1850,7 +2233,13 @@
 "type": "New ballpark",
 "park": "Nuevo Estadio Hermosillo",
 "capacity": 42500,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [335,365,385,400,380,360,330],
+"walls": [10,10,10,10,10,10,10],
+"quirk": "shaped to recall Estadio de la Alameda, with the same easy, even fence",
+"draft": true
+}
 }
 ]
 },
@@ -1905,11 +2294,29 @@
 "note": "new bleachers in the outfield"
 },
 {
+"year": 1947,
+"type": "Fences",
+"park": "Estádio da Ponte Grande",
+"capacity": null,
+"note": "a wire fence cuts off the deepest part of the outfield: center comes in from 425 feet to 410",
+"dims": {
+"lines": [335,370,380,410,380,370,335],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "the fences moved in; everything else about the park, its ground rule included, stays"
+}
+},
+{
 "year": 1957,
 "type": "New ballpark",
 "park": "Estádio Municipal de São Paulo",
 "capacity": 43400,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [340,365,380,400,380,365,340],
+"walls": [10,10,10,10,10,10,10],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 1967,
@@ -1930,7 +2337,13 @@
 "type": "New ballpark",
 "park": "Novo Estádio de São Paulo",
 "capacity": 46300,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [330,360,380,405,380,365,335],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "shaped to recall Estádio da Ponte Grande, with the same easy, even fence",
+"draft": true
+}
 }
 ]
 },
@@ -1990,11 +2403,29 @@
 "note": "an expanded upper deck"
 },
 {
+"year": 1951,
+"type": "Fences",
+"park": "Cumberland Park",
+"capacity": null,
+"note": "new bleachers are built in front of the old wall: center comes in from 425 feet to 415; the tall wall stays where it is",
+"dims": {
+"lines": [345,370,380,415,390,340,300],
+"walls": [8,8,8,8,16,22,22],
+"quirk": "the fences moved in; everything else about the park, its ground rule included, stays"
+}
+},
+{
 "year": 1960,
 "type": "New ballpark",
 "park": "Nashville Stadium",
 "capacity": 40400,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [330,360,380,410,380,360,330],
+"walls": [10,10,10,10,10,10,10],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 1995,
@@ -2015,7 +2446,13 @@
 "type": "New ballpark",
 "park": "Sounds Ballpark",
 "capacity": 38700,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [335,365,385,405,370,350,315],
+"walls": [10,10,10,10,10,22,22],
+"quirk": "shaped to recall Cumberland Park: a short right field, a 22-foot wall in right",
+"draft": true
+}
 }
 ]
 },
@@ -2088,7 +2525,13 @@
 "type": "New ballpark",
 "park": "Estadio de los Mariachis",
 "capacity": 48400,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [335,365,380,405,385,365,330],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "shaped to recall Parque Agua Azul, with the same easy, even fence",
+"draft": true
+}
 }
 ]
 },
@@ -2139,6 +2582,18 @@
 "park": "Bridgeport Park",
 "capacity": 27900,
 "note": "extra seats along the foul lines"
+},
+{
+"year": 1946,
+"type": "Fences",
+"park": "Bridgeport Park",
+"capacity": null,
+"note": "a low board fence goes up in front of the old one: center comes in from 430 feet to 410",
+"dims": {
+"lines": [360,380,390,410,390,380,360],
+"walls": [10,10,8,8,8,10,10],
+"quirk": "the fences moved in; everything else about the park, its ground rule included, stays"
+}
 },
 {
 "year": 1947,
@@ -2258,7 +2713,13 @@
 "type": "New ballpark",
 "park": "Pirates Ballpark",
 "capacity": 42300,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [330,365,385,410,370,350,320],
+"walls": [7,7,7,7,7,14,14],
+"quirk": "shaped to recall Allegheny Field: a short right field, a 14-foot wall in right, a center field deeper than the fashion",
+"draft": true
+}
 }
 ]
 },
@@ -2318,11 +2779,29 @@
 "note": "lights installed for night games"
 },
 {
+"year": 1951,
+"type": "Fences",
+"park": "Tulane Avenue Park",
+"capacity": null,
+"note": "new bleachers are built in front of the old wall: center comes in from 440 feet to 405; the tall wall stays where it is",
+"dims": {
+"lines": [365,365,375,405,390,340,310],
+"walls": [8,8,8,8,14,20,20],
+"quirk": "the fences moved in; everything else about the park, its ground rule included, stays"
+}
+},
+{
 "year": 1965,
 "type": "New ballpark",
 "park": "New Orleans Stadium",
 "capacity": 42900,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [330,360,375,410,375,360,330],
+"walls": [10,10,10,10,10,10,10],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 1987,
@@ -2343,7 +2822,13 @@
 "type": "New ballpark",
 "park": "New Orleans Yards",
 "capacity": 43100,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [330,365,385,400,365,350,320],
+"walls": [8,8,8,8,8,20,20],
+"quirk": "shaped to recall Tulane Avenue Park: a short right field, a 20-foot wall in right",
+"draft": true
+}
 }
 ]
 },
@@ -2389,6 +2874,18 @@
 }
 },
 {
+"year": 1943,
+"type": "Fences",
+"park": "Balboa Field",
+"capacity": null,
+"note": "new bleachers are built in front of the old wall: center comes in from 420 feet to 405",
+"dims": {
+"lines": [335,365,375,405,375,360,325],
+"walls": [10,10,8,8,8,8,8],
+"quirk": "the fences moved in; everything else about the park, its ground rule included, stays"
+}
+},
+{
 "year": 1948,
 "type": "Lights",
 "park": "Balboa Field",
@@ -2428,7 +2925,13 @@
 "type": "New ballpark",
 "park": "San Diego Yards",
 "capacity": 46300,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [335,365,380,405,365,345,315],
+"walls": [7,7,7,7,7,7,7],
+"quirk": "shaped to recall Balboa Field: a short right field",
+"draft": true
+}
 }
 ]
 },
@@ -2481,11 +2984,29 @@
 "note": "lights installed for night games"
 },
 {
+"year": 1946,
+"type": "Fences",
+"park": "Allapattah Park",
+"capacity": null,
+"note": "new bleachers are built in front of the old wall: center comes in from 420 feet to 405",
+"dims": {
+"lines": [335,370,385,405,385,360,325],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "the fences moved in; everything else about the park, its ground rule included, stays"
+}
+},
+{
 "year": 1968,
 "type": "New ballpark",
 "park": "Miami Memorial Stadium",
 "capacity": 45300,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [330,360,375,410,375,360,330],
+"walls": [10,10,10,10,10,10,10],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 1991,
@@ -2499,7 +3020,13 @@
 "type": "New ballpark",
 "park": "Marlins Ballpark",
 "capacity": 48000,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [335,365,385,405,365,350,320],
+"walls": [7,7,7,7,7,7,7],
+"quirk": "shaped to recall Allapattah Park: a short right field",
+"draft": true
+}
 }
 ]
 },
@@ -2559,6 +3086,18 @@
 "park": "Dilworth Park",
 "capacity": null,
 "note": "lights installed for night games"
+},
+{
+"year": 1954,
+"type": "Fences",
+"park": "Dilworth Park",
+"capacity": null,
+"note": "a row of box seats goes in where the outfield was deepest: center comes in from 430 feet to 410; the tall wall stays where it is",
+"dims": {
+"lines": [355,375,385,410,385,340,315],
+"walls": [8,8,8,8,8,12,12],
+"quirk": "the fences moved in; everything else about the park, its ground rule included, stays"
+}
 },
 {
 "year": 1965,
@@ -2657,7 +3196,13 @@
 "type": "New ballpark",
 "park": "Stade olympique de Montreal",
 "capacity": 41100,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [325,355,375,405,375,355,325],
+"walls": [12,12,12,12,12,12,12],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 1985,
@@ -2678,7 +3223,13 @@
 "type": "New ballpark",
 "park": "Stade des Expos",
 "capacity": 43600,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [330,365,385,405,380,365,335],
+"walls": [7,7,7,7,7,7,7],
+"quirk": "shaped to recall Parc Maisonneuve, with the same easy, even fence",
+"draft": true
+}
 }
 ]
 },
@@ -2742,7 +3293,13 @@
 "type": "New ballpark",
 "park": "Tampa Bay Stadium",
 "capacity": 48800,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [325,355,375,410,375,355,325],
+"walls": [12,12,12,12,12,12,12],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 1998,
@@ -2756,7 +3313,13 @@
 "type": "New ballpark",
 "park": "Tampa Bay Yards",
 "capacity": 42000,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [335,365,380,400,375,360,335],
+"walls": [10,10,10,10,10,10,10],
+"quirk": "shaped to recall Hillsborough Park, with the same easy, even fence",
+"draft": true
+}
 }
 ]
 },
@@ -2834,7 +3397,12 @@
 "type": "Renovation",
 "park": "Menomonee Field",
 "capacity": 47400,
-"note": "rebuilt in place, same name"
+"note": "rebuilt in place, same name; center comes in from 420 feet to 405",
+"dims": {
+"lines": [320,365,375,405,375,365,320],
+"walls": [12,12,8,8,8,12,12],
+"quirk": "rebuilt in place with shorter fences; the walls, the corners and the ground rule stay"
+}
 },
 {
 "year": 1993,
@@ -2848,7 +3416,13 @@
 "type": "New ballpark",
 "park": "Milwaukee Yards",
 "capacity": 46300,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [335,360,375,405,380,360,330],
+"walls": [8,8,8,8,8,12,12],
+"quirk": "shaped to recall Menomonee Field: a 12-foot wall in right",
+"draft": true
+}
 }
 ]
 },
@@ -2995,11 +3569,28 @@
 "note": "lights installed for night games"
 },
 {
+"year": 1955,
+"type": "Fences",
+"park": "Buffalo Bayou Park",
+"capacity": null,
+"note": "a row of box seats goes in where the outfield was deepest: center comes in from 455 feet to 420; the tall wall stays where it is",
+"dims": {
+"lines": [340,380,390,420,420,370,325],
+"walls": [10,10,8,8,12,14,14],
+"quirk": "the fences moved in; everything else about the park, its ground rule included, stays"
+}
+},
+{
 "year": 1965,
 "type": "Renovation",
 "park": "Buffalo Bayou Park",
 "capacity": 47900,
-"note": "rebuilt in place, same name"
+"note": "rebuilt in place, same name; center comes in from 420 feet to 420",
+"dims": {
+"lines": [340,370,380,420,420,370,325],
+"walls": [10,10,8,8,12,14,14],
+"quirk": "rebuilt in place with shorter fences; the walls, the corners and the ground rule stay"
+}
 },
 {
 "year": 1972,
@@ -3013,7 +3604,13 @@
 "type": "New ballpark",
 "park": "Houston Yards",
 "capacity": 43700,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [335,360,375,405,365,350,320],
+"walls": [10,10,10,10,10,14,14],
+"quirk": "shaped to recall Buffalo Bayou Park: a short right field, a 14-foot wall in right",
+"draft": true
+}
 }
 ]
 },
@@ -3070,7 +3667,13 @@
 "type": "New ballpark",
 "park": "Atlanta Memorial Stadium",
 "capacity": 45200,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [330,360,380,410,380,360,330],
+"walls": [12,12,12,12,12,12,12],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 1975,
@@ -3091,7 +3694,13 @@
 "type": "New ballpark",
 "park": "Atlanta Yards",
 "capacity": 43200,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [335,365,385,420,365,345,315],
+"walls": [8,8,8,8,8,12,12],
+"quirk": "shaped to recall Ponce Springs Park: a short right field, a 12-foot wall in right, a center field deeper than the fashion",
+"draft": true
+}
 }
 ]
 },
@@ -3144,11 +3753,29 @@
 "note": "a second deck over the grandstand"
 },
 {
+"year": 1949,
+"type": "Fences",
+"park": "Lexington Avenue Park",
+"capacity": null,
+"note": "a wire fence cuts off the deepest part of the outfield: center comes in from 450 feet to 400; the tall wall stays where it is",
+"dims": {
+"lines": [375,380,390,400,395,340,290],
+"walls": [10,10,8,8,20,40,40],
+"quirk": "the fences moved in; everything else about the park, its ground rule included, stays"
+}
+},
+{
 "year": 1965,
 "type": "New ballpark",
 "park": "Cleveland Stadium",
 "capacity": 42200,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [335,360,375,405,375,360,335],
+"walls": [12,12,12,12,12,12,12],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 1989,
@@ -3162,7 +3789,13 @@
 "type": "New ballpark",
 "park": "Cleveland Yards",
 "capacity": 40100,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [330,365,385,405,370,350,315],
+"walls": [8,8,8,8,8,25,25],
+"quirk": "shaped to recall Lexington Avenue Park: a short right field, a 25-foot wall in right",
+"draft": true
+}
 }
 ]
 },
@@ -3233,7 +3866,13 @@
 "type": "New ballpark",
 "park": "Minnesota Memorial Stadium",
 "capacity": 41900,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [330,360,380,405,380,360,330],
+"walls": [10,10,10,10,10,10,10],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 1980,
@@ -3254,7 +3893,13 @@
 "type": "New ballpark",
 "park": "Twins Ballpark",
 "capacity": 42200,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [330,365,385,405,370,345,310],
+"walls": [8,8,8,8,8,25,25],
+"quirk": "shaped to recall Lake Street Park: a short right field, a 25-foot wall in right",
+"draft": true
+}
 }
 ]
 },
@@ -3314,6 +3959,30 @@
 "note": "lights installed for night games"
 },
 {
+"year": 1943,
+"type": "Fences",
+"park": "Mission Road Park",
+"capacity": null,
+"note": "a low board fence goes up in front of the old one: center comes in from 440 feet to 410; the tall wall stays where it is",
+"dims": {
+"lines": [345,370,380,410,380,360,325],
+"walls": [8,8,8,8,8,14,14],
+"quirk": "the fences moved in; everything else about the park, its ground rule included, stays"
+}
+},
+{
+"year": 1949,
+"type": "Fences",
+"park": "Mission Road Park",
+"capacity": null,
+"note": "the new fence comes down after 6 seasons, and center is 440 feet again",
+"dims": {
+"lines": [345,380,415,440,405,360,325],
+"walls": [8,8,8,8,10,14,14],
+"quirk": "the old distances are back"
+}
+},
+{
 "year": 1950,
 "type": "Expansion",
 "park": "Mission Road Park",
@@ -3325,7 +3994,12 @@
 "type": "Renovation",
 "park": "Mission Road Park",
 "capacity": 42000,
-"note": "rebuilt in place, same name"
+"note": "rebuilt in place, same name; center comes in from 440 feet to 410",
+"dims": {
+"lines": [345,370,380,410,380,360,325],
+"walls": [8,8,8,8,8,14,14],
+"quirk": "rebuilt in place with shorter fences; the walls, the corners and the ground rule stay"
+}
 },
 {
 "year": 1977,
@@ -3424,7 +4098,12 @@
 "type": "Renovation",
 "park": "Parque El Prado",
 "capacity": 37100,
-"note": "rebuilt in place, same name"
+"note": "rebuilt in place, same name; center comes in from 420 feet to 400",
+"dims": {
+"lines": [340,365,375,400,375,365,340],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "rebuilt in place with shorter fences; the walls, the corners and the ground rule stay"
+}
 },
 {
 "year": 1983,
@@ -3537,7 +4216,13 @@
 "type": "New ballpark",
 "park": "Estadio de los Diablos Rojos",
 "capacity": 48300,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [345,375,390,430,390,375,345],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "shaped to recall Estadio de la Condesa: a center field deeper than the fashion",
+"draft": true
+}
 }
 ]
 },
@@ -3629,7 +4314,13 @@
 "type": "New ballpark",
 "park": "Baltimore Yards",
 "capacity": 44500,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [320,350,370,400,385,365,330],
+"walls": [16,16,10,10,10,10,10],
+"quirk": "shaped to recall Druid Hill Field: a short left field, a 16-foot wall in left",
+"draft": true
+}
 }
 ]
 },
@@ -3693,7 +4384,13 @@
 "type": "New ballpark",
 "park": "Estadio Nacional de Béisbol",
 "capacity": 39100,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [340,370,385,400,385,370,340],
+"walls": [10,10,10,10,10,10,10],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 1962,
@@ -3707,7 +4404,13 @@
 "type": "New ballpark",
 "park": "Nuevo Estadio Maracaibo",
 "capacity": 39100,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [330,365,385,405,380,360,330],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "shaped to recall Estadio del Milagro, with the same easy, even fence",
+"draft": true
+}
 }
 ]
 },
@@ -3760,6 +4463,18 @@
 "note": "lights installed for night games"
 },
 {
+"year": 1944,
+"type": "Fences",
+"park": "Parque del Obispado",
+"capacity": null,
+"note": "an inner fence goes up, with the bullpens behind it: center comes in from 430 feet to 415; the tall wall stays where it is",
+"dims": {
+"lines": [330,365,385,415,385,370,335],
+"walls": [12,12,8,8,8,8,8],
+"quirk": "the fences moved in; everything else about the park, its ground rule included, stays"
+}
+},
+{
 "year": 1954,
 "type": "Renovation",
 "park": "Parque del Obispado",
@@ -3792,7 +4507,13 @@
 "type": "New ballpark",
 "park": "Estadio de los Sultanes",
 "capacity": 47200,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [340,370,385,405,380,360,330],
+"walls": [12,12,8,8,8,8,8],
+"quirk": "shaped to recall Parque del Obispado: a 12-foot wall in left",
+"draft": true
+}
 }
 ]
 },
@@ -3852,11 +4573,29 @@
 "note": "lights installed for night games"
 },
 {
+"year": 1955,
+"type": "Fences",
+"park": "Potrero Field",
+"capacity": null,
+"note": "a low board fence goes up in front of the old one: center comes in from 425 feet to 405; the tall wall stays where it is",
+"dims": {
+"lines": [325,365,375,405,375,350,315],
+"walls": [12,12,8,8,8,14,14],
+"quirk": "the fences moved in; everything else about the park, its ground rule included, stays"
+}
+},
+{
 "year": 1963,
 "type": "New ballpark",
 "park": "San Francisco Stadium",
 "capacity": 41100,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [330,360,375,410,375,360,330],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 1984,
@@ -3870,7 +4609,13 @@
 "type": "New ballpark",
 "park": "San Francisco Yards",
 "capacity": 44600,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [335,365,385,405,365,345,315],
+"walls": [10,10,10,10,10,14,14],
+"quirk": "shaped to recall Potrero Field: a short right field, a 14-foot wall in right",
+"draft": true
+}
 }
 ]
 },
@@ -3923,6 +4668,18 @@
 "note": "extra seats along the foul lines"
 },
 {
+"year": 1944,
+"type": "Fences",
+"park": "Don Valley Park",
+"capacity": null,
+"note": "new bleachers are built in front of the old wall: center comes in from 445 feet to 415; the tall wall stays where it is",
+"dims": {
+"lines": [340,375,385,415,385,355,315],
+"walls": [8,8,8,8,8,14,14],
+"quirk": "the fences moved in; everything else about the park, its ground rule included, stays"
+}
+},
+{
 "year": 1947,
 "type": "Lights",
 "park": "Don Valley Park",
@@ -3934,7 +4691,13 @@
 "type": "New ballpark",
 "park": "Toronto Memorial Stadium",
 "capacity": 49900,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [335,365,380,400,380,365,335],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 1964,
@@ -3962,7 +4725,13 @@
 "type": "New ballpark",
 "park": "Blue Jays Ballpark",
 "capacity": 42700,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [330,365,385,410,375,355,320],
+"walls": [8,8,8,8,8,14,14],
+"quirk": "shaped to recall Don Valley Park: a short right field, a 14-foot wall in right",
+"draft": true
+}
 }
 ]
 },
@@ -4008,6 +4777,18 @@
 "note": "new bleachers in the outfield"
 },
 {
+"year": 1942,
+"type": "Fences",
+"park": "Boulevard Field",
+"capacity": null,
+"note": "new bleachers are built in front of the old wall: center comes in from 440 feet to 405; the tall wall stays where it is",
+"dims": {
+"lines": [345,380,390,405,400,355,325],
+"walls": [9,9,8,8,12,12,12],
+"quirk": "the fences moved in; everything else about the park, its ground rule included, stays"
+}
+},
+{
 "year": 1946,
 "type": "Lights",
 "park": "Boulevard Field",
@@ -4040,7 +4821,13 @@
 "type": "New ballpark",
 "park": "Flying Squirrels Ballpark",
 "capacity": 39000,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [335,365,380,405,370,350,320],
+"walls": [8,8,8,8,8,12,12],
+"quirk": "shaped to recall Boulevard Field: a short right field, a 12-foot wall in right",
+"draft": true
+}
 }
 ]
 },
@@ -4098,6 +4885,18 @@
 "park": "Al-Rumaila Ground",
 "capacity": null,
 "note": "lights installed for night games"
+},
+{
+"year": 1944,
+"type": "Fences",
+"park": "Al-Rumaila Ground",
+"capacity": null,
+"note": "a low board fence goes up in front of the old one: center comes in from 440 feet to 400",
+"dims": {
+"lines": [335,370,380,400,380,370,335],
+"walls": [6,6,6,6,6,6,6],
+"quirk": "the fences moved in; everything else about the park, its ground rule included, stays"
+}
 },
 {
 "year": 1955,
@@ -4189,7 +4988,13 @@
 "type": "New ballpark",
 "park": "Estadio Municipal de Barcelona",
 "capacity": 43600,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [330,360,380,400,380,360,330],
+"walls": [10,10,10,10,10,10,10],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 1992,
@@ -4203,7 +5008,13 @@
 "type": "New ballpark",
 "park": "Nuevo Estadio Barcelona",
 "capacity": 41800,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [310,340,360,405,385,365,335],
+"walls": [16,16,8,8,8,8,8],
+"quirk": "shaped to recall Camp del Guinardó: a short left field, a 16-foot wall in left",
+"draft": true
+}
 }
 ]
 },
@@ -4253,7 +5064,13 @@
 "type": "New ballpark",
 "park": "Singapore Stadium",
 "capacity": 36300,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [335,360,375,405,375,360,335],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 1978,
@@ -4274,7 +5091,13 @@
 "type": "New ballpark",
 "park": "Singapore Yards",
 "capacity": 37500,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [330,360,380,400,380,365,335],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "shaped to recall Balestier Ground, with the same easy, even fence",
+"draft": true
+}
 }
 ]
 },
@@ -4426,11 +5249,41 @@
 "note": "lights installed for night games"
 },
 {
+"year": 1940,
+"type": "Fences",
+"park": "Kangaroo Point Field",
+"capacity": null,
+"note": "a wire fence cuts off the deepest part of the outfield: center comes in from 425 feet to 400; the tall wall stays where it is",
+"dims": {
+"lines": [350,365,375,400,375,350,310],
+"walls": [6,6,6,8,8,14,14],
+"quirk": "the fences moved in; everything else about the park, its ground rule included, stays"
+}
+},
+{
+"year": 1948,
+"type": "Fences",
+"park": "Kangaroo Point Field",
+"capacity": null,
+"note": "the new fence comes down after 8 seasons, and center is 425 feet again",
+"dims": {
+"lines": [350,385,410,425,395,350,310],
+"walls": [6,6,6,8,10,14,14],
+"quirk": "the old distances are back"
+}
+},
+{
 "year": 1960,
 "type": "New ballpark",
 "park": "Brisbane Stadium",
 "capacity": 45700,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [340,365,380,410,380,365,340],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 1974,
@@ -4444,7 +5297,13 @@
 "type": "New ballpark",
 "park": "Bandits Ballpark",
 "capacity": 40800,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [330,360,375,405,370,350,320],
+"walls": [8,8,8,8,8,14,14],
+"quirk": "shaped to recall Kangaroo Point Field: a short right field, a 14-foot wall in right",
+"draft": true
+}
 }
 ]
 },
@@ -4522,7 +5381,12 @@
 "type": "Renovation",
 "park": "Dadar Ground",
 "capacity": 46400,
-"note": "rebuilt in place, same name"
+"note": "rebuilt in place, same name; center comes in from 415 feet to 400",
+"dims": {
+"lines": [335,365,375,400,375,365,335],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "rebuilt in place with shorter fences; the walls, the corners and the ground rule stay"
+}
 }
 ]
 },
@@ -4582,6 +5446,18 @@
 "note": "lights installed for night games"
 },
 {
+"year": 1937,
+"type": "Fences",
+"park": "Moran Hill Ground",
+"capacity": null,
+"note": "a wire fence cuts off the deepest part of the outfield: center comes in from 435 feet to 405; the tall wall stays where it is",
+"dims": {
+"lines": [330,370,385,405,385,370,330],
+"walls": [12,12,8,8,8,12,12],
+"quirk": "the fences moved in; everything else about the park, its ground rule included, stays"
+}
+},
+{
 "year": 1964,
 "type": "Renovation",
 "park": "Moran Hill Ground",
@@ -4639,6 +5515,18 @@
 }
 },
 {
+"year": 1941,
+"type": "Fences",
+"park": "Goudi Field",
+"capacity": null,
+"note": "new bleachers are built in front of the old wall: center comes in from 440 feet to 405",
+"dims": {
+"lines": [345,370,380,405,380,370,345],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "the fences moved in; everything else about the park, its ground rule included, stays"
+}
+},
+{
 "year": 1947,
 "type": "Lights",
 "park": "Goudi Field",
@@ -4657,7 +5545,13 @@
 "type": "New ballpark",
 "park": "Athens Stadium",
 "capacity": 44200,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [340,370,385,410,385,370,340],
+"walls": [10,10,10,10,10,10,10],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 1983,
@@ -4742,7 +5636,13 @@
 "type": "New ballpark",
 "park": "Manchester Stadium",
 "capacity": 45000,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [335,365,380,410,380,365,335],
+"walls": [12,12,12,12,12,12,12],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 1961,
@@ -4763,7 +5663,13 @@
 "type": "New ballpark",
 "park": "Manchester Yards",
 "capacity": 38700,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [340,365,380,400,385,365,335],
+"walls": [8,8,8,8,8,12,12],
+"quirk": "shaped to recall Moss Side Field: a 12-foot wall in right",
+"draft": true
+}
 }
 ]
 },
@@ -4816,6 +5722,18 @@
 "note": "lights installed for night games"
 },
 {
+"year": 1957,
+"type": "Fences",
+"park": "Stadio del Sempione",
+"capacity": null,
+"note": "an inner fence goes up, with the bullpens behind it: center comes in from 425 feet to 410",
+"dims": {
+"lines": [345,370,380,410,380,370,340],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "the fences moved in; everything else about the park, its ground rule included, stays"
+}
+},
+{
 "year": 1961,
 "type": "Renovation",
 "park": "Stadio del Sempione",
@@ -4848,7 +5766,13 @@
 "type": "New ballpark",
 "park": "Ballpark Milano",
 "capacity": 40400,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [330,360,380,405,385,365,330],
+"walls": [7,7,7,7,7,7,7],
+"quirk": "shaped to recall Stadio del Sempione, with the same easy, even fence",
+"draft": true
+}
 }
 ]
 },
@@ -4922,11 +5846,29 @@
 "note": "lights installed for night games"
 },
 {
+"year": 1948,
+"type": "Fences",
+"park": "Ballsbridge Field",
+"capacity": null,
+"note": "a wire fence cuts off the deepest part of the outfield: center comes in from 420 feet to 410",
+"dims": {
+"lines": [325,355,385,410,385,370,340],
+"walls": [10,10,8,8,8,8,8],
+"quirk": "the fences moved in; everything else about the park, its ground rule included, stays"
+}
+},
+{
 "year": 1956,
 "type": "New ballpark",
 "park": "Dublin Stadium",
 "capacity": 41800,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [325,360,380,405,380,360,325],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 1962,
@@ -4947,7 +5889,13 @@
 "type": "New ballpark",
 "park": "Dublin Yards",
 "capacity": 40500,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [315,345,365,400,375,360,330],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "shaped to recall Ballsbridge Field: a short left field",
+"draft": true
+}
 }
 ]
 },
@@ -5000,11 +5948,29 @@
 "note": "a second deck over the grandstand"
 },
 {
+"year": 1946,
+"type": "Fences",
+"park": "White City Ground",
+"capacity": null,
+"note": "new bleachers are built in front of the old wall: center comes in from 440 feet to 400",
+"dims": {
+"lines": [325,370,390,400,390,370,325],
+"walls": [7,7,7,7,7,7,7],
+"quirk": "the fences moved in; everything else about the park, its ground rule included, stays"
+}
+},
+{
 "year": 1958,
 "type": "New ballpark",
 "park": "London Stadium",
 "capacity": 43700,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [335,360,375,410,375,360,335],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 1971,
@@ -5025,7 +5991,13 @@
 "type": "New ballpark",
 "park": "Monarchs Ballpark",
 "capacity": 41800,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [335,365,385,400,385,365,330],
+"walls": [7,7,7,7,7,7,7],
+"quirk": "shaped to recall White City Ground, with the same easy, even fence",
+"draft": true
+}
 }
 ]
 },
@@ -5084,7 +6056,13 @@
 "type": "New ballpark",
 "park": "Yokohama Kōen Yakyūjō",
 "capacity": 40200,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [340,370,385,400,385,370,340],
+"walls": [12,12,12,12,12,12,12],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 1977,
@@ -5176,7 +6154,13 @@
 "type": "New ballpark",
 "park": "Jakarta Stadium",
 "capacity": 46600,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [340,365,380,405,380,365,340],
+"walls": [10,10,10,10,10,10,10],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 1981,
@@ -5327,7 +6311,13 @@
 "type": "New ballpark",
 "park": "Cape Town Memorial Stadium",
 "capacity": 44200,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [330,355,370,410,370,355,330],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 1981,
@@ -5341,7 +6331,13 @@
 "type": "New ballpark",
 "park": "Cape Town Yards",
 "capacity": 46700,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [335,360,375,410,370,350,320],
+"walls": [7,7,7,7,7,7,7],
+"quirk": "shaped to recall Rondebosch Field: a short right field",
+"draft": true
+}
 }
 ]
 },
@@ -5387,6 +6383,18 @@
 }
 },
 {
+"year": 1940,
+"type": "Fences",
+"park": "Korle Ground",
+"capacity": null,
+"note": "a low board fence goes up in front of the old one: center comes in from 425 feet to 405",
+"dims": {
+"lines": [340,375,385,405,385,375,350],
+"walls": [8,8,8,8,6,6,6],
+"quirk": "the fences moved in; everything else about the park, its ground rule included, stays"
+}
+},
+{
 "year": 1946,
 "type": "Lights",
 "park": "Korle Ground",
@@ -5405,7 +6413,13 @@
 "type": "New ballpark",
 "park": "Accra Memorial Stadium",
 "capacity": 39300,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [330,355,370,400,370,355,330],
+"walls": [10,10,10,10,10,10,10],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 2000,
@@ -5419,7 +6433,13 @@
 "type": "New ballpark",
 "park": "Black Stars Ballpark",
 "capacity": 42400,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [315,350,370,400,380,365,340],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "shaped to recall Korle Ground: a short left field",
+"draft": true
+}
 }
 ]
 },
@@ -5477,6 +6497,18 @@
 "park": "Estádio da Ajuda",
 "capacity": 28500,
 "note": "extra seats along the foul lines"
+},
+{
+"year": 1952,
+"type": "Fences",
+"park": "Estádio da Ajuda",
+"capacity": null,
+"note": "a row of box seats goes in where the outfield was deepest: center comes in from 430 feet to 415; the tall wall stays where it is",
+"dims": {
+"lines": [325,360,390,415,390,375,340],
+"walls": [12,12,8,8,8,8,8],
+"quirk": "the fences moved in; everything else about the park, its ground rule included, stays"
+}
 },
 {
 "year": 1962,
@@ -5550,6 +6582,18 @@
 "note": "lights installed for night games"
 },
 {
+"year": 1939,
+"type": "Fences",
+"park": "Gudeok Ground",
+"capacity": null,
+"note": "a wire fence cuts off the deepest part of the outfield: center comes in from 430 feet to 410; the tall wall stays where it is",
+"dims": {
+"lines": [345,370,380,410,400,355,320],
+"walls": [8,8,8,8,12,16,16],
+"quirk": "the fences moved in; everything else about the park, its ground rule included, stays"
+}
+},
+{
 "year": 1947,
 "type": "Expansion",
 "park": "Gudeok Ground",
@@ -5561,7 +6605,13 @@
 "type": "New ballpark",
 "park": "Busan Civic Stadium",
 "capacity": 51100,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [335,365,380,405,380,365,335],
+"walls": [12,12,12,12,12,12,12],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 1983,
@@ -5582,7 +6632,13 @@
 "type": "New ballpark",
 "park": "Busan Dome",
 "capacity": 47300,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [330,360,375,400,370,350,320],
+"walls": [10,10,10,10,10,16,16],
+"quirk": "shaped to recall Gudeok Ground: a short right field, a 16-foot wall in right",
+"draft": true
+}
 }
 ]
 },
@@ -5795,7 +6851,12 @@
 "type": "Renovation",
 "park": "Stadion Sihlfeld",
 "capacity": 52100,
-"note": "rebuilt in place, same name"
+"note": "rebuilt in place, same name; center comes in from 425 feet to 400",
+"dims": {
+"lines": [335,370,380,400,380,360,325],
+"walls": [9,9,8,8,8,9,9],
+"quirk": "rebuilt in place with shorter fences; the walls, the corners and the ground rule stay"
+}
 },
 {
 "year": 1979,
@@ -5816,7 +6877,13 @@
 "type": "New ballpark",
 "park": "Ballpark Zürich",
 "capacity": 42000,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [335,365,385,405,375,355,320],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "shaped to recall Stadion Sihlfeld: a short right field",
+"draft": true
+}
 }
 ]
 },
@@ -5894,7 +6961,13 @@
 "type": "New ballpark",
 "park": "Sydney Yards",
 "capacity": 47800,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [335,365,385,405,380,365,340],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "shaped to recall Rushcutters Bay Ground, with the same easy, even fence",
+"draft": true
+}
 }
 ]
 },
@@ -5954,6 +7027,18 @@
 "note": "extra seats along the foul lines"
 },
 {
+"year": 1947,
+"type": "Fences",
+"park": "Kiangwan Field",
+"capacity": null,
+"note": "a wire fence cuts off the deepest part of the outfield: center comes in from 430 feet to 410",
+"dims": {
+"lines": [345,375,385,410,385,375,345],
+"walls": [7,7,7,7,7,7,7],
+"quirk": "the fences moved in; everything else about the park, its ground rule included, stays"
+}
+},
+{
 "year": 1951,
 "type": "Expansion",
 "park": "Kiangwan Field",
@@ -5965,7 +7050,13 @@
 "type": "New ballpark",
 "park": "Shanghai Intercontinental Stadium",
 "capacity": 41800,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [335,365,380,405,380,365,335],
+"walls": [10,10,10,10,10,10,10],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 1989,
@@ -5979,7 +7070,13 @@
 "type": "New ballpark",
 "park": "Shanghai Ballpark",
 "capacity": 37500,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [335,365,380,405,380,360,330],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "shaped to recall Kiangwan Field, with the same easy, even fence",
+"draft": true
+}
 }
 ]
 },
@@ -6039,6 +7136,18 @@
 "park": "Stadion Sendling",
 "capacity": 34800,
 "note": "a second deck over the grandstand"
+},
+{
+"year": 1951,
+"type": "Fences",
+"park": "Stadion Sendling",
+"capacity": null,
+"note": "a low board fence goes up in front of the old one: center comes in from 430 feet to 405",
+"dims": {
+"lines": [340,370,380,405,380,360,325],
+"walls": [8,8,8,8,8,10,10],
+"quirk": "the fences moved in; everything else about the park, its ground rule included, stays"
+}
 },
 {
 "year": 1962,
@@ -6137,7 +7246,13 @@
 "type": "New ballpark",
 "park": "Estádio Nacional de Beisebol",
 "capacity": 43100,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [330,360,375,405,375,360,330],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 1980,
@@ -6151,7 +7266,13 @@
 "type": "New ballpark",
 "park": "Novo Estádio de Porto",
 "capacity": 44300,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [330,365,385,400,370,350,315],
+"walls": [7,7,7,7,7,18,18],
+"quirk": "shaped to recall Estádio de Campanhã: a short right field, a 18-foot wall in right",
+"draft": true
+}
 }
 ]
 },
@@ -6208,7 +7329,13 @@
 "type": "New ballpark",
 "park": "Stade municipal de Paris",
 "capacity": 41700,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [335,360,375,410,375,360,335],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 1984,
@@ -6282,6 +7409,18 @@
 "note": "lights installed for night games"
 },
 {
+"year": 1944,
+"type": "Fences",
+"park": "Stadio del Vomero",
+"capacity": null,
+"note": "an inner fence goes up, with the bullpens behind it: center comes in from 420 feet to 405; the tall wall stays where it is",
+"dims": {
+"lines": [315,350,390,405,375,365,345],
+"walls": [18,18,12,8,8,8,8],
+"quirk": "the fences moved in; everything else about the park, its ground rule included, stays"
+}
+},
+{
 "year": 1949,
 "type": "Expansion",
 "park": "Stadio del Vomero",
@@ -6293,7 +7432,13 @@
 "type": "New ballpark",
 "park": "Stadio Comunale di Napoli",
 "capacity": 43100,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [330,360,375,405,375,360,330],
+"walls": [12,12,12,12,12,12,12],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 1962,
@@ -6307,7 +7452,13 @@
 "type": "New ballpark",
 "park": "Stadio dei Vesuvians",
 "capacity": 39000,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [320,350,370,405,380,365,335],
+"walls": [18,18,8,8,8,8,8],
+"quirk": "shaped to recall Stadio del Vomero: a short left field, a 18-foot wall in left",
+"draft": true
+}
 }
 ]
 },
@@ -6353,6 +7504,18 @@
 }
 },
 {
+"year": 1942,
+"type": "Fences",
+"park": "Shubra Ground",
+"capacity": null,
+"note": "new bleachers are built in front of the old wall: center comes in from 435 feet to 405",
+"dims": {
+"lines": [350,375,385,405,385,375,350],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "the fences moved in; everything else about the park, its ground rule included, stays"
+}
+},
+{
 "year": 1948,
 "type": "Lights",
 "park": "Shubra Ground",
@@ -6385,7 +7548,13 @@
 "type": "New ballpark",
 "park": "Cairo Yards",
 "capacity": 45100,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [330,360,380,400,385,365,335],
+"walls": [7,7,7,7,7,7,7],
+"quirk": "shaped to recall Shubra Ground, with the same easy, even fence",
+"draft": true
+}
 }
 ]
 },
@@ -6445,6 +7614,18 @@
 "note": "a second deck over the grandstand"
 },
 {
+"year": 1949,
+"type": "Fences",
+"park": "Stadion Vinohrady",
+"capacity": null,
+"note": "new bleachers are built in front of the old wall: center comes in from 425 feet to 415; the tall wall stays where it is",
+"dims": {
+"lines": [320,360,380,415,380,370,345],
+"walls": [12,12,8,8,8,8,8],
+"quirk": "the fences moved in; everything else about the park, its ground rule included, stays"
+}
+},
+{
 "year": 1956,
 "type": "Renovation",
 "park": "Stadion Vinohrady",
@@ -6470,7 +7651,13 @@
 "type": "New ballpark",
 "park": "Ballpark Praha",
 "capacity": 42800,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [315,345,365,400,385,370,340],
+"walls": [12,12,8,8,8,8,8],
+"quirk": "shaped to recall Stadion Vinohrady: a short left field, a 12-foot wall in left",
+"draft": true
+}
 }
 ]
 },
@@ -6548,7 +7735,13 @@
 "type": "New ballpark",
 "park": "Fukuoka Municipal Stadium",
 "capacity": 41400,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [330,360,375,405,375,360,330],
+"walls": [10,10,10,10,10,10,10],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 1978,
@@ -6569,7 +7762,13 @@
 "type": "New ballpark",
 "park": "Fukuoka Ballpark",
 "capacity": 44800,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [330,365,385,405,375,360,335],
+"walls": [7,7,7,7,7,7,7],
+"quirk": "shaped to recall Nishijin Kyujo, with the same easy, even fence",
+"draft": true
+}
 }
 ]
 },
@@ -6629,11 +7828,40 @@
 "note": "an expanded upper deck"
 },
 {
+"year": 1953,
+"type": "Fences",
+"park": "Deira Ground",
+"capacity": null,
+"note": "an inner fence goes up, with the bullpens behind it: center comes in from 425 feet to 410",
+"dims": {
+"lines": [350,380,390,410,390,380,350],
+"walls": [6,6,6,6,6,6,6],
+"quirk": "the fences moved in; everything else about the park, its ground rule included, stays"
+}
+},
+{
+"year": 1959,
+"type": "Fences",
+"park": "Deira Ground",
+"capacity": null,
+"note": "the new fence comes down after 6 seasons, and center is 425 feet again",
+"dims": {
+"lines": [350,390,415,425,415,390,350],
+"walls": [6,6,6,6,6,6,6],
+"quirk": "the old distances are back"
+}
+},
+{
 "year": 1971,
 "type": "Renovation",
 "park": "Deira Ground",
 "capacity": 48200,
-"note": "rebuilt in place, same name"
+"note": "rebuilt in place, same name; center comes in from 425 feet to 410",
+"dims": {
+"lines": [350,365,375,410,375,365,350],
+"walls": [6,6,6,6,6,6,6],
+"quirk": "rebuilt in place with shorter fences; the walls, the corners and the ground rule stay"
+}
 },
 {
 "year": 1981,
@@ -6654,7 +7882,13 @@
 "type": "New ballpark",
 "park": "Falcons Ballpark",
 "capacity": 45400,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [335,365,385,405,385,365,335],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "shaped to recall Deira Ground, with the same easy, even fence",
+"draft": true
+}
 }
 ]
 },
@@ -6707,11 +7941,29 @@
 "note": "extra seats along the foul lines"
 },
 {
+"year": 1950,
+"type": "Fences",
+"park": "Western Springs Park",
+"capacity": null,
+"note": "an inner fence goes up, with the bullpens behind it: center comes in from 430 feet to 400",
+"dims": {
+"lines": [350,370,380,400,380,370,340],
+"walls": [6,6,6,6,8,8,8],
+"quirk": "the fences moved in; everything else about the park, its ground rule included, stays"
+}
+},
+{
 "year": 1967,
 "type": "New ballpark",
 "park": "Auckland Stadium",
 "capacity": 45800,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [340,365,375,405,375,365,340],
+"walls": [10,10,10,10,10,10,10],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 1992,
@@ -6732,7 +7984,13 @@
 "type": "New ballpark",
 "park": "Auckland Yards",
 "capacity": 40100,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [335,360,375,410,370,350,315],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "shaped to recall Western Springs Park: a short right field",
+"draft": true
+}
 }
 ]
 },
@@ -6810,7 +8068,12 @@
 "type": "Renovation",
 "park": "Yuanshan Field",
 "capacity": 51300,
-"note": "rebuilt in place, same name"
+"note": "rebuilt in place, same name; center comes in from 420 feet to 405",
+"dims": {
+"lines": [340,375,385,405,385,375,340],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "rebuilt in place with shorter fences; the walls, the corners and the ground rule stay"
+}
 },
 {
 "year": 1993,
@@ -6824,7 +8087,13 @@
 "type": "New ballpark",
 "park": "Taipei Yards",
 "capacity": 40200,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [335,365,380,400,375,360,335],
+"walls": [7,7,7,7,7,7,7],
+"quirk": "shaped to recall Yuanshan Field, with the same easy, even fence",
+"draft": true
+}
 }
 ]
 },
@@ -6895,7 +8164,12 @@
 "type": "Renovation",
 "park": "Amstelstadion",
 "capacity": 39100,
-"note": "rebuilt in place, same name"
+"note": "rebuilt in place, same name; center comes in from 415 feet to 405",
+"dims": {
+"lines": [330,360,375,405,375,360,330],
+"walls": [10,10,8,8,8,10,10],
+"quirk": "rebuilt in place with shorter fences; the walls, the corners and the ground rule stay"
+}
 }
 ]
 },
@@ -6966,7 +8240,12 @@
 "type": "Renovation",
 "park": "Stadio della Rondinella",
 "capacity": 59000,
-"note": "rebuilt in place, same name"
+"note": "rebuilt in place, same name; center comes in from 425 feet to 405",
+"dims": {
+"lines": [330,365,375,405,375,365,325],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "rebuilt in place with shorter fences; the walls, the corners and the ground rule stay"
+}
 }
 ]
 },
@@ -7019,6 +8298,18 @@
 "note": "lights installed for night games"
 },
 {
+"year": 1942,
+"type": "Fences",
+"park": "Stade du Rouet",
+"capacity": null,
+"note": "new bleachers are built in front of the old wall: center comes in from 430 feet to 415; the tall wall stays where it is",
+"dims": {
+"lines": [320,355,395,415,390,380,345],
+"walls": [16,16,12,8,8,8,8],
+"quirk": "the fences moved in; everything else about the park, its ground rule included, stays"
+}
+},
+{
 "year": 1958,
 "type": "Expansion",
 "park": "Stade du Rouet",
@@ -7030,7 +8321,12 @@
 "type": "Renovation",
 "park": "Stade du Rouet",
 "capacity": 33000,
-"note": "rebuilt in place, same name"
+"note": "rebuilt in place, same name; center comes in from 415 feet to 410",
+"dims": {
+"lines": [320,355,395,410,380,370,345],
+"walls": [16,16,12,8,8,8,8],
+"quirk": "rebuilt in place with shorter fences; the walls, the corners and the ground rule stay"
+}
 },
 {
 "year": 1976,
@@ -7051,7 +8347,13 @@
 "type": "New ballpark",
 "park": "Stade des Corsairs",
 "capacity": 47900,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [320,350,370,400,375,360,335],
+"walls": [16,16,7,7,7,7,7],
+"quirk": "shaped to recall Stade du Rouet: a short left field, a 16-foot wall in left",
+"draft": true
+}
 }
 ]
 },
@@ -7101,7 +8403,13 @@
 "type": "New ballpark",
 "park": "Städtisches Stadion Berlin",
 "capacity": 39700,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [335,360,375,405,375,360,335],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 1986,
@@ -7115,7 +8423,13 @@
 "type": "New ballpark",
 "park": "Bears-Arena",
 "capacity": 38800,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [335,365,380,400,385,365,335],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "shaped to recall Stadion Grunewald, with the same easy, even fence",
+"draft": true
+}
 }
 ]
 },
@@ -7168,6 +8482,18 @@
 "note": "a second deck over the grandstand"
 },
 {
+"year": 1961,
+"type": "Fences",
+"park": "Maruyama Kyujo",
+"capacity": null,
+"note": "a low board fence goes up in front of the old one: center comes in from 420 feet to 410",
+"dims": {
+"lines": [335,370,385,410,385,370,335],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "the fences moved in; everything else about the park, its ground rule included, stays"
+}
+},
+{
 "year": 1966,
 "type": "Modernization",
 "park": "Maruyama Kyujo",
@@ -7186,7 +8512,13 @@
 "type": "New ballpark",
 "park": "Fighters Dome",
 "capacity": 39400,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [335,365,380,400,380,360,330],
+"walls": [7,7,7,7,7,7,7],
+"quirk": "shaped to recall Maruyama Kyujo, with the same easy, even fence",
+"draft": true
+}
 }
 ]
 },
@@ -7250,7 +8582,13 @@
 "type": "New ballpark",
 "park": "Seoul Civic Stadium",
 "capacity": 45600,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [325,360,380,405,380,360,325],
+"walls": [10,10,10,10,10,10,10],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 1986,
@@ -7264,7 +8602,13 @@
 "type": "New ballpark",
 "park": "Heroes Park",
 "capacity": 42000,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [335,365,385,400,385,365,330],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "shaped to recall Yongsan Stadium, with the same easy, even fence",
+"draft": true
+}
 }
 ]
 },
@@ -7328,7 +8672,13 @@
 "type": "New ballpark",
 "park": "Riyadh Stadium",
 "capacity": 39900,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [325,355,370,405,370,355,325],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 1976,
@@ -7349,7 +8699,13 @@
 "type": "New ballpark",
 "park": "Stallions Ballpark",
 "capacity": 46300,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [330,365,385,415,380,365,335],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "shaped to recall Manfuhah Ground: a center field deeper than the fashion",
+"draft": true
+}
 }
 ]
 },
@@ -7402,6 +8758,18 @@
 "note": "new bleachers in the outfield"
 },
 {
+"year": 1950,
+"type": "Fences",
+"park": "Wallace Field",
+"capacity": null,
+"note": "a wire fence cuts off the deepest part of the outfield: center comes in from 430 feet to 415",
+"dims": {
+"lines": [330,365,380,415,380,370,345],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "the fences moved in; everything else about the park, its ground rule included, stays"
+}
+},
+{
 "year": 1951,
 "type": "Expansion",
 "park": "Wallace Field",
@@ -7413,7 +8781,13 @@
 "type": "New ballpark",
 "park": "Manila Memorial Stadium",
 "capacity": 39900,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [335,365,385,410,385,365,335],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 1992,
@@ -7427,7 +8801,13 @@
 "type": "New ballpark",
 "park": "Manila Yards",
 "capacity": 45700,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [315,350,370,405,380,365,335],
+"walls": [7,7,7,7,7,7,7],
+"quirk": "shaped to recall Wallace Field: a short left field",
+"draft": true
+}
 }
 ]
 },
@@ -7492,6 +8872,18 @@
 "park": "Estadio de la Castellana",
 "capacity": null,
 "note": "lights installed for night games"
+},
+{
+"year": 1949,
+"type": "Fences",
+"park": "Estadio de la Castellana",
+"capacity": null,
+"note": "an inner fence goes up, with the bullpens behind it: center comes in from 430 feet to 405; the tall wall stays where it is",
+"dims": {
+"lines": [325,370,385,405,385,350,315],
+"walls": [14,14,8,8,8,12,12],
+"quirk": "the fences moved in; everything else about the park, its ground rule included, stays"
+}
 },
 {
 "year": 1956,
@@ -7668,7 +9060,12 @@
 "type": "Renovation",
 "park": "Yaba Ground",
 "capacity": 47900,
-"note": "rebuilt in place, same name"
+"note": "rebuilt in place, same name; center comes in from 430 feet to 400",
+"dims": {
+"lines": [345,370,380,400,380,370,345],
+"walls": [7,7,7,7,7,7,7],
+"quirk": "rebuilt in place with shorter fences; the walls, the corners and the ground rule stay"
+}
 },
 {
 "year": 2001,
@@ -7735,11 +9132,29 @@
 "note": "new bleachers in the outfield"
 },
 {
+"year": 1952,
+"type": "Fences",
+"park": "Stadion Simmering",
+"capacity": null,
+"note": "a row of box seats goes in where the outfield was deepest: center comes in from 435 feet to 400; the tall wall stays where it is",
+"dims": {
+"lines": [320,365,385,400,395,345,310],
+"walls": [10,10,8,8,14,18,18],
+"quirk": "the fences moved in; everything else about the park, its ground rule included, stays"
+}
+},
+{
 "year": 1965,
 "type": "New ballpark",
 "park": "Volksparkstadion Wien",
 "capacity": 36700,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [325,355,375,405,375,355,325],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 1979,
@@ -7760,7 +9175,13 @@
 "type": "New ballpark",
 "park": "Emperors-Arena",
 "capacity": 38200,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [330,360,380,405,370,350,320],
+"walls": [10,10,10,10,10,18,18],
+"quirk": "shaped to recall Stadion Simmering: a short right field, a 18-foot wall in right",
+"draft": true
+}
 }
 ]
 },
@@ -7831,7 +9252,13 @@
 "type": "New ballpark",
 "park": "Nairobi Stadium",
 "capacity": 39200,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [345,375,390,415,390,375,345],
+"walls": [10,10,10,10,10,10,10],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 1978,
@@ -7852,7 +9279,13 @@
 "type": "New ballpark",
 "park": "Nairobi Yards",
 "capacity": 40200,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [350,375,390,430,400,380,345],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "shaped to recall Ngong Road Ground: a center field deeper than the fashion",
+"draft": true
+}
 }
 ]
 },
@@ -7923,7 +9356,12 @@
 "type": "Renovation",
 "park": "Burswood Park",
 "capacity": 51000,
-"note": "rebuilt in place, same name"
+"note": "rebuilt in place, same name; center comes in from 440 feet to 400",
+"dims": {
+"lines": [350,375,385,400,385,375,350],
+"walls": [7,7,7,7,7,7,7],
+"quirk": "rebuilt in place with shorter fences; the walls, the corners and the ground rule stay"
+}
 },
 {
 "year": 1986,
@@ -8008,7 +9446,13 @@
 "type": "New ballpark",
 "park": "Johannesburg Memorial Stadium",
 "capacity": 43100,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [355,385,400,425,400,385,355],
+"walls": [10,10,10,10,10,10,10],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 1976,
@@ -8022,7 +9466,13 @@
 "type": "New ballpark",
 "park": "Goldminers Ballpark",
 "capacity": 42400,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [345,375,390,435,395,380,350],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "shaped to recall Braamfontein Field: a center field deeper than the fashion",
+"draft": true
+}
 }
 ]
 },
@@ -8066,6 +9516,18 @@
 "park": "Campo de Tablada",
 "capacity": 28200,
 "note": "extra seats along the foul lines"
+},
+{
+"year": 1952,
+"type": "Fences",
+"park": "Campo de Tablada",
+"capacity": null,
+"note": "a low board fence goes up in front of the old one: center comes in from 440 feet to 410",
+"dims": {
+"lines": [345,370,380,410,380,370,345],
+"walls": [7,7,7,7,7,7,7],
+"quirk": "the fences moved in; everything else about the park, its ground rule included, stays"
+}
 },
 {
 "year": 1962,
@@ -8150,7 +9612,13 @@
 "type": "New ballpark",
 "park": "Brooklyn Municipal Stadium",
 "capacity": 45600,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [330,360,375,410,375,360,330],
+"walls": [12,12,12,12,12,12,12],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 1976,
@@ -8171,7 +9639,13 @@
 "type": "New ballpark",
 "park": "Gowanus Yards",
 "capacity": 41900,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [330,360,380,400,365,350,320],
+"walls": [10,10,10,10,10,18,18],
+"quirk": "shaped to recall Flatbush Field: a short right field, a 18-foot wall in right",
+"draft": true
+}
 }
 ]
 },
@@ -8235,7 +9709,13 @@
 "type": "New ballpark",
 "park": "Ohio River Stadium",
 "capacity": 48700,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [335,360,375,405,375,360,335],
+"walls": [12,12,12,12,12,12,12],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 1984,
@@ -8249,7 +9729,13 @@
 "type": "New ballpark",
 "park": "Cincinnati Landing",
 "capacity": 42300,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [330,365,385,405,365,350,320],
+"walls": [7,7,7,7,7,7,7],
+"quirk": "shaped to recall Queen City Field: a short right field",
+"draft": true
+}
 }
 ]
 },
@@ -8302,11 +9788,29 @@
 "note": "lights installed for night games"
 },
 {
+"year": 1943,
+"type": "Fences",
+"park": "Estádio da Tijuca",
+"capacity": null,
+"note": "new bleachers are built in front of the old wall: center comes in from 440 feet to 405; the tall wall stays where it is",
+"dims": {
+"lines": [345,365,375,405,375,360,320],
+"walls": [10,10,8,8,8,12,12],
+"quirk": "the fences moved in; everything else about the park, its ground rule included, stays"
+}
+},
+{
 "year": 1955,
 "type": "New ballpark",
 "park": "Estádio Municipal do Rio",
 "capacity": 52400,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [335,365,385,405,385,365,335],
+"walls": [12,12,12,12,12,12,12],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 1968,
@@ -8327,7 +9831,13 @@
 "type": "New ballpark",
 "park": "Arena Guanabara",
 "capacity": 47800,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [335,360,375,400,370,350,320],
+"walls": [7,7,7,7,7,12,12],
+"quirk": "shaped to recall Estádio da Tijuca: a short right field, a 12-foot wall in right",
+"draft": true
+}
 }
 ]
 },
@@ -8373,6 +9883,18 @@
 "note": "new bleachers in the outfield"
 },
 {
+"year": 1944,
+"type": "Fences",
+"park": "Haliç Park",
+"capacity": null,
+"note": "a row of box seats goes in where the outfield was deepest: center comes in from 440 feet to 410; the tall wall stays where it is",
+"dims": {
+"lines": [320,355,380,410,380,370,340],
+"walls": [14,14,8,8,8,8,8],
+"quirk": "the fences moved in; everything else about the park, its ground rule included, stays"
+}
+},
+{
 "year": 1945,
 "type": "Lights",
 "park": "Haliç Park",
@@ -8391,7 +9913,13 @@
 "type": "New ballpark",
 "park": "Istanbul Stadyumu",
 "capacity": 43700,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [340,365,375,405,375,365,340],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 1988,
@@ -8405,7 +9933,13 @@
 "type": "New ballpark",
 "park": "Bosfor Park",
 "capacity": 42100,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [315,350,370,400,385,365,335],
+"walls": [14,14,7,7,7,7,7],
+"quirk": "shaped to recall Haliç Park: a short left field, a 14-foot wall in left",
+"draft": true
+}
 }
 ]
 },
@@ -8529,6 +10063,18 @@
 "note": "lights installed for night games"
 },
 {
+"year": 1946,
+"type": "Fences",
+"park": "Clydeside Park",
+"capacity": null,
+"note": "new bleachers are built in front of the old wall: center comes in from 430 feet to 405; the tall wall stays where it is",
+"dims": {
+"lines": [320,355,375,405,375,365,330],
+"walls": [14,14,8,8,8,8,8],
+"quirk": "the fences moved in; everything else about the park, its ground rule included, stays"
+}
+},
+{
 "year": 1949,
 "type": "Expansion",
 "park": "Clydeside Park",
@@ -8554,7 +10100,13 @@
 "type": "New ballpark",
 "park": "Broomielaw Park",
 "capacity": 41300,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [315,345,365,400,380,365,335],
+"walls": [14,14,10,10,10,10,10],
+"quirk": "shaped to recall Clydeside Park: a short left field, a 14-foot wall in left",
+"draft": true
+}
 }
 ]
 },
@@ -8614,18 +10166,42 @@
 "note": "a second deck over the grandstand"
 },
 {
+"year": 1960,
+"type": "Fences",
+"park": "Beargrass Field",
+"capacity": null,
+"note": "an inner fence goes up, with the bullpens behind it: center comes in from 435 feet to 415; the tall wall stays where it is",
+"dims": {
+"lines": [350,365,375,415,385,335,305],
+"walls": [8,8,8,8,14,18,18],
+"quirk": "the fences moved in; everything else about the park, its ground rule included, stays"
+}
+},
+{
 "year": 1971,
 "type": "New ballpark",
 "park": "Louisville Municipal Stadium",
 "capacity": 43900,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [340,365,380,410,380,365,340],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 2000,
 "type": "New ballpark",
 "park": "Falls of the Ohio Park",
 "capacity": 39800,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [335,365,380,400,370,350,320],
+"walls": [8,8,8,8,8,18,18],
+"quirk": "shaped to recall Beargrass Field: a short right field, a 18-foot wall in right",
+"draft": true
+}
 }
 ]
 },
@@ -8678,11 +10254,29 @@
 "note": "lights installed for night games"
 },
 {
+"year": 1947,
+"type": "Fences",
+"park": "Rokko Field",
+"capacity": null,
+"note": "an inner fence goes up, with the bullpens behind it: center comes in from 420 feet to 410; the tall wall stays where it is",
+"dims": {
+"lines": [335,365,385,410,385,375,345],
+"walls": [14,14,8,8,8,8,8],
+"quirk": "the fences moved in; everything else about the park, its ground rule included, stays"
+}
+},
+{
 "year": 1959,
 "type": "New ballpark",
 "park": "Kobe Shimin Kyujo",
 "capacity": 40700,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [325,360,380,400,380,360,325],
+"walls": [12,12,12,12,12,12,12],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 1972,
@@ -8703,7 +10297,13 @@
 "type": "New ballpark",
 "park": "Port Island Park",
 "capacity": 41000,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [315,345,365,400,385,365,335],
+"walls": [14,14,8,8,8,8,8],
+"quirk": "shaped to recall Rokko Field: a short left field, a 14-foot wall in left",
+"draft": true
+}
 }
 ]
 },
@@ -8761,7 +10361,13 @@
 "type": "New ballpark",
 "park": "Estadio Municipal de Puebla",
 "capacity": 44200,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [350,375,390,425,390,375,350],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 1978,
@@ -8775,7 +10381,13 @@
 "type": "New ballpark",
 "park": "Parque de los Volcanes",
 "capacity": 39600,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [350,380,400,420,380,365,335],
+"walls": [10,10,10,10,10,14,14],
+"quirk": "shaped to recall Parque del Paseo Bravo: a short right field, a 14-foot wall in right",
+"draft": true
+}
 }
 ]
 },
@@ -8832,7 +10444,13 @@
 "type": "New ballpark",
 "park": "Estadi Municipal de València",
 "capacity": 41300,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [330,360,375,405,375,360,330],
+"walls": [10,10,10,10,10,10,10],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 1992,
@@ -8892,6 +10510,18 @@
 "note": "a second deck over the grandstand"
 },
 {
+"year": 1937,
+"type": "Fences",
+"park": "Elmwood Field",
+"capacity": null,
+"note": "a wire fence cuts off the deepest part of the outfield: center comes in from 440 feet to 420; the tall wall stays where it is",
+"dims": {
+"lines": [330,370,385,420,400,345,305],
+"walls": [10,10,8,8,14,22,22],
+"quirk": "the fences moved in; everything else about the park, its ground rule included, stays"
+}
+},
+{
 "year": 1941,
 "type": "Lights",
 "park": "Elmwood Field",
@@ -8910,14 +10540,26 @@
 "type": "New ballpark",
 "park": "Erie County Stadium",
 "capacity": 44700,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [330,360,380,410,380,360,330],
+"walls": [12,12,12,12,12,12,12],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 1998,
 "type": "New ballpark",
 "park": "Elevator Alley Park",
 "capacity": 39500,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [335,360,375,405,375,350,315],
+"walls": [10,10,10,10,10,22,22],
+"quirk": "shaped to recall Elmwood Field: a short right field, a 22-foot wall in right",
+"draft": true
+}
 }
 ]
 },
@@ -8967,7 +10609,13 @@
 "type": "New ballpark",
 "park": "Elbstadion",
 "capacity": 45200,
-"note": "municipal stadium: a new home"
+"note": "municipal stadium: a new home",
+"dims": {
+"lines": [335,360,375,400,375,360,335],
+"walls": [10,10,10,10,10,10,10],
+"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
+"draft": true
+}
 },
 {
 "year": 1971,
@@ -8981,18 +10629,24 @@
 "type": "New ballpark",
 "park": "Hanse-Hafenpark",
 "capacity": 43600,
-"note": "modern ballpark: a new home"
+"note": "modern ballpark: a new home",
+"dims": {
+"lines": [330,360,380,400,365,345,315],
+"walls": [10,10,10,10,10,10,10],
+"quirk": "shaped to recall Alsterstadion: a short right field",
+"draft": true
+}
 }
 ]
 },
-"531":{"kind":"traditional","events":[{"year":1909,"type":"New ballpark","park":"Bay Street Park","capacity":21100,"note":"steel and concrete: near the lilac slopes of Highland Park, with hedges along both foul lines","dims":{"lines":[325,365,405,420,395,360,330],"walls":[8,8,8,8,8,8,8],"quirk":"near the lilac slopes of Highland Park, with hedges along both foul lines"}},{"year":1924,"type":"Expansion","park":"Bay Street Park","capacity":26800,"note":"new bleachers in the outfield"},{"year":1936,"type":"Lights","park":"Bay Street Park","capacity":null,"note":"lights installed for night games"},{"year":1951,"type":"Expansion","park":"Bay Street Park","capacity":31200,"note":"extra seats along the foul lines"},{"year":1966,"type":"New ballpark","park":"Genesee Stadium","capacity":42300,"note":"municipal stadium: a new home"},{"year":2001,"type":"New ballpark","park":"High Falls Park","capacity":38400,"note":"modern ballpark: a new home"}]},
-"532":{"kind":"mover","events":[{"year":1909,"type":"New ballpark","park":"Krestovsky Field","capacity":25700,"note":"steel and concrete: on Krestovsky Island in the Neva, where summer games finish in the white nights","dims":{"lines":[340,380,415,435,415,380,340],"walls":[10,10,10,10,10,10,10],"quirk":"on Krestovsky Island in the Neva, where summer games finish in the white nights"}},{"year":1926,"type":"Expansion","park":"Krestovsky Field","capacity":33400,"note":"a second deck over the grandstand"},{"year":1947,"type":"Lights","park":"Krestovsky Field","capacity":null,"note":"lights installed for night games"},{"year":1957,"type":"New ballpark","park":"Nevsky Stadion","capacity":51600,"note":"municipal stadium: a new home"},{"year":1974,"type":"Expansion","park":"Nevsky Stadion","capacity":58900,"note":"an expanded upper deck"},{"year":2008,"type":"New ballpark","park":"Park Belye Nochi","capacity":45800,"note":"modern ballpark: a new home"}]},
-"539":{"kind":"mover","events":[{"year":1910,"type":"New ballpark","park":"Red Elm Park","capacity":20900,"note":"steel and concrete: named for the elm left standing by the grandstand; deep in left and very short in right","dims":{"lines":[380,405,420,425,380,330,301],"walls":[8,8,8,8,12,15,15],"quirk":"named for the elm left standing by the grandstand; deep in left and very short in right"}},{"year":1923,"type":"Expansion","park":"Red Elm Park","capacity":27300,"note":"a second deck over the grandstand"},{"year":1936,"type":"Lights","park":"Red Elm Park","capacity":null,"note":"lights installed for night games"},{"year":1960,"type":"New ballpark","park":"Mid-South Stadium","capacity":43800,"note":"municipal stadium: a new home"},{"year":1979,"type":"Modernization","park":"Mid-South Stadium","capacity":42600,"note":"new clubhouses and press box, a few seats removed"},{"year":2000,"type":"New ballpark","park":"Union Avenue Park","capacity":39200,"note":"modern ballpark: a new home"}]},
+"531":{"kind":"traditional","events":[{"year":1909,"type":"New ballpark","park":"Bay Street Park","capacity":21100,"note":"steel and concrete: near the lilac slopes of Highland Park, with hedges along both foul lines","dims":{"lines":[325,365,405,420,395,360,330],"walls":[8,8,8,8,8,8,8],"quirk":"near the lilac slopes of Highland Park, with hedges along both foul lines"}},{"year":1924,"type":"Expansion","park":"Bay Street Park","capacity":26800,"note":"new bleachers in the outfield"},{"year":1936,"type":"Lights","park":"Bay Street Park","capacity":null,"note":"lights installed for night games"},{"year":1951,"type":"Expansion","park":"Bay Street Park","capacity":31200,"note":"extra seats along the foul lines"},{"year":1966,"type":"New ballpark","park":"Genesee Stadium","capacity":42300,"note":"municipal stadium: a new home","dims":{"lines":[335,365,380,400,380,365,335],"walls":[8,8,8,8,8,8,8],"quirk":"an even, round field, the same on both sides, as the new stadiums of the day are","draft":true}},{"year":2001,"type":"New ballpark","park":"High Falls Park","capacity":38400,"note":"modern ballpark: a new home","dims":{"lines":[330,360,380,405,375,360,335],"walls":[7,7,7,7,7,7,7],"quirk":"shaped to recall Bay Street Park, with the same easy, even fence","draft":true}}]},
+"532":{"kind":"mover","events":[{"year":1909,"type":"New ballpark","park":"Krestovsky Field","capacity":25700,"note":"steel and concrete: on Krestovsky Island in the Neva, where summer games finish in the white nights","dims":{"lines":[340,380,415,435,415,380,340],"walls":[10,10,10,10,10,10,10],"quirk":"on Krestovsky Island in the Neva, where summer games finish in the white nights"}},{"year":1926,"type":"Expansion","park":"Krestovsky Field","capacity":33400,"note":"a second deck over the grandstand"},{"year":1939,"type":"Fences","park":"Krestovsky Field","capacity":null,"note":"a wire fence cuts off the deepest part of the outfield: center comes in from 435 feet to 400","dims":{"lines":[340,365,375,400,375,365,340],"walls":[10,10,8,8,8,10,10],"quirk":"the fences moved in; everything else about the park, its ground rule included, stays"}},{"year":1947,"type":"Lights","park":"Krestovsky Field","capacity":null,"note":"lights installed for night games"},{"year":1957,"type":"New ballpark","park":"Nevsky Stadion","capacity":51600,"note":"municipal stadium: a new home","dims":{"lines":[325,360,385,405,385,360,325],"walls":[8,8,8,8,8,8,8],"quirk":"an even, round field, the same on both sides, as the new stadiums of the day are","draft":true}},{"year":1974,"type":"Expansion","park":"Nevsky Stadion","capacity":58900,"note":"an expanded upper deck"},{"year":2008,"type":"New ballpark","park":"Park Belye Nochi","capacity":45800,"note":"modern ballpark: a new home","dims":{"lines":[335,365,385,405,385,365,330],"walls":[8,8,8,8,8,8,8],"quirk":"shaped to recall Krestovsky Field, with the same easy, even fence","draft":true}}]},
+"539":{"kind":"mover","events":[{"year":1910,"type":"New ballpark","park":"Red Elm Park","capacity":20900,"note":"steel and concrete: named for the elm left standing by the grandstand; deep in left and very short in right","dims":{"lines":[380,405,420,425,380,330,301],"walls":[8,8,8,8,12,15,15],"quirk":"named for the elm left standing by the grandstand; deep in left and very short in right"}},{"year":1923,"type":"Expansion","park":"Red Elm Park","capacity":27300,"note":"a second deck over the grandstand"},{"year":1936,"type":"Lights","park":"Red Elm Park","capacity":null,"note":"lights installed for night games"},{"year":1960,"type":"New ballpark","park":"Mid-South Stadium","capacity":43800,"note":"municipal stadium: a new home","dims":{"lines":[340,370,385,400,385,370,340],"walls":[10,10,10,10,10,10,10],"quirk":"an even, round field, the same on both sides, as the new stadiums of the day are","draft":true}},{"year":1979,"type":"Modernization","park":"Mid-South Stadium","capacity":42600,"note":"new clubhouses and press box, a few seats removed"},{"year":2000,"type":"New ballpark","park":"Union Avenue Park","capacity":39200,"note":"modern ballpark: a new home","dims":{"lines":[330,360,375,400,370,350,315],"walls":[8,8,8,8,8,15,15],"quirk":"shaped to recall Red Elm Park: a short right field, a 15-foot wall in right","draft":true}}]},
 "540":{"kind":"lifer","events":[{"year":1910,"type":"New ballpark","park":"Jubilee Oval","capacity":20900,"note":"steel and concrete: an oval by the Torrens, built for cricket, with a low picket fence at an even distance all around","dims":{"lines":[350,375,395,400,395,375,350],"walls":[5,5,5,5,5,5,5],"quirk":"an oval by the Torrens, built for cricket, with a low picket fence at an even distance all around"}},{"year":1925,"type":"Expansion","park":"Jubilee Oval","capacity":25800,"note":"new bleachers in the outfield"},{"year":1939,"type":"Lights","park":"Jubilee Oval","capacity":null,"note":"lights installed for night games"},{"year":1956,"type":"Expansion","park":"Jubilee Oval","capacity":31400,"note":"extra seats along the foul lines"},{"year":1978,"type":"Renovation","park":"Jubilee Oval","capacity":33400,"note":"rebuilt in place, same name"},{"year":2012,"type":"Renovation","park":"Jubilee Oval","capacity":33400,"note":"rebuilt in place, same name"}]},
-"547":{"kind":"mover","events":[{"year":1912,"type":"New ballpark","park":"Parque Capurro","capacity":23000,"note":"steel and concrete: in the park of Capurro above the bay, with the Cerro and its fortress in view past center field","dims":{"lines":[335,370,400,415,405,375,345],"walls":[8,8,8,8,8,8,8],"quirk":"in the park of Capurro above the bay, with the Cerro and its fortress in view past center field"}},{"year":1926,"type":"Expansion","park":"Parque Capurro","capacity":30200,"note":"a second deck over the grandstand"},{"year":1938,"type":"Lights","park":"Parque Capurro","capacity":null,"note":"lights installed for night games"},{"year":1962,"type":"New ballpark","park":"Estadio del Cerro","capacity":44100,"note":"municipal stadium: a new home"},{"year":1983,"type":"Expansion","park":"Estadio del Cerro","capacity":49800,"note":"an expanded upper deck"},{"year":2006,"type":"New ballpark","park":"Parque de la Rambla","capacity":39600,"note":"modern ballpark: a new home"}]},
-"548":{"kind":"traditional","events":[{"year":1912,"type":"New ballpark","park":"Terrain du Plateau","capacity":19600,"note":"steel and concrete: on the Plateau at the tip of the Cape Verde peninsula, with trade winds blowing across from left","dims":{"lines":[330,365,400,415,400,365,330],"walls":[7,7,7,7,7,7,7],"quirk":"on the Plateau at the tip of the Cape Verde peninsula, with trade winds blowing across from left"}},{"year":1930,"type":"Expansion","park":"Terrain du Plateau","capacity":25400,"note":"new bleachers in the outfield"},{"year":1947,"type":"Lights","park":"Terrain du Plateau","capacity":null,"note":"lights installed for night games"},{"year":1963,"type":"New ballpark","park":"Stade de la Teranga","capacity":41700,"note":"municipal stadium: a new home"},{"year":1985,"type":"Expansion","park":"Stade de la Teranga","capacity":47300,"note":"extra seats along the foul lines"},{"year":2013,"type":"New ballpark","park":"Parc des Baobabs","capacity":37900,"note":"modern ballpark: a new home"}]},
-"559":{"kind":"traditional","events":[{"year":1913,"type":"New ballpark","park":"Happyland Park","capacity":21200,"note":"steel and concrete: beside the Happyland amusement park, wide open to the prairie wind","dims":{"lines":[340,380,420,440,415,370,335],"walls":[8,8,8,8,8,8,8],"quirk":"beside the Happyland amusement park, wide open to the prairie wind"}},{"year":1928,"type":"Expansion","park":"Happyland Park","capacity":26900,"note":"new bleachers in the outfield"},{"year":1937,"type":"Lights","park":"Happyland Park","capacity":null,"note":"lights installed for night games"},{"year":1958,"type":"New ballpark","park":"Red River Stadium","capacity":40300,"note":"municipal stadium: a new home"},{"year":1977,"type":"Modernization","park":"Red River Stadium","capacity":39200,"note":"new clubhouses and press box, a few seats removed"},{"year":2000,"type":"New ballpark","park":"The Forks Park","capacity":36800,"note":"modern ballpark: a new home"}]},
-"560":{"kind":"lifer","events":[{"year":1913,"type":"New ballpark","park":"Powderhall Park","capacity":22400,"note":"steel and concrete: by the Water of Leith, on the old gunpowder ground, with a running track around the field","dims":{"lines":[320,355,395,415,405,380,350],"walls":[12,12,10,8,8,8,8],"quirk":"by the Water of Leith, on the old gunpowder ground, with a running track around the field"}},{"year":1927,"type":"Expansion","park":"Powderhall Park","capacity":28300,"note":"a second deck over the grandstand"},{"year":1946,"type":"Lights","park":"Powderhall Park","capacity":null,"note":"lights installed for night games"},{"year":1961,"type":"Renovation","park":"Powderhall Park","capacity":32600,"note":"rebuilt in place, same name"},{"year":1988,"type":"Modernization","park":"Powderhall Park","capacity":31800,"note":"new seats, scoreboard and concourses"},{"year":2010,"type":"Renovation","park":"Powderhall Park","capacity":35400,"note":"rebuilt in place, same name"}]},
-"567":{"kind":"lifer","events":[{"year":1920,"type":"New ballpark","park":"Weeghman Park","capacity":21800,"note":"steel and concrete: at Clark and Addison on the North Side, hemmed in by city streets, with the rooftops across the way looking over the right-field fence","dims":{"lines":[345,375,400,440,395,365,320],"walls":[8,8,8,8,8,8,8],"quirk":"at Clark and Addison on the North Side, hemmed in by city streets, with the rooftops across the way looking over the right-field fence"}},{"year":1927,"type":"Expansion","park":"Weeghman Park","capacity":27600,"note":"a second deck over the grandstand"},{"year":1937,"type":"Expansion","park":"Weeghman Park","capacity":31400,"note":"new bleachers and a hand-turned scoreboard in the outfield"},{"year":1948,"type":"Lights","park":"Weeghman Park","capacity":null,"note":"lights installed for night games, among the last in the league"},{"year":1965,"type":"Modernization","park":"Weeghman Park","capacity":30900,"note":"new clubhouses and press box, a few seats removed"},{"year":1989,"type":"Renovation","park":"Weeghman Park","capacity":33800,"note":"rebuilt in place, same name"},{"year":2015,"type":"Modernization","park":"Weeghman Park","capacity":34600,"note":"new seats, scoreboard and concourses"}]},
-"568":{"kind":"mover","events":[{"year":1920,"type":"New ballpark","park":"Shibaura Kyujo","capacity":20600,"note":"steel and concrete: on reclaimed land by Tokyo Bay, flat and open, with the sea breeze blowing in from left","dims":{"lines":[330,365,405,425,400,360,325],"walls":[8,8,8,8,8,8,8],"quirk":"on reclaimed land by Tokyo Bay, flat and open, with the sea breeze blowing in from left"}},{"year":1924,"type":"Renovation","park":"Shibaura Kyujo","capacity":21500,"note":"rebuilt in place after the Great Kanto Earthquake of September 1923"},{"year":1931,"type":"Expansion","park":"Shibaura Kyujo","capacity":28200,"note":"a second deck over the grandstand"},{"year":1936,"type":"Lights","park":"Shibaura Kyujo","capacity":null,"note":"lights installed for night games"},{"year":1958,"type":"New ballpark","park":"Korakuen Kyujo","capacity":45800,"note":"municipal stadium: a new home"},{"year":1976,"type":"Expansion","park":"Korakuen Kyujo","capacity":51600,"note":"an expanded upper deck"},{"year":1997,"type":"New ballpark","park":"Odaiba Kyujo","capacity":44900,"note":"modern ballpark: a new home, back on the bay"},{"year":2017,"type":"Modernization","park":"Odaiba Kyujo","capacity":44100,"note":"new seats, scoreboard and concourses"}]}
+"547":{"kind":"mover","events":[{"year":1912,"type":"New ballpark","park":"Parque Capurro","capacity":23000,"note":"steel and concrete: in the park of Capurro above the bay, with the Cerro and its fortress in view past center field","dims":{"lines":[335,370,400,415,405,375,345],"walls":[8,8,8,8,8,8,8],"quirk":"in the park of Capurro above the bay, with the Cerro and its fortress in view past center field"}},{"year":1926,"type":"Expansion","park":"Parque Capurro","capacity":30200,"note":"a second deck over the grandstand"},{"year":1938,"type":"Lights","park":"Parque Capurro","capacity":null,"note":"lights installed for night games"},{"year":1962,"type":"New ballpark","park":"Estadio del Cerro","capacity":44100,"note":"municipal stadium: a new home","dims":{"lines":[325,355,375,405,375,355,325],"walls":[12,12,12,12,12,12,12],"quirk":"an even, round field, the same on both sides, as the new stadiums of the day are","draft":true}},{"year":1983,"type":"Expansion","park":"Estadio del Cerro","capacity":49800,"note":"an expanded upper deck"},{"year":2006,"type":"New ballpark","park":"Parque de la Rambla","capacity":39600,"note":"modern ballpark: a new home","dims":{"lines":[315,345,365,400,385,365,335],"walls":[7,7,7,7,7,7,7],"quirk":"shaped to recall Parque Capurro: a short left field","draft":true}}]},
+"548":{"kind":"traditional","events":[{"year":1912,"type":"New ballpark","park":"Terrain du Plateau","capacity":19600,"note":"steel and concrete: on the Plateau at the tip of the Cape Verde peninsula, with trade winds blowing across from left","dims":{"lines":[330,365,400,415,400,365,330],"walls":[7,7,7,7,7,7,7],"quirk":"on the Plateau at the tip of the Cape Verde peninsula, with trade winds blowing across from left"}},{"year":1930,"type":"Expansion","park":"Terrain du Plateau","capacity":25400,"note":"new bleachers in the outfield"},{"year":1947,"type":"Lights","park":"Terrain du Plateau","capacity":null,"note":"lights installed for night games"},{"year":1963,"type":"New ballpark","park":"Stade de la Teranga","capacity":41700,"note":"municipal stadium: a new home","dims":{"lines":[325,355,375,405,375,355,325],"walls":[12,12,12,12,12,12,12],"quirk":"an even, round field, the same on both sides, as the new stadiums of the day are","draft":true}},{"year":1985,"type":"Expansion","park":"Stade de la Teranga","capacity":47300,"note":"extra seats along the foul lines"},{"year":2013,"type":"New ballpark","park":"Parc des Baobabs","capacity":37900,"note":"modern ballpark: a new home","dims":{"lines":[335,365,380,400,385,365,335],"walls":[10,10,10,10,10,10,10],"quirk":"shaped to recall Terrain du Plateau, with the same easy, even fence","draft":true}}]},
+"559":{"kind":"traditional","events":[{"year":1913,"type":"New ballpark","park":"Happyland Park","capacity":21200,"note":"steel and concrete: beside the Happyland amusement park, wide open to the prairie wind","dims":{"lines":[340,380,420,440,415,370,335],"walls":[8,8,8,8,8,8,8],"quirk":"beside the Happyland amusement park, wide open to the prairie wind"}},{"year":1928,"type":"Expansion","park":"Happyland Park","capacity":26900,"note":"new bleachers in the outfield"},{"year":1937,"type":"Lights","park":"Happyland Park","capacity":null,"note":"lights installed for night games"},{"year":1952,"type":"Fences","park":"Happyland Park","capacity":null,"note":"a row of box seats goes in where the outfield was deepest: center comes in from 440 feet to 410","dims":{"lines":[340,380,390,410,390,370,335],"walls":[8,8,8,8,8,8,8],"quirk":"the fences moved in; everything else about the park, its ground rule included, stays"}},{"year":1958,"type":"New ballpark","park":"Red River Stadium","capacity":40300,"note":"municipal stadium: a new home","dims":{"lines":[335,365,380,410,380,365,335],"walls":[8,8,8,8,8,8,8],"quirk":"an even, round field, the same on both sides, as the new stadiums of the day are","draft":true}},{"year":1977,"type":"Modernization","park":"Red River Stadium","capacity":39200,"note":"new clubhouses and press box, a few seats removed"},{"year":2000,"type":"New ballpark","park":"The Forks Park","capacity":36800,"note":"modern ballpark: a new home","dims":{"lines":[340,365,375,400,375,350,315],"walls":[7,7,7,7,7,7,7],"quirk":"shaped to recall Happyland Park: a short right field","draft":true}}]},
+"560":{"kind":"lifer","events":[{"year":1913,"type":"New ballpark","park":"Powderhall Park","capacity":22400,"note":"steel and concrete: by the Water of Leith, on the old gunpowder ground, with a running track around the field","dims":{"lines":[320,355,395,415,405,380,350],"walls":[12,12,10,8,8,8,8],"quirk":"by the Water of Leith, on the old gunpowder ground, with a running track around the field"}},{"year":1927,"type":"Expansion","park":"Powderhall Park","capacity":28300,"note":"a second deck over the grandstand"},{"year":1946,"type":"Lights","park":"Powderhall Park","capacity":null,"note":"lights installed for night games"},{"year":1961,"type":"Renovation","park":"Powderhall Park","capacity":32600,"note":"rebuilt in place, same name; center comes in from 415 feet to 410","dims":{"lines":[320,355,380,410,380,370,350],"walls":[12,12,8,8,8,8,8],"quirk":"rebuilt in place with shorter fences; the walls, the corners and the ground rule stay"}},{"year":1988,"type":"Modernization","park":"Powderhall Park","capacity":31800,"note":"new seats, scoreboard and concourses"},{"year":2010,"type":"Renovation","park":"Powderhall Park","capacity":35400,"note":"rebuilt in place, same name"}]},
+"567":{"kind":"lifer","events":[{"year":1920,"type":"New ballpark","park":"Weeghman Park","capacity":21800,"note":"steel and concrete: at Clark and Addison on the North Side, hemmed in by city streets, with the rooftops across the way looking over the right-field fence","dims":{"lines":[345,375,400,440,395,365,320],"walls":[8,8,8,8,8,8,8],"quirk":"at Clark and Addison on the North Side, hemmed in by city streets, with the rooftops across the way looking over the right-field fence"}},{"year":1927,"type":"Expansion","park":"Weeghman Park","capacity":27600,"note":"a second deck over the grandstand"},{"year":1937,"type":"Expansion","park":"Weeghman Park","capacity":31400,"note":"new bleachers and a hand-turned scoreboard in the outfield"},{"year":1948,"type":"Lights","park":"Weeghman Park","capacity":null,"note":"lights installed for night games, among the last in the league"},{"year":1965,"type":"Modernization","park":"Weeghman Park","capacity":30900,"note":"new clubhouses and press box, a few seats removed"},{"year":1989,"type":"Renovation","park":"Weeghman Park","capacity":33800,"note":"rebuilt in place, same name; center comes in from 440 feet to 410","dims":{"lines":[345,365,375,410,375,365,320],"walls":[8,8,8,8,8,8,8],"quirk":"rebuilt in place with shorter fences; the walls, the corners and the ground rule stay"}},{"year":2015,"type":"Modernization","park":"Weeghman Park","capacity":34600,"note":"new seats, scoreboard and concourses"}]},
+"568":{"kind":"mover","events":[{"year":1920,"type":"New ballpark","park":"Shibaura Kyujo","capacity":20600,"note":"steel and concrete: on reclaimed land by Tokyo Bay, flat and open, with the sea breeze blowing in from left","dims":{"lines":[330,365,405,425,400,360,325],"walls":[8,8,8,8,8,8,8],"quirk":"on reclaimed land by Tokyo Bay, flat and open, with the sea breeze blowing in from left"}},{"year":1924,"type":"Renovation","park":"Shibaura Kyujo","capacity":21500,"note":"rebuilt in place after the Great Kanto Earthquake of September 1923"},{"year":1931,"type":"Expansion","park":"Shibaura Kyujo","capacity":28200,"note":"a second deck over the grandstand"},{"year":1936,"type":"Lights","park":"Shibaura Kyujo","capacity":null,"note":"lights installed for night games"},{"year":1943,"type":"Fences","park":"Shibaura Kyujo","capacity":null,"note":"a row of box seats goes in where the outfield was deepest: center comes in from 425 feet to 400","dims":{"lines":[330,365,380,400,380,360,325],"walls":[8,8,8,8,8,8,8],"quirk":"the fences moved in; everything else about the park, its ground rule included, stays"}},{"year":1958,"type":"New ballpark","park":"Korakuen Kyujo","capacity":45800,"note":"municipal stadium: a new home","dims":{"lines":[330,360,380,410,380,360,330],"walls":[10,10,10,10,10,10,10],"quirk":"an even, round field, the same on both sides, as the new stadiums of the day are","draft":true}},{"year":1976,"type":"Expansion","park":"Korakuen Kyujo","capacity":51600,"note":"an expanded upper deck"},{"year":1997,"type":"New ballpark","park":"Odaiba Kyujo","capacity":44900,"note":"modern ballpark: a new home, back on the bay","dims":{"lines":[335,365,380,405,380,360,330],"walls":[7,7,7,7,7,7,7],"quirk":"shaped to recall Shibaura Kyujo, with the same easy, even fence","draft":true}},{"year":2017,"type":"Modernization","park":"Odaiba Kyujo","capacity":44100,"note":"new seats, scoreboard and concourses"}]}
 }

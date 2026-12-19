@@ -27,7 +27,8 @@ for (const [id, p] of Object.entries(plan)) {
     const change = {};
     if (e.park && e.park !== name) change.name = name = e.park;
     if (e.capacity && e.capacity !== cap) change.capacity = cap = e.capacity;
-    if (!Object.keys(change).length) continue;
+    // Fences moved in or a park rebuilt: the same park with new distances.
+    if (!Object.keys(change).length && !(e.dims && e.type !== 'New ballpark')) continue;
     // A new park takes the club's Hall of Fame along: its plaques and statues (site lore, nothing to enter in OOTP).
     const legends = e.type === 'New ballpark' ? (halls[id] || []).filter(h => h.y < e.year).map(h => ({ player: sbl.players[h.p].n, inducted: h.y, ...h.statue ? { statue: true } : {} })) : [];
     season(e.year).parks.push({ team: +id, club: club(id), type: e.type, park: name, capacity: cap, ...change.name ? { rename: true } : {}, ...e.dims ? { dims: e.dims } : {}, ...legends.length ? { legends } : {} });

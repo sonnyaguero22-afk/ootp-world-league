@@ -16,7 +16,8 @@ the offseason before it:
   (`allstar-hosts.js`). Set it in preseason, from January 20, when the season shown is the new one: a value seen on January 15,
   1904 was not the club that hosted. Keep "Hold All-Star Game" and the automatic date on. After the game, check who hosted.
 - `parks`: set the club's ballpark name and capacity (from `data/stadium-plan.json`). Lights and similar notes have
-  nothing to enter and are left out. A new park keeps the old dimensions; that's fine.
+  nothing to enter and are left out. Where an entry has `dims`, enter its seven distances and seven walls, then Auto-Calculate.
+  A `Fences` entry changes only those: same park, same capacity. `draft` in `dims` means its name and quirk are still to be written.
 - `logos`: copy `copy` (a file in this repo) over `as` in the save's team logo folder. Skip a file that isn't
   there yet (not drawn) and note it in the log. The first list (1888) also puts in the rebrands drawn for 1885-87,
   which were site-only until now.

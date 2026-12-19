@@ -92,6 +92,14 @@ D.gameYears.sort((a, b) => a - b);
 // links [a, relation, b] read "a is b's <relation>".
 const fam = path.join(ROOT, 'data', 'family.json');
 D.family = fs.existsSync(fam) ? JSON.parse(fs.readFileSync(fam, 'utf8')).links || [] : [];
+// OOTP files a park that an All-Star team shares under that team (407, 408): give it back to its club.
+for (const pk of Object.values(D.parks || {})) if (pk.team && !D.teams[pk.team]) { const t = Object.keys(D.teams).find(i => D.teams[i].park === pk.name); if (t) pk.team = +t; }
+// What makes each current ballpark its own: its setting (the quirk in its plan) and its ground rule (data/ground-rules.json).
+{ const rd = f => JSON.parse(fs.readFileSync(path.join(ROOT, 'data', f), 'utf8')), GR = rd('ground-rules.json'), SP = rd('stadium-plan.json'), first = rd('expansion-plan.json').waves.flatMap(w => w.clubs).map(c => c.firstPark).filter(Boolean);
+  D.parkLore = {};
+  for (const pk of Object.values(D.parks || {})) { const t = pk.team; if (!t) continue;
+    const quirk = (SP[t]?.events || []).find(e => e.park === pk.name && e.type === 'New ballpark' && e.dims)?.dims.quirk || first.find(p => p.park === pk.name)?.quirk, rule = GR[t]?.[pk.name];
+    if (quirk || rule) D.parkLore[t] = { quirk, rule }; } }
 // Real-world events beside each season (data/world.json, written once).
 const wj = path.join(ROOT, 'data', 'world.json');
 D.world = fs.existsSync(wj) ? JSON.parse(fs.readFileSync(wj, 'utf8')) : {};
@@ -122,6 +130,7 @@ D.rebrands = fs.existsSync(rb) ? JSON.parse(fs.readFileSync(rb, 'utf8')) : {}; d
 D.parkHist = {};
 const phDir = path.join(ROOT, 'data', 'parks');
 if (fs.existsSync(phDir)) fs.readdirSync(phDir).filter(f => f.endsWith('.json')).forEach(f => { const x = JSON.parse(fs.readFileSync(path.join(phDir, f), 'utf8')); D.parkHist[x.year] = x.parks; });
+for (const [y, ps] of Object.entries(D.parkHist)) for (const a of Object.keys(ps)) if (!D.teams[a]) { const t = Object.keys(D.seasons[y]?.teams || {}).find(i => !ps[i] && (D.teams[i]?.park === ps[a][1] || Object.values(D.parkHist).some(o => o[i]?.[1] === ps[a][1]))); if (t) { ps[t] = ps[a]; delete ps[a]; } }
 // Coaching staffs by season (data/staff, staff.js), kept for former players and SBL managers only:
 // { year: [[coach, team, occupation], ...] }.
 const coachIds = new Set([...Object.values(D.players).map(p => p.coach).filter(Boolean), ...Object.keys(D.managers).map(Number)]);
