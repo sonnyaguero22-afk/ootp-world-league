@@ -182,21 +182,26 @@
 {
 "year": 1925,
 "type": "New ballpark",
-"park": "Estadio Panamá",
+"park": "Parque de Bellavista",
 "capacity": 22400,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: in the new suburb of Bellavista by the bay; the dry-season trade wind blows out to left, and the rains slow everything from May",
+"dims": {
+"lines": [335,370,400,425,405,375,340],
+"walls": [10,10,8,8,8,8,8],
+"quirk": "in the new suburb of Bellavista by the bay; the dry-season trade wind blows out to left, and the rains slow everything from May"
+}
 },
 {
 "year": 1934,
 "type": "Expansion",
-"park": "Estadio Panamá",
+"park": "Parque de Bellavista",
 "capacity": 27000,
 "note": "extra seats along the foul lines"
 },
 {
 "year": 1934,
 "type": "Lights",
-"park": "Estadio Panamá",
+"park": "Parque de Bellavista",
 "capacity": null,
 "note": "lights installed for night games"
 },
@@ -718,49 +723,54 @@
 {
 "year": 1925,
 "type": "New ballpark",
-"park": "Detroit Park",
+"park": "Corktown Park",
 "capacity": 24900,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: at the old crossing in Corktown; a very deep center field, and upper decks close enough to hear the players",
+"dims": {
+"lines": [340,370,400,450,405,355,325],
+"walls": [10,10,10,12,10,10,10],
+"quirk": "at the old crossing in Corktown; a very deep center field, and upper decks close enough to hear the players"
+}
 },
 {
 "year": 1935,
 "type": "Lights",
-"park": "Detroit Park",
+"park": "Corktown Park",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1941,
 "type": "Expansion",
-"park": "Detroit Park",
+"park": "Corktown Park",
 "capacity": 30800,
 "note": "extra seats along the foul lines"
 },
 {
 "year": 1968,
 "type": "Renovation",
-"park": "Detroit Park",
+"park": "Corktown Park",
 "capacity": 34500,
 "note": "rebuilt in place, same name"
 },
 {
 "year": 1987,
 "type": "Expansion",
-"park": "Detroit Park",
+"park": "Corktown Park",
 "capacity": 46100,
 "note": "an expanded upper deck"
 },
 {
 "year": 1993,
 "type": "Expansion",
-"park": "Detroit Park",
+"park": "Corktown Park",
 "capacity": 53200,
 "note": "an expanded upper deck"
 },
 {
 "year": 2002,
 "type": "Renovation",
-"park": "Detroit Park",
+"park": "Corktown Park",
 "capacity": 60800,
 "note": "rebuilt in place, same name"
 }
@@ -1934,28 +1944,33 @@
 {
 "year": 1925,
 "type": "New ballpark",
-"park": "Nashville Park",
+"park": "Cumberland Park",
 "capacity": 22400,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: on the low bank of the Cumberland; a steep rise in right field props up a short, high wall",
+"dims": {
+"lines": [345,380,405,425,390,340,300],
+"walls": [8,8,8,10,16,22,22],
+"quirk": "on the low bank of the Cumberland; a steep rise in right field props up a short, high wall"
+}
 },
 {
 "year": 1937,
 "type": "Lights",
-"park": "Nashville Park",
+"park": "Cumberland Park",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1944,
 "type": "Expansion",
-"park": "Nashville Park",
+"park": "Cumberland Park",
 "capacity": 29800,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1950,
 "type": "Expansion",
-"park": "Nashville Park",
+"park": "Cumberland Park",
 "capacity": 35800,
 "note": "an expanded upper deck"
 },
@@ -2174,42 +2189,47 @@
 {
 "year": 1925,
 "type": "New ballpark",
-"park": "Pirates Field",
+"park": "Allegheny Field",
 "capacity": 21700,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: across the Allegheny from downtown; left field runs a long way back toward the hills, and mill smoke dims the late innings",
+"dims": {
+"lines": [360,400,425,440,400,355,315],
+"walls": [8,8,8,8,10,14,14],
+"quirk": "across the Allegheny from downtown; left field runs a long way back toward the hills, and mill smoke dims the late innings"
+}
 },
 {
 "year": 1936,
 "type": "Expansion",
-"park": "Pirates Field",
+"park": "Allegheny Field",
 "capacity": 28900,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1944,
 "type": "Lights",
-"park": "Pirates Field",
+"park": "Allegheny Field",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1969,
 "type": "Modernization",
-"park": "Pirates Field",
+"park": "Allegheny Field",
 "capacity": 27200,
 "note": "new clubhouses and press box, a few seats removed"
 },
 {
 "year": 1988,
 "type": "Expansion",
-"park": "Pirates Field",
+"park": "Allegheny Field",
 "capacity": 30100,
 "note": "an expanded upper deck"
 },
 {
 "year": 1992,
 "type": "Expansion",
-"park": "Pirates Field",
+"park": "Allegheny Field",
 "capacity": 34700,
 "note": "an expanded upper deck"
 },
@@ -2575,35 +2595,40 @@
 {
 "year": 1925,
 "type": "New ballpark",
-"park": "Stade de Montreal",
+"park": "Parc Maisonneuve",
 "capacity": 19900,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: in Maisonneuve in the east end; snow along the fences at the first home games, and a cold wind off the river",
+"dims": {
+"lines": [330,365,400,420,395,360,325],
+"walls": [10,10,10,10,10,10,10],
+"quirk": "in Maisonneuve in the east end; snow along the fences at the first home games, and a cold wind off the river"
+}
 },
 {
 "year": 1940,
 "type": "Expansion",
-"park": "Stade de Montreal",
+"park": "Parc Maisonneuve",
 "capacity": 22300,
 "note": "an expanded upper deck"
 },
 {
 "year": 1940,
 "type": "Lights",
-"park": "Stade de Montreal",
+"park": "Parc Maisonneuve",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1956,
 "type": "Expansion",
-"park": "Stade de Montreal",
+"park": "Parc Maisonneuve",
 "capacity": 28300,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1960,
 "type": "Expansion",
-"park": "Stade de Montreal",
+"park": "Parc Maisonneuve",
 "capacity": 31800,
 "note": "extra seats along the foul lines"
 },
@@ -2827,49 +2852,54 @@
 {
 "year": 1925,
 "type": "New ballpark",
-"park": "Red Sox Field",
+"park": "Kenmore Park",
 "capacity": 22700,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: wedged into the streets by Kenmore Square; a short left field under a tall plank wall, and a low fence in the right-field corner",
+"dims": {
+"lines": [310,345,385,425,395,375,330],
+"walls": [25,25,18,10,8,5,5],
+"quirk": "wedged into the streets by Kenmore Square; a short left field under a tall plank wall, and a low fence in the right-field corner"
+}
 },
 {
 "year": 1944,
 "type": "Expansion",
-"park": "Red Sox Field",
+"park": "Kenmore Park",
 "capacity": 29800,
 "note": "extra seats along the foul lines"
 },
 {
 "year": 1944,
 "type": "Lights",
-"park": "Red Sox Field",
+"park": "Kenmore Park",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1960,
 "type": "Renovation",
-"park": "Red Sox Field",
+"park": "Kenmore Park",
 "capacity": 31700,
 "note": "rebuilt in place, same name"
 },
 {
 "year": 1973,
 "type": "Expansion",
-"park": "Red Sox Field",
+"park": "Kenmore Park",
 "capacity": 41500,
 "note": "an expanded upper deck"
 },
 {
 "year": 1987,
 "type": "Expansion",
-"park": "Red Sox Field",
+"park": "Kenmore Park",
 "capacity": 47600,
 "note": "an expanded upper deck"
 },
 {
 "year": 1992,
 "type": "Modernization",
-"park": "Red Sox Field",
+"park": "Kenmore Park",
 "capacity": 44700,
 "note": "suites added, the outfield rebuilt"
 }
@@ -3327,56 +3357,61 @@
 {
 "year": 1925,
 "type": "New ballpark",
-"park": "Parque de los Caimanes",
+"park": "Parque El Prado",
 "capacity": 23200,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: in the garden district of El Prado; the strong December breeze off the Caribbean is gone by the warm, still summer",
+"dims": {
+"lines": [340,375,405,420,405,375,340],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "in the garden district of El Prado; the strong December breeze off the Caribbean is gone by the warm, still summer"
+}
 },
 {
 "year": 1947,
 "type": "Lights",
-"park": "Parque de los Caimanes",
+"park": "Parque El Prado",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1949,
 "type": "Expansion",
-"park": "Parque de los Caimanes",
+"park": "Parque El Prado",
 "capacity": 26400,
 "note": "an expanded upper deck"
 },
 {
 "year": 1956,
 "type": "Expansion",
-"park": "Parque de los Caimanes",
+"park": "Parque El Prado",
 "capacity": 29300,
 "note": "extra seats along the foul lines"
 },
 {
 "year": 1960,
 "type": "Expansion",
-"park": "Parque de los Caimanes",
+"park": "Parque El Prado",
 "capacity": 33000,
 "note": "an expanded upper deck"
 },
 {
 "year": 1969,
 "type": "Renovation",
-"park": "Parque de los Caimanes",
+"park": "Parque El Prado",
 "capacity": 37100,
 "note": "rebuilt in place, same name"
 },
 {
 "year": 1983,
 "type": "Expansion",
-"park": "Parque de los Caimanes",
+"park": "Parque El Prado",
 "capacity": 47300,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1995,
 "type": "Renovation",
-"park": "Parque de los Caimanes",
+"park": "Parque El Prado",
 "capacity": 60400,
 "note": "rebuilt in place, same name"
 }
@@ -5069,35 +5104,40 @@
 {
 "year": 1925,
 "type": "New ballpark",
-"park": "Jakarta Park",
+"park": "Menteng Grounds",
 "capacity": 23200,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: in the planned quarter of Menteng; tamarind trees shade the stands, and an afternoon storm is likely from November to March",
+"dims": {
+"lines": [330,370,400,415,400,370,330],
+"walls": [9,9,9,9,9,9,9],
+"quirk": "in the planned quarter of Menteng; tamarind trees shade the stands, and an afternoon storm is likely from November to March"
+}
 },
 {
 "year": 1930,
 "type": "Expansion",
-"park": "Jakarta Park",
+"park": "Menteng Grounds",
 "capacity": 27000,
 "note": "extra seats along the foul lines"
 },
 {
 "year": 1946,
 "type": "Lights",
-"park": "Jakarta Park",
+"park": "Menteng Grounds",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1958,
 "type": "Expansion",
-"park": "Jakarta Park",
+"park": "Menteng Grounds",
 "capacity": 34000,
 "note": "extra seats along the foul lines"
 },
 {
 "year": 1963,
 "type": "Expansion",
-"park": "Jakarta Park",
+"park": "Menteng Grounds",
 "capacity": 37100,
 "note": "new bleachers in the outfield"
 },
