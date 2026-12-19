@@ -2487,7 +2487,59 @@
      "divFrom1969": 6,
      "park": "steel and concrete",
      "note": "Pancho Villa's city",
-     "added": "240-club plan"
+     "added": "240-club plan",
+     "abbr": "CUU",
+     "logo": "chihuahua_revolucionarios.png",
+     "colors": [
+      "#4F5A2A",
+      "#B3261E",
+      "#FFFFFF",
+      "#4F5A2A"
+     ],
+     "ootp": {
+      "nation": 124,
+      "cityId": 13242
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Ciudad Juárez",
+       "nick": "Puentes"
+      },
+      {
+       "level": "AA",
+       "city": "Parral",
+       "nick": "Dulceros"
+      },
+      {
+       "level": "A",
+       "city": "Casas Grandes",
+       "nick": "Guacamayas"
+      }
+     ],
+     "firstPark": {
+      "park": "Parque Nombre de Dios",
+      "capacity": 20400,
+      "lines": [
+       345,
+       385,
+       420,
+       440,
+       420,
+       385,
+       345
+      ],
+      "walls": [
+       8,
+       8,
+       8,
+       8,
+       8,
+       8,
+       8
+      ],
+      "quirk": "by the old mission north of town, 4,600 feet up in the desert; the outfield is deep because the thin, dry air carries everything"
+     }
     },
     {
      "city": "Cologne",
@@ -2499,7 +2551,59 @@
      "park": "steel and concrete",
      "note": "the Heinzelmännchen, the city's helpful house elves",
      "added": "swap, December 2026",
-     "replaced": "Valladolid Pucelanos"
+     "replaced": "Valladolid Pucelanos",
+     "abbr": "CGN",
+     "logo": "cologne_heinzels.png",
+     "colors": [
+      "#2F6B4F",
+      "#C8322B",
+      "#FFFFFF",
+      "#2F6B4F"
+     ],
+     "ootp": {
+      "nation": 74,
+      "cityId": 14490
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Düsseldorf",
+       "nick": "Cartwheelers"
+      },
+      {
+       "level": "AA",
+       "city": "Aachen",
+       "nick": "Gingerbreads"
+      },
+      {
+       "level": "A",
+       "city": "Bonn",
+       "nick": "Sonatas"
+      }
+     ],
+     "firstPark": {
+      "park": "Poller Wiesen",
+      "capacity": 21900,
+      "lines": [
+       330,
+       365,
+       395,
+       415,
+       400,
+       380,
+       355
+      ],
+      "walls": [
+       10,
+       10,
+       8,
+       8,
+       8,
+       8,
+       8
+      ],
+      "quirk": "on the Rhine meadows across from the cathedral; the river has come over the right-field grass in a wet spring, and barges sound their horns behind the wall"
+     }
     }
    ]
   },

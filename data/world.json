@@ -388,5 +388,80 @@
     ["Jun", "Uruguay wins the Olympic football tournament in Paris.", "sport"],
     ["Aug", "Koshien Stadium opens near Osaka, home of Japan's high school baseball championship.", "sport"],
     ["Nov", "Edwin Hubble's finding that Andromeda is a galaxy far beyond our own is made public.", "science"]
+  ],
+  "1925": [
+    ["Apr", "F. Scott Fitzgerald's The Great Gatsby is published.", "culture"],
+    ["Apr", "The Paris exposition that gives Art Deco its name opens.", "culture"],
+    ["Jul", "Tennessee tries John Scopes for teaching evolution.", "world"],
+    ["Oct", "John Logie Baird transmits the first television picture of a human face, in London.", "science"],
+    ["Dec", "Reza Khan becomes shah of Persia.", "world"]
+  ],
+  "1926": [
+    ["Mar", "Robert Goddard launches the first liquid-fueled rocket, in Massachusetts.", "science"],
+    ["May", "The airship Norge crosses the North Pole with Roald Amundsen aboard.", "world"],
+    ["Aug", "Gertrude Ederle becomes the first woman to swim the English Channel.", "sport"],
+    ["Oct", "A. A. Milne's Winnie-the-Pooh is published.", "culture"],
+    ["Dec", "Emperor Taisho dies, and Hirohito takes the throne of Japan.", "world"]
+  ],
+  "1927": [
+    ["Jan", "Telephone service opens between New York and London, by radio.", "science"],
+    ["May", "Charles Lindbergh flies alone from New York to Paris.", "world"],
+    ["Jun", "The first Ryder Cup is played, in Massachusetts.", "sport"],
+    ["Sep", "Babe Ruth hits his 60th home run of the season.", "sport"],
+    ["Oct", "The Jazz Singer brings spoken dialogue to feature films.", "culture"]
+  ],
+  "1928": [
+    ["Jun", "Amelia Earhart becomes the first woman to fly across the Atlantic, as a passenger.", "world"],
+    ["Jul", "British women win the vote on the same terms as men.", "world"],
+    ["Jul", "The Amsterdam Olympics open, the first with women in track and field.", "sport"],
+    ["Aug", "The Threepenny Opera premieres in Berlin.", "culture"],
+    ["Sep", "Alexander Fleming notices that a mold, penicillin, kills bacteria.", "science"],
+    ["Nov", "Mickey Mouse stars in Steamboat Willie.", "culture"]
+  ],
+  "1929": [
+    ["Jan", "Tintin appears for the first time, in a Brussels newspaper.", "culture"],
+    ["Feb", "Spain's football league, La Liga, plays its first matches.", "sport"],
+    ["May", "The first Academy Awards are handed out in Hollywood.", "culture"],
+    ["Aug", "The airship Graf Zeppelin flies around the world.", "world"],
+    ["Oct", "Wall Street crashes, and the Great Depression follows.", "world"],
+    ["Nov", "The Museum of Modern Art opens in New York.", "culture"]
+  ],
+  "1930": [
+    ["Feb", "Clyde Tombaugh discovers Pluto.", "science"],
+    ["Mar", "Gandhi sets out on the Salt March.", "world"],
+    ["Mar", "Turkey asks the world to call Constantinople Istanbul.", "world"],
+    ["Jul", "Uruguay hosts and wins the first football World Cup.", "sport"],
+    ["Nov", "Haile Selassie is crowned emperor of Ethiopia.", "world"]
+  ],
+  "1931": [
+    ["Mar", "The Star-Spangled Banner becomes the national anthem of the United States.", "culture"],
+    ["Apr", "Spain becomes a republic as King Alfonso XIII leaves.", "world"],
+    ["May", "The Empire State Building opens in New York, the tallest in the world.", "culture"],
+    ["Sep", "Japan invades Manchuria.", "world"],
+    ["Oct", "Christ the Redeemer is dedicated above Rio de Janeiro.", "culture"]
+  ],
+  "1932": [
+    ["Feb", "James Chadwick reports the discovery of the neutron.", "science"],
+    ["Mar", "The Sydney Harbour Bridge opens.", "world"],
+    ["May", "Amelia Earhart flies alone across the Atlantic.", "world"],
+    ["Jul", "The Los Angeles Olympics open.", "sport"],
+    ["Sep", "The Kingdom of Saudi Arabia is proclaimed.", "world"],
+    ["Oct", "Babe Ruth hits his called shot in the World Series.", "sport"]
+  ],
+  "1933": [
+    ["Jan", "Adolf Hitler becomes chancellor of Germany.", "world"],
+    ["Mar", "King Kong opens in New York.", "culture"],
+    ["Mar", "Franklin D. Roosevelt takes office and promises a New Deal.", "world"],
+    ["Jul", "Wiley Post completes the first solo flight around the world.", "world"],
+    ["Dec", "Prohibition ends in the United States.", "world"],
+    ["Dec", "The Chicago Bears win the first NFL championship game.", "sport"]
+  ],
+  "1934": [
+    ["Jan", "Irène and Frédéric Joliot-Curie announce that they have made artificial radioactivity.", "science"],
+    ["Mar", "The first Masters golf tournament is played in Augusta.", "sport"],
+    ["Jun", "Donald Duck makes his film debut.", "culture"],
+    ["Jun", "Italy wins the football World Cup at home.", "sport"],
+    ["Oct", "The Long March begins in China.", "world"],
+    ["Nov", "Babe Ruth and an all-star team tour Japan.", "sport"]
   ]
 }
