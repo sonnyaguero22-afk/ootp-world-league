@@ -24,35 +24,40 @@
 {
 "year": 1914,
 "type": "New ballpark",
-"park": "Nationals Field",
+"park": "Seventh Street Park",
 "capacity": 25800,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: out Seventh Street at the end of the streetcar line; the center field fence bends in around a row of houses, and right field has a high wall",
+"dims": {
+"lines": [370,400,420,435,395,355,325],
+"walls": [10,10,10,12,16,20,20],
+"quirk": "out Seventh Street at the end of the streetcar line; the center field fence bends in around a row of houses, and right field has a high wall"
+}
 },
 {
 "year": 1934,
 "type": "Expansion",
-"park": "Nationals Field",
+"park": "Seventh Street Park",
 "capacity": 30300,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1939,
 "type": "Lights",
-"park": "Nationals Field",
+"park": "Seventh Street Park",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1961,
 "type": "Expansion",
-"park": "Nationals Field",
+"park": "Seventh Street Park",
 "capacity": 36100,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1968,
 "type": "Expansion",
-"park": "Nationals Field",
+"park": "Seventh Street Park",
 "capacity": 41200,
 "note": "new bleachers in the outfield"
 },
@@ -1345,49 +1350,54 @@
 {
 "year": 1914,
 "type": "New ballpark",
-"park": "Parque de los Industriales",
+"park": "Parque del Cerro",
 "capacity": 21200,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: in the Cerro district; heavy afternoon air and a deep center keep scores down",
+"dims": {
+"lines": [340,375,415,445,415,375,340],
+"walls": [9,9,9,9,9,9,9],
+"quirk": "in the Cerro district; heavy afternoon air and a deep center keep scores down"
+}
 },
 {
 "year": 1939,
 "type": "Lights",
-"park": "Parque de los Industriales",
+"park": "Parque del Cerro",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1957,
 "type": "Expansion",
-"park": "Parque de los Industriales",
+"park": "Parque del Cerro",
 "capacity": 25300,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1971,
 "type": "Modernization",
-"park": "Parque de los Industriales",
+"park": "Parque del Cerro",
 "capacity": 24400,
 "note": "suites added, the outfield rebuilt"
 },
 {
 "year": 1979,
 "type": "Expansion",
-"park": "Parque de los Industriales",
+"park": "Parque del Cerro",
 "capacity": 28500,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1984,
 "type": "Expansion",
-"park": "Parque de los Industriales",
+"park": "Parque del Cerro",
 "capacity": 33600,
 "note": "extra seats along the foul lines"
 },
 {
 "year": 1992,
 "type": "Renovation",
-"park": "Parque de los Industriales",
+"park": "Parque del Cerro",
 "capacity": 38200,
 "note": "rebuilt in place, same name"
 }
@@ -2917,21 +2927,26 @@
 {
 "year": 1914,
 "type": "New ballpark",
-"park": "Braves Field",
+"park": "Ponce Springs Park",
 "capacity": 23800,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: in the hollow by the Ponce de Leon springs; the railroad embankment behind right is close and steep",
+"dims": {
+"lines": [360,395,425,460,405,355,320],
+"walls": [8,8,8,6,10,12,12],
+"quirk": "in the hollow by the Ponce de Leon springs; the railroad embankment behind right is close and steep"
+}
 },
 {
 "year": 1927,
 "type": "Expansion",
-"park": "Braves Field",
+"park": "Ponce Springs Park",
 "capacity": 26900,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1941,
 "type": "Lights",
-"park": "Braves Field",
+"park": "Ponce Springs Park",
 "capacity": null,
 "note": "lights installed for night games"
 },
@@ -3676,28 +3691,33 @@
 {
 "year": 1914,
 "type": "New ballpark",
-"park": "San Francisco Park",
+"park": "Potrero Field",
 "capacity": 23600,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: at the foot of Potrero Hill; the summer wind off Twin Peaks pushes everything toward right",
+"dims": {
+"lines": [325,365,405,425,395,350,315],
+"walls": [12,12,10,10,10,14,14],
+"quirk": "at the foot of Potrero Hill; the summer wind off Twin Peaks pushes everything toward right"
+}
 },
 {
 "year": 1922,
 "type": "Expansion",
-"park": "San Francisco Park",
+"park": "Potrero Field",
 "capacity": 27900,
 "note": "extra seats along the foul lines"
 },
 {
 "year": 1938,
 "type": "Expansion",
-"park": "San Francisco Park",
+"park": "Potrero Field",
 "capacity": 31800,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1941,
 "type": "Lights",
-"park": "San Francisco Park",
+"park": "Potrero Field",
 "capacity": null,
 "note": "lights installed for night games"
 },
@@ -4065,21 +4085,26 @@
 {
 "year": 1914,
 "type": "New ballpark",
-"park": "Singapore Park",
+"park": "Balestier Ground",
 "capacity": 22400,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: on the Balestier plain, a former sugar estate; sudden rain leaves the outfield slow most evenings",
+"dims": {
+"lines": [330,365,395,410,395,365,330],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "on the Balestier plain, a former sugar estate; sudden rain leaves the outfield slow most evenings"
+}
 },
 {
 "year": 1933,
 "type": "Expansion",
-"park": "Singapore Park",
+"park": "Balestier Ground",
 "capacity": 27400,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1942,
 "type": "Lights",
-"park": "Singapore Park",
+"park": "Balestier Ground",
 "capacity": null,
 "note": "lights installed for night games"
 },
@@ -5508,56 +5533,61 @@
 {
 "year": 1914,
 "type": "New ballpark",
-"park": "Gnomes-Stadion",
+"park": "Stadion Sihlfeld",
 "capacity": 25500,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: on the Sihlfeld west of the old town; thin hill air helps the ball, and the Uetliberg stands over left field",
+"dims": {
+"lines": [335,370,405,425,400,360,325],
+"walls": [9,9,9,9,9,9,9],
+"quirk": "on the Sihlfeld west of the old town; thin hill air helps the ball, and the Uetliberg stands over left field"
+}
 },
 {
 "year": 1937,
 "type": "Expansion",
-"park": "Gnomes-Stadion",
+"park": "Stadion Sihlfeld",
 "capacity": 30800,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1941,
 "type": "Expansion",
-"park": "Gnomes-Stadion",
+"park": "Stadion Sihlfeld",
 "capacity": 36300,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1943,
 "type": "Lights",
-"park": "Gnomes-Stadion",
+"park": "Stadion Sihlfeld",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1956,
 "type": "Expansion",
-"park": "Gnomes-Stadion",
+"park": "Stadion Sihlfeld",
 "capacity": 40800,
 "note": "an expanded upper deck"
 },
 {
 "year": 1961,
 "type": "Renovation",
-"park": "Gnomes-Stadion",
+"park": "Stadion Sihlfeld",
 "capacity": 52100,
 "note": "rebuilt in place, same name"
 },
 {
 "year": 1979,
 "type": "Expansion",
-"park": "Gnomes-Stadion",
+"park": "Stadion Sihlfeld",
 "capacity": 64200,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1988,
 "type": "Expansion",
-"park": "Gnomes-Stadion",
+"park": "Stadion Sihlfeld",
 "capacity": 75100,
 "note": "an expanded upper deck"
 },
@@ -5673,35 +5703,40 @@
 {
 "year": 1914,
 "type": "New ballpark",
-"park": "Shanghai Baseball Stadium",
+"park": "Kiangwan Field",
 "capacity": 22700,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: out at Kiangwan beside the racecourse; a wide, flat field with room for carriages along the foul lines",
+"dims": {
+"lines": [345,380,410,430,410,380,345],
+"walls": [7,7,7,7,7,7,7],
+"quirk": "out at Kiangwan beside the racecourse; a wide, flat field with room for carriages along the foul lines"
+}
 },
 {
 "year": 1932,
 "type": "Expansion",
-"park": "Shanghai Baseball Stadium",
+"park": "Kiangwan Field",
 "capacity": 28800,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1938,
 "type": "Lights",
-"park": "Shanghai Baseball Stadium",
+"park": "Kiangwan Field",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1941,
 "type": "Expansion",
-"park": "Shanghai Baseball Stadium",
+"park": "Kiangwan Field",
 "capacity": 33500,
 "note": "extra seats along the foul lines"
 },
 {
 "year": 1951,
 "type": "Expansion",
-"park": "Shanghai Baseball Stadium",
+"park": "Kiangwan Field",
 "capacity": 36300,
 "note": "extra seats along the foul lines"
 },
@@ -8551,7 +8586,12 @@
 "type": "New ballpark",
 "park": "Alsterstadion",
 "capacity": 23900,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: near the Outer Alster; damp wind off the lake blows in from left field",
+"dims": {
+"lines": [330,370,400,415,390,355,320],
+"walls": [10,10,10,10,10,10,10],
+"quirk": "near the Outer Alster; damp wind off the lake blows in from left field"
+}
 },
 {
 "year": 1929,
