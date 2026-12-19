@@ -1115,6 +1115,10 @@
   "#C8203F",
   "#1E6B4A"
  ],
+ "allstar_1915.png": [
+  "#5C0E67",
+  "#EF4923"
+ ],
  "puebla_pericos.png": [
   "#0B7A3B",
   "#F4C20D"
@@ -1322,6 +1326,42 @@
  "st_petersburg_horsemen_1915.png": [
   "#1E5F74",
   "#D4AF37"
+ ],
+ "lagos_lions_1916.png": [
+  "#233F94",
+  "#D8C18D"
+ ],
+ "barranquilla_caimanes_1917.png": [
+  "#008253",
+  "#FFFFFF"
+ ],
+ "lisbon_caravels_1917.png": [
+  "#00613A",
+  "#D21034"
+ ],
+ "zurich_gnomes_1917.png": [
+  "#111111",
+  "#FFD700"
+ ],
+ "são_paulo_jaguares_1918.png": [
+  "#B50514",
+  "#111111"
+ ],
+ "perth_heat_1918.png": [
+  "#E41E2D",
+  "#E6E6E6"
+ ],
+ "jakarta_komodos_1919.png": [
+  "#1D556C",
+  "#FFC001"
+ ],
+ "rome_gladiators_1919.png": [
+  "#791730",
+  "#A1A9AD"
+ ],
+ "vienna_emperors_1919.png": [
+  "#203468",
+  "#FFE300"
  ],
  "dallas_rangers_1905.png": [
   "#005933",
