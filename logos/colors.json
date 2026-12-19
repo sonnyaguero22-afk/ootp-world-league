@@ -1087,6 +1087,34 @@
   "#0038A8",
   "#CE1126"
  ],
+ "wbc_irl_1922.png": [
+  "#169B62",
+  "#FF883E"
+ ],
+ "wbc_ind_1921.png": [
+  "#C8202F",
+  "#138808"
+ ],
+ "wbc_can_1922.png": [
+  "#C8202F",
+  "#2E7D3A"
+ ],
+ "wbc_prk_1924.png": [
+  "#2F5E8C",
+  "#C8452E"
+ ],
+ "wbc_cze_1921.png": [
+  "#11457E",
+  "#D7141A"
+ ],
+ "wbc_nga_1904.png": [
+  "#1E7B3C",
+  "#C8202F"
+ ],
+ "wbc_arg_1904.png": [
+  "#74ACDF",
+  "#F6B40E"
+ ],
  "allstar_1900.png": [
   "#22252B",
   "#F28C28"
@@ -1150,6 +1178,39 @@
  "allstar_1915.png": [
   "#5C0E67",
   "#EF4923"
+ ],
+ "allstar_1916.png": [
+  "#1F6B45",
+  "#D9A441"
+ ],
+ "allstar_1917.png": [
+  "#B3202C",
+  "#22303F"
+ ],
+ "allstar_1918.png": [
+  "#5B2A86",
+  "#1E8449",
+  "#E3B23C"
+ ],
+ "allstar_1919.png": [
+  "#D9A520",
+  "#6B1F1A"
+ ],
+ "allstar_1920.png": [
+  "#6A4428",
+  "#E3B23C"
+ ],
+ "allstar_1921.png": [
+  "#C5352B",
+  "#1E2A4A"
+ ],
+ "allstar_1922.png": [
+  "#D4452B",
+  "#F2B632"
+ ],
+ "allstar_1923.png": [
+  "#2E7D5B",
+  "#C23A3A"
  ],
  "puebla_pericos.png": [
   "#0B7A3B",
