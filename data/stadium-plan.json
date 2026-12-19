@@ -416,42 +416,47 @@
 {
 "year": 1926,
 "type": "New ballpark",
-"park": "Parque de los Gauchos",
+"park": "Campo de Belgrano",
 "capacity": 24000,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: in the Belgrano district near the river; the pampero, a cold southwest wind, can turn a warm afternoon around in an hour",
+"dims": {
+"lines": [335,375,415,440,415,375,335],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "in the Belgrano district near the river; the pampero, a cold southwest wind, can turn a warm afternoon around in an hour"
+}
 },
 {
 "year": 1934,
 "type": "Lights",
-"park": "Parque de los Gauchos",
+"park": "Campo de Belgrano",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1941,
 "type": "Expansion",
-"park": "Parque de los Gauchos",
+"park": "Campo de Belgrano",
 "capacity": 29500,
 "note": "an expanded upper deck"
 },
 {
 "year": 1949,
 "type": "Expansion",
-"park": "Parque de los Gauchos",
+"park": "Campo de Belgrano",
 "capacity": 35800,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1956,
 "type": "Modernization",
-"park": "Parque de los Gauchos",
+"park": "Campo de Belgrano",
 "capacity": 37500,
 "note": "new seats, scoreboard and concourses"
 },
 {
 "year": 1986,
 "type": "Expansion",
-"park": "Parque de los Gauchos",
+"park": "Campo de Belgrano",
 "capacity": 38300,
 "note": "an expanded upper deck"
 },
@@ -796,49 +801,54 @@
 {
 "year": 1926,
 "type": "New ballpark",
-"park": "Philadelphia Park",
+"park": "Strawberry Mansion Park",
 "capacity": 21500,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: on the heights above the Schuylkill; a very deep center field, and a tall right-field wall that keeps the rowhouse roofs from watching for free",
+"dims": {
+"lines": [335,375,395,465,395,360,320],
+"walls": [12,12,12,12,20,30,30],
+"quirk": "on the heights above the Schuylkill; a very deep center field, and a tall right-field wall that keeps the rowhouse roofs from watching for free"
+}
 },
 {
 "year": 1931,
 "type": "Expansion",
-"park": "Philadelphia Park",
+"park": "Strawberry Mansion Park",
 "capacity": 28000,
 "note": "an expanded upper deck"
 },
 {
 "year": 1947,
 "type": "Lights",
-"park": "Philadelphia Park",
+"park": "Strawberry Mansion Park",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1960,
 "type": "Renovation",
-"park": "Philadelphia Park",
+"park": "Strawberry Mansion Park",
 "capacity": 35800,
 "note": "rebuilt in place, same name"
 },
 {
 "year": 1974,
 "type": "Expansion",
-"park": "Philadelphia Park",
+"park": "Strawberry Mansion Park",
 "capacity": 46300,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1978,
 "type": "Expansion",
-"park": "Philadelphia Park",
+"park": "Strawberry Mansion Park",
 "capacity": 51500,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 2002,
 "type": "Renovation",
-"park": "Philadelphia Park",
+"park": "Strawberry Mansion Park",
 "capacity": 56000,
 "note": "rebuilt in place, same name"
 }
@@ -1628,28 +1638,33 @@
 {
 "year": 1926,
 "type": "New ballpark",
-"park": "Estadio Managua",
+"park": "Parque Tiscapa",
 "capacity": 26500,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: below the Tiscapa crater lake; volcanic soil drains fast after the rains, and the ball jumps off the hard infield",
+"dims": {
+"lines": [340,380,405,420,400,370,335],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "below the Tiscapa crater lake; volcanic soil drains fast after the rains, and the ball jumps off the hard infield"
+}
 },
 {
 "year": 1940,
 "type": "Expansion",
-"park": "Estadio Managua",
+"park": "Parque Tiscapa",
 "capacity": 32700,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1941,
 "type": "Lights",
-"park": "Estadio Managua",
+"park": "Parque Tiscapa",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1946,
 "type": "Expansion",
-"park": "Estadio Managua",
+"park": "Parque Tiscapa",
 "capacity": 37600,
 "note": "new bleachers in the outfield"
 },
@@ -2102,63 +2117,68 @@
 {
 "year": 1926,
 "type": "New ballpark",
-"park": "White Sox Field",
+"park": "Bridgeport Park",
 "capacity": 24100,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: in Bridgeport by the stockyards; the same distance down both lines, with the prairie wind blowing in off the lake side",
+"dims": {
+"lines": [360,380,405,430,405,380,360],
+"walls": [10,10,10,10,10,10,10],
+"quirk": "in Bridgeport by the stockyards; the same distance down both lines, with the prairie wind blowing in off the lake side"
+}
 },
 {
 "year": 1938,
 "type": "Lights",
-"park": "White Sox Field",
+"park": "Bridgeport Park",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1943,
 "type": "Expansion",
-"park": "White Sox Field",
+"park": "Bridgeport Park",
 "capacity": 27900,
 "note": "extra seats along the foul lines"
 },
 {
 "year": 1947,
 "type": "Expansion",
-"park": "White Sox Field",
+"park": "Bridgeport Park",
 "capacity": 31600,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1951,
 "type": "Expansion",
-"park": "White Sox Field",
+"park": "Bridgeport Park",
 "capacity": 37500,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1974,
 "type": "Renovation",
-"park": "White Sox Field",
+"park": "Bridgeport Park",
 "capacity": 43600,
 "note": "rebuilt in place, same name"
 },
 {
 "year": 1993,
 "type": "Expansion",
-"park": "White Sox Field",
+"park": "Bridgeport Park",
 "capacity": 56300,
 "note": "extra seats along the foul lines"
 },
 {
 "year": 2004,
 "type": "Expansion",
-"park": "White Sox Field",
+"park": "Bridgeport Park",
 "capacity": 69000,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 2010,
 "type": "Modernization",
-"park": "White Sox Field",
+"park": "Bridgeport Park",
 "capacity": 69000,
 "note": "new seats, scoreboard and concourses"
 }
@@ -2694,21 +2714,26 @@
 {
 "year": 1926,
 "type": "New ballpark",
-"park": "Rays Field",
+"park": "Hillsborough Park",
 "capacity": 23200,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: on the Hillsborough River; spanish moss over the grandstand, and summer lightning most evenings",
+"dims": {
+"lines": [330,365,395,415,395,365,330],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "on the Hillsborough River; spanish moss over the grandstand, and summer lightning most evenings"
+}
 },
 {
 "year": 1941,
 "type": "Lights",
-"park": "Rays Field",
+"park": "Hillsborough Park",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1950,
 "type": "Expansion",
-"park": "Rays Field",
+"park": "Hillsborough Park",
 "capacity": 27800,
 "note": "a second deck over the grandstand"
 },
@@ -4951,21 +4976,26 @@
 {
 "year": 1926,
 "type": "New ballpark",
-"park": "Monarchs Field",
+"park": "White City Ground",
 "capacity": 22500,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: on the old exhibition grounds at White City; an oval bowl with short lines, wide alleys and grass that never quite dries",
+"dims": {
+"lines": [325,370,410,440,410,370,325],
+"walls": [7,7,7,7,7,7,7],
+"quirk": "on the old exhibition grounds at White City; an oval bowl with short lines, wide alleys and grass that never quite dries"
+}
 },
 {
 "year": 1939,
 "type": "Lights",
-"park": "Monarchs Field",
+"park": "White City Ground",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1945,
 "type": "Expansion",
-"park": "Monarchs Field",
+"park": "White City Ground",
 "capacity": 26000,
 "note": "a second deck over the grandstand"
 },
@@ -5347,21 +5377,26 @@
 {
 "year": 1926,
 "type": "New ballpark",
-"park": "Accra Park",
+"park": "Korle Ground",
 "capacity": 23000,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: beside the Korle lagoon; the ocean breeze blows toward left, and the dusty harmattan arrives each December",
+"dims": {
+"lines": [340,375,405,425,410,385,350],
+"walls": [8,8,8,8,6,6,6],
+"quirk": "beside the Korle lagoon; the ocean breeze blows toward left, and the dusty harmattan arrives each December"
+}
 },
 {
 "year": 1946,
 "type": "Lights",
-"park": "Accra Park",
+"park": "Korle Ground",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1964,
 "type": "Expansion",
-"park": "Accra Park",
+"park": "Korle Ground",
 "capacity": 28100,
 "note": "extra seats along the foul lines"
 },
@@ -5654,42 +5689,47 @@
 {
 "year": 1926,
 "type": "New ballpark",
-"park": "Oryx Field",
+"park": "Al-Bateen Ground",
 "capacity": 23000,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: near the dhow yards of Al-Bateen; packed sand, low boards and night dew that deadens the ball late in a game",
+"dims": {
+"lines": [355,395,420,430,420,395,355],
+"walls": [5,5,5,5,5,5,5],
+"quirk": "near the dhow yards of Al-Bateen; packed sand, low boards and night dew that deadens the ball late in a game"
+}
 },
 {
 "year": 1932,
 "type": "Expansion",
-"park": "Oryx Field",
+"park": "Al-Bateen Ground",
 "capacity": 26700,
 "note": "extra seats along the foul lines"
 },
 {
 "year": 1948,
 "type": "Lights",
-"park": "Oryx Field",
+"park": "Al-Bateen Ground",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1956,
 "type": "Modernization",
-"park": "Oryx Field",
+"park": "Al-Bateen Ground",
 "capacity": 26400,
 "note": "new seats, scoreboard and concourses"
 },
 {
 "year": 1996,
 "type": "Expansion",
-"park": "Oryx Field",
+"park": "Al-Bateen Ground",
 "capacity": 34500,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 2012,
 "type": "Modernization",
-"park": "Oryx Field",
+"park": "Al-Bateen Ground",
 "capacity": 32300,
 "note": "suites added, the outfield rebuilt"
 }
@@ -6062,28 +6102,33 @@
 {
 "year": 1926,
 "type": "New ballpark",
-"park": "Estádio de Porto",
+"park": "Estádio de Campanhã",
 "capacity": 24800,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: above the Campanhã railway yards; the embankment cuts right field short behind a high stone wall",
+"dims": {
+"lines": [345,380,400,415,385,345,310],
+"walls": [8,8,8,10,14,18,18],
+"quirk": "above the Campanhã railway yards; the embankment cuts right field short behind a high stone wall"
+}
 },
 {
 "year": 1932,
 "type": "Expansion",
-"park": "Estádio de Porto",
+"park": "Estádio de Campanhã",
 "capacity": 32900,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1941,
 "type": "Lights",
-"park": "Estádio de Porto",
+"park": "Estádio de Campanhã",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1956,
 "type": "Expansion",
-"park": "Estádio de Porto",
+"park": "Estádio de Campanhã",
 "capacity": 39700,
 "note": "extra seats along the foul lines"
 },
@@ -6213,28 +6258,33 @@
 {
 "year": 1926,
 "type": "New ballpark",
-"park": "Stadio di Napoli",
+"park": "Stadio del Vomero",
 "capacity": 24400,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: on the Vomero hill with Vesuvius beyond right field; a tufa cliff stands behind a short left field",
+"dims": {
+"lines": [315,350,390,420,405,375,345],
+"walls": [18,18,12,8,8,8,8],
+"quirk": "on the Vomero hill with Vesuvius beyond right field; a tufa cliff stands behind a short left field"
+}
 },
 {
 "year": 1933,
 "type": "Expansion",
-"park": "Stadio di Napoli",
+"park": "Stadio del Vomero",
 "capacity": 31500,
 "note": "an expanded upper deck"
 },
 {
 "year": 1935,
 "type": "Lights",
-"park": "Stadio di Napoli",
+"park": "Stadio del Vomero",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1949,
 "type": "Expansion",
-"park": "Stadio di Napoli",
+"park": "Stadio del Vomero",
 "capacity": 35900,
 "note": "a second deck over the grandstand"
 },
