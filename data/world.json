@@ -308,6 +308,85 @@
     ["Jul", "Austria-Hungary declares war on Serbia, and the First World War begins.", "world"],
     ["Jul", "Babe Ruth pitches his first major league game, for Boston.", "sport"],
     ["Aug", "The Panama Canal opens to ships.", "science"],
+    ["Sep", "Russia renames St. Petersburg, its capital, Petrograd.", "world"],
     ["Dec", "Soldiers on parts of the Western Front stop fighting for a Christmas truce.", "world"]
+  ],
+  "1915": [
+    ["Apr", "Allied troops land at Gallipoli.", "world"],
+    ["Apr", "Ottoman authorities arrest Armenian leaders in Constantinople, the start of the Armenian genocide.", "world"],
+    ["May", "A German submarine sinks the liner Lusitania off Ireland.", "world"],
+    ["May", "Babe Ruth hits his first major league home run, at the Polo Grounds in New York.", "sport"],
+    ["Nov", "Albert Einstein presents the equations of general relativity in Berlin.", "science"],
+    ["Nov", "Ernest Shackleton's ship Endurance sinks in the Antarctic ice; all of her crew survive.", "world"]
+  ],
+  "1916": [
+    ["Feb", "The Cabaret Voltaire opens in Zurich, the birthplace of Dada.", "culture"],
+    ["Feb", "The Battle of Verdun begins.", "world"],
+    ["Apr", "Irish republicans seize buildings in Dublin in the Easter Rising.", "world"],
+    ["Jul", "The Battle of the Somme begins.", "world"],
+    ["Jul", "Uruguay wins the first South American football championship, in Buenos Aires.", "sport"],
+    ["Aug", "The United States creates its National Park Service.", "world"]
+  ],
+  "1917": [
+    ["Mar", "Tsar Nicholas II abdicates after revolution breaks out in Petrograd.", "world"],
+    ["Apr", "The United States enters the First World War.", "world"],
+    ["Apr", "A New York exhibition turns away Marcel Duchamp's Fountain, a signed urinal.", "culture"],
+    ["Nov", "The Bolsheviks seize power in Petrograd.", "world"],
+    ["Nov", "The National Hockey League is founded in Montreal.", "sport"],
+    ["Dec", "A munitions ship explodes in Halifax harbour and destroys much of the city.", "world"]
+  ],
+  "1918": [
+    ["Feb", "Women over 30 who meet a property rule win the vote in Britain.", "world"],
+    ["Mar", "Soldiers fall ill at Camp Funston in Kansas, among the first recorded cases of the great influenza pandemic.", "science"],
+    ["Jul", "The former tsar Nicholas II and his family are shot in Yekaterinburg.", "world"],
+    ["Sep", "The Boston Red Sox win the World Series, played early because of the war.", "sport"],
+    ["Nov", "The Armistice ends the fighting on the Western Front.", "world"],
+    ["Nov", "Poland becomes independent again after 123 years.", "world"]
+  ],
+  "1919": [
+    ["Apr", "Walter Gropius founds the Bauhaus school in Weimar.", "culture"],
+    ["May", "Photographs of a total eclipse support Einstein's theory that gravity bends light.", "science"],
+    ["Jun", "John Alcock and Arthur Brown fly the Atlantic without stopping.", "science"],
+    ["Jun", "Germany signs the Treaty of Versailles.", "world"],
+    ["Oct", "Cincinnati beats the Chicago White Sox in a World Series that gamblers had fixed.", "sport"]
+  ],
+  "1920": [
+    ["Jan", "The League of Nations comes into being.", "world"],
+    ["Jan", "The Yankees announce that they have bought Babe Ruth from Boston.", "sport"],
+    ["Feb", "Rube Foster and fellow club owners found the Negro National League in Kansas City.", "sport"],
+    ["Aug", "The Nineteenth Amendment gives American women the right to vote.", "world"],
+    ["Aug", "The Olympic flag flies at the Games for the first time, in Antwerp.", "sport"],
+    ["Nov", "KDKA in Pittsburgh broadcasts the results of the American presidential election.", "science"]
+  ],
+  "1921": [
+    ["Jan", "Charlie Chaplin's The Kid opens in New York.", "culture"],
+    ["Jul", "The Chinese Communist Party holds its first congress in Shanghai.", "world"],
+    ["Jul", "Frederick Banting and Charles Best begin the experiments in Toronto that lead to insulin.", "science"],
+    ["Aug", "A major league baseball game is broadcast on radio for the first time, in Pittsburgh.", "sport"],
+    ["Dec", "The Anglo-Irish Treaty leads to the Irish Free State.", "world"]
+  ],
+  "1922": [
+    ["Feb", "James Joyce's Ulysses is published in Paris.", "culture"],
+    ["Feb", "The Week of Modern Art shakes up Brazilian culture in São Paulo.", "culture"],
+    ["Feb", "Britain recognizes Egypt as an independent state.", "world"],
+    ["Oct", "Mussolini comes to power after the Fascists march on Rome.", "world"],
+    ["Nov", "Howard Carter finds the tomb of Tutankhamun.", "science"],
+    ["Dec", "The Soviet Union is founded.", "world"]
+  ],
+  "1923": [
+    ["Apr", "Yankee Stadium opens, and Babe Ruth hits its first home run.", "sport"],
+    ["Apr", "Wembley Stadium opens with the FA Cup final.", "sport"],
+    ["May", "The first 24 Hours of Le Mans is run.", "sport"],
+    ["Sep", "The Great Kanto earthquake destroys much of Tokyo and Yokohama.", "world"],
+    ["Oct", "Walt and Roy Disney found their studio in Los Angeles.", "culture"],
+    ["Oct", "Turkey becomes a republic, with Mustafa Kemal as president.", "world"]
+  ],
+  "1924": [
+    ["Jan", "Lenin dies, and Petrograd is renamed Leningrad.", "world"],
+    ["Jan", "The first Winter Olympics open in Chamonix.", "sport"],
+    ["Feb", "George Gershwin's Rhapsody in Blue premieres in New York.", "culture"],
+    ["Jun", "Uruguay wins the Olympic football tournament in Paris.", "sport"],
+    ["Aug", "Koshien Stadium opens near Osaka, home of Japan's high school baseball championship.", "sport"],
+    ["Nov", "Edwin Hubble's finding that Andromeda is a galaxy far beyond our own is made public.", "science"]
   ]
 }
