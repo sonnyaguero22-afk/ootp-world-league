@@ -626,28 +626,33 @@
 {
 "year": 1923,
 "type": "New ballpark",
-"park": "Racers Field",
+"park": "Fall Creek Park",
 "capacity": 20400,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: in the bend of Fall Creek; the levee squeezes right field short behind a tall wooden fence",
+"dims": {
+"lines": [345,385,415,435,395,350,315],
+"walls": [8,8,8,10,12,16,16],
+"quirk": "in the bend of Fall Creek; the levee squeezes right field short behind a tall wooden fence"
+}
 },
 {
 "year": 1932,
 "type": "Expansion",
-"park": "Racers Field",
+"park": "Fall Creek Park",
 "capacity": 24700,
 "note": "an expanded upper deck"
 },
 {
 "year": 1937,
 "type": "Lights",
-"park": "Racers Field",
+"park": "Fall Creek Park",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1968,
 "type": "Expansion",
-"park": "Racers Field",
+"park": "Fall Creek Park",
 "capacity": 28300,
 "note": "an expanded upper deck"
 },
@@ -1003,28 +1008,33 @@
 {
 "year": 1921,
 "type": "New ballpark",
-"park": "Storm Chasers Field",
+"park": "Riverview Field",
 "capacity": 22900,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: on the bluffs over the Missouri; prairie wind pours out toward right in summer, and storms come up fast behind left",
+"dims": {
+"lines": [330,375,415,440,410,360,320],
+"walls": [10,10,10,10,10,12,12],
+"quirk": "on the bluffs over the Missouri; prairie wind pours out toward right in summer, and storms come up fast behind left"
+}
 },
 {
 "year": 1937,
 "type": "Expansion",
-"park": "Storm Chasers Field",
+"park": "Riverview Field",
 "capacity": 29700,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1944,
 "type": "Lights",
-"park": "Storm Chasers Field",
+"park": "Riverview Field",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1952,
 "type": "Expansion",
-"park": "Storm Chasers Field",
+"park": "Riverview Field",
 "capacity": 36100,
 "note": "extra seats along the foul lines"
 },
@@ -1445,21 +1455,26 @@
 {
 "year": 1923,
 "type": "New ballpark",
-"park": "Dodgers Field",
+"park": "Arroyo Seco Field",
 "capacity": 19200,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: in the dry wash of the Arroyo Seco; warm, still afternoons, with the mountains in view past center",
+"dims": {
+"lines": [335,370,400,425,400,370,335],
+"walls": [10,10,10,10,10,10,10],
+"quirk": "in the dry wash of the Arroyo Seco; warm, still afternoons, with the mountains in view past center"
+}
 },
 {
 "year": 1943,
 "type": "Lights",
-"park": "Dodgers Field",
+"park": "Arroyo Seco Field",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1948,
 "type": "Expansion",
-"park": "Dodgers Field",
+"park": "Arroyo Seco Field",
 "capacity": 23800,
 "note": "a second deck over the grandstand"
 },
@@ -1671,28 +1686,33 @@
 {
 "year": 1922,
 "type": "New ballpark",
-"park": "Parque de los Tigres",
+"park": "Parque Gazcue",
 "capacity": 19300,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: under the royal palms of Gazcue, two streets from the sea; a steady trade wind blows in from right",
+"dims": {
+"lines": [335,380,420,445,415,370,330],
+"walls": [8,8,8,10,10,10,10],
+"quirk": "under the royal palms of Gazcue, two streets from the sea; a steady trade wind blows in from right"
+}
 },
 {
 "year": 1934,
 "type": "Expansion",
-"park": "Parque de los Tigres",
+"park": "Parque Gazcue",
 "capacity": 26000,
 "note": "an expanded upper deck"
 },
 {
 "year": 1934,
 "type": "Lights",
-"park": "Parque de los Tigres",
+"park": "Parque Gazcue",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1944,
 "type": "Expansion",
-"park": "Parque de los Tigres",
+"park": "Parque Gazcue",
 "capacity": 30800,
 "note": "a second deck over the grandstand"
 },
@@ -3476,56 +3496,61 @@
 {
 "year": 1921,
 "type": "New ballpark",
-"park": "Orioles Field",
+"park": "Druid Hill Field",
 "capacity": 20300,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: against the wooded slope of Druid Hill; a stone retaining wall holds back the hill behind a short left field",
+"dims": {
+"lines": [315,355,400,430,410,370,335],
+"walls": [16,16,12,10,8,8,8],
+"quirk": "against the wooded slope of Druid Hill; a stone retaining wall holds back the hill behind a short left field"
+}
 },
 {
 "year": 1934,
 "type": "Expansion",
-"park": "Orioles Field",
+"park": "Druid Hill Field",
 "capacity": 26800,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1939,
 "type": "Expansion",
-"park": "Orioles Field",
+"park": "Druid Hill Field",
 "capacity": 32400,
 "note": "an expanded upper deck"
 },
 {
 "year": 1942,
 "type": "Lights",
-"park": "Orioles Field",
+"park": "Druid Hill Field",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1957,
 "type": "Renovation",
-"park": "Orioles Field",
+"park": "Druid Hill Field",
 "capacity": 37700,
 "note": "rebuilt in place, same name"
 },
 {
 "year": 1961,
 "type": "Expansion",
-"park": "Orioles Field",
+"park": "Druid Hill Field",
 "capacity": 45800,
 "note": "extra seats along the foul lines"
 },
 {
 "year": 1965,
 "type": "Expansion",
-"park": "Orioles Field",
+"park": "Druid Hill Field",
 "capacity": 59600,
 "note": "extra seats along the foul lines"
 },
 {
 "year": 1989,
 "type": "Expansion",
-"park": "Orioles Field",
+"park": "Druid Hill Field",
 "capacity": 59600,
 "note": "a second deck over the grandstand"
 },
@@ -3811,21 +3836,26 @@
 {
 "year": 1923,
 "type": "New ballpark",
-"park": "Toronto Park",
+"park": "Don Valley Park",
 "capacity": 24900,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: on the flats of the Don Valley; a steep bank behind right field, and lake fog on spring nights",
+"dims": {
+"lines": [340,375,410,445,405,355,315],
+"walls": [8,8,8,8,10,14,14],
+"quirk": "on the flats of the Don Valley; a steep bank behind right field, and lake fog on spring nights"
+}
 },
 {
 "year": 1938,
 "type": "Expansion",
-"park": "Toronto Park",
+"park": "Don Valley Park",
 "capacity": 30800,
 "note": "extra seats along the foul lines"
 },
 {
 "year": 1947,
 "type": "Lights",
-"park": "Toronto Park",
+"park": "Don Valley Park",
 "capacity": null,
 "note": "lights installed for night games"
 },
@@ -4458,49 +4488,54 @@
 {
 "year": 1923,
 "type": "New ballpark",
-"park": "Pyongyang Baseball Stadium",
+"park": "Moran Hill Ground",
 "capacity": 26300,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: at the foot of Moran Hill by the Taedong; willow trees along the river and a cold, dry spring",
+"dims": {
+"lines": [330,370,410,435,410,370,330],
+"walls": [12,12,10,8,10,12,12],
+"quirk": "at the foot of Moran Hill by the Taedong; willow trees along the river and a cold, dry spring"
+}
 },
 {
 "year": 1933,
 "type": "Expansion",
-"park": "Pyongyang Baseball Stadium",
+"park": "Moran Hill Ground",
 "capacity": 34300,
 "note": "an expanded upper deck"
 },
 {
 "year": 1935,
 "type": "Lights",
-"park": "Pyongyang Baseball Stadium",
+"park": "Moran Hill Ground",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1964,
 "type": "Renovation",
-"park": "Pyongyang Baseball Stadium",
+"park": "Moran Hill Ground",
 "capacity": 36100,
 "note": "rebuilt in place, same name"
 },
 {
 "year": 1970,
 "type": "Expansion",
-"park": "Pyongyang Baseball Stadium",
+"park": "Moran Hill Ground",
 "capacity": 45000,
 "note": "extra seats along the foul lines"
 },
 {
 "year": 1991,
 "type": "Expansion",
-"park": "Pyongyang Baseball Stadium",
+"park": "Moran Hill Ground",
 "capacity": 58200,
 "note": "an expanded upper deck"
 },
 {
 "year": 1995,
 "type": "Renovation",
-"park": "Pyongyang Baseball Stadium",
+"park": "Moran Hill Ground",
 "capacity": 67900,
 "note": "rebuilt in place, same name"
 }
@@ -4609,21 +4644,26 @@
 {
 "year": 1921,
 "type": "New ballpark",
-"park": "Bees Field",
+"park": "Moss Side Field",
 "capacity": 23400,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: among the mill terraces of Moss Side; brick walls all the way round, soft turf and low cloud",
+"dims": {
+"lines": [325,360,395,420,400,365,330],
+"walls": [12,12,12,12,12,12,12],
+"quirk": "among the mill terraces of Moss Side; brick walls all the way round, soft turf and low cloud"
+}
 },
 {
 "year": 1932,
 "type": "Expansion",
-"park": "Bees Field",
+"park": "Moss Side Field",
 "capacity": 30900,
 "note": "extra seats along the foul lines"
 },
 {
 "year": 1932,
 "type": "Lights",
-"park": "Bees Field",
+"park": "Moss Side Field",
 "capacity": null,
 "note": "lights installed for night games"
 },
@@ -5318,49 +5358,54 @@
 {
 "year": 1922,
 "type": "New ballpark",
-"park": "Estádio dos Caravels",
+"park": "Estádio da Ajuda",
 "capacity": 20200,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: on the Ajuda hill above the Tagus; the palace wall closes off left, and the river wind cools every evening",
+"dims": {
+"lines": [325,360,400,430,410,375,340],
+"walls": [12,12,10,8,8,8,8],
+"quirk": "on the Ajuda hill above the Tagus; the palace wall closes off left, and the river wind cools every evening"
+}
 },
 {
 "year": 1930,
 "type": "Expansion",
-"park": "Estádio dos Caravels",
+"park": "Estádio da Ajuda",
 "capacity": 25600,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1944,
 "type": "Lights",
-"park": "Estádio dos Caravels",
+"park": "Estádio da Ajuda",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1946,
 "type": "Expansion",
-"park": "Estádio dos Caravels",
+"park": "Estádio da Ajuda",
 "capacity": 28500,
 "note": "extra seats along the foul lines"
 },
 {
 "year": 1962,
 "type": "Modernization",
-"park": "Estádio dos Caravels",
+"park": "Estádio da Ajuda",
 "capacity": 28100,
 "note": "new clubhouses and press box, a few seats removed"
 },
 {
 "year": 1985,
 "type": "Expansion",
-"park": "Estádio dos Caravels",
+"park": "Estádio da Ajuda",
 "capacity": 32300,
 "note": "extra seats along the foul lines"
 },
 {
 "year": 1992,
 "type": "Modernization",
-"park": "Estádio dos Caravels",
+"park": "Estádio da Ajuda",
 "capacity": 31300,
 "note": "new clubhouses and press box, a few seats removed"
 }
@@ -5471,49 +5516,54 @@
 {
 "year": 1923,
 "type": "New ballpark",
-"park": "Tokyo Stadium",
+"park": "Ueno Kyujo",
 "capacity": 23200,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: on the Ueno hill by Shinobazu pond; a tight, tall-walled park with cherry trees over the left-field seats",
+"dims": {
+"lines": [325,360,395,415,395,360,325],
+"walls": [12,12,10,10,10,12,12],
+"quirk": "on the Ueno hill by Shinobazu pond; a tight, tall-walled park with cherry trees over the left-field seats"
+}
 },
 {
 "year": 1935,
 "type": "Expansion",
-"park": "Tokyo Stadium",
+"park": "Ueno Kyujo",
 "capacity": 26800,
 "note": "extra seats along the foul lines"
 },
 {
 "year": 1939,
 "type": "Lights",
-"park": "Tokyo Stadium",
+"park": "Ueno Kyujo",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1957,
 "type": "Modernization",
-"park": "Tokyo Stadium",
+"park": "Ueno Kyujo",
 "capacity": 26900,
 "note": "new clubhouses and press box, a few seats removed"
 },
 {
 "year": 1982,
 "type": "Expansion",
-"park": "Tokyo Stadium",
+"park": "Ueno Kyujo",
 "capacity": 31200,
 "note": "an expanded upper deck"
 },
 {
 "year": 1989,
 "type": "Expansion",
-"park": "Tokyo Stadium",
+"park": "Ueno Kyujo",
 "capacity": 35600,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 2000,
 "type": "Modernization",
-"park": "Tokyo Stadium",
+"park": "Ueno Kyujo",
 "capacity": 33900,
 "note": "new seats, scoreboard and concourses"
 }
@@ -5860,63 +5910,68 @@
 {
 "year": 1921,
 "type": "New ballpark",
-"park": "Stadion München",
+"park": "Stadion Sendling",
 "capacity": 21800,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: on the Sendling fields south of the old town; the Föhn wind off the Alps can carry a fly ball out to left",
+"dims": {
+"lines": [340,380,410,430,400,360,325],
+"walls": [8,8,8,8,10,10,10],
+"quirk": "on the Sendling fields south of the old town; the Föhn wind off the Alps can carry a fly ball out to left"
+}
 },
 {
 "year": 1934,
 "type": "Expansion",
-"park": "Stadion München",
+"park": "Stadion Sendling",
 "capacity": 29200,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1946,
 "type": "Lights",
-"park": "Stadion München",
+"park": "Stadion Sendling",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1949,
 "type": "Expansion",
-"park": "Stadion München",
+"park": "Stadion Sendling",
 "capacity": 34800,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1962,
 "type": "Renovation",
-"park": "Stadion München",
+"park": "Stadion Sendling",
 "capacity": 39400,
 "note": "rebuilt in place, same name"
 },
 {
 "year": 1976,
 "type": "Expansion",
-"park": "Stadion München",
+"park": "Stadion Sendling",
 "capacity": 45800,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1980,
 "type": "Expansion",
-"park": "Stadion München",
+"park": "Stadion Sendling",
 "capacity": 51500,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1999,
 "type": "Expansion",
-"park": "Stadion München",
+"park": "Stadion Sendling",
 "capacity": 62100,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 2007,
 "type": "Modernization",
-"park": "Stadion München",
+"park": "Stadion Sendling",
 "capacity": 61400,
 "note": "suites added, the outfield rebuilt"
 }
@@ -6433,49 +6488,54 @@
 {
 "year": 1921,
 "type": "New ballpark",
-"park": "Dubai Park",
+"park": "Deira Ground",
 "capacity": 27700,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: across the Creek at Deira; hard, sandy ground, a low rail fence and triples to every corner",
+"dims": {
+"lines": [350,390,415,425,415,390,350],
+"walls": [6,6,6,6,6,6,6],
+"quirk": "across the Creek at Deira; hard, sandy ground, a low rail fence and triples to every corner"
+}
 },
 {
 "year": 1943,
 "type": "Expansion",
-"park": "Dubai Park",
+"park": "Deira Ground",
 "capacity": 34500,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1944,
 "type": "Lights",
-"park": "Dubai Park",
+"park": "Deira Ground",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1952,
 "type": "Expansion",
-"park": "Dubai Park",
+"park": "Deira Ground",
 "capacity": 43000,
 "note": "an expanded upper deck"
 },
 {
 "year": 1971,
 "type": "Renovation",
-"park": "Dubai Park",
+"park": "Deira Ground",
 "capacity": 48200,
 "note": "rebuilt in place, same name"
 },
 {
 "year": 1981,
 "type": "Expansion",
-"park": "Dubai Park",
+"park": "Deira Ground",
 "capacity": 57900,
 "note": "an expanded upper deck"
 },
 {
 "year": 1985,
 "type": "Expansion",
-"park": "Dubai Park",
+"park": "Deira Ground",
 "capacity": 71100,
 "note": "an expanded upper deck"
 },
@@ -6593,49 +6653,54 @@
 {
 "year": 1923,
 "type": "New ballpark",
-"park": "Brothers Field",
+"park": "Yuanshan Field",
 "capacity": 24800,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: below Yuanshan hill by the Keelung River; summer typhoon rain, heavy air and an even fence",
+"dims": {
+"lines": [340,375,400,420,400,375,340],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "below Yuanshan hill by the Keelung River; summer typhoon rain, heavy air and an even fence"
+}
 },
 {
 "year": 1942,
 "type": "Expansion",
-"park": "Brothers Field",
+"park": "Yuanshan Field",
 "capacity": 30900,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1944,
 "type": "Lights",
-"park": "Brothers Field",
+"park": "Yuanshan Field",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1946,
 "type": "Expansion",
-"park": "Brothers Field",
+"park": "Yuanshan Field",
 "capacity": 37000,
 "note": "extra seats along the foul lines"
 },
 {
 "year": 1955,
 "type": "Expansion",
-"park": "Brothers Field",
+"park": "Yuanshan Field",
 "capacity": 39800,
 "note": "extra seats along the foul lines"
 },
 {
 "year": 1975,
 "type": "Renovation",
-"park": "Brothers Field",
+"park": "Yuanshan Field",
 "capacity": 51300,
 "note": "rebuilt in place, same name"
 },
 {
 "year": 1993,
 "type": "Expansion",
-"park": "Brothers Field",
+"park": "Yuanshan Field",
 "capacity": 57300,
 "note": "extra seats along the foul lines"
 },
@@ -7436,56 +7501,61 @@
 {
 "year": 1922,
 "type": "New ballpark",
-"park": "Lagos Park",
+"park": "Yaba Ground",
 "capacity": 23100,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: on the mainland at Yaba beside the railway line; thick coastal air and a slow infield in the rains",
+"dims": {
+"lines": [345,380,410,430,410,380,345],
+"walls": [7,7,7,7,7,7,7],
+"quirk": "on the mainland at Yaba beside the railway line; thick coastal air and a slow infield in the rains"
+}
 },
 {
 "year": 1935,
 "type": "Lights",
-"park": "Lagos Park",
+"park": "Yaba Ground",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1940,
 "type": "Expansion",
-"park": "Lagos Park",
+"park": "Yaba Ground",
 "capacity": 30000,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1949,
 "type": "Expansion",
-"park": "Lagos Park",
+"park": "Yaba Ground",
 "capacity": 35200,
 "note": "extra seats along the foul lines"
 },
 {
 "year": 1968,
 "type": "Expansion",
-"park": "Lagos Park",
+"park": "Yaba Ground",
 "capacity": 37000,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1974,
 "type": "Renovation",
-"park": "Lagos Park",
+"park": "Yaba Ground",
 "capacity": 47900,
 "note": "rebuilt in place, same name"
 },
 {
 "year": 2001,
 "type": "Expansion",
-"park": "Lagos Park",
+"park": "Yaba Ground",
 "capacity": 53400,
 "note": "an expanded upper deck"
 },
 {
 "year": 2012,
 "type": "Modernization",
-"park": "Lagos Park",
+"park": "Yaba Ground",
 "capacity": 55700,
 "note": "new seats, scoreboard and concourses"
 }
@@ -7516,21 +7586,26 @@
 {
 "year": 1921,
 "type": "New ballpark",
-"park": "Emperors-Stadion",
+"park": "Stadion Simmering",
 "capacity": 19200,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: on the Simmering heath beside the gasworks; the round gas tanks look over a high right-field wall",
+"dims": {
+"lines": [320,365,405,435,395,345,310],
+"walls": [10,10,10,10,14,18,18],
+"quirk": "on the Simmering heath beside the gasworks; the round gas tanks look over a high right-field wall"
+}
 },
 {
 "year": 1939,
 "type": "Lights",
-"park": "Emperors-Stadion",
+"park": "Stadion Simmering",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1951,
 "type": "Expansion",
-"park": "Emperors-Stadion",
+"park": "Stadion Simmering",
 "capacity": 25100,
 "note": "new bleachers in the outfield"
 },
@@ -7596,28 +7671,33 @@
 {
 "year": 1922,
 "type": "New ballpark",
-"park": "Nairobi Park",
+"park": "Ngong Road Ground",
 "capacity": 22700,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: out on the Ngong Road at 5,900 feet; deep fences, since the ball flies in the thin highland air",
+"dims": {
+"lines": [355,395,430,450,430,395,355],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "out on the Ngong Road at 5,900 feet; deep fences, since the ball flies in the thin highland air"
+}
 },
 {
 "year": 1930,
 "type": "Expansion",
-"park": "Nairobi Park",
+"park": "Ngong Road Ground",
 "capacity": 28200,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1932,
 "type": "Lights",
-"park": "Nairobi Park",
+"park": "Ngong Road Ground",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1938,
 "type": "Expansion",
-"park": "Nairobi Park",
+"park": "Ngong Road Ground",
 "capacity": 35900,
 "note": "new bleachers in the outfield"
 },
@@ -8148,7 +8228,12 @@
 "type": "New ballpark",
 "park": "Haliç Park",
 "capacity": 21300,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: on the shore of the Golden Horn; an old sea wall behind left, and the poyraz wind blowing in from center",
+"dims": {
+"lines": [320,355,400,440,415,375,340],
+"walls": [14,14,10,8,8,8,8],
+"quirk": "on the shore of the Golden Horn; an old sea wall behind left, and the poyraz wind blowing in from center"
+}
 },
 {
 "year": 1937,
@@ -8436,7 +8521,12 @@
 "type": "New ballpark",
 "park": "Rokko Field",
 "capacity": 22200,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: on the lower slopes of Mount Rokko; the mountain wind blows down over a high left-field wall toward the harbor",
+"dims": {
+"lines": [335,365,395,420,405,375,345],
+"walls": [14,14,10,8,8,8,8],
+"quirk": "on the lower slopes of Mount Rokko; the mountain wind blows down over a high left-field wall toward the harbor"
+}
 },
 {
 "year": 1936,
@@ -8579,21 +8669,26 @@
 {
 "year": 1923,
 "type": "New ballpark",
-"park": "Estadi de la Llotja",
+"park": "Camp del Grau",
 "capacity": 22600,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: down by the port at El Grau; sea breeze every afternoon, and orange crates stacked behind right field",
+"dims": {
+"lines": [345,380,405,425,400,365,330],
+"walls": [8,8,8,8,8,10,10],
+"quirk": "down by the port at El Grau; sea breeze every afternoon, and orange crates stacked behind right field"
+}
 },
 {
 "year": 1939,
 "type": "Expansion",
-"park": "Estadi de la Llotja",
+"park": "Camp del Grau",
 "capacity": 28100,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1946,
 "type": "Lights",
-"park": "Estadi de la Llotja",
+"park": "Camp del Grau",
 "capacity": null,
 "note": "lights installed for night games"
 },
