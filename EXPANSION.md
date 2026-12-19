@@ -138,6 +138,10 @@ Generated from `data/expansion-plan.json` by `node expansion.js` (edit the JSON,
 | 1924 | Rome Eagles (RME) | Mediterranean | Campo Flaminio, 22,700: between the Via Flaminia and the Tiber, with a deep left field and umbrella pines behind the right-field wall | Perugia Griffins | Civitavecchia Harbormasters | Frascati Cellarmen |
 | 1925 | Charleston Palmettos (CHS) | Southeast | Ashley River Park, 19,900: beside the Ashley marshes under live oaks, where the heavy salt air keeps the ball in the park | Savannah Squares | Florence Railroaders | Beaufort Shrimpers |
 | 1925 | Belgrade Wolves (BEG) | Mediterranean | Topčider Park, 20,700: in the woods at Topčider south of the old town; the košava, the cold southeast wind, can blow for days in April | Novi Sad Danubians | Niš Constantines | Kragujevac Gunsmiths |
+| 1926 | Santiago Huasos (SCL) | South America | Campo de Ñuñoa, 21,300: out in Ñuñoa with the Andes over the outfield wall; the dry air at 1,800 feet gives every fly ball a few extra feet | Valparaíso Ascensores | Rancagua Cobreros | Talca Viñateros |
+| 1926 | Madrid Gatos (MDG) | Iberia | Campo de Vallecas, 22,400: among the workshops and tile kilns of Vallecas, with a street tight behind the high left-field wall; the summer heat on the plateau makes the ball fly | Aranjuez Fresones | Cuenca Colgadas | Ávila Murallas |
+| 1927 | Portland Beavers (PDX) | Pacific | Willamette Heights Park, 20,700: below the fir-covered hills of the northwest side, with a tall fence over a short right field and a damp outfield until June | Salem Cherry Pickers | Eugene Millrunners | Astoria Canners |
+| 1927 | Sydney Waratahs (SYW) | Oceania | Birchgrove Ground, 21,000: on a harbor point in Balmain, with water on two sides; the southerly that ends a hot day blows in from center field | Bathurst Gold Panners | Orange Orchardists | Goulburn Merinos |
 
 ## The 1969 realignment
 

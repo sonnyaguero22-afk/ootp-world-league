@@ -50,7 +50,8 @@ if (args.structure) {
   const D = JSON.parse(fs.readFileSync(args.data || path.join(__dirname, 'data/sbl.json'), 'utf8'));
   const year = Object.keys(D.seasons).pop();
   const T = D.seasons[year].teams;
-  for (const [id, t] of Object.entries(T)) { nameOf[id] = t.name; logoOf[id] = D.teams[id]?.logo; }
+  const fixed = JSON.parse(fs.readFileSync(path.join(__dirname, 'data/fixes.json'), 'utf8')).teams; // OOTP renames a renamed club's logo file
+  for (const [id, t] of Object.entries(T)) { nameOf[id] = t.name; logoOf[id] = fixed[id]?.logo || D.teams[id]?.logo; }
   structure = Object.keys(D.subs).map(s => ({
     name: D.subs[s],
     divs: Object.keys(D.divs).filter(k => k.startsWith(s + '-')).sort((a, b) => a.split('-')[1] - b.split('-')[1])

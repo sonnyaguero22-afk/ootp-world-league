@@ -2227,7 +2227,59 @@
      "sub": 0,
      "div": 9,
      "divFrom1969": 9,
-     "park": "steel and concrete"
+     "park": "steel and concrete",
+     "abbr": "SCL",
+     "logo": "santiago_huasos.png",
+     "colors": [
+      "#A51E2D",
+      "#1F3A5F",
+      "#FFFFFF",
+      "#A51E2D"
+     ],
+     "ootp": {
+      "nation": 41,
+      "cityId": 71387
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Valparaíso",
+       "nick": "Ascensores"
+      },
+      {
+       "level": "AA",
+       "city": "Rancagua",
+       "nick": "Cobreros"
+      },
+      {
+       "level": "A",
+       "city": "Talca",
+       "nick": "Viñateros"
+      }
+     ],
+     "firstPark": {
+      "park": "Campo de Ñuñoa",
+      "capacity": 21300,
+      "lines": [
+       335,
+       375,
+       410,
+       430,
+       410,
+       375,
+       335
+      ],
+      "walls": [
+       8,
+       8,
+       8,
+       8,
+       8,
+       8,
+       8
+      ],
+      "quirk": "out in Ñuñoa with the Andes over the outfield wall; the dry air at 1,800 feet gives every fly ball a few extra feet"
+     }
     },
     {
      "city": "Madrid",
@@ -2237,7 +2289,59 @@
      "div": 0,
      "divFrom1969": 0,
      "park": "steel and concrete",
-     "note": "derby with the Blancos"
+     "note": "derby with the Blancos",
+     "abbr": "MDG",
+     "logo": "madrid_gatos.png",
+     "colors": [
+      "#23232B",
+      "#E08A2E",
+      "#FFFFFF",
+      "#23232B"
+     ],
+     "ootp": {
+      "nation": 178,
+      "cityId": 46575
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Aranjuez",
+       "nick": "Fresones"
+      },
+      {
+       "level": "AA",
+       "city": "Cuenca",
+       "nick": "Colgadas"
+      },
+      {
+       "level": "A",
+       "city": "Ávila",
+       "nick": "Murallas"
+      }
+     ],
+     "firstPark": {
+      "park": "Campo de Vallecas",
+      "capacity": 22400,
+      "lines": [
+       320,
+       360,
+       400,
+       425,
+       405,
+       375,
+       345
+      ],
+      "walls": [
+       14,
+       14,
+       10,
+       8,
+       8,
+       8,
+       8
+      ],
+      "quirk": "among the workshops and tile kilns of Vallecas, with a street tight behind the high left-field wall; the summer heat on the plateau makes the ball fly"
+     }
     }
    ]
   },
@@ -2252,7 +2356,59 @@
      "sub": 0,
      "div": 6,
      "divFrom1969": 5,
-     "park": "steel and concrete"
+     "park": "steel and concrete",
+     "abbr": "PDX",
+     "logo": "portland_beavers.png",
+     "colors": [
+      "#1F4D3A",
+      "#C9495B",
+      "#FFFFFF",
+      "#1F4D3A"
+     ],
+     "ootp": {
+      "nation": 206,
+      "cityId": 60505
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Salem",
+       "nick": "Cherry Pickers"
+      },
+      {
+       "level": "AA",
+       "city": "Eugene",
+       "nick": "Millrunners"
+      },
+      {
+       "level": "A",
+       "city": "Astoria",
+       "nick": "Canners"
+      }
+     ],
+     "firstPark": {
+      "park": "Willamette Heights Park",
+      "capacity": 20700,
+      "lines": [
+       330,
+       365,
+       400,
+       420,
+       395,
+       350,
+       315
+      ],
+      "walls": [
+       8,
+       8,
+       8,
+       8,
+       12,
+       18,
+       18
+      ],
+      "quirk": "below the fir-covered hills of the northwest side, with a tall fence over a short right field and a damp outfield until June"
+     }
     },
     {
      "city": "Sydney",
@@ -2262,7 +2418,59 @@
      "div": 9,
      "divFrom1969": 9,
      "park": "steel and concrete",
-     "note": "derby with the Blue Sox"
+     "note": "derby with the Blue Sox",
+     "abbr": "SYW",
+     "logo": "sydney_waratahs.png",
+     "colors": [
+      "#B3122F",
+      "#0F4F46",
+      "#FFFFFF",
+      "#B3122F"
+     ],
+     "ootp": {
+      "nation": 12,
+      "cityId": 77266
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Bathurst",
+       "nick": "Gold Panners"
+      },
+      {
+       "level": "AA",
+       "city": "Orange",
+       "nick": "Orchardists"
+      },
+      {
+       "level": "A",
+       "city": "Goulburn",
+       "nick": "Merinos"
+      }
+     ],
+     "firstPark": {
+      "park": "Birchgrove Ground",
+      "capacity": 21000,
+      "lines": [
+       340,
+       375,
+       400,
+       410,
+       400,
+       375,
+       340
+      ],
+      "walls": [
+       6,
+       6,
+       8,
+       10,
+       8,
+       6,
+       6
+      ],
+      "quirk": "on a harbor point in Balmain, with water on two sides; the southerly that ends a hot day blows in from center field"
+     }
     }
    ]
   },
