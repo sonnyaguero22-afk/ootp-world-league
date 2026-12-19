@@ -150,5 +150,19 @@ module.exports = ({ star, baseball, SERIF, SANS }) => {
         ${mer(216, 68, 164, 4, 12)}<path d="M216,164 H284 V214 H216 Z" fill="${S}" stroke="${K}" stroke-width="6"/><path d="M238,202 V186 A12,12 0 0 1 262,186 V202 Z" fill="${D}"/><path d="M232,152 H268 V138 H232 Z" fill="${S}" stroke="${K}" stroke-width="5"/><path d="M230,138 Q232,112 250,108 Q268,112 270,138 Z" fill="${O}" stroke="${K}" stroke-width="5"/>
         <path data-edge="" d="M14,318 H486 L470,355 L486,392 H14 L30,355 Z" fill="${R}" stroke="${K}" stroke-width="9" stroke-linejoin="round"/><path d="M42,330 H458 M42,380 H458" stroke="${O}" stroke-width="4"/>` + t('SEVILLA', 250, 374, 52, C, 330)
         + `<rect data-edge="" x="92" y="396" width="316" height="42" rx="7" fill="${C}" stroke="${K}" stroke-width="7"/>` + t('JUEGO DE ESTRELLAS 1911', 250, 425, 22, R, 284, { sans: 1 }); } };
+
+  out['allstar_1912.png'] = { colors: ['#E9D8A6', '#1F4E79'], about: 'Milwaukee hosted the 1912 All-Star Game. The bell tower of City Hall, one of the tallest buildings in the country when it was finished in 1895, has a baseball for its clock and stands on a stepped gable of the pale local brick that gave Milwaukee its other name, the Cream City.',
+    svg: () => { const C = '#E9D8A6', L = '#CDB679', B = '#1F4E79', G = '#4F9A86', R = '#A5382B', W2 = '#FFF9E8';
+      const P = 'M30,446 V236 H76 V190 H122 V144 H168 V98 H332 V144 H378 V190 H424 V236 H470 V446 Z';
+      const rows = Array.from({ length: 21 }, (_, j) => { const y = 106 + j * 16; return `<path d="M30,${y} H470" stroke="${L}" stroke-width="3"/>` + Array.from({ length: 14 }, (_, i) => `<path d="M${30 + i * 34 + (j % 2) * 17},${y} v16" stroke="${L}" stroke-width="3"/>`).join(''); }).join('');
+      const cap = [[53, 236], [99, 190], [145, 144], [355, 144], [401, 190], [447, 236]].map(([x, y]) => `<rect data-edge="" x="${x - 29}" y="${y - 13}" width="58" height="15" rx="3" fill="${R}" stroke="${K}" stroke-width="6"/>`).join('');
+      const win = (x, y, w, h) => `<path d="M${x - w},${y + h} V${y + w} A${w},${w} 0 0 1 ${x + w},${y + w} V${y + h} Z" fill="${B}" stroke="${K}" stroke-width="4"/>`;
+      return clip('mk12', P, `${bg(C)}${rows}`) + `<path data-edge="" d="${P}" fill="none" stroke="${K}" stroke-width="15" stroke-linejoin="round"/>${cap}${[[84, 262], [128, 262], [372, 262], [416, 262]].map(([x, y]) => win(x, y, 13, 48)).join('')}${[[128, 206], [372, 206]].map(([x, y]) => win(x, y, 11, 36)).join('')}
+        <path data-edge="" d="M184,340 V150 H316 V340 Z" fill="${W2}" stroke="${K}" stroke-width="10" stroke-linejoin="round"/><path d="M184,262 H316" stroke="${K}" stroke-width="6"/>${[206, 235, 265, 294].map(x => win(x, 272, 9, 46)).join('')}
+        <path data-edge="" d="M174,152 Q176,120 206,112 L222,58 H278 L294,112 Q324,120 326,152 Z" fill="${G}" stroke="${K}" stroke-width="10" stroke-linejoin="round"/><path d="M206,112 H294" stroke="${K}" stroke-width="6"/><path d="M196,140 V126 M222,140 V120 M278,140 V120 M304,140 V126 M240,104 L244,68 M260,104 L256,68" stroke="#2F6E5E" stroke-width="5" stroke-linecap="round"/>
+        <path data-edge="" d="M226,60 V40 H274 V60 Z" fill="${W2}" stroke="${K}" stroke-width="8" stroke-linejoin="round"/><path data-edge="" d="M220,42 Q250,24 250,8 Q250,24 280,42 Z" fill="${G}" stroke="${K}" stroke-width="8" stroke-linejoin="round"/>
+        <circle cx="250" cy="206" r="55" fill="${R}" stroke="${K}" stroke-width="6"/>${baseball(250, 206, 44)}
+        <path data-edge="" d="M10,322 H490 V396 H10 Z" fill="${B}" stroke="${K}" stroke-width="9" stroke-linejoin="round"/><path d="M24,335 H476 M24,383 H476" stroke="${C}" stroke-width="4"/>` + t('MILWAUKEE', 250, 376, 47, W2, 408)
+        + t('ALL-STAR GAME', 250, 431, 26, K, 0, { sans: 1, line: C, w: 12 }) + `<rect data-edge="" x="186" y="440" width="128" height="46" rx="6" fill="${R}" stroke="${K}" stroke-width="7"/>` + t('1912', 250, 475, 34, W2, 92, { sans: 1 }); } };
   return out;
 };
