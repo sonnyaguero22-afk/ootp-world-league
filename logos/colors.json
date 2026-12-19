@@ -1135,6 +1135,14 @@
   "#B5402A",
   "#D99A2B"
  ],
+ "wbc_nca_1908.png": [
+  "#0067C6",
+  "#FFFFFF"
+ ],
+ "wbc_gre_1925.png": [
+  "#0D5EAF",
+  "#FFFFFF"
+ ],
  "allstar_1900.png": [
   "#22252B",
   "#F28C28"
@@ -1747,5 +1755,9 @@
  "classic_1920.png": [
   "#A3242B",
   "#1F5C8B"
+ ],
+ "classic_1924.png": [
+  "#1F5C73",
+  "#E2B13C"
  ]
 }
