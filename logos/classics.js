@@ -87,5 +87,26 @@ module.exports = ({ baseball, SERIF, SANS }) => {
         ${[[440, 22, 14], [404, 66, 12], [474, 58, 12], [458, 96, 8], [438, 140, 15]].map(([x, y, r]) => `<polygon data-edge="" points="${Array.from({ length: 14 }, (_, i) => { const a = i * Math.PI / 7, q = i % 2 ? r * 0.5 : r; return `${(x + q * Math.sin(a)).toFixed(1)},${(y - q * Math.cos(a)).toFixed(1)}`; }).join(' ')}" fill="${Y}" stroke="${D}" stroke-width="9" stroke-linejoin="round" paint-order="stroke"/>`).join('')}
         <path data-edge="" d="M12,330 H488 V396 H12 Z" fill="${T}" stroke="${D}" stroke-width="11" stroke-linejoin="round"/><path d="M26,342 H474 M26,384 H474" stroke="${Y}" stroke-width="3.5"/>${t('WORLD BASEBALL CLASSIC', 250, 373, 29, C, 426)}
         <path data-edge="" d="M76,398 H424 L408,472 H92 Z" fill="${R}" stroke="${D}" stroke-width="11" stroke-linejoin="round"/><path d="M272,412 V458" stroke="${Y}" stroke-width="4"/>${t('SYDNEY', 188, 449, 37, C, 148)}${t('1924', 334, 449, 37, Y, 94)}`; } };
+
+  out['classic_1928.png'] = { colors: ['#1F4E79', '#E0A63A'],
+    about: 'Cape Town, the first African host, keeps time by the Noon Gun, fired from Signal Hill, so in 1928 the gun fires a baseball. Table Mountain stands behind it under the cloud the city calls the tablecloth, inside the white curling gable of a Cape Dutch farmhouse. The city\'s name is in English and Afrikaans.',
+    svg: () => { const N = '#1F4E79', Y = '#E0A63A', C = '#FFF6E3', D = '#1D1A22', G = '#3F7D4E', R = '#C2452D', P = '#6E6A96', S = '#F6C879';
+      const t = (s, x, y, size, fill, len) => `<text x="${x}" y="${y}" ${SERIF} font-size="${size}" fill="${fill}" text-anchor="middle" textLength="${len}" lengthAdjust="spacingAndGlyphs">${s}</text>`;
+      const half = 'C304,10 326,34 326,66 H350 C346,104 372,122 404,122 C440,122 456,146 448,178 H474 V350';
+      const gable = `M250,10 ${half} H26 V178 H52 C44,146 60,122 96,122 C128,122 154,104 150,66 H174 C174,34 196,10 250,10 Z`;
+      const win = 'M62,340 V204 C78,160 100,156 128,152 C170,146 178,104 250,104 C322,104 330,146 372,152 C400,156 422,160 438,204 V340 Z';
+      const spokes = Array.from({ length: 10 }, (_, i) => `<path d="M0,0 V-34" transform="rotate(${i * 36})" stroke="${D}" stroke-width="7"/>`).join('');
+      const burst = Array.from({ length: 18 }, (_, i) => { const a = i * Math.PI / 9, r = i % 2 ? 38 : 62; return `${(346 + r * Math.cos(a)).toFixed(1)},${(206 + r * Math.sin(a)).toFixed(1)}`; }).join(' ');
+      return `<path data-edge="" d="${gable}" fill="${C}" stroke="${D}" stroke-width="13" stroke-linejoin="round"/><path d="M188,70 C188,44 208,26 250,26 C292,26 312,44 312,70" fill="none" stroke="${Y}" stroke-width="6"/><path d="M78,146 a14,14 0 1 1 14,14 M422,146 a14,14 0 1 0 -14,14" fill="none" stroke="${Y}" stroke-width="6" stroke-linecap="round"/>${t('1928', 250, 82, 46, R, 108)}
+      <clipPath id="cl28"><path d="${win}"/></clipPath><g clip-path="url(#cl28)"><rect x="50" y="90" width="400" height="260" fill="${S}"/>
+        <path d="M40,300 L92,232 L120,196 H362 L392,236 L460,300 V350 H40 Z" fill="${P}" stroke="${D}" stroke-width="6" stroke-linejoin="round"/><path d="M140,232 l-14,40 M180,226 l-8,34 M222,228 l4,30 M300,252 l8,34 M362,232 l14,38" stroke="#4B4773" stroke-width="6" stroke-linecap="round"/>
+        <path d="M108,206 C92,186 112,170 130,178 C140,160 168,162 176,174 C192,158 220,160 230,174 C246,160 272,162 282,176 C298,164 322,166 330,178 C350,168 380,182 370,204 C362,220 348,206 336,212 C322,222 308,206 294,210 C276,222 260,206 242,212 C226,222 208,206 192,212 C176,222 160,206 146,212 C132,222 116,220 108,206 Z" fill="${C}" stroke="${D}" stroke-width="6" stroke-linejoin="round"/>
+        <path d="M40,318 C130,286 330,292 460,312 V350 H40 Z" fill="${G}" stroke="${D}" stroke-width="6"/></g><path d="${win}" fill="none" stroke="${D}" stroke-width="9" stroke-linejoin="round"/>
+      <polygon points="${burst}" fill="${Y}" stroke="${D}" stroke-width="7" stroke-linejoin="round"/>
+      <g transform="translate(196 276) rotate(-22)"><path d="M-74,-26 C-90,-26 -94,-10 -94,0 C-94,10 -90,26 -74,26 L104,17 V-17 Z" fill="${N}" stroke="${D}" stroke-width="9" stroke-linejoin="round"/><circle cx="-102" cy="0" r="11" fill="${N}" stroke="${D}" stroke-width="8"/><path d="M-54,-25 V25 M-34,-24 V24 M34,-20 V20" stroke="${Y}" stroke-width="7"/><rect x="98" y="-23" width="18" height="46" rx="4" fill="${N}" stroke="${D}" stroke-width="8"/></g>
+      <path d="M92,324 L150,282 L262,290 L280,324 Z" fill="#8A4E24" stroke="${D}" stroke-width="8" stroke-linejoin="round"/><g transform="translate(198 304)"><circle r="40" fill="none" stroke="${D}" stroke-width="19"/><circle r="40" fill="none" stroke="${R}" stroke-width="9"/>${spokes}<circle r="11" fill="${Y}" stroke="${D}" stroke-width="6"/></g>
+      ${baseball(364, 198, 34, D)}
+      <path data-edge="" d="M10,334 H490 V402 H10 Z" fill="${N}" stroke="${D}" stroke-width="11" stroke-linejoin="round"/><path d="M24,346 H476 M24,390 H476" stroke="${Y}" stroke-width="3.5"/>${t('WORLD BASEBALL CLASSIC', 250, 379, 30, C, 430)}
+      <path data-edge="" d="M46,402 H454 V474 H46 Z" fill="${R}" stroke="${D}" stroke-width="11" stroke-linejoin="round"/><path d="M252,416 V460" stroke="${Y}" stroke-width="4"/>${t('CAPE TOWN', 150, 449, 31, C, 172)}${t('KAAPSTAD', 350, 449, 31, C, 168)}`; } };
   return out;
 };
