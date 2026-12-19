@@ -59,8 +59,13 @@ jobs:
           git add data autopilot
           git diff --cached --quiet || git commit -m "Import OOTP dump ${{ github.event.release.tag_name || inputs.tag }}"
           # main may have moved while the dump imported (site work lands there too): replay on top, then push.
-          git pull --rebase origin main
-          git push
+          # A connection to GitHub can hang (dump-1913 lost its push that way): try a few times, a minute at most each.
+          for i in 1 2 3 4 5; do
+            timeout 60 git pull --rebase origin main && timeout 60 git push && exit 0
+            git rebase --abort 2>/dev/null || true
+            echo "push try $i failed"; sleep $((i * 10))
+          done
+          exit 1
       # Start the site deploy as its own run instead of nesting it here, so a deploy that a newer one
       # replaces (Pages runs one at a time) doesn't mark the import as failed. The newest deploy always
       # builds the latest main.
