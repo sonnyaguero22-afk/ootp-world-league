@@ -1211,6 +1211,46 @@
   "#C60B1E",
   "#5B2A86"
  ],
+ "wbc_jpn_1936.png": [
+  "#BC002D",
+  "#FFFFFF"
+ ],
+ "wbc_uae_1936.png": [
+  "#C8202F",
+  "#FFFFFF"
+ ],
+ "wbc_aus_1936.png": [
+  "#00247D",
+  "#9AA3AB"
+ ],
+ "wbc_eng_1936.png": [
+  "#CE1124",
+  "#FFFFFF"
+ ],
+ "wbc_bra_1936.png": [
+  "#009739",
+  "#FEDD00"
+ ],
+ "wbc_mex_1934.png": [
+  "#006847",
+  "#CE1126"
+ ],
+ "wbc_ger_1935.png": [
+  "#D9121B",
+  "#111111"
+ ],
+ "wbc_gre_1935.png": [
+  "#0D5EAF",
+  "#FFFFFF"
+ ],
+ "wbc_ksa_1933.png": [
+  "#006C35",
+  "#FFFFFF"
+ ],
+ "wbc_hkg_1904.png": [
+  "#1F6B4A",
+  "#FFFFFF"
+ ],
  "allstar_1900.png": [
   "#22252B",
   "#F28C28"
@@ -1351,6 +1391,10 @@
  "allstar_1934.png": [
   "#C8202F",
   "#F3E3C3"
+ ],
+ "allstar_1935.png": [
+  "#E0A82E",
+  "#7A1433"
  ],
  "puebla_pericos.png": [
   "#0B7A3B",
@@ -2047,5 +2091,9 @@
  "classic_1932.png": [
   "#14204A",
   "#F0B93A"
+ ],
+ "classic_1936.png": [
+  "#17181C",
+  "#74ACDF"
  ]
 }
