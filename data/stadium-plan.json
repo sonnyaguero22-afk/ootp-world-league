@@ -1128,21 +1128,26 @@
 {
 "year": 1915,
 "type": "New ballpark",
-"park": "Parque de los Leones",
+"park": "Parque Sabana Grande",
 "capacity": 27800,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: on the old coffee estates of Sabana Grande, east of the city; thin valley air carries the ball, and the Ávila stands over left field",
+"dims": {
+"lines": [340,380,415,435,405,365,330],
+"walls": [8,8,8,10,10,10,10],
+"quirk": "on the old coffee estates of Sabana Grande, east of the city; thin valley air carries the ball, and the Ávila stands over left field"
+}
 },
 {
 "year": 1926,
 "type": "Expansion",
-"park": "Parque de los Leones",
+"park": "Parque Sabana Grande",
 "capacity": 36200,
 "note": "an expanded upper deck"
 },
 {
 "year": 1934,
 "type": "Lights",
-"park": "Parque de los Leones",
+"park": "Parque Sabana Grande",
 "capacity": null,
 "note": "lights installed for night games"
 },
@@ -2847,49 +2852,54 @@
 {
 "year": 1915,
 "type": "New ballpark",
-"park": "Astros Field",
+"park": "Buffalo Bayou Park",
 "capacity": 24300,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: in a bend of Buffalo Bayou; heavy Gulf air knocks down long flies, and the water runs close behind right field",
+"dims": {
+"lines": [340,385,430,455,420,370,325],
+"walls": [10,10,10,12,12,14,14],
+"quirk": "in a bend of Buffalo Bayou; heavy Gulf air knocks down long flies, and the water runs close behind right field"
+}
 },
 {
 "year": 1927,
 "type": "Expansion",
-"park": "Astros Field",
+"park": "Buffalo Bayou Park",
 "capacity": 30300,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1933,
 "type": "Expansion",
-"park": "Astros Field",
+"park": "Buffalo Bayou Park",
 "capacity": 34300,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1937,
 "type": "Expansion",
-"park": "Astros Field",
+"park": "Buffalo Bayou Park",
 "capacity": 38900,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1939,
 "type": "Lights",
-"park": "Astros Field",
+"park": "Buffalo Bayou Park",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1965,
 "type": "Renovation",
-"park": "Astros Field",
+"park": "Buffalo Bayou Park",
 "capacity": 47900,
 "note": "rebuilt in place, same name"
 },
 {
 "year": 1972,
 "type": "Expansion",
-"park": "Astros Field",
+"park": "Buffalo Bayou Park",
 "capacity": 57400,
 "note": "a second deck over the grandstand"
 },
@@ -3611,49 +3621,54 @@
 {
 "year": 1915,
 "type": "New ballpark",
-"park": "Parque de los Sultanes",
+"park": "Parque del Obispado",
 "capacity": 26800,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: below the Bishop's Palace on Obispado hill; the slope behind left field is held back by a high stone wall",
+"dims": {
+"lines": [330,365,400,430,405,370,335],
+"walls": [12,12,10,8,8,8,8],
+"quirk": "below the Bishop's Palace on Obispado hill; the slope behind left field is held back by a high stone wall"
+}
 },
 {
 "year": 1934,
 "type": "Expansion",
-"park": "Parque de los Sultanes",
+"park": "Parque del Obispado",
 "capacity": 34800,
 "note": "extra seats along the foul lines"
 },
 {
 "year": 1941,
 "type": "Lights",
-"park": "Parque de los Sultanes",
+"park": "Parque del Obispado",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1954,
 "type": "Renovation",
-"park": "Parque de los Sultanes",
+"park": "Parque del Obispado",
 "capacity": 40600,
 "note": "rebuilt in place, same name"
 },
 {
 "year": 1963,
 "type": "Expansion",
-"park": "Parque de los Sultanes",
+"park": "Parque del Obispado",
 "capacity": 51100,
 "note": "an expanded upper deck"
 },
 {
 "year": 1967,
 "type": "Expansion",
-"park": "Parque de los Sultanes",
+"park": "Parque del Obispado",
 "capacity": 64000,
 "note": "extra seats along the foul lines"
 },
 {
 "year": 1986,
 "type": "Expansion",
-"park": "Parque de los Sultanes",
+"park": "Parque del Obispado",
 "capacity": 64000,
 "note": "an expanded upper deck"
 },
@@ -4257,21 +4272,26 @@
 {
 "year": 1915,
 "type": "New ballpark",
-"park": "Brisbane Park",
+"park": "Kangaroo Point Field",
 "capacity": 21800,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: on the Kangaroo Point peninsula with the river on three sides; the cliffs squeeze right field short",
+"dims": {
+"lines": [350,385,410,425,395,350,310],
+"walls": [6,6,6,8,10,14,14],
+"quirk": "on the Kangaroo Point peninsula with the river on three sides; the cliffs squeeze right field short"
+}
 },
 {
 "year": 1932,
 "type": "Expansion",
-"park": "Brisbane Park",
+"park": "Kangaroo Point Field",
 "capacity": 26900,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1935,
 "type": "Lights",
-"park": "Brisbane Park",
+"park": "Kangaroo Point Field",
 "capacity": null,
 "note": "lights installed for night games"
 },
@@ -4323,49 +4343,54 @@
 {
 "year": 1915,
 "type": "New ballpark",
-"park": "Mumbai Park",
+"park": "Dadar Ground",
 "capacity": 25400,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: among the new garden streets of Dadar; palms ring the outfield, and the sea breeze blows in every afternoon",
+"dims": {
+"lines": [335,375,405,415,405,375,335],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "among the new garden streets of Dadar; palms ring the outfield, and the sea breeze blows in every afternoon"
+}
 },
 {
 "year": 1933,
 "type": "Expansion",
-"park": "Mumbai Park",
+"park": "Dadar Ground",
 "capacity": 28000,
 "note": "an expanded upper deck"
 },
 {
 "year": 1933,
 "type": "Lights",
-"park": "Mumbai Park",
+"park": "Dadar Ground",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1963,
 "type": "Expansion",
-"park": "Mumbai Park",
+"park": "Dadar Ground",
 "capacity": 31800,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1971,
 "type": "Modernization",
-"park": "Mumbai Park",
+"park": "Dadar Ground",
 "capacity": 30800,
 "note": "new seats, scoreboard and concourses"
 },
 {
 "year": 2005,
 "type": "Expansion",
-"park": "Mumbai Park",
+"park": "Dadar Ground",
 "capacity": 36900,
 "note": "extra seats along the foul lines"
 },
 {
 "year": 2009,
 "type": "Renovation",
-"park": "Mumbai Park",
+"park": "Dadar Ground",
 "capacity": 46400,
 "note": "rebuilt in place, same name"
 }
@@ -4714,35 +4739,40 @@
 {
 "year": 1915,
 "type": "New ballpark",
-"park": "Dublin Park",
+"park": "Ballsbridge Field",
 "capacity": 20200,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: by the Dodder at Ballsbridge, beside the show grounds; soft wet turf and a cold wind from the bay",
+"dims": {
+"lines": [325,355,390,420,400,370,340],
+"walls": [10,10,10,10,8,8,8],
+"quirk": "by the Dodder at Ballsbridge, beside the show grounds; soft wet turf and a cold wind from the bay"
+}
 },
 {
 "year": 1929,
 "type": "Expansion",
-"park": "Dublin Park",
+"park": "Ballsbridge Field",
 "capacity": 26800,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1933,
 "type": "Expansion",
-"park": "Dublin Park",
+"park": "Ballsbridge Field",
 "capacity": 32300,
 "note": "an expanded upper deck"
 },
 {
 "year": 1937,
 "type": "Expansion",
-"park": "Dublin Park",
+"park": "Ballsbridge Field",
 "capacity": 32300,
 "note": "extra seats along the foul lines"
 },
 {
 "year": 1947,
 "type": "Lights",
-"park": "Dublin Park",
+"park": "Ballsbridge Field",
 "capacity": null,
 "note": "lights installed for night games"
 },
@@ -7963,21 +7993,26 @@
 {
 "year": 1915,
 "type": "New ballpark",
-"park": "Estádio Carioca",
+"park": "Estádio da Tijuca",
 "capacity": 23400,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: under the Tijuca forest; humid mountain air, quick afternoon storms, and a hillside of standing room past right",
+"dims": {
+"lines": [345,375,405,440,415,360,320],
+"walls": [10,10,10,10,10,12,12],
+"quirk": "under the Tijuca forest; humid mountain air, quick afternoon storms, and a hillside of standing room past right"
+}
 },
 {
 "year": 1930,
 "type": "Expansion",
-"park": "Estádio Carioca",
+"park": "Estádio da Tijuca",
 "capacity": 29200,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1941,
 "type": "Lights",
-"park": "Estádio Carioca",
+"park": "Estádio da Tijuca",
 "capacity": null,
 "note": "lights installed for night games"
 },
