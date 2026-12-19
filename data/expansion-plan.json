@@ -1967,7 +1967,59 @@
      "div": 8,
      "divFrom1969": 7,
      "park": "steel and concrete",
-     "note": "the Habana–Almendares rivalry"
+     "note": "the Habana–Almendares rivalry",
+     "abbr": "ALM",
+     "logo": "havana_almendares_alacranes.png",
+     "colors": [
+      "#1F4FA3",
+      "#E9B93A",
+      "#FFFFFF",
+      "#1F4FA3"
+     ],
+     "ootp": {
+      "nation": 49,
+      "cityId": 31031
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Matanzas",
+       "nick": "Atenienses"
+      },
+      {
+       "level": "AA",
+       "city": "Santa Clara",
+       "nick": "Leopardos"
+      },
+      {
+       "level": "A",
+       "city": "Camagüey",
+       "nick": "Tinajones"
+      }
+     ],
+     "firstPark": {
+      "park": "Parque del Vedado",
+      "capacity": 21600,
+      "lines": [
+       340,
+       375,
+       405,
+       425,
+       405,
+       375,
+       340
+      ],
+      "walls": [
+       8,
+       8,
+       8,
+       8,
+       8,
+       8,
+       8
+      ],
+      "quirk": "a few blocks from the Malecón in Vedado, with royal palms past the wall and a sea breeze that comes up in the late innings"
+     }
     },
     {
      "city": "Rome",
@@ -1977,7 +2029,59 @@
      "div": 3,
      "divFrom1969": 3,
      "park": "steel and concrete",
-     "note": "derby with the Gladiators"
+     "note": "derby with the Gladiators",
+     "abbr": "RME",
+     "logo": "rome_eagles.png",
+     "colors": [
+      "#3B2A6E",
+      "#D4AF37",
+      "#FFFFFF",
+      "#3B2A6E"
+     ],
+     "ootp": {
+      "nation": 95,
+      "cityId": 66219
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Perugia",
+       "nick": "Griffins"
+      },
+      {
+       "level": "AA",
+       "city": "Civitavecchia",
+       "nick": "Harbormasters"
+      },
+      {
+       "level": "A",
+       "city": "Frascati",
+       "nick": "Cellarmen"
+      }
+     ],
+     "firstPark": {
+      "park": "Campo Flaminio",
+      "capacity": 22700,
+      "lines": [
+       345,
+       385,
+       420,
+       435,
+       400,
+       360,
+       325
+      ],
+      "walls": [
+       8,
+       8,
+       8,
+       8,
+       10,
+       12,
+       12
+      ],
+      "quirk": "between the Via Flaminia and the Tiber, with a deep left field and umbrella pines behind the right-field wall"
+     }
     }
    ]
   },
@@ -1993,7 +2097,59 @@
      "div": 4,
      "divFrom1969": 3,
      "park": "steel and concrete",
-     "added": "240-club plan"
+     "added": "240-club plan",
+     "abbr": "CHS",
+     "logo": "charleston_palmettos.png",
+     "colors": [
+      "#243B78",
+      "#F08FA0",
+      "#FFFFFF",
+      "#243B78"
+     ],
+     "ootp": {
+      "nation": 206,
+      "cityId": 18926
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Savannah",
+       "nick": "Squares"
+      },
+      {
+       "level": "AA",
+       "city": "Florence",
+       "nick": "Railroaders"
+      },
+      {
+       "level": "A",
+       "city": "Beaufort",
+       "nick": "Shrimpers"
+      }
+     ],
+     "firstPark": {
+      "park": "Ashley River Park",
+      "capacity": 19900,
+      "lines": [
+       325,
+       360,
+       395,
+       420,
+       400,
+       365,
+       330
+      ],
+      "walls": [
+       8,
+       8,
+       8,
+       8,
+       8,
+       8,
+       8
+      ],
+      "quirk": "beside the Ashley marshes under live oaks, where the heavy salt air keeps the ball in the park"
+     }
     },
     {
      "city": "Belgrade",
@@ -2004,7 +2160,59 @@
      "divFrom1969": 3,
      "park": "steel and concrete",
      "note": "Yugoslavia from 1929, Serbia from 2006",
-     "added": "240-club plan"
+     "added": "240-club plan",
+     "abbr": "BEG",
+     "logo": "belgrade_wolves.png",
+     "colors": [
+      "#56616E",
+      "#C6363C",
+      "#FFFFFF",
+      "#56616E"
+     ],
+     "ootp": {
+      "nation": 166,
+      "cityId": 8266
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Novi Sad",
+       "nick": "Danubians"
+      },
+      {
+       "level": "AA",
+       "city": "Niš",
+       "nick": "Constantines"
+      },
+      {
+       "level": "A",
+       "city": "Kragujevac",
+       "nick": "Gunsmiths"
+      }
+     ],
+     "firstPark": {
+      "park": "Topčider Park",
+      "capacity": 20700,
+      "lines": [
+       330,
+       370,
+       410,
+       430,
+       410,
+       370,
+       330
+      ],
+      "walls": [
+       10,
+       8,
+       8,
+       8,
+       8,
+       8,
+       10
+      ],
+      "quirk": "in the woods at Topčider south of the old town; the košava, the cold southeast wind, can blow for days in April"
+     }
     }
    ]
   },

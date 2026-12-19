@@ -134,6 +134,10 @@ Generated from `data/expansion-plan.json` by `node expansion.js` (edit the JSON,
 | 1921 | Bordeaux Vignerons (BDX) | Atlantic Europe | Parc Lescure, 20,900: on an old country estate at the western edge of the city, with plane trees along the left-field wall and a damp wind off the Atlantic | Bayonne Bayonets | Angoulême Papermakers | Arcachon Oystermen |
 | 1922 | Hollywood Stars (HOL) | Pacific | La Brea Park, 22,600: among the oil derricks near the La Brea tar pits; warm, dry air and short power alleys make it a hitter's park | Long Beach Wildcatters | Santa Monica Piers | Ventura Missions |
 | 1922 | London Ravens (LDN) | Atlantic Europe | Mile End Park, 23,400: in the East End, squeezed against a warehouse that makes a short, high wall in right | Croydon Aviators | Cambridge Punters | Hastings Normans |
+| 1924 | Havana Almendares Alacranes (ALM) | Caribbean | Parque del Vedado, 21,600: a few blocks from the Malecón in Vedado, with royal palms past the wall and a sea breeze that comes up in the late innings | Matanzas Atenienses | Santa Clara Leopardos | Camagüey Tinajones |
+| 1924 | Rome Eagles (RME) | Mediterranean | Campo Flaminio, 22,700: between the Via Flaminia and the Tiber, with a deep left field and umbrella pines behind the right-field wall | Perugia Griffins | Civitavecchia Harbormasters | Frascati Cellarmen |
+| 1925 | Charleston Palmettos (CHS) | Southeast | Ashley River Park, 19,900: beside the Ashley marshes under live oaks, where the heavy salt air keeps the ball in the park | Savannah Squares | Florence Railroaders | Beaufort Shrimpers |
+| 1925 | Belgrade Wolves (BEG) | Mediterranean | Topčider Park, 20,700: in the woods at Topčider south of the old town; the košava, the cold southeast wind, can blow for days in April | Novi Sad Danubians | Niš Constantines | Kragujevac Gunsmiths |
 
 ## The 1969 realignment
 
