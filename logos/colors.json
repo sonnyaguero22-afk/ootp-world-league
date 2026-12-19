@@ -1115,6 +1115,26 @@
   "#74ACDF",
   "#F6B40E"
  ],
+ "wbc_qat_1904.png": [
+  "#7A1433",
+  "#E3C07A"
+ ],
+ "wbc_aut_1918.png": [
+  "#C8102E",
+  "#111111"
+ ],
+ "wbc_egy_1923.png": [
+  "#006C35",
+  "#FFFFFF"
+ ],
+ "wbc_sin_1924.png": [
+  "#2E8C86",
+  "#E7798F"
+ ],
+ "wbc_ken_1924.png": [
+  "#B5402A",
+  "#D99A2B"
+ ],
  "allstar_1900.png": [
   "#22252B",
   "#F28C28"
@@ -1211,6 +1231,10 @@
  "allstar_1923.png": [
   "#2E7D5B",
   "#C23A3A"
+ ],
+ "allstar_1924.png": [
+  "#002D62",
+  "#CE1126"
  ],
  "puebla_pericos.png": [
   "#0B7A3B",
