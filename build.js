@@ -29,6 +29,11 @@ D.thumbs = {};
   D.thumbs[sz].forEach(f => fs.copyFileSync(path.join(dir, f), path.join(PUB, 'logos', sz, f)));
 });
 
+// Each logo's top and bottom edge, so star rows follow the crest's shape.
+const { outline } = require('./logos/outline.js');
+D.outlines = {};
+(D.thumbs.md || []).forEach(f => { const o = outline(path.join(ROOT, 'logos', 'thumb', 'md', f)); if (o) D.outlines[f] = o; });
+
 // Colors the custom logos were drawn in, which the site prefers over OOTP's for those teams.
 const lc = path.join(ROOT, 'logos', 'colors.json');
 D.logoColors = fs.existsSync(lc) ? JSON.parse(fs.readFileSync(lc, 'utf8')) : {};
