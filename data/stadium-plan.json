@@ -1533,49 +1533,54 @@
 {
 "year": 1924,
 "type": "New ballpark",
-"park": "Royals Field",
+"park": "Blue Valley Park",
 "capacity": 25000,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: in the Blue Valley east of downtown; hot south wind in July carries the ball to left, and a railroad bank stands behind right field",
+"dims": {
+"lines": [340,380,415,440,410,365,330],
+"walls": [8,8,8,8,10,12,12],
+"quirk": "in the Blue Valley east of downtown; hot south wind in July carries the ball to left, and a railroad bank stands behind right field"
+}
 },
 {
 "year": 1930,
 "type": "Expansion",
-"park": "Royals Field",
+"park": "Blue Valley Park",
 "capacity": 33700,
 "note": "an expanded upper deck"
 },
 {
 "year": 1937,
 "type": "Lights",
-"park": "Royals Field",
+"park": "Blue Valley Park",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1947,
 "type": "Expansion",
-"park": "Royals Field",
+"park": "Blue Valley Park",
 "capacity": 40100,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1962,
 "type": "Renovation",
-"park": "Royals Field",
+"park": "Blue Valley Park",
 "capacity": 44800,
 "note": "rebuilt in place, same name"
 },
 {
 "year": 1992,
 "type": "Expansion",
-"park": "Royals Field",
+"park": "Blue Valley Park",
 "capacity": 57800,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 2014,
 "type": "Renovation",
-"park": "Royals Field",
+"park": "Blue Valley Park",
 "capacity": 65100,
 "note": "rebuilt in place, same name"
 }
@@ -2412,21 +2417,26 @@
 {
 "year": 1924,
 "type": "New ballpark",
-"park": "Miami Park",
+"park": "Allapattah Park",
 "capacity": 23500,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: out in Allapattah among the citrus groves; thick summer air, and a thunderstorm most afternoons",
+"dims": {
+"lines": [335,370,400,420,395,360,325],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "out in Allapattah among the citrus groves; thick summer air, and a thunderstorm most afternoons"
+}
 },
 {
 "year": 1933,
 "type": "Expansion",
-"park": "Miami Park",
+"park": "Allapattah Park",
 "capacity": 28300,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1942,
 "type": "Lights",
-"park": "Miami Park",
+"park": "Allapattah Park",
 "capacity": null,
 "note": "lights installed for night games"
 },
@@ -4974,28 +4984,33 @@
 {
 "year": 1924,
 "type": "New ballpark",
-"park": "BayStars Stadium",
+"park": "Honmoku Kyujo",
 "capacity": 22500,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: by the Honmoku shore, built after the earthquake of 1923 leveled the old grounds; the bay wind blows in over a high right-field wall",
+"dims": {
+"lines": [325,360,395,420,400,365,330],
+"walls": [10,10,10,10,12,14,14],
+"quirk": "by the Honmoku shore, built after the earthquake of 1923 leveled the old grounds; the bay wind blows in over a high right-field wall"
+}
 },
 {
 "year": 1930,
 "type": "Expansion",
-"park": "BayStars Stadium",
+"park": "Honmoku Kyujo",
 "capacity": 28000,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1937,
 "type": "Lights",
-"park": "BayStars Stadium",
+"park": "Honmoku Kyujo",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1947,
 "type": "Expansion",
-"park": "BayStars Stadium",
+"park": "Honmoku Kyujo",
 "capacity": 35100,
 "note": "a second deck over the grandstand"
 },
@@ -5436,28 +5451,33 @@
 {
 "year": 1924,
 "type": "New ballpark",
-"park": "Seagulls Stadium",
+"park": "Gudeok Ground",
 "capacity": 29600,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: at the foot of Mount Gudeok; the slope crowds right field behind a tall wall, and the harbor wind swirls in center",
+"dims": {
+"lines": [345,385,410,430,400,355,320],
+"walls": [8,8,8,10,12,16,16],
+"quirk": "at the foot of Mount Gudeok; the slope crowds right field behind a tall wall, and the harbor wind swirls in center"
+}
 },
 {
 "year": 1935,
 "type": "Expansion",
-"park": "Seagulls Stadium",
+"park": "Gudeok Ground",
 "capacity": 36500,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1936,
 "type": "Lights",
-"park": "Seagulls Stadium",
+"park": "Gudeok Ground",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1947,
 "type": "Expansion",
-"park": "Seagulls Stadium",
+"park": "Gudeok Ground",
 "capacity": 47300,
 "note": "new bleachers in the outfield"
 },
@@ -6573,21 +6593,26 @@
 {
 "year": 1924,
 "type": "New ballpark",
-"park": "Tuatara Field",
+"park": "Western Springs Park",
 "capacity": 23600,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: beside the Western Springs lake; a grass bank serves as the left-field seats, and the west wind rarely rests",
+"dims": {
+"lines": [350,385,415,430,410,375,340],
+"walls": [6,6,6,6,8,8,8],
+"quirk": "beside the Western Springs lake; a grass bank serves as the left-field seats, and the west wind rarely rests"
+}
 },
 {
 "year": 1932,
 "type": "Lights",
-"park": "Tuatara Field",
+"park": "Western Springs Park",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1948,
 "type": "Expansion",
-"park": "Tuatara Field",
+"park": "Western Springs Park",
 "capacity": 26100,
 "note": "extra seats along the foul lines"
 },
@@ -6738,42 +6763,47 @@
 {
 "year": 1924,
 "type": "New ballpark",
-"park": "Ajax Field",
+"park": "Amstelstadion",
 "capacity": 24100,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: on the bank of the Amstel; soft polder turf slows every grounder, and rowing crews pass behind right field",
+"dims": {
+"lines": [330,360,395,415,395,360,330],
+"walls": [10,10,10,10,10,10,10],
+"quirk": "on the bank of the Amstel; soft polder turf slows every grounder, and rowing crews pass behind right field"
+}
 },
 {
 "year": 1933,
 "type": "Lights",
-"park": "Ajax Field",
+"park": "Amstelstadion",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1941,
 "type": "Expansion",
-"park": "Ajax Field",
+"park": "Amstelstadion",
 "capacity": 28600,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1972,
 "type": "Modernization",
-"park": "Ajax Field",
+"park": "Amstelstadion",
 "capacity": 27600,
 "note": "suites added, the outfield rebuilt"
 },
 {
 "year": 1981,
 "type": "Expansion",
-"park": "Ajax Field",
+"park": "Amstelstadion",
 "capacity": 31500,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1994,
 "type": "Renovation",
-"park": "Ajax Field",
+"park": "Amstelstadion",
 "capacity": 39100,
 "note": "rebuilt in place, same name"
 }
@@ -6882,42 +6912,47 @@
 {
 "year": 1924,
 "type": "New ballpark",
-"park": "Parc des Corsairs",
+"park": "Stade du Rouet",
 "capacity": 23200,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: in the Rouet quarter near the rail yards; the mistral blows out to right, and a high wall guards a short left field",
+"dims": {
+"lines": [320,355,395,430,415,380,345],
+"walls": [16,16,12,10,8,8,8],
+"quirk": "in the Rouet quarter near the rail yards; the mistral blows out to right, and a high wall guards a short left field"
+}
 },
 {
 "year": 1933,
 "type": "Lights",
-"park": "Parc des Corsairs",
+"park": "Stade du Rouet",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1958,
 "type": "Expansion",
-"park": "Parc des Corsairs",
+"park": "Stade du Rouet",
 "capacity": 27100,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1968,
 "type": "Renovation",
-"park": "Parc des Corsairs",
+"park": "Stade du Rouet",
 "capacity": 33000,
 "note": "rebuilt in place, same name"
 },
 {
 "year": 1976,
 "type": "Expansion",
-"park": "Parc des Corsairs",
+"park": "Stade du Rouet",
 "capacity": 38100,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1980,
 "type": "Expansion",
-"park": "Parc des Corsairs",
+"park": "Stade du Rouet",
 "capacity": 44700,
 "note": "new bleachers in the outfield"
 },
@@ -7763,56 +7798,61 @@
 {
 "year": 1924,
 "type": "New ballpark",
-"park": "Heat Field",
+"park": "Burswood Park",
 "capacity": 25000,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: on the Burswood flats across the Swan; wide and dry, with the afternoon sea breeze straight in from center",
+"dims": {
+"lines": [350,390,420,440,420,390,350],
+"walls": [7,7,7,7,7,7,7],
+"quirk": "on the Burswood flats across the Swan; wide and dry, with the afternoon sea breeze straight in from center"
+}
 },
 {
 "year": 1947,
 "type": "Expansion",
-"park": "Heat Field",
+"park": "Burswood Park",
 "capacity": 32300,
 "note": "extra seats along the foul lines"
 },
 {
 "year": 1947,
 "type": "Lights",
-"park": "Heat Field",
+"park": "Burswood Park",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1964,
 "type": "Expansion",
-"park": "Heat Field",
+"park": "Burswood Park",
 "capacity": 40000,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1969,
 "type": "Renovation",
-"park": "Heat Field",
+"park": "Burswood Park",
 "capacity": 51000,
 "note": "rebuilt in place, same name"
 },
 {
 "year": 1986,
 "type": "Expansion",
-"park": "Heat Field",
+"park": "Burswood Park",
 "capacity": 61300,
 "note": "an expanded upper deck"
 },
 {
 "year": 1994,
 "type": "Expansion",
-"park": "Heat Field",
+"park": "Burswood Park",
 "capacity": 73600,
 "note": "extra seats along the foul lines"
 },
 {
 "year": 2005,
 "type": "Modernization",
-"park": "Heat Field",
+"park": "Burswood Park",
 "capacity": 73600,
 "note": "new seats, scoreboard and concourses"
 }
@@ -8306,7 +8346,12 @@
 "type": "New ballpark",
 "park": "Causeway Bay Ground",
 "capacity": 20900,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: squeezed between the hills and the typhoon shelter; the smallest field in the league, with tall walls all the way round",
+"dims": {
+"lines": [315,350,385,405,385,350,315],
+"walls": [14,14,14,14,14,14,14],
+"quirk": "squeezed between the hills and the typhoon shelter; the smallest field in the league, with tall walls all the way round"
+}
 },
 {
 "year": 1939,
