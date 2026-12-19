@@ -116,42 +116,47 @@
 {
 "year": 1919,
 "type": "New ballpark",
-"park": "Bats Field",
+"park": "Shoal Creek Park",
 "capacity": 19100,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: on the bank of Shoal Creek; a limestone bluff stands behind left field, and the bats come out over center at dusk",
+"dims": {
+"lines": [325,365,410,445,415,370,330],
+"walls": [12,12,10,8,8,8,8],
+"quirk": "on the bank of Shoal Creek; a limestone bluff stands behind left field, and the bats come out over center at dusk"
+}
 },
 {
 "year": 1936,
 "type": "Expansion",
-"park": "Bats Field",
+"park": "Shoal Creek Park",
 "capacity": 23200,
 "note": "extra seats along the foul lines"
 },
 {
 "year": 1936,
 "type": "Lights",
-"park": "Bats Field",
+"park": "Shoal Creek Park",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1960,
 "type": "Renovation",
-"park": "Bats Field",
+"park": "Shoal Creek Park",
 "capacity": 24800,
 "note": "rebuilt in place, same name"
 },
 {
 "year": 1971,
 "type": "Expansion",
-"park": "Bats Field",
+"park": "Shoal Creek Park",
 "capacity": 32700,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1998,
 "type": "Renovation",
-"park": "Bats Field",
+"park": "Shoal Creek Park",
 "capacity": 39500,
 "note": "rebuilt in place, same name"
 }
@@ -1979,42 +1984,47 @@
 {
 "year": 1918,
 "type": "New ballpark",
-"park": "Estadio Guadalajara",
+"park": "Parque Agua Azul",
 "capacity": 25100,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: by the springs and willows of Agua Azul; high, dry air makes the ball jump, and the fences stand deep to answer it",
+"dims": {
+"lines": [335,375,410,435,410,375,335],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "by the springs and willows of Agua Azul; high, dry air makes the ball jump, and the fences stand deep to answer it"
+}
 },
 {
 "year": 1933,
 "type": "Expansion",
-"park": "Estadio Guadalajara",
+"park": "Parque Agua Azul",
 "capacity": 31700,
 "note": "an expanded upper deck"
 },
 {
 "year": 1946,
 "type": "Lights",
-"park": "Estadio Guadalajara",
+"park": "Parque Agua Azul",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1955,
 "type": "Renovation",
-"park": "Estadio Guadalajara",
+"park": "Parque Agua Azul",
 "capacity": 38700,
 "note": "rebuilt in place, same name"
 },
 {
 "year": 1961,
 "type": "Expansion",
-"park": "Estadio Guadalajara",
+"park": "Parque Agua Azul",
 "capacity": 49600,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1970,
 "type": "Expansion",
-"park": "Estadio Guadalajara",
+"park": "Parque Agua Azul",
 "capacity": 58300,
 "note": "an expanded upper deck"
 },
@@ -2219,21 +2229,26 @@
 {
 "year": 1918,
 "type": "New ballpark",
-"park": "New Orleans Park",
+"park": "Tulane Avenue Park",
 "capacity": 24400,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: on the back of town side of Tulane Avenue along the New Basin Canal; a tall billboard wall in right, and thick, wet air",
+"dims": {
+"lines": [365,400,425,440,390,340,310],
+"walls": [8,8,10,10,14,20,20],
+"quirk": "on the back of town side of Tulane Avenue along the New Basin Canal; a tall billboard wall in right, and thick, wet air"
+}
 },
 {
 "year": 1941,
 "type": "Expansion",
-"park": "New Orleans Park",
+"park": "Tulane Avenue Park",
 "capacity": 28500,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1946,
 "type": "Lights",
-"park": "New Orleans Park",
+"park": "Tulane Avenue Park",
 "capacity": null,
 "note": "lights installed for night games"
 },
@@ -4046,21 +4061,26 @@
 {
 "year": 1918,
 "type": "New ballpark",
-"park": "Estadio Barcelona",
+"park": "Camp del Guinardó",
 "capacity": 21100,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: cut into the hillside at Guinardó; the bank behind left field is walled in stone, and the sea shows over right",
+"dims": {
+"lines": [315,350,390,415,400,365,335],
+"walls": [16,16,12,10,10,10,10],
+"quirk": "cut into the hillside at Guinardó; the bank behind left field is walled in stone, and the sea shows over right"
+}
 },
 {
 "year": 1927,
 "type": "Expansion",
-"park": "Estadio Barcelona",
+"park": "Camp del Guinardó",
 "capacity": 24100,
 "note": "an expanded upper deck"
 },
 {
 "year": 1943,
 "type": "Lights",
-"park": "Estadio Barcelona",
+"park": "Camp del Guinardó",
 "capacity": null,
 "note": "lights installed for night games"
 },
@@ -4504,21 +4524,26 @@
 {
 "year": 1919,
 "type": "New ballpark",
-"park": "Olympians Field",
+"park": "Goudi Field",
 "capacity": 25400,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: at Goudi under Mount Hymettus; bright, dry afternoons and a hard, quick outfield",
+"dims": {
+"lines": [345,380,415,440,415,380,345],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "at Goudi under Mount Hymettus; bright, dry afternoons and a hard, quick outfield"
+}
 },
 {
 "year": 1947,
 "type": "Lights",
-"park": "Olympians Field",
+"park": "Goudi Field",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1967,
 "type": "Expansion",
-"park": "Olympians Field",
+"park": "Goudi Field",
 "capacity": 29000,
 "note": "new bleachers in the outfield"
 },
@@ -5149,21 +5174,26 @@
 {
 "year": 1918,
 "type": "New ballpark",
-"park": "Cape Town Park",
+"park": "Rondebosch Field",
 "capacity": 23100,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: under Devil's Peak at Rondebosch; the summer south-easter blows hard across the field from right to left",
+"dims": {
+"lines": [345,380,405,425,405,365,330],
+"walls": [6,6,6,8,10,10,10],
+"quirk": "under Devil's Peak at Rondebosch; the summer south-easter blows hard across the field from right to left"
+}
 },
 {
 "year": 1933,
 "type": "Lights",
-"park": "Cape Town Park",
+"park": "Rondebosch Field",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1940,
 "type": "Expansion",
-"park": "Cape Town Park",
+"park": "Rondebosch Field",
 "capacity": 28300,
 "note": "new bleachers in the outfield"
 },
@@ -6148,35 +6178,40 @@
 {
 "year": 1918,
 "type": "New ballpark",
-"park": "Pharaohs Field",
+"park": "Shubra Ground",
 "capacity": 24100,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: in the old palace gardens at Shubra; dry heat, a fast infield and acacias beyond an even fence",
+"dims": {
+"lines": [350,390,420,435,420,390,350],
+"walls": [8,8,8,8,8,8,8],
+"quirk": "in the old palace gardens at Shubra; dry heat, a fast infield and acacias beyond an even fence"
+}
 },
 {
 "year": 1948,
 "type": "Lights",
-"park": "Pharaohs Field",
+"park": "Shubra Ground",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1952,
 "type": "Expansion",
-"park": "Pharaohs Field",
+"park": "Shubra Ground",
 "capacity": 30100,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1974,
 "type": "Modernization",
-"park": "Pharaohs Field",
+"park": "Shubra Ground",
 "capacity": 28900,
 "note": "new seats, scoreboard and concourses"
 },
 {
 "year": 1980,
 "type": "Expansion",
-"park": "Pharaohs Field",
+"park": "Shubra Ground",
 "capacity": 35200,
 "note": "extra seats along the foul lines"
 },
@@ -6306,35 +6341,40 @@
 {
 "year": 1920,
 "type": "New ballpark",
-"park": "Fukuoka Stadium",
+"park": "Nishijin Kyujo",
 "capacity": 23900,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: among the pines at Nishijin near the old Mongol wall; a steady wind off Hakata Bay holds up flies to left",
+"dims": {
+"lines": [335,370,395,415,395,370,335],
+"walls": [10,10,10,8,10,10,10],
+"quirk": "among the pines at Nishijin near the old Mongol wall; a steady wind off Hakata Bay holds up flies to left"
+}
 },
 {
 "year": 1932,
 "type": "Lights",
-"park": "Fukuoka Stadium",
+"park": "Nishijin Kyujo",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1952,
 "type": "Expansion",
-"park": "Fukuoka Stadium",
+"park": "Nishijin Kyujo",
 "capacity": 29300,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1956,
 "type": "Expansion",
-"park": "Fukuoka Stadium",
+"park": "Nishijin Kyujo",
 "capacity": 32300,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1960,
 "type": "Expansion",
-"park": "Fukuoka Stadium",
+"park": "Nishijin Kyujo",
 "capacity": 38200,
 "note": "a second deck over the grandstand"
 },
@@ -7730,21 +7770,26 @@
 {
 "year": 1919,
 "type": "New ballpark",
-"park": "Johannesburg Park",
+"park": "Braamfontein Field",
 "capacity": 21500,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: on the Braamfontein ridge at 5,800 feet; the fences are the deepest of their day because the ball flies",
+"dims": {
+"lines": [360,400,435,460,435,400,360],
+"walls": [10,10,10,10,10,10,10],
+"quirk": "on the Braamfontein ridge at 5,800 feet; the fences are the deepest of their day because the ball flies"
+}
 },
 {
 "year": 1930,
 "type": "Expansion",
-"park": "Johannesburg Park",
+"park": "Braamfontein Field",
 "capacity": 26600,
 "note": "extra seats along the foul lines"
 },
 {
 "year": 1946,
 "type": "Lights",
-"park": "Johannesburg Park",
+"park": "Braamfontein Field",
 "capacity": null,
 "note": "lights installed for night games"
 },
@@ -8463,21 +8508,26 @@
 {
 "year": 1919,
 "type": "New ballpark",
-"park": "Estadio Zaragoza",
+"park": "Parque del Paseo Bravo",
 "capacity": 21800,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: beside the Paseo Bravo, with Popocatépetl beyond left field; thin air and a short, walled right field",
+"dims": {
+"lines": [340,375,405,430,400,355,320],
+"walls": [10,10,10,10,12,14,14],
+"quirk": "beside the Paseo Bravo, with Popocatépetl beyond left field; thin air and a short, walled right field"
+}
 },
 {
 "year": 1934,
 "type": "Expansion",
-"park": "Estadio Zaragoza",
+"park": "Parque del Paseo Bravo",
 "capacity": 26400,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1944,
 "type": "Lights",
-"park": "Estadio Zaragoza",
+"park": "Parque del Paseo Bravo",
 "capacity": null,
 "note": "lights installed for night games"
 },
@@ -8595,28 +8645,33 @@
 {
 "year": 1920,
 "type": "New ballpark",
-"park": "Niagara Field",
+"park": "Elmwood Field",
 "capacity": 22800,
-"note": "steel and concrete: a new home"
+"note": "steel and concrete: fitted into the streets off Elmwood Avenue; right field is short under a high screen, and the lake wind is cold into June",
+"dims": {
+"lines": [330,370,410,440,400,345,305],
+"walls": [10,10,10,10,14,22,22],
+"quirk": "fitted into the streets off Elmwood Avenue; right field is short under a high screen, and the lake wind is cold into June"
+}
 },
 {
 "year": 1935,
 "type": "Expansion",
-"park": "Niagara Field",
+"park": "Elmwood Field",
 "capacity": 28000,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1941,
 "type": "Lights",
-"park": "Niagara Field",
+"park": "Elmwood Field",
 "capacity": null,
 "note": "lights installed for night games"
 },
 {
 "year": 1956,
 "type": "Expansion",
-"park": "Niagara Field",
+"park": "Elmwood Field",
 "capacity": 32500,
 "note": "extra seats along the foul lines"
 },
