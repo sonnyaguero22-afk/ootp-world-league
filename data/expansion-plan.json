@@ -2747,7 +2747,59 @@
      "sub": 0,
      "div": 7,
      "divFrom1969": 6,
-     "park": "concrete (lights from opening)"
+     "park": "concrete (lights from opening)",
+     "abbr": "VRZ",
+     "logo": "veracruz_jarochos.png",
+     "colors": [
+      "#C8202F",
+      "#12564D",
+      "#FFFFFF",
+      "#C8202F"
+     ],
+     "ootp": {
+      "nation": 124,
+      "cityId": 84596
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Xalapa",
+       "nick": "Jardineros"
+      },
+      {
+       "level": "AA",
+       "city": "Orizaba",
+       "nick": "Cerveceros"
+      },
+      {
+       "level": "A",
+       "city": "Papantla",
+       "nick": "Voladores"
+      }
+     ],
+     "firstPark": {
+      "park": "Parque del Malecón",
+      "capacity": 22400,
+      "lines": [
+       325,
+       365,
+       390,
+       410,
+       390,
+       365,
+       325
+      ],
+      "walls": [
+       10,
+       10,
+       10,
+       10,
+       10,
+       10,
+       10
+      ],
+      "quirk": "on the harbor front, where the norte, the winter wind off the Gulf, can hold up a sure home run or close the park with blown sand"
+     }
     },
     {
      "city": "Calcutta",
@@ -2757,7 +2809,59 @@
      "div": 6,
      "divFrom1969": 8,
      "park": "concrete (lights from opening)",
-     "note": "Kolkata"
+     "note": "Kolkata",
+     "abbr": "CCU",
+     "logo": "calcutta_royal_bengals.png",
+     "colors": [
+      "#E8792A",
+      "#0F4D3A",
+      "#FFFFFF",
+      "#E8792A"
+     ],
+     "ootp": {
+      "nation": 90,
+      "cityId": 16593
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Howrah",
+       "nick": "Jutemen"
+      },
+      {
+       "level": "AA",
+       "city": "Darjeeling",
+       "nick": "Himalayans"
+      },
+      {
+       "level": "A",
+       "city": "Asansol",
+       "nick": "Colliers"
+      }
+     ],
+     "firstPark": {
+      "park": "Hooghly Park",
+      "capacity": 26500,
+      "lines": [
+       340,
+       375,
+       405,
+       420,
+       405,
+       375,
+       340
+      ],
+      "walls": [
+       8,
+       8,
+       8,
+       8,
+       8,
+       8,
+       8
+      ],
+      "quirk": "on the river bank near the Maidan, with room for a deep outfield; the field is raised and drained for the monsoon, and steamer whistles carry over the stands"
+     }
     }
    ]
   },

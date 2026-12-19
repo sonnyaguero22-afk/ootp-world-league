@@ -1284,6 +1284,14 @@
   "#14523F",
   "#E8A92E"
  ],
+ "allstar_1929.png": [
+  "#14306B",
+  "#C8202F"
+ ],
+ "allstar_1930.png": [
+  "#1F4D2B",
+  "#C9A227"
+ ],
  "puebla_pericos.png": [
   "#0B7A3B",
   "#F4C20D"
@@ -1403,6 +1411,14 @@
  "peking_phoenix.png": [
   "#A3182D",
   "#F2B01E"
+ ],
+ "veracruz_jarochos.png": [
+  "#C8202F",
+  "#1F7A6D"
+ ],
+ "calcutta_royal_bengals.png": [
+  "#E8792A",
+  "#0F4D3A"
  ],
  "charlotte_knights_1903.png": [
   "#00AFDB",
@@ -1747,6 +1763,30 @@
  "constantinople_janissaries_1930.png": [
   "#A31A2E",
   "#C9A13B"
+ ],
+ "dallas_rangers_1931.png": [
+  "#005933",
+  "#D8C18D"
+ ],
+ "accra_black_stars_1931.png": [
+  "#111111",
+  "#FCD116"
+ ],
+ "spporo_fighters_1931.png": [
+  "#0071BC",
+  "#EE9C21"
+ ],
+ "vancouver_canadians_1932.png": [
+  "#D50032",
+  "#FFFFFF"
+ ],
+ "pyongyang_supreme_leaders_1932.png": [
+  "#560F73",
+  "#FFEA01"
+ ],
+ "melbourne_aces_1933.png": [
+  "#111111",
+  "#E6E6E6"
  ],
  "dallas_rangers_1905.png": [
   "#005933",

@@ -146,6 +146,8 @@ Generated from `data/expansion-plan.json` by `node expansion.js` (edit the JSON,
 | 1928 | Cologne Heinzels (CGN) | Atlantic Europe | Poller Wiesen, 21,900: on the Rhine meadows across from the cathedral; the river has come over the right-field grass in a wet spring, and barges sound their horns behind the wall | Düsseldorf Cartwheelers | Aachen Gingerbreads | Bonn Sonatas |
 | 1929 | Newark Peppers (NWK) | Mid-Atlantic | Ironbound Park, 23,200: boxed in by the railroad tracks that gave the Ironbound its name; the embankment behind right field is close, so a tall fence stands on it | Trenton Potters | Asbury Park Boardwalkers | New Brunswick Canalers |
 | 1929 | Peking Phoenix (PEK) | East Asia | Tianqiao Field, 22,600: in the old entertainment district beside the Temple of Heaven, among acrobats and storytellers; spring dust storms off the Gobi can turn the sky yellow | Tientsin Kitemakers | Paoting Cadets | Kalgan Caravans |
+| 1934 | Veracruz Jarochos (VRZ) | Mexico | Parque del Malecón, 22,400: on the harbor front, where the norte, the winter wind off the Gulf, can hold up a sure home run or close the park with blown sand | Xalapa Jardineros | Orizaba Cerveceros | Papantla Voladores |
+| 1934 | Calcutta Royal Bengals (CCU) | Southeast Asia | Hooghly Park, 26,500: on the river bank near the Maidan, with room for a deep outfield; the field is raised and drained for the monsoon, and steamer whistles carry over the stands | Howrah Jutemen | Darjeeling Himalayans | Asansol Colliers |
 
 ## The 1969 realignment
 
