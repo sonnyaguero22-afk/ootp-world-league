@@ -128,6 +128,8 @@ Generated from `data/expansion-plan.json` by `node expansion.js` (edit the JSON,
 | 1912 | Dakar Baobabs (DKR) | Africa | Terrain du Plateau, 19,600: on the Plateau at the tip of the Cape Verde peninsula, with trade winds blowing across from left | Saint-Louis Pirogues | Thies Cheminots | Rufisque Arachides |
 | 1913 | Winnipeg Grain Kings (WPG) | Great Lakes | Happyland Park, 21,200: beside the Happyland amusement park, wide open to the prairie wind | Regina Mounties | Brandon Threshers | Kenora Muskies |
 | 1913 | Edinburgh Unicorns (EDI) | Atlantic Europe | Powderhall Park, 22,400: by the Water of Leith, on the old gunpowder ground, with a running track around the field | Dundee Jutes | Stirling Wallaces | Kirkcaldy Potters |
+| 1920 | Chicago Whales (CWH) | Great Lakes | Weeghman Park, 21,800: at Clark and Addison on the North Side, hemmed in by city streets, with the rooftops across the way looking over the right-field fence | Gary Ironmakers | Waukegan Lightkeepers | Elgin Watchmakers |
+| 1920 | Tokyo Kyojin (TYO) | Japan | Shibaura Kyujo, 20,600: on reclaimed land by Tokyo Bay, flat and open, with the sea breeze blowing in from left | Utsunomiya Thunder | Mito Plums | Maebashi Silk Reelers |
 
 ## The 1969 realignment
 

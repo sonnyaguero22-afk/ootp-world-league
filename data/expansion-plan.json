@@ -1577,7 +1577,59 @@
      "div": 1,
      "divFrom1969": 1,
      "park": "steel and concrete",
-     "note": "North Side club; derby with the White Sox"
+     "note": "North Side club; derby with the White Sox",
+     "abbr": "CWH",
+     "logo": "chicago_whales.png",
+     "colors": [
+      "#12457A",
+      "#C8102E",
+      "#FFFFFF",
+      "#12457A"
+     ],
+     "ootp": {
+      "nation": 206,
+      "cityId": 13181
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Gary",
+       "nick": "Ironmakers"
+      },
+      {
+       "level": "AA",
+       "city": "Waukegan",
+       "nick": "Lightkeepers"
+      },
+      {
+       "level": "A",
+       "city": "Elgin",
+       "nick": "Watchmakers"
+      }
+     ],
+     "firstPark": {
+      "park": "Weeghman Park",
+      "capacity": 21800,
+      "lines": [
+       345,
+       375,
+       400,
+       440,
+       395,
+       365,
+       320
+      ],
+      "walls": [
+       8,
+       8,
+       8,
+       8,
+       8,
+       8,
+       8
+      ],
+      "quirk": "at Clark and Addison on the North Side, hemmed in by city streets, with the rooftops across the way looking over the right-field fence"
+     }
     },
     {
      "city": "Tokyo",
@@ -1587,7 +1639,59 @@
      "div": 4,
      "divFrom1969": 4,
      "park": "steel and concrete",
-     "note": "derby with the Swallows"
+     "note": "derby with the Swallows",
+     "abbr": "TYO",
+     "logo": "tokyo_kyojin.png",
+     "colors": [
+      "#F26A1B",
+      "#111111",
+      "#FFFFFF",
+      "#F26A1B"
+     ],
+     "ootp": {
+      "nation": 98,
+      "cityId": 77661
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Utsunomiya",
+       "nick": "Thunder"
+      },
+      {
+       "level": "AA",
+       "city": "Mito",
+       "nick": "Plums"
+      },
+      {
+       "level": "A",
+       "city": "Maebashi",
+       "nick": "Silk Reelers"
+      }
+     ],
+     "firstPark": {
+      "park": "Shibaura Kyujo",
+      "capacity": 20600,
+      "lines": [
+       330,
+       365,
+       405,
+       425,
+       400,
+       360,
+       325
+      ],
+      "walls": [
+       8,
+       8,
+       8,
+       8,
+       8,
+       8,
+       8
+      ],
+      "quirk": "on reclaimed land by Tokyo Bay, flat and open, with the sea breeze blowing in from left"
+     }
     }
    ]
   },

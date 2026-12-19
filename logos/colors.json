@@ -1055,6 +1055,34 @@
   "#009739",
   "#FEDD00"
  ],
+ "wbc_usa_1913.png": [
+  "#B22234",
+  "#1F2F5C"
+ ],
+ "wbc_mex_1916.png": [
+  "#006847",
+  "#CE1126"
+ ],
+ "wbc_ger_1919.png": [
+  "#111111",
+  "#DD0000"
+ ],
+ "wbc_cze_1918.png": [
+  "#D7141A",
+  "#FFFFFF"
+ ],
+ "wbc_tha_1917.png": [
+  "#A51931",
+  "#2D2A4A"
+ ],
+ "wbc_sui_1904.png": [
+  "#DA291C",
+  "#FFFFFF"
+ ],
+ "wbc_uae_1904.png": [
+  "#C8102E",
+  "#FFFFFF"
+ ],
  "allstar_1900.png": [
   "#22252B",
   "#F28C28"
@@ -1166,6 +1194,14 @@
  "edinburgh_unicorns.png": [
   "#5B1A3A",
   "#B9C0C8"
+ ],
+ "chicago_whales.png": [
+  "#12457A",
+  "#C8102E"
+ ],
+ "tokyo_kyojin.png": [
+  "#F26A1B",
+  "#111111"
  ],
  "charlotte_knights_1903.png": [
   "#00AFDB",
@@ -1362,6 +1398,18 @@
  "vienna_emperors_1919.png": [
   "#203468",
   "#FFE300"
+ ],
+ "vancouver_canadians_1920.png": [
+  "#D50032",
+  "#FFFFFF"
+ ],
+ "guadalajara_mariachis_1920.png": [
+  "#1E1E9E",
+  "#FFC001"
+ ],
+ "amsterdam_ajax_1920.png": [
+  "#DA1A35",
+  "#111111"
  ],
  "dallas_rangers_1905.png": [
   "#005933",
