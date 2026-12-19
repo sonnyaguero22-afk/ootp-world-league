@@ -3,7 +3,7 @@
 // data/classic-crests.json says when each country's changes.
 const fs = require('fs'), path = require('path');
 const at = (...p) => path.join(__dirname, ...p), J = f => JSON.parse(fs.readFileSync(f, 'utf8'));
-const isClassic = y => y >= 1904 && (y - 1904) % 4 === 0 && ![1916, 1940, 1944].includes(y);
+const isClassic = y => y >= 1904 && (y - 1904) % 4 === 0;
 const drawn = () => fs.readdirSync(at('logos', 'png')).filter(f => /^wbc_[a-z]+_\d{4}\.png$/.test(f));
 // teams: OOTP nation ids. none: no crest they could wear in `year`; change: a newer one is due by then but not drawn.
 function crestsToDraw(teams, year, nations, files = drawn(), timeline = J(at('data', 'classic-crests.json'))) {

@@ -25,8 +25,8 @@ the 16 in the knockouts are the top two of each group by those records; no playe
 champion before March 26; the players are back with their clubs; and the SBL opens on March 26.
 **The season passes** as `SCHEDULE.md` says: 154 games each, the All-Star Game, the postseason after the season, a champion.
 
-Log what "Every 4 Years" shows after the first Classic, and where a tournament is switched off: there is no Classic in 1916,
-1940 or 1944.
+Log what "Every 4 Years" shows after the first Classic, and where a tournament is switched off. The Classic is played every
+four years without a break, the war years included (Sonny, December 2026).
 
 ## Part 2: the real save, only if both pass
 

@@ -748,7 +748,7 @@ const ntAbbr = n => (D.nations[n] || ['', '?'])[1];
 // With "the" where English wants it, for running text.
 const ntThe = s => /^(United States|Netherlands|Dominican Republic|Philippines|Czech Republic|Dutch East Indies|Gold Coast|United Arab Emirates)$/.test(s) ? 'the ' + s : s;
 const ntCrests = n => { const a = 'wbc_' + ntAbbr(n).toLowerCase() + '_'; return D.logos.filter(f => f.startsWith(a)).map(f => [+f.slice(a.length, -4), f]).filter(x => x[0] <= CLDAY + 1).sort((a, b) => a[0] - b[0]); };
-// Germany's crest of the Nazi years belongs to the 1936 Classic's own pages only, never to a general page or list (CLASSIC.md).
+// Germany's crest of the Nazi years belongs to the pages of the 1936, 1940 and 1944 Classics only, never to a general page or list (CLASSIC.md).
 const ntCrest = (n, size, y) => { const c = ntCrests(n).filter(x => y ? x[0] <= y : !(ntAbbr(n) === 'GER' && x[0] === 1935)).pop();
   return c ? `<img src="${logoSrc(c[1], size)}" ${IMG} width="${size}" height="${size}" alt="" style="object-fit:contain;flex:none">` : `<span class="chip" style="width:${size}px;height:${size}px;background:var(--head);color:var(--fg);font-size:${Math.max(7, size / 3)}px">${esc(ntAbbr(n))}</span>`; };
 // A national team's crest with a gold star over it for each Classic it has won, as football countries wear for World Cups.

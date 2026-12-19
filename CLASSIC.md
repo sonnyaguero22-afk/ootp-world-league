@@ -1,9 +1,8 @@
 # World Baseball Classic
 
-A 32-country tournament every four years from 1904, in March before the season (Sonny, 2026-12-18). Not played in
-1940 and 1944, the Second World War years. 1916 was to be skipped too, but OOTP played it by itself, since the tournament repeats
-every four years: Panama beat China 7-4 in the final, and Sonny chose to keep it (December 2026). Switch the repeat off before 1940
-and 1944, with Sonny's OK.
+A 32-country tournament every four years from 1904, in March before the season (Sonny, 2026-12-18). It is played through both
+World Wars: Sonny kept 1916, which OOTP had played by itself (Panama beat China 7-4 in the final), and then 1940 and 1944 too
+(December 2026: "baseball is above war"). Leave OOTP's repeat every four years switched on.
 
 - **In OOTP if it works** (Sonny's first choice): `autopilot/CLASSIC-TEST.md` tries it on a copy of the save. If OOTP
   cannot do it, or it limits the format or hurts the season, a script on our side plays it from the players' real
@@ -24,7 +23,7 @@ flag of their own. Check each flag and its dates before drawing it.
 - **Timeline**: `data/classic-crests.json` lists each country's crests by year, with the name it plays under (Gold Coast, then Ghana in 1957;
   Siam, then Thailand in 1939). Drawn in `logos/nations.js` as `logos/png/wbc_<abbr>_<year>.png`; 37 are drawn for 1904 (December 2026), the whole 1904 field among them.
   Draw the next ones before the Classic that needs them: the United States, Venezuela, Nicaragua, Australia, Panama and the Philippines change by 1908.
-- **Germany in the Nazi years** (Sonny: it is history, so do not leave it off). The 1936 Classic falls under the regime,
+- **Germany in the Nazi years** (Sonny: it is history, so do not leave it off). The Classics of 1936, 1940 and 1944 fall under the regime,
   and the crest shows its real emblem, swastika included. Keep it a record, not a decoration: used only for those
   years, never as the country's main crest or on general pages and lists, and its page and `about` note say plainly
   what the regime was and did, including the exclusion of Jewish players and clubs.
@@ -33,7 +32,7 @@ flag of their own. Check each flag and its dates before drawing it.
   Munich's 1933 alternate can show what the regime imposed on clubs, under the same rule. Look up what real clubs wore first.
   Berlin and Vienna get a 1946 redesign (in `data/rebrands.json`); Munich has one in 1948. Check
   Hamburg once it has joined (1907).
-- Austria has no team from the 1938 annexation to 1945.
+- Austria has no team from the 1938 annexation to 1945 (`OUT` in `classic.js`), so it misses 1940 and 1944.
 
 ## On the site
 
