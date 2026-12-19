@@ -1707,7 +1707,59 @@
      "div": 4,
      "divFrom1969": 2,
      "park": "steel and concrete",
-     "added": "240-club plan"
+     "added": "240-club plan",
+     "abbr": "LIT",
+     "logo": "little_rock_pinnacles.png",
+     "colors": [
+      "#14532D",
+      "#A9D6E5",
+      "#FFFFFF",
+      "#14532D"
+     ],
+     "ootp": {
+      "nation": 206,
+      "cityId": 45830
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Fort Smith",
+       "nick": "Marshals"
+      },
+      {
+       "level": "AA",
+       "city": "Hot Springs",
+       "nick": "Bathers"
+      },
+      {
+       "level": "A",
+       "city": "Pine Bluff",
+       "nick": "Judges"
+      }
+     ],
+     "firstPark": {
+      "park": "Kavanaugh Field",
+      "capacity": 20100,
+      "lines": [
+       335,
+       370,
+       405,
+       430,
+       405,
+       370,
+       335
+      ],
+      "walls": [
+       8,
+       8,
+       8,
+       8,
+       8,
+       8,
+       8
+      ],
+      "quirk": "under the trees west of downtown, where still, humid summer nights hold up fly balls"
+     }
     },
     {
      "city": "Bordeaux",
@@ -1717,7 +1769,59 @@
      "div": 1,
      "divFrom1969": 0,
      "park": "steel and concrete",
-     "added": "240-club plan"
+     "added": "240-club plan",
+     "abbr": "BDX",
+     "logo": "bordeaux_vignerons.png",
+     "colors": [
+      "#8A1538",
+      "#C5A253",
+      "#FFFFFF",
+      "#8A1538"
+     ],
+     "ootp": {
+      "nation": 70,
+      "cityId": 10789
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Bayonne",
+       "nick": "Bayonets"
+      },
+      {
+       "level": "AA",
+       "city": "Angoulême",
+       "nick": "Papermakers"
+      },
+      {
+       "level": "A",
+       "city": "Arcachon",
+       "nick": "Oystermen"
+      }
+     ],
+     "firstPark": {
+      "park": "Parc Lescure",
+      "capacity": 20900,
+      "lines": [
+       325,
+       365,
+       400,
+       420,
+       410,
+       385,
+       350
+      ],
+      "walls": [
+       10,
+       10,
+       8,
+       8,
+       8,
+       8,
+       8
+      ],
+      "quirk": "on an old country estate at the western edge of the city, with plane trees along the left-field wall and a damp wind off the Atlantic"
+     }
     }
    ]
   },
@@ -1733,7 +1837,59 @@
      "div": 6,
      "divFrom1969": 5,
      "park": "steel and concrete",
-     "note": "derby with the Dodgers"
+     "note": "derby with the Dodgers",
+     "abbr": "HOL",
+     "logo": "hollywood_stars.png",
+     "colors": [
+      "#B01E3A",
+      "#E0B23A",
+      "#FFFFFF",
+      "#B01E3A"
+     ],
+     "ootp": {
+      "nation": 206,
+      "cityId": 86298
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Long Beach",
+       "nick": "Wildcatters"
+      },
+      {
+       "level": "AA",
+       "city": "Santa Monica",
+       "nick": "Piers"
+      },
+      {
+       "level": "A",
+       "city": "Ventura",
+       "nick": "Missions"
+      }
+     ],
+     "firstPark": {
+      "park": "La Brea Park",
+      "capacity": 22600,
+      "lines": [
+       335,
+       365,
+       385,
+       410,
+       385,
+       365,
+       335
+      ],
+      "walls": [
+       8,
+       8,
+       8,
+       8,
+       8,
+       8,
+       8
+      ],
+      "quirk": "among the oil derricks near the La Brea tar pits; warm, dry air and short power alleys make it a hitter's park"
+     }
     },
     {
      "city": "London",
@@ -1743,7 +1899,59 @@
      "div": 1,
      "divFrom1969": 1,
      "park": "steel and concrete",
-     "note": "derby with the Monarchs"
+     "note": "derby with the Monarchs",
+     "abbr": "LDN",
+     "logo": "london_ravens.png",
+     "colors": [
+      "#111111",
+      "#C8102E",
+      "#FFFFFF",
+      "#111111"
+     ],
+     "ootp": {
+      "nation": 61,
+      "cityId": 41733
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Croydon",
+       "nick": "Aviators"
+      },
+      {
+       "level": "AA",
+       "city": "Cambridge",
+       "nick": "Punters"
+      },
+      {
+       "level": "A",
+       "city": "Hastings",
+       "nick": "Normans"
+      }
+     ],
+     "firstPark": {
+      "park": "Mile End Park",
+      "capacity": 23400,
+      "lines": [
+       350,
+       385,
+       410,
+       415,
+       390,
+       345,
+       310
+      ],
+      "walls": [
+       8,
+       8,
+       8,
+       10,
+       12,
+       20,
+       20
+      ],
+      "quirk": "in the East End, squeezed against a warehouse that makes a short, high wall in right"
+     }
     }
    ]
   },

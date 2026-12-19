@@ -130,6 +130,10 @@ Generated from `data/expansion-plan.json` by `node expansion.js` (edit the JSON,
 | 1913 | Edinburgh Unicorns (EDI) | Atlantic Europe | Powderhall Park, 22,400: by the Water of Leith, on the old gunpowder ground, with a running track around the field | Dundee Jutes | Stirling Wallaces | Kirkcaldy Potters |
 | 1920 | Chicago Whales (CWH) | Great Lakes | Weeghman Park, 21,800: at Clark and Addison on the North Side, hemmed in by city streets, with the rooftops across the way looking over the right-field fence | Gary Ironmakers | Waukegan Lightkeepers | Elgin Watchmakers |
 | 1920 | Tokyo Kyojin (TYO) | Japan | Shibaura Kyujo, 20,600: on reclaimed land by Tokyo Bay, flat and open, with the sea breeze blowing in from left | Utsunomiya Thunder | Mito Plums | Maebashi Silk Reelers |
+| 1921 | Little Rock Pinnacles (LIT) | Southeast | Kavanaugh Field, 20,100: under the trees west of downtown, where still, humid summer nights hold up fly balls | Fort Smith Marshals | Hot Springs Bathers | Pine Bluff Judges |
+| 1921 | Bordeaux Vignerons (BDX) | Atlantic Europe | Parc Lescure, 20,900: on an old country estate at the western edge of the city, with plane trees along the left-field wall and a damp wind off the Atlantic | Bayonne Bayonets | Angoulême Papermakers | Arcachon Oystermen |
+| 1922 | Hollywood Stars (HOL) | Pacific | La Brea Park, 22,600: among the oil derricks near the La Brea tar pits; warm, dry air and short power alleys make it a hitter's park | Long Beach Wildcatters | Santa Monica Piers | Ventura Missions |
+| 1922 | London Ravens (LDN) | Atlantic Europe | Mile End Park, 23,400: in the East End, squeezed against a warehouse that makes a short, high wall in right | Croydon Aviators | Cambridge Punters | Hastings Normans |
 
 ## The 1969 realignment
 
@@ -156,7 +160,7 @@ Clubs in each division once all 240 have joined; *italic* clubs are still to com
 |---|---|
 | Western Seas | Barcelona Blaugrana, Lisbon Caravels, Porto Dragões, Madrid Blancos, Sevilla Naranjas, Valencia Ratpenats, Bordeaux Vignerons, Madrid Gatos, Casablanca Atlas, Algiers Fennecs, *Bilbao Ironmen (1975)*, *Reykjavík Puffins (2016)* |
 | Atlantic Europe | Manchester Bees, Dublin Shamrocks, London Monarchs, Paris Musketeers, Amsterdam Ajax, Glasgow Thistles, Edinburgh Unicorns, London Ravens, Cologne Heinzels, Liverpool Liverbirds, *Paris Gargoyles (1979)*, *Brussels Atoms (2001)* |
-| Central Europe | Zurich Gnomes, Munich Monks, Prague Golems, Berlin Bears, Vienna Waltz (first the Vienna Emperors), Hamburg Hanseatics, St. Petersburg Horsemen, Copenhagen Vikings, Stockholm Crowns, *Moscow Cosmonauts (1990)*, *Budapest Hussars (1991)*, *Warsaw Sirens (1995)* |
+| Central Europe | Zurich Gnomes, Munich Monks, Prague Golems, Berlin Bears, Vienna Waltz, Hamburg Hanseatics, St. Petersburg Horsemen, Copenhagen Vikings, Stockholm Crowns, *Moscow Cosmonauts (1990)*, *Budapest Hussars (1991)*, *Warsaw Sirens (1995)* |
 | Mediterranean | Athens Olympians, Milan Vipers, Naples Vesuvians, Rome Gladiators, Marseille Corsairs, Istanbul Janissaries (first the Constantinople Janissaries), Rome Eagles, Belgrade Wolves, Tel Aviv Sabras, Turin Bulls, *Lyon Canuts (1985)*, *Tunis Carthaginians (2025)* |
 | Japan | Yokohama BayStars, Tokyo Swallows, Fukuoka Hawks, Sapporo Fighters, Osaka Buffaloes, Kobe Blue Wave, Tokyo Kyojin, Shizuoka Fujiyamas, Nagoya Shachi, Hiroshima Carp, *Matsuyama Mandarins (1977)*, *Sendai Crescents (2030)* |
 | East Asia | Pyongyang Supreme Leaders, Busan Seagulls, Shanghai Dragons, Taipei Brothers, Seoul Heroes, Hong Kong Junks, Peking Phoenix, Kaohsiung Whales, *Daegu Thunder (1982)*, *Chengdu Pandas (1984)*, *Ulaanbaatar Khans (1996)*, *Guangzhou Rams (2004)* |
