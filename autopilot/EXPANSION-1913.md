@@ -1,4 +1,4 @@
-# Add the two 1913 clubs to the real save (status: PENDING)
+# Add the two 1913 clubs to the real save (status: DONE 2026-12-18: Winnipeg team 559, park 521; Edinburgh team 560, park 522)
 
 Sonny, 2026-12-18: "Lets run the real save until the start of ww1 and see where we're at!", on the agreed expansion plan, which has these
 two clubs join in 1913. Do it as for 1903 (`EXPANSION-1903.md`, and `autopilot/local/notes.md` for the click paths).
