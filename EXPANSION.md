@@ -59,7 +59,7 @@ Generated from `data/expansion-plan.json` by `node expansion.js` (edit the JSON,
 | 1950 | Mérida Henequeneros | Mexico | Liverpool Liverbirds (derby with Manchester) | Atlantic Europe | 150 |
 | 1952 | Oakland Acorns (Bay Bridge derby with San Francisco) | Pacific | Casablanca Atlas | Africa | 152 |
 | 1953 | Guatemala City Quetzales | Caribbean | Tel Aviv Sabras | Mediterranean | 154 |
-| 1954 | Ponce Caciques (derby with San Juan) | Caribbean | Kuala Lumpur Harimau | Southeast Asia | 156 |
+| 1954 | San José Cafetaleros (the coffee capital; Costa Rica sews the major leagues' baseballs) | Caribbean | Kuala Lumpur Harimau | Southeast Asia | 156 |
 | 1955 | Calgary Broncs (the Stampede city) | Pacific | Surabaya Sharks | Southeast Asia | 158 |
 | 1956 | Denver Grizzlies | Heartland | Copenhagen Vikings | Central Europe | 160 |
 | 1957 | Mazatlán Faroleros (the lighthouse on Cerro del Crestón) | Mexico | Davao Durians | Southeast Asia | 162 |
@@ -69,13 +69,13 @@ Generated from `data/expansion-plan.json` by `node expansion.js` (edit the JSON,
 | 1962 | Porto Alegre Farrapos | South America | Léopoldville Leopards (Kinshasa from 1966) | Africa | 170 |
 | 1963 | Boise Spuds (Idaho potatoes; the Rockies with Denver and Salt Lake City) | Texas | Abidjan Lagunaires (the lagoon city) | Africa | 172 |
 | 1969 | Rosario Canallas | Southern Cone | Turin Bulls (derby with Milan) | Mediterranean | 180 |
-| 1969 | Barquisimeto Crepusculares (the City of Twilights) | Andes | Kaohsiung Whales | East Asia | 180 |
+| 1969 | Port of Spain Steelpans (the home of the steel drum) | Andes | Kaohsiung Whales | East Asia | 180 |
 | 1969 | Medellín Paisas (derby with Bogotá) | Andes | Algiers Fennecs (the desert fox, Algeria's national animal) | Western Seas | 180 |
 | 1969 | Belo Horizonte Mineiros | Southern Cone | Stockholm Crowns | Central Europe | 180 |
 | 1970 | Knoxville Smokies (the Great Smoky Mountains; a Tennessee rival for Nashville and Memphis) | Heartland | Dhaka Rickshaws (Dacca, East Pakistan; Bangladesh from 1971, spelled Dhaka from 1982) | Arabian Sea | 182 |
 | 1972 | Culiacán Tomateros | Mexico | Karachi Kings | Arabian Sea | 184 |
 | 1974 | Columbus Clippers (Ohio derby with Cincinnati and Cleveland) | Great Lakes | Hagåtña Coconut Crabs (Guam) | Oceania | 186 |
-| 1975 | Savannah Privateers | Atlantic Coast | Bilbao Ironmen | Western Seas | 188 |
+| 1975 | Savannah Privateers | Atlantic Coast | Oslo Trolls | Western Seas | 188 |
 | **New markets** | | | | | |
 | 1977 | Tulsa Drillers (Oklahoma derby) | Heartland | Matsuyama Mandarins (Ehime mikan country) | Japan | 190 |
 | 1979 | Jacksonville Suns | Atlantic Coast | Paris Gargoyles (derby with the Musketeers) | Atlantic Europe | 192 |
@@ -164,15 +164,15 @@ Clubs in each division once all 240 have joined; *italic* clubs are still to com
 | Southwest | Austin Bats, Dallas Rangers, Houston Astros, San Antonio Missions, Amarillo Armadillos, Denver Grizzlies, Phoenix Firebirds, Boise Spuds, *Salt Lake City Trappers (1980)*, *Albuquerque Roadrunners (1996)*, *Las Vegas High Rollers (1998)*, *El Paso Chihuahuas (2007)* |
 | Pacific | Seattle Mariners, Vancouver Canadians, Los Angeles Dodgers, San Diego Padres, San Francisco Giants, Hollywood Stars, Portland Beavers, Edmonton Klondikers, Oakland Acorns, Calgary Broncs, *Victoria Orcas (2013)*, *Anchorage Midnight Suns (2030)* |
 | Mexico | Torreón Algodoneros, Hermosillo Naranjeros, Guadalajara Mariachis, Mexico City Diablos Rojos, Monterrey Sultanes, Puebla Pericos, Chihuahua Revolucionarios, Veracruz Jarochos, Mérida Henequeneros, Mazatlán Faroleros, *Culiacán Tomateros (1972)*, *Tijuana Toros (2016)* |
-| Caribbean | Panama City Canaleros, San Juan Senadores, Havana Industriales, Managua Volcanes, Santo Domingo Tigres, Havana Almendares Alacranes, Santiago de los Caballeros Cibaeños, Guatemala City Quetzales, Ponce Caciques, *Willemstad Flamingos (1990)*, *San Pedro de Macorís Estrellas (2001)*, *Kingston Doctorbirds (2025)* |
-| Andes | Caracas Leones, Barranquilla Caimanes, Maracaibo Águilas, Bogotá Libertadores, Lima Incas, Valencia Navegantes, Barquisimeto Crepusculares, Medellín Paisas, *Guayaquil Astilleros (1995)*, *La Paz Alturas (2005)*, *Paramaribo Toucans (2010)*, *Quito Cóndores (2019)* |
+| Caribbean | Panama City Canaleros, San Juan Senadores, Havana Industriales, Managua Volcanes, Santo Domingo Tigres, Havana Almendares Alacranes, Santiago de los Caballeros Cibaeños, Guatemala City Quetzales, San José Cafetaleros, *Willemstad Flamingos (1990)*, *San Pedro de Macorís Estrellas (2001)*, *Kingston Doctorbirds (2025)* |
+| Andes | Caracas Leones, Barranquilla Caimanes, Maracaibo Águilas, Bogotá Libertadores, Lima Incas, Valencia Navegantes, Port of Spain Steelpans, Medellín Paisas, *Guayaquil Astilleros (1995)*, *La Paz Alturas (2005)*, *Paramaribo Toucans (2010)*, *Quito Cóndores (2019)* |
 | Southern Cone | Buenos Aires Gauchos, São Paulo Jaguares, Rio de Janeiro Cariocas, Montevideo Charrúas, Santiago Huasos, Porto Alegre Farrapos, Rosario Canallas, Belo Horizonte Mineiros, *Asunción Guaraníes (1988)*, *Curitiba Pinheiros (2004)*, *Ushuaia Fueguinos (2012)*, *Córdoba Serranos (2028)* |
 
 ### World
 
 | Division | Clubs |
 |---|---|
-| Western Seas | Barcelona Blaugrana, Lisbon Caravels, Porto Dragões, Madrid Blancos, Sevilla Naranjas, Valencia Ratpenats, Bordeaux Vignerons, Madrid Gatos, Casablanca Atlas, Algiers Fennecs, *Bilbao Ironmen (1975)*, *Reykjavík Puffins (2016)* |
+| Western Seas | Barcelona Blaugrana, Lisbon Caravels, Porto Dragões, Madrid Blancos, Sevilla Naranjas, Valencia Ratpenats, Bordeaux Vignerons, Madrid Gatos, Casablanca Atlas, Algiers Fennecs, *Oslo Trolls (1975)*, *Reykjavík Puffins (2016)* |
 | Atlantic Europe | Manchester Bees, Dublin Shamrocks, London Monarchs, Paris Musketeers, Amsterdam Ajax, Glasgow Thistles, Edinburgh Unicorns, London Ravens, Cologne Heinzels, Liverpool Liverbirds, *Paris Gargoyles (1979)*, *Brussels Atoms (2001)* |
 | Central Europe | Zurich Gnomes, Munich Monks, Prague Golems, Berlin Bears, Vienna Waltz, Hamburg Hanseatics, St. Petersburg Horsemen, Copenhagen Vikings, Stockholm Crowns, *Moscow Cosmonauts (1990)*, *Budapest Hussars (1991)*, *Warsaw Sirens (1995)* |
 | Mediterranean | Athens Olympians, Milan Vipers, Naples Vesuvians, Rome Gladiators, Marseille Corsairs, Istanbul Janissaries (first the Constantinople Janissaries), Rome Eagles, Belgrade Wolves, Tel Aviv Sabras, Turin Bulls, *Lyon Canuts (1985)*, *Tunis Carthaginians (2025)* |

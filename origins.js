@@ -14,9 +14,9 @@ const SAME = { 'The United States': 'United States', 'Guam (United States)': 'Gu
 const CITY = { Dhaka: 'Bangladesh' };
 const REGION = {
   'United States': ['United States'], Canada: ['Canada'],
-  'Latin America': ['Mexico', 'Cuba', 'Dominican Republic', 'Puerto Rico', 'Panama', 'Nicaragua', 'Guatemala', 'Curaçao', 'Jamaica', 'Venezuela', 'Colombia', 'Ecuador', 'Peru', 'Bolivia', 'Suriname', 'Brazil', 'Argentina', 'Chile', 'Uruguay', 'Paraguay'],
+  'Latin America': ['Mexico', 'Cuba', 'Dominican Republic', 'Puerto Rico', 'Panama', 'Nicaragua', 'Guatemala', 'Costa Rica', 'Curaçao', 'Jamaica', 'Trinidad & Tobago', 'Venezuela', 'Colombia', 'Ecuador', 'Peru', 'Bolivia', 'Suriname', 'Brazil', 'Argentina', 'Chile', 'Uruguay', 'Paraguay'],
   'East Asia': ['Japan', 'South Korea', 'North Korea', 'China', 'Taiwan', 'Hong Kong', 'Mongolia'],
-  Europe: ['United Kingdom', 'Ireland', 'France', 'Spain', 'Portugal', 'Italy', 'Germany', 'Netherlands', 'Belgium', 'Switzerland', 'Austria', 'Czech Republic', 'Hungary', 'Poland', 'Denmark', 'Sweden', 'Iceland', 'Serbia', 'Greece', 'Turkey', 'Russia'],
+  Europe: ['United Kingdom', 'Ireland', 'France', 'Spain', 'Portugal', 'Italy', 'Germany', 'Netherlands', 'Belgium', 'Switzerland', 'Austria', 'Czech Republic', 'Hungary', 'Poland', 'Denmark', 'Sweden', 'Norway', 'Iceland', 'Serbia', 'Greece', 'Turkey', 'Russia'],
   'South and Southeast Asia': ['India', 'Pakistan', 'Bangladesh', 'Sri Lanka', 'Singapore', 'Malaysia', 'Thailand', 'Cambodia', 'Myanmar', 'Vietnam', 'Indonesia', 'Philippines'],
   Africa: ['Egypt', 'Morocco', 'Algeria', 'Tunisia', 'Cape Verde', 'Senegal', 'Ivory Coast', 'Ghana', 'Nigeria', 'DR Congo', 'Uganda', 'Kenya', 'Tanzania', 'South Africa'],
   'Middle East': ['Qatar', 'Saudi Arabia', 'United Arab Emirates', 'Iran', 'Israel'],
