@@ -46,7 +46,7 @@ Valencia, Madrid Gatos, Hamburg, Cologne, Munich.
 | 1940 | France, Netherlands | Paris, Marseille, Bordeaux, Amsterdam | German occupation and Vichy, to 1944 and 1945 |
 | 1941 | Greece, Serbia | Athens, Belgrade | Occupied to 1944; Belgrade is socialist Yugoslavia from 1945 |
 | 1941 | Hong Kong, Singapore, Philippines, Indonesia | Hong Kong, Singapore, Manila, Jakarta | Japanese occupation to 1945. Singapore was renamed Syonan; Jakarta had been Batavia under the Dutch until 1942 |
-| 1942 | United States | all | Real clubs wore wartime health and stars-and-stripes sleeve patches, 1942 to 1945: alternates, not new logos |
+| 1942 | United States | all | *Checked, drawn.* Every real club wore a HEALTH shield on the sleeve in 1942 (Richmond). What all of them wore from 1943 to 1945 is not confirmed; Detroit has a shield of its own (1944) |
 | 1945 | Germany | Berlin | Four-power occupation, a divided city 1949 to 1990 |
 | 1946 | Argentina | Buenos Aires | Perón, to 1955 |
 | 1947 | India | Mumbai, Calcutta | Independence and partition |
