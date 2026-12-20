@@ -501,5 +501,12 @@ module.exports = ({ star, baseball, SERIF, SANS }) => {
       const nail = [[100, 62, 8], [84, 122, 4], [76, 184, 0], [80, 246, -8]].map(([x, y, r]) => `<rect x="${x - 9}" y="${y - 15}" width="18" height="30" rx="4" fill="${K}" transform="rotate(${r} ${x} ${y})"/>`).join('');
       return solid('M140,200 H360 V352 H140 Z', G) + solid(P, S, 14) + flip36(nail) + `<path d="M120,30 C112,90 96,150 96,220 C96,330 160,392 250,392 C340,392 404,330 404,220 C404,150 388,90 380,30" fill="none" stroke="${D}" stroke-width="7"/>` + baseball(250, 196, 72) + solid('M206,112 L198,64 L224,86 L250,54 L276,86 L302,64 L294,112 Z', Y, 10)
         + plate36(280, 84, R, Y) + t('LIVERPOOL', 250, 340, 51, W, 412) + foot36(364, C, G, 1953) + `<text x="250" y="452" ${SERIF} font-size="30" fill="${K}" text-anchor="middle">E II R</text>`; } };
+
+  out['allstar_1954.png'] = { colors: ['#1C7C8C', '#E0A13A'], about: 'Maracaibo hosted the 1954 All-Star Game. The crest is a palafito, a thatched house on stilts like those where the Añu people live over the water of the Sinamaica lagoon, north of the city. The story goes that houses like these made the first Europeans here think of Venice, and that is how Venezuela got its name. The game is in Spanish, Juego de Estrellas.',
+    svg: () => { const T = '#1C7C8C', Y = '#E0A13A', D = '#7A4A1C', C = '#FFF6E0', R = '#C8402F', L = '#8FD3D8', B = '#B5763A';
+      const post = x => solid(`M${x - 11},280 H${x + 11} V462 H${x - 11} Z`, D, 9);
+      const thatch = Array.from({ length: 13 }, (_, i) => `<path d="M${250 + (i - 6) * 13},${44 + Math.abs(i - 6) * 7} L${250 + (i - 6) * 33},166" stroke="${D}" stroke-width="5" stroke-linecap="round"/>`).join('');
+      return [64, 157, 343, 436].map(post).join('') + solid('M74,150 H426 V300 H74 Z', B) + [110, 146, 354, 390].map(x => `<path d="M${x},176 V296" stroke="${D}" stroke-width="6"/>`).join('') + solid('M250,14 L484,176 C430,192 380,180 340,190 C300,180 200,180 160,190 C120,180 70,192 16,176 Z', Y, 13) + thatch + `<circle cx="250" cy="206" r="72" fill="${R}" stroke="${K}" stroke-width="8"/>` + baseball(250, 206, 59)
+        + solid('M14,446 q29.5,-28 59,0 t59,0 t59,0 t59,0 t59,0 t59,0 t59,0 t59,0 V488 H14 Z', T, 10) + `<path d="M30,470 q25,-16 50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t40,0" fill="none" stroke="${L}" stroke-width="5"/>` + plate36(284, 84, T, Y) + t('MARACAIBO', 250, 344, 50, W, 418) + solid('M60,368 H440 V416 H60 Z', C, 10) + t('JUEGO DE ESTRELLAS 1954', 250, 402, 25, R, 350); } };
   return out;
 };
