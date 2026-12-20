@@ -137,5 +137,30 @@ module.exports = ({ baseball, SERIF, SANS }) => {
       ${t('19', 118, 358, 68, Y, 82)}${t('36', 382, 358, 68, Y, 82)}
       <path data-edge="" d="M8,380 H492 V456 H8 Z" fill="${R}" stroke="${K}" stroke-width="13" stroke-linejoin="round"/><path d="M22,394 H478 M22,442 H478" stroke="${Y}" stroke-width="4"/>${t('BERLIN', 250, 435, 46, C, 330)}
       <path data-edge="" d="M60,456 H440 V482 H60 Z" fill="${N}" stroke="${K}" stroke-width="13" stroke-linejoin="round"/>`; } };
+  out['classic_1940.png'] = { colors: ['#1D4E89', '#C8322B'],
+    about: 'Helsinki held the Classic in March 1940, and the emblem is a Finnish wool mitten, knitted in snowflakes and zigzags, with a baseball in the palm. The city had a new stadium ready for that summer\'s Olympic Games, which were called off soon after because of the war. Finland had just been through one of its own: the Soviet Union attacked in November 1939, and the Winter War ended on March 13, a week before the final.',
+    svg: () => { const B = '#1D4E89', D = '#12345E', R = '#C8322B', C = '#FFF8EA', P = 'M78,392 V196 C78,84 148,14 238,14 C328,14 396,84 396,188 V232 C406,196 434,172 462,184 C492,198 494,238 476,272 L412,392 Z';
+      const t = (s, x, y, size, fill, len) => `<text x="${x}" y="${y}" ${SERIF} font-size="${size}" fill="${fill}" text-anchor="middle" textLength="${len}" lengthAdjust="spacingAndGlyphs">${s}</text>`;
+      const flake = (x, y, r) => `<g stroke="${C}" stroke-width="5" stroke-linecap="round" fill="none">${[0, 45, 90, 135].map(a => `<path d="M${x - r},${y} H${x + r}" transform="rotate(${a} ${x} ${y})"/>`).join('')}</g>`;
+      const zig = y => `<path d="M60,${y} ${Array.from({ length: 24 }, (_, i) => `L${70 + i * 19},${y + (i % 2 ? 0 : -15)}`).join(' ')}" fill="none" stroke="${C}" stroke-width="6" stroke-linejoin="round"/>`;
+      const rib = Array.from({ length: 17 }, (_, i) => `<path d="M${102 + i * 18.5},446 V478" stroke="${D}" stroke-width="6" stroke-linecap="round"/>`).join('');
+      return `<path data-edge="" d="${P}" fill="${B}" stroke="${K}" stroke-width="13" stroke-linejoin="round"/><clipPath id="hk40"><path d="${P}"/></clipPath><g clip-path="url(#hk40)"><path d="M0,322 H500 V400 H0 Z" fill="${R}"/>${zig(344)}${flake(446, 226, 15)}${flake(424, 284, 13)}</g><path d="M396,232 C392,262 388,286 376,306" fill="none" stroke="${K}" stroke-width="7" stroke-linecap="round"/>
+      <circle cx="237" cy="206" r="94" fill="${C}" stroke="${K}" stroke-width="7"/><circle cx="237" cy="206" r="84" fill="none" stroke="${R}" stroke-width="5" stroke-dasharray="9 8"/>${baseball(237, 206, 70, K)}
+      ${on('WORLD BASEBALL CLASSIC', 'M128,262 A121,132 0 1 1 346,262', 'mt40', 25.5, C, 0.6)}
+      <path data-edge="" d="M92,436 H398 V486 H92 Z" fill="${C}" stroke="${K}" stroke-width="13" stroke-linejoin="round"/>${rib}<path d="M188,440 H302 V482 H188 Z" fill="${C}"/>${t('1940', 245, 476, 38, R, 98)}
+      <path data-edge="" d="M14,352 H476 V438 H14 Z" fill="${D}" stroke="${K}" stroke-width="13" stroke-linejoin="round"/><path d="M28,366 H462 M28,424 H462" stroke="${C}" stroke-width="4"/>${t('HELSINKI', 245, 413, 51, C, 390)}`; } };
+
+  out['classic_1944.png'] = { colors: ['#1B2A41', '#B9C2C9'],
+    about: 'London held the Classic in March 1944 with the war still on. The emblem is a barrage balloon, one of the silver gasbags flown on steel cables to keep bombers high, over the dome of St Paul\'s, which came through the Blitz standing. German bombers were back over the city that winter, in raids Londoners called the Baby Blitz, and its windows stayed dark at night. The Olympic Games it had been given for that summer were never held.',
+    svg: () => { const N = '#1B2A41', S = '#C3CCD2', G = '#8D99A3', C = '#FFF8EA', R = '#B3282D', Y = '#E5B84B', P = 'M66,170 C84,66 190,22 300,26 C400,30 470,78 486,132 C474,194 392,236 290,236 C190,238 100,220 66,170 Z';
+      const t = (s, x, y, size, fill, len) => `<text x="${x}" y="${y}" ${SERIF} font-size="${size}" fill="${fill}" text-anchor="middle" textLength="${len}" lengthAdjust="spacingAndGlyphs">${s}</text>`;
+      const fin = d => `<path data-edge="" d="${d}" fill="${G}" stroke="${K}" stroke-width="12" stroke-linejoin="round"/>`;
+      return `<path data-edge="" d="M54,180 H446 V380 H54 Z" fill="${N}" stroke="${K}" stroke-width="13" stroke-linejoin="round"/>${[[84, 262], [128, 290], [396, 258], [420, 300], [350, 278]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="4" fill="${C}"/>`).join('')}
+      <path d="M60,374 V332 H92 V318 H120 V340 H150 V322 H176 V346 H188 V330 H312 V346 H326 V316 H352 V338 H384 V322 H410 V336 H440 V374 Z" fill="#0B1220"/><path d="M196,374 V336 H206 V320 C206,292 226,278 244,274 V262 H256 V274 C274,278 294,292 294,320 V336 H304 V374 Z" fill="${S}" stroke="${K}" stroke-width="6" stroke-linejoin="round"/><path d="M250,250 V264 M243,255 H257" stroke="${Y}" stroke-width="5"/><path d="M206,322 H294 M250,280 V316 M228,288 L222,316 M272,288 L278,316 M216,340 V372 M238,340 V372 M262,340 V372 M284,340 V372" stroke="${K}" stroke-width="4"/>
+      <path d="M150,222 L112,374 M400,212 L394,374" stroke="${C}" stroke-width="4"/>
+      ${fin('M128,84 C92,20 44,8 16,22 C20,70 44,120 84,140 Z')}${fin('M128,200 C96,254 48,262 18,246 C22,204 46,172 78,156 Z')}<path data-edge="" d="${P}" fill="${S}" stroke="${K}" stroke-width="13" stroke-linejoin="round"/><clipPath id="ln44"><path d="${P}"/></clipPath><g clip-path="url(#ln44)"><path d="M40,196 C160,226 380,222 500,150 V250 H40 Z" fill="${G}"/></g><path d="${P}" fill="none" stroke="${K}" stroke-width="9"/>
+      ${baseball(404, 130, 56, K)}${t('WORLD', 222, 98, 43, N, 170)}${t('BASEBALL', 214, 142, 43, R, 232)}${t('CLASSIC', 222, 186, 43, N, 200)}
+      <path data-edge="" d="M10,366 H490 V444 H10 Z" fill="${R}" stroke="${K}" stroke-width="13" stroke-linejoin="round"/><path d="M24,380 H476 M24,430 H476" stroke="${C}" stroke-width="4"/>${t('LONDON', 250, 422, 48, C, 350)}
+      <path data-edge="" d="M160,444 H340 V490 H160 Z" fill="${N}" stroke="${K}" stroke-width="12" stroke-linejoin="round"/>${t('1944', 250, 481, 37, Y, 100)}`; } };
   return out;
 };

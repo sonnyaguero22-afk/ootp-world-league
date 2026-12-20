@@ -1215,6 +1215,18 @@
   "#1C5FAA",
   "#C9A227"
  ],
+ "wbc_esp_1939.png": [
+  "#AA151B",
+  "#F1BF00"
+ ],
+ "wbc_tha_1939.png": [
+  "#A51931",
+  "#2D2A4A"
+ ],
+ "wbc_idn_1928.png": [
+  "#B3202A",
+  "#F3E6CF"
+ ],
  "wbc_esp_1931.png": [
   "#C60B1E",
   "#5B2A86"
@@ -1258,6 +1270,18 @@
  "wbc_hkg_1904.png": [
   "#1F6B4A",
   "#FFFFFF"
+ ],
+ "wbc_sui_1928.png": [
+  "#DA291C",
+  "#FFFFFF"
+ ],
+ "wbc_col_1928.png": [
+  "#F4C20D",
+  "#003087"
+ ],
+ "wbc_crc_1944.png": [
+  "#002B7F",
+  "#CE1126"
  ],
  "allstar_1900.png": [
   "#22252B",
@@ -2447,5 +2471,13 @@
  "classic_1936.png": [
   "#16263F",
   "#F2A93B"
+ ],
+ "classic_1940.png": [
+  "#1D4E89",
+  "#C8322B"
+ ],
+ "classic_1944.png": [
+  "#1B2A41",
+  "#B9C2C9"
  ]
 }
