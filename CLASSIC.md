@@ -34,7 +34,7 @@ flag of their own. Check each flag and its dates before drawing it.
   Germany rule below. It also serves 1936 and 1940. Mussolini fell in July 1943, so check what the 1944 team should wear; the republic's crest comes in 1946.
 - **Germany in the Nazi years** (Sonny: it is history, so do not leave it off). The Classics of 1936, 1940 and 1944 fall under the regime,
   and the crest shows its real emblem, swastika included. Keep it a record, not a decoration: used only for those
-  years, never as the country's main crest or on general pages and lists, and its page and `about` note say plainly
+  years, never as the country's main crest or on general pages and lists (Germany's own crest history shows it beside its note: Sonny, December 2026), and its page and `about` note say plainly
   what the regime was and did, including the exclusion of Jewish players and clubs.
 - **German and Austrian clubs, 1933-45**: Berlin's 1934 logo is plain, with the expulsion of Jewish members told in its
   note (clubs began it in spring 1933; real club badges carried the swastika later, Bayern's from 1938). Vienna's 1938 alternate and
