@@ -197,6 +197,9 @@ From `data/renames.json`: rare, and never the classic clubs.
 | 1919 | Vienna Waltz | the Habsburg monarchy fell in November 1918 and Austria became a republic |
 | 1924 | Leningrad Horsemen | the city was renamed for Lenin days after his death in January 1924 |
 | 1930 | Istanbul Janissaries | the city's name became Istanbul abroad too in 1930 |
+| 1938 | Ciudad Trujillo Tigres | the dictator Rafael Trujillo had the capital named after himself in January 1936; the club follows two seasons later |
 | 1954 | Cincinnati Redlegs | the Red Scare: nobody wanted to be called a Red |
 | 1959 | Cincinnati Reds | the scare passed and the old name came back |
+| 1962 | Santo Domingo Tigres | Trujillo was killed in May 1961 and the city took its old name back that November |
+| 1977 | Ho Chi Minh City Rivermen | the government of the reunified Vietnam renamed the city in July 1976 |
 | 1992 | St. Petersburg Horsemen | in 1991 the city voted to take its old name back as the Soviet Union came apart |

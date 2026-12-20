@@ -43,6 +43,7 @@ flag of their own. Check each flag and its dates before drawing it.
   Hamburg once it has joined (1907).
 - Austria has no team from the 1938 annexation to 1945, nor Czechoslovakia from its breakup and occupation in 1939 to 1945 (Sonny,
   December 2026; `OUT` in `classic.js`), so both miss 1940 and 1944.
+  Occupied countries still play in 1944, and no country is barred for its politics, South Africa included (Sonny, December 2026).
 
 ## On the site
 
