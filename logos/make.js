@@ -3570,6 +3570,7 @@ Object.assign(LOGOS, require('./allstars.js')({ star, baseball, SERIF, SANS }));
 Object.assign(LOGOS, require('./clubs.js')({ ring, star, baseball, SERIF, SANS }));
 Object.assign(LOGOS, require('./redesigns.js')({ star, baseball, SERIF, SANS }));
 Object.assign(LOGOS, require('./crests.js')(LOGOS, { ring, star, baseball, SERIF, SANS }));
+Object.assign(LOGOS, require('./war.js')(LOGOS, { star, baseball, SERIF, SANS }));
 Object.assign(LOGOS, require('./classics.js')({ baseball, SERIF, SANS }));
 
 async function main() {
