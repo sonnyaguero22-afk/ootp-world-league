@@ -20,7 +20,7 @@ for (const [id, p] of Object.entries(D.players)) {
   if (vol) p.pos == 1 ? c.s.push(27 * war / (vol + 300)) : c.h.push([p.pos, 4.2 * war / (vol + 200)]);
 }
 // Countries with no team in some years (CLASSIC.md): Austria from its annexation in 1938 until 1945.
-const OUT = { AUT: [1938, 1945] }, plays = c => !OUT[c.abbr] || Y < OUT[c.abbr][0] || Y >= OUT[c.abbr][1];
+const OUT = { AUT: [1938, 1945], CZE: [1939, 1945] }, plays = c => !OUT[c.abbr] || Y < OUT[c.abbr][0] || Y >= OUT[c.abbr][1];
 const field = Object.values(C).filter(c => c.n >= 20 && c.P >= 5 && plays(c)).map(c => {
   const h = c.h.sort((a, b) => b[1] - a[1]), s = c.s.sort((a, b) => b - a).slice(0, 4);
   let w = 0;

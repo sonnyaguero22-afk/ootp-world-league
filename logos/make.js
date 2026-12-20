@@ -289,6 +289,36 @@ const LOGOS = {
     <text x="250" y="414" ${SANS} font-size="28" fill="#fff" text-anchor="middle" letter-spacing="10">BCN</text>`;
   } },
 
+  // Spain under the Republic and Franco (Sonny, December 2026): what politics did to the clubs' own badges, no war symbols.
+  // Both clubs go back to the original afterwards (reverts in data/rebrands.json: Madrid 1941, Barcelona 1949).
+  'madrid_blancos_1931.png': { colors: ['#FFFFFF', '#3D1F7A'],
+    about: "The crown came off in 1931, when King Alfonso XIII left Spain and the Second Republic was proclaimed. Real Madrid lost its royal title and crown the same way. A mulberry band, the color of Castile, crosses the badge in its place. The crown returned in 1941, under Franco's dictatorship.",
+    svg: () => {
+    const PU = '#3D1F7A', G = '#D4AF37', MB = '#8E4585';
+    return `<circle cx="250" cy="250" r="226" fill="${G}"/><circle cx="250" cy="250" r="217" fill="${PU}"/><circle cx="250" cy="250" r="157" fill="#fff"/>
+    <clipPath id="mb31"><circle cx="250" cy="250" r="157"/></clipPath><g clip-path="url(#mb31)"><path d="M60,134 L134,60 L440,366 L366,440 Z" fill="${MB}"/></g>
+    <circle cx="250" cy="250" r="157" fill="none" stroke="${G}" stroke-width="7"/>
+    ${ring('MADRID', 164, { cy: 250, size: 42, spacing: 14, bottom: true })}
+    ${star(63, 250, 13, G)}${star(437, 250, 13, G)}
+    <text x="250" y="286" ${SERIF} font-size="120" fill="${PU}" stroke="#fff" stroke-width="12" paint-order="stroke" text-anchor="middle" letter-spacing="-4">MB</text>
+    <text x="250" y="336" ${SANS} font-size="27" fill="${PU}" stroke="#fff" stroke-width="8" paint-order="stroke" text-anchor="middle" letter-spacing="6">1871</text>`;
+  } },
+
+  'barcelona_blaugrana_1940.png': { colors: ['#004D98', '#A50044'],
+    about: "Two of the four red bars of the Senyera are gone. After the Civil War, Franco's dictatorship suppressed the Catalan language and flag, and FC Barcelona had to put its name into Spanish and cut the bars on its crest from four to two. The four bars came back in 1949, for that club's 50th anniversary.",
+    svg: () => {
+    const BL = '#004D98', GA = '#A50044', G = '#EDBB00', RD = '#DA121A';
+    const stripes = Array.from({ length: 7 }, (_, i) => `<rect x="${90 + i * 320 / 7}" y="150" width="${320 / 7 + 0.5}" height="310" fill="${i % 2 ? GA : BL}"/>`).join('');
+    const pales = [0, 1].map(i => `<rect x="${90 + (2 * i + 1) * 64}" y="50" width="64" height="100" fill="${RD}"/>`).join('');
+    return `<path d="${SHIELD}" fill="${G}" ${shieldAt(1.06)}/>
+    <clipPath id="bc40"><path d="${SHIELD}"/></clipPath>
+    <g clip-path="url(#bc40)"><rect x="90" y="50" width="320" height="100" fill="${G}"/>${pales}${stripes}</g>
+    <rect x="90" y="146" width="320" height="8" fill="${G}"/>
+    <circle cx="250" cy="282" r="74" fill="${G}"/>
+    ${baseball(250, 282, 64, '#fff')}
+    <text x="250" y="414" ${SANS} font-size="28" fill="#fff" text-anchor="middle" letter-spacing="10">BCN</text>`;
+  } },
+
   // Sevilla Naranjas: a Seville orange stitched like a baseball.
   'sevilla_naranjas.png': { colors: ['#F28C00', '#1E6B3A'],
     about: "A Seville orange, stitched like a baseball. Bitter orange trees line the streets of Seville, and their fruit is the one used in marmalade.",

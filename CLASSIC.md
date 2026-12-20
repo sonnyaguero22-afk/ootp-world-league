@@ -23,6 +23,11 @@ flag of their own. Check each flag and its dates before drawing it.
 - **Timeline**: `data/classic-crests.json` lists each country's crests by year, with the name it plays under (Gold Coast, then Ghana in 1957;
   Siam, then Thailand in 1939). Drawn in `logos/nations.js` as `logos/png/wbc_<abbr>_<year>.png`; 37 are drawn for 1904 (December 2026), the whole 1904 field among them.
   Draw the next ones before the Classic that needs them: the United States, Venezuela, Nicaragua, Australia, Panama and the Philippines change by 1908.
+- **History first** (Sonny, December 2026): the 20 to 36 year redesigns only fill the gaps between real changes. A real change of flag, regime or name sets the date and the look, checked against a source. Open:
+  - Italy 1932 leaves the Fascist badges off, and says so. Check what Italian national teams wore under Mussolini (1922 to 1943) and redraw it under the Germany rule below.
+  - Japan 1936 is a torii, with nothing of the empire. Check what its teams wore before the war, for the Classics of 1936, 1940 and 1944.
+  - Past crests and logos may be redrawn to fix this (Sonny, December 2026).
+  - Russia has no timeline: it needs the Soviet flag and its changes if it ever qualifies.
 - **Germany in the Nazi years** (Sonny: it is history, so do not leave it off). The Classics of 1936, 1940 and 1944 fall under the regime,
   and the crest shows its real emblem, swastika included. Keep it a record, not a decoration: used only for those
   years, never as the country's main crest or on general pages and lists, and its page and `about` note say plainly
@@ -32,7 +37,8 @@ flag of their own. Check each flag and its dates before drawing it.
   Munich's 1933 alternate can show what the regime imposed on clubs, under the same rule. Look up what real clubs wore first.
   Berlin and Vienna get a 1946 redesign (in `data/rebrands.json`); Munich has one in 1948. Check
   Hamburg once it has joined (1907).
-- Austria has no team from the 1938 annexation to 1945 (`OUT` in `classic.js`), so it misses 1940 and 1944.
+- Austria has no team from the 1938 annexation to 1945, nor Czechoslovakia from its breakup and occupation in 1939 to 1945 (Sonny,
+  December 2026; `OUT` in `classic.js`), so both miss 1940 and 1944.
 
 ## On the site
 
