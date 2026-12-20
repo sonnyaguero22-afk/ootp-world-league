@@ -160,6 +160,8 @@ Generated from `data/expansion-plan.json` by `node expansion.js` (edit the JSON,
 | 1950 | Liverpool Liverbirds (LIV) | Atlantic Europe | Wavertree Stadium, 27,500: built by the city next to the Mystery, the park an anonymous donor gave Liverpool in 1895; trains to Lime Street slow down behind the right-field wall so passengers can see the score | St. Helens Glassmakers | Chester Centurions | Southport Sandgrounders |
 | 1952 | Oakland Acorns (OAK) | Pacific | Lake Merritt Stadium, 27,000: a block from Lake Merritt, so geese from the bird refuge land in the outfield between innings; the bay air turns heavy after dark and holds up fly balls | Modesto Almonds | Vallejo Navy Yarders | Napa Orchardmen |
 | 1952 | Casablanca Atlas (CSB) | Africa | Stade d'Anfa, 26,500: whitewashed like the rest of the city, with a wall of dark green tiles in center so batters can see the ball; the Atlantic wind blows in from right, where the tall wall is | Rabat Storks | Marrakech Storytellers | Fez Tanners |
+| 1953 | Guatemala City Quetzales (GUA) | Caribbean | Estadio La Aurora, 26,000: built beside the old aqueduct at 4,900 feet, with the volcanoes in view past left field; the thin air carries fly balls, so the fences stand deeper than in other new parks | Quetzaltenango Marimberos | Escuintla Cañeros | Huehuetenango Cardamomeros |
+| 1953 | Tel Aviv Sabras (TLV) | Mediterranean | Yarkon Stadium, 25,500: white concrete with rounded corners, like the apartment houses around it, on the bank of the Yarkon River; the afternoon sea breeze blows in from left and knocks down fly balls | Haifa Breakwaters | Jerusalem Lamplighters | Beersheba Nomads |
 
 ## The 1969 realignment
 

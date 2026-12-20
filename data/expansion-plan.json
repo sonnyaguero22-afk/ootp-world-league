@@ -3656,7 +3656,59 @@
      "div": 8,
      "divFrom1969": 7,
      "park": "municipal stadium",
-     "added": "240-club plan"
+     "added": "240-club plan",
+     "abbr": "GUA",
+     "logo": "guatemala_city_quetzales.png",
+     "colors": [
+      "#00704A",
+      "#C8102E",
+      "#FFFFFF",
+      "#00704A"
+     ],
+     "ootp": {
+      "nation": 80,
+      "cityId": 26910
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Quetzaltenango",
+       "nick": "Marimberos"
+      },
+      {
+       "level": "AA",
+       "city": "Escuintla",
+       "nick": "Cañeros"
+      },
+      {
+       "level": "A",
+       "city": "Huehuetenango",
+       "nick": "Cardamomeros"
+      }
+     ],
+     "firstPark": {
+      "park": "Estadio La Aurora",
+      "capacity": 26000,
+      "lines": [
+       335,
+       375,
+       395,
+       420,
+       395,
+       375,
+       335
+      ],
+      "walls": [
+       10,
+       10,
+       8,
+       8,
+       8,
+       10,
+       10
+      ],
+      "quirk": "built beside the old aqueduct at 4,900 feet, with the volcanoes in view past left field; the thin air carries fly balls, so the fences stand deeper than in other new parks"
+     }
     },
     {
      "city": "Tel Aviv",
@@ -3666,7 +3718,59 @@
      "div": 3,
      "divFrom1969": 3,
      "park": "municipal stadium",
-     "added": "240-club plan"
+     "added": "240-club plan",
+     "abbr": "TLV",
+     "logo": "tel_aviv_sabras.png",
+     "colors": [
+      "#1F5FA8",
+      "#E8743B",
+      "#FFFFFF",
+      "#1F5FA8"
+     ],
+     "ootp": {
+      "nation": 94,
+      "cityId": 79024
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Haifa",
+       "nick": "Breakwaters"
+      },
+      {
+       "level": "AA",
+       "city": "Jerusalem",
+       "nick": "Lamplighters"
+      },
+      {
+       "level": "A",
+       "city": "Beersheba",
+       "nick": "Nomads"
+      }
+     ],
+     "firstPark": {
+      "park": "Yarkon Stadium",
+      "capacity": 25500,
+      "lines": [
+       325,
+       360,
+       380,
+       405,
+       390,
+       370,
+       345
+      ],
+      "walls": [
+       12,
+       12,
+       8,
+       8,
+       8,
+       8,
+       8
+      ],
+      "quirk": "white concrete with rounded corners, like the apartment houses around it, on the bank of the Yarkon River; the afternoon sea breeze blows in from left and knocks down fly balls"
+     }
     }
    ]
   },
