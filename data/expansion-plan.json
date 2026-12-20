@@ -3397,7 +3397,59 @@
      "sub": 0,
      "div": 7,
      "divFrom1969": 6,
-     "park": "municipal stadium"
+     "park": "municipal stadium",
+     "abbr": "MID",
+     "logo": "merida_henequeneros.png",
+     "colors": [
+      "#A8402E",
+      "#E8D5A3",
+      "#FFFFFF",
+      "#A8402E"
+     ],
+     "ootp": {
+      "nation": 124,
+      "cityId": 46081
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Campeche",
+       "nick": "Baluartes"
+      },
+      {
+       "level": "AA",
+       "city": "Valladolid",
+       "nick": "Cenotes"
+      },
+      {
+       "level": "A",
+       "city": "Progreso",
+       "nick": "Muelleros"
+      }
+     ],
+     "firstPark": {
+      "park": "Estadio Itzimná",
+      "capacity": 26000,
+      "lines": [
+       330,
+       370,
+       385,
+       405,
+       385,
+       365,
+       335
+      ],
+      "walls": [
+       12,
+       12,
+       10,
+       8,
+       8,
+       8,
+       8
+      ],
+      "quirk": "cut out of flat limestone with barely any soil, so ground balls come off it fast; games start at dusk because of the heat, and fields of henequen run on past the outfield wall"
+     }
     },
     {
      "city": "Liverpool",
@@ -3407,7 +3459,59 @@
      "div": 1,
      "divFrom1969": 1,
      "park": "municipal stadium",
-     "note": "derby with Manchester"
+     "note": "derby with Manchester",
+     "abbr": "LIV",
+     "logo": "liverpool_liverbirds.png",
+     "colors": [
+      "#B3122A",
+      "#5BA897",
+      "#FFFFFF",
+      "#B3122A"
+     ],
+     "ootp": {
+      "nation": 61,
+      "cityId": 45882
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "St. Helens",
+       "nick": "Glassmakers"
+      },
+      {
+       "level": "AA",
+       "city": "Chester",
+       "nick": "Centurions"
+      },
+      {
+       "level": "A",
+       "city": "Southport",
+       "nick": "Sandgrounders"
+      }
+     ],
+     "firstPark": {
+      "park": "Wavertree Stadium",
+      "capacity": 27500,
+      "lines": [
+       345,
+       370,
+       385,
+       410,
+       380,
+       360,
+       330
+      ],
+      "walls": [
+       10,
+       10,
+       8,
+       8,
+       8,
+       12,
+       12
+      ],
+      "quirk": "built by the city next to the Mystery, the park an anonymous donor gave Liverpool in 1895; trains to Lime Street slow down behind the right-field wall so passengers can see the score"
+     }
     }
    ]
   },

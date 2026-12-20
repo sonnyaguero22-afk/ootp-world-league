@@ -156,6 +156,8 @@ Generated from `data/expansion-plan.json` by `node expansion.js` (edit the JSON,
 | 1948 | Nagoya Shachi (NAG) | Japan | Atsuta Kyujo, 26,000: beside the old woods of Atsuta Shrine, where home runs to left disappear among the camphor trees; two gold shachi ride the roof of the stand, as they do on the castle | Gifu Cormorants | Toyohashi Fireworks | Okazaki Stonemasons |
 | 1949 | Edmonton Klondikers (EDM) | Pacific | Rossdale Field, 23,500: on the river flats below the high bank of the North Saskatchewan, the northernmost park in the league, where the June sky is still light in the ninth inning; people watch for free from the top of the bank behind left field | Red Deer Ranchers | Lethbridge Chinooks | Medicine Hat Gaslighters |
 | 1949 | Tehran Simurghs (THR) | Arabia | Amjadieh Ground, 25,500: nearly 1,200 meters up, where a fly ball carries, with the snow of the Alborz over the outfield wall and a row of plane trees along the third-base side | Isfahan Tilemakers | Qazvin Calligraphers | Kashan Rosewater |
+| 1950 | Mérida Henequeneros (MID) | Mexico | Estadio Itzimná, 26,000: cut out of flat limestone with barely any soil, so ground balls come off it fast; games start at dusk because of the heat, and fields of henequen run on past the outfield wall | Campeche Baluartes | Valladolid Cenotes | Progreso Muelleros |
+| 1950 | Liverpool Liverbirds (LIV) | Atlantic Europe | Wavertree Stadium, 27,500: built by the city next to the Mystery, the park an anonymous donor gave Liverpool in 1895; trains to Lime Street slow down behind the right-field wall so passengers can see the score | St. Helens Glassmakers | Chester Centurions | Southport Sandgrounders |
 
 ## The 1969 realignment
 
