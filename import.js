@@ -176,10 +176,11 @@ pitRows.filter(r => sbl.has(r.player_id) && n(r.outs) + n(r.g) > 0).forEach(r =>
     n(r.g), n(r.gs), n(r.w), n(r.l), n(r.s), n(r.outs), n(r.ha), n(r.r), n(r.er), n(r.bb), n(r.k), n(r.hra), n(r.cg), n(r.sho), Math.round(n(r.war) * 10) / 10]);
 });
 // Main position each season, from fielding games.
+// By player, then season: looking one player up must not scan everyone's seasons (that took 25 minutes by 1935).
 const fld = {};
 read('players_career_fielding_stats', r => r.league_id === LEAGUE && sbl.has(r.player_id)).forEach(r => {
-  const k = r.player_id + '-' + r.year, g = n(r.g);
-  if (!fld[k] || g > fld[k][1]) fld[k] = [n(r.position), g];
+  const f = fld[r.player_id] ||= {}, g = n(r.g);
+  if (!f[r.year] || g > f[r.year][1]) f[r.year] = [n(r.position), g];
 });
 
 // Current and potential ratings (OOTP's 20-80 scale) for active players, for Players to Watch.
@@ -190,7 +191,7 @@ const players = {};
 read('players', r => sbl.has(r.player_id)).forEach(p => {
   cityIds.add(p.city_of_birth_id);
   const pos = {};
-  Object.keys(fld).filter(k => k.startsWith(p.player_id + '-')).forEach(k => { pos[k.split('-')[1]] = fld[k][0]; });
+  Object.entries(fld[p.player_id] || {}).forEach(([y, f]) => { pos[y] = f[0]; });
   players[p.player_id] = {
     // Spawns from Sonny's name list carry the whole name as their last name, after a first name OOTP adds; show just the name.
     ...(NAMED.has(+p.player_id) ? { n: p.last_name.trim(), ootp: (p.first_name + ' ' + p.last_name).trim() } : { n: (p.first_name + ' ' + p.last_name).trim() }), nick: p.nick_name || undefined, born: p.date_of_birth, city: n(p.city_of_birth_id),

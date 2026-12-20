@@ -2,7 +2,8 @@
 
 Every season Y from 1901 on is played on our own schedule, with the length and division share in
 `data/expansion-plan.json`: 140 games from 1901, 154 from 1904, 126 in 1918 and 1919, 154 from 1920, 162 from 1961.
-Do this after Y's offseason is entered and saved (January 15), before simming Y.
+Do this after Y's offseason is entered and saved (January 15), before simming Y. In a quiet year both happen in one stop on
+January 20 (21 in leap years), with one save: see "Two kinds of offseason" in `AUTOPILOT.md`.
 
 **1902 only, first:** if `autopilot/CLASSIC-TEST.md` says PENDING, follow it now (on a copy of the save), then come back here.
 

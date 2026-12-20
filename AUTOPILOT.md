@@ -29,6 +29,21 @@ the offseason before it:
 
 `node offseason.js 1890` prints one season's list.
 
+## Two kinds of offseason (December 2026, to make seasons faster)
+
+Timed on 1935: 25 minutes of simming, 6 of entering changes. The import on GitHub took 25 more until `import.js` was fixed
+(under a minute since), which every Classic year had to wait for.
+
+- **Quiet year** (no expansion clubs, no Classic): one stop and one save. Sim straight to the day the SBL's preseason begins
+  (January 20, or 21 in leap years) and do everything there: renames, parks, logos, games per team, schedule, All-Star host.
+  Not yet tried in one stop: the first time, read back the parks and the host before saving.
+- **Expansion or Classic year**: stop on January 15 first for the wizard, as before, then on January 20 or 21 for the rest.
+- While a season sims, get the next one ready: its schedule file, park list, host and logos. Nothing is worked out with the
+  game standing still.
+- Start the upload and the season checks in the background as soon as the sim stops, and enter changes meanwhile.
+- After each season run `autopilot/local/scripts/phases.js`, which splits the sim into spring, the gap before Opening Day,
+  games, offseason and dump. Change one game setting at a time, on a copy of the save first, and keep it only if the time falls.
+
 ## The schedule for each season
 
 From 1901 every season is played on our own schedule, with the planned season length and division games:
@@ -58,12 +73,12 @@ settings, working in this repo's folder:
 > Start with `git pull`.
 >
 > The loop, for each season Y:
-> 1. Sim OOTP to January 15 of Y (Play, sim to a date). The yearly dump of Y-1 is written on December 31 on the way.
+> 1. Sim OOTP to January 15 of Y, or in a quiet year straight to January 20 or 21 (Play, sim to a date). The yearly dump of Y-1 is written on December 31 on the way.
 > 2. Make the changes listed for Y in autopilot/offseason.json: any club's new name, each park's name and capacity (Commissioner Mode,
 >    the club's ballpark), and copy each logo file over the club's logo in the save's team logo folder. If Y has an
 >    `era` entry, change the listed modifiers in the SBL's league setup.
 > 3. Save the game, write the season's log entry, and run `.\upload-dump.ps1` (it's fine if it says nothing new).
-> 4. Import and check Y's schedule as autopilot/SCHEDULE.md says, and save.
+> 4. Import and check Y's schedule as autopilot/SCHEDULE.md says, and save (in a quiet year, before step 3's single save).
 > 5. Go on to Y+1.
 >
 > The first time, find where OOTP edits a ballpark and where the save keeps team logos (look for the current
