@@ -461,7 +461,7 @@
 1900,
 1918,
 1930,
-1945,
+1947,
 1963,
 1977,
 1990,
@@ -1186,7 +1186,8 @@
 "kind": "steady",
 "logos": [
 1910,
-1940,
+1941,
+1946,
 1978,
 2010
 ],
@@ -1317,6 +1318,8 @@
 1893,
 1905,
 1925,
+1941,
+1946,
 1947,
 1969,
 1981,
@@ -1331,7 +1334,9 @@
 2015,
 2030
 ],
-"reverts": {}
+"reverts": {
+"1946": 1925
+}
 },
 "71": {
 "kind": "steady",
@@ -1539,6 +1544,8 @@
 "logos": [
 1894,
 1927,
+1941,
+1946,
 1951,
 1988,
 2026
@@ -1550,6 +1557,7 @@
 2006
 ],
 "reverts": {
+"1946": 1927,
 "1951": 0
 }
 },
@@ -1688,6 +1696,8 @@
 "logos": [
 1900,
 1931,
+1941,
+1946,
 1966,
 1994,
 2023
@@ -1699,7 +1709,9 @@
 1998,
 2026
 ],
-"reverts": {}
+"reverts": {
+"1946": 1931
+}
 },
 "90": {
 "kind": "steady",
@@ -1779,6 +1791,8 @@
 "logos": [
 1901,
 1937,
+1941,
+1946,
 1966,
 1988
 ],
@@ -1787,7 +1801,9 @@
 1962,
 2002
 ],
-"reverts": {}
+"reverts": {
+"1946": 1937
+}
 },
 "95": {
 "kind": "steady",
@@ -1913,6 +1929,39 @@
 "reverts": {},
 "keeps": {
 "1914": 0
+}
+},
+"442": {
+"kind": "steady",
+"logos": [
+1941,
+1946
+],
+"alts": [],
+"reverts": {
+"1946": 0
+}
+},
+"568": {
+"kind": "steady",
+"logos": [
+1941,
+1946
+],
+"alts": [],
+"reverts": {
+"1946": 0
+}
+},
+"653": {
+"kind": "steady",
+"logos": [
+1941,
+1946
+],
+"alts": [],
+"reverts": {
+"1946": 0
 }
 },
 "_how": "Each club's logo schedule (seeded, fixed). kind: classic clubs (the Yankees, Red Sox, Madrid...) keep a mark for 50 to 110 years, steady ones 22 to 45, restless ones 10 to 22. logos: years a new primary logo arrives (logos/png/<logo>_<year>.png); alts: years a new alternate mark arrives, such as a cap insignia or sleeve patch (logos/png/<logo>_alt_<year>.png). Drawn when the league reaches the year, in the club's regional style. Site only; OOTP keeps the original. reverts: {year: earlier year (0 = the original)}: that year the club goes back to an older logo instead of drawing a new one. keeps: {year: earlier year (0 = the original)}: the logo a club replaced that year stays on as an alternate mark (the crest era of 1905 to 1915, logos/crests.js)."
