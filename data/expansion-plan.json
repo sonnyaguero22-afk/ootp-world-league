@@ -4046,7 +4046,59 @@
      "sub": 0,
      "div": 2,
      "divFrom1969": 4,
-     "park": "municipal stadium"
+     "park": "municipal stadium",
+     "abbr": "DEN",
+     "logo": "denver_grizzlies.png",
+     "colors": [
+      "#23395B",
+      "#C8963E",
+      "#FFFFFF",
+      "#23395B"
+     ],
+     "ootp": {
+      "nation": 206,
+      "cityId": 20170
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Colorado Springs",
+       "nick": "Cog Riders"
+      },
+      {
+       "level": "AA",
+       "city": "Pueblo",
+       "nick": "Steelworkers"
+      },
+      {
+       "level": "A",
+       "city": "Cheyenne",
+       "nick": "Bronc Busters"
+      }
+     ],
+     "firstPark": {
+      "park": "Cherry Creek Stadium",
+      "capacity": 27000,
+      "lines": [
+       345,
+       385,
+       405,
+       425,
+       405,
+       380,
+       340
+      ],
+      "walls": [
+       8,
+       8,
+       10,
+       10,
+       10,
+       8,
+       8
+      ],
+      "quirk": "a mile above the sea, with a row of seats painted purple at exactly 5,280 feet; the ball carries farther here than anywhere in the league, so the outfield is the biggest of the new parks"
+     }
     },
     {
      "city": "Copenhagen",
@@ -4055,7 +4107,59 @@
      "sub": 1,
      "div": 2,
      "divFrom1969": 2,
-     "park": "municipal stadium"
+     "park": "municipal stadium",
+     "abbr": "CPH",
+     "logo": "copenhagen_vikings.png",
+     "colors": [
+      "#B5121B",
+      "#1B2A49",
+      "#FFFFFF",
+      "#B5121B"
+     ],
+     "ootp": {
+      "nation": 53,
+      "cityId": 14982
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Aarhus",
+       "nick": "Cyclists"
+      },
+      {
+       "level": "AA",
+       "city": "Odense",
+       "nick": "Tall Tales"
+      },
+      {
+       "level": "A",
+       "city": "Aalborg",
+       "nick": "Herring Fishers"
+      }
+     ],
+     "firstPark": {
+      "park": "Fælled Stadion",
+      "capacity": 26000,
+      "lines": [
+       330,
+       365,
+       380,
+       400,
+       375,
+       355,
+       325
+      ],
+      "walls": [
+       8,
+       8,
+       8,
+       8,
+       12,
+       12,
+       12
+      ],
+      "quirk": "set in the old city common, with stands for four thousand bicycles by the gates; in June the twilight lasts so long that evening games start without the lights"
+     }
     }
    ]
   },

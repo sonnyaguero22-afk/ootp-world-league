@@ -166,6 +166,8 @@ Generated from `data/expansion-plan.json` by `node expansion.js` (edit the JSON,
 | 1954 | Kuala Lumpur Harimau (KUL) | Southeast Asia | Ampang Stadium, 26,000: built on leveled tin-mine ground, with an old mining pool behind left field that catches the longest home runs; the damp, heavy air holds up everything else | Ipoh Tin Miners | Malacca Spice Traders | Penang Trishaws |
 | 1955 | Calgary Broncs (CGY) | Pacific | Bow River Stadium, 25,500: 3,400 feet up on the river flats, where a chinook can warm an April night by thirty degrees between innings and blow hard toward right field, so right field is the deeper side | Saskatoon Berrypickers | Kamloops Log Drivers | Banff Hot Springers |
 | 1955 | Surabaya Sharks (SBY) | Southeast Asia | Stadion Wonokromo, 26,500: next door to the city zoo, whose gibbons call through the early innings; the outfield drains into a canal behind right field, so the grass there is always slow | Malang Apple Growers | Madiun Locomotives | Banyuwangi Volcanoes |
+| 1956 | Denver Grizzlies (DEN) | Heartland | Cherry Creek Stadium, 27,000: a mile above the sea, with a row of seats painted purple at exactly 5,280 feet; the ball carries farther here than anywhere in the league, so the outfield is the biggest of the new parks | Colorado Springs Cog Riders | Pueblo Steelworkers | Cheyenne Bronc Busters |
+| 1956 | Copenhagen Vikings (CPH) | Central Europe | Fælled Stadion, 26,000: set in the old city common, with stands for four thousand bicycles by the gates; in June the twilight lasts so long that evening games start without the lights | Aarhus Cyclists | Odense Tall Tales | Aalborg Herring Fishers |
 
 ## The 1969 realignment
 
