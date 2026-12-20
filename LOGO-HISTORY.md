@@ -77,6 +77,17 @@ Munich.
 Countries looked at with nothing of this kind found so far: Australia, New Zealand, Canada (new flag 1965), Switzerland, Sweden, Mexico,
 Colombia, Venezuela, Puerto Rico, England and Scotland. Ireland's change was 1922. Look again when drawing.
 
+## Drawn for 1947 to 1956 (December 2026)
+
+Club redesigns are in `logos/fifties.js`, crests in `logos/nations.js`. Dates set by a source:
+
+- **North Korea:** its flag was raised in July 1948, after that spring's Classic, so the new crest is dated 1949 (not drawn yet). Pyongyang's 1948 logo is a plain flag and star, kept as a record.
+- **Puerto Rico:** the flag became official in July 1952, so the new crest is dated 1953 (not drawn yet).
+- **Japan:** a cherry blossom in 1948, when the red sun still needed permission on most days; the red sun again in 1952 (free to fly from January 1949).
+- **Germany 1948:** no national symbol, as it had no flag or government. The 1949 crest of the Federal Republic is not drawn yet.
+- **Indonesia 1945:** no Garuda, which is the emblem only from 1950.
+- **Prague 1955:** the Communist years, when Slavia became Dynamo and Sparta became Spartak (1953).
+
 ## Decided by Sonny (December 2026)
 
 - **1944 Classic:** occupied countries (the Netherlands, Greece, France, China, the Philippines and others) play. Only Austria and
