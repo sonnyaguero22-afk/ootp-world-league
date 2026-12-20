@@ -1,5 +1,11 @@
 {
   "teams": {
+    "652": {
+      "logo": "santiago_cibaenos.png"
+    },
+    "661": {
+      "logo": "bogota_libertadores.png"
+    },
     "96": {
       "logo": "vienna_emperors.png"
     },
