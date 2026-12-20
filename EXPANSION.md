@@ -162,6 +162,8 @@ Generated from `data/expansion-plan.json` by `node expansion.js` (edit the JSON,
 | 1952 | Casablanca Atlas (CSB) | Africa | Stade d'Anfa, 26,500: whitewashed like the rest of the city, with a wall of dark green tiles in center so batters can see the ball; the Atlantic wind blows in from right, where the tall wall is | Rabat Storks | Marrakech Storytellers | Fez Tanners |
 | 1953 | Guatemala City Quetzales (GUA) | Caribbean | Estadio La Aurora, 26,000: built beside the old aqueduct at 4,900 feet, with the volcanoes in view past left field; the thin air carries fly balls, so the fences stand deeper than in other new parks | Quetzaltenango Marimberos | Escuintla Cañeros | Huehuetenango Cardamomeros |
 | 1953 | Tel Aviv Sabras (TLV) | Mediterranean | Yarkon Stadium, 25,500: white concrete with rounded corners, like the apartment houses around it, on the bank of the Yarkon River; the afternoon sea breeze blows in from left and knocks down fly balls | Haifa Breakwaters | Jerusalem Lamplighters | Beersheba Nomads |
+| 1954 | San José Cafetaleros (SJO) | Caribbean | Estadio La Sabana, 25,000: on the big meadow at the west end of the city, 3,800 feet up among the coffee hills; most afternoons from May on bring rain, so games start at eleven in the morning | Puntarenas Mangueros | Limón Estibadores | Alajuela Carreteros |
+| 1954 | Kuala Lumpur Harimau (KUL) | Southeast Asia | Ampang Stadium, 26,000: built on leveled tin-mine ground, with an old mining pool behind left field that catches the longest home runs; the damp, heavy air holds up everything else | Ipoh Tin Miners | Malacca Spice Traders | Penang Trishaws |
 
 ## The 1969 realignment
 

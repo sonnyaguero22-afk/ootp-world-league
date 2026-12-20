@@ -3788,7 +3788,59 @@
      "park": "municipal stadium",
      "note": "the coffee capital; Costa Rica sews the major leagues' baseballs",
      "added": "swap, December 2026",
-     "replaced": "Ponce Caciques"
+     "replaced": "Ponce Caciques",
+     "abbr": "SJO",
+     "logo": "san_josé_cafetaleros.png",
+     "colors": [
+      "#4B2A1C",
+      "#D9343B",
+      "#FFFFFF",
+      "#4B2A1C"
+     ],
+     "ootp": {
+      "nation": 47,
+      "cityId": 70174
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Puntarenas",
+       "nick": "Mangueros"
+      },
+      {
+       "level": "AA",
+       "city": "Limón",
+       "nick": "Estibadores"
+      },
+      {
+       "level": "A",
+       "city": "Alajuela",
+       "nick": "Carreteros"
+      }
+     ],
+     "firstPark": {
+      "park": "Estadio La Sabana",
+      "capacity": 25000,
+      "lines": [
+       340,
+       370,
+       390,
+       415,
+       385,
+       360,
+       330
+      ],
+      "walls": [
+       8,
+       8,
+       8,
+       8,
+       12,
+       12,
+       12
+      ],
+      "quirk": "on the big meadow at the west end of the city, 3,800 feet up among the coffee hills; most afternoons from May on bring rain, so games start at eleven in the morning"
+     }
     },
     {
      "city": "Kuala Lumpur",
@@ -3797,7 +3849,59 @@
      "sub": 1,
      "div": 6,
      "divFrom1969": 6,
-     "park": "municipal stadium"
+     "park": "municipal stadium",
+     "abbr": "KUL",
+     "logo": "kuala_lumpur_harimau.png",
+     "colors": [
+      "#F28C1B",
+      "#1A1A1A",
+      "#FFFFFF",
+      "#F28C1B"
+     ],
+     "ootp": {
+      "nation": 116,
+      "cityId": 40245
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Ipoh",
+       "nick": "Tin Miners"
+      },
+      {
+       "level": "AA",
+       "city": "Malacca",
+       "nick": "Spice Traders"
+      },
+      {
+       "level": "A",
+       "city": "Penang",
+       "nick": "Trishaws"
+      }
+     ],
+     "firstPark": {
+      "park": "Ampang Stadium",
+      "capacity": 26000,
+      "lines": [
+       320,
+       365,
+       390,
+       410,
+       380,
+       350,
+       325
+      ],
+      "walls": [
+       14,
+       10,
+       8,
+       8,
+       8,
+       8,
+       8
+      ],
+      "quirk": "built on leveled tin-mine ground, with an old mining pool behind left field that catches the longest home runs; the damp, heavy air holds up everything else"
+     }
     }
    ]
   },
