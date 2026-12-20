@@ -158,6 +158,8 @@ Generated from `data/expansion-plan.json` by `node expansion.js` (edit the JSON,
 | 1949 | Tehran Simurghs (THR) | Arabia | Amjadieh Ground, 25,500: nearly 1,200 meters up, where a fly ball carries, with the snow of the Alborz over the outfield wall and a row of plane trees along the third-base side | Isfahan Tilemakers | Qazvin Calligraphers | Kashan Rosewater |
 | 1950 | Mérida Henequeneros (MID) | Mexico | Estadio Itzimná, 26,000: cut out of flat limestone with barely any soil, so ground balls come off it fast; games start at dusk because of the heat, and fields of henequen run on past the outfield wall | Campeche Baluartes | Valladolid Cenotes | Progreso Muelleros |
 | 1950 | Liverpool Liverbirds (LIV) | Atlantic Europe | Wavertree Stadium, 27,500: built by the city next to the Mystery, the park an anonymous donor gave Liverpool in 1895; trains to Lime Street slow down behind the right-field wall so passengers can see the score | St. Helens Glassmakers | Chester Centurions | Southport Sandgrounders |
+| 1952 | Oakland Acorns (OAK) | Pacific | Lake Merritt Stadium, 27,000: a block from Lake Merritt, so geese from the bird refuge land in the outfield between innings; the bay air turns heavy after dark and holds up fly balls | Modesto Almonds | Vallejo Navy Yarders | Napa Orchardmen |
+| 1952 | Casablanca Atlas (CSB) | Africa | Stade d'Anfa, 26,500: whitewashed like the rest of the city, with a wall of dark green tiles in center so batters can see the ball; the Atlantic wind blows in from right, where the tall wall is | Rabat Storks | Marrakech Storytellers | Fez Tanners |
 
 ## The 1969 realignment
 

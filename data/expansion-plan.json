@@ -3527,7 +3527,59 @@
      "div": 6,
      "divFrom1969": 5,
      "park": "municipal stadium",
-     "note": "Bay Bridge derby with San Francisco"
+     "note": "Bay Bridge derby with San Francisco",
+     "abbr": "OAK",
+     "logo": "oakland_acorns.png",
+     "colors": [
+      "#5E3B1F",
+      "#9DBF3B",
+      "#FFFFFF",
+      "#5E3B1F"
+     ],
+     "ootp": {
+      "nation": 206,
+      "cityId": 56459
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Modesto",
+       "nick": "Almonds"
+      },
+      {
+       "level": "AA",
+       "city": "Vallejo",
+       "nick": "Navy Yarders"
+      },
+      {
+       "level": "A",
+       "city": "Napa",
+       "nick": "Orchardmen"
+      }
+     ],
+     "firstPark": {
+      "park": "Lake Merritt Stadium",
+      "capacity": 27000,
+      "lines": [
+       330,
+       365,
+       385,
+       400,
+       380,
+       365,
+       330
+      ],
+      "walls": [
+       8,
+       8,
+       10,
+       10,
+       10,
+       8,
+       8
+      ],
+      "quirk": "a block from Lake Merritt, so geese from the bird refuge land in the outfield between innings; the bay air turns heavy after dark and holds up fly balls"
+     }
     },
     {
      "city": "Casablanca",
@@ -3536,7 +3588,59 @@
      "sub": 1,
      "div": 7,
      "divFrom1969": 0,
-     "park": "municipal stadium"
+     "park": "municipal stadium",
+     "abbr": "CSB",
+     "logo": "casablanca_atlas.png",
+     "colors": [
+      "#C1272D",
+      "#006233",
+      "#FFFFFF",
+      "#C1272D"
+     ],
+     "ootp": {
+      "nation": 128,
+      "cityId": 17675
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Rabat",
+       "nick": "Storks"
+      },
+      {
+       "level": "AA",
+       "city": "Marrakech",
+       "nick": "Storytellers"
+      },
+      {
+       "level": "A",
+       "city": "Fez",
+       "nick": "Tanners"
+      }
+     ],
+     "firstPark": {
+      "park": "Stade d'Anfa",
+      "capacity": 26500,
+      "lines": [
+       340,
+       370,
+       380,
+       410,
+       385,
+       355,
+       320
+      ],
+      "walls": [
+       8,
+       8,
+       8,
+       8,
+       10,
+       14,
+       14
+      ],
+      "quirk": "whitewashed like the rest of the city, with a wall of dark green tiles in center so batters can see the ball; the Atlantic wind blows in from right, where the tall wall is"
+     }
     }
    ]
   },
