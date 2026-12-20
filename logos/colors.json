@@ -1636,6 +1636,10 @@
   "#1C7C8C",
   "#E0A13A"
  ],
+ "allstar_1955.png": [
+  "#1F6FA8",
+  "#F2B632"
+ ],
  "puebla_pericos.png": [
   "#0B7A3B",
   "#F4C20D"
@@ -1819,6 +1823,14 @@
  "kuala_lumpur_harimau.png": [
   "#F28C1B",
   "#1A1A1A"
+ ],
+ "calgary_broncs.png": [
+  "#A6192E",
+  "#C69C6D"
+ ],
+ "surabaya_sharks.png": [
+  "#0B6E6E",
+  "#A7B1B7"
  ],
  "charlotte_knights_1903.png": [
   "#00AFDB",
