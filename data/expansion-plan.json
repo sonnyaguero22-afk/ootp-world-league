@@ -3005,7 +3005,59 @@
      "sub": 0,
      "div": 9,
      "divFrom1969": 8,
-     "park": "concrete (lights from opening)"
+     "park": "concrete (lights from opening)",
+     "abbr": "BOG",
+     "logo": "bogota_libertadores.png",
+     "colors": [
+      "#E3A81E",
+      "#22305E",
+      "#FFFFFF",
+      "#E3A81E"
+     ],
+     "ootp": {
+      "nation": 44,
+      "cityId": 10334
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Zipaquirá",
+       "nick": "Salineros"
+      },
+      {
+       "level": "AA",
+       "city": "Tunja",
+       "nick": "Lanceros"
+      },
+      {
+       "level": "A",
+       "city": "Girardot",
+       "nick": "Bogas"
+      }
+     ],
+     "firstPark": {
+      "park": "Estadio de Teusaquillo",
+      "capacity": 23000,
+      "lines": [
+       340,
+       385,
+       415,
+       430,
+       415,
+       385,
+       340
+      ],
+      "walls": [
+       12,
+       12,
+       12,
+       12,
+       12,
+       12,
+       12
+      ],
+      "quirk": "at 2,600 meters, higher than any other park in the league, where the thin air carries every fly ball, so the fences stand deep and tall; Monserrate looks down from behind the stands and the afternoons are cold"
+     }
     },
     {
      "city": "Saigon",
@@ -3015,7 +3067,59 @@
      "div": 6,
      "divFrom1969": 6,
      "park": "concrete (lights from opening)",
-     "note": "Ho Chi Minh City from 1976"
+     "note": "Ho Chi Minh City from 1976",
+     "abbr": "SGN",
+     "logo": "saigon_rivermen.png",
+     "colors": [
+      "#9C2230",
+      "#58B5A0",
+      "#FFFFFF",
+      "#9C2230"
+     ],
+     "ootp": {
+      "nation": 211,
+      "cityId": 32090
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "My Tho",
+       "nick": "Railwaymen"
+      },
+      {
+       "level": "AA",
+       "city": "Bien Hoa",
+       "nick": "Kilnmen"
+      },
+      {
+       "level": "A",
+       "city": "Dalat",
+       "nick": "Pines"
+      }
+     ],
+     "firstPark": {
+      "park": "Thi Nghe Ground",
+      "capacity": 22800,
+      "lines": [
+       335,
+       370,
+       390,
+       405,
+       385,
+       360,
+       325
+      ],
+      "walls": [
+       8,
+       8,
+       8,
+       8,
+       8,
+       10,
+       12
+      ],
+      "quirk": "in a bend of the Thi Nghe canal, with sampans tied up behind the right-field wall; from May to November games start in the morning to beat the afternoon storm"
+     }
     }
    ]
   },
