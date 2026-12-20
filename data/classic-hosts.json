@@ -6,5 +6,6 @@
   "1924": ["Sydney", 12],
   "1928": ["Cape Town", 176],
   "1932": ["Los Angeles", 206],
+  "1936": ["Berlin", 74],
   "_how": "Host city of each World Baseball Classic, as set in OOTP when the tournament was added (its export leaves the host out): \"year\": [\"city\", OOTP nation id]."
 }

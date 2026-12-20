@@ -121,14 +121,21 @@ module.exports = ({ baseball, SERIF, SANS }) => {
         <path data-edge="" d="M8,318 H492 V392 H8 Z" fill="${R}" stroke="${D}" stroke-width="11" stroke-linejoin="round"/><path d="M22,331 H478 M22,379 H478" stroke="${Y}" stroke-width="3.5"/>${t('WORLD BASEBALL CLASSIC', 250, 366, 31, C, 434)}
         <path data-edge="" d="M150,392 H350 L330,462 H170 Z" fill="${N}" stroke="${D}" stroke-width="11" stroke-linejoin="round"/>${t('1932', 250, 444, 47, Y, 122)}`; } };
 
-  out['classic_1936.png'] = { colors: ['#17181C', '#74ACDF'],
-    about: 'Buenos Aires, the first host in South America, gave the world the tango, and in 1936 it was still mourning Carlos Gardel, its greatest singer, killed in a plane crash the June before. The emblem is a tango record on the turntable, with a baseball for its label and the sky blue and white of Argentina around it.',
-    svg: () => { const D = '#17181C', S = '#74ACDF', Y = '#F6B40E', C = '#FFF8E8', N = '#1D3F6E', G = '#9AA3AB', cx = 238, cy = 214;
+  out['classic_1936.png'] = { colors: ['#16263F', '#F2A93B'],
+    about: 'Berlin held the Classic in March 1936, five months before its Olympic Games. The emblem is the Funkturm, the steel radio tower that has stood over the city since 1926, with a baseball at its top sending the games out to the world. The Nazi regime ran both events to show itself off: signs barring Jews came down while the visitors were in town, and German clubs had already thrown out their Jewish members.',
+    svg: () => { const N = '#16263F', Y = '#F2A93B', C = '#FFF6E2', R = '#B8322A', S = '#B9C4CC', P = 'M30,388 V236 A220,220 0 0 1 470,236 V388 Z';
       const t = (s, x, y, size, fill, len) => `<text x="${x}" y="${y}" ${SERIF} font-size="${size}" fill="${fill}" text-anchor="middle" textLength="${len}" lengthAdjust="spacingAndGlyphs">${s}</text>`;
-      const arm = 'M448,70 L404,190 L338,244';
-      return `<circle data-edge="" cx="${cx}" cy="${cy}" r="206" fill="${D}" stroke="${K}" stroke-width="10"/><circle cx="${cx}" cy="${cy}" r="196" fill="none" stroke="${S}" stroke-width="6"/>${[178, 170, 124, 116].map(r => `<circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="#45484F" stroke-width="3.5"/>`).join('')}<path d="M${cx - 150},${cy - 92} A176,176 0 0 1 ${cx - 92},${cy - 150}" fill="none" stroke="#7C828B" stroke-width="7" stroke-linecap="round"/>
-      ${on('WORLD BASEBALL CLASSIC', `M${cx + -70.5},${cy + 122.1} A141,141 0 1 1 ${cx + 137.9},${cy + 29.3}`, 'rec36', 26, C, 1.4)}<circle cx="${cx}" cy="${cy}" r="106" fill="${S}" stroke="${K}" stroke-width="6"/><circle cx="${cx}" cy="${cy}" r="92" fill="${C}"/>${Array.from({ length: 24 }, (_, i) => `<path d="M-6,-76 L0,${i % 2 ? -90 : -100} L6,-76 Z" transform="translate(${cx} ${cy}) rotate(${i * 15})" fill="${Y}" stroke="${K}" stroke-width="3" stroke-linejoin="round"/>`).join('')}${baseball(cx, cy, 78, D)}
-      <path data-edge="" d="${arm}" fill="none" stroke="${K}" stroke-width="27" stroke-linecap="round" stroke-linejoin="round"/><path d="${arm}" fill="none" stroke="${G}" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><path d="M356,212 L376,238 L338,268 L318,242 Z" fill="${Y}" stroke="${K}" stroke-width="8" stroke-linejoin="round"/><circle data-edge="" cx="450" cy="62" r="38" fill="${G}" stroke="${K}" stroke-width="11"/><circle cx="450" cy="62" r="15" fill="${Y}" stroke="${K}" stroke-width="6"/>
-      <path data-edge="" d="M6,326 H494 V404 H6 Z" fill="${N}" stroke="${K}" stroke-width="12" stroke-linejoin="round"/><path d="M20,339 H480 M20,391 H480" stroke="${S}" stroke-width="4"/>${t('BUENOS AIRES', 250, 381, 46, C, 420)}<path data-edge="" d="M158,404 H342 L324,476 H176 Z" fill="${S}" stroke="${K}" stroke-width="12" stroke-linejoin="round"/>${t('1936', 250, 458, 50, N, 124)}`; } };
+      const half = y => 15 + 47 * ((y - 222) / 158) ** 1.6, ys = [222, 250, 278, 306, 340, 380];
+      const lattice = ys.slice(1).map((y, i) => { const a = half(ys[i]), b = half(y), y0 = ys[i]; return `M${250 - a},${y0} L${250 + b},${y} M${250 + a},${y0} L${250 - b},${y} M${250 - b},${y} H${250 + b}`; }).join(' ');
+      const legs = [-1, 1].map(s => 'M' + ys.map(y => `${(250 + s * half(y)).toFixed(1)},${y}`).join(' L')).join(' ');
+      const wave = r => [1, -1].map(s => `M${250 + s * r * Math.cos(0.52)},${170 - r * Math.sin(0.52)} A${r},${r} 0 0 ${s > 0 ? 1 : 0} ${250 + s * r * Math.cos(0.52)},${170 + r * Math.sin(0.52)}`).join(' ');
+      return `<path data-edge="" d="${P}" fill="${N}" stroke="${K}" stroke-width="13" stroke-linejoin="round"/><path d="M44,380 V236 A206,206 0 0 1 456,236 V380" fill="none" stroke="${Y}" stroke-width="5"/>
+      ${on('WORLD BASEBALL CLASSIC', 'M78,262 A174,174 0 1 1 422,262', 'fk36', 33, C, 2)}
+      <path d="${wave(78)} ${wave(96)} ${wave(114)}" fill="none" stroke="${R}" stroke-width="11" stroke-linecap="round"/>
+      <path d="${lattice}" fill="none" stroke="${S}" stroke-width="5" stroke-linejoin="round"/><path d="${legs}" fill="none" stroke="${C}" stroke-width="8" stroke-linejoin="round"/><path d="M222,296 H278 L272,312 H228 Z" fill="${Y}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
+      ${baseball(250, 170, 58, K)}<path d="M216,220 H284 L274,238 H226 Z" fill="${Y}" stroke="${K}" stroke-width="6" stroke-linejoin="round"/>
+      ${t('19', 118, 358, 68, Y, 82)}${t('36', 382, 358, 68, Y, 82)}
+      <path data-edge="" d="M8,380 H492 V456 H8 Z" fill="${R}" stroke="${K}" stroke-width="13" stroke-linejoin="round"/><path d="M22,394 H478 M22,442 H478" stroke="${Y}" stroke-width="4"/>${t('BERLIN', 250, 435, 46, C, 330)}
+      <path data-edge="" d="M60,456 H440 V482 H60 Z" fill="${N}" stroke="${K}" stroke-width="13" stroke-linejoin="round"/>`; } };
   return out;
 };
