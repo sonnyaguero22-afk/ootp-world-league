@@ -81,10 +81,10 @@ Colombia, Venezuela, Puerto Rico, England and Scotland. Ireland's change was 192
 
 Club redesigns are in `logos/fifties.js`, crests in `logos/nations.js`. Dates set by a source:
 
-- **North Korea:** its flag was raised in July 1948, after that spring's Classic, so the new crest is dated 1949 (not drawn yet). Pyongyang's 1948 logo is a plain flag and star, kept as a record.
-- **Puerto Rico:** the flag became official in July 1952, so the new crest is dated 1953 (not drawn yet).
+- **North Korea:** its flag was raised in July 1948, after that spring's Classic, so the new crest is dated 1949: the flag alone, kept as a record. Pyongyang's 1948 logo is a plain flag and star, kept as a record.
+- **Puerto Rico:** the flag became official in July 1952, so the new crest is dated 1953.
 - **Japan:** a cherry blossom in 1948, when the red sun still needed permission on most days; the red sun again in 1952 (free to fly from January 1949).
-- **Germany 1948:** no national symbol, as it had no flag or government. The 1949 crest of the Federal Republic is not drawn yet.
+- **Germany 1948:** no national symbol, as it had no flag or government. The 1949 crest is an oak leaf in the black, red and gold of the Federal Republic.
 - **Indonesia 1945:** no Garuda, which is the emblem only from 1950.
 - **Prague 1955:** the Communist years, when Slavia became Dynamo and Sparta became Spartak (1953).
 
