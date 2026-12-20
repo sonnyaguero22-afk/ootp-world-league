@@ -24,10 +24,14 @@ flag of their own. Check each flag and its dates before drawing it.
   Siam, then Thailand in 1939). Drawn in `logos/nations.js` as `logos/png/wbc_<abbr>_<year>.png`; 37 are drawn for 1904 (December 2026), the whole 1904 field among them.
   Draw the next ones before the Classic that needs them: the United States, Venezuela, Nicaragua, Australia, Panama and the Philippines change by 1908.
 - **History first** (Sonny, December 2026): the 20 to 36 year redesigns only fill the gaps between real changes. A real change of flag, regime or name sets the date and the look, checked against a source. Open:
-  - Italy 1932 leaves the Fascist badges off, and says so. Check what Italian national teams wore under Mussolini (1922 to 1943) and redraw it under the Germany rule below.
+  - Korea (Sonny, December 2026: "same with like korea"): North Korea's crests from 1948 and the Pyongyang Supreme Leaders' logos of 1948, 1974 and 2007
+    show the Kim state as it was, under the Germany rule's plain notes. The 1948 club logo was added for the founding of North Korea that September. Look up
+    real North Korean club badges before drawing. Seoul and Busan: check the years of Japanese rule (1910 to 1945) and the Korean War.
   - Japan 1936 is a torii, with nothing of the empire. Check what its teams wore before the war, for the Classics of 1936, 1940 and 1944.
   - Past crests and logos may be redrawn to fix this (Sonny, December 2026).
   - Russia has no timeline: it needs the Soviet flag and its changes if it ever qualifies.
+- **Italy in the Fascist years**: the 1932 crest was redrawn in December 2026 as the shirt badge of the time, the Savoy arms beside the fasces, under the
+  Germany rule below. It also serves 1936 and 1940. Mussolini fell in July 1943, so check what the 1944 team should wear; the republic's crest comes in 1946.
 - **Germany in the Nazi years** (Sonny: it is history, so do not leave it off). The Classics of 1936, 1940 and 1944 fall under the regime,
   and the crest shows its real emblem, swastika included. Keep it a record, not a decoration: used only for those
   years, never as the country's main crest or on general pages and lists, and its page and `about` note say plainly
