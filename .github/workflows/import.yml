@@ -46,9 +46,10 @@ jobs:
           find "$PWD" -name teams.csv -printf '%h\n' | sort -V > /tmp/dumps.txt
           cat /tmp/dumps.txt; test -s /tmp/dumps.txt || { echo "no teams.csv in the zip"; exit 1; }
       - name: Import each dump, oldest first
-        # Each dump holds every season so far: by 1899 the import outgrew node's default heap (exit 134).
+        # Each dump holds every season so far: by 1899 the import outgrew node's default heap (exit 134),
+        # and by 1955 an 8 GB one. The runner has 16 GB, so 13 is about the most it can take.
         env:
-          NODE_OPTIONS: --max-old-space-size=8192
+          NODE_OPTIONS: --max-old-space-size=13312
         run: |
           while read -r dir; do node import.js "$dir"; done < /tmp/dumps.txt
           node offseason.js
