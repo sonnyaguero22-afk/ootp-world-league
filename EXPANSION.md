@@ -51,7 +51,7 @@ Generated from `data/expansion-plan.json` by `node expansion.js` (edit the JSON,
 | 1929 | Newark Peppers | Mid-Atlantic | Peking Phoenix (Beijing) | East Asia | 138 |
 | **Depression years** | | | | | |
 | 1934 | Veracruz Jarochos | Mexico | Calcutta Royal Bengals (Kolkata) | Southeast Asia | 140 |
-| 1936 | Santiago de los Caballeros Cibaeños | Mexico | Shizuoka Fujiyamas | Japan | 142 |
+| 1936 | Santiago de los Caballeros Cibaeños | Caribbean | Shizuoka Fujiyamas | Japan | 142 |
 | 1938 | Bogotá Libertadores | South America | Saigon Rivermen (Ho Chi Minh City from 1976) | Southeast Asia | 144 |
 | **Postwar boom** | | | | | |
 | 1948 | Amarillo Armadillos (the Texas Panhandle, 240 miles from any other club) | Texas | Nagoya Shachi (the golden shachihoko of Nagoya Castle) | Japan | 146 |
@@ -148,7 +148,7 @@ Generated from `data/expansion-plan.json` by `node expansion.js` (edit the JSON,
 | 1929 | Peking Phoenix (PEK) | East Asia | Tianqiao Field, 22,600: in the old entertainment district beside the Temple of Heaven, among acrobats and storytellers; spring dust storms off the Gobi can turn the sky yellow | Tientsin Kitemakers | Paoting Cadets | Kalgan Caravans |
 | 1934 | Veracruz Jarochos (VRZ) | Mexico | Parque del Malecón, 22,400: on the harbor front, where the norte, the winter wind off the Gulf, can hold up a sure home run or close the park with blown sand | Xalapa Jardineros | Orizaba Cerveceros | Papantla Voladores |
 | 1934 | Calcutta Royal Bengals (CCU) | Southeast Asia | Hooghly Park, 26,500: on the river bank near the Maidan, with room for a deep outfield; the field is raised and drained for the monsoon, and steamer whistles carry over the stands | Howrah Jutemen | Darjeeling Himalayans | Asansol Colliers |
-| 1936 | Santiago de los Caballeros Cibaeños (CIB) | Mexico | Parque del Yaque, 21,800: on the bank of the Yaque del Norte with the Cordillera behind it; the evening breeze off the mountains blows in, and the merengue bands play between innings | Puerto Plata Ambareros | La Vega Carnavaleros | Moca Cafeteros |
+| 1936 | Santiago de los Caballeros Cibaeños (CIB) | Caribbean | Parque del Yaque, 21,800: on the bank of the Yaque del Norte with the Cordillera behind it; the evening breeze off the mountains blows in, and the merengue bands play between innings | Puerto Plata Ambareros | La Vega Carnavaleros | Moca Cafeteros |
 | 1936 | Shizuoka Fujiyamas (SZO) | Japan | Sunpu Field, 22,200: beside the moat of the old Sunpu Castle, with Fuji over the left-field wall on a clear day and tea fields on the hills behind | Hamamatsu Kites | Numazu Fishermen | Shimizu Pilots |
 
 ## The 1969 realignment
