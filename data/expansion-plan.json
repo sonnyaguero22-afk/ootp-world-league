@@ -3918,7 +3918,59 @@
      "divFrom1969": 5,
      "park": "municipal stadium",
      "note": "the Stampede city",
-     "added": "240-club plan"
+     "added": "240-club plan",
+     "abbr": "CGY",
+     "logo": "calgary_broncs.png",
+     "colors": [
+      "#A6192E",
+      "#C69C6D",
+      "#FFFFFF",
+      "#A6192E"
+     ],
+     "ootp": {
+      "nation": 36,
+      "cityId": 16637
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Saskatoon",
+       "nick": "Berrypickers"
+      },
+      {
+       "level": "AA",
+       "city": "Kamloops",
+       "nick": "Log Drivers"
+      },
+      {
+       "level": "A",
+       "city": "Banff",
+       "nick": "Hot Springers"
+      }
+     ],
+     "firstPark": {
+      "park": "Bow River Stadium",
+      "capacity": 25500,
+      "lines": [
+       335,
+       375,
+       395,
+       420,
+       400,
+       380,
+       345
+      ],
+      "walls": [
+       10,
+       10,
+       10,
+       10,
+       8,
+       8,
+       8
+      ],
+      "quirk": "3,400 feet up on the river flats, where a chinook can warm an April night by thirty degrees between innings and blow hard toward right field, so right field is the deeper side"
+     }
     },
     {
      "city": "Surabaya",
@@ -3927,7 +3979,59 @@
      "sub": 1,
      "div": 6,
      "divFrom1969": 6,
-     "park": "municipal stadium"
+     "park": "municipal stadium",
+     "abbr": "SBY",
+     "logo": "surabaya_sharks.png",
+     "colors": [
+      "#0B6E6E",
+      "#A7B1B7",
+      "#FFFFFF",
+      "#0B6E6E"
+     ],
+     "ootp": {
+      "nation": 91,
+      "cityId": 77001
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Malang",
+       "nick": "Apple Growers"
+      },
+      {
+       "level": "AA",
+       "city": "Madiun",
+       "nick": "Locomotives"
+      },
+      {
+       "level": "A",
+       "city": "Banyuwangi",
+       "nick": "Volcanoes"
+      }
+     ],
+     "firstPark": {
+      "park": "Stadion Wonokromo",
+      "capacity": 26500,
+      "lines": [
+       330,
+       360,
+       380,
+       405,
+       385,
+       375,
+       350
+      ],
+      "walls": [
+       10,
+       10,
+       8,
+       8,
+       8,
+       8,
+       8
+      ],
+      "quirk": "next door to the city zoo, whose gibbons call through the early innings; the outfield drains into a canal behind right field, so the grass there is always slow"
+     }
     }
    ]
   },

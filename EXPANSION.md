@@ -164,6 +164,8 @@ Generated from `data/expansion-plan.json` by `node expansion.js` (edit the JSON,
 | 1953 | Tel Aviv Sabras (TLV) | Mediterranean | Yarkon Stadium, 25,500: white concrete with rounded corners, like the apartment houses around it, on the bank of the Yarkon River; the afternoon sea breeze blows in from left and knocks down fly balls | Haifa Breakwaters | Jerusalem Lamplighters | Beersheba Nomads |
 | 1954 | San José Cafetaleros (SJO) | Caribbean | Estadio La Sabana, 25,000: on the big meadow at the west end of the city, 3,800 feet up among the coffee hills; most afternoons from May on bring rain, so games start at eleven in the morning | Puntarenas Mangueros | Limón Estibadores | Alajuela Carreteros |
 | 1954 | Kuala Lumpur Harimau (KUL) | Southeast Asia | Ampang Stadium, 26,000: built on leveled tin-mine ground, with an old mining pool behind left field that catches the longest home runs; the damp, heavy air holds up everything else | Ipoh Tin Miners | Malacca Spice Traders | Penang Trishaws |
+| 1955 | Calgary Broncs (CGY) | Pacific | Bow River Stadium, 25,500: 3,400 feet up on the river flats, where a chinook can warm an April night by thirty degrees between innings and blow hard toward right field, so right field is the deeper side | Saskatoon Berrypickers | Kamloops Log Drivers | Banff Hot Springers |
+| 1955 | Surabaya Sharks (SBY) | Southeast Asia | Stadion Wonokromo, 26,500: next door to the city zoo, whose gibbons call through the early innings; the outfield drains into a canal behind right field, so the grass there is always slow | Malang Apple Growers | Madiun Locomotives | Banyuwangi Volcanoes |
 
 ## The 1969 realignment
 
