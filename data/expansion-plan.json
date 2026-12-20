@@ -3136,7 +3136,59 @@
      "divFrom1969": 4,
      "park": "concrete (lights from opening)",
      "note": "the Texas Panhandle, 240 miles from any other club",
-     "replaced": "Fort Worth Cats"
+     "replaced": "Fort Worth Cats",
+     "abbr": "AMA",
+     "logo": "amarillo_armadillos.png",
+     "colors": [
+      "#F2C230",
+      "#6B3A1E",
+      "#FFFFFF",
+      "#F2C230"
+     ],
+     "ootp": {
+      "nation": 206,
+      "cityId": 2539
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Lubbock",
+       "nick": "Prairie Dogs"
+      },
+      {
+       "level": "AA",
+       "city": "Plainview",
+       "nick": "Windmills"
+      },
+      {
+       "level": "A",
+       "city": "Borger",
+       "nick": "Roughnecks"
+      }
+     ],
+     "firstPark": {
+      "park": "Palo Duro Field",
+      "capacity": 22400,
+      "lines": [
+       335,
+       370,
+       395,
+       415,
+       390,
+       360,
+       325
+      ],
+      "walls": [
+       8,
+       8,
+       8,
+       8,
+       10,
+       14,
+       14
+      ],
+      "quirk": "on open prairie with nothing between it and the next county; the spring wind off the plains blows out to left, and the tall right-field wall is there to keep the dust out"
+     }
     },
     {
      "city": "Nagoya",
@@ -3146,7 +3198,59 @@
      "div": 4,
      "divFrom1969": 4,
      "park": "concrete (lights from opening)",
-     "note": "the golden shachihoko of Nagoya Castle"
+     "note": "the golden shachihoko of Nagoya Castle",
+     "abbr": "NAG",
+     "logo": "nagoya_shachi.png",
+     "colors": [
+      "#1F6F5C",
+      "#D9A520",
+      "#FFFFFF",
+      "#1F6F5C"
+     ],
+     "ootp": {
+      "nation": 98,
+      "cityId": 53844
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Gifu",
+       "nick": "Cormorants"
+      },
+      {
+       "level": "AA",
+       "city": "Toyohashi",
+       "nick": "Fireworks"
+      },
+      {
+       "level": "A",
+       "city": "Okazaki",
+       "nick": "Stonemasons"
+      }
+     ],
+     "firstPark": {
+      "park": "Atsuta Kyujo",
+      "capacity": 26000,
+      "lines": [
+       330,
+       360,
+       385,
+       410,
+       390,
+       370,
+       340
+      ],
+      "walls": [
+       12,
+       12,
+       8,
+       8,
+       8,
+       8,
+       8
+      ],
+      "quirk": "beside the old woods of Atsuta Shrine, where home runs to left disappear among the camphor trees; two gold shachi ride the roof of the stand, as they do on the castle"
+     }
     }
    ]
   },
