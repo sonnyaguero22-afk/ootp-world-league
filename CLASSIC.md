@@ -36,11 +36,12 @@ flag of their own. Check each flag and its dates before drawing it.
   and the crest shows its real emblem, swastika included. Keep it a record, not a decoration: used only for those
   years, never as the country's main crest or on general pages and lists (Germany's own crest history shows it beside its note: Sonny, December 2026), and its page and `about` note say plainly
   what the regime was and did, including the exclusion of Jewish players and clubs.
-- **German and Austrian clubs, 1933-45**: Berlin's 1934 logo is plain, with the expulsion of Jewish members told in its
-  note (clubs began it in spring 1933; real club badges carried the swastika later, Bayern's from 1938). Vienna's 1938 alternate and
-  Munich's 1933 alternate can show what the regime imposed on clubs, under the same rule. Look up what real clubs wore first.
-  Berlin and Vienna get a 1946 redesign (in `data/rebrands.json`); Munich has one in 1948. Check
-  Hamburg once it has joined (1907).
+- **German and Austrian clubs, 1933-45** (Sonny, December 2026: it is not realistic for the national team to carry the regime's symbols and
+  no club to). Under the same rule as the national crest, each in its own way, only for those seasons, no baseball and no ornament:
+  Munich's crest has a swastika from 1938 to 1945, as Bayern's is reported to have had (some doubt it); Berlin loses its bear for the
+  regime's flag, 1939 to 1945; Hamburg keeps its castle beside the flag, 1939 to 1945, as a Harburg club showed both; Cologne keeps its
+  crest and has a 1939 sleeve patch. Vienna has its 1938 Ostmark patch. Berlin's 1934 crest stays plain, with the expulsion of Jewish
+  members in its note. No source found says every club was ordered to change its crest, so do not write that. Drawn in `logos/war.js`.
 - Austria has no team from the 1938 annexation to 1945, nor Czechoslovakia from its breakup and occupation in 1939 to 1945 (Sonny,
   December 2026; `OUT` in `classic.js`), so both miss 1940 and 1944.
   Occupied countries still play in 1944, and no country is barred for its politics, South Africa included (Sonny, December 2026).

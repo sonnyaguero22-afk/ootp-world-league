@@ -18,8 +18,7 @@ Singapore as Syonan 1943 to 1945; Manila's Bagyo 1943 to 1945; Belgrade's red st
 
 Looked at and left alone for 1937 to 1945, since nothing on the badge was forced to change as far as found: Peking (the name and
 characters match what the occupiers used; the city was officially Peiping 1928 to 1949), Jakarta (the Japanese rename of 1942 gave it the name the
-club already had), Athens (its 1945 patch tells the story), Marseille, Bordeaux, Rio (the badge has no state arms), Sevilla, Hamburg, Cologne,
-Munich.
+club already had), Athens (its 1945 patch tells the story), Marseille, Bordeaux, Rio (the badge has no state arms) and Sevilla.
 
 ## Before 1937 (already played)
 
@@ -28,7 +27,7 @@ Munich.
 | Spain | Madrid Blancos, Barcelona | *Checked, drawn.* Crown off 1931 to 1940; two Catalan bars 1940 to 1948 |
 | Italy | Milan, Naples, Rome (both) | Fascist rule 1922 to 1943: the fasces on club badges, foreign names made Italian. Classic crest *checked, drawn*; clubs to do (Naples 1934, Rome 1935) |
 | Russia | Leningrad | Soviet from 1917. The 1924 logo fits; nothing is dated between it and 1992 |
-| Germany | Berlin, Munich, Hamburg, Cologne | Nazi rule from 1933: see `CLASSIC.md`. Hamburg and Cologne have no dates |
+| Germany | Berlin, Munich, Hamburg, Cologne | Nazi rule from 1933: see `CLASSIC.md`. Drawn: Munich 1938, Berlin 1939, Hamburg 1939, and a Cologne patch of 1939 |
 | Korea | Seoul, Busan, Pyongyang | Japanese rule 1910 to 1945. The logos carry Hangul throughout |
 | Taiwan | Taipei | Japanese rule 1895 to 1945, when the city was Taihoku |
 | Turkey | Istanbul | Republic 1923, Latin alphabet 1928 |
