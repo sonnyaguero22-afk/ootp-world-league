@@ -56,7 +56,9 @@ From 1901 every season is played on our own schedule, with the planned season le
 - Back up the save folder (`Strawhat Baseball League.lg`) before the first change and then every 10 seasons, to
   `C:\Users\sonny\SBL\ootp-backups\Strawhat Baseball League backup <year>`: outside OneDrive, which is full (Sonny,
   2026-12-18). Never put a new backup in saved_games. Check the free space first (about 8 GB each) and compare file
-  count and size after copying. Delete no backup without Sonny's yes; if space runs short, say so in the log. To restore one, copy it back into saved_games as
+  count and size after copying. Sonny's standing yes (2026-12-19): delete what is redundant. Once a new backup is checked, keep the newest four and delete older ones
+  (`autopilot/local/prune-backups.ps1 -Go`), and delete zips and dumps once GitHub's copy is confirmed identical. Never delete the newest checked
+  backup, the live save, or Sonny's own copies. To restore one, copy it back into saved_games as
   `Strawhat Baseball League.lg`. The 1888, 1889 and 1900 backups and the December 13 copy were moved there too.
 - Keep a log in `autopilot/local/log.md` (not committed): each season's changes, anything skipped, the date OOTP
   is at, and where to pick up. Keep the click paths that work in `autopilot/local/notes.md`, so later offseasons
