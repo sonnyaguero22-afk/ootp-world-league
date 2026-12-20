@@ -3267,7 +3267,59 @@
      "divFrom1969": 5,
      "park": "concrete (lights from opening)",
      "note": "gateway to the Klondike",
-     "added": "240-club plan"
+     "added": "240-club plan",
+     "abbr": "EDM",
+     "logo": "edmonton_klondikers.png",
+     "colors": [
+      "#E0A526",
+      "#3B4A54",
+      "#FFFFFF",
+      "#E0A526"
+     ],
+     "ootp": {
+      "nation": 36,
+      "cityId": 22795
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Red Deer",
+       "nick": "Ranchers"
+      },
+      {
+       "level": "AA",
+       "city": "Lethbridge",
+       "nick": "Chinooks"
+      },
+      {
+       "level": "A",
+       "city": "Medicine Hat",
+       "nick": "Gaslighters"
+      }
+     ],
+     "firstPark": {
+      "park": "Rossdale Field",
+      "capacity": 23500,
+      "lines": [
+       340,
+       375,
+       395,
+       420,
+       390,
+       365,
+       335
+      ],
+      "walls": [
+       10,
+       10,
+       10,
+       10,
+       8,
+       8,
+       8
+      ],
+      "quirk": "on the river flats below the high bank of the North Saskatchewan, the northernmost park in the league, where the June sky is still light in the ninth inning; people watch for free from the top of the bank behind left field"
+     }
     },
     {
      "city": "Tehran",
@@ -3278,7 +3330,59 @@
      "divFrom1969": 8,
      "park": "concrete (lights from opening)",
      "note": "the mythic bird of Persian legend",
-     "added": "240-club plan"
+     "added": "240-club plan",
+     "abbr": "THR",
+     "logo": "tehran_simurghs.png",
+     "colors": [
+      "#6A2C70",
+      "#F2A541",
+      "#FFFFFF",
+      "#6A2C70"
+     ],
+     "ootp": {
+      "nation": 92,
+      "cityId": 78983
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Isfahan",
+       "nick": "Tilemakers"
+      },
+      {
+       "level": "AA",
+       "city": "Qazvin",
+       "nick": "Calligraphers"
+      },
+      {
+       "level": "A",
+       "city": "Kashan",
+       "nick": "Rosewater"
+      }
+     ],
+     "firstPark": {
+      "park": "Amjadieh Ground",
+      "capacity": 25500,
+      "lines": [
+       345,
+       375,
+       390,
+       415,
+       390,
+       375,
+       345
+      ],
+      "walls": [
+       10,
+       10,
+       10,
+       10,
+       10,
+       10,
+       10
+      ],
+      "quirk": "nearly 1,200 meters up, where a fly ball carries, with the snow of the Alborz over the outfield wall and a row of plane trees along the third-base side"
+     }
     }
    ]
   },

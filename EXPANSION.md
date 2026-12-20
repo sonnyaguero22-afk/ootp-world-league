@@ -154,6 +154,8 @@ Generated from `data/expansion-plan.json` by `node expansion.js` (edit the JSON,
 | 1938 | Saigon Rivermen (SGN) | Southeast Asia | Thi Nghe Ground, 22,800: in a bend of the Thi Nghe canal, with sampans tied up behind the right-field wall; from May to November games start in the morning to beat the afternoon storm | My Tho Railwaymen | Bien Hoa Kilnmen | Dalat Pines |
 | 1948 | Amarillo Armadillos (AMA) | Texas | Palo Duro Field, 22,400: on open prairie with nothing between it and the next county; the spring wind off the plains blows out to left, and the tall right-field wall is there to keep the dust out | Lubbock Prairie Dogs | Plainview Windmills | Borger Roughnecks |
 | 1948 | Nagoya Shachi (NAG) | Japan | Atsuta Kyujo, 26,000: beside the old woods of Atsuta Shrine, where home runs to left disappear among the camphor trees; two gold shachi ride the roof of the stand, as they do on the castle | Gifu Cormorants | Toyohashi Fireworks | Okazaki Stonemasons |
+| 1949 | Edmonton Klondikers (EDM) | Pacific | Rossdale Field, 23,500: on the river flats below the high bank of the North Saskatchewan, the northernmost park in the league, where the June sky is still light in the ninth inning; people watch for free from the top of the bank behind left field | Red Deer Ranchers | Lethbridge Chinooks | Medicine Hat Gaslighters |
+| 1949 | Tehran Simurghs (THR) | Arabia | Amjadieh Ground, 25,500: nearly 1,200 meters up, where a fly ball carries, with the snow of the Alborz over the outfield wall and a row of plane trees along the third-base side | Isfahan Tilemakers | Qazvin Calligraphers | Kashan Rosewater |
 
 ## The 1969 realignment
 
