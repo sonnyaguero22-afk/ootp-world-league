@@ -46,6 +46,16 @@ Follow `autopilot/RESUME-PROMPT.md` and `AUTOPILOT.md`. In short:
 9. **Every season:** follow `autopilot/SCHEDULE.md` before simming Y: build Y's schedule from the plan (division games and
    the planned season length), import it at January 20, check it, save. Never sim a season on OOTP's own schedule.
 
+10. **Every season, while Y sims: draw the logos.** Run `node offseason.js` and read its warnings ("Club logos due but
+   not drawn", "All-Star logos still to draw", crests and marks). Draw every one listed, plus every rebrand, alternate and
+   All-Star logo due in Y+1 to Y+3 (`autopilot/offseason.json`, `drawn: false`), so the run never reaches a season whose
+   logo is missing. Hand the batch to a subagent (Agent tool) so the sim isn't held up: it follows the logo rules in
+   CLAUDE.md (regional style, the archetype variety rules for 1958 on, `logos/styles.json`), `LOGO-HISTORY.md`, and the
+   module for its decade (`logos/sixties.js` for club rebrands, `logos/allstars.js` for All-Star Games). It renders with
+   `node C:\Users\sonny\SBL\logo-tools\render.js`, makes thumbnails, opens each PNG to check no text touches an edge,
+   then commits and pushes the logos alone (the site only shows a rebrand once its file is pushed). If a batch is
+   unfinished when the run stops, write which logos are left in the log.
+
 Rules: only the changes in the list (no trades, signings, settings, season length or expansion, apart from what steps 7 to 9 say); if OOTP
 asks for something, take the automatic or AI choice; never stop auto-play mid-season unless needed (stopping saves
 the game); the playoff format is correct, don't change it.
