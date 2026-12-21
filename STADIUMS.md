@@ -117,6 +117,7 @@ Club kinds: 14 lifers, 68 traditional, 40 movers.
 | 1903 | Amsterdam Ajax | Expansion | Het Houten Stadion | 4,900 | a second deck over the grandstand |
 | 1903 | Cairo Pharaohs | Expansion | Gezira Ground | 4,900 | a second deck over the grandstand |
 | 1903 | Caracas Leones | New ballpark | Campo de El Paraíso | 4,200 | first grandstand park: in the fields of El Paraíso under the Ávila mountain; thin valley air, and a deep left-center gap |
+| 1903 | Ciudad Trujillo Tigres | New ballpark | Campo del Ozama | 3,600 | first grandstand park: above the Ozama River by the old colonial walls; a short left field with a high coral-stone wall |
 | 1903 | Doha Pearls | Expansion | Al-Bidda Ground | 4,600 | extra seats along the foul lines |
 | 1903 | Hermosillo Naranjeros | Expansion | Campo La Campana | 4,500 | extra seats along the foul lines |
 | 1903 | Kansas City Royals | New ballpark | Exposition Driving Park | 4,000 | first grandstand park: inside an old trotting track on the east side; the infield of the track makes an outfield nobody can reach |
@@ -129,7 +130,6 @@ Club kinds: 14 lifers, 68 traditional, 40 movers.
 | 1903 | Panama City Canaleros | Expansion | Parque Canaleros | 4,300 | extra seats along the foul lines |
 | 1903 | Riyadh Stallions | Expansion | Al-Batha Ground | 3,900 | an expanded upper deck |
 | 1903 | San Juan Senadores | New ballpark | Parque de Puerta de Tierra | 3,900 | first grandstand park: on the narrow neck outside the old city walls; the Atlantic trade wind blows in from left field |
-| 1903 | Santo Domingo Tigres | New ballpark | Campo del Ozama | 3,600 | first grandstand park: above the Ozama River by the old colonial walls; a short left field with a high coral-stone wall |
 | 1903 | Seoul Heroes | Expansion | Hullyeonwon Ground | 3,800 | new bleachers in the outfield |
 | 1903 | St. Louis Cardinals | New ballpark | Vandeventer Lot | 3,800 | first grandstand park: on the Vandeventer Avenue streetcar line; a huge center field and a beer garden in play down the right-field side |
 | 1903 | Sydney Blue Sox | New ballpark | Moore Park | 4,100 | first grandstand park: on the common beside the tram sheds; a picket fence round a wide cricket oval |
@@ -182,6 +182,7 @@ Club kinds: 14 lifers, 68 traditional, 40 movers.
 | 1908 | Johannesburg Goldminers | Expansion | Wanderers Ground | 4,100 | a second deck over the grandstand |
 | 1908 | Rio de Janeiro Cariocas | Expansion | Campo de São Cristóvão | 5,700 | a second deck over the grandstand |
 | 1908 | Tokyo Swallows | Expansion | Shinbashi Kyujo | 5,000 | an expanded upper deck |
+| 1909 | Ciudad Trujillo Tigres | Expansion | Campo del Ozama | 4,400 | an expanded upper deck |
 | 1909 | Hong Kong Junks | Expansion | Happy Valley Ground | 4,400 | new bleachers in the outfield |
 | 1909 | Indianapolis Racers | Expansion | Washington Street Grounds | 4,200 | new bleachers in the outfield |
 | 1909 | Kansas City Royals | Expansion | Exposition Driving Park | 4,400 | new bleachers in the outfield |
@@ -193,7 +194,6 @@ Club kinds: 14 lifers, 68 traditional, 40 movers.
 | 1909 | Raleigh Oaks | New ballpark | Oakwood Park | 23,100 | steel and concrete: among the oaks east of the Capitol; one old oak was left standing just outside the left-center wall |
 | 1909 | Richmond Flying Squirrels | New ballpark | Boulevard Field | 23,400 | steel and concrete: out on the Boulevard by the railway cut; a taller right field wall keeps balls off the tracks |
 | 1909 | Rochester Lilacs | New ballpark | Bay Street Park | 21,100 | steel and concrete: near the lilac slopes of Highland Park, with hedges along both foul lines |
-| 1909 | Santo Domingo Tigres | Expansion | Campo del Ozama | 4,400 | an expanded upper deck |
 | 1909 | Sevilla Naranjas | New ballpark | Campo de Tablada | 22,800 | steel and concrete: on the Tablada meadows below the city; dry heat and a hard infield make it a park for line drives |
 | 1909 | St. Louis Cardinals | New ballpark | Grand Avenue Park | 25,400 | steel and concrete: on Grand Avenue at Dodier Street; the streetcar yard behind right field keeps that corner short |
 | 1909 | Tampa Bay Rays | Expansion | Plant Field | 4,900 | an expanded upper deck |
@@ -335,13 +335,13 @@ Club kinds: 14 lifers, 68 traditional, 40 movers.
 | 1921 | Omaha Storm Chasers | New ballpark | Riverview Field | 22,900 | steel and concrete: on the bluffs over the Missouri; prairie wind pours out toward right in summer, and storms come up fast behind left |
 | 1921 | Seattle Mariners | Expansion | Rainier Valley Park | 33,300 | new bleachers in the outfield |
 | 1921 | Vienna Waltz | New ballpark | Stadion Simmering | 19,200 | steel and concrete: on the Simmering heath beside the gasworks; the round gas tanks look over a high right-field wall |
+| 1922 | Ciudad Trujillo Tigres | New ballpark | Parque Gazcue | 19,300 | steel and concrete: under the royal palms of Gazcue, two streets from the sea; a steady trade wind blows in from right |
 | 1922 | Lagos Lions | New ballpark | Yaba Ground | 23,100 | steel and concrete: on the mainland at Yaba beside the railway line; thick coastal air and a slow infield in the rains |
 | 1922 | Lisbon Caravels | New ballpark | Estádio da Ajuda | 20,200 | steel and concrete: on the Ajuda hill above the Tagus; the palace wall closes off left, and the river wind cools every evening |
 | 1922 | Nairobi Runners | New ballpark | Ngong Road Ground | 22,700 | steel and concrete: out on the Ngong Road at 5,900 feet; deep fences, since the ball flies in the thin highland air |
 | 1922 | Naples Vesuvians | Expansion | Campo di Bagnoli | 5,000 | extra seats along the foul lines |
 | 1922 | Riyadh Stallions | Expansion | Manfuhah Ground | 31,200 | an expanded upper deck |
 | 1922 | San Francisco Giants | Expansion | Potrero Field | 27,900 | extra seats along the foul lines |
-| 1922 | Santo Domingo Tigres | New ballpark | Parque Gazcue | 19,300 | steel and concrete: under the royal palms of Gazcue, two streets from the sea; a steady trade wind blows in from right |
 | 1922 | Seoul Heroes | Expansion | Yongsan Stadium | 27,700 | a second deck over the grandstand |
 | 1923 | Indianapolis Racers | New ballpark | Fall Creek Park | 20,400 | steel and concrete: in the bend of Fall Creek; the levee squeezes right field short behind a tall wooden fence |
 | 1923 | Istanbul Janissaries | New ballpark | Haliç Park | 21,300 | steel and concrete: on the shore of the Golden Horn; an old sea wall behind left, and the poyraz wind blowing in from center |
@@ -454,6 +454,8 @@ Club kinds: 14 lifers, 68 traditional, 40 movers.
 | 1934 | Baltimore Orioles | Expansion | Druid Hill Field | 26,800 | new bleachers in the outfield |
 | 1934 | Buenos Aires Gauchos | Lights | Campo de Belgrano |  | lights installed for night games |
 | 1934 | Caracas Leones | Lights | Parque Sabana Grande |  | lights installed for night games |
+| 1934 | Ciudad Trujillo Tigres | Expansion | Parque Gazcue | 26,000 | an expanded upper deck |
+| 1934 | Ciudad Trujillo Tigres | Lights | Parque Gazcue |  | lights installed for night games |
 | 1934 | Louisville Sluggers | Expansion | Beargrass Field | 26,100 | extra seats along the foul lines |
 | 1934 | Monterrey Sultanes | Expansion | Parque del Obispado | 34,800 | extra seats along the foul lines |
 | 1934 | Munich Monks | Expansion | Stadion Sendling | 29,200 | new bleachers in the outfield |
@@ -462,8 +464,6 @@ Club kinds: 14 lifers, 68 traditional, 40 movers.
 | 1934 | Panama City Canaleros | Lights | Parque de Bellavista |  | lights installed for night games |
 | 1934 | Prague Golems | Lights | Stadion Vinohrady |  | lights installed for night games |
 | 1934 | Puebla Pericos | Expansion | Parque del Paseo Bravo | 26,400 | a second deck over the grandstand |
-| 1934 | Santo Domingo Tigres | Expansion | Parque Gazcue | 26,000 | an expanded upper deck |
-| 1934 | Santo Domingo Tigres | Lights | Parque Gazcue |  | lights installed for night games |
 | 1934 | Washington Nationals | Expansion | Seventh Street Park | 30,300 | a second deck over the grandstand |
 | 1935 | Brisbane Bandits | Lights | Kangaroo Point Field |  | lights installed for night games |
 | 1935 | Buffalo Bisons | Expansion | Elmwood Field | 28,000 | a second deck over the grandstand |
@@ -591,6 +591,7 @@ Club kinds: 14 lifers, 68 traditional, 40 movers.
 | 1944 | Berlin Bears | Expansion | Stadion Grunewald | 27,100 | extra seats along the foul lines |
 | 1944 | Boston Red Sox | Expansion | Kenmore Park | 29,800 | extra seats along the foul lines |
 | 1944 | Boston Red Sox | Lights | Kenmore Park |  | lights installed for night games |
+| 1944 | Ciudad Trujillo Tigres | Expansion | Parque Gazcue | 30,800 | a second deck over the grandstand |
 | 1944 | Doha Pearls | Fences | Al-Rumaila Ground |  | a low board fence goes up in front of the old one: center comes in from 440 feet to 400 |
 | 1944 | Dubai Falcons | Lights | Deira Ground |  | lights installed for night games |
 | 1944 | Istanbul Janissaries | Fences | Haliç Park |  | a row of box seats goes in where the outfield was deepest: center comes in from 440 feet to 410; the tall wall stays where it is |
@@ -604,7 +605,6 @@ Club kinds: 14 lifers, 68 traditional, 40 movers.
 | 1944 | Puebla Pericos | Lights | Parque del Paseo Bravo |  | lights installed for night games |
 | 1944 | Raleigh Oaks | Fences | Oakwood Park |  | a row of box seats goes in where the outfield was deepest: center comes in from 440 feet to 400 |
 | 1944 | Rome Gladiators | Lights | Stadio della Rondinella |  | lights installed for night games |
-| 1944 | Santo Domingo Tigres | Expansion | Parque Gazcue | 30,800 | a second deck over the grandstand |
 | 1944 | Sydney Blue Sox | Lights | Rushcutters Bay Ground |  | lights installed for night games |
 | 1944 | Taipei Brothers | Lights | Yuanshan Field |  | lights installed for night games |
 | 1944 | Toronto Blue Jays | Fences | Don Valley Park |  | new bleachers are built in front of the old wall: center comes in from 445 feet to 415; the tall wall stays where it is |
@@ -731,10 +731,10 @@ Club kinds: 14 lifers, 68 traditional, 40 movers.
 | 1954 | Barcelona Blaugrana | New ballpark | Estadio Municipal de Barcelona | 43,600 | municipal stadium: a new home |
 | 1954 | Berlin Bears | New ballpark | Städtisches Stadion Berlin | 39,700 | municipal stadium: a new home |
 | 1954 | Charlotte Knights | Fences | Dilworth Park |  | a row of box seats goes in where the outfield was deepest: center comes in from 430 feet to 410; the tall wall stays where it is |
+| 1954 | Ciudad Trujillo Tigres | New ballpark | Estadio Municipal de Santo Domingo | 39,700 | municipal stadium: a new home |
 | 1954 | Minnesota Twins | Expansion | Lake Street Park | 32,800 | a second deck over the grandstand |
 | 1954 | Monterrey Sultanes | Renovation | Parque del Obispado | 40,600 | rebuilt in place, same name |
 | 1954 | Naples Vesuvians | New ballpark | Stadio Comunale di Napoli | 43,100 | municipal stadium: a new home |
-| 1954 | Santo Domingo Tigres | New ballpark | Estadio Municipal de Santo Domingo | 39,700 | municipal stadium: a new home |
 | 1955 | Doha Pearls | Expansion | Al-Rumaila Ground | 34,600 | extra seats along the foul lines |
 | 1955 | Guadalajara Mariachis | Renovation | Parque Agua Azul | 38,700 | rebuilt in place, same name |
 | 1955 | Hamburg Hanseatics | New ballpark | Elbstadion | 45,200 | municipal stadium: a new home |
@@ -825,7 +825,7 @@ Club kinds: 14 lifers, 68 traditional, 40 movers.
 | 1963 | Monterrey Sultanes | Expansion | Parque del Obispado | 51,100 | an expanded upper deck |
 | 1963 | Mumbai Monsoon | Expansion | Dadar Ground | 31,800 | new bleachers in the outfield |
 | 1963 | San Francisco Giants | New ballpark | San Francisco Stadium | 41,100 | municipal stadium: a new home |
-| 1963 | Yokohama BayStars | New ballpark | Yokohama Kōen Yakyūjō | 40,200 | municipal stadium: a new home |
+| 1963 | Yokohama BayStars | New ballpark | Yokohama Koen Yakyujo | 40,200 | municipal stadium: a new home |
 | 1964 | Accra Black Stars | Expansion | Korle Ground | 28,100 | extra seats along the foul lines |
 | 1964 | Hermosillo Naranjeros | Modernization | Estadio de la Alameda | 38,200 | suites added, the outfield rebuilt |
 | 1964 | Perth Heat | Expansion | Burswood Park | 40,000 | new bleachers in the outfield |
@@ -890,13 +890,13 @@ Club kinds: 14 lifers, 68 traditional, 40 movers.
 | 1970 | Toronto Blue Jays | Expansion | Toronto Memorial Stadium | 63,100 | extra seats along the foul lines |
 | 1970 | Valencia Ratpenats | New ballpark | Estadi Municipal de València | 41,300 | municipal stadium: a new home |
 | 1971 | Austin Bats | Expansion | Shoal Creek Park | 32,700 | a second deck over the grandstand |
+| 1971 | Ciudad Trujillo Tigres | Expansion | Estadio Municipal de Santo Domingo | 44,600 | extra seats along the foul lines |
 | 1971 | Dubai Falcons | Renovation | Deira Ground | 48,200 | rebuilt in place, same name; center comes in from 425 feet to 410 |
 | 1971 | Hamburg Hanseatics | Expansion | Elbstadion | 52,900 | an expanded upper deck |
 | 1971 | Havana Industriales | Modernization | Parque del Cerro | 24,400 | suites added, the outfield rebuilt |
 | 1971 | London Monarchs | Expansion | London Stadium | 58,500 | new bleachers in the outfield |
 | 1971 | Louisville Sluggers | New ballpark | Louisville Municipal Stadium | 43,900 | municipal stadium: a new home |
 | 1971 | Mumbai Monsoon | Modernization | Dadar Ground | 30,800 | new seats, scoreboard and concourses |
-| 1971 | Santo Domingo Tigres | Expansion | Estadio Municipal de Santo Domingo | 44,600 | extra seats along the foul lines |
 | 1971 | Torreón Algodoneros | New ballpark | Estadio Municipal de Torreón | 46,300 | municipal stadium: a new home |
 | 1972 | Amsterdam Ajax | Modernization | Amstelstadion | 27,600 | suites added, the outfield rebuilt |
 | 1972 | Athens Olympians | New ballpark | Athens Stadium | 44,200 | municipal stadium: a new home |
@@ -920,8 +920,8 @@ Club kinds: 14 lifers, 68 traditional, 40 movers.
 | 1974 | Leningrad Horsemen | Expansion | Nevsky Stadion | 58,900 | an expanded upper deck |
 | 1974 | Philadelphia Phillies | Expansion | Strawberry Mansion Park | 46,300 | new bleachers in the outfield |
 | 1975 | Atlanta Braves | Expansion | Atlanta Memorial Stadium | 50,800 | extra seats along the foul lines |
+| 1975 | Ciudad Trujillo Tigres | Expansion | Estadio Municipal de Santo Domingo | 55,000 | a second deck over the grandstand |
 | 1975 | Jakarta Komodos | New ballpark | Jakarta Stadium | 46,600 | municipal stadium: a new home |
-| 1975 | Santo Domingo Tigres | Expansion | Estadio Municipal de Santo Domingo | 55,000 | a second deck over the grandstand |
 | 1975 | Taipei Brothers | Renovation | Yuanshan Field | 51,300 | rebuilt in place, same name; center comes in from 420 feet to 405 |
 | 1975 | Vancouver Canadians | Modernization | Athletic Park | 34,400 | new seats, scoreboard and concourses |
 | 1976 | Brooklyn Robins | Expansion | Brooklyn Municipal Stadium | 51,800 | an expanded upper deck |
@@ -938,7 +938,7 @@ Club kinds: 14 lifers, 68 traditional, 40 movers.
 | 1977 | San Antonio Missions | Expansion | Mission Road Park | 47,900 | an expanded upper deck |
 | 1977 | Sapporo Fighters | Expansion | Maruyama Kyujo | 39,200 | an expanded upper deck |
 | 1977 | Winnipeg Grain Kings | Modernization | Red River Stadium | 39,200 | new clubhouses and press box, a few seats removed |
-| 1977 | Yokohama BayStars | Expansion | Yokohama Kōen Yakyūjō | 49,500 | extra seats along the foul lines |
+| 1977 | Yokohama BayStars | Expansion | Yokohama Koen Yakyujo | 49,500 | extra seats along the foul lines |
 | 1978 | Adelaide Magpies | Renovation | Jubilee Oval | 33,400 | rebuilt in place, same name |
 | 1978 | Doha Pearls | Expansion | Al-Rumaila Ground | 34,600 | extra seats along the foul lines |
 | 1978 | Fukuoka Hawks | Expansion | Fukuoka Municipal Stadium | 51,500 | a second deck over the grandstand |
@@ -1052,6 +1052,7 @@ Club kinds: 14 lifers, 68 traditional, 40 movers.
 | 1992 | Valencia Ratpenats | Renovation | Estadi Municipal de València | 39,900 | rebuilt in place, same name |
 | 1993 | Busan Seagulls | Expansion | Busan Civic Stadium | 67,900 | extra seats along the foul lines |
 | 1993 | Chicago White Sox | Expansion | Bridgeport Park | 56,300 | extra seats along the foul lines |
+| 1993 | Ciudad Trujillo Tigres | New ballpark | Estadio de los Tigres | 41,200 | modern ballpark: a new home |
 | 1993 | Detroit Tigers | Expansion | Corktown Park | 53,200 | an expanded upper deck |
 | 1993 | Hermosillo Naranjeros | Expansion | Estadio de la Alameda | 38,200 | a second deck over the grandstand |
 | 1993 | Maracaibo Águilas | New ballpark | Nuevo Estadio Maracaibo | 39,100 | modern ballpark: a new home |
@@ -1059,7 +1060,6 @@ Club kinds: 14 lifers, 68 traditional, 40 movers.
 | 1993 | Minnesota Twins | New ballpark | Twins Ballpark | 42,200 | modern ballpark: a new home |
 | 1993 | Montreal Expos | New ballpark | Stade des Expos | 43,600 | modern ballpark: a new home |
 | 1993 | Panama City Canaleros | Expansion | Estadio Municipal de Panamá | 50,300 | extra seats along the foul lines |
-| 1993 | Santo Domingo Tigres | New ballpark | Estadio de los Tigres | 41,200 | modern ballpark: a new home |
 | 1993 | São Paulo Jaguares | New ballpark | Novo Estádio de São Paulo | 46,300 | modern ballpark: a new home |
 | 1993 | Taipei Brothers | Expansion | Yuanshan Field | 57,300 | extra seats along the foul lines |
 | 1993 | Vienna Waltz | New ballpark | Emperors-Arena | 38,200 | modern ballpark: a new home |
@@ -1095,7 +1095,7 @@ Club kinds: 14 lifers, 68 traditional, 40 movers.
 | 1998 | Rome Gladiators | Renovation | Stadio della Rondinella | 59,000 | rebuilt in place, same name; center comes in from 425 feet to 405 |
 | 1998 | Tampa Bay Rays | Expansion | Tampa Bay Stadium | 62,400 | a second deck over the grandstand |
 | 1998 | Torreón Algodoneros | Expansion | Estadio Municipal de Torreón | 54,100 | a second deck over the grandstand |
-| 1998 | Yokohama BayStars | Renovation | Yokohama Kōen Yakyūjō | 52,400 | rebuilt in place, same name |
+| 1998 | Yokohama BayStars | Renovation | Yokohama Koen Yakyujo | 52,400 | rebuilt in place, same name |
 | 1999 | Caracas Leones | Renovation | Estadio Nacional de Béisbol | 66,500 | rebuilt in place, same name |
 | 1999 | Munich Monks | Expansion | Stadion Sendling | 62,100 | a second deck over the grandstand |
 | 1999 | Nairobi Runners | Expansion | Nairobi Stadium | 57,200 | extra seats along the foul lines |

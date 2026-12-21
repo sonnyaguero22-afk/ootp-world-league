@@ -6054,7 +6054,7 @@
 {
 "year": 1963,
 "type": "New ballpark",
-"park": "Yokohama Kōen Yakyūjō",
+"park": "Yokohama Koen Yakyujo",
 "capacity": 40200,
 "note": "municipal stadium: a new home",
 "dims": {
@@ -6067,14 +6067,14 @@
 {
 "year": 1977,
 "type": "Expansion",
-"park": "Yokohama Kōen Yakyūjō",
+"park": "Yokohama Koen Yakyujo",
 "capacity": 49500,
 "note": "extra seats along the foul lines"
 },
 {
 "year": 1998,
 "type": "Renovation",
-"park": "Yokohama Kōen Yakyūjō",
+"park": "Yokohama Koen Yakyujo",
 "capacity": 52400,
 "note": "rebuilt in place, same name"
 }
