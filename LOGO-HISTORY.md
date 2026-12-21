@@ -26,7 +26,7 @@ club already had), Athens (its 1945 patch tells the story), Marseille, Bordeaux,
 |---|---|---|
 | Spain | Madrid Blancos, Barcelona | *Checked, drawn.* Crown off 1931 to 1940; two Catalan bars 1940 to 1948 |
 | Italy | Milan, Naples, Rome (both) | Fascist rule 1922 to 1943: the fasces on club badges, foreign names made Italian. Classic crest *checked, drawn*; clubs to do (Naples 1934, Rome 1935) |
-| Russia | Leningrad | Soviet from 1917. The 1924 logo fits; nothing is dated between it and 1992 |
+| Russia | Leningrad | Soviet from 1917. Drawn: a 1936 Soviet sports pennant with the red star and the hammer and sickle (Sonny, December 2026), worn until the 1992 rename. Moscow (joins 1990) should wear the Soviet star in its first logo and change for Russia in 1992 |
 | Germany | Berlin, Munich, Hamburg, Cologne | Nazi rule from 1933: see `CLASSIC.md`. Drawn: Munich 1938, Berlin 1939, Hamburg 1939, and a Cologne patch of 1939 |
 | Korea | Seoul, Busan, Pyongyang | Japanese rule 1910 to 1945. The logos carry Hangul throughout |
 | Taiwan | Taipei | Japanese rule 1895 to 1945, when the city was Taihoku |
