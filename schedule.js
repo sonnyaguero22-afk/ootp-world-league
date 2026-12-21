@@ -69,7 +69,7 @@ const year = Number(args.year || new Date().getFullYear());
 
 // --plan: the season as data/expansion-plan.json has it (clubs joined by that year, divisions after the
 // realignment, its season length). Clubs not yet in OOTP get stand-in ids from 9001 until the plan gives an "id".
-let planGames, planDiv, planInter;
+let planGames, planDiv, planInter, planStart;
 if (args.plan) {
   const P = JSON.parse(fs.readFileSync(args.plan === true ? path.join(__dirname, 'data/expansion-plan.json') : args.plan, 'utf8'));
   const after = year >= P.realignment.year;
@@ -90,7 +90,7 @@ if (args.plan) {
     structure[c.sub].divs[after ? c.divFrom1969 : c.div].teams.push(cid);
     if (!known) nameOf[cid] = full;
   }
-  for (const s of P.seasons) if (s.year <= year) { planGames = s.games; if (s.div !== undefined) planDiv = s.div; if (s.inter !== undefined) planInter = s.inter; }
+  for (const s of P.seasons) if (s.year <= year) { planGames = s.games; if (s.div !== undefined) planDiv = s.div; if (s.inter !== undefined) planInter = s.inter; if (s.start !== undefined) planStart = s.start; }
 }
 // A club that takes a new name for this season already has it in OOTP, while the data still has last season's.
 const renames = JSON.parse(fs.readFileSync(path.join(__dirname, 'data/renames.json'), 'utf8'));
@@ -118,7 +118,7 @@ const interSeries = Number(args.inter ?? planInter ?? 0);
 // or OOTP refuses the import. The SBL has it on (1) even while it plays no interleague games.
 const leagueInter = Number(args['league-inter'] ?? 1);
 const seed = Number(args.seed || year);
-const [startM, startD] = String(args.start || '04-15').split('-').map(Number);
+const [startM, startD] = String(args.start || planStart || '04-15').split('-').map(Number);
 
 // ---------- seeded random ----------
 let rs = seed >>> 0 || 1;

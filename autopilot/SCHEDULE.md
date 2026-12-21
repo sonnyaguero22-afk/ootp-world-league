@@ -8,7 +8,10 @@ January 20 (21 in leap years), with one save: see "Two kinds of offseason" in `A
 **1902 only, first:** if `autopilot/CLASSIC-TEST.md` says PENDING, follow it now (on a copy of the save), then come back here.
 
 1. Build the file for the clubs that are really in the save:
-   - `node schedule.js --plan --year Y --start 03-26 --list` when every club planned through Y is in OOTP
+   - `node schedule.js --plan --year Y --start 03-26 --list` when every club planned through Y is in OOTP; from 1961 leave
+     `--start` out, so the plan's March 19 Opening Day is used (162 games still end in early October). In the 1961
+     preseason also cut the rest days BETWEEN playoff rounds to one (SBL > League Settings, playoffs), keeping the travel
+     days inside each series, so the World Series ends in early November. Read it back and note it in the log.
    - add `--no-new` when planned clubs were not added (it uses only the clubs in `data/sbl.json`, so if that is behind
      the save, check the club count it prints)
 

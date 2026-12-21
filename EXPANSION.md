@@ -21,7 +21,7 @@ Generated from `data/expansion-plan.json` by `node expansion.js` (edit the JSON,
 | 1904 | 154 | about 60% | as in the majors from 1904 |
 | 1918 | 126 | about 60% | shortened by the Great War and the flu |
 | 1920 | 154 | about 62% |  |
-| 1961 | 162 | about 62% | as in the majors from 1961 |
+| 1961 | 162 | about 62% | as in the majors from 1961; Opening Day moves up a week to March 19 (four weeks of spring training) so the longer season still ends with the World Series in early November (Sonny, December 2026) |
 | 1969 | 162 | about 70% | the realignment: the division becomes the heart of the season |
 
 ## Waves
