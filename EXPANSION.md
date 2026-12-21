@@ -176,6 +176,8 @@ Generated from `data/expansion-plan.json` by `node expansion.js` (edit the JSON,
 | 1960 | Delhi Rajas (DEL) | Southeast Asia | Yamuna Park, 30,000: on the old river flats below the Red Fort walls; in May the loo, the hot dust wind off Rajasthan, turns fly balls to left into adventures, and the season opens early to beat the heat | Agra Mughals | Jaipur Jewels | Chandigarh Builders |
 | 1961 | Phoenix Firebirds (PHX) | Texas | Papago Park Stadium, 28,000: among the red buttes of Papago Park; the dry desert air carries the ball, so the fences sit deep, and night games start after sundown when the stands have cooled | Tucson Saguaros | Flagstaff Stargazers | Yuma Scorchers |
 | 1961 | Hiroshima Carp (HIR) | Japan | Hiroshima Shimin Kyujo, 30,500: across the river from the Peace Park, built by a city that raised the money barrel by barrel from its own citizens; the lights were the first in western Japan | Okayama Ogres | Kure Ironworks | Fukuyama Sea Bream |
+| 1962 | Porto Alegre Farrapos (POA) | South America | Estádio dos Farrapos, 27,500: by the Guaíba waterfront, where the minuano wind blows cold off the pampas in winter and knocks down fly balls to right; gaúcho fans pass the chimarrão gourd along the rows | Caxias do Sul Vinhateiros | Pelotas Charqueadores | Santa Maria Lanceiros |
+| 1962 | Léopoldville Leopards (LEO) | Africa | Stade du Fleuve, 30,000: on the bank of the Congo across from Brazzaville, the only park in the league with another capital city in view; rumba bands play between innings and the river mist rolls in at night | Matadi River Pilots | Kikwit Mangos | Boma Congos |
 
 ## The 1969 realignment
 

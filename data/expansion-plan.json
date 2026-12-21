@@ -4722,7 +4722,64 @@
      "sub": 0,
      "div": 9,
      "divFrom1969": 9,
-     "park": "municipal stadium"
+     "park": "municipal stadium",
+     "abbr": "POA",
+     "logo": "porto_alegre_farrapos.png",
+     "colors": [
+      "#1D5C3A",
+      "#C8102E",
+      "#F2C230",
+      "#1D5C3A"
+     ],
+     "ootp": {
+      "nation": 28,
+      "cityId": 60516
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Caxias do Sul",
+       "nick": "Vinhateiros"
+      },
+      {
+       "level": "AA",
+       "city": "Pelotas",
+       "nick": "Charqueadores"
+      },
+      {
+       "level": "A",
+       "city": "Santa Maria",
+       "nick": "Lanceiros"
+      }
+     ],
+     "farmAbbr": [
+      "CXS",
+      "PEL",
+      "SMA"
+     ],
+     "firstPark": {
+      "park": "Estádio dos Farrapos",
+      "capacity": 27500,
+      "lines": [
+       330,
+       365,
+       385,
+       405,
+       385,
+       365,
+       330
+      ],
+      "walls": [
+       10,
+       10,
+       10,
+       10,
+       10,
+       10,
+       10
+      ],
+      "quirk": "by the Guaíba waterfront, where the minuano wind blows cold off the pampas in winter and knocks down fly balls to right; gaúcho fans pass the chimarrão gourd along the rows"
+     }
     },
     {
      "city": "Léopoldville",
@@ -4732,7 +4789,64 @@
      "div": 7,
      "divFrom1969": 7,
      "park": "municipal stadium",
-     "note": "Kinshasa from 1966"
+     "note": "Kinshasa from 1966",
+     "abbr": "LEO",
+     "logo": "leopoldville_leopards.png",
+     "colors": [
+      "#007A5E",
+      "#F7D618",
+      "#CE1021",
+      "#007A5E"
+     ],
+     "ootp": {
+      "nation": 228,
+      "cityId": 38640
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Matadi",
+       "nick": "River Pilots"
+      },
+      {
+       "level": "AA",
+       "city": "Kikwit",
+       "nick": "Mangos"
+      },
+      {
+       "level": "A",
+       "city": "Boma",
+       "nick": "Congos"
+      }
+     ],
+     "farmAbbr": [
+      "MTD",
+      "KWT",
+      "BMA"
+     ],
+     "firstPark": {
+      "park": "Stade du Fleuve",
+      "capacity": 30000,
+      "lines": [
+       330,
+       360,
+       380,
+       405,
+       380,
+       360,
+       330
+      ],
+      "walls": [
+       10,
+       10,
+       10,
+       10,
+       10,
+       10,
+       10
+      ],
+      "quirk": "on the bank of the Congo across from Brazzaville, the only park in the league with another capital city in view; rumba bands play between innings and the river mist rolls in at night"
+     }
     }
    ]
   },
