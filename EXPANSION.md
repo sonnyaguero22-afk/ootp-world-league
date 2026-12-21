@@ -173,7 +173,7 @@ Generated from `data/expansion-plan.json` by `node expansion.js` (edit the JSON,
 | 1958 | Lima Incas (LIM) | South America | Estadio del Rímac, 26,500: by the Rímac river in a city where it almost never rains; the grey garúa mist rolls in on winter nights and swallows high flies, and the outfielders learn to listen for the ball | Arequipa Sillareros | Trujillo Chalanes | Ica Pisqueros |
 | 1958 | Wellington Gales (WLG) | Oceania | Kilbirnie Park, 22,000: below the hills on the isthmus, open to the southerly off Cook Strait; the flags on the light towers are checked before every pitch, and a fly ball to right can come back to the infield | Palmerston North Shearers | Napier Art Decos | Nelson Hop Pickers |
 | 1960 | Valencia Navegantes (VLN) | Caribbean | Estadio del Cabriales, 25,500: on the bank of the Cabriales river, under the green Carabobo hills; afternoon storms blow in off the lake on schedule, so games start at seven and the grounds crew keeps the tarp half unrolled | Puerto Cabello Marinos | Barquisimeto Crepusculares | San Carlos Llaneros |
-| 1960 | Delhi Rajas (DEL) | Southeast Asia | Yamuna Park, 30,000: on the old river flats below the Red Fort walls; in May the loo, the hot dust wind off Rajasthan, turns fly balls to left into adventures, and the season opens early to beat the heat | Agra Mughals | Jaipur Jewels | Chandigarh Lakers |
+| 1960 | Delhi Rajas (DEL) | Southeast Asia | Yamuna Park, 30,000: on the old river flats below the Red Fort walls; in May the loo, the hot dust wind off Rajasthan, turns fly balls to left into adventures, and the season opens early to beat the heat | Agra Mughals | Jaipur Jewels | Chandigarh Builders |
 
 ## The 1969 realignment
 
