@@ -523,5 +523,18 @@ module.exports = ({ star, baseball, SERIF, SANS }) => {
       const mull = Array.from({ length: 9 }, (_, i) => `<path d="M${90 + i * 40},120 V300" stroke="${D}" stroke-width="5"/>`).join('');
       return clip('dor56', 'M60,400 C20,150 120,40 210,40 C230,40 270,40 290,40 C380,40 480,150 440,400 Z', `${bg(L)}${mull}<path d="M30,130 Q250,330 470,130 V30 H30 Z" fill="${G}"/><path d="M60,120 Q250,296 440,120" fill="none" stroke="#63A873" stroke-width="7"/>`) + [a, b].map(d => `<path data-edge="" d="${d}" fill="none" stroke="${K}" stroke-width="44" stroke-linecap="round"/><path d="${d}" fill="none" stroke="${S}" stroke-width="22" stroke-linecap="round"/>`).join('') + baseball(250, 188, 66)
         + solid('M26,418 H474 V470 H26 Z', D, 10) + plate36(286, 84, R, C) + t('RALEIGH', 250, 348, 56, W, 378) + foot36(370, C, G, 1956); } };
+
+  out['allstar_1957.png'] = { colors: ['#1D4E89', '#E3B04B'], about: 'Leningrad hosts the 1957 All-Star Game. The crest is the tower of the Admiralty, ochre and white, with its gilded spire and the little golden ship on top, the weathervane that has been the emblem of the city since the 1700s; in the war its spire was painted over and hidden under netting so German gunners could not aim by it. The game is in Russian, Матч всех звёзд, under the white nights of a northern summer.',
+    svg: () => { const B = '#1D4E89', Y = '#E3B04B', G = '#D9A520', C = '#FFF8EA', R = '#C8322B', D = '#2B3A55', P = '#F2C9C8', L = '#DCE6F2';
+      const cols = Array.from({ length: 8 }, (_, i) => `<rect x="${182 + i * 19}" y="220" width="8" height="30" fill="${W}" stroke="${K}" stroke-width="2.5"/>`).join('');
+      const ship = `<path d="M250,124 V56" stroke="${K}" stroke-width="5"/><path d="M212,100 H288 L276,118 H224 Z" fill="${G}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/><path d="M250,62 C268,70 268,90 250,96 Z M230,72 C246,78 246,92 230,96 Z M270,72 C286,78 286,92 270,96 Z M230,66 V100 M270,66 V100" fill="${G}" stroke="${K}" stroke-width="3" stroke-linejoin="round"/><path d="M250,58 L270,50 L250,44" fill="${R}" stroke="${K}" stroke-width="2.5" stroke-linejoin="round"/><circle cx="250" cy="128" r="8" fill="${G}" stroke="${K}" stroke-width="3"/>`;
+      return solid('M250,40 m-128,128 a128,128 0 1,0 256,0 a128,128 0 1,0 -256,0', L, 12) + clip('sky57', 'M250,46 m-122,122 a122,122 0 1,0 244,0 a122,122 0 1,0 -244,0', `<path d="M100,214 C190,190 310,190 400,214 V300 H100 Z" fill="${P}"/>`)
+        + `<path d="M250,134 L261,186 H239 Z" fill="${G}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/><path d="M245,156 H255 M243,170 H257" stroke="${K}" stroke-width="3"/>` + ship
+        + `<path d="M204,214 Q204,184 250,184 Q296,184 296,214 Z" fill="${G}" stroke="${K}" stroke-width="5"/><rect x="170" y="212" width="160" height="40" fill="${C}" stroke="${K}" stroke-width="5"/>${cols}`
+        + solid('M24,252 H476 V488 H24 Z', Y, 13) + `<rect x="36" y="266" width="428" height="44" fill="${C}" stroke="${K}" stroke-width="5"/>` + t('МАТЧ ВСЕХ ЗВЁЗД', 250, 299, 30, R, 380, { sans: 1 })
+        + `<rect x="36" y="320" width="428" height="60" fill="${B}" stroke="${K}" stroke-width="6"/>` + t('ЛЕНИНГРАД', 250, 367, 48, W, 384)
+        + `<path d="M196,488 V444 A54,54 0 0 1 304,444 V488 Z" fill="${C}" stroke="${K}" stroke-width="6"/><path d="M210,488 V446 A40,40 0 0 1 290,446 V488 Z" fill="${D}"/>` + baseball(250, 452, 30)
+        + [150, 350].map(x => `<rect x="${x - 9}" y="392" width="18" height="96" fill="${C}" stroke="${K}" stroke-width="4"/>`).join('')
+        + t('19', 88, 456, 48, B, 0, { sans: 1 }) + t('57', 412, 456, 48, B, 0, { sans: 1 }); } };
   return out;
 };

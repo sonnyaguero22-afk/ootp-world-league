@@ -84,7 +84,12 @@ settings, working in this repo's folder:
 > 5. Run `node spawns.js <the Y-1 dump's csv folder> --write` (players from my names list, CLAUDE.md Notable names; skipped
 >    from 1906 to 1956, when 579 slipped by), then commit and push `data/fixes.json` and `data/sbl`. Write each new spawn
 >    into the Spawned column of my names sheet (the lines are in autopilot/local/spawns-<Y-1>.txt) and tell me who appeared.
-> 6. Go on to Y+1.
+> 6. Draw every logo the import says is still missing (`node offseason.js` prints them: the All-Star Game's for its host,
+>    rebrands and alternates due, national crests, league and division marks, World Series logos from 1978), each by the
+>    rules in CLAUDE.md and LOGO-HISTORY.md, in a subagent if the run is long. Render them, open each PNG to check that no
+>    text touches an edge, make the thumbnails, then commit and push. Logos due in Y's offseason come first, since step 2
+>    skips any not drawn.
+> 7. Go on to Y+1.
 >
 > The first time, find where OOTP edits a ballpark and where the save keeps team logos (look for the current
 > file, such as washington_nationals.png, in the save folder), and write both into notes.md. Show me the first

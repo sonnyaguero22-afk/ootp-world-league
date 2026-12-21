@@ -56,6 +56,13 @@ read('divisions', r => r.league_id === LEAGUE).forEach(r => {
   const k = r.sub_league_id + '-' + r.division_id;
   divs[k] = fixes.divisions[k] || r.name;
 });
+// OOTP exports only today's division names, so each set is kept from the season it began (data/division-names.json),
+// for the pages of divisions that were renamed or ended (the 1969 realignment): a new entry whenever the names change.
+{
+  const f = path.join(__dirname, 'data', 'division-names.json'), eras = fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : {};
+  const last = Object.keys(eras).filter(k => /^\d{4}$/.test(k) && +k <= year).sort().pop();
+  if (!last || JSON.stringify(eras[last]) !== JSON.stringify(divs)) { eras[year] = divs; fs.writeFileSync(f, JSON.stringify(eras, null, 1) + '\n'); console.log(`division names ${last ? 'changed' : 'saved'} in ${year}`); }
+}
 
 // Teams: the 100 SBL clubs, with their farm teams by level.
 const allTeams = read('teams');
