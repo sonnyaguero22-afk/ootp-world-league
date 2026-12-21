@@ -175,7 +175,7 @@ Generated from `data/expansion-plan.json` by `node expansion.js` (edit the JSON,
 | 1960 | Valencia Navegantes (VLN) | Caribbean | Estadio del Cabriales, 25,500: on the bank of the Cabriales river, under the green Carabobo hills; afternoon storms blow in off the lake on schedule, so games start at seven and the grounds crew keeps the tarp half unrolled | Puerto Cabello Marinos | Barquisimeto Crepusculares | San Carlos Llaneros |
 | 1960 | Delhi Rajas (DEL) | Southeast Asia | Yamuna Park, 30,000: on the old river flats below the Red Fort walls; in May the loo, the hot dust wind off Rajasthan, turns fly balls to left into adventures, and the season opens early to beat the heat | Agra Mughals | Jaipur Jewels | Chandigarh Builders |
 | 1961 | Phoenix Firebirds (PHX) | Texas | Papago Park Stadium, 28,000: among the red buttes of Papago Park; the dry desert air carries the ball, so the fences sit deep, and night games start after sundown when the stands have cooled | Tucson Saguaros | Flagstaff Stargazers | Yuma Scorchers |
-| 1961 | Hiroshima Carp (HIR) | Japan | Hiroshima Shimin Kyujo, 30,500: across the river from the Peace Park, built by a city that raised the money barrel by barrel from its own citizens; the lights were the first in western Japan | Okayama Ogres | Kure Ironworks | Fukuyama Rosebuds |
+| 1961 | Hiroshima Carp (HIR) | Japan | Hiroshima Shimin Kyujo, 30,500: across the river from the Peace Park, built by a city that raised the money barrel by barrel from its own citizens; the lights were the first in western Japan | Okayama Ogres | Kure Ironworks | Fukuyama Castlemen |
 
 ## The 1969 realignment
 
