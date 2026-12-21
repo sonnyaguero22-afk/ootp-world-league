@@ -119,7 +119,7 @@ footer{color:var(--muted);font-size:12px;text-align:center;padding:20px}
   <nav><a href="#home">Main page</a><a href="#seasons">Seasons</a><a href="#teams">Teams</a><a href="#divisions">Divisions</a><a href="#logos">Logos</a><a href="#rivalries">Rivalries</a><a href="#ws">World Series</a><a href="#classic">World Classic</a><a href="#money">Finances</a><a href="#parks">Ballparks</a><a href="#storylines">Storylines</a><a href="#map">Map</a><a href="#timeline">Timeline</a><a href="#players">Players</a><a href="#awards">Awards</a><a href="#champions">Champions</a><a href="#hof">Hall of Fame</a><a href="#records">Records</a></nav>
   <div class="search"><input id="q" placeholder="Search players and teams" autocomplete="off"><div class="sugg" id="sugg" hidden></div></div>
 </div></header>
-<main id="main"></main>
+<main id="main"><p class="muted">Loading the encyclopedia…</p></main>
 <footer id="foot"></footer>
 <script src="data.js"></script>
 <script>
@@ -2318,6 +2318,27 @@ function clubHof(t) {
 }
 INDEX.push(...[['Hall of Fame', '#hof', `${LG} Hall of Fame`, 1], ['Club halls of fame', '#clubhof', 'Hall of Fame', 1], ...HOF_YEARS.map(y => [`Hall of Fame class of ${y}`, `#hof-${y}`, 'Hall of Fame']), ...Object.keys(HOF.teams).map(t => [`${tName(t)} Hall of Fame`, `#clubhof-${t}`, 'Hall of Fame'])].map(x => Object.assign(x, { k: norm(x[0]) })));
 
+// Minor-league and amateur lines live in farm/<id % D.farmShards>.json (build.js): a player page fetches its shard
+// once and puts the rows back in their places in D.bat and D.pit before it draws.
+const FARM_DONE = new Set();
+function withFarm(id, draw) {
+  const n = +id % (D.farmShards || 1), h = location.hash;
+  if (!D.farmShards || FARM_DONE.has(n)) return draw();
+  $('#main').innerHTML = '<p class="muted">Loading…</p>';
+  fetch(`farm/${n}.json`).then(r => r.ok ? r.json() : {}).then(sh => {
+    FARM_DONE.add(n);
+    for (const [pid, x] of Object.entries(sh)) for (const [k, key] of [['b', 'bat'], ['q', 'pit']]) {
+      if (!x[k]) continue;
+      const core = D[key][pid] || [], all = new Array(core.length + x[k].length); let j = 0;
+      x[k].forEach(([i, r]) => { all[i] = r; });
+      for (let i = 0; i < all.length; i++) if (!all[i]) all[i] = core[j++];
+      D[key][pid] = all;
+    }
+  }).catch(err => console.error(err)).finally(() => {
+    if (location.hash !== h) return;
+    try { draw(); } catch (err) { console.error(err); page('Error', '', `<p>Something went wrong building this page.</p><pre>${esc(err.stack)}</pre>`); }
+  });
+}
 function route() {
   const h = location.hash.slice(1) || 'home';
   const [k, ...rest] = h.split('-'), v = rest.join('-');
@@ -2327,7 +2348,7 @@ function route() {
       if (k === 'team' && v.endsWith('-logo')) { team(v.slice(0, -5)); const el = document.getElementById('lg'); if (el) el.scrollIntoView(); return; }
       if (k === 'team' && /^\d+-\d{4}$/.test(v)) { const [tid, yy] = v.split('-'); return teamSeason(tid, +yy); }
       if (k === 'team') return team(v);
-      if (k === 'p') return player(v);
+      if (k === 'p') return withFarm(v, () => player(v));
       if (k === 'classic') return classic(v);
       if (k === 'nt') return nationalTeam(v);
       if (k === 'rivalry') return rivalry(v);

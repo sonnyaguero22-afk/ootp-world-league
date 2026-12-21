@@ -143,6 +143,20 @@ D.hof = require('./hof')(D);
 // Death dates (deaths.js): drawn, site only; a player's shows once the league reaches it.
 D.died = require('./deaths')(D).died;
 D.built = new Date().toISOString();
-fs.writeFileSync(path.join(PUB, 'data.js'), 'window.D=' + JSON.stringify(D) + ';\n');
+// Minor-league and amateur lines (level 2 and up: two thirds of all stat rows) are needed only on a player's own page,
+// so they go into public/farm/<id % FARM_SHARDS>.json, which that page fetches: { id: { b: [[index, row]], q: [...] } },
+// index being the row's place in the player's full list. Custom players keep theirs, for their index page.
+// D.farmShards tells the page how many shards there are. JSON.parse on a string loads faster than a literal this big.
+const FARM_SHARDS = 256, shards = Array.from({ length: FARM_SHARDS }, () => ({}));
+for (const [key, k] of [['bat', 'b'], ['pit', 'q']]) for (const [id, rows] of Object.entries(D[key])) {
+  if (D.players[id]?.ootp || rows.every(r => r[2] === 1)) continue;
+  const s = shards[+id % FARM_SHARDS]; (s[id] = s[id] || {})[k] = rows.map((r, i) => [i, r]).filter(([, r]) => r[2] !== 1);
+  D[key][id] = rows.filter(r => r[2] === 1);
+}
+D.farmShards = FARM_SHARDS;
+fs.rmSync(path.join(PUB, 'farm'), { recursive: true, force: true }); fs.mkdirSync(path.join(PUB, 'farm'), { recursive: true });
+shards.forEach((s, i) => fs.writeFileSync(path.join(PUB, 'farm', i + '.json'), JSON.stringify(s)));
+const json = JSON.stringify(D).replace(/\\/g, '\\\\').replace(/'/g, "\\'").replace(/\u2028/g, '\\u2028').replace(/\u2029/g, '\\u2029');
+fs.writeFileSync(path.join(PUB, 'data.js'), "window.D=JSON.parse('" + json + "');\n");
 fs.copyFileSync(path.join(ROOT, 'site', 'index.html'), path.join(PUB, 'index.html'));
 console.log(`built: ${Object.keys(D.seasons).length} seasons, ${Object.keys(D.players).length} players, ${D.logos.length} logos`);
