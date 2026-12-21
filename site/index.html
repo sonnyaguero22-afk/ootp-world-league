@@ -133,6 +133,8 @@ const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const YEARS = Object.keys(D.seasons).map(Number).sort((a, b) => a - b);
 const FIRST = YEARS[0], LAST = YEARS[YEARS.length - 1];
+// OOTP called the round the "Wildcard Series" in 1871 and 1872 and the "Wild Card Series" after: one spelling here.
+Object.values(D.playoffs || {}).forEach(p => { p.rounds = (p.rounds || []).map(r => String(r).replace(/\bWildcard\b/, 'Wild Card')); });
 const LG = D.league.abbr;
 const POS = { 1: 'P', 2: 'C', 3: '1B', 4: '2B', 5: '3B', 6: 'SS', 7: 'LF', 8: 'CF', 9: 'RF', 10: 'DH' };
 const POSNAME = { 1: 'pitcher', 2: 'catcher', 3: 'first baseman', 4: 'second baseman', 5: 'third baseman', 6: 'shortstop', 7: 'left fielder', 8: 'center fielder', 9: 'right fielder', 10: 'designated hitter' };
@@ -328,7 +330,9 @@ const sblPit = id => (D.pit[id] || []).filter(r => r[Q.lv] === 1 && !r[Q.po]);
 Object.entries(D.allstars || {}).forEach(([y, r]) => r.forEach(([s, p]) => { const row = [...sblBat(p), ...sblPit(p)].find(q => q[0] === +y); D.awards.push([p, +y, s, 'allstar', 1, 0, row ? row[1] : P[p]?.team || 0]); }));
 const yearsIn = id => [...new Set([...sblBat(id).map(r => r[0]), ...sblPit(id).map(r => r[0])])].sort();
 const awardsOf = id => D.awards.filter(a => a[0] === +id);
-const gamesIn = y => Math.max(...Object.values(D.seasons[y].teams).map(t => t.w + t.l));
+// The season's length: the most common games played (a one-game tiebreaker gives a few clubs one more).
+const GAMES_IN = {};
+const gamesIn = y => GAMES_IN[y] = GAMES_IN[y] || (() => { const c = {}; Object.values(D.seasons[y].teams).forEach(t => { c[t.w + t.l] = (c[t.w + t.l] || 0) + 1; }); return +Object.entries(c).sort((a, b) => b[1] - a[1] || b[0] - a[0])[0][0]; })();
 
 // Every SBL season line, for leaders and records.
 const ALLBAT = [], ALLPIT = [];
@@ -567,8 +571,8 @@ function team(id) {
   const lead = (arr, f, kind, min) => arr.filter(x => !min || min(x.r)).map(x => ({ ...x, v: f(x.r) })).filter(x => isFinite(x.v)).sort((a, b) => kind === 'era' ? a.v - b.v : b.v - a.v).slice(0, 5);
   const box = (label, arr, kind) => table([label, ''], arr.map(x => tr([pLink(x.id), [fmtStat(x.v, kind)]])));
   const lede = `The <b>${esc(t.city)} ${esc(t.nick)}</b> are a professional baseball team based in ${esc(where)}. They compete in the ${esc(D.league.name)} as a member of the ${dLink(t.sub, t.div, 0)} Division of the ${subLink(t.sub)}. `
-    + `Founded in ${ys[0] || FIRST} as one of the league's original clubs, the ${esc(t.nick)} play their home games at ${esc(t.park || 'their home ballpark')} in ${nLink(t.nation) || esc(where)}. `
-    + `Through ${LAST}, they have an all-time record of ${W}–${L} (${pct(W / (W + L))}), with ${plural(po, 'postseason appearance')}${divTitles ? `, ${plural(divTitles, 'division title')}` : ''} and ${titles.length ? `${plural(titles.length, 'championship')} (${titles.map(yLink).join(', ')})` : 'no championships yet'}.`;
+    + `${ys[0] && ys[0] > FIRST ? `They joined the league in ${yLink(ys[0])}, when it grew to ${Object.keys(D.seasons[ys[0]]?.teams || {}).length} clubs, and play` : `Founded in ${FIRST} as one of the league's original clubs, the ${esc(t.nick)} play`} their home games at ${esc(t.park || 'their home ballpark')} in ${esc(t.city)}. `
+    + `Through ${LAST}, they have an all-time record of ${W}–${L} (${pct(W / (W + L))}), with ${po ? plural(po, 'postseason appearance') : 'no postseason appearances'}${divTitles ? `, ${plural(divTitles, 'division title')}` : ''} and ${titles.length ? `${plural(titles.length, 'championship')} (${titles.map(yLink).join(', ')})` : 'no championships yet'}.`;
   const about = hasLogo(id) && D.logoAbout[t.logo];
   const ib = infobox(`${esc(t.city)} ${esc(t.nick)}`, about ? `<a href="javascript:void(0)" title="About the logo" onclick="document.getElementById('lg').scrollIntoView()">${crest(id, 140)}</a>` : crest(id, 140), [
     ['Founded', ys[0] ? yLink(ys[0]) : FIRST], ['League', `<a href="#seasons">${esc(D.league.name)}</a>`], ['Division', `${dLink(t.sub, t.div, 26)} (${subLink(t.sub)})`],
@@ -893,7 +897,7 @@ function clStory(g, y) {
   if (changes) s.push(`${Cap(nm(w))} took the lead for good in ${half(last.k, last.i)}.`);
   if (w === g.home && g.line[1].length === g.inn && g.rh - (g.line[1][g.inn - 1] || 0) <= g.ra && (g.line[1][g.inn - 1] || 0) > 0) s.push('The winning run came in on the last play of the game.');
   const sc = b => b[4] + b[6] + 2 * b[7] + 3 * b[8] + b[5] + b[3] / 2, best = (g.bat[w] || []).slice().sort((p, q) => sc(q) - sc(p))[0];
-  if (best && sc(best) >= 2) s.push(`${clName(y, best[0])} led the winners with ${plural(best[4], 'hit')} in ${plural(best[2], 'at-bat')}${best[8] ? `, ${best[8] > 1 ? num(best[8]) + ' home runs' : 'a home run'}` : ''}${best[5] ? ` and ${best[5]} RBI` : ''}.`);
+  if (best && sc(best) >= 2) s.push(`${clName(y, best[0])} led the winners with ${plural(best[4], 'hit')} in ${plural(best[2], 'at-bat')}${best[8] ? `, ${best[8] > 1 ? num(best[8]) + ' home runs' : 'a home run'}` : ''}${best[5] ? ` and ${num(best[5])} RBI` : ''}.`);
   const wp = (g.pit[w] || []).find(p => p[0] === g.wp); if (wp) s.push(`${clName(y, g.wp)} was the winning pitcher, allowing ${plural(wp[3], 'run')} in ${ip(wp[1])} innings${g.sv ? `, and ${clName(y, g.sv)} earned the save` : ''}.`);
   return s.join(' ');
 }
@@ -2068,7 +2072,7 @@ function finalSeries(y) {
 const WS_YEARS = YEARS.filter(y => finalSeries(y));
 const wsLink = (y, text) => finalSeries(y) ? `<a href="#ws-${y}">${text || `${y} ${esc(finalSeries(y).name)}`}</a>` : (text || String(y));
 // The story of one game, from its line score and box score.
-function gameStory(g, y, k, wins) {
+function gameStory(g, y, k, wins, need = 4) {
   const n = g.inn || Math.max(g.line[0].length, g.line[1].length), w = g.ra > g.rh ? g.away : g.home, l = w === g.away ? g.home : g.away;
   const hi = Math.max(g.ra, g.rh), lo = Math.min(g.ra, g.rh), margin = hi - lo;
   // Walk the half-innings: first score, lead changes, the winner's biggest deficit, the biggest inning.
@@ -2095,17 +2099,17 @@ function gameStory(g, y, k, wins) {
   // Stars at the plate: the best line on each side.
   const score = b => b[4] + b[6] + 2 * b[7] + 3 * b[8] + b[5] + b[3] * 0.5;
   const star = t => (g.bat[t] || []).slice().sort((x, z) => score(z) - score(x))[0];
-  const bl = b => `${pLink(b[0])} went ${b[4]}-for-${b[2]}${b[8] ? ` with ${b[8] > 1 ? num(b[8]) + ' home runs' : 'a home run'}` : b[7] ? ` with ${b[7] > 1 ? num(b[7]) + ' triples' : 'a triple'}` : b[6] > 1 ? ` with ${num(b[6])} doubles` : ''}${b[5] ? `${b[8] || b[7] || b[6] > 1 ? ' and' : ' with'} ${b[5]} RBI` : ''}`;
+  const bl = b => `${pLink(b[0])} went ${b[4]}-for-${b[2]}${b[8] ? ` with ${b[8] > 1 ? num(b[8]) + ' home runs' : 'a home run'}` : b[7] ? ` with ${b[7] > 1 ? num(b[7]) + ' triples' : 'a triple'}` : b[6] > 1 ? ` with ${num(b[6])} doubles` : ''}${b[5] ? `${b[8] || b[7] || b[6] > 1 ? ' and' : ' with'} ${num(b[5])} RBI` : ''}`;
   const sw = star(w), sl = star(l);
   if (sw && score(sw) >= 3) s.push(`For the ${esc(nick(w))}, ${bl(sw)}${sl && score(sl) >= 4 ? `; for the ${esc(nick(l))}, ${bl(sl)}` : ''}.`);
   // On the mound.
   const pit = id => Object.values(g.pit).flat().find(r => r[0] === id);
   const wp = g.wp && pit(g.wp), lp = g.lp && pit(g.lp), cg = wp && wp[1] >= n * 3 - (walkoff ? 0 : 0) && (g.pit[w] || []).length === 1;
-  if (wp) s.push(`${pLink(g.wp)} ${cg ? (lo === 0 ? 'threw a complete-game shutout' : 'went the distance') : `pitched ${ip(wp[1])} innings`} for the win, allowing ${plural(wp[3], 'run')} on ${plural(wp[2], 'hit')} ${wp[6] ? `and striking out ${wp[6]}` : 'without a strikeout'}${g.sv ? `; ${pLink(g.sv)} got the save` : ''}${lp ? `. ${pLink(g.lp)} took the loss` : ''}.`);
+  if (wp) s.push(`${pLink(g.wp)} ${cg ? (lo === 0 ? 'threw a complete-game shutout' : 'went the distance') : `pitched ${ip(wp[1])} ${wp[1] === 3 ? 'inning' : 'innings'}`} for the win, allowing ${plural(wp[3], 'run')} on ${plural(wp[2], 'hit')} ${wp[6] ? `and striking out ${num(wp[6])}` : 'without a strikeout'}${g.sv ? `; ${pLink(g.sv)} got the save` : ''}${lp ? `. ${pLink(g.lp)} took the loss` : ''}.`);
   wins[w] = (wins[w] || 0) + 1;
   const [t0, t1] = Object.keys(wins).map(Number).length > 1 ? Object.keys(wins).map(Number) : [w, l];
   const ws = wins[w] || 0, ls = wins[l] || 0;
-  s.push(ws > ls ? `The ${esc(nick(w))} led the series ${ws}–${ls}.` : ws === ls ? `The series was tied ${ws}–${ls}.` : `The ${esc(nick(l))} still led the series ${ls}–${ws}.`);
+  s.push(ws >= need ? `The ${esc(nick(w))} won the series ${ws}–${ls}.` : ws > ls ? `The ${esc(nick(w))} led the series ${ws}–${ls}.` : ws === ls ? `The series was tied ${ws}–${ls}.` : `The ${esc(nick(l))} still led the series ${ls}–${ws}.`);
   void t0; void t1;
   return s.join(' ');
 }
@@ -2124,7 +2128,7 @@ function worldSeries(y) {
     ['Managers', `${mg(w)} (${esc(tAbbr(w, y))})<br>${mg(l)} (${esc(tAbbr(l, y))})`], ['§', 'Series'], ['Dates', `<span id="wsdates">…</span>`], ['Attendance', `<span id="wsatt">…</span>`], ['Star', `<span id="wsstar">…</span>`],
     ['§', 'Years'], ['Previous', WS_YEARS.filter(x => x < y).length ? wsLink(WS_YEARS.filter(x => x < y).pop(), String(WS_YEARS.filter(x => x < y).pop())) : '—'], ['Next', WS_YEARS.find(x => x > y) ? wsLink(WS_YEARS.find(x => x > y), String(WS_YEARS.find(x => x > y))) : '—'],
   ]);
-  const bg = [w, l].map(t => { const r = tSeason(t, y), pa = path(t); return `The ${tsLink(t, y)} went ${r.w}–${r.l} (${pct(r.w / (r.w + r.l))}), ${ORD(r.pos)} in the ${dLink(r.sub, r.div, 0)} Division, under ${mg(t)}. ${pa.length ? `In the postseason they ${list(pa)}.` : ''} ${titlesOf(t, y - 1).length ? `They had won the title ${plural(titlesOf(t, y - 1).length, 'time')} before (last in ${yLink(titlesOf(t, y - 1).pop())}).` : 'They had never won the title.'}`; });
+  const bg = [w, l].map(t => { const r = tSeason(t, y), pa = path(t); return `The ${tsLink(t, y)} went ${r.w}–${r.l} (${pct(r.w / (r.w + r.l))}), ${ORD(r.pos)} in the ${dLink(r.sub, r.div, 0)} Division, under ${mg(t)}. ${pa.length ? `In the postseason they ${list(pa)}.` : ''} ${titlesOf(t, y - 1).length ? (titlesOf(t, y - 1).length === 1 ? `They had won the title once before, in ${yLink(titlesOf(t, y - 1)[0])}.` : `They had won the title ${plural(titlesOf(t, y - 1).length, 'time')} before (last in ${yLink(titlesOf(t, y - 1).pop())}).`) : 'They had never won the title.'}`; });
   const hh = h2hBy(w, l)[y];
   const next = YEARS.find(x => x > y), nw = next && tSeason(w, next), nl = next && tSeason(l, next);
   const after = [`The title was the ${tLink(w)}' ${ORD(titles.length)}${titles.length > 1 ? `, after ${titles.slice(0, -1).map(yLink).join(', ')}` : ''}.`, lTitles.length ? `The ${tLink(l)} had last won in ${yLink(lTitles.pop())}.` : `The ${tLink(l)} were still waiting for their first.`];
@@ -2147,7 +2151,7 @@ function worldSeries(y) {
     const part = G.partial, wins = {}, kept = part ? `Games ${list(gs.map(g => g.no))}` : '';
     if (part) [w, l].forEach(t => { wins[t] = (t === w ? ww : lw) - gs.filter(g => (g.ra > g.rh ? g.away : g.home) === t).length; });
     $('#wssum').innerHTML = (part ? `<p>The ${esc(nick(w))} won the series in ${num(ww + lw)} games, but only the box scores of ${kept} were kept.${(s.other || []).map(o => ` One earlier game is known from a news story: ${pLink(o.wp)} shut out the ${esc(nick(o.l))} ${o.rw}–${o.rl} on ${plural(o.h, 'hit')}, with ${plural(o.k, 'strikeout')} and ${plural(o.bb, 'walk')}. Its place in the series was not recorded.`).join('')}</p>` : '') + table(['Game', 'Date', 'Score', 'Location', 'Attendance'], gs.map((g, i) => tr([[g.no || i + 1], mdStr(g.date), `${tsLink(g.away, y, true)} ${g.ra}, ${tsLink(g.home, y, true)} ${g.rh}${g.inn > 9 ? ` (${g.inn})` : ''}`, esc(g.park || T[g.home]?.park || ''), [g.att ? g.att.toLocaleString() : '']])));
-    $('#wsgames').innerHTML = gs.map((g, i) => `<h3 id="g${g.no || i + 1}">Game ${g.no || i + 1}</h3><p>${gameStory(g, y, g.no || i + 1, wins)}</p><details class="game"><summary>Box score</summary>${boxScore(g, y)}</details>`).join('');
+    $('#wsgames').innerHTML = gs.map((g, i) => `<h3 id="g${g.no || i + 1}">Game ${g.no || i + 1}</h3><p>${gameStory(g, y, g.no || i + 1, wins, Math.ceil((s.bestOf || 7) / 2))}</p><details class="game"><summary>Box score</summary>${boxScore(g, y)}</details>`).join('');
     // Composite line score, by club.
     const inn = Math.max(...gs.map(g => g.inn || 9)), comp = t => { const row = Array(inn).fill(0); let R = 0, H = 0, E = 0; gs.forEach(g => { const side = g.away === t ? 0 : 1; (g.line[side] || []).forEach((v, i) => { row[i] += +(v || 0); }); R += side ? g.rh : g.ra; H += side ? g.hh : g.ha; E += side ? g.eh : g.ea; }); return tr([tLink(t, y, true), ...row.map(v => [v]), [`<b>${R}</b>`], [H], [E]]); };
     $('#wscl').innerHTML = (part ? `<p class="muted">${kept} only.</p>` : '') + table(['Team', ...Array.from({ length: inn }, (_, i) => String(i + 1)), 'R', 'H', 'E'], [comp(s.t0), comp(s.t1)], 'linescore') + `<p class="muted" style="font-size:12.5px">Total attendance${part ? ` in ${kept}` : ''}: ${sum(gs, g => g.att || 0).toLocaleString()}</p>`;
