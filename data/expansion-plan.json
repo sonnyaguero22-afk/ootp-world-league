@@ -5004,7 +5004,64 @@
      "sub": 0,
      "div": 9,
      "divFrom1969": 9,
-     "park": "municipal stadium"
+     "park": "municipal stadium",
+     "abbr": "ROS",
+     "logo": "rosario_canallas.png",
+     "colors": [
+      "#00337F",
+      "#FFD100",
+      "#FFFFFF",
+      "#00337F"
+     ],
+     "ootp": {
+      "nation": 9,
+      "cityId": 66120
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Paraná",
+       "nick": "Entrerrianos"
+      },
+      {
+       "level": "AA",
+       "city": "San Nicolás",
+       "nick": "Siderúrgicos"
+      },
+      {
+       "level": "A",
+       "city": "Rafaela",
+       "nick": "Tamberos"
+      }
+     ],
+     "farmAbbr": [
+      "PNA",
+      "SNI",
+      "RAF"
+     ],
+     "firstPark": {
+      "park": "Estadio Municipal de Rosario",
+      "capacity": 31000,
+      "lines": [
+       330,
+       360,
+       380,
+       405,
+       380,
+       360,
+       330
+      ],
+      "walls": [
+       10,
+       10,
+       10,
+       10,
+       10,
+       10,
+       10
+      ],
+      "quirk": "on the bank of the Paraná by the Flag Monument; the river wind blows in from right-center on summer nights"
+     }
     },
     {
      "city": "Addis Ababa",
@@ -5016,7 +5073,64 @@
      "park": "municipal stadium",
      "note": "the walia ibex, found only in the Ethiopian highlands",
      "added": "swap, December 2026",
-     "replaced": "Turin Bulls"
+     "replaced": "Turin Bulls",
+     "abbr": "ADD",
+     "logo": "addis_ababa_walias.png",
+     "colors": [
+      "#078930",
+      "#FCDD09",
+      "#DA121A",
+      "#078930"
+     ],
+     "ootp": {
+      "nation": 65,
+      "cityId": 127
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Nazret",
+       "nick": "Rifters"
+      },
+      {
+       "level": "AA",
+       "city": "Jimma",
+       "nick": "Kaffas"
+      },
+      {
+       "level": "A",
+       "city": "Debre Zeyit",
+       "nick": "Airmen"
+      }
+     ],
+     "farmAbbr": [
+      "NAZ",
+      "JIM",
+      "DZY"
+     ],
+     "firstPark": {
+      "park": "Addis Ababa Stadium",
+      "capacity": 26000,
+      "lines": [
+       335,
+       370,
+       390,
+       410,
+       390,
+       370,
+       335
+      ],
+      "walls": [
+       10,
+       10,
+       10,
+       10,
+       10,
+       10,
+       10
+      ],
+      "quirk": "7,700 feet up in the highlands, the highest park in the league: the thin air carries the ball a long way, so the fences sit deep"
+     }
     }
    ]
   },
@@ -5034,7 +5148,64 @@
      "park": "municipal stadium",
      "note": "the home of the steel drum",
      "added": "swap, December 2026",
-     "replaced": "Barquisimeto Crepusculares"
+     "replaced": "Barquisimeto Crepusculares",
+     "abbr": "POS",
+     "logo": "port_of_spain_steelpans.png",
+     "colors": [
+      "#CE1126",
+      "#000000",
+      "#FFFFFF",
+      "#CE1126"
+     ],
+     "ootp": {
+      "nation": 197,
+      "cityId": 60428
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "San Fernando",
+       "nick": "Oilers"
+      },
+      {
+       "level": "AA",
+       "city": "Chaguanas",
+       "nick": "Cane Cutters"
+      },
+      {
+       "level": "A",
+       "city": "Arima",
+       "nick": "Caribs"
+      }
+     ],
+     "farmAbbr": [
+      "SFN",
+      "CHG",
+      "ARM"
+     ],
+     "firstPark": {
+      "park": "Queen's Park Stadium",
+      "capacity": 22000,
+      "lines": [
+       325,
+       355,
+       375,
+       400,
+       375,
+       355,
+       325
+      ],
+      "walls": [
+       8,
+       8,
+       8,
+       8,
+       8,
+       8,
+       8
+      ],
+      "quirk": "next to the Queen's Park Savannah; steel bands play from the bleachers in left and the trade wind blows out to right"
+     }
     },
     {
      "city": "Kaohsiung",
@@ -5043,7 +5214,64 @@
      "sub": 1,
      "div": 5,
      "divFrom1969": 5,
-     "park": "municipal stadium"
+     "park": "municipal stadium",
+     "abbr": "KAO",
+     "logo": "kaohsiung_whales.png",
+     "colors": [
+      "#0057B8",
+      "#FFFFFF",
+      "#00A3AD",
+      "#0057B8"
+     ],
+     "ootp": {
+      "nation": 43,
+      "cityId": 36950
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Tainan",
+       "nick": "Lotus"
+      },
+      {
+       "level": "AA",
+       "city": "Chiayi",
+       "nick": "Cypress"
+      },
+      {
+       "level": "A",
+       "city": "Pingtung",
+       "nick": "Tunas"
+      }
+     ],
+     "farmAbbr": [
+      "TNN",
+      "CYI",
+      "PTG"
+     ],
+     "firstPark": {
+      "park": "Kaohsiung Municipal Stadium",
+      "capacity": 32000,
+      "lines": [
+       325,
+       360,
+       380,
+       405,
+       380,
+       360,
+       325
+      ],
+      "walls": [
+       10,
+       10,
+       10,
+       10,
+       10,
+       10,
+       10
+      ],
+      "quirk": "by the harbor, the busiest in Taiwan; humid sea air holds the ball up less than it should and typhoon rains wash out a week every summer"
+     }
     }
    ]
   },
@@ -5059,7 +5287,64 @@
      "div": 8,
      "divFrom1969": 8,
      "park": "municipal stadium",
-     "note": "derby with Bogotá"
+     "note": "derby with Bogotá",
+     "abbr": "MED",
+     "logo": "medellin_paisas.png",
+     "colors": [
+      "#006633",
+      "#FFFFFF",
+      "#FFD100",
+      "#006633"
+     ],
+     "ootp": {
+      "nation": 44,
+      "cityId": 49299
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Pereira",
+       "nick": "Matecañas"
+      },
+      {
+       "level": "AA",
+       "city": "Manizales",
+       "nick": "Toreros"
+      },
+      {
+       "level": "A",
+       "city": "Bello",
+       "nick": "Arrieros"
+      }
+     ],
+     "farmAbbr": [
+      "PRA",
+      "MZL",
+      "BLL"
+     ],
+     "firstPark": {
+      "park": "Estadio Atanasio Girardot",
+      "capacity": 30000,
+      "lines": [
+       330,
+       365,
+       385,
+       405,
+       385,
+       365,
+       330
+      ],
+      "walls": [
+       10,
+       10,
+       10,
+       10,
+       10,
+       10,
+       10
+      ],
+      "quirk": "5,000 feet up in the Aburrá valley, the city of eternal spring; the ball carries and the hills climb behind every seat"
+     }
     },
     {
      "city": "Algiers",
@@ -5071,7 +5356,64 @@
      "park": "municipal stadium",
      "note": "the desert fox, Algeria's national animal",
      "added": "swap, December 2026",
-     "replaced": "Palma Ensaïmadas"
+     "replaced": "Palma Ensaïmadas",
+     "abbr": "ALG",
+     "logo": "algiers_fennecs.png",
+     "colors": [
+      "#006233",
+      "#FFFFFF",
+      "#D21034",
+      "#006233"
+     ],
+     "ootp": {
+      "nation": 3,
+      "cityId": 1581
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Oran",
+       "nick": "Gazelles"
+      },
+      {
+       "level": "AA",
+       "city": "Constantine",
+       "nick": "Cirtans"
+      },
+      {
+       "level": "A",
+       "city": "Sétif",
+       "nick": "Highlanders"
+      }
+     ],
+     "farmAbbr": [
+      "ORN",
+      "CST",
+      "SET"
+     ],
+     "firstPark": {
+      "park": "Stade du 5 Juillet",
+      "capacity": 30000,
+      "lines": [
+       325,
+       360,
+       380,
+       405,
+       380,
+       360,
+       325
+      ],
+      "walls": [
+       10,
+       10,
+       10,
+       10,
+       10,
+       10,
+       10
+      ],
+      "quirk": "named for independence day, 5 July 1962; above the bay, with a sea breeze in the evening that knocks down fly balls to left"
+     }
     }
    ]
   },
@@ -5087,7 +5429,64 @@
      "div": 9,
      "divFrom1969": 9,
      "park": "municipal stadium",
-     "added": "240-club plan"
+     "added": "240-club plan",
+     "abbr": "BHZ",
+     "logo": "belo_horizonte_mineiros.png",
+     "colors": [
+      "#C8102E",
+      "#FFFFFF",
+      "#000000",
+      "#C8102E"
+     ],
+     "ootp": {
+      "nation": 28,
+      "cityId": 8424
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Uberlândia",
+       "nick": "Zebus"
+      },
+      {
+       "level": "AA",
+       "city": "Juiz de Fora",
+       "nick": "Tupis"
+      },
+      {
+       "level": "A",
+       "city": "Contagem",
+       "nick": "Metalúrgicos"
+      }
+     ],
+     "farmAbbr": [
+      "UBL",
+      "JFR",
+      "CTG"
+     ],
+     "firstPark": {
+      "park": "Mineirão",
+      "capacity": 34000,
+      "lines": [
+       330,
+       365,
+       385,
+       410,
+       385,
+       365,
+       330
+      ],
+      "walls": [
+       10,
+       10,
+       10,
+       10,
+       10,
+       10,
+       10
+      ],
+      "quirk": "by the Pampulha lake, with the Serra do Curral behind the plate; a big, round field for Minas Gerais"
+     }
     },
     {
      "city": "Stockholm",
@@ -5096,7 +5495,64 @@
      "sub": 1,
      "div": 2,
      "divFrom1969": 2,
-     "park": "municipal stadium"
+     "park": "municipal stadium",
+     "abbr": "STO",
+     "logo": "stockholm_crowns.png",
+     "colors": [
+      "#006AA7",
+      "#FECC00",
+      "#FFFFFF",
+      "#006AA7"
+     ],
+     "ootp": {
+      "nation": 185,
+      "cityId": 76292
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Göteborg",
+       "nick": "Herrings"
+      },
+      {
+       "level": "AA",
+       "city": "Uppsala",
+       "nick": "Runes"
+      },
+      {
+       "level": "A",
+       "city": "Västerås",
+       "nick": "Hammers"
+      }
+     ],
+     "farmAbbr": [
+      "GBG",
+      "UPS",
+      "VST"
+     ],
+     "firstPark": {
+      "park": "Råsunda Bollplan",
+      "capacity": 28000,
+      "lines": [
+       325,
+       355,
+       375,
+       400,
+       375,
+       355,
+       325
+      ],
+      "walls": [
+       8,
+       8,
+       8,
+       8,
+       8,
+       8,
+       8
+      ],
+      "quirk": "in Solna beside the football ground; long June evenings mean games end in daylight near midnight"
+     }
     }
    ]
   },
