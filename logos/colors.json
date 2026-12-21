@@ -1872,6 +1872,14 @@
   "#5B2A86",
   "#E8A33D"
  ],
+ "phoenix_firebirds.png": [
+  "#B33A1E",
+  "#F0B323"
+ ],
+ "hiroshima_carp.png": [
+  "#C8102E",
+  "#1A1A1A"
+ ],
  "charlotte_knights_1903.png": [
   "#00AFDB",
   "#14284B"
@@ -3103,6 +3111,18 @@
  "accra_black_stars_1960.png": [
   "#111111",
   "#FCD116"
+ ],
+ "san_diego_padres_1961.png": [
+  "#2F241D",
+  "#FFC425"
+ ],
+ "rome_gladiators_1962.png": [
+  "#791730",
+  "#A1A9AD"
+ ],
+ "sevilla_naranjas_1962.png": [
+  "#F28C00",
+  "#1E6B3A"
  ],
  "classic_1904.png": [
   "#123A5E",
