@@ -7,6 +7,9 @@
 //   --no-new (with --plan) leaves out planned clubs that are not in data/sbl.json yet, if they were not added in OOTP
 //   node schedule.js --check ours.lsdl export.lsdl    compares a file with OOTP's own export of it after the import
 //   node schedule.js --what-if          division-size and season-length table, writes nothing
+//   --calendar rounds|days  rounds (through 1956): every club plays one series per league-wide round, so a club
+//           with more, shorter series falls behind all season; days (from 1957, the default): day by day, each club
+//           starts its next series as soon as it is free, inside the same blocks between off days
 //
 // --games   games per club
 // --div     games against each division rival, or a share of the season such as 60% (smaller divisions
@@ -252,7 +255,8 @@ series.forEach((s, i) => { byClub[s.a].add(i); byClub[s.b].add(i); });
 const streak = new Array(N).fill(0);      // + home series in a row, - road
 const lastOpp = new Array(N).fill(-1);
 const rounds = [];
-let remaining = series.length;
+const byDays = (args.calendar || (year >= 1957 ? 'days' : 'rounds')) === 'days';
+let remaining = byDays ? 0 : series.length;
 while (remaining > 0) {
   let best = null, bestScore = -1;
   for (let attempt = 0; attempt < 40; attempt++) {
@@ -294,6 +298,62 @@ const out = [];
 let day = 1, inWeek = 0, allstarDay = 0, played = 0;
 const half = series.reduce((n, s) => n + s.len, 0) / 2;
 const start = new Date(Date.UTC(year, startM - 1, startD));
+const push = (s, d) => {
+  const away = s.home === s.a ? s.b : s.a;
+  for (let g = 0; g < s.len; g++) {
+    const dow = new Date(start.getTime() + (d + g - 1) * 864e5).getUTCDay();
+    out.push([d + g, dow === 0 ? '1400' : '1530', clubs[away].slot, clubs[s.home].slot]);
+  }
+};
+let dayRounds = 0;
+if (byDays) {
+  // Blocks of `rest` 3-game series' worth of days (9 at 154 games), then a league-wide off day. Inside a block
+  // each club starts its next series the day it is free, so two 2-game series take 4 days, not two 3-day rounds;
+  // a series never runs over the off day. Clubs with the most games still to play pick first.
+  const blockLen = 3 * rest;
+  const freeFrom = new Array(N).fill(1), gamesLeft = clubs.map((c, i) => [...byClub[i]].reduce((n, si) => n + series[si].len, 0));
+  let left = series.length, blockStart = 1;
+  while (left > 0) {
+    if (blockStart > 400) fail('the day-by-day calendar did not finish');
+    const blockEnd = blockStart + blockLen - 1;
+    for (let d = blockStart; d <= blockEnd; d++) {
+      const room = blockEnd - d + 1;
+      const order = shuffle([...Array(N).keys()]).filter(i => freeFrom[i] <= d && byClub[i].size).sort((x, y) => gamesLeft[y] - gamesLeft[x]);
+      const taken = new Set();
+      for (const t of order) {
+        if (taken.has(t)) continue;
+        let choice = null, cs = -Infinity;
+        for (const si of byClub[t]) {
+          const s = series[si], o = s.a === t ? s.b : s.a;
+          if (taken.has(o) || freeFrom[o] > d || s.len > room) continue;
+          let sc = gamesLeft[o] / 3 + rand();
+          if (room - s.len === 1) sc -= 6;            // would leave a single idle day before the off day
+          if (lastOpp[t] === o) sc -= 15;
+          for (const c of [s.a, s.b]) {
+            const h = s.home === c;
+            if ((h && streak[c] >= 3) || (!h && streak[c] <= -3)) sc -= 8;
+          }
+          if (sc > cs) { cs = sc; choice = si; }
+        }
+        if (choice === null) continue;
+        const s = series[choice];
+        taken.add(s.a); taken.add(s.b);
+        byClub[s.a].delete(choice); byClub[s.b].delete(choice);
+        for (const c of [s.a, s.b]) {
+          const h = s.home === c;
+          streak[c] = h ? Math.max(0, streak[c]) + 1 : Math.min(0, streak[c]) - 1;
+          freeFrom[c] = d + s.len; gamesLeft[c] -= s.len;
+        }
+        lastOpp[s.a] = s.b; lastOpp[s.b] = s.a;
+        push(s, d); played += s.len; left--;
+      }
+    }
+    dayRounds++;
+    blockStart = blockEnd + 2;                       // the off day
+    if (!allstarDay && played >= half) { allstarDay = blockStart + 1; blockStart += 3; }
+    for (let i = 0; i < N; i++) freeFrom[i] = Math.max(freeFrom[i], blockStart);
+  }
+}
 for (const r of rounds) {
   const len = Math.max(...r.map(si => series[si].len));
   for (const si of r) {
@@ -326,7 +386,7 @@ const fmt = d => d.toISOString().slice(5, 10);
 const nG = out.length, pct = n => `${(100 * n / nG).toFixed(0)}%`;
 console.log(`${year}: ${N} clubs, ${G} games each, ${nG} games`);
 console.log(`  division ${pct(nDiv)} (${[Math.min(...rivalGames), Math.max(...rivalGames)].filter((v, i, a) => a.indexOf(v) === i).join('-')} vs each rival), rest of sub-league ${pct(nSub)}, interleague ${pct(nInter)}`);
-console.log(`  ${fmt(start)} to ${fmt(end)}, All-Star game ${fmt(new Date(start.getTime() + (allstarDay - 1) * 864e5))}; ${rounds.length} series rounds (${minRounds} the least possible)`);
+console.log(`  ${fmt(start)} to ${fmt(end)}, All-Star game ${fmt(new Date(start.getTime() + (allstarDay - 1) * 864e5))}; ${byDays ? `${dayRounds} blocks of ${3 * rest} days, day by day` : `${rounds.length} series rounds (${minRounds} the least possible)`}`);
 console.log(`  home games per club ${homeMin} to ${homeMax}`);
 
 // ---------- file ----------
