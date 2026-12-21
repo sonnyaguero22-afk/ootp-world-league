@@ -230,5 +230,18 @@ module.exports = ({ baseball, SERIF, SANS }) => {
       <path data-edge="" d="M8,306 H492 V386 H8 Z" fill="${N}" stroke="${K}" stroke-width="13" stroke-linejoin="round"/><path d="M22,320 H478 M22,372 H478" stroke="${Y}" stroke-width="4"/>${t('MELBOURNE', 250, 363, 50, C, 380)}
       <path data-edge="" d="M40,386 H460 V436 H40 Z" fill="${C}" stroke="${K}" stroke-width="12" stroke-linejoin="round"/>${t('WORLD BASEBALL CLASSIC', 250, 422, 30, N, 380)}
       <path data-edge="" d="M164,436 H336 V488 H164 Z" fill="${R}" stroke="${K}" stroke-width="12" stroke-linejoin="round"/>${t('1956', 250, 476, 40, C, 112)}`; } };
+
+  out['classic_1960.png'] = { colors: ['#14284B', '#F2C230'],
+    about: 'Caracas held the Classic in March 1960, two years after the dictatorship of Marcos Pérez Jiménez fell in January 1958. The emblem is the ceiling of the Aula Magna, the great hall of Carlos Raúl Villanueva\'s Central University campus, where Alexander Calder hung his Acoustic Clouds in 1953: big colored panels floating over the seats to carry the sound. One of the clouds here is a baseball, and the seven stars of the Venezuelan flag arc over the city\'s name.',
+    svg: () => { const N = '#14284B', Y = '#F2C230', R = '#D2342C', B = '#2F6DB5', C = '#FFF8EA', O = '#EE8A2A', G = '#3E8F5A', P1 = '#E7A1B0';
+      const cloud = (x, y, rx, ry, a, f) => `<path d="M${-rx},0 C${-rx},${-ry * 1.1} ${rx * 0.4},${-ry * 1.2} ${rx},${-ry * 0.3} C${rx * 1.05},${ry * 0.6} ${rx * 0.1},${ry * 1.2} ${-rx * 0.5},${ry * 0.8} C${-rx * 0.9},${ry * 0.6} ${-rx},${ry * 0.3} ${-rx},0 Z" transform="translate(${x} ${y}) rotate(${a})" fill="${f}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>`;
+      const oval = 'M250,22 C384,22 482,92 482,190 C482,288 384,358 250,358 C116,358 18,288 18,190 C18,92 116,22 250,22 Z';
+      const clouds = [[120, 92, 56, 26, -14, Y], [236, 70, 40, 20, 8, C], [352, 96, 64, 28, 12, R], [96, 176, 44, 22, 18, B], [404, 176, 50, 24, -16, O], [178, 150, 30, 16, -6, G], [318, 158, 36, 18, 6, P1], [440, 108, 26, 14, 20, C], [62, 120, 22, 12, -24, O]].map(c => cloud(...c)).join('');
+      const star = (x, y, r, f) => `<polygon points="${Array.from({ length: 10 }, (_, k) => { const a = -Math.PI / 2 + k * Math.PI / 5, q = k % 2 ? r * 0.4 : r; return (x + q * Math.cos(a)).toFixed(1) + ',' + (y + q * Math.sin(a)).toFixed(1); }).join(' ')}" fill="${f}"/>`;
+      const stars = Array.from({ length: 7 }, (_, i) => { const a = Math.PI * (1.25 + i * 0.0833); return star(250 + 116 * Math.cos(a), 336 + 116 * Math.sin(a), 11, C); }).join('');
+      const t = (s, x, y, size, fill, len, ls = 0) => `<text x="${x}" y="${y}" ${SANS} font-size="${size}" fill="${fill}" text-anchor="middle"${ls ? ` letter-spacing="${ls}"` : ''}${len ? ` textLength="${len}" lengthAdjust="spacingAndGlyphs"` : ''}>${s}</text>`;
+      return `<path data-edge="" d="${oval}" fill="${N}" stroke="${K}" stroke-width="13"/><clipPath id="cc60"><path d="${oval}"/></clipPath><g clip-path="url(#cc60)">${Array.from({ length: 9 }, (_, i) => `<path d="M${60 + i * 48},20 V360" stroke="#1E3A66" stroke-width="2"/>`).join('')}${clouds}</g><path d="${oval}" fill="none" stroke="${Y}" stroke-width="5" transform="translate(250 190) scale(0.96) translate(-250 -190)"/>${baseball(250, 148, 38, K)}${stars}${t('CARACAS', 250, 322, 64, Y, 330, 6)}
+      <path data-edge="" d="M40,372 H460 V428 H40 Z" fill="${C}" stroke="${K}" stroke-width="12" stroke-linejoin="round"/>${t('WORLD BASEBALL CLASSIC', 250, 410, 26, N, 380, 3)}
+      <path data-edge="" d="M180,428 H320 V480 H180 Z" fill="${R}" stroke="${K}" stroke-width="11" stroke-linejoin="round"/>${t('1960', 250, 467, 36, C, 104, 2)}`; } };
   return out;
 };
