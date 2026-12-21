@@ -949,6 +949,27 @@ function clLeaders(lines, minAb, minOuts, showYear) {
   return `<h3>Batting</h3><div class="cols">${top('Batting average', 'AVG', l => clAvg(l.b), pct, l => l.b && l.b[1] >= minAb)}${top('Home runs', 'HR', b('hr'), String, B)}${top('Runs batted in', 'RBI', b('rbi'), String, B)}${top('Hits', 'H', b('h'), String, B)}</div>`
     + `<h3>Pitching</h3><div class="cols">${top('Earned run average', 'ERA', l => clEra(l.q), f2, l => l.q && l.q[CLQ.o] >= minOuts, true)}${top('Wins', 'W', q('w'), String, Q0)}${top('Strikeouts', 'SO', q('k'), String, Q0)}${top('Saves', 'SV', q('sv'), String, Q0)}</div>`;
 }
+// Deeper lists for the index: how far each country has gone, the best single tournaments and the game records.
+function clRecords() {
+  const all = [...new Set(CLY.flatMap(clTeams))], fin = n => { const c = [0, 0, 0, 0]; clYearsOf(n).forEach(y => { const f = clFinish(n, y)[0]; if (f < 4) c[f]++; }); return c; };
+  const med = all.map(n => ({ n, c: fin(n), k: clYearsOf(n).length })).filter(x => x.c.some(Boolean)).sort((a, b) => b.c[0] - a.c[0] || b.c[1] - a.c[1] || b.c[2] - a.c[2] || b.c[3] - a.c[3]);
+  return h2('md', 'How far each country has gone') + `<p class="muted" style="font-size:13px">Champions, runners-up, and the other semifinalists and quarterfinalists, by country.</p>`
+    + table(['Country', 'Champions', 'Runners-up', 'Semifinals', 'Quarterfinals', 'Classics'], med.map(x => tr([ntLink(x.n), [x.c[0] || ''], [x.c[1] || ''], [x.c[2] || ''], [x.c[3] || ''], [x.k]], x.c[0] ? 'champ' : '')))
+    + h2('bs', 'Best single tournaments') + clLeaders(CLY.flatMap(clLines).map(l => ({ ...l, ys: l.y })), 15, 27, true)
+    + clGameRecords(CLY.flatMap(y => CL[y].games.map(g => ({ g, y }))));
+}
+// Game records over [{ g, y }]; for one country (n), its biggest wins and losses.
+function clGameRecords(list, n) {
+  if (!list.length) return '';
+  const stage = ({ g, y }) => g.ko === undefined ? 'Group' : clRound(y, g.ko).replace(/s$/, '');
+  const row = x => tr([clLink(x.y, x.y), stage(x), clScore(x.g, x.y)]);
+  const box = (title, f, keep = () => true) => { const ls = list.filter(keep).sort((a, b) => f(b) - f(a) || b.y - a.y).slice(0, 5); return ls.length ? `<div>${table([title, '', ''], ls.map(row))}</div>` : ''; };
+  const m = ({ g }) => Math.abs(g.ra - g.rh), us = ({ g }) => g.away === n ? g.ra - g.rh : g.rh - g.ra;
+  return h2(n ? 'gr' : 'grs', 'Game records') + `<div class="cols">`
+    + (n ? box('Biggest wins', us, x => us(x) > 0) + box('Heaviest defeats', x => -us(x), x => us(x) < 0) : box('Biggest margins', m))
+    + box('Most runs', ({ g }) => g.ra + g.rh) + box('Extra innings', ({ g }) => g.inn, ({ g }) => g.inn > 9) + box('Biggest crowds', ({ g }) => g.att || 0)
+    + (n ? '' : box('Finals by margin', m, ({ g, y }) => g === clFinal(y))) + `</div>`;
+}
 const clLines = y => Object.entries(CL[y].players).map(([id, p]) => ({ id, y, n: p[1], b: p[4], q: p[5] }));
 const clFiles = {}, loadClassic = y => clFiles[y] = clFiles[y] || fetch(`classic/${y}.json`).then(r => r.ok ? r.json() : null).catch(() => null);
 function clBox(g, y) {
@@ -1021,7 +1042,7 @@ function classicIndex() {
   page(CLN, 'The championship of national teams', `<p class="lede">The <b>${CLN}</b> is a tournament of 32 national baseball teams, played every four years in March, before the ${esc(D.league.name)} season. Eight groups of four play three games each; the top two go through to single-game knockout rounds, from the round of 16 to the final. Players leave their clubs to play for their countries, then return for opening day. ${CLY.length ? `${num(CLY.length)[0].toUpperCase() + num(CLY.length).slice(1)} ${CLY.length === 1 ? 'has' : 'have'} been played, and ${ntText(clChamp(CLY[CLY.length - 1]), CLY[CLY.length - 1])} ${(CLY.length > 1 ? 'won the last, in ' : 'won it, in ') + clLink(CLY[CLY.length - 1], CLY[CLY.length - 1])}.` : 'The first has not been played yet.'}</p>`
     + (CLY.length ? h2('t', 'Tournaments') + table(['', 'Year', 'Host', 'Champions', 'Final', 'Runners-up', 'Most valuable player'], CLY.slice().reverse().map(y => { const f = clFinal(y), m = clAward(y, 'mvp'); return tr([`<a href="#classic-${y}">${clLogo(y, 44)}</a>`, clLink(y, y), clHost(y), `<b>${ntLink(clChamp(y), y)}</b>`, `${Math.max(f.ra, f.rh)}–${Math.min(f.ra, f.rh)}`, ntLink(clLose(f), y), m ? `${clName(y, m[0])} <span class="muted">(${ntLink(m[1], y, true)})</span>` : '']); }))
       + h2('c', 'All-time table') + table(['Country', 'Classics', 'W', 'L', 'RS', 'RA', 'Titles', 'Best finish'], tot.map(r => tr([ntLink(r.n), [r.ys.length], [r.w], [r.l], [r.rs], [r.ra], [r.t.length ? `<b>${r.t.length}</b>` : ''], r.best[1]], r.t.length ? 'champ' : '')))
-      + h2('l', 'All-time leaders') + clLeaders(mv, 12, 27) : '')
+      + h2('l', 'All-time leaders') + clLeaders(mv, 12, 27) + clRecords() : '')
     + h2('n', 'National teams') + (all.length ? `<p>The ${num(all.length)} countries that have played in a ${CLN}.</p>` : '') + ntGrid(all.map(String))
     + (rest.length ? h2('w', 'Yet to play') + `<p>These countries have a crest but have not been in a tournament. The field is the 32 strongest countries at the time, so they can still qualify.</p>` + ntGrid(rest) : ''));
 }
@@ -1032,11 +1053,13 @@ function nationalTeam(n) {
   const ib = infobox(`${esc(name)} national baseball team`, ntStarCrest(n, 150), [['Country', `<a href="#nation-${n}">${esc(natName(n))}</a>`], ['Abbreviation', esc(ntAbbr(n))], past.length && ['Also played as', past.map(esc).join(', ')], ['§', CLN], ['Appearances', ys.length ? `${ys.length} (first in ${clLink(ys[0], ys[0])})` : '0'], best && ['Best finish', `${best[1]} (${ys.filter(y => clFinish(n, y)[0] === best[0]).map(y => clLink(y, y)).join(', ')})`], ys.length && ['Titles', t.length || '0'], ys.length && ['Record', `${tot.w}–${tot.l}`]]);
   const lede = `The <b>${esc(name)} national baseball team</b> represents ${esc(the)}${past.length ? ` (formerly ${list(past.map(esc))})` : ''} in the <a href="#classic">${CLN}</a>. ` + (ys.length ? `It has played in ${plural(ys.length, 'Classic')}, with a record of ${tot.w}–${tot.l}. ${t.length ? `It has won ${plural(t.length, 'title')}, in ${list(t.map(y => clLink(y, y)))}.` : best[0] === 1 ? `Its best finish is runners-up, in ${clLink(best[2], best[2])}.` : best[0] === 9 ? 'It has not been past the group stage.' : `Its best run was to the ${best[1].toLowerCase()}, in ${clLink(best[2], best[2])}.`}` : 'It has not played in a Classic yet.');
   const opp = Object.values(ys.flatMap(y => clGamesOf(n, y)).reduce((m, g) => { const o = g.away === n ? g.home : g.away; (m[o] = m[o] || { o, gs: [] }).gs.push(g); return m; }, {})).map(x => ({ ...x, ...clRec(n, x.gs) })).sort((a, b) => b.gs.length - a.gs.length || b.w - a.w);
-  page(`${esc(name)} national baseball team`, `From the ${LG} encyclopedia`, ib + `<p class="lede">${lede}</p>` + (ys.length ? toc([['rs', `${CLN} record`], ['gm', 'Games'], ['op', 'Opponents'], ['ld', 'Team leaders'], ['sq', 'Squads'], cr.length && ['cr', 'Crest']].filter(Boolean))
+  page(`${esc(name)} national baseball team`, `From the ${LG} encyclopedia`, ib + `<p class="lede">${lede}</p>` + (ys.length ? toc([['rs', `${CLN} record`], ['gm', 'Games'], ['op', 'Opponents'], ['ld', 'Team leaders'], ['bt', 'Best single tournaments'], ['gr', 'Game records'], ['sq', 'Squads'], cr.length && ['cr', 'Crest']].filter(Boolean))
     + h2('rs', `${CLN} record`) + table(['Year', 'Finish', 'W', 'L', 'RS', 'RA'], CLY.slice().reverse().map(y => { if (!ys.includes(y)) return tr([clLink(y, y), '<span class="muted">Did not play</span>', [''], [''], [''], ['']]); const r = clRec(n, clGamesOf(n, y)), f = clFinish(n, y); return tr([clLink(y, y), f[1], [r.w], [r.l], [r.rs], [r.ra]], f[0] === 0 ? 'champ' : f[0] < 9 ? 'po' : ''); }))
     + h2('gm', 'Games') + ys.slice().reverse().map(y => `<h3>${clLink(y, y)}</h3>` + table(['Date', 'Stage', 'Opponent', 'Result'], clGamesOf(n, y).map(g => { const us = g.away === n ? g.ra : g.rh, them = g.away === n ? g.rh : g.ra; return tr([clDay(g), g.ko === undefined ? `Group ${'ABCDEFGHIJKLMNOP'[CL[y].groups.findIndex(x => x.includes(n))]}` : clRound(y, g.ko).replace(/s$/, ''), ntLink(g.away === n ? g.home : g.away, y), `<b>${us > them ? 'W' : 'L'}</b> ${us}–${them}${g.inn > 9 ? ` (${g.inn})` : ''}`], us > them ? 'po' : ''); }))).join('')
     + h2('op', 'Opponents') + table(['Country', 'G', 'W', 'L', 'RS', 'RA'], opp.map(x => tr([ntLink(x.o), [x.gs.length], [x.w], [x.l], [x.rs], [x.ra]])))
     + h2('ld', 'Team leaders') + clLeaders(lines, 8, 18)
+    + h2('bt', 'Best single tournaments') + clLeaders(ys.flatMap(clLines).filter(l => l.n === n).map(l => ({ ...l, ys: l.y })), 15, 27, true)
+    + clGameRecords(ys.flatMap(y => clGamesOf(n, y).map(g => ({ g, y }))), n)
     + h2('sq', 'Squads') + ys.slice().reverse().map(y => `<details class="game"${y === last ? ' open' : ''}><summary>${y} squad</summary>${clSquad(n, y)}</details>`).join('') : '')
     + (cr.length ? h2('cr', cr.length > 1 ? 'Crest history' : 'Crest') + cr.slice().reverse().map(([y, f]) => ntAbbr(n) === 'GER' && y === 1935 ? (ws => ws.length ? `<div class="logobox"><img src="${logoSrc(f, 180)}" ${IMG} width="180" height="180" alt="The flag of Nazi Germany"><div><p><b>From ${y}</b> (worn at ${ws.map(w => clLink(w, w)).join(', ')}; shown only here and on those pages)</p><p>${esc(D.logoAbout[f] || '')}</p></div></div>` : '')(ys.filter(w => w >= 1935 && w < 1948)) : `<div class="logobox"><img src="${logoSrc(f, 180)}" ${IMG} width="180" height="180" alt=""><div><p><b>From ${y}</b></p><p>${esc(D.logoAbout[f] || '')}</p></div></div>`).join('') : '')
     + h2('sa', 'See also') + `<ul><li><a href="#nation-${n}">${esc(adj)} players and clubs in the ${LG}</a></li><li><a href="#classic">${CLN}</a></li></ul>`);
