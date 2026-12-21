@@ -53,6 +53,35 @@ module.exports = ({ baseball, SERIF, SANS }) => {
       <path d="M242,296 V262 H258 V296 Z" fill="${D}"/><circle cx="250" cy="252" r="13" fill="${G}" stroke="${D}" stroke-width="5"/><circle cx="228" cy="268" r="9" fill="${G}" stroke="${D}" stroke-width="4"/><circle cx="272" cy="268" r="9" fill="${G}" stroke="${D}" stroke-width="4"/>
       <rect data-edge="" x="22" y="392" width="456" height="78" rx="8" fill="${R}" stroke="${D}" stroke-width="9"/><rect x="34" y="404" width="432" height="54" rx="3" fill="none" stroke="${G}" stroke-width="3.5"/><text x="152" y="447" ${SERIF} font-size="43" fill="${C}" text-anchor="middle" textLength="186" lengthAdjust="spacingAndGlyphs">TOKYO</text><text x="304" y="446" font-family="WenQuanYi Zen Hei, Malgun Gothic, Microsoft YaHei, Yu Gothic, sans-serif" font-weight="bold" font-size="40" fill="${G}" text-anchor="middle">東京</text><text x="406" y="446" ${SERIF} font-size="38" fill="${C}" text-anchor="middle" textLength="90" lengthAdjust="spacingAndGlyphs">1912</text>`; } };
 
+  out['classic_1916.png'] = { colors: ['#1D4E89', '#D9A441'],
+    about: 'Spain stayed out of the First World War, and its seaside resort of San Sebastián became the place where Europe\'s royals, bankers and spies waited it out, at the Gran Casino on La Concha bay. The 1916 Classic, played with half the world at war, is a scallop shell for La Concha (Spanish for shell), with a baseball setting like the sun over the bay and Santa Clara island, in the blue and white of the city\'s flag. Donostia is the city\'s name in Basque.',
+    svg: () => { const B = '#1D4E89', D = '#0F2A4A', G = '#D9A441', C = '#FBF4E2', S = '#7FB2DC', R = '#B3282D', hx = 250, hy = 432;
+      const q = (r, deg) => [hx + r * Math.sin(deg * Math.PI / 180), hy - r * Math.cos(deg * Math.PI / 180)].map(v => +v.toFixed(1));
+      const A = 54, n = 9, step = 2 * A / n;
+      let edge = `M${q(0, 0)} L${q(300, -A)}`;
+      for (let i = 0; i < n; i++) { const a = -A + i * step; edge += ` Q${q(336, a + step / 2)} ${q(300, a + step)}`; }
+      edge += ' Z';
+      const ribs = Array.from({ length: n - 1 }, (_, i) => { const a = -A + (i + 1) * step; return `<path d="M${q(150, a)} L${q(226, a)}" stroke="${D}" stroke-width="3" opacity="0.35"/>`; }).join('');
+      const arc = (id, r) => `<defs><path id="${id}" d="M${q(r, -A + 3)} A${r},${r} 0 0 1 ${q(r, A - 3)}"/></defs>`;
+      return `<path data-edge="" d="${edge}" fill="${C}" stroke="${D}" stroke-width="16" stroke-linejoin="round"/>
+      <clipPath id="sh16"><path d="${edge}"/></clipPath><g clip-path="url(#sh16)">
+        <rect width="500" height="500" fill="#CFE3F2"/><path d="M${q(232, -A - 4)} A232,232 0 0 1 ${q(232, A + 4)} L${q(286, A + 4)} A286,286 0 0 0 ${q(286, -A - 4)} Z" fill="${B}"/>
+        ${arc('t16', 248)}<text ${SERIF} font-size="29" fill="${C}" text-anchor="middle"><textPath href="#t16" startOffset="50%" textLength="400" lengthAdjust="spacingAndGlyphs">WORLD BASEBALL CLASSIC</textPath></text>
+        <circle cx="250" cy="272" r="50" fill="none" stroke="${G}" stroke-width="7"/>${baseball(250, 272, 40, D)}
+        <path d="M0,318 H500 V500 H0 Z" fill="${B}"/>
+        <path d="M60,318 C90,276 132,262 168,286 C178,296 186,306 192,318 Z" fill="#3E6B3A" stroke="${D}" stroke-width="4"/>
+        <path d="M440,318 C412,270 368,260 330,284 C318,294 310,306 306,318 Z" fill="#3E6B3A" stroke="${D}" stroke-width="4"/>
+        <path d="M214,318 C222,298 238,290 252,292 C268,294 282,304 288,318 Z" fill="#557F48" stroke="${D}" stroke-width="4"/><path d="M246,296 V280 H254 V296" fill="${C}" stroke="${D}" stroke-width="3"/>
+        ${[334, 350, 366].map((y, i) => `<path d="M${40 + i * 18},${y} Q${150},${y - 8} 250,${y} T${460 - i * 18},${y}" fill="none" stroke="${S}" stroke-width="4"/>`).join('')}
+        ${ribs}
+      </g>
+      <path d="${edge}" fill="none" stroke="${G}" stroke-width="5" stroke-linejoin="round" transform="translate(250 432) scale(0.955) translate(-250 -432)"/>
+      <path data-edge="" d="M30,372 H470 L452,404 L470,436 H30 L48,404 Z" fill="${C}" stroke="${D}" stroke-width="10" stroke-linejoin="round"/>
+      <path d="M70,386 H430 M70,422 H430" stroke="${R}" stroke-width="3"/>
+      <text x="250" y="417" ${SERIF} font-size="34" fill="${D}" text-anchor="middle" textLength="300" lengthAdjust="spacingAndGlyphs">SAN SEBASTIÁN</text>
+      <circle cx="250" cy="470" r="27" fill="${B}" stroke="${D}" stroke-width="6"/><text x="250" y="478" ${SANS} font-size="21" fill="${C}" text-anchor="middle">1916</text>
+      <text x="90" y="460" ${SANS} font-size="15" fill="${D}" text-anchor="middle" letter-spacing="2">DONOSTIA</text><text x="410" y="460" ${SANS} font-size="15" fill="${D}" text-anchor="middle" letter-spacing="2">ESPAÑA</text>`; } };
+
   out['classic_1920.png'] = { colors: ['#A3242B', '#1F5C8B'],
     about: 'Havana, the host of 1920, gave the Classic an open cigar box, its lid lined with a printed scene as Cuban makers have done since the 1800s. In the picture is La Giraldilla, the bronze weathervane that has looked out from the Castillo de la Real Fuerza since the 1630s, a palm in one hand, with a baseball for the sun over the harbor and the Morro light behind her.',
     svg: () => { const R = '#A3242B', B = '#1F5C8B', G = '#DDAA3C', C = '#FFF4DA', D = '#2B1710', WD = '#B9743A', DK = '#7A4520', BR = '#3F7F6B', P = 'M62,20 H438 L458,316 H42 Z', Q = 'M88,44 H412 L428,300 H72 Z';
