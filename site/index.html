@@ -56,6 +56,11 @@ h3{font-size:16px;margin:18px 0 6px}
 .wt th{background:var(--head);text-align:center}
 .wt td.n,.wt th.n{text-align:right;font-variant-numeric:tabular-nums}
 .wt tr.tot td{font-weight:700;background:var(--head)}
+.viewsw{display:inline-flex;border:1px solid var(--line);border-radius:4px;overflow:hidden;margin:0 0 10px;font-size:13px}.viewsw button{border:0;background:var(--soft);color:var(--fg);padding:4px 12px;cursor:pointer;font:inherit}.viewsw button+button{border-left:1px solid var(--line)}.viewsw button.on{background:var(--link);color:#fff}
+.brefhead{display:flex;gap:18px;align-items:flex-start;margin:4px 0 10px;font-size:14px}.brefhead p{margin:2px 0}.brefcrest{flex:none}
+.badges{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 12px}.badge{border:1px solid var(--gold);color:var(--fg);background:color-mix(in srgb,var(--gold) 14%,var(--soft));border-radius:3px;padding:2px 8px;font-size:12.5px}
+.band{display:flex;flex-wrap:wrap;align-items:stretch;background:#2e3338;color:#fff;border-radius:3px;margin:8px 0 16px;font-variant-numeric:tabular-nums}.band span{padding:6px 12px;text-align:center;font-size:17px;border-left:1px solid #4a5056}.band span small{display:block;font-size:11px;color:#c9ced3;letter-spacing:.04em}.band .bandlbl{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;align-self:center;border-left:0}
+.wt.bref{font-size:12.5px}.wt.bref th,.wt.bref td{padding:2px 5px;white-space:nowrap}.wt.bref tr:nth-child(even) td{background:color-mix(in srgb,var(--head) 45%,transparent)}.wt.bref tr.sub td{font-style:italic;background:var(--soft)}.wt.bref b{color:var(--fg)}
 .wt tr.po td{background:var(--win)}.wt tr.cut td{border-top:3px solid var(--muted)}
 .wt tr.champ td{background:color-mix(in srgb,var(--gold) 22%,var(--soft))}
 .scroll{overflow-x:auto;max-width:100%}
@@ -628,7 +633,7 @@ function player(id) {
     p.ht && ['Height', `${Math.floor(p.ht / 30.48)} ft ${Math.round((p.ht / 2.54) % 12)} in (${p.ht} cm)`], p.wt && ['Weight', `${p.wt} lb`],
     draft && ['Draft', draft], ys.length && ['§', `${LG} debut`], ys.length && ['Debut', `<a href="#season-${ys[0]}">${ys[0]}</a>`],
     ['§', 'Career statistics'],
-    ...(pitcher && qt ? [['W–L', `${qt[Q.w]}–${qt[Q.l]}`], ['ERA', f2(era(qt))], ['Strikeouts', qt[Q.k]], ['WAR', qt[Q.war].toFixed(1)]] : bt ? [['Batting avg', pct(avg(bt))], ['Home runs', bt[B.hr]], ['RBI', bt[B.rbi]], ['WAR', bt[B.war].toFixed(1)]] : [['—', 'No ' + LG + ' games yet']]),
+    ...(pitcher && qt ? [['W–L', `${qt[Q.w]}–${qt[Q.l]}`], ['ERA', f2(era(qt))], ['Strikeouts', qt[Q.k]], ['WAR', careerWar(id).toFixed(1)]] : bt ? [['Batting avg', pct(avg(bt))], ['Home runs', bt[B.hr]], ['RBI', bt[B.rbi]], ['WAR', careerWar(id).toFixed(1)]] : [['—', 'No ' + LG + ' games yet']]),
     relativesOf(id).length && ['§', 'Relatives'], relativesOf(id).length && ['', relativesOf(id).map(([o, r]) => `${pLink(o)} (${r})`).join('<br>') + (familyOf(id) ? `<br><a href="#family-${familyOf(id).slug}">The ${esc(familyOf(id).name)} family</a>` : '')],
     !p.ret && p.pot && ageOf(id) <= 25 && ['Scouting', `Now ${p.oa}, potential ${p.pot} <span class="muted">(20–80)</span>`],
     teamsPlayed.length && ['§', 'Teams'], teamsPlayed.length && ['', teamsPlayed.map(t => tLink(t)).join('<br>')],
@@ -664,7 +669,82 @@ function player(id) {
   const coachS = coachingSection(id);
   if (coachS) { sec.push(['co', 'Coaching and managing career']); body += h2('co', 'Coaching and managing career') + coachS; }
   if (trades.length) { sec.push(['tr', 'Transactions']); body += h2('tr', 'Transactions') + `<ul>${trades.map(t => `<li><span class="muted">${dateStr(t[0])}:</span> ${tradeText(t[1])}</li>`).join('')}</ul>`; }
-  page(esc(p.n), `From the ${LG} encyclopedia`, ib + `<p class="lede">${lede}</p>` + (sec.length > 2 ? toc(sec) : '') + body);
+  // Two views of the same player: the encyclopedia article, or a stats sheet in the style of Baseball-Reference
+  // (a compact header, the career line, year-by-year tables with league leaders in bold). The choice is remembered.
+  const view = (() => { try { return localStorage.getItem('pview') === 'stats' ? 'stats' : 'wiki'; } catch (e) { return 'wiki'; } })();
+  const sw = `<div class="viewsw">${[['wiki', 'Encyclopedia'], ['stats', 'Stats sheet']].map(([v, l]) => `<button data-v="${v}" class="${v === view ? 'on' : ''}">${l}</button>`).join('')}</div>`;
+  if (view === 'stats') page(esc(p.n), `${LG} statistics`, sw + statSheet(id, { pitcher, draft, honor, ys, sb, sq, salH, trades }));
+  else page(esc(p.n), `From the ${LG} encyclopedia`, sw + ib + `<p class="lede">${lede}</p>` + (sec.length > 2 ? toc(sec) : '') + body);
+  const setView = v => { try { localStorage.setItem('pview', v); } catch (e) { } player(id); scrollTo(0, 0); };
+  document.querySelectorAll('.viewsw button').forEach(b => b.onclick = () => setView(b.dataset.v));
+  document.querySelectorAll('.tobio').forEach(a => a.onclick = () => setView('wiki'));
+}
+// The stats sheet (see player): Baseball-Reference's layout, from the same numbers.
+function statSheet(id, { pitcher, draft, honor, ys, sb, sq, salH, trades }) {
+  const p = P[id], bRows = D.bat[id] || [], qRows = D.pit[id] || [], aws = awardsOf(id);
+  const by = p.born ? +p.born.slice(0, 4) : null, bm = p.born ? +p.born.slice(5, 7) : 0;
+  const age = y => by ? y - by - (bm > 6 ? 1 : 0) : '';
+  const AW = { mvp: 'MVP', cy: 'CYA', roy: 'ROY', reliever: 'RotY', allstar: 'AS', glove: 'GG', slugger: 'SS' }, VOTE = ['mvp', 'cy', 'roy', 'reliever'];
+  const awY = y => [...new Set(aws.filter(a => a[1] === y && AW[a[3]]).sort((a, b) => Object.keys(AW).indexOf(a[3]) - Object.keys(AW).indexOf(b[3])).map(a => VOTE.includes(a[3]) ? `${AW[a[3]]}-${a[4]}` : AW[a[3]]))].join(', ');
+  const leadY = {}, leads = (y, pit) => leadY[(pit ? 'p' : 'b') + y] = leadY[(pit ? 'p' : 'b') + y] || new Set(seasonRanks(id, y, pit).filter(x => x.rank === 1).map(x => x.st[0]));
+  const bold = (v, on) => on ? `<b title="Led the league">${v}</b>` : v;
+  const tm = r => r[2] === 1 ? tLink(r[1], r[0], true) : esc(tAbbr(r[1], r[0]));
+  const per9 = (x, outs) => outs ? (x * 27 / outs).toFixed(1) : '—';
+  const batRow = (r, L, aw, first) => { const tb = r[B.h] + r[B.d] + 2 * r[B.tr] + 3 * r[B.hr], o = obp(r), s = slg(r);
+    return [...first, [r[B.g]], [r[B.pa]], [r[B.ab]], [bold(r[B.r], L.has('R'))], [bold(r[B.h], L.has('H'))], [r[B.d]], [r[B.tr]], [bold(r[B.hr], L.has('HR'))], [bold(r[B.rbi], L.has('RBI'))], [bold(r[B.sb], L.has('SB'))], [r[B.cs]], [r[B.bb]], [r[B.k]],
+      [bold(pct(avg(r)), L.has('AVG'))], [bold(pct(o), L.has('OBP'))], [bold(pct(s), L.has('SLG'))], [pct(o + s)], [tb], [bold(r[B.war].toFixed(1), L.has('WAR'))], ...(aw === null ? [] : [`<span class="muted">${aw}</span>`])]; };
+  const pitRow = (r, L, aw, first) => [...first, [bold(r[Q.w], L.has('W'))], [r[Q.l]], [r[Q.w] + r[Q.l] ? pct(r[Q.w] / (r[Q.w] + r[Q.l])) : '—'], [bold(f2(era(r)), L.has('ERA'))], [r[Q.g]], [r[Q.gs]], [bold(r[Q.cg], L.has('CG'))], [r[Q.sho]], [bold(r[Q.sv], L.has('SV'))],
+    [ip(r[Q.outs])], [r[Q.h]], [r[Q.r]], [r[Q.er]], [r[Q.hr]], [r[Q.bb]], [bold(r[Q.k], L.has('SO'))], [bold(f2(whip(r)), L.has('WHIP'))], [per9(r[Q.h], r[Q.outs])], [per9(r[Q.hr], r[Q.outs])], [per9(r[Q.bb], r[Q.outs])], [per9(r[Q.k], r[Q.outs])],
+    [r[Q.bb] ? (r[Q.k] / r[Q.bb]).toFixed(2) : '—'], [bold(r[Q.war].toFixed(1), L.has('WAR'))], ...(aw === null ? [] : [`<span class="muted">${aw}</span>`])];
+  const BH = ['G', 'PA', 'AB', 'R', 'H', '2B', '3B', 'HR', 'RBI', 'SB', 'CS', 'BB', 'SO', 'BA', 'OBP', 'SLG', 'OPS', 'TB', 'WAR'];
+  const PH = ['W', 'L', 'W-L%', 'ERA', 'G', 'GS', 'CG', 'SHO', 'SV', 'IP', 'H', 'R', 'ER', 'HR', 'BB', 'SO', 'WHIP', 'H9', 'HR9', 'BB9', 'SO9', 'SO/W', 'WAR'];
+  // One table: a row per club and season, the league leaders in bold, then the career line and a line per club.
+  const sheet = (rows, pit, kind) => {
+    if (!rows.length) return '';
+    const rowF = pit ? pitRow : batRow, tot = pit ? qTot : bTot, reg = kind === 'reg', none = new Set();
+    const body = rows.map(r => tr(rowF(r, reg ? leads(r[0], pit) : none, reg ? awY(r[0]) : null, [yLink(r[0]), [age(r[0])], tm(r), LEVEL[r[2]] || ''])));
+    const sumRow = (label, rs, cls) => tr(rowF(tot(rs), none, reg ? '' : null, [label, '', '', '']), cls);
+    const clubs = [...new Set(rows.map(r => r[1]))];
+    const foot = rows.length > 1 ? [sumRow(kind === 'farm' ? 'Minors' : `${new Set(rows.map(r => r[0])).size} ${kind === 'post' ? 'Postseasons' : 'Seasons'}`, rows, 'tot'),
+      ...(clubs.length > 1 && kind !== 'farm' ? clubs.map(t => { const rs = rows.filter(r => r[1] === t), n = new Set(rs.map(r => r[0])).size; return sumRow(`${tm(rs[0])} (${n} ${n === 1 ? 'yr' : 'yrs'})`, rs, 'sub'); }) : [])] : [];
+    return table(['Year', 'Age', 'Tm', 'Lg', ...(pit ? PH : BH), ...(reg ? ['Awards'] : [])], [...body, ...foot], 'bref');
+  };
+  // Career line at the top: what Baseball-Reference puts in its black band.
+  const ct = pitcher ? (sq.length ? qTot(sq) : null) : (sb.length ? bTot(sb) : null);
+  const band = ct ? (pitcher ? [['WAR', careerWar(id).toFixed(1)], ['W', ct[Q.w]], ['L', ct[Q.l]], ['ERA', f2(era(ct))], ['G', ct[Q.g]], ['GS', ct[Q.gs]], ['SV', ct[Q.sv]], ['IP', ip(ct[Q.outs])], ['SO', ct[Q.k]], ['WHIP', f2(whip(ct))]]
+    : [['WAR', careerWar(id).toFixed(1)], ['AB', ct[B.ab]], ['H', ct[B.h]], ['HR', ct[B.hr]], ['BA', pct(avg(ct))], ['R', ct[B.r]], ['RBI', ct[B.rbi]], ['SB', ct[B.sb]], ['OBP', pct(obp(ct))], ['SLG', pct(slg(ct))], ['OPS', pct(obp(ct) + slg(ct))]]) : [];
+  const clubsOf = [...new Set([...sb, ...sq].map(r => r[1]))].filter(t => T[t]);
+  const span = t => { const yy = [...new Set([...sb, ...sq].filter(r => r[1] === t).map(r => r[0]))].sort((a, b) => a - b); return yy[0] === yy[yy.length - 1] ? `${yy[0]}` : `${yy[0]}–${yy[yy.length - 1]}`; };
+  const mainT = clubsOf.slice().sort((a, b) => sum([...sb, ...sq].filter(r => r[1] === b), r => r[r.length - 1]) - sum([...sb, ...sq].filter(r => r[1] === a), r => r[r.length - 1]))[0];
+  const inch = p.ht ? Math.round(p.ht / 2.54) : 0;
+  const facts = [
+    ['Position', `${POSNAME[p.pos] ? cap(POSNAME[p.pos]) : POS[p.pos] || '?'}${pitcher ? { 11: ' (starter)', 12: ' (reliever)', 13: ' (closer)' }[p.role] || '' : ''}`],
+    ['Bats', `${HANDS[p.bats] || '?'} &bull; <b>Throws:</b> ${HANDS[p.thr] || '?'}`],
+    inch && ['Size', `${Math.floor(inch / 12)}-${inch % 12}, ${p.wt ? p.wt + ' lb' : ''} <span class="muted">(${p.ht} cm${p.wt ? `, ${Math.round(p.wt * 0.4536)} kg` : ''})</span>`],
+    p.born && ['Born', `${dateStr(p.born)}${p.city ? ` in ${placeHtml(p.city)}` : ''}`],
+    p.died && ['Died', `${dateStr(p.died)} (aged ${ageAt(p.born, p.died)})`],
+    draft && ['Draft', draft],
+    ys.length && ['Played', `${yLink(ys[0])}${ys.length > 1 ? `–${yLink(ys[ys.length - 1])}` : ''} (${plural(ys.length, 'season')})`],
+    clubsOf.length && ['Teams', clubsOf.map(t => `${tLink(t)} <span class="muted">${span(t)}</span>`).join(', ')],
+    HOF_OF[id] && ['Hall of Fame', `Elected ${hofLink(HOF_OF[id].y, HOF_OF[id].y)}`],
+  ].filter(Boolean);
+  const badge = ([k, xs]) => `<span class="badge">${xs.length > 1 ? xs.length + '× ' : ''}${k === 'ring' ? 'Champion' : k === 'allstar' ? 'All-Star' : esc((AWARDNAME[k] || ({ glove: 'Great Glove', slugger: 'Silver Slugger' })[k] || k).replace(/ Award$/, ''))}</span>`;
+  let h = `<div class="brefhead">${mainT ? `<div class="brefcrest">${crest(mainT, 96)}</div>` : ''}<div>${facts.map(([k, v]) => `<p><b>${k}:</b> ${v}</p>`).join('')}</div></div>`
+    + (honor.length ? `<div class="badges">${honor.map(badge).join('')}</div>` : '')
+    + (band.length ? `<div class="band"><span class="bandlbl">Career</span>${band.map(([k, v]) => `<span><small>${k}</small>${v}</span>`).join('')}</div>` : '');
+  const order = pitcher ? [[qRows, true, 'Pitching'], [bRows, false, 'Batting']] : [[bRows, false, 'Batting'], [qRows, true, 'Pitching']];
+  order.forEach(([rows, pit, label], i) => {
+    const reg = rows.filter(r => r[2] === 1 && !r[3]), post = rows.filter(r => r[2] === 1 && r[3]), farm = rows.filter(r => r[2] > 1 && !r[3]);
+    if (i === 1 && !reg.length) return;
+    if (reg.length) h += `<h2>Standard ${label}</h2>` + sheet(reg, pit, 'reg');
+    if (post.length) h += `<h3>Postseason ${label.toLowerCase()}</h3>` + sheet(post, pit, 'post');
+    if (farm.length) h += `<details><summary>Minor league ${label.toLowerCase()} (${plural(farm.length, 'line')})</summary>${sheet(farm, pit, 'farm')}</details>`;
+  });
+  if (ys.length) h += `<p class="muted" style="font-size:12.5px">Bold: led the ${LG} that season (rate stats among qualifiers). Awards: MVP, CYA (Cy Young), ROY and RotY with the voting place; AS All-Star, GG Great Glove, SS Silver Slugger.</p>`;
+  if (salH.length) h += `<h2>Salaries</h2>` + table(['Year', 'Age', 'Tm', 'Salary'], salH.slice().sort((a, b) => a[0] - b[0]).map(r => tr([yLink(r[0]), [age(r[0])], T[r[1]] ? tsLink(r[1], r[0], true) : esc(tName(r[1], r[0])), [money(r[2])]]))
+    .concat([tr(['Career', '', '', [money(sum(salH, r => r[2]))]], 'tot')]), 'bref');
+  if (trades.length) h += `<h2>Transactions</h2><ul>${trades.map(t => `<li><span class="muted">${dateStr(t[0])}:</span> ${tradeText(t[1])}</li>`).join('')}</ul>`;
+  return h + `<p><a href="javascript:void(0)" class="tobio">Read ${esc(p.n)}'s biography in the encyclopedia view »</a></p>`;
 }
 function playersIndex() {
   const ws = (lines, st, qual, n = 10) => leaders(lines.filter(l => l.y === LAST), st, n, l => qual(l.r, gamesIn(LAST)));
@@ -1460,7 +1540,15 @@ function seasonStories(y) {
   Object.keys(s).filter(id => s[id].po).forEach(id => { const back = YEARS.slice(0, i).filter(x => tSeason(id, x)); const lastPo = back.filter(x => tSeason(id, x).po).pop(); if (!lastPo && back.length) items.push(`<b>First postseason:</b> the ${tsLink(id, y)} made it for the first time, in their ${ORD(back.length + 1)} season.`); else if (lastPo && YEARS.indexOf(y) - YEARS.indexOf(lastPo) > 3) items.push(`<b>Drought over:</b> the ${tsLink(id, y)} reached the postseason for the first time since ${yLink(lastPo)}.`); });
   const mv = D.awards.filter(a => a[1] === y && a[3] === 'mvp' && a[4] === 1);
   mv.forEach(a => { const n = D.awards.filter(x => x[0] === a[0] && x[3] === 'mvp' && x[4] === 1 && x[1] <= y).length; if (n > 1) items.push(`<b>Again:</b> ${pLink(a[0])} won the ${aLink('mvp', 'MVP')} award for the ${ORD(n)} time.`); if (tSeason(a[6], y)?.champ) items.push(`<b>MVP and champion:</b> ${pLink(a[0])} won the ${aLink('mvp', 'MVP')} and the title with the ${tsLink(a[6], y)}.`); });
-  return items.length ? `<ul class="stories">${items.map(x => `<li>${x}</li>`).join('')}</ul>` : '<p>No storylines yet.</p>';
+  // Several of a kind (nine droughts ending in one season) read as one item, not a wall of lines.
+  const kinds = [], byKind = {};
+  items.forEach(x => { const m = x.match(/^<b>([^<]+):<\/b> ([\s\S]*)$/), k = m ? m[1] : x; if (!byKind[k]) { byKind[k] = []; kinds.push(k); } byKind[k].push(m ? x : null); });
+  const merged = kinds.flatMap(k => byKind[k][0] === null ? [k] : byKind[k].length < 3 ? byKind[k]
+    : [`<b>${k}</b> (${byKind[k].length}): ${byKind[k].map(x => x.replace(/^<b>[^<]+:<\/b> /, '').replace(/\.$/, '')
+      .replace(/^the (.*) reached the postseason for the first time since (.+)$/, '$1 (last in $2)')
+      .replace(/^the (.*) won the (.*) for the (\d+\w+) straight season$/, '$1 ($2, $3 straight)')
+      .replace(/^the (.*) made it for the first time, in their (\d+\w+) season$/, '$1 ($2 season)')).join(', ')}.`]);
+  return merged.length ? `<ul class="stories">${merged.map(x => `<li>${x}</li>`).join('')}</ul>` : '<p>No storylines yet.</p>';
 }
 function storylines() {
   const dyn = runsOf((id, y) => tSeason(id, y)?.pos === 1, 3), pos = runsOf((id, y) => tSeason(id, y)?.po, 4);
@@ -1861,7 +1949,7 @@ function playerBio(id) {
         const yl = yLink(x.y), lead = x.rk.filter(r => r.rank === 1).map(r => statWord[r.st[0]]), near = x.rk.filter(r => r.rank > 1 && !lead.length);
         const leadTxt = lead.length ? `, leading the league in ${list(lead)}` : near.length && x.why !== 'short' ? `, ${ORDW(near[0].rank)} in the league in ${statWord[near[0].st[0]]}` : '';
         const L = line(x.rs, true, x.rk), Lp = line(x.rs, false, x.rk);
-        const lead2 = lead.filter(w => !L.includes(w)), leadT = lead2.length ? `, leading the league in ${list(lead2)}` : lead.length ? '' : leadTxt;
+        const lead2 = lead.filter(w => !L.includes(w)), leadT = lead2.length ? `, ${L.includes('league-leading') ? 'also leading' : 'leading'} the league in ${list(lead2)}` : lead.length ? '' : leadTxt;
         const prevNote = lastNote, prevWhy = lastWhy;
         const In = (x.y === lastNote + 1 ? pick([`In ${yl}`, `A year later, in ${yl},`, `The next season, ${yl},`.replace(/, (.*),$/, ' ($1)'), `In ${yl}`], x.y) : x.a && x.y % 3 === 0 ? `At ${x.a}, in ${yl},` : `In ${yl}`);
         lastNote = x.y;
@@ -1966,7 +2054,9 @@ function playerBio(id) {
   }
   if (later.length) parts.push([p.died ? 'Later life and death' : 'Later life', later]);
   const rel = relativesOf(id); if (rel.length) parts.push(['Family', [`${cap(sur)} is the ${list(rel.map(([o, r]) => `${r} of ${pLink(o)}`))}${familyOf(id) ? `, of the <a href="#family-${familyOf(id).slug}">${esc(familyOf(id).name)} family</a>` : ''}.`]]);
-  return parts.map(([h, ss]) => `<h3>${h}</h3><p>${ss.join(' ')}</p>`).join('');
+  // Long stints break into paragraphs of a few sentences, so a 20-season career is not one wall of text.
+  const paras = ss => { const out = [[]]; let n = 0; ss.forEach(x => { if (n > 520) { out.push([]); n = 0; } out[out.length - 1].push(x); n += x.replace(/<[^>]+>/g, '').length; }); return out.map(p => `<p>${p.join(' ')}</p>`).join(''); };
+  return parts.map(([h, ss]) => `<h3>${h}</h3>${paras(ss)}`).join('');
 }
 
 // ---------- the World Series: a page for each, written from the box scores ----------
