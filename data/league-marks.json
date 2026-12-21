@@ -1,0 +1,9 @@
+{
+  "_how": "When the league's own marks change (CLAUDE.md, Division and league mark redesigns): far rarer than club rebrands. For each year, redraw lists marks drawn again under the same name, as <name>_<year>.png (the site shows the one in use each season, markFile in site/index.html; the old one stays as history); new lists marks for divisions that begin that year under a new name; retired lists the marks of divisions that end the year before. The league badge and the two sub-league globes always change together, as one set. strawhat_baseball_league is also copied into the save (offseason.js); division and sub-league marks are site only.",
+  "1969": {
+    "why": "The 1969 realignment, when the league redrew its twenty divisions so each would grow to twelve clubs, and gave itself a new badge and globes to go with it.",
+    "redraw": ["strawhat_baseball_league.png", "sub_americas.png", "sub_world.png", "div_great_lakes.png", "div_heartland.png", "div_mediterranean.png", "div_southeast_asia.png"],
+    "new": ["div_atlantic_coast.png", "div_southwest.png", "div_northern_cone.png", "div_southern_cone.png", "div_western_seas.png", "div_indian_ocean.png"],
+    "retired": ["div_mid_atlantic.png", "div_southeast.png", "div_texas.png", "div_south_america.png", "div_iberia.png", "div_arabia.png"]
+  }
+}

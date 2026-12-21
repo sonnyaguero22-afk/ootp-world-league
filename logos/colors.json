@@ -3127,5 +3127,57 @@
  "classic_1956.png": [
   "#14305E",
   "#E3B13B"
+ ],
+ "strawhat_baseball_league_1969.png": [
+  "#14213D",
+  "#C8102E"
+ ],
+ "sub_americas_1969.png": [
+  "#14213D",
+  "#C8102E"
+ ],
+ "sub_world_1969.png": [
+  "#0F4D3A",
+  "#D4AF37"
+ ],
+ "div_atlantic_coast.png": [
+  "#1F3A6B",
+  "#C8102E"
+ ],
+ "div_southwest.png": [
+  "#B5261E",
+  "#F2C14E"
+ ],
+ "div_northern_cone.png": [
+  "#0F5E46",
+  "#E0B43C"
+ ],
+ "div_southern_cone.png": [
+  "#74ACDF",
+  "#F2B233"
+ ],
+ "div_western_seas.png": [
+  "#1F4E8C",
+  "#B8862E"
+ ],
+ "div_indian_ocean.png": [
+  "#0B3C5D",
+  "#E3A33B"
+ ],
+ "div_great_lakes_1969.png": [
+  "#C8102E",
+  "#14213D"
+ ],
+ "div_heartland_1969.png": [
+  "#8B1E1E",
+  "#E3C878"
+ ],
+ "div_mediterranean_1969.png": [
+  "#C9734A",
+  "#111111"
+ ],
+ "div_southeast_asia_1969.png": [
+  "#4A2A6B",
+  "#D4AF37"
  ]
 }

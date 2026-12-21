@@ -40,6 +40,8 @@ D.logoColors = fs.existsSync(lc) ? JSON.parse(fs.readFileSync(lc, 'utf8')) : {};
 // What each custom logo shows and why it fits its city.
 const la = path.join(ROOT, 'logos', 'about.json');
 D.logoAbout = fs.existsSync(la) ? JSON.parse(fs.readFileSync(la, 'utf8')) : {};
+// When the league badge, sub-league globes and division marks were redrawn (data/league-marks.json).
+D.marks = Object.fromEntries(Object.entries(JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'league-marks.json'), 'utf8'))).filter(([k]) => /^\d{4}$/.test(k)));
 // Games: each season's file (results and postseason box scores) is copied for the pages to load when
 // opened; head-to-head records are summed here for the rivalry pages. Key "a-b" with a < b, value [a's wins, b's wins].
 const gDir = path.join(ROOT, 'data', 'games');

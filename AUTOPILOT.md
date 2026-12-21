@@ -81,7 +81,10 @@ settings, working in this repo's folder:
 >    `era` entry, change the listed modifiers in the SBL's league setup.
 > 3. Save the game, write the season's log entry, and run `.\upload-dump.ps1` (it's fine if it says nothing new).
 > 4. Import and check Y's schedule as autopilot/SCHEDULE.md says, and save (in a quiet year, before step 3's single save).
-> 5. Go on to Y+1.
+> 5. Run `node spawns.js <the Y-1 dump's csv folder> --write` (players from my names list, CLAUDE.md Notable names; skipped
+>    from 1906 to 1956, when 579 slipped by), then commit and push `data/fixes.json` and `data/sbl`. Write each new spawn
+>    into the Spawned column of my names sheet (the lines are in autopilot/local/spawns-<Y-1>.txt) and tell me who appeared.
+> 6. Go on to Y+1.
 >
 > The first time, find where OOTP edits a ballpark and where the save keeps team logos (look for the current
 > file, such as washington_nationals.png, in the save folder), and write both into notes.md. Show me the first

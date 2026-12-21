@@ -233,8 +233,26 @@ const tLink = (id, y, short) => T[id] ? `<a class="tm" href="#team-${id}">${logo
 const divName = (s, d) => D.divs[s + '-' + d] || 'Division ' + (d + 1);
 // League marks: div_<name>.png and sub_<name>.png, drawn with the team logos.
 const markImg = (f, size, alt = '') => D.logos.includes(f) ? `<img src="${logoSrc(f, size)}" ${IMG} width="${size}" height="${size}" alt="${esc(alt)}" style="object-fit:contain;vertical-align:middle;flex:none">` : '';
-const divLogo = (s, d, size = 22) => markImg(`div_${divName(s, d).toLowerCase().replace(/[^a-z]+/g, '_')}.png`, size, divName(s, d));
-const subLogo = (s, size = 26) => markImg(`sub_${(D.subs[s] || '').toLowerCase().replace(/[^a-z]+/g, '_')}.png`, size, D.subs[s]);
+// The league redraws its own marks rarely (data/league-marks.json): the mark in use in season y, <name>_<year>.png once drawn.
+const markFile = (f, y = LAST) => Object.entries(D.marks || {}).reduce((cur, [yr, e]) => +yr <= y && (e.redraw || []).includes(f) && D.logos.includes(f.replace('.png', `_${yr}.png`)) ? f.replace('.png', `_${yr}.png`) : cur, f);
+// Every mark a league mark has had: [[from year or null, file], ...].
+const markHistory = f => [[null, f], ...Object.entries(D.marks || {}).filter(([, e]) => (e.redraw || []).includes(f)).map(([yr]) => [+yr, f.replace('.png', `_${yr}.png`)])].filter(([, g]) => D.logos.includes(g));
+const leagueBadge = (y = LAST) => markFile(D.league.logo, y);
+// Marks the league no longer uses: redrawn ones and those of divisions that ended, once the league reaches the year.
+function oldMarks() {
+  const cards = [];
+  for (const [yr, e] of Object.entries(D.marks || {})) {
+    if (+yr > LAST) continue;
+    const was = f => markHistory(f).filter(([from]) => (from ?? 0) < +yr).slice(-1)[0];
+    for (const f of e.redraw || []) { const w = was(f); if (w) cards.push([w[1], +yr, 'redrawn']); }
+    for (const f of e.retired || []) if (D.logos.includes(f)) cards.push([f, +yr, 'division ended']);
+  }
+  if (!cards.length) return '';
+  const name = f => f === D.league.logo || f.startsWith(D.league.logo.replace('.png', '_')) ? D.league.name : f.replace(/^(div|sub)_|(_\d{4})?\.png$/g, '').split('_').map(w => w[0].toUpperCase() + w.slice(1)).join(' ');
+  return `<h2>Earlier league marks</h2><div class="lgrid">${cards.map(([f, yr, why]) => `<div class="lcard"><img src="${logoSrc(f, 120)}" ${IMG} width="120" height="120" alt=""><b>${esc(name(f))}</b><i>until ${yr - 1}, ${why}</i><span>${esc(D.logoAbout[f] || '')}</span></div>`).join('')}</div>`;
+}
+const divLogo = (s, d, size = 22, y = LAST) => markImg(markFile(`div_${divName(s, d).toLowerCase().replace(/[^a-z]+/g, '_')}.png`, y), size, divName(s, d));
+const subLogo = (s, size = 26, y = LAST) => markImg(markFile(`sub_${(D.subs[s] || '').toLowerCase().replace(/[^a-z]+/g, '_')}.png`, y), size, D.subs[s]);
 const subName = s => D.subs[s] || 'League ' + s;
 // Links to the pages things have, so any name on a page leads to its own page.
 const yLink = y => `<a href="#season-${y}">${y}</a>`;
@@ -550,9 +568,10 @@ function logosIndex() {
   const order = id => T[id].sub * 100 + T[id].div;
   const bySub = Object.entries(D.subs).map(([s, name]) => [name, ids.filter(id => T[id].sub === +s).sort((a, b) => order(a) - order(b))]).filter(x => x[1].length);
   page('Team logos', `${ids.length} club crests and marks, and what they stand for`, `<p class="lede">Each logo is built on a symbol of its city: its coat of arms, its history, or something it is known for. Click a logo for its team.</p>`
-    + `<h2>The league</h2><div class="lgrid">${[D.league.logo, 'sub_americas.png', 'sub_world.png'].filter(f => D.logos.includes(f)).map(f => `<div class="lcard"><img src="${logoSrc(f, 120)}" ${IMG} width="120" height="120" alt=""><b>${f === D.league.logo ? esc(D.league.name) : esc(subName(f.includes('americas') ? 0 : 1))}</b><span>${esc(D.logoAbout[f] || '')}</span></div>`).join('')}</div>`
+    + `<h2>The league</h2><div class="lgrid">${[D.league.logo, 'sub_americas.png', 'sub_world.png'].filter(f => D.logos.includes(f)).map(b => { const f = markFile(b); return `<div class="lcard"><img src="${logoSrc(f, 120)}" ${IMG} width="120" height="120" alt=""><b>${b === D.league.logo ? esc(D.league.name) : esc(subName(b.includes('americas') ? 0 : 1))}</b><span>${esc(D.logoAbout[f] || '')}</span>${f !== b ? `<i>since ${f.match(/_(\d{4})\.png$/)[1]}</i>` : ''}</div>`; }).join('')}</div>`
     + (ASG_YEARS.some(y => D.logos.includes(`allstar_${y}.png`)) ? `<h2>All-Star Games</h2><div class="lgrid">${ASG_YEARS.filter(y => D.logos.includes(`allstar_${y}.png`)).map(y => `<a class="lcard" href="#allstar-${y}"><img src="${logoSrc(`allstar_${y}.png`, 120)}" ${IMG} width="120" height="120" alt=""><b>${y} All-Star Game</b><i>${ASG[y]?.host && T[ASG[y].host] ? esc(T[ASG[y].host].city) : ''}</i><span>${esc(D.logoAbout[`allstar_${y}.png`] || '')}</span></a>`).join('')}</div>` : '')
-    + `<h2>Divisions</h2><div class="lgrid">${Object.keys(D.divs).map(k => { const [sb, dv] = k.split('-').map(Number), f = `div_${divName(sb, dv).toLowerCase().replace(/[^a-z]+/g, '_')}.png`; return D.logos.includes(f) ? `<a class="lcard" href="#division-${sb}-${dv}"><img src="${logoSrc(f, 120)}" ${IMG} width="120" height="120" alt=""><b>${esc(divName(sb, dv))}</b><i>${esc(subName(sb))}</i><span>${esc(D.logoAbout[f] || '')}</span></a>` : ''; }).join('')}</div>`
+    + (WS_YEARS.some(wsLogoFile) ? `<h2>${esc(finalSeries(LAST)?.name || 'World Series')}</h2><div class="lgrid">${WS_YEARS.filter(wsLogoFile).map(y => `<a class="lcard" href="#ws-${y}"><img src="${logoSrc(wsLogoFile(y), 120)}" ${IMG} width="120" height="120" alt=""><b>${y} ${esc(finalSeries(y).name)}</b><span>${esc(D.logoAbout[wsLogoFile(y)] || '')}</span></a>`).join('')}</div>` : '')
+    + `<h2>Divisions</h2><div class="lgrid">${Object.keys(D.divs).map(k => { const [sb, dv] = k.split('-').map(Number), f = markFile(`div_${divName(sb, dv).toLowerCase().replace(/[^a-z]+/g, '_')}.png`); return D.logos.includes(f) ? `<a class="lcard" href="#division-${sb}-${dv}"><img src="${logoSrc(f, 120)}" ${IMG} width="120" height="120" alt=""><b>${esc(divName(sb, dv))}</b><i>${esc(subName(sb))}</i><span>${esc(D.logoAbout[f] || '')}</span></a>` : ''; }).join('')}</div>` + oldMarks()
     + bySub.map(([name, xs]) => `<h2>${esc(name)}</h2><div class="lgrid">${xs.map(id => `<a class="lcard" href="#team-${id}-logo"><img src="${logoSrc(logoFile(id), 120)}" ${IMG} width="120" height="120" alt=""><b>${esc(T[id].city)} ${esc(T[id].nick)}</b><i>${esc(divName(T[id].sub, T[id].div))}</i><span>${esc(D.logoAbout[logoFile(id)] || D.logoAbout[T[id].logo])}</span>${logoEras(id).length > 1 ? `<i>since ${logoEras(id).slice(-1)[0][0]}</i>` : ''}</a>`).join('')}</div>`).join(''));
 }
 function team(id) {
@@ -589,7 +608,7 @@ function team(id) {
     + toc([['ys', 'Season-by-season records'], ['ld', 'Franchise leaders'], ['hn', 'Honours'], ['hf', 'Hall of Fame'], ['aw', 'Award winners'], ['tr', 'Trades'], about && ['lg', 'Logo']].filter(Boolean))
     + h2('ys', 'Season-by-season records') + table(['', 'Season', 'Division', 'W', 'L', 'Pct', 'Finish', 'RS', 'RA', 'Postseason', 'Manager'], ys.map(y => {
       const r = tSeason(id, y);
-      return tr([`<a href="#team-${id}-${y}" class="mini">${crest(id, 34, y)}</a>`, `<a href="#team-${id}-${y}">${y}</a>`, dLink(r.sub, r.div, 18), [r.w], [r.l], [pct(r.w / (r.w + r.l))], ORD(r.pos), [r.rs], [r.ra], poResult(id, y), mLink(r.mgr)], r.champ ? 'champ' : r.po ? 'po' : '');
+      return tr([`<a href="#team-${id}-${y}" class="mini">${crest(id, 34, y)}</a>`, `<a href="#team-${id}-${y}">${y}</a>`, dLink(r.sub, r.div, 18, y), [r.w], [r.l], [pct(r.w / (r.w + r.l))], ORD(r.pos), [r.rs], [r.ra], poResult(id, y), mLink(r.mgr)], r.champ ? 'champ' : r.po ? 'po' : '');
     }).concat([tr(['', 'Totals', '', [W], [L], [pct(W / (W + L))], '', [sum(rows, r => r.rs)], [sum(rows, r => r.ra)], plural(po, 'appearance'), ''], 'tot')]))
     + h2('ld', 'Franchise leaders') + `<p class="muted" style="font-size:13px">Career totals with the ${esc(t.nick)}, regular season.</p><div class="cols">`
     + box('Games', lead(btot, r => r[B.g]), '') + box('Hits', lead(btot, r => r[B.h]), '') + box('Home runs', lead(btot, r => r[B.hr]), '')
@@ -1165,7 +1184,7 @@ function teamSeason(id, y) {
   const aw = D.awards.filter(a => a[1] === y && a[6] === +id && a[3] !== 'ring' && (a[4] === 1 || ['glove', 'slugger', 'allstar'].includes(a[3])));
   const trades = D.trades.filter(x => x[0].startsWith(y + '-') && x[1].includes(`team#${id}>`));
   const ib = infobox(`${y} ${esc(name)}`, crest(id, 120, y), [
-    ['League', `<a href="#season-${y}">${y} ${LG}</a>`], ['Division', `${dLink(r.sub, r.div, 22)} (${subLink(r.sub)})`],
+    ['League', `<a href="#season-${y}">${y} ${LG}</a>`], ['Division', `${dLink(r.sub, r.div, 22, y)} (${subLink(r.sub)})`],
     ['Record', `${r.w}–${r.l} (${pct(r.w / g)})`], ['Finish', `${ORD(r.pos)}${r.pos > 1 ? ` (${String(r.gb).replace('.0', '')} GB)` : ''}`],
     ['Postseason', r.champ ? '<b class="gold">Champions</b>' : r.po ? (lastS ? `Lost ${esc(p.rounds[lastS.round])}` : 'Qualified') : 'Did not qualify'],
     mgr && ['Manager', mgr], ['Ballpark', esc(t.park)], ['Runs', `${r.rs} scored, ${r.ra} allowed`],
@@ -1174,7 +1193,7 @@ function teamSeason(id, y) {
   const nav = `<p class="muted">${i > 0 ? `← <a href="#team-${id}-${ys[i - 1]}">${ys[i - 1]} season</a>` : ''}${i < ys.length - 1 ? `${i > 0 ? ' · ' : ''}<a href="#team-${id}-${ys[i + 1]}">${ys[i + 1]} season</a> →` : ''} · <a href="#team-${id}">${esc(t.city)} ${esc(t.nick)} franchise</a> · <a href="#season-${y}">${y} ${LG} season</a></p>`;
   const batT = rows => table(['Player', 'Pos', 'G', 'PA', 'AB', 'R', 'H', '2B', '3B', 'HR', 'RBI', 'SB', 'BB', 'SO', 'AVG', 'OBP', 'SLG', 'WAR'], rows.sort((a, b) => b[1][B.pa] - a[1][B.pa]).map(([pid, x]) => tr([pLink(pid), pPos(pid, y), [x[B.g]], [x[B.pa]], [x[B.ab]], [x[B.r]], [x[B.h]], [x[B.d]], [x[B.tr]], [x[B.hr]], [x[B.rbi]], [x[B.sb]], [x[B.bb]], [x[B.k]], [pct(avg(x))], [pct(obp(x))], [pct(slg(x))], [(x[B.war] || 0).toFixed(1)]])));
   const pitT = rows => table(['Player', 'G', 'GS', 'W', 'L', 'SV', 'IP', 'H', 'R', 'ER', 'BB', 'SO', 'HR', 'ERA', 'WHIP', 'WAR'], rows.sort((a, b) => b[1][Q.outs] - a[1][Q.outs]).map(([pid, x]) => tr([pLink(pid), [x[Q.g]], [x[Q.gs]], [x[Q.w]], [x[Q.l]], [x[Q.sv]], [ip(x[Q.outs])], [x[Q.h]], [x[Q.r]], [x[Q.er]], [x[Q.bb]], [x[Q.k]], [x[Q.hr]], [x[Q.outs] ? f2(era(x)) : '—'], [x[Q.outs] ? f2(whip(x)) : '—'], [(x[Q.war] || 0).toFixed(1)]])));
-  const divTable = table([dLink(r.sub, r.div, 24), 'W', 'L', 'Pct', 'GB'], divIds.map(k => tr([k === id ? `<b>${tsLink(k, y)}</b>` : tsLink(k, y), [s[k].w], [s[k].l], [pct(s[k].w / (s[k].w + s[k].l))], [s[k].gb ? String(s[k].gb).replace('.0', '') : '—']], k === id ? 'po' : '')));
+  const divTable = table([dLink(r.sub, r.div, 24, y), 'W', 'L', 'Pct', 'GB'], divIds.map(k => tr([k === id ? `<b>${tsLink(k, y)}</b>` : tsLink(k, y), [s[k].w], [s[k].l], [pct(s[k].w / (s[k].w + s[k].l))], [s[k].gb ? String(s[k].gb).replace('.0', '') : '—']], k === id ? 'po' : '')));
   page(`${y} ${esc(name)} season`, `From the ${LG} encyclopedia`, ib + `<p class="lede">${lede}</p>` + nav
     + toc([['st', 'Standings'], ['rs', 'Regular season'], ['ps', 'Postseason'], ['ro', 'Roster and statistics'], aw.length && ['aw', 'Awards'], trades.length && ['tr', 'Transactions']].filter(Boolean))
     + h2('st', 'Standings') + divTable
@@ -1335,7 +1354,7 @@ function rivalriesIndex() {
 }
 
 // ---------- divisions ----------
-const dLink = (s, d, size = 20) => size ? `<a class="tm" href="#division-${s}-${d}">${divLogo(s, d, size)}${esc(divName(s, d))}</a>` : `<a href="#division-${s}-${d}">${esc(divName(s, d))}</a>`;
+const dLink = (s, d, size = 20, y = LAST) => size ? `<a class="tm" href="#division-${s}-${d}">${divLogo(s, d, size, y)}${esc(divName(s, d))}</a>` : `<a href="#division-${s}-${d}">${esc(divName(s, d))}</a>`;
 const subLink = s => `<a href="#divisions-${s}">${esc(subName(s))}</a>`;
 const divKeys = s => Object.keys(D.divs).filter(k => k.startsWith(s + '-')).map(k => +k.split('-')[1]).sort((a, b) => a - b);
 // The clubs in a division in a season, by finish; every club that has ever played in it.
@@ -1450,7 +1469,7 @@ function manager(m) {
   ]);
   page(name, `${LG} manager`, ib + `<p class="lede">${lede}</p>` + h2('rec', 'Managerial record') + table(['Season', 'Team', 'Division', 'W', 'L', 'Pct', 'Finish', 'Postseason'], runs.map(({ y, id }) => {
     const r = tSeason(id, y);
-    return tr([yLink(y), tsLink(id, y), dLink(r.sub, r.div, 18), [r.w], [r.l], [pct(r.w / (r.w + r.l))], ORD(r.pos), poResult(id, y)], r.champ ? 'champ' : r.po ? 'po' : '');
+    return tr([yLink(y), tsLink(id, y), dLink(r.sub, r.div, 18, y), [r.w], [r.l], [pct(r.w / (r.w + r.l))], ORD(r.pos), poResult(id, y)], r.champ ? 'champ' : r.po ? 'po' : '');
   }).concat(runs.length > 1 ? [tr(['Totals', '', '', [x.w], [x.l], [pct(x.w / (x.w + x.l))], '', plural(x.po, 'appearance')], 'tot')] : []))
     + (COACH_PLAYER[m] ? h2('pl', 'Playing career') + `<p>${name} played before he managed: see ${pLink(COACH_PLAYER[m])}${P[COACH_PLAYER[m]]?.n !== D.managers[m] ? ` (as a player, ${esc(P[COACH_PLAYER[m]].n)})` : ''}, with his full coaching and managing career.</p>` : '')
     + h2('sa', 'See also') + `<ul><li><a href="#managers">List of ${LG} managers</a></li>${COACH_PLAYER[m] ? `<li>${pLink(COACH_PLAYER[m])} (playing career)</li>` : ''}</ul>`);
@@ -1722,7 +1741,7 @@ function postseason(y) {
   const idx = YEARS.indexOf(y), py = YEARS.slice(0, idx).filter(x => D.playoffs[x]).pop(), ny = YEARS.slice(idx + 1).find(x => D.playoffs[x]);
   page(`${y} ${D.league.name} postseason`, `<a href="#season-${y}">${y} season</a> · ${LG} postseason`, `<p class="lede">${lede}</p><p class="muted">${py ? `← <a href="#postseason-${py}">${py} postseason</a>` : ''}${ny ? `${py ? ' · ' : ''}<a href="#postseason-${ny}">${ny} postseason</a> →` : ''}</p>`
     + toc([['bt', 'Bracket'], ['rd', 'Series results'], ['gm', 'Games and box scores'], ['qt', 'Qualifiers']])
-    + (finalSeries(y) ? `<p><b>${wsLink(y, `The ${y} ${esc(finalSeries(y).name)}: the story of ${partialGames(y) ? 'the games that were kept' : 'every game'} »`)}</b></p>` : '')
+    + (finalSeries(y) ? `<p>${wsLogo(y, 44)}<b>${wsLink(y, `The ${y} ${esc(finalSeries(y).name)}: the story of ${partialGames(y) ? 'the games that were kept' : 'every game'} »`)}</b></p>` : '')
     + h2('bt', 'Bracket') + bracketTree(y)
     + h2('rd', 'Series results') + rounds.slice().reverse().map(r => { const more = p.series.some(s => s.round === r && s.clinch); return `<h3>${esc(p.rounds[r] || 'Round ' + (r + 1))}</h3>` + table(['Winner', '', 'Loser', 'Best of', ...(more ? ['Last game', 'Series MVP'] : [])], p.series.filter(s => s.round === r && s.t0 && s.t1).map(s => { const l = s.w === s.t0 ? s.t1 : s.t0; return tr([tsLink(s.w, y), [`${Math.max(s.r0, s.r1)}–${Math.min(s.r0, s.r1)}`], tsLink(l, y), [s.bestOf || ''], ...(more ? [[s.clinch ? s.clinch.join('–') : '—'], s.mvp ? pLink(s.mvp) : '—'] : [])]); })); }).join('')
     + h2('gm', 'Games and box scores') + `<div id="psg"><p class="muted">${hasBoxes(y) ? 'Loading box scores…' : 'Box scores are kept from ' + (D.gameYears[0] || 'the next season') + ' on.'}</p></div>`
@@ -1828,7 +1847,7 @@ function allStarGame(y) {
     + (roster.length ? `Each side named ${roster.filter(r => r[0] === 0).length} players.` : `The rosters are added with the next season's dump.`);
   const side = t => {
     const s = asgSub(t), runs = t === g.away ? g.ra : g.rh, hits = t === g.away ? g.ha : g.hh, errs = t === g.away ? g.ea : g.eh, ln = g.line[t === g.away ? 0 : 1] || [];
-    return tr([`${subLogo(s, 20)} ${subLink(s)}`, ...Array.from({ length: Math.max(9, g.inn) }, (_, k) => [ln[k] ?? (k < g.inn ? 'x' : '')]), [`<b>${runs}</b>`], [hits], [errs]], w === s ? 'po' : '');
+    return tr([`${subLogo(s, 20, y)} ${subLink(s)}`, ...Array.from({ length: Math.max(9, g.inn) }, (_, k) => [ln[k] ?? (k < g.inn ? 'x' : '')]), [`<b>${runs}</b>`], [hits], [errs]], w === s ? 'po' : '');
   };
   const pitT = t => { const ps = g.pit[t] || []; return ps.length ? table([`${esc(subN(t))} pitching`, 'IP', 'H', 'R', 'ER', 'BB', 'SO', 'HR'], ps.map(p => tr([pLink(p[0]) + (p[8] ? ` <b>(${p[8]})</b>` : ''), [ip(p[1])], [p[2]], [p[3]], [p[4]], [p[5]], [p[6]], [p[7]]])), 'box') : ''; };
   const teamOf = pid => { const r = [...sblBat(pid), ...sblPit(pid)].find(q => q[0] === y); return r ? r[1] : P[pid]?.team; };
@@ -1842,7 +1861,7 @@ function allStarGame(y) {
     + `<p class="muted">${prev ? `← ${asgLink(prev, `${prev} All-Star Game`)}` : ''}${next ? `${prev ? ' · ' : ''}${asgLink(next, `${next} All-Star Game`)} →` : ''}</p>`
     + (g?.played ? h2('ls', 'Line score') + table(['', ...Array.from({ length: Math.max(9, g.inn) }, (_, k) => String(k + 1)), 'R', 'H', 'E'], [side(g.away), side(g.home)], 'linescore')
       + `<p class="muted" style="font-size:12.5px">The visitors bat first. OOTP keeps no batting lines for the All-Star Game.</p><div class="cols boxcols">${pitT(g.away)}${pitT(g.home)}</div>` : '')
-    + h2('ro', 'Rosters') + (roster.length ? `<div class="cols wide"><div><h3>${subLogo(0, 24)} ${subLink(0)}</h3>${rosterT(0)}</div><div><h3>${subLogo(1, 24)} ${subLink(1)}</h3>${rosterT(1)}</div></div>` : '<p>Not yet recorded: OOTP adds a season\'s All-Star rosters to its history after the season, so they arrive with the next dump.</p>')
+    + h2('ro', 'Rosters') + (roster.length ? `<div class="cols wide"><div><h3>${subLogo(0, 24, y)} ${subLink(0)}</h3>${rosterT(0)}</div><div><h3>${subLogo(1, 24, y)} ${subLink(1)}</h3>${rosterT(1)}</div></div>` : '<p>Not yet recorded: OOTP adds a season\'s All-Star rosters to its history after the season, so they arrive with the next dump.</p>')
     + (about ? h2('lg', 'Logo') + `<div class="logobox"><img src="${logoSrc(f, 220)}" width="220" height="220" alt="${y} All-Star Game logo"><div><p>${esc(about)}</p><p class="muted" style="font-size:13px"><a href="#logos">All logos</a></p></div></div>` : '')
     + h2('sa', 'See also') + `<ul><li><a href="#allstar">List of ${LG} All-Star Games</a></li><li><a href="#season-${y}">${y} ${LG} season</a></li>${host ? `<li>${tLink(host)}</li>` : ''}</ul>`);
 }
@@ -2190,6 +2209,10 @@ function finalSeries(y) {
   return s ? { p, s, name: p.rounds[last] || 'Final', last, w: s.w, l: s.w === s.t0 ? s.t1 : s.t0, ww: Math.max(s.r0, s.r1), lw: Math.min(s.r0, s.r1) } : null;
 }
 const WS_YEARS = YEARS.filter(y => finalSeries(y));
+// The final gets its own logo once MLB's did (CLAUDE.md, World Series logos): none before 1978, then logos/png/ws_<year>.png (logos/series.js).
+const WS_LOGO_FROM = 1978;
+const wsLogoFile = y => y >= WS_LOGO_FROM && y <= LAST && D.logos.includes(`ws_${y}.png`) ? `ws_${y}.png` : '';
+const wsLogo = (y, size) => wsLogoFile(y) ? markImg(wsLogoFile(y), size, `${y} ${finalSeries(y)?.name || 'World Series'}`) : '';
 const wsLink = (y, text) => finalSeries(y) ? `<a href="#ws-${y}">${text || `${y} ${esc(finalSeries(y).name)}`}</a>` : (text || String(y));
 // The story of one game, from its line score and box score.
 function gameStory(g, y, k, wins, need = 4) {
@@ -2243,7 +2266,7 @@ function worldSeries(y) {
   const lede = `The <b>${y} ${esc(name)}</b> was the championship series of the <a href="#postseason-${y}">${y} ${LG} postseason</a>, between the ${tsLink(s.t0, y)} and the ${tsLink(s.t1, y)}. The ${tsLink(w, y)} won ${ww} games to ${lw}${titles.length === 1 ? ', for their first championship' : `, for their ${ORD(titles.length)} championship`}${prevTitle ? ` and their first since ${yLink(prevTitle)}` : ys.length ? `, in their ${ORD(ys.length + 1)} season` : ''}. `
     + (prior.length ? `It was the clubs' ${ORD(prior.length + 1)} meeting in the postseason${riv ? `, a chapter in the <a href="#rivalry-${riv.slug}">${esc(riv.name)}</a>` : ''}. ` : riv ? `The clubs were old rivals: the <a href="#rivalry-${riv.slug}">${esc(riv.name)}</a>. ` : '');
   const mg = t => { const m = tSeason(t, y)?.mgr; return D.managers[m] ? mLink(m) : '—'; };
-  const ib = infobox(`${y} ${esc(name)}`, `<div style="display:flex;justify-content:center;gap:10px;align-items:center">${crest(w, 80, y)}<b style="font-size:22px">${ww}–${lw}</b>${crest(l, 64, y)}</div>`, [
+  const ib = infobox(`${y} ${esc(name)}`, (wsLogo(y, 150) ? `<div style="text-align:center;margin-bottom:6px">${wsLogo(y, 150)}</div>` : '') + `<div style="display:flex;justify-content:center;gap:10px;align-items:center">${crest(w, 80, y)}<b style="font-size:22px">${ww}–${lw}</b>${crest(l, 64, y)}</div>`, [
     ['Champion', `${tsLink(w, y)} (${rw.w}–${rw.l})`], ['Runner-up', `${tsLink(l, y)} (${rl.w}–${rl.l})`], ['Result', `${ww}–${lw}`],
     ['Managers', `${mg(w)} (${esc(tAbbr(w, y))})<br>${mg(l)} (${esc(tAbbr(l, y))})`], ['§', 'Series'], ['Dates', `<span id="wsdates">…</span>`], ['Attendance', `<span id="wsatt">…</span>`], ['Star', `<span id="wsstar">…</span>`],
     ['§', 'Years'], ['Previous', WS_YEARS.filter(x => x < y).length ? wsLink(WS_YEARS.filter(x => x < y).pop(), String(WS_YEARS.filter(x => x < y).pop())) : '—'], ['Next', WS_YEARS.find(x => x > y) ? wsLink(WS_YEARS.find(x => x > y), String(WS_YEARS.find(x => x > y))) : '—'],
@@ -2292,7 +2315,7 @@ function worldSeries(y) {
 function wsIndex() {
   const app = {}; WS_YEARS.forEach(y => { const f = finalSeries(y); [f.w, f.l].forEach(t => { const a = app[t] = app[t] || { n: 0, w: 0, ys: [] }; a.n++; a.ys.push(y); if (t === f.w) a.w++; }); });
   page(`${LG} championship series`, `Every final, ${WS_YEARS[0]}–${WS_YEARS[WS_YEARS.length - 1]}`, `<p class="lede">The last round of each ${LG} postseason decides the champion; since the league's earliest seasons it has been called the ${esc(finalSeries(LAST)?.name || 'World Series')}. Each one has its own page, with the story of every game written from the box scores${WS_YEARS.filter(partialGames).map(y => ` (for ${y}, of the games whose box scores were kept)`).join('')}.</p>`
-    + table(['Season', 'Champion', 'Result', 'Runner-up', 'Series'], WS_YEARS.slice().reverse().map(y => { const f = finalSeries(y); return tr([yLink(y), tsLink(f.w, y), [`${f.ww}–${f.lw}`], tsLink(f.l, y), wsLink(y)]); }))
+    + table(['Season', 'Champion', 'Result', 'Runner-up', 'Series'], WS_YEARS.slice().reverse().map(y => { const f = finalSeries(y); return tr([yLink(y), tsLink(f.w, y), [`${f.ww}–${f.lw}`], tsLink(f.l, y), `${wsLogo(y, 22)}${wsLink(y)}`]); }))
     + h2('ap', 'Appearances by club') + table(['Club', 'Appearances', 'Won', 'Lost', 'Seasons'], Object.entries(app).sort((a, b) => b[1].w - a[1].w || b[1].n - a[1].n).map(([t, a]) => tr([tLink(t), [a.n], [a.w], [a.n - a.w], a.ys.map(y => wsLink(y, String(y))).join(', ')])))
     + wsRecords());
 }
@@ -2524,7 +2547,7 @@ function hofIndex() {
     + (clubs.length ? `The ${tLink(+clubs[0][0])} claim the most members as their primary club (${clubs[0][1].length}). ` : '')
     + `Each club also keeps its own hall for its greats; see <a href="#clubhof">club halls of fame</a>.`;
   const best = L.slice().sort((a, b) => (tc.war[b.p] || 0) - (tc.war[a.p] || 0))[0];
-  const ib = infobox(`${esc(D.league.abbr)} Hall of Fame`, D.logos.includes(D.league.logo) ? `<img src="${logoSrc(D.league.logo, 120)}" width="120" height="120" alt="">` : '', [['Established', HOF_YEARS[0] || '—'], ['Members', L.length], ['Classes', HOF_YEARS.length], HOF_YEARS.length && ['Latest class', hofLink(HOF_YEARS[HOF_YEARS.length - 1], HOF_YEARS[HOF_YEARS.length - 1])], best && ['Greatest by WAR', `${pLink(best.p)} (${(tc.war[best.p] || 0).toFixed(1)})`], ['Club halls', `<a href="#clubhof">${Object.keys(HOF.teams).length} clubs, ${sum(Object.values(HOF.teams), l => l.length)} members</a>`]]);
+  const ib = infobox(`${esc(D.league.abbr)} Hall of Fame`, D.logos.includes(D.league.logo) ? `<img src="${logoSrc(leagueBadge(), 120)}" width="120" height="120" alt="">` : '', [['Established', HOF_YEARS[0] || '—'], ['Members', L.length], ['Classes', HOF_YEARS.length], HOF_YEARS.length && ['Latest class', hofLink(HOF_YEARS[HOF_YEARS.length - 1], HOF_YEARS[HOF_YEARS.length - 1])], best && ['Greatest by WAR', `${pLink(best.p)} (${(tc.war[best.p] || 0).toFixed(1)})`], ['Club halls', `<a href="#clubhof">${Object.keys(HOF.teams).length} clubs, ${sum(Object.values(HOF.teams), l => l.length)} members</a>`]]);
   page('Hall of Fame', `From the ${LG} encyclopedia`, ib + `<p class="lede">${lede}</p>`
     + toc([['cl', 'Classes'], ['mb', 'Members'], ['bc', 'By club'], ['sa', 'See also']])
     + h2('cl', 'Classes') + `<ul>${HOF_YEARS.slice().reverse().map(y => `<li>${hofLink(y)}: ${list(L.filter(e => e.y === y).map(e => pLink(e.p)))}</li>`).join('')}</ul>`
@@ -2625,7 +2648,7 @@ function route() {
     }))();
   } catch (err) { console.error(err); page('Error', '', `<p>Something went wrong building this page.</p><pre>${esc(err.stack)}</pre>`); }
 }
-$('#lglogo').innerHTML = D.logos.includes(D.league.logo) ? `<img src="${logoSrc(D.league.logo, 36)}" width="36" height="36" alt="">` : '<span style="font-size:30px">⚾</span>';
+$('#lglogo').innerHTML = D.logos.includes(D.league.logo) ? `<img src="${logoSrc(leagueBadge(), 36)}" width="36" height="36" alt="">` : '<span style="font-size:30px">⚾</span>';
 $('#foot').textContent = `${D.league.name} encyclopedia · ${FIRST}–${LAST} · data from Out of the Park Baseball 27`;
 // A logo that fails to load (a dropped request on a slow connection) is asked for once more, then falls back to the full PNG.
 document.addEventListener('error', e => {

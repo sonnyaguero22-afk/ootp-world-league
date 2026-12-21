@@ -74,6 +74,20 @@ for (const [logo, list] of Object.entries(renames)) {
   }
 }
 
+// The league badge is redrawn rarely (data/league-marks.json): copy the new one over OOTP's league logo the offseason before.
+// Division and sub-league marks are site only.
+const marks = JSON.parse(fs.readFileSync(path.join(__dirname, 'data', 'league-marks.json'), 'utf8')), lgLogo = sbl.league?.logo || 'strawhat_baseball_league.png';
+for (const [y, e] of Object.entries(marks)) {
+  if (!/^\d{4}$/.test(y) || +y <= last) continue;
+  if ((e.redraw || []).includes(lgLogo)) { const file = lgLogo.replace('.png', `_${y}.png`); season(y).logos.push({ club: 'the league', copy: `logos/png/${file}`, as: lgLogo, drawn: png(file) }); }
+  const missing = [...(e.redraw || []).map(m => m.replace('.png', `_${y}.png`)), ...(e.new || [])].filter(m => !png(m));
+  if (missing.length && +y - last <= 12) console.log(`${process.env.GITHUB_ACTIONS ? '::warning::' : ''}league marks for ${y} still to draw: ${missing.join(', ')}`);
+}
+
+// The championship series gets its own logo from 1978 (CLAUDE.md, World Series logos): draw them a few years ahead.
+const wsDue = Array.from({ length: 4 }, (_, i) => last + 1 + i).filter(y => y >= 1978 && !png(`ws_${y}.png`));
+if (wsDue.length) console.log(`${process.env.GITHUB_ACTIONS ? '::warning::' : ''}World Series logos still to draw (logos/series.js): ${wsDue.join(', ')}`);
+
 // Who hosts the All-Star Game, for the next ten seasons (allstar-hosts.js).
 for (const [y, id] of Object.entries(require('./allstar-hosts').planHosts(last + 1, last + 10, sbl, plan))) season(y).allstar = { team: id, club: club(id) };
 
