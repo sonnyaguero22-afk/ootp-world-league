@@ -4305,7 +4305,64 @@
      "sub": 0,
      "div": 9,
      "divFrom1969": 8,
-     "park": "municipal stadium"
+     "park": "municipal stadium",
+     "abbr": "LIM",
+     "logo": "lima_incas.png",
+     "colors": [
+      "#7A1F2B",
+      "#D9A62E",
+      "#FFFFFF",
+      "#7A1F2B"
+     ],
+     "ootp": {
+      "nation": 148,
+      "cityId": 45449
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Arequipa",
+       "nick": "Sillareros"
+      },
+      {
+       "level": "AA",
+       "city": "Trujillo",
+       "nick": "Chalanes"
+      },
+      {
+       "level": "A",
+       "city": "Ica",
+       "nick": "Pisqueros"
+      }
+     ],
+     "farmAbbr": [
+      "AQP",
+      "TRJ",
+      "ICA"
+     ],
+     "firstPark": {
+      "park": "Estadio del Rímac",
+      "capacity": 26500,
+      "lines": [
+       330,
+       365,
+       385,
+       405,
+       385,
+       365,
+       330
+      ],
+      "walls": [
+       10,
+       10,
+       10,
+       10,
+       10,
+       10,
+       10
+      ],
+      "quirk": "by the Rímac river in a city where it almost never rains; the grey garúa mist rolls in on winter nights and swallows high flies, and the outfielders learn to listen for the ball"
+     }
     },
     {
      "city": "Wellington",
@@ -4314,7 +4371,64 @@
      "sub": 1,
      "div": 9,
      "divFrom1969": 9,
-     "park": "municipal stadium"
+     "park": "municipal stadium",
+     "abbr": "WLG",
+     "logo": "wellington_gales.png",
+     "colors": [
+      "#1E3A5F",
+      "#9FB4C7",
+      "#FFFFFF",
+      "#1E3A5F"
+     ],
+     "ootp": {
+      "nation": 135,
+      "cityId": 86078
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Palmerston North",
+       "nick": "Shearers"
+      },
+      {
+       "level": "AA",
+       "city": "Napier",
+       "nick": "Art Decos"
+      },
+      {
+       "level": "A",
+       "city": "Nelson",
+       "nick": "Hop Pickers"
+      }
+     ],
+     "farmAbbr": [
+      "PMN",
+      "NPR",
+      "NSN"
+     ],
+     "firstPark": {
+      "park": "Kilbirnie Park",
+      "capacity": 22000,
+      "lines": [
+       325,
+       360,
+       380,
+       400,
+       380,
+       360,
+       325
+      ],
+      "walls": [
+       12,
+       12,
+       12,
+       12,
+       12,
+       12,
+       12
+      ],
+      "quirk": "below the hills on the isthmus, open to the southerly off Cook Strait; the flags on the light towers are checked before every pitch, and a fly ball to right can come back to the infield"
+     }
     }
    ]
   },

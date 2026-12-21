@@ -170,6 +170,8 @@ Generated from `data/expansion-plan.json` by `node expansion.js` (edit the JSON,
 | 1956 | Copenhagen Vikings (CPH) | Central Europe | Fælled Stadion, 26,000: set in the old city common, with stands for four thousand bicycles by the gates; in June the twilight lasts so long that evening games start without the lights | Aarhus Cyclists | Odense Tall Tales | Aalborg Herring Fishers |
 | 1957 | Mazatlán Faroleros (MZT) | Mexico | Estadio Olas Altas, 24,500: on the seafront under the lighthouse hill, where the evening breeze off the Pacific holds up fly balls to left; the light of El Faro sweeps over the bleachers at night games | Culiacán Chiles | Los Mochis Pescadores | Tepic Huicholes |
 | 1957 | Davao Durians (DVO) | Southeast Asia | Bankerohan Field, 23,000: beside the Bankerohan market and the Davao River; durian sellers line the street outside, but by a city rule the fruit itself may not be carried in | Cagayan de Oro Rafters | General Santos Tuna Kings | Zamboanga Vintas |
+| 1958 | Lima Incas (LIM) | South America | Estadio del Rímac, 26,500: by the Rímac river in a city where it almost never rains; the grey garúa mist rolls in on winter nights and swallows high flies, and the outfielders learn to listen for the ball | Arequipa Sillareros | Trujillo Chalanes | Ica Pisqueros |
+| 1958 | Wellington Gales (WLG) | Oceania | Kilbirnie Park, 22,000: below the hills on the isthmus, open to the southerly off Cook Strait; the flags on the light towers are checked before every pitch, and a fly ball to right can come back to the infield | Palmerston North Shearers | Napier Art Decos | Nelson Hop Pickers |
 
 ## The 1969 realignment
 
