@@ -142,6 +142,8 @@ D.mgrFarm = Object.fromEntries(Object.entries(D.mgrFarm || {}).filter(([c]) => c
 D.hof = require('./hof')(D);
 // Death dates (deaths.js): drawn, site only; a player's shows once the league reaches it.
 D.died = require('./deaths')(D).died;
+// World Series career totals and single-game marks, from every final's box scores (ws-stats.js).
+D.ws = require('./ws-stats')(ROOT, D.playoffs);
 D.built = new Date().toISOString();
 // Minor-league and amateur lines (level 2 and up: two thirds of all stat rows) are needed only on a player's own page,
 // so they go into public/farm/<id % FARM_SHARDS>.json, which that page fetches: { id: { b: [[index, row]], q: [...] } },

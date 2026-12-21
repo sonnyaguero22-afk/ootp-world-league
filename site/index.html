@@ -1832,7 +1832,31 @@ function allStarIndex() {
     + `<div class="lgrid">${ASG_YEARS.filter(y => D.logos.includes(`allstar_${y}.png`)).slice().reverse().map(y => `<a class="lcard" href="#allstar-${y}"><img src="${logoSrc(`allstar_${y}.png`, 120)}" ${IMG} width="120" height="120" alt=""><b>${y}</b><i>${ASG[y]?.host && T[ASG[y].host] ? esc(T[ASG[y].host].city) : ''}</i></a>`).join('')}</div>`
     + h2('gm', 'Results') + table(['Season', '', 'Host', 'Result', 'Winning pitcher', 'Attendance'], ASG_YEARS.slice().reverse().map(y => { const g = ASG[y]; return tr([asgLink(y, y), asgLogo(y, 30), g?.host && T[g.host] ? tsLink(g.host, y) : '', g ? (g.played ? `${subName(asgSub(g.away))} ${g.ra}, ${subName(asgSub(g.home))} ${g.rh}` : '<span class="muted">not played</span>') : '<span class="muted">not recorded</span>', g?.wp ? pLink(g.wp) : '', [g?.att ? g.att.toLocaleString() : '']], asgWinner(g) === 0 ? '' : ''); }))
     + h2('ms', 'Most selections') + (top.length ? table(['Player', 'Selections', 'Seasons'], top.map(([p, k]) => tr([pLink(p), [k], allStarYears(p).map(y => asgLink(y, y)).join(', ')]))) : '<p>No player has been picked twice yet.</p>')
-    + h2('ho', 'Hosts') + `<ul>${Object.entries(hosts).sort((a, b) => a[1][0] - b[1][0]).map(([h, ys]) => `<li>${tLink(h)}: ${ys.map(y => asgLink(y, y)).join(', ')}</li>`).join('')}</ul>`);
+    + h2('ho', 'Hosts') + `<ul>${Object.entries(hosts).sort((a, b) => a[1][0] - b[1][0]).map(([h, ys]) => `<li>${tLink(h)}: ${ys.map(y => asgLink(y, y)).join(', ')}</li>`).join('')}</ul>`
+    + asgRecords());
+}
+// The All-Star Games as a whole, from their line scores and pitching lines (OOTP keeps no batting lines for them).
+function asgRecords() {
+  const gs = ASG_YEARS.map(y => ASG[y] && ASG[y].played ? { y, ...ASG[y] } : null).filter(Boolean); if (!gs.length) return '';
+  const side = t => asgSub(t), won = g => g.ra > g.rh ? side(g.away) : g.rh > g.ra ? side(g.home) : null;
+  const decs = [...new Set(gs.map(g => Math.floor(g.y / 10) * 10))];
+  const rec = list => [0, 1].map(s => list.filter(g => won(g) === s).length);
+  let h = h2('sr', 'The series by decade') + table(['Decade', subName(0), subName(1), 'Runs', 'Leader'], decs.map(d => { const l = gs.filter(g => g.y >= d && g.y < d + 10), [a, w] = rec(l), runs = [0, 1].map(s => sum(l, g => side(g.away) === s ? g.ra : g.rh));
+    return tr([`${d}s`, [a], [w], [`${runs[0]}–${runs[1]}`], a === w ? 'Even' : esc(subName(a > w ? 0 : 1))]); }).concat([(() => { const [a, w] = rec(gs); return tr(['All time', [a], [w], [`${sum(gs, g => side(g.away) === 0 ? g.ra : g.rh)}–${sum(gs, g => side(g.away) === 1 ? g.ra : g.rh)}`], esc(subName(a >= w ? 0 : 1))], 'tot'); })()]));
+  // Longest runs of wins by one side.
+  let best = { n: 0 }, cur = { n: 0 }; gs.forEach(g => { const s = won(g); if (s !== null && s === cur.s) cur.n++; else cur = { s, n: s === null ? 0 : 1, from: g.y }; cur.to = g.y; if (cur.n > best.n) best = { ...cur }; });
+  if (best.n > 2) h += `<p>Longest winning run: the ${esc(subName(best.s))}, ${best.n} straight (${best.from}–${best.to}).</p>`;
+  // Pitchers: every All-Star appearance on the mound.
+  const P_ = {}; gs.forEach(g => Object.values(g.pit || {}).flat().forEach(q => { const x = P_[q[0]] = P_[q[0]] || { g: 0, outs: 0, h: 0, r: 0, er: 0, bb: 0, k: 0, w: 0, l: 0, sv: 0 }; x.g++; x.outs += q[1]; x.h += q[2]; x.r += q[3]; x.er += q[4]; x.bb += q[5]; x.k += q[6]; if (q[8] === 'W') x.w++; if (q[8] === 'L') x.l++; if (q[8] === 'S') x.sv++; }));
+  const ps = Object.entries(P_);
+  const mini = (title, f, fmt = v => v, min = () => true) => table([title, ''], ps.filter(([, x]) => min(x)).map(([id, x]) => [id, f(x)]).filter(([, v]) => v > 0).sort((a, b) => b[1] - a[1]).slice(0, 10).map(([id, v]) => tr([pLink(id), [fmt(v)]])));
+  h += h2('sp', 'All-Star pitching leaders') + `<div class="cols">` + mini('Appearances', x => x.g) + mini('Strikeouts', x => x.k) + mini('Wins', x => x.w) + mini('Innings', x => x.outs, ip) + mini('Scoreless innings', x => x.er ? 0 : x.outs, ip) + `</div>`;
+  // Games.
+  const sc = g => `${asgLink(g.y, g.y)}: ${esc(subName(side(g.away)))} ${g.ra}, ${esc(subName(side(g.home)))} ${g.rh}${g.inn > 9 ? ` (${g.inn})` : ''}`;
+  const gt = (title, f, keep = () => true) => `<h3>${title}</h3><ul>${gs.filter(keep).sort((a, b) => f(b) - f(a) || b.y - a.y).slice(0, 5).map(g => `<li>${sc(g)}</li>`).join('')}</ul>`;
+  h += h2('sg', 'Game records') + `<div class="cols">` + gt('Biggest margin', g => Math.abs(g.ra - g.rh)) + gt('Most runs', g => g.ra + g.rh) + gt('Extra innings', g => g.inn, g => g.inn > 9)
+    + gt('Fewest hits, both sides', g => -((g.ha || 0) + (g.hh || 0)), g => g.ha != null) + gt('Highest attendance', g => g.att || 0) + `</div>`;
+  return h;
 }
 // Search: each All-Star Game.
 INDEX.push(...ASG_YEARS.map(y => Object.assign([`${y} All-Star Game`, `#allstar-${y}`, 'All-Star'], { k: norm(`${y} all-star game allstar`) })));
@@ -2246,7 +2270,36 @@ function wsIndex() {
   const app = {}; WS_YEARS.forEach(y => { const f = finalSeries(y); [f.w, f.l].forEach(t => { const a = app[t] = app[t] || { n: 0, w: 0, ys: [] }; a.n++; a.ys.push(y); if (t === f.w) a.w++; }); });
   page(`${LG} championship series`, `Every final, ${WS_YEARS[0]}–${WS_YEARS[WS_YEARS.length - 1]}`, `<p class="lede">The last round of each ${LG} postseason decides the champion; since the league's earliest seasons it has been called the ${esc(finalSeries(LAST)?.name || 'World Series')}. Each one has its own page, with the story of every game written from the box scores${WS_YEARS.filter(partialGames).map(y => ` (for ${y}, of the games whose box scores were kept)`).join('')}.</p>`
     + table(['Season', 'Champion', 'Result', 'Runner-up', 'Series'], WS_YEARS.slice().reverse().map(y => { const f = finalSeries(y); return tr([yLink(y), tsLink(f.w, y), [`${f.ww}–${f.lw}`], tsLink(f.l, y), wsLink(y)]); }))
-    + h2('ap', 'Appearances by club') + table(['Club', 'Appearances', 'Won', 'Lost', 'Seasons'], Object.entries(app).sort((a, b) => b[1].w - a[1].w || b[1].n - a[1].n).map(([t, a]) => tr([tLink(t), [a.n], [a.w], [a.n - a.w], a.ys.map(y => wsLink(y, String(y))).join(', ')]))));
+    + h2('ap', 'Appearances by club') + table(['Club', 'Appearances', 'Won', 'Lost', 'Seasons'], Object.entries(app).sort((a, b) => b[1].w - a[1].w || b[1].n - a[1].n).map(([t, a]) => tr([tLink(t), [a.n], [a.w], [a.n - a.w], a.ys.map(y => wsLink(y, String(y))).join(', ')])))
+    + wsRecords());
+}
+// The finals as a whole: how long they went, career leaders and single-game marks, from every box score kept (D.ws).
+function wsRecords() {
+  const W = D.ws; if (!W) return '';
+  const len = {}; WS_YEARS.forEach(y => { const f = finalSeries(y), n = f.ww + f.lw; (len[n] = len[n] || []).push(y); });
+  const sweeps = WS_YEARS.filter(y => { const f = finalSeries(y); return f.lw === 0; });
+  let h = h2('wl', 'Series lengths') + table(['Games', 'Series', 'Seasons'], Object.keys(len).map(Number).sort((a, b) => a - b).map(n => tr([[n], [len[n].length], len[n].map(y => wsLink(y, String(y))).join(', ')])))
+    + `<p>${cap(plural(sweeps.length, 'sweep'))} in ${plural(WS_YEARS.length, 'final')}.</p>`;
+  // Career leaders: totals in every final a player reached.
+  const B_ = Object.entries(W.bat).map(([id, x]) => ({ id, x })), P_ = Object.entries(W.pit).map(([id, x]) => ({ id, x }));
+  const mini = (title, arr, f, fmt = v => v, min = () => true, low = false) => table([title, ''], arr.filter(a => min(a.x)).map(a => ({ a, v: f(a.x) })).filter(o => isFinite(o.v) && (low || o.v > 0))
+    .sort((p, q) => low ? p.v - q.v : q.v - p.v).slice(0, 10).map(o => tr([pLink(o.a.id), [fmt(o.v)]])));
+  h += h2('wc', 'Career leaders') + `<p class="muted" style="font-size:13px">Totals over every ${LG} final with a box score; rate stats need 40 at-bats or 25 innings.</p><div class="cols">`
+    + mini('Series played', B_.concat(P_.filter(p => !W.bat[p.id])), x => x[0]) + mini('Hits', B_, x => x[4]) + mini('Home runs', B_, x => x[7]) + mini('Runs batted in', B_, x => x[8])
+    + mini('Runs', B_, x => x[3]) + mini('Batting average', B_, x => x[4] / x[2], pct, x => x[2] >= 40)
+    + mini('Wins', P_, x => x[9]) + mini('Strikeouts', P_, x => x[7]) + mini('Saves', P_, x => x[11]) + mini('Innings', P_, x => x[2], ip)
+    + mini('ERA', P_, x => x[5] * 27 / x[2], f2, x => x[2] >= 75, true) + `</div>`;
+  // Single games.
+  const g = W.games, gl = r => `${wsLink(r[0], `${r[0]} Game ${r[1]}`)}`;
+  const score = r => `${tAbbr(r[2], r[0])} ${r[4]}, ${tAbbr(r[3], r[0])} ${r[5]}`;
+  const gt = (title, arr, f, n = 5) => `<h3>${title}</h3>` + table(['Game', 'Score', title.split(' ').pop() === 'attendance' ? 'Fans' : ''], arr.slice().sort((a, b) => f(b) - f(a)).slice(0, n).map(r => tr([gl(r), esc(score(r)), [f(r).toLocaleString()]])));
+  const pl = (title, arr, f, cols) => `<h3>${title}</h3>` + table(['Player', 'Game', ...cols.map(c => c[0])], arr.slice().sort((a, b) => f(b) - f(a) || b[0] - a[0]).slice(0, 5).map(r => tr([`${pLink(r[2])} <span class="muted">${esc(tAbbr(r[3], r[0]))}</span>`, gl(r), ...cols.map(c => [c[1](r)])])));
+  h += h2('wg', 'Single-game records') + `<div class="cols">`
+    + pl('Most hits', W.bBest, r => r[5], [['H', r => r[5]], ['AB', r => r[4]]]) + pl('Most home runs', W.bBest, r => r[6], [['HR', r => r[6]], ['RBI', r => r[7]]])
+    + pl('Most runs batted in', W.bBest, r => r[7], [['RBI', r => r[7]], ['HR', r => r[6]]]) + pl('Most strikeouts (pitcher)', W.pBest, r => r[7], [['SO', r => r[7]], ['IP', r => ip(r[4])]])
+    + gt('Biggest margin', g, r => Math.abs(r[4] - r[5])) + gt('Most runs, both teams', g, r => r[4] + r[5]) + gt('Longest by innings', g.filter(r => r[6] > 9), r => r[6]) + gt('Highest attendance', g, r => r[7])
+    + `</div>`;
+  return h;
 }
 
 // ---------- finances: what the clubs earn and spend (dollars of the day, as OOTP keeps them) ----------
