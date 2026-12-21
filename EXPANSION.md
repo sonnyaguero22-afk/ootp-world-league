@@ -32,13 +32,13 @@ Generated from `data/expansion-plan.json` by `node expansion.js` (edit the JSON,
 | 1901 | Brooklyn Bridegrooms (New York's second club, across the river) | Northeast | Constantinople Janissaries (Istanbul from 1930) | Mediterranean | 106 |
 | 1901 | Cincinnati Red Stockings (the first professional city returns) | Great Lakes | Hong Kong Junks | East Asia | 106 |
 | 1901 | Rio de Janeiro Cariocas (New Century wave; a Rio–São Paulo rivalry) | South America | Glasgow Thistles (New Century wave) | Atlantic Europe | 106 |
-| 1903 | Louisville Sluggers (the city of the Louisville Slugger bat) | Heartland | Kobe Blue Wave (Kansai derby with Osaka) | Japan | 108 |
+| 1903 | Louisville Sluggers (the city of the Louisville Slugger bat; moves to Great Lakes in 1969 with its Ohio River neighbour Cincinnati, to keep both divisions on course for 12 (December 2026)) | Heartland | Kobe Blue Wave (Kansai derby with Osaka) | Japan | 108 |
 | 1905 | Puebla Pericos | Mexico | Valencia Ratpenats (the bat on the city's arms) | Iberia | 110 |
 | 1907 | Buffalo Bisons | Great Lakes | Hamburg Hanseatics | Central Europe | 112 |
 | 1909 | Rochester Lilacs (the Flower City) | Northeast | St. Petersburg Horsemen (the Bronze Horseman; Petrograd from 1915, Leningrad from 1924, St. Petersburg again from 1992) | Central Europe | 114 |
 | 1910 | Memphis Chicks | Southeast | Adelaide Magpies | Oceania | 116 |
 | 1912 | Montevideo Charrúas (a River Plate derby with Buenos Aires) | South America | Dakar Baobabs | Africa | 118 |
-| 1913 | Winnipeg Grain Kings (the wheat capital of the prairies) | Great Lakes | Edinburgh Unicorns (derby with Glasgow) | Atlantic Europe | 120 |
+| 1913 | Winnipeg Grain Kings (the wheat capital of the prairies; moves to the Heartland in the 1969 realignment, the prairie grain city with the plains clubs, as Minnesota goes to Great Lakes (Sonny, December 2026)) | Great Lakes | Edinburgh Unicorns (derby with Glasgow) | Atlantic Europe | 120 |
 | **The Twenties: second clubs** | | | | | |
 | 1920 | Chicago Whales (North Side club; derby with the White Sox) | Great Lakes | Tokyo Kyojin (derby with the Swallows) | Japan | 122 |
 | 1921 | Little Rock Pinnacles | Southeast | Bordeaux Vignerons | Atlantic Europe | 124 |
@@ -184,8 +184,8 @@ Clubs in each division once all 240 have joined; *italic* clubs are still to com
 | Division | Clubs |
 |---|---|
 | Northeast | New York Yankees, Philadelphia Phillies, Montreal Expos, Boston Red Sox, Toronto Blue Jays, Brooklyn Robins (first the Brooklyn Bridegrooms), Buffalo Bisons, Rochester Lilacs, Newark Peppers, *Halifax Bluenoses (1984)*, *Ottawa Lynx (1991)*, *Quebec City Voltigeurs (2022)* |
-| Great Lakes | Detroit Tigers, Chicago White Sox, Pittsburgh Pirates, Milwaukee Brewers, Cleveland Guardians, Indianapolis Racers, Minnesota Twins, Cincinnati Reds (first the Cincinnati Red Stockings), Winnipeg Grain Kings, Chicago Whales, *Columbus Clippers (1974)*, *Toledo Mud Hens (1982)* |
-| Heartland | St. Louis Cardinals, Omaha Storm Chasers, Kansas City Royals, Nashville Sounds, New Orleans Pelicans, Oklahoma City Comets, Louisville Sluggers, Memphis Chicks, Little Rock Pinnacles, *Knoxville Smokies (1970)*, *Tulsa Drillers (1977)*, *Birmingham Barons (1985)* |
+| Great Lakes | Detroit Tigers, Chicago White Sox, Pittsburgh Pirates, Milwaukee Brewers, Cleveland Guardians, Indianapolis Racers, Minnesota Twins, Cincinnati Reds (first the Cincinnati Red Stockings), Louisville Sluggers, Chicago Whales, *Columbus Clippers (1974)*, *Toledo Mud Hens (1982)* |
+| Heartland | St. Louis Cardinals, Omaha Storm Chasers, Kansas City Royals, Nashville Sounds, New Orleans Pelicans, Oklahoma City Comets, Memphis Chicks, Winnipeg Grain Kings, Little Rock Pinnacles, *Knoxville Smokies (1970)*, *Tulsa Drillers (1977)*, *Birmingham Barons (1985)* |
 | Atlantic Coast | Washington Nationals, Raleigh Oaks, Charlotte Knights, Baltimore Orioles, Richmond Flying Squirrels, Miami Marlins, Tampa Bay Rays, Atlanta Braves, Charleston Palmettos, *Savannah Privateers (1975)*, *Jacksonville Suns (1979)*, *Orlando Manatees (1993)* |
 | Southwest | Austin Bats, Dallas Rangers, Houston Astros, San Antonio Missions, Amarillo Armadillos, Denver Grizzlies, Phoenix Firebirds, Boise Spuds, *Salt Lake City Trappers (1980)*, *Albuquerque Roadrunners (1996)*, *Las Vegas High Rollers (1998)*, *El Paso Chihuahuas (2007)* |
 | Pacific | Seattle Mariners, Vancouver Canadians, Los Angeles Dodgers, San Diego Padres, San Francisco Giants, Hollywood Stars, Portland Beavers, Edmonton Klondikers, Oakland Acorns, Calgary Broncs, *Victoria Orcas (2013)*, *Anchorage Midnight Suns (2030)* |
