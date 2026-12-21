@@ -196,7 +196,7 @@ Clubs in each division once all 240 have joined; *italic* clubs are still to com
 | Southwest | Austin Bats, Dallas Rangers, Houston Astros, San Antonio Missions, Amarillo Armadillos, Denver Grizzlies, Phoenix Firebirds, Boise Spuds, *Salt Lake City Trappers (1980)*, *Albuquerque Roadrunners (1996)*, *Las Vegas High Rollers (1998)*, *El Paso Chihuahuas (2007)* |
 | Pacific | Seattle Mariners, Vancouver Canadians, Los Angeles Dodgers, San Diego Padres, San Francisco Giants, Hollywood Stars, Portland Beavers, Edmonton Klondikers, Oakland Acorns, Calgary Broncs, *Victoria Orcas (2013)*, *Anchorage Midnight Suns (2030)* |
 | Mexico | Torreón Algodoneros, Hermosillo Naranjeros, Guadalajara Mariachis, Mexico City Diablos Rojos, Monterrey Sultanes, Puebla Pericos, Chihuahua Revolucionarios, Veracruz Jarochos, Mérida Henequeneros, Mazatlán Faroleros, *Culiacán Tomateros (1972)*, *Tijuana Toros (2016)* |
-| Caribbean | Panama City Canaleros, San Juan Senadores, Havana Industriales, Managua Volcanes, Santo Domingo Tigres (first the Ciudad Trujillo Tigres), Havana Almendares Alacranes, Santiago de los Caballeros Cibaeños, Guatemala City Quetzales, San José Cafetaleros, *Willemstad Flamingos (1990)*, *San Pedro de Macorís Estrellas (2001)*, *Kingston Doctorbirds (2025)* |
+| Caribbean | Panama City Canaleros, San Juan Senadores, Havana Industriales, Managua Volcanes, Santo Domingo Tigres, Havana Almendares Alacranes, Santiago de los Caballeros Cibaeños, Guatemala City Quetzales, San José Cafetaleros, *Willemstad Flamingos (1990)*, *San Pedro de Macorís Estrellas (2001)*, *Kingston Doctorbirds (2025)* |
 | Northern Cone | Caracas Leones, Barranquilla Caimanes, Maracaibo Águilas, Bogotá Libertadores, Lima Incas, Valencia Navegantes, Port of Spain Steelpans, Medellín Paisas, *Guayaquil Astilleros (1995)*, *La Paz Alturas (2005)*, *Paramaribo Toucans (2010)*, *Georgetown Harpies (2019)* |
 | Southern Cone | Buenos Aires Gauchos, São Paulo Jaguares, Rio de Janeiro Cariocas, Montevideo Charrúas, Santiago Huasos, Porto Alegre Farrapos, Rosario Canallas, Belo Horizonte Mineiros, *Asunción Guaraníes (1988)*, *Curitiba Pinheiros (2004)*, *Ushuaia Fueguinos (2012)*, *Córdoba Serranos (2028)* |
 
@@ -211,7 +211,7 @@ Clubs in each division once all 240 have joined; *italic* clubs are still to com
 | Japan | Yokohama BayStars, Tokyo Swallows, Fukuoka Hawks, Sapporo Fighters, Osaka Buffaloes, Kobe Blue Wave, Tokyo Kyojin, Shizuoka Fujiyamas, Nagoya Shachi, Hiroshima Carp, *Matsuyama Mandarins (1977)*, *Sendai Crescents (2030)* |
 | East Asia | Pyongyang Supreme Leaders, Busan Seagulls, Shanghai Dragons, Taipei Brothers, Seoul Heroes, Hong Kong Junks, Peking Phoenix, Kaohsiung Whales, *Daegu Thunder (1982)*, *Chengdu Pandas (1984)*, *Ulaanbaatar Khans (1996)*, *Guangzhou Rams (2004)* |
 | Southeast Asia | Singapore Merlions, Jakarta Komodos, Bangkok Elephants, Manila Typhoons, Calcutta Royal Bengals, Ho Chi Minh City Rivermen (first the Saigon Rivermen), Kuala Lumpur Harimau, Surabaya Sharks, Davao Durians, *Chennai Catamarans (1998)*, *Phnom Penh Nagas (2005)*, *Yangon Pagodas (2022)* |
-| Africa | Cape Town Penguins, Accra Black Stars, Lagos Lions, Nairobi Runners, Johannesburg Goldminers, Dakar Baobabs, Léopoldville Leopards, Abidjan Lagunaires, Addis Ababa Walias, *Dar es Salaam Dhows (2007)*, *Kampala Cranes (2012)*, *Praia Mornas (2028)* |
+| Africa | Cape Town Penguins, Accra Black Stars, Lagos Lions, Nairobi Runners, Johannesburg Goldminers, Dakar Baobabs, Kinshasa Leopards (first the Léopoldville Leopards), Abidjan Lagunaires, Addis Ababa Walias, *Dar es Salaam Dhows (2007)*, *Kampala Cranes (2012)*, *Praia Mornas (2028)* |
 | Indian Ocean | Doha Pearls, Abu Dhabi Oryx, Dubai Falcons, Riyadh Stallions, Mumbai Monsoon, Tehran Simurghs, Delhi Rajas, *Dhaka Rickshaws (1970)*, *Karachi Kings (1972)*, *Colombo Cobras (1988)*, *Baghdad Scribes (2010)*, *Bangalore Blasters (2013)* |
 | Oceania | Melbourne Aces, Brisbane Bandits, Sydney Blue Sox, Auckland Tuatara, Perth Heat, Adelaide Magpies, Sydney Waratahs, Wellington Gales, *Hagåtña Coconut Crabs (1974)*, *Suva Iguanas (1980)*, *Honolulu Islanders (1993)*, *Port Moresby Raggianas (2019)* |
 
@@ -231,5 +231,6 @@ From `data/renames.json`: rare, and never the classic clubs.
 | 1954 | Cincinnati Redlegs | the Red Scare: nobody wanted to be called a Red |
 | 1959 | Cincinnati Reds | the scare passed and the old name came back |
 | 1962 | Santo Domingo Tigres | Trujillo was killed in May 1961 and the city took its old name back that November |
+| 1968 | Kinshasa Leopards | Mobutu gave the capital its Lingala name, Kinshasa, in 1966 as part of Africanizing colonial place names; the club follows two seasons later (Sonny, December 2026) |
 | 1977 | Ho Chi Minh City Rivermen | the government of the reunified Vietnam renamed the city in July 1976 |
 | 1992 | St. Petersburg Horsemen | in 1991 the city voted to take its old name back as the Soviet Union came apart |
