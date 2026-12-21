@@ -82,7 +82,9 @@ allTeams.filter(t => t.league_id === LEAGUE).forEach(t => {
 const farmOf = {}; // farm team id -> parent
 Object.entries(teams).forEach(([id, t]) => t.farm.forEach(f => { farmOf[f.id] = n(id); }));
 const otherTeams = {}; // names for farm teams that show up in stat lines
-allTeams.filter(t => t.league_id !== LEAGUE).forEach(t => { otherTeams[t.team_id] = [t.name + ' ' + t.nickname, t.abbr, n(t.level)]; });
+// [name, abbreviation, level, city id]: the city (farm-cities.js) puts the current farm clubs on the map page.
+const allCities = read('cities'), farmCity = require('./farm-cities')(teams, byId, allCities, fixes.farmPlaces);
+allTeams.filter(t => t.league_id !== LEAGUE).forEach(t => { otherTeams[t.team_id] = [t.name + ' ' + t.nickname, t.abbr, n(t.level), farmCity[t.team_id] || 0]; });
 
 // Team seasons: record, runs, playoff result, manager, best hitter and pitcher.
 const coachRows = read('coaches');
@@ -206,11 +208,12 @@ read('players', r => sbl.has(r.player_id)).forEach(p => {
 
 // Places: birth cities and nations of SBL players, plus team cities.
 Object.values(teams).forEach(t => cityIds.add(String(t.cityId)));
+Object.values(farmCity).forEach(c => { if (!Array.isArray(c)) cityIds.add(String(c)); });
 const states = Object.fromEntries(read('states').map(s => [s.state_id, s.abbreviation]));
 const cities = {};
 // [name, state, nation, latitude, longitude] (coordinates to 0.01 degree, for the map).
 const r2 = x => Math.round(n(x) * 100) / 100;
-read('cities', c => cityIds.has(c.city_id)).forEach(c => { cities[c.city_id] = [c.name, states[c.state_id] || '', n(c.nation_id), r2(c.latitude), r2(c.longitude)]; });
+allCities.filter(c => cityIds.has(c.city_id)).forEach(c => { cities[c.city_id] = [c.name, states[c.state_id] || '', n(c.nation_id), r2(c.latitude), r2(c.longitude)]; });
 const nations = {};
 read('nations').forEach(r => { nations[r.nation_id] = [r.name, r.abbreviation, r.demonym]; });
 
