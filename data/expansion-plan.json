@@ -4443,7 +4443,64 @@
      "sub": 0,
      "div": 8,
      "divFrom1969": 8,
-     "park": "municipal stadium"
+     "park": "municipal stadium",
+     "abbr": "VLN",
+     "logo": "valencia_navegantes.png",
+     "colors": [
+      "#004C6D",
+      "#F2B134",
+      "#FFFFFF",
+      "#004C6D"
+     ],
+     "ootp": {
+      "nation": 210,
+      "cityId": 83920
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Puerto Cabello",
+       "nick": "Marinos"
+      },
+      {
+       "level": "AA",
+       "city": "Barquisimeto",
+       "nick": "Crepusculares"
+      },
+      {
+       "level": "A",
+       "city": "San Carlos",
+       "nick": "Llaneros"
+      }
+     ],
+     "farmAbbr": [
+      "PCB",
+      "BQT",
+      "SCJ"
+     ],
+     "firstPark": {
+      "park": "Estadio del Cabriales",
+      "capacity": 25500,
+      "lines": [
+       335,
+       365,
+       385,
+       410,
+       385,
+       365,
+       335
+      ],
+      "walls": [
+       10,
+       10,
+       10,
+       10,
+       10,
+       10,
+       10
+      ],
+      "quirk": "on the bank of the Cabriales river, under the green Carabobo hills; afternoon storms blow in off the lake on schedule, so games start at seven and the grounds crew keeps the tarp half unrolled"
+     }
     },
     {
      "city": "Delhi",
@@ -4453,7 +4510,64 @@
      "div": 6,
      "divFrom1969": 8,
      "park": "municipal stadium",
-     "note": "an Indian derby with Mumbai and Calcutta"
+     "note": "an Indian derby with Mumbai and Calcutta",
+     "abbr": "DEL",
+     "logo": "delhi_rajas.png",
+     "colors": [
+      "#5B2A86",
+      "#E8A33D",
+      "#FFFFFF",
+      "#5B2A86"
+     ],
+     "ootp": {
+      "nation": 90,
+      "cityId": 20037
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Agra",
+       "nick": "Mughals"
+      },
+      {
+       "level": "AA",
+       "city": "Jaipur",
+       "nick": "Jewels"
+      },
+      {
+       "level": "A",
+       "city": "Chandigarh",
+       "nick": "Lakers"
+      }
+     ],
+     "farmAbbr": [
+      "AGR",
+      "JPR",
+      "CHD"
+     ],
+     "firstPark": {
+      "park": "Yamuna Park",
+      "capacity": 30000,
+      "lines": [
+       330,
+       360,
+       380,
+       405,
+       380,
+       360,
+       330
+      ],
+      "walls": [
+       8,
+       8,
+       8,
+       8,
+       8,
+       8,
+       8
+      ],
+      "quirk": "on the old river flats below the Red Fort walls; in May the loo, the hot dust wind off Rajasthan, turns fly balls to left into adventures, and the season opens early to beat the heat"
+     }
     }
    ]
   },
