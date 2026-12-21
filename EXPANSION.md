@@ -168,6 +168,8 @@ Generated from `data/expansion-plan.json` by `node expansion.js` (edit the JSON,
 | 1955 | Surabaya Sharks (SBY) | Southeast Asia | Stadion Wonokromo, 26,500: next door to the city zoo, whose gibbons call through the early innings; the outfield drains into a canal behind right field, so the grass there is always slow | Malang Apple Growers | Madiun Locomotives | Banyuwangi Volcanoes |
 | 1956 | Denver Grizzlies (DEN) | Heartland | Cherry Creek Stadium, 27,000: a mile above the sea, with a row of seats painted purple at exactly 5,280 feet; the ball carries farther here than anywhere in the league, so the outfield is the biggest of the new parks | Colorado Springs Cog Riders | Pueblo Steelworkers | Cheyenne Bronc Busters |
 | 1956 | Copenhagen Vikings (CPH) | Central Europe | Fælled Stadion, 26,000: set in the old city common, with stands for four thousand bicycles by the gates; in June the twilight lasts so long that evening games start without the lights | Aarhus Cyclists | Odense Tall Tales | Aalborg Herring Fishers |
+| 1957 | Mazatlán Faroleros (MZT) | Mexico | Estadio Olas Altas, 24,500: on the seafront under the lighthouse hill, where the evening breeze off the Pacific holds up fly balls to left; the light of El Faro sweeps over the bleachers at night games | Culiacán Chiles | Los Mochis Pescadores | Tepic Huicholes |
+| 1957 | Davao Durians (DVO) | Southeast Asia | Bankerohan Field, 23,000: beside the Bankerohan market and the Davao River; durian sellers line the street outside, but by a city rule the fruit itself may not be carried in | Cagayan de Oro Rafters | General Santos Tuna Kings | Zamboanga Vintas |
 
 ## The 1969 realignment
 

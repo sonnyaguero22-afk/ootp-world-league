@@ -120,6 +120,8 @@
   "_cities": "cityId and nation for clubs OOTP has without a city (city id 0), some of them also set to the wrong country (Austin in Iraq, Dallas in India, Houston in Afghanistan, Oklahoma City and San Antonio in Saudi Arabia). Tampa Bay uses Tampa, Minnesota Minneapolis, Mumbai OOTP's Bombay.",
   "_farmPlaces": "[latitude, longitude] for farm clubs whose town is not in OOTP's city list, by the club's full name (farm-cities.js places the rest by name, nearest the parent club; they show on the map page).",
   "farmPlaces": {
+    "Cagayan de Oro Rafters": [8.48, 124.65],
+    "General Santos Tuna Kings": [6.11, 125.17],
     "Spokane Falls Millers": [47.66, -117.43],
     "Québec Habitants": [46.81, -71.21],
     "Al Rayyan Sandstorms": [25.29, 51.42],

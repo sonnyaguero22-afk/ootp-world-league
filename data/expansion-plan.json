@@ -4176,7 +4176,59 @@
      "divFrom1969": 6,
      "park": "municipal stadium",
      "note": "the lighthouse on Cerro del Crestón",
-     "added": "240-club plan"
+     "added": "240-club plan",
+     "abbr": "MZT",
+     "logo": "mazatlan_faroleros.png",
+     "colors": [
+      "#0B3C5D",
+      "#F2A900",
+      "#FFFFFF",
+      "#0B3C5D"
+     ],
+     "ootp": {
+      "nation": 124,
+      "cityId": 49169
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Culiacán",
+       "nick": "Chiles"
+      },
+      {
+       "level": "AA",
+       "city": "Los Mochis",
+       "nick": "Pescadores"
+      },
+      {
+       "level": "A",
+       "city": "Tepic",
+       "nick": "Huicholes"
+      }
+     ],
+     "firstPark": {
+      "park": "Estadio Olas Altas",
+      "capacity": 24500,
+      "lines": [
+       335,
+       365,
+       385,
+       405,
+       385,
+       365,
+       335
+      ],
+      "walls": [
+       10,
+       10,
+       10,
+       10,
+       10,
+       10,
+       10
+      ],
+      "quirk": "on the seafront under the lighthouse hill, where the evening breeze off the Pacific holds up fly balls to left; the light of El Faro sweeps over the bleachers at night games"
+     }
     },
     {
      "city": "Davao",
@@ -4186,7 +4238,59 @@
      "div": 6,
      "divFrom1969": 6,
      "park": "municipal stadium",
-     "added": "240-club plan"
+     "added": "240-club plan",
+     "abbr": "DVO",
+     "logo": "davao_durians.png",
+     "colors": [
+      "#4E7D2A",
+      "#E8B70E",
+      "#FFFFFF",
+      "#4E7D2A"
+     ],
+     "ootp": {
+      "nation": 194,
+      "cityId": 22156
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Cagayan de Oro",
+       "nick": "Rafters"
+      },
+      {
+       "level": "AA",
+       "city": "General Santos",
+       "nick": "Tuna Kings"
+      },
+      {
+       "level": "A",
+       "city": "Zamboanga",
+       "nick": "Vintas"
+      }
+     ],
+     "firstPark": {
+      "park": "Bankerohan Field",
+      "capacity": 23000,
+      "lines": [
+       330,
+       360,
+       380,
+       400,
+       380,
+       360,
+       330
+      ],
+      "walls": [
+       8,
+       8,
+       8,
+       8,
+       8,
+       8,
+       8
+      ],
+      "quirk": "beside the Bankerohan market and the Davao River; durian sellers line the street outside, but by a city rule the fruit itself may not be carried in"
+     }
     }
    ]
   },
