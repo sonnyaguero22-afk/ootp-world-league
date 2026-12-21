@@ -51,6 +51,12 @@ A wiki-style history site for Sonny's Out of the Park Baseball 27 save, the Stra
   - Vary the frame between teams in the same division (Sonny noticed when all of Mexico shared one); a region shares a style, not a template.
   - Vary the lettering too: `latBadge`'s last argument picks the nickname treatment (slant, plate, ribbon, arch, swoosh), and wordmarks sit level by default. Sonny found too many left-to-right slanted banners and tilted wordmarks; only Torreón, Santo Domingo and Raleigh keep a slant.
   - Keep every name and script inside its frame: check each render for text running into edges.
+- Variety (Sonny, December 2026: "a lot of the logos feel repetitive, just a simple design with a baseball in the middle"). Through 1957 nearly every club mark used one recipe: an emblem on top with a white baseball stuck on it, the nickname in serif caps on a banner across the middle, the city and 1871 below, a thick black outline. From the 1958 rebrands on, draw away from it:
+  - The stacked banner recipe at most one logo in four; check the clubs around it (`logos/styles.json` tags each new mark's archetype, so a batch can see what is overused).
+  - Rotate archetypes, as real clubs do: a mascot or character alone with little or no text; a script wordmark with a tail or underline; a monogram or cap insignia (interlocking letters); a roundel with the name on the ring; a European football crest with heraldic charges and stripes; a bold sans wordmark beside a simple mark (Japan, Korea and Taiwan from the 1960s); a pictorial patch or scene; a pennant or flag; a letter inside a shape of the city.
+  - The baseball is optional, and never a white dot pinned to the emblem: use it only when it is the idea (the globe, the sun, the stitching as a pattern, the ball in a paw).
+  - Leave the founding year off most marks (about one in five keeps it, on a ribbon or ring where a real club would put it).
+  - Vary the lettering (script, slab serif, condensed sans, rounded, brush, the local script) and the finish: from the 1960s many marks go flat, two or three colors, thin or no outline, fewer parts, as clubs modernized.
 
 ## Data notes
 
