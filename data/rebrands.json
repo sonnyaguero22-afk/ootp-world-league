@@ -1953,6 +1953,19 @@
 "1959": 1910
 }
 },
+"419": {
+"kind": "steady",
+"logos": [
+1981,
+2026
+],
+"alts": [
+1979,
+1999,
+2029
+],
+"reverts": {}
+},
 "420": {
 "kind": "steady",
 "logos": [
@@ -1972,6 +1985,32 @@
 "1946": 0
 }
 },
+"422": {
+"kind": "steady",
+"logos": [
+1973,
+2017
+],
+"alts": [
+1982,
+2007
+],
+"reverts": {}
+},
+"441": {
+"kind": "restless",
+"logos": [
+1975,
+1987,
+2002,
+2020
+],
+"alts": [
+1978,
+2011
+],
+"reverts": {}
+},
 "442": {
 "kind": "steady",
 "logos": [
@@ -1982,6 +2021,18 @@
 "reverts": {
 "1946": 0
 }
+},
+"513": {
+"kind": "steady",
+"logos": [
+1982,
+2017
+],
+"alts": [
+1981,
+2007
+],
+"reverts": {}
 },
 "514": {
 "kind": "steady",
@@ -1994,6 +2045,21 @@
 "1977": 0
 }
 },
+"521": {
+"kind": "steady",
+"logos": [
+1976,
+2020
+],
+"alts": [
+1970,
+1990,
+2019
+],
+"reverts": {
+"2020": 0
+}
+},
 "522": {
 "kind": "steady",
 "logos": [
@@ -2004,6 +2070,19 @@
 "reverts": {
 "1946": 0
 }
+},
+"531": {
+"kind": "steady",
+"logos": [
+1978,
+2009
+],
+"alts": [
+1970,
+1998,
+2028
+],
+"reverts": {}
 },
 "532": {
 "kind": "steady",
@@ -2018,6 +2097,109 @@
 "1992": 0
 }
 },
+"539": {
+"kind": "steady",
+"logos": [
+1974,
+2012
+],
+"alts": [
+1970,
+2009,
+2029
+],
+"reverts": {}
+},
+"540": {
+"kind": "restless",
+"logos": [
+1982,
+1997,
+2008,
+2027
+],
+"alts": [
+1976,
+2014
+],
+"reverts": {
+"1997": 0
+}
+},
+"547": {
+"kind": "restless",
+"logos": [
+1975,
+1991,
+2004,
+2019
+],
+"alts": [
+2006
+],
+"reverts": {
+"1991": 0
+}
+},
+"548": {
+"kind": "restless",
+"logos": [
+1976,
+1992,
+2009,
+2027
+],
+"alts": [
+1972,
+1998
+],
+"reverts": {
+"2027": 0
+}
+},
+"559": {
+"kind": "restless",
+"logos": [
+1980,
+1991,
+2011,
+2030
+],
+"alts": [
+1974,
+2005,
+2028
+],
+"reverts": {
+"2011": 0
+}
+},
+"560": {
+"kind": "steady",
+"logos": [
+1974,
+2018
+],
+"alts": [
+1977,
+2007
+],
+"reverts": {
+"2018": 0
+}
+},
+"567": {
+"kind": "steady",
+"logos": [
+1972,
+2013
+],
+"alts": [
+1985,
+2024
+],
+"reverts": {}
+},
 "568": {
 "kind": "steady",
 "logos": [
@@ -2029,12 +2211,121 @@
 "1946": 0
 }
 },
+"576": {
+"kind": "restless",
+"logos": [
+1971,
+1989,
+2005,
+2025
+],
+"alts": [
+1984,
+2021
+],
+"reverts": {}
+},
+"577": {
+"kind": "steady",
+"logos": [
+1978,
+2002
+],
+"alts": [
+1985,
+2007
+],
+"reverts": {}
+},
+"584": {
+"kind": "steady",
+"logos": [
+1977,
+2017
+],
+"alts": [
+1970,
+2005,
+2026
+],
+"reverts": {}
+},
+"585": {
+"kind": "restless",
+"logos": [
+1979,
+1995,
+2010,
+2020
+],
+"alts": [
+1976,
+2013
+],
+"reverts": {
+"2010": 0
+}
+},
+"592": {
+"kind": "steady",
+"logos": [
+1975,
+2015
+],
+"alts": [
+1970,
+2006
+],
+"reverts": {}
+},
+"593": {
+"kind": "steady",
+"logos": [
+1977,
+2009
+],
+"alts": [
+1980,
+2004
+],
+"reverts": {
+"2009": 0
+}
+},
+"604": {
+"kind": "restless",
+"logos": [
+1977,
+1995,
+2012,
+2022
+],
+"alts": [
+1975,
+2006,
+2028
+],
+"reverts": {}
+},
 "605": {
 "kind": "steady",
 "logos": [
 1946
 ],
 "alts": [],
+"reverts": {}
+},
+"612": {
+"kind": "restless",
+"logos": [
+1972,
+1993,
+2003,
+2013
+],
+"alts": [
+1985
+],
 "reverts": {}
 },
 "613": {
@@ -2048,11 +2339,118 @@
 "1947": 0
 }
 },
+"620": {
+"kind": "steady",
+"logos": [
+1973,
+2010
+],
+"alts": [
+1981,
+2021
+],
+"reverts": {}
+},
+"621": {
+"kind": "restless",
+"logos": [
+1974,
+1989,
+2003,
+2021
+],
+"alts": [
+1981,
+2019
+],
+"reverts": {}
+},
+"628": {
+"kind": "steady",
+"logos": [
+1978,
+2006,
+2028
+],
+"alts": [
+2000,
+2029
+],
+"reverts": {}
+},
 "629": {
 "kind": "steady",
 "logos": [],
 "alts": [
 1939
+],
+"reverts": {}
+},
+"636": {
+"kind": "steady",
+"logos": [
+1974,
+2001,
+2024
+],
+"alts": [
+1977,
+2008
+],
+"reverts": {
+"2001": 0
+}
+},
+"637": {
+"kind": "steady",
+"logos": [
+1973,
+1996,
+2018
+],
+"alts": [
+1977,
+2002,
+2022
+],
+"reverts": {
+"2018": 0
+}
+},
+"644": {
+"kind": "restless",
+"logos": [
+1976,
+1989,
+2010,
+2022
+],
+"alts": [
+1984,
+2005
+],
+"reverts": {}
+},
+"645": {
+"kind": "steady",
+"logos": [
+1978,
+2008
+],
+"alts": [
+1985
+],
+"reverts": {}
+},
+"652": {
+"kind": "steady",
+"logos": [
+1976,
+2021
+],
+"alts": [
+1979,
+2015
 ],
 "reverts": {}
 },
@@ -2066,6 +2464,397 @@
 "reverts": {
 "1946": 0
 }
+},
+"661": {
+"kind": "restless",
+"logos": [
+1977,
+1990,
+2002,
+2022
+],
+"alts": [
+1976,
+2003
+],
+"reverts": {}
+},
+"662": {
+"kind": "steady",
+"logos": [
+1971,
+2007
+],
+"alts": [
+1979,
+1999
+],
+"reverts": {}
+},
+"672": {
+"kind": "steady",
+"logos": [
+1987,
+2010
+],
+"alts": [
+1978,
+2001
+],
+"reverts": {}
+},
+"673": {
+"kind": "restless",
+"logos": [
+1970,
+1986,
+1997,
+2013,
+2027
+],
+"alts": [
+1976,
+2008
+],
+"reverts": {}
+},
+"680": {
+"kind": "steady",
+"logos": [
+1977,
+2009
+],
+"alts": [
+1983,
+2021
+],
+"reverts": {
+"2009": 0
+}
+},
+"681": {
+"kind": "restless",
+"logos": [
+1980,
+1997,
+2016
+],
+"alts": [
+1985,
+2005
+],
+"reverts": {}
+},
+"688": {
+"kind": "steady",
+"logos": [
+1995,
+2022
+],
+"alts": [
+1976,
+2000
+],
+"reverts": {}
+},
+"689": {
+"kind": "steady",
+"logos": [
+1974,
+2015
+],
+"alts": [
+1979,
+2014
+],
+"reverts": {
+"2015": 0
+}
+},
+"696": {
+"kind": "steady",
+"logos": [
+1978,
+2012
+],
+"alts": [
+1979,
+2010
+],
+"reverts": {}
+},
+"697": {
+"kind": "steady",
+"logos": [
+1987,
+2018
+],
+"alts": [
+1970,
+1995,
+2029
+],
+"reverts": {}
+},
+"704": {
+"kind": "steady",
+"logos": [
+1994
+],
+"alts": [
+1971,
+2001
+],
+"reverts": {}
+},
+"705": {
+"kind": "restless",
+"logos": [
+1979,
+1992,
+2002,
+2015,
+2029
+],
+"alts": [
+1983,
+2005
+],
+"reverts": {}
+},
+"712": {
+"kind": "steady",
+"logos": [
+1994
+],
+"alts": [
+1971,
+2011
+],
+"reverts": {}
+},
+"713": {
+"kind": "steady",
+"logos": [
+1998
+],
+"alts": [
+1971,
+2000,
+2028
+],
+"reverts": {}
+},
+"720": {
+"kind": "restless",
+"logos": [
+1977,
+1988,
+2002,
+2022
+],
+"alts": [
+1978,
+2007
+],
+"reverts": {
+"2002": 1977
+}
+},
+"721": {
+"kind": "restless",
+"logos": [
+1970,
+1987,
+1999,
+2011,
+2024
+],
+"alts": [
+1975,
+2009,
+2030
+],
+"reverts": {}
+},
+"728": {
+"kind": "restless",
+"logos": [
+1980,
+1996,
+2010,
+2021
+],
+"alts": [
+1974
+],
+"reverts": {
+"2021": 0
+}
+},
+"729": {
+"kind": "steady",
+"logos": [
+1980,
+2015
+],
+"alts": [
+1982,
+2003
+],
+"reverts": {}
+},
+"736": {
+"kind": "steady",
+"logos": [
+1997,
+2023
+],
+"alts": [
+1987,
+2021
+],
+"reverts": {}
+},
+"737": {
+"kind": "steady",
+"logos": [
+1998
+],
+"alts": [
+1981,
+2006,
+2030
+],
+"reverts": {}
+},
+"744": {
+"kind": "steady",
+"logos": [
+1988,
+2029
+],
+"alts": [
+1987,
+2009
+],
+"reverts": {}
+},
+"745": {
+"kind": "steady",
+"logos": [
+1984,
+2006
+],
+"alts": [
+2013
+],
+"reverts": {}
+},
+"752": {
+"kind": "steady",
+"logos": [
+1995,
+2018
+],
+"alts": [
+1973,
+2013
+],
+"reverts": {}
+},
+"753": {
+"kind": "steady",
+"logos": [
+1990,
+2019
+],
+"alts": [
+1983,
+2003,
+2025
+],
+"reverts": {}
+},
+"761": {
+"kind": "restless",
+"logos": [
+1977,
+1994,
+2012
+],
+"alts": [
+1980,
+2008,
+2029
+],
+"reverts": {
+"2012": 0
+}
+},
+"762": {
+"kind": "steady",
+"logos": [
+2006
+],
+"alts": [
+1986,
+2017
+],
+"reverts": {}
+},
+"769": {
+"kind": "steady",
+"logos": [
+1987,
+2014
+],
+"alts": [
+1992,
+2027
+],
+"reverts": {}
+},
+"770": {
+"kind": "restless",
+"logos": [
+1966,
+1980,
+1994,
+2008,
+2025
+],
+"alts": [
+1976,
+2006,
+2029
+],
+"reverts": {}
+},
+"777": {
+"kind": "restless",
+"logos": [
+1980,
+1997,
+2016
+],
+"alts": [
+1985,
+2013
+],
+"reverts": {}
+},
+"778": {
+"kind": "steady",
+"logos": [
+2002,
+2025
+],
+"alts": [
+1991,
+2028
+],
+"reverts": {}
 },
 "_how": "Each club's logo schedule (seeded, fixed). kind: classic clubs (the Yankees, Red Sox, Madrid...) keep a mark for 50 to 110 years, steady ones 22 to 45, restless ones 10 to 22. logos: years a new primary logo arrives (logos/png/<logo>_<year>.png); alts: years a new alternate mark arrives, such as a cap insignia or sleeve patch (logos/png/<logo>_alt_<year>.png). Drawn when the league reaches the year, in the club's regional style. Site only; OOTP keeps the original. reverts: {year: earlier year (0 = the original)}: that year the club goes back to an older logo instead of drawing a new one. keeps: {year: earlier year (0 = the original)}: the logo a club replaced that year stays on as an alternate mark (the crest era of 1905 to 1915, logos/crests.js)."
 }

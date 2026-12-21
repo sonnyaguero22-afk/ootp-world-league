@@ -9,11 +9,12 @@ const fs = require('fs');
 const path = require('path');
 const read = f => JSON.parse(fs.readFileSync(path.join(__dirname, 'data', f), 'utf8'));
 const plan = read('stadium-plan.json');
+const sbl = require('./sbl-data').load(), { teams, seasons } = sbl;
+const last = Math.max(...Object.keys(seasons).map(Number));
+require('./rebrand-seed')(teams, seasons, last); // new clubs get a logo schedule of their own
 const rebrands = read('rebrands.json');
 const renames = read('renames.json');
-const sbl = require('./sbl-data').load(), { teams, seasons } = sbl;
 const halls = require('./hof')(sbl).teams;
-const last = Math.max(...Object.keys(seasons).map(Number));
 const club = id => `${teams[id].city} ${teams[id].nick}`;
 const png = f => fs.existsSync(path.join(__dirname, 'logos', 'png', f));
 
@@ -104,6 +105,15 @@ const undrawn = fs.readdirSync(gamesDir).filter(f => /^\d{4}\.json$/.test(f)).ma
   .filter(yr => !png(`allstar_${yr}.png`)).map(yr => [yr, JSON.parse(fs.readFileSync(path.join(gamesDir, `${yr}.json`), 'utf8')).allstar]).filter(([, g]) => g);
 // Rebrands due by next season with no logo drawn: the site keeps showing the old mark until they are.
 const overdue = Object.entries(out).filter(([y]) => +y <= last + 1).flatMap(([y, s]) => (s.logos || []).filter(l => !l.drawn).map(l => `${y} ${l.club}`));
+// Clubs with no logo at all (the site shows a plain circle, the game OOTP's stock one), and expansion clubs
+// joining within three seasons whose first logo isn't drawn (file: city_nick, lowercase, no accents).
+const bare = Object.values(teams).filter(t => t.logo && !png(t.logo)).map(t => `${t.city} ${t.nick}`);
+const slug = c => `${c.city}_${c.nick}`.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '_') + '.png';
+const comingClubs = require('./data/expansion-plan.json').waves.filter(w => w.year > last && w.year <= last + 3)
+  .flatMap(w => w.clubs.map(c => [w.year, c])).filter(([, c]) => !png(slug(c)) && !Object.values(teams).some(t => t.city === c.city && t.nick === c.nick))
+  .map(([y, c]) => `${y} ${c.city} ${c.nick} (${slug(c)})`);
+if (bare.length) console.log(`${process.env.GITHUB_ACTIONS ? '::warning::' : ''}Clubs with no logo drawn (the site shows a plain circle): ${bare.join(', ')}`);
+if (comingClubs.length) console.log(`${process.env.GITHUB_ACTIONS ? '::warning::' : ''}Expansion clubs joining soon with no logo drawn: ${comingClubs.join(', ')}`);
 if (overdue.length) console.log(`${process.env.GITHUB_ACTIONS ? '::warning::' : ''}Club logos due but not drawn (the site shows the old mark): ${overdue.join(', ')}`);
 if (undrawn.length) console.log(`${process.env.GITHUB_ACTIONS ? '::warning::' : ''}All-Star logos still to draw: ${undrawn.map(([yr, g]) => `${yr} ${teams[g.host]?.city || '?'}`).join(', ')}`);
 

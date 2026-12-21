@@ -47,9 +47,12 @@ Follow `autopilot/RESUME-PROMPT.md` and `AUTOPILOT.md`. In short:
    the planned season length), import it at January 20, check it, save. Never sim a season on OOTP's own schedule.
 
 10. **Every season, while Y sims: draw the logos.** Run `node offseason.js` and read its warnings ("Club logos due but
-   not drawn", "All-Star logos still to draw", crests and marks). Draw every one listed, plus every rebrand, alternate and
-   All-Star logo due in Y+1 to Y+3 (`autopilot/offseason.json`, `drawn: false`), so the run never reaches a season whose
-   logo is missing. Hand the batch to a subagent (Agent tool) so the sim isn't held up: it follows the logo rules in
+   not drawn", "Clubs with no logo drawn", "Expansion clubs joining soon with no logo drawn", "All-Star logos still to
+   draw", crests and marks). Draw every one listed, plus every rebrand, alternate and All-Star logo due in Y+1 to Y+3
+   (`autopilot/offseason.json`, `drawn: false`), so the run never reaches a season or an expansion wizard whose logo is
+   missing. Never hand it to another session (messages to a "logo session" were refused in 1962-68 and nothing got
+   drawn): use a subagent (Agent tool), one per 3 to 6 logos, each in its own module file registered in `logos/make.js`,
+   so the sim isn't held up. It follows the logo rules in
    CLAUDE.md (regional style, the archetype variety rules for 1958 on, `logos/styles.json`), `LOGO-HISTORY.md`, and the
    module for its decade (`logos/sixties.js` for club rebrands, `logos/allstars.js` for All-Star Games). It renders with
    `node C:\Users\sonny\SBL\logo-tools\render.js`, makes thumbnails, opens each PNG to check no text touches an edge,

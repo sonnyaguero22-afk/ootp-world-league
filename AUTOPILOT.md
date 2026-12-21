@@ -85,8 +85,8 @@ settings, working in this repo's folder:
 >    from 1906 to 1956, when 579 slipped by), then commit and push `data/fixes.json` and `data/sbl`. Write each new spawn
 >    into the Spawned column of my names sheet (the lines are in autopilot/local/spawns-<Y-1>.txt) and tell me who appeared.
 > 6. Draw every logo the import says is still missing (`node offseason.js` prints them: the All-Star Game's for its host,
->    rebrands and alternates due, national crests, league and division marks, World Series logos from 1978), each by the
->    rules in CLAUDE.md and LOGO-HISTORY.md, in a subagent if the run is long. Render them, open each PNG to check that no
+>    rebrands and alternates due, clubs with no logo and expansion clubs joining within three seasons, national crests, league and division marks, World Series logos from 1978), each by the
+>    rules in CLAUDE.md and LOGO-HISTORY.md, in subagents (Agent tool) of this run, never by messaging another session: from 1962 to 1968 those messages were refused and nothing was drawn. Render them, open each PNG to check that no
 >    text touches an edge, make the thumbnails, then commit and push. Logos due in Y's offseason come first, since step 2
 >    skips any not drawn.
 > 7. Go on to Y+1.
