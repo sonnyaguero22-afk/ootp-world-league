@@ -183,5 +183,23 @@ module.exports = ({ baseball, SERIF, SANS }) => {
       ${on('WORLD BASEBALL CLASSIC', 'M110,262 A146,146 0 1 1 390,262', 'pd52', 29, C, 1)}${baseball(206, 166, 38, K)}
       <path data-edge="" d="M8,286 H492 V368 H8 Z" fill="${Y}" stroke="${K}" stroke-width="13" stroke-linejoin="round"/><path d="M22,300 H478 M22,354 H478" stroke="${D}" stroke-width="4"/>${t('RIO DE JANEIRO', 250, 343, 45, D, 432)}
       <path data-edge="" d="M166,368 H334 V426 H166 Z" fill="${G}" stroke="${K}" stroke-width="12" stroke-linejoin="round"/>${t('1952', 250, 412, 43, C, 116)}`; } };
+
+  out['classic_1956.png'] = { colors: ['#14305E', '#E3B13B'],
+    about: 'Melbourne held the Classic in March 1956, eight months before it became the first city in the southern hemisphere to hold the Olympic Games. The emblem is a Melbourne verandah: a striped bullnose roof of curved iron over a frieze and brackets of cast-iron lace, which the city\'s terrace houses wore by the street-full after the boom of the 1880s, when it was called Marvellous Melbourne. Under it hang golden wattle, the Australian flower, and a baseball.',
+    svg: () => { const N = '#14305E', R = '#B33A2E', C = '#FFF6E4', I = '#1D3B2F', Y = '#E3B13B', G = '#5E8A4A';
+      const t = (s, x, y, size, fill, len) => `<text x="${x}" y="${y}" ${SERIF} font-size="${size}" fill="${fill}" text-anchor="middle" textLength="${len}" lengthAdjust="spacingAndGlyphs">${s}</text>`;
+      const roof = 'M14,150 C14,74 52,36 120,36 H380 C448,36 486,74 486,150 Z';
+      const stripes = Array.from({ length: 16 }, (_, i) => `<path d="M${14 + i * 30},20 h15 v140 h-15 Z" fill="${R}"/>`).join('');
+      const lace = Array.from({ length: 13 }, (_, i) => { const x = 76 + i * 29; return `<circle cx="${x}" cy="172" r="9" fill="none" stroke="${C}" stroke-width="3.5"/><path d="M${x + 14.5},164 l5,8 l-5,8 l-5,-8 Z" fill="${C}"/>`; }).join('');
+      const bracket = `<path data-edge="" d="M58,190 H142 A84,84 0 0 0 58,274 Z" fill="${I}" stroke="${K}" stroke-width="7" stroke-linejoin="round"/><circle cx="78" cy="210" r="12" fill="none" stroke="${C}" stroke-width="3.5"/><circle cx="108" cy="206" r="7" fill="none" stroke="${C}" stroke-width="3"/><circle cx="74" cy="240" r="7" fill="none" stroke="${C}" stroke-width="3"/><path d="M58,190 L118,212" stroke="${C}" stroke-width="2.5"/>`;
+      const post = `<path data-edge="" d="M34,150 H60 V430 H34 Z" fill="${I}" stroke="${K}" stroke-width="8" stroke-linejoin="round"/><path d="M28,262 H66 M28,282 H66" stroke="${Y}" stroke-width="5"/>`;
+      const both = s => `${s}<g transform="translate(500 0) scale(-1 1)">${s}</g>`;
+      const wattle = (x, y, a) => `<g transform="translate(${x} ${y}) rotate(${a})"><path d="M0,0 C30,-8 60,-6 92,4" fill="none" stroke="${G}" stroke-width="5" stroke-linecap="round"/><path d="M18,-2 l16,-18 M44,-4 l12,-20 M66,-1 l14,-16" stroke="${G}" stroke-width="4" stroke-linecap="round"/>${[[30,10],[50,12],[72,12],[38,-22],[60,-26],[84,-18],[90,6],[20,-18]].map(([cx, cy]) => `<circle cx="${cx}" cy="${cy}" r="9" fill="${Y}" stroke="${K}" stroke-width="3"/>`).join('')}</g>`;
+      return `${both(post)}<path data-edge="" d="${roof}" fill="${C}" stroke="${K}" stroke-width="13" stroke-linejoin="round"/><clipPath id="vr56"><path d="${roof}"/></clipPath><g clip-path="url(#vr56)">${stripes}</g><path d="${roof}" fill="none" stroke="${K}" stroke-width="11" stroke-linejoin="round"/>
+      <path data-edge="" d="M52,150 H448 V194 H52 Z" fill="${I}" stroke="${K}" stroke-width="9" stroke-linejoin="round"/>${lace}
+      <path d="M58,194 H442 V306 H58 Z" fill="#F3E2C0"/>${both(bracket)}<g transform="translate(190 284) scale(0.72)">${wattle(0, 0, 192)}</g><g transform="translate(310 284) scale(0.72)">${wattle(0, 0, -12)}</g>${baseball(250, 246, 52, K)}
+      <path data-edge="" d="M8,306 H492 V386 H8 Z" fill="${N}" stroke="${K}" stroke-width="13" stroke-linejoin="round"/><path d="M22,320 H478 M22,372 H478" stroke="${Y}" stroke-width="4"/>${t('MELBOURNE', 250, 363, 50, C, 380)}
+      <path data-edge="" d="M40,386 H460 V436 H40 Z" fill="${C}" stroke="${K}" stroke-width="12" stroke-linejoin="round"/>${t('WORLD BASEBALL CLASSIC', 250, 422, 30, N, 380)}
+      <path data-edge="" d="M164,436 H336 V488 H164 Z" fill="${R}" stroke="${K}" stroke-width="12" stroke-linejoin="round"/>${t('1956', 250, 476, 40, C, 112)}`; } };
   return out;
 };
