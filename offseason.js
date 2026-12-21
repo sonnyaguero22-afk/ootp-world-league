@@ -11,7 +11,7 @@ const read = f => JSON.parse(fs.readFileSync(path.join(__dirname, 'data', f), 'u
 const plan = read('stadium-plan.json');
 const rebrands = read('rebrands.json');
 const renames = read('renames.json');
-const sbl = read('sbl.json'), { teams, seasons } = sbl;
+const sbl = require('./sbl-data').load(), { teams, seasons } = sbl;
 const halls = require('./hof')(sbl).teams;
 const last = Math.max(...Object.keys(seasons).map(Number));
 const club = id => `${teams[id].city} ${teams[id].nick}`;

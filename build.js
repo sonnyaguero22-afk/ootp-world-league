@@ -3,7 +3,7 @@ const fs = require('fs');
 const path = require('path');
 
 const ROOT = __dirname, PUB = path.join(ROOT, 'public');
-const D = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'sbl.json'), 'utf8'));
+const D = require('./sbl-data').load();
 
 // Brackets saved one season at a time.
 D.playoffs = {};

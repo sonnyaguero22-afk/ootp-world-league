@@ -29,6 +29,6 @@ module.exports = function era(sbl) {
 };
 
 if (require.main === module) {
-  const sbl = JSON.parse(fs.readFileSync(path.join(__dirname, 'data', 'sbl.json'), 'utf8'));
+  const sbl = require('./sbl-data').load();
   console.log(JSON.stringify(module.exports(sbl), null, 1));
 }

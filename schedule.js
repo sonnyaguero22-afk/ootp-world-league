@@ -47,7 +47,7 @@ const logoOf = {};   // club id -> logo file, which stays the same when a club c
 if (args.structure) {
   structure = JSON.parse(fs.readFileSync(args.structure, 'utf8'));
 } else {
-  const D = JSON.parse(fs.readFileSync(args.data || path.join(__dirname, 'data/sbl.json'), 'utf8'));
+  const D = require('./sbl-data').load(args.data || undefined);
   const year = Object.keys(D.seasons).pop();
   const T = D.seasons[year].teams;
   const fixed = JSON.parse(fs.readFileSync(path.join(__dirname, 'data/fixes.json'), 'utf8')).teams; // OOTP renames a renamed club's logo file

@@ -7,7 +7,7 @@
 const fs = require('fs');
 const path = require('path');
 const read = f => JSON.parse(fs.readFileSync(path.join(__dirname, 'data', f), 'utf8'));
-const P = read('expansion-plan.json'), D = read('sbl.json');
+const P = read('expansion-plan.json'), D = require('./sbl-data').load();
 const BASE = { 'United States': 25, Canada: 5, 'Latin America': 20, 'East Asia': 17, Europe: 18, 'South and Southeast Asia': 5, Africa: 4, 'Middle East': 3, Oceania: 3 };
 const LEAD = 5; // years before its first club that a country opens
 const SAME = { 'The United States': 'United States', 'Guam (United States)': 'Guam', England: 'United Kingdom', Scotland: 'United Kingdom', 'The Netherlands': 'Netherlands', 'Chinese Taipei': 'Taiwan', 'Ottoman Empire': 'Turkey', 'Russian Empire': 'Russia', 'Soviet Union': 'Russia', 'Kingdom of Serbs, Croats and Slovenes': 'Serbia', Congo: 'DR Congo', 'Netherlands Antilles': 'Curaçao' };

@@ -278,7 +278,7 @@ const data = {
   subs, divs, teams, otherTeams, seasons, managers, players, bat, pit, awards, allstars, cities, nations, trades, fin, parks: ballparks, salary, contracts, mgrFarm,
 };
 fs.mkdirSync(OUT, { recursive: true });
-fs.writeFileSync(path.join(OUT, 'sbl.json'), JSON.stringify(data));
+require('./sbl-data').save(data, path.join(OUT, 'sbl.json')); // in pieces: see sbl-data.js
 // Each season's ballparks, saved once a year and kept, since OOTP exports only the current park: a club's new park
 // replaces the old one in parks.csv. { year, parks: { team: [park id, name, capacity, turf, distances, wall heights] } }.
 const parkYear = path.join(OUT, 'parks', year + '.json');

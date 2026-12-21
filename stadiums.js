@@ -3,7 +3,7 @@
 // Rule (Sonny, December 2026): from 1905 a club's seat changes come at least four years apart.
 const fs = require('fs'), path = require('path');
 const read = f => JSON.parse(fs.readFileSync(path.join(__dirname, 'data', f), 'utf8'));
-const plan = read('stadium-plan.json'), { teams } = read('sbl.json');
+const plan = read('stadium-plan.json'), { teams } = require('./sbl-data').load();
 const waves = read('expansion-plan.json').waves.flatMap(w => w.clubs);
 const clubs = Object.entries(plan).filter(([id]) => !id.startsWith('_'));
 // A club too new for the last dump is named from the expansion plan, by its first ballpark.

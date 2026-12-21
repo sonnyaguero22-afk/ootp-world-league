@@ -33,7 +33,7 @@ function planHosts(from, to, { teams, seasons }, stadiums, past = pastHosts()) {
 }
 module.exports = { planHosts, pastHosts, subOf, WAIT };
 if (require.main === module) {
-  const D = J('sbl.json'), S = J('stadium-plan.json'), past = pastHosts(), last = Math.max(...Object.keys(D.seasons)), by = {};
+  const D = require('./sbl-data').load(), S = J('stadium-plan.json'), past = pastHosts(), last = Math.max(...Object.keys(D.seasons)), by = {};
   for (const [y, h] of Object.entries(past)) (by[h] ||= []).push(+y);
   console.log('hosted more than once: ' + Object.entries(by).filter(([, l]) => l.length > 1).map(([h, l]) => `${D.teams[h].city} ${l.join(', ')}`).join('; '));
   const n = planHosts(last + 1, last + (+process.argv[2] || 12), D, S, past);

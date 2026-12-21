@@ -5,7 +5,7 @@ const fs = require('fs'), path = require('path');
 const arg = (k, d) => { const i = process.argv.indexOf('--' + k); return i < 0 ? d : process.argv[i + 1]; };
 const Y = +arg('year', 0), start = arg('start', '03-04');
 if (!Y || !/^\d\d-\d\d$/.test(start)) { console.error('node classic.js --year Y [--start MM-DD]'); process.exit(1); }
-const D = JSON.parse(fs.readFileSync(path.join(__dirname, 'data', 'sbl.json'), 'utf8'));
+const D = require('./sbl-data').load();
 const last = Math.max(...Object.keys(D.seasons).map(Number).filter(y => y < Y));
 
 // Strength: wins above replacement per game over the last three SBL seasons, pulled toward average for small samples.

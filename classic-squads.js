@@ -8,7 +8,7 @@ const { DatabaseSync } = require('node:sqlite');
 const [year, dbFile, src] = process.argv.slice(2), check = process.argv.includes('--check');
 if (!/^\d{4}$/.test(year) || !dbFile || !src) { console.error('node classic-squads.js <year> <text_data.sqlite3> <csv folder> [--check]'); process.exit(1); }
 const at = f => path.join(__dirname, 'data', f), J = f => JSON.parse(fs.readFileSync(f, 'utf8'));
-const file = at(`classic/${year}.json`), C = J(file), { nations } = J(at('sbl.json')), named = new Set(J(at('fixes.json')).named || []);
+const file = at(`classic/${year}.json`), C = J(file), { nations } = require('./sbl-data').load(), named = new Set(J(at('fixes.json')).named || []);
 const split = l => { const o = []; let c = '', q = false; for (const ch of l) { if (ch === '"') q = !q; else if (ch === ',' && !q) { o.push(c); c = ''; } else c += ch; } o.push(c); return o; };
 const read = f => { const [h, ...l] = fs.readFileSync(path.join(src, f), 'utf8').trim().split(/\r?\n/).map(split); return l.map(r => Object.fromEntries(h.map((k, i) => [k, r[i]]))); };
 const fail = m => { console.error(m); process.exit(1); };
