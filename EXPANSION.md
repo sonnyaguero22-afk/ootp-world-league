@@ -178,6 +178,8 @@ Generated from `data/expansion-plan.json` by `node expansion.js` (edit the JSON,
 | 1961 | Hiroshima Carp (HIR) | Japan | Hiroshima Shimin Kyujo, 30,500: across the river from the Peace Park, built by a city that raised the money barrel by barrel from its own citizens; the lights were the first in western Japan | Okayama Ogres | Kure Ironworks | Fukuyama Sea Bream |
 | 1962 | Porto Alegre Farrapos (POA) | South America | Estádio dos Farrapos, 27,500: by the Guaíba waterfront, where the minuano wind blows cold off the pampas in winter and knocks down fly balls to right; gaúcho fans pass the chimarrão gourd along the rows | Caxias do Sul Vinhateiros | Pelotas Charqueadores | Santa Maria Lanceiros |
 | 1962 | Léopoldville Leopards (LEO) | Africa | Stade du Fleuve, 30,000: on the bank of the Congo across from Brazzaville, the only park in the league with another capital city in view; rumba bands play between innings and the river mist rolls in at night | Matadi River Pilots | Kikwit Mangos | Boma Congos |
+| 1963 | Boise Spuds (BOI) | Texas | Boise Municipal Stadium, 26,000: 2,700 feet up on the Boise River greenbelt, where the thin dry air carries the ball; the foothills rise beyond center field | Idaho Falls Reactors | Pocatello Gatekeepers | Twin Falls Canyoneers |
+| 1963 | Abidjan Lagunaires (ABJ) | Africa | Stade de la Lagune, 32,000: on the shore of the Ébrié Lagoon facing the Plateau towers; the sea breeze off the Gulf of Guinea blows in from right, and pirogues gather beyond the outfield on game nights | Yamoussoukro Crocodiles | Daloa Planters | Korhogo Balafons |
 
 ## The 1969 realignment
 

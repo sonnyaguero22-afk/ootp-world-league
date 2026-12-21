@@ -4864,7 +4864,64 @@
      "park": "municipal stadium",
      "added": "240-club plan",
      "note": "Idaho potatoes; the Rockies with Denver and Salt Lake City",
-     "replaced": "Tucson Saguaros"
+     "replaced": "Tucson Saguaros",
+     "abbr": "BOI",
+     "logo": "boise_spuds.png",
+     "colors": [
+      "#6B4226",
+      "#F2C14E",
+      "#2E5E3A",
+      "#6B4226"
+     ],
+     "ootp": {
+      "nation": 206,
+      "cityId": 10388
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Idaho Falls",
+       "nick": "Reactors"
+      },
+      {
+       "level": "AA",
+       "city": "Pocatello",
+       "nick": "Gatekeepers"
+      },
+      {
+       "level": "A",
+       "city": "Twin Falls",
+       "nick": "Canyoneers"
+      }
+     ],
+     "farmAbbr": [
+      "IDF",
+      "POC",
+      "TWF"
+     ],
+     "firstPark": {
+      "park": "Boise Municipal Stadium",
+      "capacity": 26000,
+      "lines": [
+       330,
+       370,
+       390,
+       410,
+       390,
+       370,
+       330
+      ],
+      "walls": [
+       10,
+       10,
+       10,
+       10,
+       10,
+       10,
+       10
+      ],
+      "quirk": "2,700 feet up on the Boise River greenbelt, where the thin dry air carries the ball; the foothills rise beyond center field"
+     }
     },
     {
      "city": "Abidjan",
@@ -4875,7 +4932,64 @@
      "divFrom1969": 7,
      "park": "municipal stadium",
      "note": "the lagoon city",
-     "added": "240-club plan"
+     "added": "240-club plan",
+     "abbr": "ABJ",
+     "logo": "abidjan_lagunaires.png",
+     "colors": [
+      "#F77F00",
+      "#009E60",
+      "#0077B6",
+      "#F77F00"
+     ],
+     "ootp": {
+      "nation": 96,
+      "cityId": 1965
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Yamoussoukro",
+       "nick": "Crocodiles"
+      },
+      {
+       "level": "AA",
+       "city": "Daloa",
+       "nick": "Planters"
+      },
+      {
+       "level": "A",
+       "city": "Korhogo",
+       "nick": "Balafons"
+      }
+     ],
+     "farmAbbr": [
+      "YAM",
+      "DLA",
+      "KRH"
+     ],
+     "firstPark": {
+      "park": "Stade de la Lagune",
+      "capacity": 32000,
+      "lines": [
+       325,
+       360,
+       385,
+       405,
+       385,
+       360,
+       325
+      ],
+      "walls": [
+       9,
+       9,
+       9,
+       9,
+       9,
+       9,
+       9
+      ],
+      "quirk": "on the shore of the Ébrié Lagoon facing the Plateau towers; the sea breeze off the Gulf of Guinea blows in from right, and pirogues gather beyond the outfield on game nights"
+     }
     }
    ]
   },
