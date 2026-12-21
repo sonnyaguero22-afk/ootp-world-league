@@ -102,6 +102,9 @@ fs.writeFileSync(path.join(__dirname, 'autopilot', 'offseason.json'),
 const gamesDir = path.join(__dirname, 'data', 'games');
 const undrawn = fs.readdirSync(gamesDir).filter(f => /^\d{4}\.json$/.test(f)).map(f => +f.slice(0, 4)).sort((a, b) => a - b)
   .filter(yr => !png(`allstar_${yr}.png`)).map(yr => [yr, JSON.parse(fs.readFileSync(path.join(gamesDir, `${yr}.json`), 'utf8')).allstar]).filter(([, g]) => g);
+// Rebrands due by next season with no logo drawn: the site keeps showing the old mark until they are.
+const overdue = Object.entries(out).filter(([y]) => +y <= last + 1).flatMap(([y, s]) => (s.logos || []).filter(l => !l.drawn).map(l => `${y} ${l.club}`));
+if (overdue.length) console.log(`${process.env.GITHUB_ACTIONS ? '::warning::' : ''}Club logos due but not drawn (the site shows the old mark): ${overdue.join(', ')}`);
 if (undrawn.length) console.log(`${process.env.GITHUB_ACTIONS ? '::warning::' : ''}All-Star logos still to draw: ${undrawn.map(([yr, g]) => `${yr} ${teams[g.host]?.city || '?'}`).join(', ')}`);
 
 // Every team that plays in a World Baseball Classic gets a crest, and the ones whose flags change get a new one.
