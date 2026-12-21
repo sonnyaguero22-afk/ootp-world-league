@@ -55,8 +55,9 @@ A wiki-style history site for Sonny's Out of the Park Baseball 27 save, the Stra
   - The stacked banner recipe at most one logo in four; check the clubs around it (`logos/styles.json` tags each new mark's archetype, so a batch can see what is overused).
   - Rotate archetypes, as real clubs do: a mascot or character alone with little or no text; a script wordmark with a tail or underline; a monogram or cap insignia (interlocking letters); a roundel with the name on the ring; a European football crest with heraldic charges and stripes; a bold sans wordmark beside a simple mark (Japan, Korea and Taiwan from the 1960s); a pictorial patch or scene; a pennant or flag; a letter inside a shape of the city.
   - The baseball is optional, and never a white dot pinned to the emblem: use it only when it is the idea (the globe, the sun, the stitching as a pattern, the ball in a paw).
-  - Leave the founding year off most marks (about one in five keeps it, on a ribbon or ring where a real club would put it).
-  - Vary the lettering (script, slab serif, condensed sans, rounded, brush, the local script) and the finish: from the 1960s many marks go flat, two or three colors, thin or no outline, fewer parts, as clubs modernized.
+  - The founding year is welcome where a real club of that country shows it (football crests carry 1871, 1927 and so on); vary where it sits, and leave it off where local custom would.
+  - Vary the lettering (script, slab serif, condensed sans, rounded, brush, the local script). Never plain (Sonny): keep the marks rich and detailed; a mark modernizes only as real clubs of its own country did at the time.
+  - Above all, locality (Sonny: "the World League is the World League"): each mark showcases its city and country, their own visual culture, craft, architecture, script, colors and lettering traditions, so the league looks like the whole world and never one template.
 
 ## Data notes
 
