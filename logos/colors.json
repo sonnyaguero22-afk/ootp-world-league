@@ -3662,6 +3662,46 @@
   "#FFFFFF",
   "#155918"
  ],
+ "bogota_libertadores_alt_1976.png": [
+  "#E3A81E",
+  "#22305E"
+ ],
+ "nagoya_shachi_alt_1976.png": [
+  "#1F6F5C",
+  "#D9A520"
+ ],
+ "merida_henequeneros_alt_1976.png": [
+  "#A8402E",
+  "#E8D5A3"
+ ],
+ "leopoldville_leopards_alt_1976.png": [
+  "#007A5E",
+  "#F7D618"
+ ],
+ "allstar_1976.png": [
+  "#1F4FA3",
+  "#E07A1F"
+ ],
+ "los_angeles_dodgers_alt_1976.png": [
+  "#005A9C",
+  "#FFFFFF"
+ ],
+ "barcelona_blaugrana_alt_1976.png": [
+  "#F37A03",
+  "#171775"
+ ],
+ "berlin_bears_alt_1976.png": [
+  "#7DC3D9",
+  "#091F40"
+ ],
+ "adelaide_magpies_alt_1976.png": [
+  "#111111",
+  "#1FA6A0"
+ ],
+ "london_ravens_alt_1976.png": [
+  "#111111",
+  "#C8102E"
+ ],
  "classic_1904.png": [
   "#123A5E",
   "#D9A441"
@@ -3841,25 +3881,5 @@
  "div_southeast_asia_1969.png": [
   "#4A2A6B",
   "#D4AF37"
- ],
- "los_angeles_dodgers_alt_1976.png": [
-  "#005A9C",
-  "#FFFFFF"
- ],
- "barcelona_blaugrana_alt_1976.png": [
-  "#F37A03",
-  "#171775"
- ],
- "berlin_bears_alt_1976.png": [
-  "#7DC3D9",
-  "#091F40"
- ],
- "adelaide_magpies_alt_1976.png": [
-  "#111111",
-  "#1FA6A0"
- ],
- "london_ravens_alt_1976.png": [
-  "#111111",
-  "#C8102E"
  ]
 }
