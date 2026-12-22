@@ -54,7 +54,7 @@ for (const w of waves) {
 const ready = waves.flatMap(w => w.clubs.filter(c => c.firstPark).map(c => ({ ...c, year: w.year })));
 if (ready.length) {
   md += `\n## Clubs ready to add\n\n| Season | Club | Division | First ballpark | AAA | AA | A |\n|---|---|---|---|---|---|---|\n`;
-  for (const c of ready) md += `| ${c.year} | ${c.city} ${c.nick} (${c.abbr}) | ${D.divs[`${c.sub}-${c.div}`]} | ${c.firstPark.park}, ${c.firstPark.capacity.toLocaleString('en-US')}: ${c.firstPark.quirk} | ${c.farm.map(f => `${f.city} ${f.nick}`).join(' | ')} |\n`;
+  for (const c of ready) md += `| ${c.year} | ${c.city} ${c.nick} (${c.abbr}) | ${dname(c, c.year < 1969)} | ${c.firstPark.park}, ${c.firstPark.capacity.toLocaleString('en-US')}: ${c.firstPark.quirk} | ${c.farm.map(f => `${f.city} ${f.nick}`).join(' | ')} |\n`;
 }
 md += `\n## The 1969 realignment\n\nClubs in each division once all ${total} have joined; *italic* clubs are still to come in 1969.\n\n`;
 for (const s of [0, 1]) {
