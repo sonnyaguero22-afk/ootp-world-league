@@ -4294,5 +4294,33 @@
   "#B33A1E",
   "#F0B323",
   "#008249"
+ ],
+ "buenos_aires_gauchos_1980.png": [
+  "#791730",
+  "#FFE300",
+  "#FFFFFF"
+ ],
+ "pittsburgh_pirates_1980.png": [
+  "#FDB827",
+  "#000000",
+  "#FFFFFF",
+  "#8D959B"
+ ],
+ "winnipeg_grain_kings_1980.png": [
+  "#1B3F8B",
+  "#E0A526",
+  "#FFFFFF",
+  "#B3282D"
+ ],
+ "tehran_simurghs_1980.png": [
+  "#6A2C70",
+  "#F2A541",
+  "#FFFFFF",
+  "#C8283C"
+ ],
+ "denver_grizzlies_1980.png": [
+  "#23395B",
+  "#C8963E",
+  "#FFFFFF"
  ]
 }
