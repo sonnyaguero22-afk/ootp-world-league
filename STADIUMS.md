@@ -8,7 +8,7 @@ Enter each change in OOTP (the autopilot does it from `autopilot/offseason.json`
 
 Club legends go with the club: each park holds the club's Hall of Fame gallery and statues (`hof.js`), which move to a new park when it opens; `autopilot/offseason.json` lists them as `legends` on each new park. When naming a future park or part of one, a club legend already in its hall is a good name.
 
-Club kinds: 24 lifers, 110 traditional, 56 movers.
+Club kinds: 26 lifers, 110 traditional, 56 movers.
 
 | Season | Club | Change | Park | Capacity | Notes |
 |---|---|---|---|---|---|
@@ -1059,8 +1059,10 @@ Club kinds: 24 lifers, 110 traditional, 56 movers.
 | 1979 | Culiacán Tomateros | Expansion | Estadio Municipal de Culiacán | 32,100 | an expanded upper deck |
 | 1979 | Havana Industriales | Expansion | Parque del Cerro | 28,500 | new bleachers in the outfield |
 | 1979 | Ho Chi Minh City Rivermen | Renovation | Thi Nghe Ground | 27,400 | rebuilt in place, same name; center comes in from 405 feet to 400 |
+| 1979 | Jacksonville Suns | New ballpark | St. Johns River Stadium | 26,000 | the park the club joined the league with |
 | 1979 | Memphis Chicks | Modernization | Mid-South Stadium | 42,600 | new clubhouses and press box, a few seats removed |
 | 1979 | Nagoya Shachi | Renovation | Atsuta Kyujo | 31,200 | rebuilt in place, same name |
+| 1979 | Paris Gargoyles | New ballpark | Stade de la Villette | 28,000 | the park the club joined the league with |
 | 1979 | Tel Aviv Sabras | Expansion | Yarkon Stadium | 31,400 | an expanded upper deck |
 | 1980 | Mazatlán Faroleros | Expansion | Estadio Olas Altas | 30,600 | extra seats along the foul lines |
 | 1980 | Port of Spain Steelpans | Expansion | Queen's Park Stadium | 28,000 | an expanded upper deck |
