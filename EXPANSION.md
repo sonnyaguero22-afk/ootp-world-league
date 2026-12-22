@@ -205,6 +205,8 @@ Generated from `data/expansion-plan.json` by `node expansion.js` (edit the JSON,
 | 1980 | Suva Iguanas (SUV) | Oceania | Laucala Bay Park, 24,000: beside the old flying-boat base on Laucala Bay, in one of the rainiest cities in the league; the trade wind blows in off the lagoon and the outfield is always soft | Lautoka Cane Trains | Nadi Frigatebirds | Labasa Drua Sailors |
 | 1982 | Toledo Mud Hens (TOL) | Great Lakes | Fort Industry Park, 28,000: by the Maumee, named for the old fort at the foot of Monroe Street; a tall wall of glass block in the right field corner, for the Glass City | Findlay Flag Wavers | Bowling Green Tractor Pullers | Defiance Blockhouses |
 | 1982 | Daegu Thunder (DAE) | East Asia | Duryu Yagujang, 26,000: at the foot of Duryu Hill in a basin ringed by mountains, one of the hottest cities in Korea; on July nights the ball carries and the thunder rolls in off Palgongsan | Pohang Blast Furnaces | Gumi Transistors | Andong Mask Dancers |
+| 1984 | Halifax Bluenoses (HFX) | Northeast | North Common Field, 27,000: on the old Common below Citadel Hill, where the noon gun sounds over the outfield; fog off the harbour can hang in right field | Moncton Tidal Bores | Saint John Loyalists | Lunenburg Dorymen |
+| 1984 | Chengdu Pandas (CTU) | East Asia | Jinjiang Stadium, 32,000: beside the Jin River, the Brocade River; bamboo chairs and tea by the pot down the left field line, as in the city's teahouses, and a low grey sky most of the season | Zigong Dinosaurs | Yibin Bamboo Cutters | Leshan Raftsmen |
 
 ## The 1969 realignment
 

@@ -6706,7 +6706,64 @@
      "divFrom1969": 0,
      "park": "municipal stadium",
      "note": "the Bluenose schooner",
-     "added": "240-club plan"
+     "added": "240-club plan",
+     "abbr": "HFX",
+     "logo": "halifax_bluenoses.png",
+     "colors": [
+      "#0E6377",
+      "#F3DDA3",
+      "#FFFFFF",
+      "#0E6377"
+     ],
+     "ootp": {
+      "nation": 36,
+      "cityId": 30382
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Moncton",
+       "nick": "Tidal Bores"
+      },
+      {
+       "level": "AA",
+       "city": "Saint John",
+       "nick": "Loyalists"
+      },
+      {
+       "level": "A",
+       "city": "Lunenburg",
+       "nick": "Dorymen"
+      }
+     ],
+     "farmAbbr": [
+      "MCN",
+      "SJB",
+      "LUN"
+     ],
+     "firstPark": {
+      "park": "North Common Field",
+      "capacity": 27000,
+      "lines": [
+       328,
+       368,
+       388,
+       402,
+       382,
+       360,
+       322
+      ],
+      "walls": [
+       8,
+       8,
+       8,
+       8,
+       8,
+       14,
+       14
+      ],
+      "quirk": "on the old Common below Citadel Hill, where the noon gun sounds over the outfield; fog off the harbour can hang in right field"
+     }
     },
     {
      "city": "Chengdu",
@@ -6716,7 +6773,64 @@
      "div": 5,
      "divFrom1969": 5,
      "park": "municipal stadium",
-     "added": "240-club plan"
+     "added": "240-club plan",
+     "abbr": "CTU",
+     "logo": "chengdu_pandas.png",
+     "colors": [
+      "#7DB942",
+      "#1F2421",
+      "#FFFFFF",
+      "#7DB942"
+     ],
+     "ootp": {
+      "nation": 42,
+      "cityId": 19174
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Zigong",
+       "nick": "Dinosaurs"
+      },
+      {
+       "level": "AA",
+       "city": "Yibin",
+       "nick": "Bamboo Cutters"
+      },
+      {
+       "level": "A",
+       "city": "Leshan",
+       "nick": "Raftsmen"
+      }
+     ],
+     "farmAbbr": [
+      "ZGG",
+      "YIB",
+      "LSN"
+     ],
+     "firstPark": {
+      "park": "Jinjiang Stadium",
+      "capacity": 32000,
+      "lines": [
+       326,
+       366,
+       386,
+       400,
+       386,
+       366,
+       326
+      ],
+      "walls": [
+       9,
+       9,
+       9,
+       9,
+       9,
+       9,
+       9
+      ],
+      "quirk": "beside the Jin River, the Brocade River; bamboo chairs and tea by the pot down the left field line, as in the city's teahouses, and a low grey sky most of the season"
+     }
     }
    ]
   },
