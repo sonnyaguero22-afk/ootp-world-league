@@ -2856,5 +2856,96 @@
 ],
 "reverts": {}
 },
+"785": {
+"kind": "steady",
+"logos": [
+1993
+],
+"alts": [
+1999
+],
+"reverts": {}
+},
+"786": {
+"kind": "steady",
+"logos": [
+2010
+],
+"alts": [
+1996,
+2018
+],
+"reverts": {}
+},
+"787": {
+"kind": "steady",
+"logos": [
+1993
+],
+"alts": [
+1991,
+2019
+],
+"reverts": {}
+},
+"788": {
+"kind": "steady",
+"logos": [
+2012
+],
+"alts": [
+1999
+],
+"reverts": {}
+},
+"789": {
+"kind": "restless",
+"logos": [
+1990,
+2008,
+2020
+],
+"alts": [
+1999,
+2029
+],
+"reverts": {}
+},
+"790": {
+"kind": "steady",
+"logos": [
+1991,
+2028
+],
+"alts": [
+1984,
+2010
+],
+"reverts": {}
+},
+"791": {
+"kind": "steady",
+"logos": [
+2002
+],
+"alts": [
+1989,
+2015
+],
+"reverts": {}
+},
+"792": {
+"kind": "restless",
+"logos": [
+1990,
+2001,
+2019
+],
+"alts": [
+1984,
+2005
+],
+"reverts": {}
+},
 "_how": "Each club's logo schedule (seeded, fixed). kind: classic clubs (the Yankees, Red Sox, Madrid...) keep a mark for 50 to 110 years, steady ones 22 to 45, restless ones 10 to 22. logos: years a new primary logo arrives (logos/png/<logo>_<year>.png); alts: years a new alternate mark arrives, such as a cap insignia or sleeve patch (logos/png/<logo>_alt_<year>.png). Drawn when the league reaches the year, in the club's regional style. Site only; OOTP keeps the original. reverts: {year: earlier year (0 = the original)}: that year the club goes back to an older logo instead of drawing a new one. keeps: {year: earlier year (0 = the original)}: the logo a club replaced that year stays on as an alternate mark (the crest era of 1905 to 1915, logos/crests.js)."
 }
