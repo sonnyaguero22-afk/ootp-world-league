@@ -6142,27 +6142,26 @@
 {
 "year": 1975,
 "type": "New ballpark",
-"park": "Jakarta Stadium",
+"park": "Stadion Cempaka Putih",
 "capacity": 46600,
 "note": "municipal stadium: a new home",
 "dims": {
-"lines": [340,365,380,405,380,365,340],
-"walls": [10,10,10,10,10,10,10],
-"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
-"draft": true
+"lines": [335,365,385,405,385,365,335],
+"walls": [9,9,9,9,9,9,9],
+"quirk": "a concrete bowl among the new housing blocks of Cempaka Putih, with tall flood drains round the outside; the air is heavy and the afternoon rain comes most days early in the season"
 }
 },
 {
 "year": 1981,
 "type": "Expansion",
-"park": "Jakarta Stadium",
+"park": "Stadion Cempaka Putih",
 "capacity": 62100,
 "note": "extra seats along the foul lines"
 },
 {
 "year": 1996,
 "type": "Modernization",
-"park": "Jakarta Stadium",
+"park": "Stadion Cempaka Putih",
 "capacity": 64000,
 "note": "new seats, scoreboard and concourses"
 }

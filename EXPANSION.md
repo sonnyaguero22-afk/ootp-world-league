@@ -195,6 +195,8 @@ Generated from `data/expansion-plan.json` by `node expansion.js` (edit the JSON,
 | 1972 | Karachi Kings (KHI) | Indian Ocean | Karachi Municipal Stadium, 36,000: open to the sea breeze off the Arabian Sea, which blows in from right field every afternoon | Hyderabad Bangle Makers | Sukkur Boatmen | Thatta Tilemakers |
 | 1974 | Columbus Clippers (CLB) | Great Lakes | Scioto Municipal Stadium, 32,000: an even concrete bowl on the river flats, with the downtown skyline past center field; a row of old-style lit arches stands over the main gate | Zanesville Y-Bridgers | Chillicothe Majestics | Marietta Sternwheelers |
 | 1974 | Hagåtña Coconut Crabs (HAG) | Oceania | Paseo Field, 24,000: on the Paseo beside the bay, with steady trade winds and warm showers that pass in minutes; the outfield fence is covered in painted billboards | Dededo Fruit Bats | Garapan Flame Trees | Koror Canoemen |
+| 1975 | Savannah Privateers (SVH) | Southwest | Bull River Stadium, 24,500: on the marsh road to the beach, behind a row of live oaks hung with moss; the sea breeze blows in from right on summer afternoons | Brunswick Stewmakers | Statesboro Blues | Waycross Swampers |
+| 1975 | Oslo Trolls (OSL) | Western Seas | Ekeberg Stadion, 26,500: on the Ekeberg plateau above the fjord, cut into the granite; summer night games start in full daylight and the snow is ploughed off in March | Drammen Log Drivers | Fredrikstad Bastions | Lillehammer Skiers |
 
 ## The 1969 realignment
 

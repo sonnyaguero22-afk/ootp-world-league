@@ -5999,7 +5999,64 @@
      "div": 4,
      "divFrom1969": 3,
      "park": "municipal stadium",
-     "added": "240-club plan"
+     "added": "240-club plan",
+     "abbr": "SVH",
+     "logo": "savannah_privateers.png",
+     "colors": [
+      "#5A1F1B",
+      "#8CC7C4",
+      "#FFFFFF",
+      "#5A1F1B"
+     ],
+     "ootp": {
+      "nation": 206,
+      "cityId": 71889
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Brunswick",
+       "nick": "Stewmakers"
+      },
+      {
+       "level": "AA",
+       "city": "Statesboro",
+       "nick": "Blues"
+      },
+      {
+       "level": "A",
+       "city": "Waycross",
+       "nick": "Swampers"
+      }
+     ],
+     "farmAbbr": [
+      "BWK",
+      "STB",
+      "WYC"
+     ],
+     "firstPark": {
+      "park": "Bull River Stadium",
+      "capacity": 24500,
+      "lines": [
+       330,
+       360,
+       385,
+       405,
+       380,
+       355,
+       325
+      ],
+      "walls": [
+       8,
+       8,
+       8,
+       10,
+       10,
+       8,
+       8
+      ],
+      "quirk": "on the marsh road to the beach, behind a row of live oaks hung with moss; the sea breeze blows in from right on summer afternoons"
+     }
     },
     {
      "city": "Oslo",
@@ -6010,7 +6067,64 @@
      "divFrom1969": 0,
      "park": "municipal stadium",
      "added": "swap, December 2026",
-     "replaced": "Bilbao Ironmen"
+     "replaced": "Bilbao Ironmen",
+     "abbr": "OSL",
+     "logo": "oslo_trolls.png",
+     "colors": [
+      "#47525C",
+      "#D9C022",
+      "#FFFFFF",
+      "#47525C"
+     ],
+     "ootp": {
+      "nation": 141,
+      "cityId": 57818
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Drammen",
+       "nick": "Log Drivers"
+      },
+      {
+       "level": "AA",
+       "city": "Fredrikstad",
+       "nick": "Bastions"
+      },
+      {
+       "level": "A",
+       "city": "Lillehammer",
+       "nick": "Skiers"
+      }
+     ],
+     "farmAbbr": [
+      "DRM",
+      "FRS",
+      "LHM"
+     ],
+     "firstPark": {
+      "park": "Ekeberg Stadion",
+      "capacity": 26500,
+      "lines": [
+       330,
+       365,
+       380,
+       400,
+       375,
+       360,
+       335
+      ],
+      "walls": [
+       9,
+       9,
+       9,
+       9,
+       9,
+       9,
+       9
+      ],
+      "quirk": "on the Ekeberg plateau above the fjord, cut into the granite; summer night games start in full daylight and the snow is ploughed off in March"
+     }
     }
    ]
   },

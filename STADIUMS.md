@@ -1006,7 +1006,7 @@ Club kinds: 21 lifers, 107 traditional, 56 movers.
 | 1975 | Calgary Broncs | Expansion | Bow River Stadium | 33,600 | extra seats along the foul lines |
 | 1975 | Casablanca Atlas | Expansion | Stade d'Anfa | 34,400 | a second deck over the grandstand |
 | 1975 | Edmonton Klondikers | Expansion | Rossdale Field | 30,800 | extra seats along the foul lines |
-| 1975 | Jakarta Komodos | New ballpark | Jakarta Stadium | 46,600 | municipal stadium: a new home |
+| 1975 | Jakarta Komodos | New ballpark | Stadion Cempaka Putih | 46,600 | municipal stadium: a new home |
 | 1975 | Little Rock Pinnacles | New ballpark | Arkansas River Stadium | 38,400 | municipal stadium: a concrete bowl on the south bank of the Arkansas, with barges passing under the bridges beyond right |
 | 1975 | Newark Peppers | New ballpark | Newark Meadows Stadium | 44,600 | municipal stadium: out on the tidal meadows between the turnpike and the airport; the reeds grow up to the fence and jets pass low over left |
 | 1975 | Santo Domingo Tigres | Expansion | Estadio Municipal de Santo Domingo | 55,000 | a second deck over the grandstand |
@@ -1090,7 +1090,7 @@ Club kinds: 21 lifers, 107 traditional, 56 movers.
 | 1981 | Davao Durians | Expansion | Bankerohan Field | 35,100 | new bleachers in the outfield |
 | 1981 | Dubai Falcons | Expansion | Deira Ground | 57,900 | an expanded upper deck |
 | 1981 | Indianapolis Racers | Expansion | Indianapolis Memorial Stadium | 54,100 | an expanded upper deck |
-| 1981 | Jakarta Komodos | Expansion | Jakarta Stadium | 62,100 | extra seats along the foul lines |
+| 1981 | Jakarta Komodos | Expansion | Stadion Cempaka Putih | 62,100 | extra seats along the foul lines |
 | 1981 | Portland Beavers | Expansion | Willamette Heights Park | 37,900 | a second deck over the grandstand |
 | 1981 | Rio de Janeiro Cariocas | Expansion | Estádio Municipal do Rio | 66,500 | extra seats along the foul lines |
 | 1981 | San Antonio Missions | Expansion | Mission Road Park | 60,400 | an expanded upper deck |
@@ -1293,7 +1293,7 @@ Club kinds: 21 lifers, 107 traditional, 56 movers.
 | 1996 | Calcutta Royal Bengals | Modernization | Salt Lake Stadium | 55,200 | new seats, scoreboard and concourses |
 | 1996 | Davao Durians | New ballpark | Mount Apo Park | 40,100 | modern ballpark: a new home |
 | 1996 | Doha Pearls | Renovation | Al-Rumaila Ground | 43,700 | rebuilt in place, same name |
-| 1996 | Jakarta Komodos | Modernization | Jakarta Stadium | 64,000 | new seats, scoreboard and concourses |
+| 1996 | Jakarta Komodos | Modernization | Stadion Cempaka Putih | 64,000 | new seats, scoreboard and concourses |
 | 1996 | Mazatlán Faroleros | Renovation | Estadio Olas Altas | 41,800 | rebuilt in place, same name |
 | 1996 | Osaka Buffaloes | Expansion | Sakuranomiya Kyujo | 32,600 | a second deck over the grandstand |
 | 1996 | Pittsburgh Pirates | New ballpark | Pirates Ballpark | 42,300 | modern ballpark: a new home |
