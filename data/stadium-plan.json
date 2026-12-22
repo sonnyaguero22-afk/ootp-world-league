@@ -538,14 +538,13 @@
 {
 "year": 1984,
 "type": "New ballpark",
-"park": "Nuevo Estadio Buenos Aires",
+"park": "Estadio del Retiro",
 "capacity": 40200,
-"note": "modern ballpark: a new home",
+"note": "a new home by the Retiro railway stations, near the port",
 "dims": {
 "lines": [330,365,385,405,380,360,330],
 "walls": [10,10,10,10,10,10,10],
-"quirk": "shaped to recall Campo de Belgrano, with the same easy, even fence",
-"draft": true
+"quirk": "beside the Retiro railway stations, with the trains audible from the bleachers; the easy, even fence is carried over from Campo de Belgrano, and the main gate is named for Omar Palomo"
 }
 }
 ]

@@ -1076,7 +1076,7 @@ Club kinds: 28 lifers, 110 traditional, 56 movers.
 | 1982 | Richmond Flying Squirrels | New ballpark | Haxall Field | 39,000 | a new home downtown, on the canal where the Haxall flour mills stood |
 | 1982 | Rosario Canallas | Expansion | Estadio Municipal de Rosario | 40,900 | an expanded upper deck |
 | 1982 | Shizuoka Fujiyamas | Expansion | Sunpu Field | 38,200 | extra seats along the foul lines |
-| 1984 | Buenos Aires Gauchos | New ballpark | Nuevo Estadio Buenos Aires | 40,200 | modern ballpark: a new home |
+| 1984 | Buenos Aires Gauchos | New ballpark | Estadio del Retiro | 40,200 | a new home by the Retiro railway stations, near the port |
 | 1984 | Tehran Simurghs | Renovation | Amjadieh Ground | 37,400 | rebuilt in place, same name |
 | 1984 | Wellington Gales | Expansion | Kilbirnie Park | 35,200 | extra seats along the foul lines |
 | 1985 | Lisbon Caravels | Expansion | Estádio da Ajuda | 32,300 | extra seats along the foul lines |
