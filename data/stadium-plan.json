@@ -838,12 +838,11 @@
 "type": "New ballpark",
 "park": "Indianapolis Memorial Stadium",
 "capacity": 41900,
-"note": "municipal stadium: a new home",
+"note": "municipal stadium: east of downtown, a concrete ring sunk below the street so fans walk in at the top; every May the engines at the Speedway carry across town",
 "dims": {
-"lines": [330,360,380,405,380,360,330],
-"walls": [10,10,10,10,10,10,10],
-"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
-"draft": true
+"lines": [330,365,385,410,375,350,325],
+"walls": [10,10,10,10,14,14,14],
+"quirk": "east of downtown, a concrete ring sunk below the street so fans walk in at the top; every May the engines at the Speedway carry across town"
 }
 },
 {
@@ -5540,12 +5539,11 @@
 "type": "New ballpark",
 "park": "Athens Stadium",
 "capacity": 44200,
-"note": "municipal stadium: a new home",
+"note": "municipal stadium: a white concrete bowl on the northern edge of the city, open at the south end toward the hills; the dry summer north wind, the meltemi, blows out to center",
 "dims": {
-"lines": [340,370,385,410,385,370,340],
-"walls": [10,10,10,10,10,10,10],
-"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
-"draft": true
+"lines": [335,370,390,415,390,370,335],
+"walls": [9,9,9,12,9,9,9],
+"quirk": "a white concrete bowl on the northern edge of the city, open at the south end toward the hills; the dry summer north wind, the meltemi, blows out to center"
 }
 },
 {

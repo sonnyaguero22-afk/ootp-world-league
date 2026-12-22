@@ -25,7 +25,8 @@
   "Harlem River Field": "The flagpole in left-center stands on the field and is in play. A ball that stops behind it is live until a fielder reaches it."
  },
  "9": {
-  "Fall Creek Park": "A ball that rolls up the levee and back down is in play. One that stays on top is a double."
+  "Fall Creek Park": "A ball that rolls up the levee and back down is in play. One that stays on top is a double.",
+  "Indianapolis Memorial Stadium": "A ball that rolls up the entrance ramp in the right-field corner is a double, however far up it stops."
  },
  "10": {
   "Corktown Park": "The upper deck hangs out over the field in right: a fly that scrapes its front on the way down is a home run."
@@ -176,7 +177,8 @@
   "Moran Hill Ground": "Willow branches hang over the left-field fence, and a ball that brushes them and drops in is in play."
  },
  "58": {
-  "Goudi Field": "A ball that skips over the low boards from the hard outfield is a double, on either side of the shepherd's gate."
+  "Goudi Field": "A ball that skips over the low boards from the hard outfield is a double, on either side of the shepherd's gate.",
+  "Athens Stadium": "When the meltemi lifts a cap or a program onto the field, play goes on; a ball that lands under one is a single."
  },
  "59": {
   "Moss Side Field": "The outfield doors through the brick wall open inward. A ball that rolls through one left open is a double, and the gateman is fined."

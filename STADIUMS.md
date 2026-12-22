@@ -963,13 +963,13 @@ Club kinds: 21 lifers, 105 traditional, 56 movers.
 | 1971 | Santo Domingo Tigres | Expansion | Estadio Municipal de Santo Domingo | 44,600 | extra seats along the foul lines |
 | 1971 | Torreón Algodoneros | New ballpark | Estadio Municipal de Torreón | 46,300 | municipal stadium: an open bowl on the edge of the desert, with cotton fields past the parking lot; dust storms in spring turn the lights brown |
 | 1972 | Amsterdam Ajax | Modernization | Amstelstadion | 27,600 | suites added, the outfield rebuilt |
-| 1972 | Athens Olympians | New ballpark | Athens Stadium | 44,200 | municipal stadium: a new home |
+| 1972 | Athens Olympians | New ballpark | Athens Stadium | 44,200 | municipal stadium: a white concrete bowl on the northern edge of the city, open at the south end toward the hills; the dry summer north wind, the meltemi, blows out to center |
 | 1972 | Boise Spuds | Expansion | Boise Municipal Stadium | 33,300 | new bleachers in the outfield |
 | 1972 | Chihuahua Revolucionarios | Renovation | Parque Nombre de Dios | 28,600 | rebuilt in place, same name; center comes in from 440 feet to 415 |
 | 1972 | Davao Durians | Expansion | Bankerohan Field | 28,200 | a second deck over the grandstand |
 | 1972 | Hollywood Stars | New ballpark | Cahuenga Stadium | 45,200 | municipal stadium: cut into the hillside at the mouth of the Cahuenga Pass; the sun drops behind the hills by the fourth inning |
 | 1972 | Houston Astros | Expansion | Buffalo Bayou Park | 57,400 | a second deck over the grandstand |
-| 1972 | Indianapolis Racers | New ballpark | Indianapolis Memorial Stadium | 41,900 | municipal stadium: a new home |
+| 1972 | Indianapolis Racers | New ballpark | Indianapolis Memorial Stadium | 41,900 | municipal stadium: east of downtown, a concrete ring sunk below the street so fans walk in at the top; every May the engines at the Speedway carry across town |
 | 1972 | Kobe Blue Wave | Expansion | Kobe Shimin Kyujo | 46,500 | an expanded upper deck |
 | 1972 | Liverpool Liverbirds | Expansion | Wavertree Stadium | 33,900 | a second deck over the grandstand |
 | 1972 | San José Cafetaleros | Expansion | Estadio La Sabana | 31,500 | new bleachers in the outfield |
