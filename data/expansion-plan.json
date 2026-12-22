@@ -5858,7 +5858,41 @@
      "div": 1,
      "divFrom1969": 1,
      "park": "municipal stadium",
-     "note": "Ohio derby with Cincinnati and Cleveland"
+     "note": "Ohio derby with Cincinnati and Cleveland",
+     "abbr": "CLB",
+     "logo": "columbus_clippers.png",
+     "colors": [
+      "#14523B",
+      "#F4B92F",
+      "#FFFFFF",
+      "#14523B"
+     ],
+     "ootp": {
+      "nation": 206,
+      "cityId": 14625
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Zanesville",
+       "nick": "Y-Bridgers"
+      },
+      {
+       "level": "AA",
+       "city": "Chillicothe",
+       "nick": "Majestics"
+      },
+      {
+       "level": "A",
+       "city": "Marietta",
+       "nick": "Sternwheelers"
+      }
+     ],
+     "farmAbbr": [
+      "ZAN",
+      "CHL",
+      "MRT"
+     ]
     },
     {
      "city": "Hagåtña",
@@ -5869,7 +5903,41 @@
      "divFrom1969": 9,
      "park": "municipal stadium",
      "note": "Guam",
-     "added": "240-club plan"
+     "added": "240-club plan",
+     "abbr": "HAG",
+     "logo": "hagatna_coconut_crabs.png",
+     "colors": [
+      "#E8622A",
+      "#34307E",
+      "#FFFFFF",
+      "#E8622A"
+     ],
+     "ootp": {
+      "nation": 79,
+      "cityId": 399
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Dededo",
+       "nick": "Fruit Bats"
+      },
+      {
+       "level": "AA",
+       "city": "Garapan",
+       "nick": "Flame Trees"
+      },
+      {
+       "level": "A",
+       "city": "Koror",
+       "nick": "Canoemen"
+      }
+     ],
+     "farmAbbr": [
+      "DED",
+      "GRP",
+      "KRR"
+     ]
     }
    ]
   },
