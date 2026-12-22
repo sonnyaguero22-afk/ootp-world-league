@@ -109,5 +109,23 @@ module.exports = ({ star, baseball, SERIF, SANS }) => {
         + `<g transform="translate(262 254) rotate(4)"><path d="M-27,-34 H27 V10 C27,26 12,34 0,40 C-12,34 -27,26 -27,10 Z" fill="${Rd}" stroke="${Y}" stroke-width="5"/><path d="M-22,14 L-10,-8 L-2,-20 L6,-10 L22,12 C18,22 8,28 0,33 C-8,28 -18,22 -22,14 Z" fill="${B}"/><path d="M0,24 C-14,18 -12,4 -6,-4 C-5,4 -2,2 0,-10 C5,0 4,4 7,0 C13,10 11,20 0,24 Z" fill="${Y}"/></g></g>`
         + word('ČESKOSLOVENSKO', 250, 455, 34, 290, W, []); } };
 
+  out['wbc_egy_1972.png'] = { colors: ['#CE1126', '#D9A92B'],
+    about: 'On January 1, 1972 Egypt, Syria and Libya raised one flag as the Federation of Arab Republics: red, white and black, with a golden Hawk of Quraish in place of the two green stars of the United Arab Republic. The hawk took over from the eagle of Saladin on Egypt\'s arms too, holding a scroll in its talons; here it has carried off a bat. Behind it stands the flag, cut to the shape of a temple gate, its walls leaning in under a flared cornice. The name is in Arabic, مصر, and English.',
+    svg: () => { const Rd = '#CE1126', Y = '#E3B23C', L = '#F6D67A', D = '#A87616', P = 'M66,482 L108,100 C108,72 94,50 74,24 H426 C406,50 392,72 392,100 L434,482 Z';
+      const f = (x, y, a, l, w, c) => `<path data-edge="" d="M0,${-w * 0.35} C${l * 0.4},${-w * 0.7} ${l * 0.9},${-w * 0.6} ${l},0 C${l * 0.85},${w * 0.6} ${l * 0.4},${w * 0.6} 0,${w * 0.35} Z" transform="translate(${x} ${y}) rotate(${a})" fill="${c}" stroke="${K}" stroke-width="7" stroke-linejoin="round"/>`;
+      const wing = [[40, 118], [27, 150], [14, 180], [1, 200], [-12, 208], [-25, 204]].map(([a, l], i) => f(276, 208, a, l, 42, i % 2 ? Y : D)).join('') + [[34, 82], [17, 104], [0, 118], [-17, 122]].map(([a, l]) => f(274, 208, a, l, 38, L)).join('')
+        + shape('M262,190 C292,160 330,146 372,136 C360,166 330,190 292,214 Z', Y, 7);
+      const flute = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map(i => { const t = (i - 5) / 5; return `<path d="M${250 + t * 164 - 9},20 L${250 + t * 130 - 7},96 H${250 + t * 130 + 7} L${250 + t * 164 + 9},20 Z" fill="${i % 2 ? Rd : Y}"/>`; }).join('');
+      return clip('eg72', P, `<rect width="500" height="500" fill="${Rd}"/><rect y="214" width="500" height="146" fill="${W}"/><rect y="360" width="500" height="152" fill="${K}"/><rect width="500" height="98" fill="${K}"/>${flute}<rect y="94" width="500" height="14" fill="${Y}" stroke="${K}" stroke-width="7"/>`)
+        + line('M83,464 L93,374 M417,464 L407,374 M83,464 H417', Y, 6)
+        + [[112, 50], [68, 50], [90, 56]].map(([a, l]) => f(250, 270, a, l, 34, D).replace('data-edge="" ', '')).join('')
+        + `<g transform="translate(500 0) scale(-1 1)">${wing}</g>` + wing
+        + bat(120, 332, 88, 264, false)
+        + body([['M246,116 C270,114 284,134 282,160 C300,180 306,214 296,246 C288,274 270,290 250,294 C230,290 212,274 204,246 C194,214 200,184 216,164 C210,140 220,118 246,116 Z'], ['M228,276 L218,312', 24], ['M272,276 L282,312', 24]], Y, 14)
+        + line('M226,196 q12,11 24,0 q12,11 24,0 M216,220 q11,11 22,0 q12,11 24,0 q11,11 22,0 M228,244 q11,11 22,0 q11,11 22,0', D, 6)
+        + shape('M220,134 C202,130 188,140 190,164 C197,156 206,157 219,157 Z', '#5B4410', 7) + line('M216,127 L244,134', K, 8) + `<circle cx="238" cy="144" r="6.5" fill="${K}"/>` + line('M240,152 C240,164 236,170 230,176', K, 6)
+        + body([['M204,334 L208,318 M218,338 L218,316 M232,334 L228,318', 10], ['M268,334 L272,318 M282,338 L282,316 M296,334 L292,318', 10]], L, 9)
+        + word('مصر', 174, 432, 72, 122, Y, []) + word('EGYPT', 320, 436, 43, 132, W, []); } };
+
   return out;
 };
