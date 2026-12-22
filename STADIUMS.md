@@ -8,7 +8,7 @@ Enter each change in OOTP (the autopilot does it from `autopilot/offseason.json`
 
 Club legends go with the club: each park holds the club's Hall of Fame gallery and statues (`hof.js`), which move to a new park when it opens; `autopilot/offseason.json` lists them as `legends` on each new park. When naming a future park or part of one, a club legend already in its hall is a good name.
 
-Club kinds: 28 lifers, 110 traditional, 56 movers.
+Club kinds: 30 lifers, 110 traditional, 56 movers.
 
 | Season | Club | Change | Park | Capacity | Notes |
 |---|---|---|---|---|---|
@@ -1070,12 +1070,14 @@ Club kinds: 28 lifers, 110 traditional, 56 movers.
 | 1980 | Suva Iguanas | New ballpark | Laucala Bay Park | 24,000 | the park the club joined the league with |
 | 1981 | Belo Horizonte Mineiros | Expansion | Mineirão | 40,300 | extra seats along the foul lines |
 | 1981 | Portland Beavers | Expansion | Willamette Heights Park | 37,900 | a second deck over the grandstand |
+| 1982 | Daegu Thunder | New ballpark | Duryu Yagujang | 26,000 | the park the club joined the league with |
 | 1982 | Hagåtña Coconut Crabs | Expansion | Paseo Field | 31,100 | a second deck over the grandstand |
 | 1982 | Hiroshima Carp | Expansion | Hiroshima Shimin Kyujo | 43,400 | a second deck over the grandstand |
 | 1982 | London Ravens | Expansion | Mile End Park | 39,400 | an expanded upper deck |
 | 1982 | Richmond Flying Squirrels | New ballpark | Haxall Field | 39,000 | a new home downtown, on the canal where the Haxall flour mills stood |
 | 1982 | Rosario Canallas | Expansion | Estadio Municipal de Rosario | 40,900 | an expanded upper deck |
 | 1982 | Shizuoka Fujiyamas | Expansion | Sunpu Field | 38,200 | extra seats along the foul lines |
+| 1982 | Toledo Mud Hens | New ballpark | Fort Industry Park | 28,000 | the park the club joined the league with |
 | 1984 | Buenos Aires Gauchos | New ballpark | Estadio del Retiro | 40,200 | a new home by the Retiro railway stations, near the port |
 | 1984 | Tehran Simurghs | Renovation | Amjadieh Ground | 37,400 | rebuilt in place, same name |
 | 1984 | Wellington Gales | Expansion | Kilbirnie Park | 35,200 | extra seats along the foul lines |

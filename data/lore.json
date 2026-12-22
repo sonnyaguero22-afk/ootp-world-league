@@ -1116,5 +1116,17 @@
  {"y":1981,"t":77,"c":"mound","n":2,"i":0,"from":1979,"text":"The league fined [t77] and sent the groundskeeper a ruler."},
  {"y":1981,"t":44,"c":"build","n":1,"i":0,"from":1980,"text":"The league asked [t44] for the other bids on the press box. There had not been any."},
  {"y":1981,"v":1984,"text":"Japan said it would not play in Baltimore. India said it was thinking about it. Cuba said it had been against Baltimore since the vote, and would certainly be going. Baltimore put up a sign at the airport that read \"Welcome, Tokyo\", which was taken two ways."}
+],
+"1982": [
+ {"y":1982,"r":"I-35 rivalry","p":"2-42","k":"ban","i":0,"x":2,"len":1,"text":"After the fighting of May 30, [y1981], the league barred travelling supporters from this fixture for one season."},
+ {"y":1982,"r":"Clásico Nacional","p":"27-44","k":"show","i":7,"x":44,"text":"A postcard of the silver trumpet on a beach arrived at [s27] offices. The message was that it was happy where it was."},
+ {"y":1982,"r":"Clásico del Caribe","p":"7-19","k":"broken","i":4,"x":19,"d":"09-09","text":"A drum went missing during the September 9 game, and the truce went with it, 31 years old."},
+ {"y":1982,"r":"Clásico venezolano","p":"16-46","k":"broken","i":2,"x":46,"d":"08-22","text":"The truce of [y1977] ended on August 22, over a seat. 18 people were hurt."},
+ {"y":1982,"r":"Der Klassiker","p":"75-88","k":"rout","i":1,"x":88,"d":"05-15","text":"[T88] won 12–2 on May 15, and their supporters have brought the score to every meeting since, on a bedsheet."},
+ {"y":1982,"r":"Peninsula rivalry","p":"57-90","k":"state-won","i":2,"x":57,"d":"07-20","text":"Pyongyang beat Seoul 4–3 on July 20. The film of it opened in every theater in the North the next week, and ran all year."},
+ {"y":1982,"r":"Emirates derby","p":"71-82","k":"home","i":0,"x":71,"text":"The coffee pot came home three years after it was taken. Two of [g82] had joined the other side, paid their dues for a season, and walked out with it under a coat."},
+ {"y":1982,"r":"Volcano rivalry","p":"44-513","k":"mock","i":4,"x":513,"d":"05-16","text":"[G513] passed a hat round for [t44] on May 16, for legal fees, after the press box scandal of [y1980]. It was delivered to the dugout."},
+ {"y":1982,"t":44,"c":"build","n":2,"i":0,"from":1980,"text":"The director resigned, to spend more time with his building interests. [T44] paid a fine."},
+ {"y":1982,"v":1984,"text":"The painting and rewiring of Druid Hill Field for the Classic went to the builder from the letter. The committee said he had made the lowest bid. It was also the highest. It was the only one. The second inquiry reported that it could not say who had been promised what, because the page was missing."}
 ]
 }
