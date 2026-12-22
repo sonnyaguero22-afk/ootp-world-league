@@ -82,7 +82,7 @@ table.linescore td.n,table.linescore th{min-width:22px;text-align:center}.cols.b
 .sw{display:inline-block;width:18px;height:18px;border:1px solid var(--line);vertical-align:middle;margin-right:4px}
 .crest{display:inline-flex;flex-direction:column;align-items:center;gap:2px}.stars{color:var(--gold);letter-spacing:2px;line-height:1}.dstars{color:var(--silver);letter-spacing:1px;line-height:1}
 .crest.arc{display:inline-block;line-height:0}.crest.arc>div{position:relative}.arc i{position:absolute;background:currentColor;clip-path:polygon(50% 2%,61.2% 36.6%,97.6% 36.6%,68.1% 57.9%,79.4% 92.5%,50% 71.1%,20.6% 92.5%,31.9% 57.9%,2.4% 36.6%,38.8% 36.6%)}
-.muted{color:var(--muted)}.gold{color:var(--gold)}
+.lore{list-style:none;padding:0;margin:8px 0 12px}.lore li{border-left:3px solid var(--line);padding:3px 0 7px 12px}.lore li.big{border-left-color:var(--gold);background:var(--soft);padding:8px 12px;margin:4px 0}.muted{color:var(--muted)}.gold{color:var(--gold)}
 .box{border:1px solid var(--line);background:var(--soft);padding:10px 14px;margin:10px 0}
 .mp{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 .mp .box h2{margin-top:0;font-size:19px}
@@ -557,7 +557,7 @@ function season(y) {
   const nav = `<p class="muted">${idx > 0 ? `← <a href="#season-${YEARS[idx - 1]}">${YEARS[idx - 1]} season</a>` : ''}${idx < YEARS.length - 1 ? ` · <a href="#season-${YEARS[idx + 1]}">${YEARS[idx + 1]} season</a> →` : ''}</p>`;
   page(`${y} ${D.league.name} season`, `From the ${LG} encyclopedia`, ib + `<p class="lede">${lede}</p>` + nav + worldBox(y)
     + toc([['sl', 'Storylines'], ['st', 'Standings'], ['wc', 'Wild card races'], s.inter?.pairs && ['il', 'Interleague play'], ['ps', 'Postseason'], ['aw', 'Awards'], ['ld', 'League leaders'], ['tr', 'Trades'], Object.entries(D.died || {}).some(([id, d]) => +d.slice(0, 4) === y && notableDead(id)) && ['de', 'Deaths']].filter(Boolean))
-    + h2('sl', 'Storylines') + seasonStories(y) + `<p class="muted" style="font-size:12.5px"><a href="#storylines">All-time storylines</a></p>` + incSeason(y)
+    + h2('sl', 'Storylines') + seasonStories(y) + `<p class="muted" style="font-size:12.5px"><a href="#storylines">All-time storylines</a></p>` + loreSeason(y) + incSeason(y)
     + h2('st', 'Standings') + standings(y)
     + h2('wc', 'Wild card races') + wildCards(y)
     + (s.inter?.pairs ? h2('il', 'Interleague play') + interPlay(y) : '')
@@ -644,7 +644,7 @@ function team(id) {
     + (RIVALRIES.some(q => q.a === +id || q.b === +id) ? h2('rv', 'Rivalries') + `<ul>${RIVALRIES.filter(q => q.a === +id || q.b === +id).map(q => `<li><a href="#rivalry-${q.slug}">${esc(q.name)}</a> with the ${tLink(q.a === +id ? q.b : q.a)}</li>`).join('')}</ul>` : '')
     + (about ? h2('lg', logoEras(id).length > 1 ? 'Logo history' : 'Logo') + logoEras(id).slice().reverse().map(([yr, f, back], i, arr) => { const from = yr || (ys[0] || FIRST), to = i ? arr[i - 1][0] - 1 : null; return `<div class="logobox"><img src="${logoSrc(f, 220)}" width="${i ? 150 : 220}" height="${i ? 150 : 220}" alt="${esc(t.city)} ${esc(t.nick)} logo, ${from}"><div><p><b>${from}–${to ?? 'present'}</b>${back !== null && back !== undefined ? ` <span class="muted">(a return to the ${back || 'original'} logo)</span>` : ''}</p><p>${esc(D.logoAbout[f] || '')}</p><p>${(D.logoColors[f] || []).map(c => `<span class="sw" style="background:${c}"></span>`).join('')}</p></div></div>`; }).join('') + `<p class="muted" style="font-size:13px"><a href="#logos">All team logos</a>${rebrandYears(id).some(y => y > LAST) ? '. Clubs redraw their marks now and then, as real clubs do; some keep one for a century' : ''}.</p>`
       + (altMarks(id).length ? `<h3>Alternate marks</h3><div class="lgrid">${altMarks(id).slice().reverse().map(([yr, f, kept]) => `<div class="lcard"><img src="${logoSrc(f, 120)}" ${IMG} width="120" height="120" alt=""><b>Since ${yr}</b>${kept ? '<i>The old logo, kept as an alternate</i>' : ''}<span>${esc(D.logoAbout[f] || '')}</span></div>`).join('')}</div>` : '') : '')
-    + (feudsOf(id) ? h2('bb', 'Bad blood') + `<p>The clubs they have most reason to resent, or be resented by. <a href="#feuds">All feuds</a>.</p>` + feudsOf(id) : '')
+    + fansOf(id) + (feudsOf(id) ? h2('bb', 'Bad blood') + `<p>The clubs they have most reason to resent, or be resented by. <a href="#feuds">All feuds</a>.</p>` + feudsOf(id) : '')
     + h2('sa', 'See also') + `<ul><li><a href="#season-${LAST}">${LAST} ${LG} season</a></li><li>${dLink(t.sub, t.div, 18)} Division</li><li><a href="#map-${id}">The ${esc(t.nick)}' territory on the ${LG} map</a></li><li><a href="#money-${id}">${esc(t.nick)} finances</a></li>${DERBY_NATIONS.includes(t.nation) ? `<li>${derbyLink(t.nation)}</li>` : ''}<li><a href="#teams">List of ${LG} teams</a></li></ul>`);
 }
 
@@ -1069,7 +1069,7 @@ function clVote(y) {
   return `<p>${esc(v.city)}, ${nLink(v.nation)}, was chosen in ${D.seasons[v.decided] ? yLink(v.decided) : v.decided}, winning ${last[v.nation]} of ${v.voters} votes ${v.rounds.length > 1 ? `in the ${ORDW(v.rounds.length)} round` : 'in the only round'}. ${open.length ? `${list(open)} could not bid, having hosted ${open.length > 1 ? 'the last two Classics' : 'one of the last two Classics'}.` : ''}</p>`
     + table(['Bid', 'Region', 'Main ballpark', 'Seats', 'Score', ...v.rounds.map((_, i) => `Round ${i + 1}`)], v.bids.slice().sort((a, b) => v.rounds.filter(r => b.nation in r).length - v.rounds.filter(r => a.nation in r).length || (last[b.nation] || 0) - (last[a.nation] || 0)).map(b => tr([`${esc(b.city)}, ${nLink(b.nation)}`, esc(b.conf), esc(b.park), [b.cap.toLocaleString()], [b.score], ...v.rounds.map(r => [r[b.nation] ?? '—'])], b.nation === v.nation ? 'champ' : '')))
     + '<p class="muted" style="font-size:12.5px">Score: the bid out of 100, for its ballpark, its clubs, how long the country and its region have waited, and its past Classics.</p>'
-    + (talk.length ? `<h4>Talking points</h4><ul>${talk.map(x => `<li>${x}</li>`).join('')}</ul>` : '')
+    + (talk.length ? `<h4>Talking points</h4><ul>${talk.map(x => `<li>${x}</li>`).join('')}</ul>` : '') + loreVote(y)
     + (v.ballots ? `<details class="game"><summary>How every country voted</summary>${table(['Country', ...v.rounds.map((_, i) => `Round ${i + 1}`)], Object.entries(v.ballots).sort((a, b) => nm(a[0]).localeCompare(nm(b[0]))).map(([k, b]) => tr([nLink(k), ...b.map(x => esc(city[x]))])))}</details>` : '');
 }
 function classic(y) {
@@ -1366,7 +1366,7 @@ function rivalry(slug) {
   const ha = higher.filter(h => h === a).length, hb = higher.filter(h => h === b).length;
   const lead = wa === wb ? `the series is level at ${wa}–${wb}` : `the ${tLink(wa > wb ? a : b)} lead ${Math.max(wa, wb)}–${Math.min(wa, wb)}`;
   const shared = Object.keys(P).filter(pid => { const ts = new Set([...(D.bat[pid] || []).filter(q => q[B.lv] === 1).map(q => q[B.t]), ...(D.pit[pid] || []).filter(q => q[Q.lv] === 1).map(q => q[Q.t])]); return ts.has(a) && ts.has(b); });
-  const lede = `The <b>${esc(r.name)}</b> is the rivalry between the ${tLink(a)} and the ${tLink(b)} of the ${esc(D.league.name)}. ${r.why ? esc(r.why) + ' ' : ''}`
+  const lede = `${/^(El|O|Le|Der) /.test(r.name) ? '' : 'The '}<b>${esc(r.name)}</b> is the rivalry between the ${tLink(a)} and the ${tLink(b)} of the ${esc(D.league.name)}. ${r.why ? esc(r.why) + ' ' : ''}`
     + (years.length ? `In regular-season games since ${years[0]}, ${lead}. ` : '')
     + (ms.length ? `They have met ${plural(ms.length, 'time')} in the postseason, the ${tLink(a)} winning ${ma} of those series and the ${tLink(b)} ${ms.length - ma}. ` : 'They have not yet met in the postseason. ')
     + (ta === tb ? (ta ? `Both clubs have won ${plural(ta, 'championship')}` : 'Neither club has won a championship yet') : `The ${esc(T[ta > tb ? a : b].nick)} have won ${plural(Math.max(ta, tb), 'championship')} to the ${esc(T[ta > tb ? b : a].nick)}'s ${num(Math.min(ta, tb))}`) + `; the ${esc(T[a].nick)} finished ahead in the standings in ${ha} of the ${both.length} seasons they have both played, the ${esc(T[b].nick)} in ${hb}.`;
@@ -1378,6 +1378,7 @@ function rivalry(slug) {
   }));
   const mt = ms.length ? table(['Season', 'Round', 'Winner', 'Result'], ms.slice().reverse().map(q => tr([`<a href="#season-${q.y}">${q.y}</a>`, esc(q.round), tLink(q.w, q.y), `${Math.max(q.ra, q.rb)}–${Math.min(q.ra, q.rb)}`]))) : '<p>None yet.</p>';
   page(esc(r.name), `${esc(T[a].city)} ${esc(T[a].nick)} vs. ${esc(T[b].city)} ${esc(T[b].nick)}`, head + `<p class="lede">${lede}</p>`
+    + (r.slug ? loreStory(r) : '')
     + (feuds()[slug] ? h2('bb', 'Bad blood') + feudItems(feuds()[slug], 12) + '<p class="muted" style="font-size:12.5px"><a href="#feuds">The league\'s worst feuds</a></p>' : '')
     + toc([['ss', 'Season by season'], ['pm', 'Postseason meetings'], ['pb', 'Played for both']])
     + h2('ss', 'Season by season') + seasonsT + `<p class="muted" style="font-size:12.5px">Head-to-head records are kept from ${D.gameYears[0] || 'the next season'} on; a dash means the clubs did not meet that season. ★ won the championship.</p>`
@@ -1438,11 +1439,68 @@ const incSeason = y => (INC[y] || []).length ? h2('tb', 'Fights and scandals') +
 function incidentsPage() {
   const all = Object.values(INC).flat().filter(e => e.y <= LAST).sort((a, b) => b.y - a.y), dead = all.filter(e => e.k === 'deaths'), n = {}, bump = t => { n[t] = (n[t] || 0) + 1; };
   all.forEach(e => { if (e.k === 'brawl') { bump(e.away); bump(e.home); } });
-  page('Fights and scandals', `The ${LG}'s dark side`, `<p class="lede">The brawls, crowd trouble and scandals of the ${esc(D.league.name)}. ${INC_NOTE} For grievances taken straight from the results, see <a href="#feuds">Bad blood</a>.</p>`
+  page('Fights and scandals', `The ${LG}'s dark side`, `<p class="lede">The brawls, crowd trouble and scandals of the ${esc(D.league.name)}. ${INC_NOTE} For grievances taken straight from the results, see <a href="#feuds">Bad blood</a>; the longer stories are with each <a href="#rivalries">rivalry</a>.</p>`
     + (dead.length ? h2('rm', 'In memory') + `<p>${cap(num(sum(dead, e => e.n)))} supporters have died at or around games since ${FIRST}.</p><ul>${dead.slice().reverse().map(e => `<li>${incText(e)}</li>`).join('')}</ul>` : '')
     + h2('br', 'Most brawls') + table(['Club', 'Brawls'], Object.entries(n).sort((a, b) => b[1] - a[1]).slice(0, 10).map(([t, k]) => tr([tLink(t), [k]])))
+    + (loreCases().length ? h2('cc', 'Corruption') + `<ul>${loreCases().map(caseHtml).join('')}</ul>` : '')
     + h2('al', 'Season by season') + table(['Season', 'Kind', 'What happened'], all.filter(e => e.k !== 'deaths').map(e => tr([yLink(e.y), INC_KIND[e.k], incText(e)]))));
 }
+// ---------- the running stories (lore.js): rivalry chapters, corruption cases, the row after a Classic vote ----------
+const LORE = Object.fromEntries(Object.entries(D.lore || {}).filter(([y]) => +y <= LAST)), LORE_ALL = Object.values(LORE).flat(), FANS = D.supporters || {};
+const LORE_NOTE = 'The site invents these stories, as it does fights and lifespans. The games, dates and scores in them are real, and they change no result.';
+const fanName = (id, start) => { const n = FANS[id]?.[0] || ''; return start ? n : n.replace(/^The /, 'the '); };
+const fanLink = (id, start) => `<a href="#supporters-${id}">${esc(fanName(id, start))}</a>`;
+// [t8] and its like become links: nicknames beside a rival, full names where the club stands alone.
+function loreText(e) {
+  const y = e.y, nm = id => { const f = tName(id, y), c = T[id].nick; return e.r && f.endsWith(' ' + c) ? c : f; };
+  return esc(e.text).replace(/\[([tTsSgGny])(\d+)\]/g, (all, k, id) => k === 'y' ? yLink(+id) : k === 'n' ? esc(fanName(id, 1).replace(/^The /, '')) : k === 'g' || k === 'G' ? fanLink(id, k === 'G') : T[id] ? `${k === 'T' || k === 'S' ? 'The' : 'the'} <a href="#team-${id}-${y}">${esc(nm(id))}</a>${k === 's' || k === 'S' ? (/s$/i.test(nm(id)) ? '\u2019' : '\u2019s') : ''}` : all);
+}
+const loreRiv = {}; LORE_ALL.forEach(e => { if (e.r) (loreRiv[e.p] ||= []).push(e); });
+const loreHead = e => e.title ? `<b>${esc(e.title)}.</b> ` : '';
+const loreList = l => `<ul class="lore">${l.map(e => `<li${e.k === 'moment' ? ' class="big"' : ''}><b>${yLink(e.y)}</b> ${loreHead(e)}${loreText(e)}</li>`).join('')}</ul>`;
+// Who has the object now, and whether the two sides are speaking.
+function loreNow(r) {
+  const l = loreRiv[r.slug] || [], rel = (D.relics || {})[r.name]; if (!l.length || !rel) return '';
+  const lastOf = (...k) => l.filter(e => k.includes(e.k)).slice(-1)[0], own = rel[1] === 'a' ? r.a : r.b, t = lastOf('steal', 'home'), out = [], who = id => `the <a href="#team-${id}">${esc(T[id].nick)}</a>`;
+  if (l.some(e => e.k === 'moment')) out.push(t && t.k === 'steal' ? `${esc(cap(rel[0]))} belongs to ${who(own)} and has been in ${esc(T[t.x].city)} since ${t.y}.` : `${esc(cap(rel[0]))} is at home with ${who(own)}${t ? `, back since ${t.y}` : ''}.`);
+  const b = lastOf('ban', 'back'); if (b && b.k === 'ban' && b.y + b.len > LAST) out.push('Travelling supporters are barred.');
+  const d = lastOf('board', 'dinner'); if (d && d.k === 'board') out.push(`The boards have not been on good terms since ${l.filter(e => e.k === 'board' && !l.some(x => x.k === 'dinner' && x.y >= e.y))[0].y}.`);
+  const p = lastOf('truce', 'remember', 'broken'); if (p && p.k !== 'broken') out.push(`The supporters' truce of ${p.y} still holds.`);
+  return out.length ? `<p><b>As things stand.</b> ${out.join(' ')}</p>` : '';
+}
+const loreStory = r => (loreRiv[r.slug] || []).length ? h2('st', 'The story') + loreNow(r) + loreList(loreRiv[r.slug]) + `<p class="muted" style="font-size:12.5px">${LORE_NOTE}</p>` : '';
+// Corruption cases, each told from the charge to the end.
+const loreCases = (id = 0) => { const m = {}; LORE_ALL.forEach(e => { if (e.c && (!id || e.t === +id)) (m[`${e.t}-${e.from}`] ||= []).push(e); }); return Object.values(m).filter(l => l[0].n === 0).sort((a, b) => b[0].y - a[0].y); };
+const CASE_NAME = { build: 'The press box', gamble: 'The gamblers', tickets: 'The missing tickets', mound: 'The mound', ice: 'The icebox', ghosts: 'The ghost staff', trip: 'The scouting trip', ages: 'The birth certificates', watches: 'The gold watches', land: 'The land deal', crowd: 'The attendance' };
+const caseHtml = l => `<li><b>${CASE_NAME[l[0].c]}, ${esc(tName(l[0].t, l[0].y))}, ${l[0].y}.</b> ${l.map(e => `${e.n ? `(${yLink(e.y)}) ` : ''}${loreText(e)}`).join(' ')}</li>`;
+const loreVote = y => { const l = LORE_ALL.filter(e => e.v === +y); return l.length ? `<h4>The row over the vote</h4>${loreList(l)}<p class="muted" style="font-size:12.5px">The site's own lore.</p>` : ''; };
+const loreSeason = y => { const l = LORE[y] || [], riv = l.filter(e => e.r), rest = l.filter(e => !e.r);
+  return (riv.length ? h2('rl', 'Rivalries') + `<ul>${riv.map(e => `<li><a href="#rivalry-${e.p}">${esc(e.r)}</a>: ${loreHead(e)}${loreText(e)}</li>`).join('')}</ul>` : '') + (rest.length ? h2('co', 'Corruption') + `<ul>${rest.map(e => `<li>${e.v ? `<a href="#classic">${e.v} Classic</a>: ` : ''}${loreText(e)}</li>`).join('')}</ul>` : '') + (l.length ? `<p class="muted" style="font-size:12.5px">${LORE_NOTE} See the <a href="#rivalries">rivalries</a>, the <a href="#supporters">supporters' groups</a> and <a href="#incidents">every scandal</a>.</p>` : ''); };
+// Stories a club's supporters' group appears in by name.
+const fanStories = id => LORE_ALL.filter(e => new RegExp(`\\[[gGn]${id}\\]`).test(e.text));
+const FAN_KIND = { u: 'Ultras', s: 'Run by the state' };
+function fansOf(id) {
+  const f = FANS[id], cs = loreCases(id), near = LORE_ALL.filter(e => e.r && e.p.split('-').includes(String(id))).slice(-5).reverse();
+  if (!f || f[1] > LAST) return cs.length ? h2('fs', 'In the dock') + `<ul>${cs.map(caseHtml).join('')}</ul>` : '';
+  return h2('fs', 'Supporters') + `<p>The club's supporters' group is <b>${fanLink(id, 1)}</b>, founded in ${f[1]}${f[3] ? ` (${FAN_KIND[f[3]].toLowerCase()})` : ''}. ${esc(f[2])}</p>`
+    + (near.length ? `<h3>Lately, with the rivals</h3><ul>${near.map(e => `<li><b>${yLink(e.y)}</b>, <a href="#rivalry-${e.p}">${esc(e.r)}</a>: ${loreText(e)}</li>`).join('')}</ul>` : '')
+    + (cs.length ? `<h3>In the dock</h3><ul>${cs.map(caseHtml).join('')}</ul>` : '') + `<p class="muted" style="font-size:12.5px">${LORE_NOTE}</p>`;
+}
+function supportersIndex() {
+  const l = Object.entries(FANS).filter(([id, f]) => T[id] && f[1] <= LAST).map(([id, f]) => [id, f, fanStories(id).length]), u = l.filter(([, f]) => f[3] === 'u'), top = l.slice().sort((a, b) => b[2] - a[2]).slice(0, 10).filter(x => x[2]);
+  page("Supporters' groups", `${l.length} groups`, `<p class="lede">The people in the loud part of the stand. ${cap(num(l.length))} clubs have an organized supporters' group; ${num(u.length)} of them are ultras, who sing for nine innings and fight for some of them. ${LORE_NOTE}</p>`
+    + h2('tp', 'Most talked about') + table(['Group', 'Club', 'Stories'], top.map(([id, f, n]) => tr([fanLink(id, 1), tLink(id), [n]])))
+    + h2('al', 'Every group') + table(['Group', 'Club', 'Since', 'What they do'], l.sort((a, b) => a[1][1] - b[1][1]).map(([id, f]) => tr([fanLink(id, 1) + (f[3] ? ` <span class="muted">${FAN_KIND[f[3]].toLowerCase()}</span>` : ''), tLink(id), [f[1]], esc(f[2])]))));
+}
+function supportersPage(id) {
+  const f = FANS[id]; if (!f || !T[id] || f[1] > LAST) return notFound();
+  const l = fanStories(id), rv = RIVALRIES.filter(r => r.a === +id || r.b === +id);
+  page(esc(f[0]), `Supporters of the ${esc(tName(id))}`, `<div style="float:right;margin:0 0 12px 16px">${crest(id, 120)}</div><p class="lede"><b>${esc(f[0])}</b> ${/^(The|Los|Las|Les|Die|I|Os|De) /.test(f[0]) ? 'are' : 'is'} the supporters' group of the ${tLink(id)}, founded in ${f[1]}. ${f[3] === 'u' ? 'They are ultras. ' : f[3] === 's' ? 'It is run by the state. ' : ''}${esc(f[2])}</p>`
+    + (l.length ? h2('st', 'Stories') + loreListR(l) : '<p>They have stayed out of trouble so far.</p>')
+    + (rv.length ? h2('rv', 'Rivals') + `<ul>${rv.map(r => { const o = r.a === +id ? r.b : r.a; return `<li><a href="#rivalry-${r.slug}">${esc(r.name)}</a>, with the ${tLink(o)}${FANS[o] && FANS[o][1] <= LAST ? ` and ${fanLink(o)}` : ''}</li>`; }).join('')}</ul>` : '')
+    + `<p class="muted" style="font-size:12.5px">${LORE_NOTE} <a href="#supporters">Every group</a>.</p>`);
+}
+const loreListR = l => `<ul class="lore">${l.map(e => `<li><b>${yLink(e.y)}</b> <a href="#rivalry-${e.p}">${esc(e.r)}</a>: ${loreText(e)}</li>`).join('')}</ul>`;
 const feudList = () => Object.values(feuds()).filter(o => o.kinds > 1 && o.items.length > 2).sort((x, z) => z.pts - x.pts);
 const feudItems = (o, n = 6) => `<ul>${o.items.slice(0, n).sort((x, z) => x.y - z.y).map(i => `<li>${i.html}</li>`).join('')}</ul>`;
 const wsHref = y => `<a href="#ws-${y}">${y}</a>`;
@@ -1457,7 +1515,7 @@ function feudsPage() {
     + l.map((o, i) => { const r = rivalryOf(o.a, o.b); return `<h2 id="f${i}">${i + 1}. ${esc(nick(o.a))} vs. ${esc(nick(o.b))}</h2><p>${tLink(o.a)} and ${tLink(o.b)}${r ? `, the <a href="#rivalry-${o.k}">${esc(r.name)}</a>` : ` · <a href="#rivalry-${o.k}">their whole history</a>`}</p>${feudItems(o)}`; }).join(''));
 }
 function rivalriesIndex() {
-  const row = r => { const by = h2hBy(r.a, r.b), ys = Object.keys(by); const wa = sum(ys, y => by[y][0]), wb = sum(ys, y => by[y][1]); const ms = meetings(r.a, r.b); return tr([`<a href="#rivalry-${r.slug}">${esc(r.name)}</a>`, tLink(r.a), tLink(r.b), [`${wa}–${wb}`], [ms.length]]); };
+  const row = r => { const by = h2hBy(r.a, r.b), ys = Object.keys(by); const wa = sum(ys, y => by[y][0]), wb = sum(ys, y => by[y][1]); const ms = meetings(r.a, r.b); return tr([`<a href="#rivalry-${r.slug}">${esc(r.name)}</a>`, tLink(r.a), tLink(r.b), (m => m ? `${esc(m.title)}, ${yLink(m.y)}` : '')((loreRiv[r.slug] || []).find(e => e.k === 'moment')), [`${wa}–${wb}`], [ms.length]]); };
   // The pairs that have met most often in the postseason, named rivalry or not.
   const pairs = {};
   Object.values(D.playoffs).forEach(p => p.series.forEach(s => { if (s.t0 && s.t1) { const k = `${Math.min(s.t0, s.t1)}-${Math.max(s.t0, s.t1)}`; pairs[k] = (pairs[k] || 0) + 1; } }));
@@ -1470,8 +1528,8 @@ function rivalriesIndex() {
     return tr([`<a href="#rivalry-${k}">${named ? esc(named.name) : `${esc(T[a]?.nick || '')} vs. ${esc(T[b]?.nick || '')}`}</a>`, tLink(a), tLink(b), [n], [`${wa}–${n - wa}`], [finals || ''], last ? `${last.y}, ${esc(last.round)}: ${tLink(last.w, last.y, true)}` : '']);
   };
   page(`${LG} rivalries`, `${RIVALRIES.length} rivalries`, `<p class="lede">The great rivalries of the ${esc(D.league.name)}: division rivals, cities and nations with a rivalry of their own, and the clubs that keep meeting in October. Records are regular-season head to head${D.gameYears.length ? ` since ${D.gameYears[0]}` : ''}, and postseason series in every season.</p>`
-    + h2('rv', 'Rivalries') + table(['Rivalry', 'Club', 'Club', 'Head to head', 'Postseason meetings'], RIVALRIES.map(row))
-    + `<p>Countries with several clubs also play a <a href="#derbies">national derby</a>. For the grudges, see <a href="#feuds">Bad blood</a>; for the brawls, <a href="#incidents">Fights and scandals</a>.</p>`
+    + h2('rv', 'Rivalries') + table(['Rivalry', 'Club', 'Club', 'Its moment', 'Head to head', 'Postseason meetings'], RIVALRIES.map(row))
+    + `<p>Countries with several clubs also play a <a href="#derbies">national derby</a>. For the grudges, see <a href="#feuds">Bad blood</a>; for the brawls, <a href="#incidents">Fights and scandals</a>; for the people in the stands, the <a href="#supporters">supporters' groups</a>.</p>`
     + h2('up', 'Rivalries on the rise') + `<p>Pairs with no name yet whose results are making them rivals: postseason series, and division races between the top two decided by three games or fewer. Recent ones count most, and the list changes every season.</p>`
     + table(['Rivalry', 'Club', 'Club', 'Postseason series', 'Close division races', 'Heat'], risingRivalries().map(o => { const [a, b] = o.k.split('-').map(Number); return tr([`<a href="#rivalry-${o.k}">${esc(T[a].nick)} vs. ${esc(T[b].nick)}</a>`, tLink(a), tLink(b), o.po.map(y => yLink(y)).join(', ') || '—', o.race.map(y => yLink(y)).join(', ') || '—', [o.heat.toFixed(1)]]); }))
     + h2('pp', 'Postseason rivalries') + `<p>Clubs that have met more than once in the postseason, by number of series.</p>` + (top.length ? table(['Rivalry', 'Club', 'Club', 'Series', 'Won–lost', 'Finals', 'Last meeting'], top.map(prow)) : '<p>No pair has met twice yet.</p>'));
@@ -2886,7 +2944,7 @@ function route() {
   const h = location.hash.slice(1) || 'home';
   const [k, ...rest] = h.split('-'), v = rest.join('-');
   try {
-    ({ home, seasons: seasonsIndex, teams: teamsIndex, logos: logosIndex, rivalries: rivalriesIndex, feuds: feudsPage, incidents: incidentsPage, divisions: () => divisionsIndex(), managers: managersIndex, hof: hofIndex, clubhof: clubHofIndex, nations: nationsIndex, derbies: derbiesIndex, watch: watchIndex, families: familiesIndex, custom: customIndex, storylines, timeline, map: () => worldMap(), allstar: allStarIndex, ws: wsIndex, classic: classicIndex, money: moneyIndex, parks: parksIndex, players: playersIndex, awards: awardsIndex, champions, records }[h] || (() => {
+    ({ home, seasons: seasonsIndex, teams: teamsIndex, logos: logosIndex, rivalries: rivalriesIndex, feuds: feudsPage, incidents: incidentsPage, supporters: supportersIndex, divisions: () => divisionsIndex(), managers: managersIndex, hof: hofIndex, clubhof: clubHofIndex, nations: nationsIndex, derbies: derbiesIndex, watch: watchIndex, families: familiesIndex, custom: customIndex, storylines, timeline, map: () => worldMap(), allstar: allStarIndex, ws: wsIndex, classic: classicIndex, money: moneyIndex, parks: parksIndex, players: playersIndex, awards: awardsIndex, champions, records }[h] || (() => {
       if (k === 'season') return season(+v);
       if (k === 'team' && v.endsWith('-logo')) { team(v.slice(0, -5)); const el = document.getElementById('lg'); if (el) el.scrollIntoView(); return; }
       if (k === 'team' && /^\d+-\d{4}$/.test(v)) { const [tid, yy] = v.split('-'); return teamSeason(tid, +yy); }
@@ -2895,6 +2953,7 @@ function route() {
       if (k === 'classic') return classic(v);
       if (k === 'nt') return nationalTeam(v);
       if (k === 'rivalry') return rivalry(v);
+      if (k === 'supporters') return supportersPage(v);
       if (k === 'division') return division(v);
       if (k === 'm') return manager(v);
       if (k === 'derby') return derby(v);

@@ -102,6 +102,8 @@ for (const [y, id] of Object.entries(require('./allstar-hosts').planHosts(last +
 // Who hosts the World Baseball Classic: the votes due by now are held here (classic-hosts.js), six years ahead.
 for (const [y, [city, nation]] of Object.entries(require('./classic-hosts').classicHosts(sbl))) if (+y > last) season(y).classic = { city, nation, country: sbl.nations[nation][0] };
 require('./incidents').drawIncidents(sbl);
+// The running stories: rivalries, supporters, corruption cases, the row after a Classic vote (lore.js), after the incidents.
+{ const { missing } = require('./lore').drawLore(sbl); if (missing.length) console.log(`${process.env.GITHUB_ACTIONS ? '::warning::' : ''}Lore still to write (data/supporters.json, data/rivalry-lore.json): ${missing.join(', ')}`); }
 
 const sorted = Object.fromEntries(Object.keys(out).sort().map(y => [y, out[y]]));
 fs.mkdirSync(path.join(__dirname, 'autopilot'), { recursive: true });

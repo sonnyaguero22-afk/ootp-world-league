@@ -116,6 +116,10 @@ delete D.world._how;
 // scores are fetched by the tournament's own page. players: { id: [name, nation, pos, club, batting, pitching] }.
 D.incidents = fs.existsSync(path.join(ROOT, 'data', 'incidents.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'incidents.json'), 'utf8')) : {};
 D.classics = {};
+// The running stories (lore.js), the supporters' groups, and each rivalry's stolen object.
+const loreFile = f => { const p = path.join(ROOT, 'data', f); if (!fs.existsSync(p)) return {}; const x = JSON.parse(fs.readFileSync(p, 'utf8')); delete x._about; return x; };
+D.lore = Object.fromEntries(Object.entries(loreFile('lore.json')).filter(([, l]) => l.length)); D.supporters = loreFile('supporters.json');
+D.relics = Object.fromEntries(Object.entries(loreFile('rivalry-lore.json')).map(([k, v]) => [k, [v.relic, v.own]]));
 D.classicBids = fs.existsSync(path.join(ROOT, 'data', 'classic-bids.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'classic-bids.json'), 'utf8')) : {};
 const hostF = path.join(ROOT, 'data', 'classic-hosts.json'), hosts = fs.existsSync(hostF) ? JSON.parse(fs.readFileSync(hostF, 'utf8')) : {};
 const clDir = path.join(ROOT, 'data', 'classic');

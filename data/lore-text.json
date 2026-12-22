@@ -1,0 +1,580 @@
+{
+ "_about": "Wordings for lore.js, which explains the {marks}. Add more freely at the END of a list: saved seasons keep their text, and new ones draw from the longer list. No names of people, nothing about a real tragedy, no jokes about a death.",
+ "chapters": {
+  "steal": [
+   "{GX^} got hold of {relic} before the {date} game. How they did it has been told eleven ways.",
+   "{relic^} vanished on the morning of {date}. A note in its place said \"Borrowed.\" {GX^} were seen with it that night.",
+   "{relic^} went missing at {park} on {date}, during {W's} {sc} win. It turned up a week later in a photograph, in the arms of {GX}.",
+   "{GO^} counted their things after the {date} game and came up one short. {GX^} had {relic}.",
+   "{GX^} walked out of {park} on {date} with {relic} under a blanket, telling everyone who asked that it was a relative.",
+   "{GX^} came to the {date} game with an empty crate and left with a full one. {relic^} has not been seen in {cityO} since.",
+   "{relic^} was on its way to be repaired when two very helpful men took it off the cart. {GX^} say it was in a terrible state.",
+   "{GX^} staged a fight among themselves at {park} on {date}. While everybody watched, two more of them carried {relic} out by the side gate."
+  ],
+  "show": [
+   "{GH^} brought {relic} to the {date} game and passed it along the stand for nine innings. {W^} won {sc}.",
+   "{relic^} spent the season on tour in {cityH}: a bar window, a barber's, and the front row of a wedding photograph.",
+   "{GO^} offered a reward for {relic}. {GH^} sent back a picture of it and a bill for storage.",
+   "{GH^} came to the {date} game with eleven copies of {relic} and invited {GO} to pick the real one.",
+   "A ransom note for {relic} reached {O} before the {date} game. It asked for an apology in writing.",
+   "{GH^} held a birthday party for {relic} before the {date} game, with a cake.",
+   "{GH^} entered {relic} in a {cityH} museum competition. It came second.",
+   "A postcard of {relic} on a beach arrived at {O's} offices. The message was that it was happy where it was.",
+   "{GH^} let {relic} be seen for one inning on {date}, under guard. {GO^} got within two rows of it."
+  ],
+  "home": [
+   "{relic^} came home {k} after it was taken. Two of {GO} had joined the other side, paid their dues for a season, and walked out with it under a coat.",
+   "{GO^} got {relic} back on {date}, {k} after losing it. They have not said how, and {GH} would rather not.",
+   "{relic^} came back by post, {k} after it was taken, with no letter. It had been polished.",
+   "{GH^} gave {relic} back on {date}, {k} after it was taken, on a cushion. A very old cheese was found inside the wrapping.",
+   "{relic^} was found on second base on the morning of {date}, {k} after it was taken. Nobody has claimed the credit.",
+   "{GO^} bid for {relic} at an auction, {k} after losing it, and paid with a check that came back."
+  ],
+  "clash": [
+   "Supporters fought outside {park} before the {date} game. {n^} people were hurt.",
+   "The two sets of supporters met outside the station nearest {park} on {date}. {n^} people were hurt, and the trains ran late until evening.",
+   "Seats and bottles went back and forth at {park} on {date}, and the umpires took the players off for {mins} minutes. {n^} people were treated. {W^} won {sc}.",
+   "A row in the {date} crowd spread from one section to six. {n^} people were hurt. Each side said the other had started it, and both published a diagram.",
+   "{n^} people were hurt when supporters ran at each other across the parking lots at {park} after the {date} game. {W^} had won {sc}.",
+   "The {date} game started with one stand empty: both sets of supporters were still outside, fighting over who went in first. {n^} people were hurt.",
+   "Fighting broke out in a {cityX} bar the night before the {date} game and was still going at breakfast. {n^} people were hurt."
+  ],
+  "ultras": [
+   "{GX^} came through the turnstiles at {park} on {date} without stopping to pay, and {GY} were waiting. {n^} people were hurt.",
+   "Flares from {GX} set fire to a banner at {park} on {date}. The game stopped for {mins} minutes, and {n} people were treated for burns and smoke. {W^} won {sc}.",
+   "{GX^} and {GY} had agreed a time and a place, an hour before the {date} game and a mile from it. Somebody had told the police as well. {n^} people were hurt.",
+   "{GX^} tried to take the {GY.} banner off the rail on {date}. {n^} people were hurt over eleven yards of cloth.",
+   "Smoke from {GX} covered the infield at {park} on {date}, and under it somebody opened a gate. {n^} people were hurt before the police closed it again.",
+   "{GX^} painted over {GY.} on a wall near {park} the night before the {date} game. {GY^} were waiting for them. {n^} people were hurt.",
+   "{GX^} marched to the {date} game down the middle of the road, 2,000 of them, and {GY} came the other way. {n^} people were hurt where they met.",
+   "{GY^} found their drums cut open before the {date} game. {n^} people were hurt that evening. {GX^} said they had been at the cinema."
+  ],
+  "ban": [
+   "After {ref}, the league barred travelling supporters from this fixture for {k}.",
+   "After {ref}, both clubs stopped selling tickets to anyone with an address in the other's city. It was to last {k}."
+  ],
+  "sneak": [
+   "Travelling supporters were still barred. On {date} about forty of {GX} got into {park} as a wedding party, bride included, and took their coats off in the fourth.",
+   "Travelling supporters were still barred, so thirty of {GX} took jobs as peanut vendors at {park} for {date}. They sold nothing and sang all afternoon.",
+   "Still barred from {park}, {GX} rented every window of the building across the street for the {date} game and sang from there. {W^} won {sc}.",
+   "Travelling supporters were still barred. The marching band at {park} on {date} was larger than usual, and noticeably worse. It was {GX}."
+  ],
+  "back": [
+   "The ban on travelling supporters ended. Several hundred of {GX} went to the {date} game and were walked to their seats by police. Nothing happened, which the papers reported at length.",
+   "Travelling supporters were let back in on {date}. {GX^} had printed tickets for all the games they had missed, and threw them in the air at once."
+  ],
+  "board": [
+   "The two boards had always eaten together before the game. On {date} they did not, and neither would say who had cancelled.",
+   "{X^} told the league that {Y} had flooded the infield before the {date} game. {Y^} said it had rained. It had not.",
+   "{X^} accused {Y} of tapping up a prospect. {Y^} denied everything, and signed a different one of theirs.",
+   "{X^} sent {Y} a bill for {n} broken seats. It was paid in small coins, delivered by the sack.",
+   "{X^} put the visiting directors behind a pillar for the {date} game. {Y^} have since had a pillar built.",
+   "The two presidents would not shake hands before the {date} game. A photographer waited two hours for it.",
+   "{X^} left {Y} out of the club's official history. {Y^} published a supplement.",
+   "{X^} raised the price of the visitors' tickets for the {date} game to five times the usual. {Y^} sent one supporter, with a very loud voice.",
+   "{X^} refused to lend {Y} a tarpaulin when it rained on {date}. {Y^} have mentioned it in every annual report since."
+  ],
+  "dinner": [
+   "The two boards sat down to dinner together again before the {date} game, {k} after they stopped. Everyone was very polite about the soup.",
+   "The boards made it up, {k} on. {X^} sent a case of wine, and {Y} sent it back, opened and approved.",
+   "The two boards exchanged gifts on {date}, {k} on from their quarrel. {X^} gave a clock. It was wrong.",
+   "A new board at {X} rang {Y} to make peace, {k} on. It took three calls: the first two were taken for a joke."
+  ],
+  "umpire": [
+   "One call decided the {date} game. {L^}, beaten {sc}, printed a nine-page dossier on the umpire's eyesight and mailed it to every club.",
+   "{L^} lost {sc} on {date} and asked for the game to be replayed. The league said no. They have asked again every spring.",
+   "{L^} lost {sc} on {date}, and their supporters held a funeral for the strike zone, with a small coffin.",
+   "{L^} lost {sc} on {date} on a play at first. A plaster cast of the footprint was made that evening and has been offered as evidence ever since.",
+   "After {W} won {sc} on {date}, {L} asked for a different umpire next time. {W^} asked for the same one.",
+   "{L^} lost {sc} on {date} and sent the plate umpire a pair of spectacles. He wore them to the next meeting, and called the first pitch a strike.",
+   "{L^}, beaten {sc} on {date}, had the last pitch painted in oils, a foot outside. It hangs in their boardroom.",
+   "The last out of {W's} {sc} win on {date} was argued over for so long that the groundskeepers had put the bases away."
+  ],
+  "rout": [
+   "{W^} won {sc} on {date}. By morning the score was painted on a wall in {cityL}. It has been painted over many times and always comes back.",
+   "{W^} won {sc} on {date}, and their supporters have brought the score to every meeting since, on a bedsheet.",
+   "{W^} won {sc} on {date}. The losing supporters left in the sixth and braced for their tires. They found only a card on each car, with the score.",
+   "{W^} won {sc} on {date}. The scoreboard operator at {park} asked whether he might go home.",
+   "After the {sc} of {date}, {L} held a day of quiet reflection. {W^} sent a band."
+  ],
+  "mock": [
+   "{GX^} had not forgotten the {scandal} of [y{sy}]. They greeted {Y} on {date} by throwing {thing}, and play stopped while it was swept up.",
+   "With the {scandal} of [y{sy}] still fresh, {GX} met {Y} on {date} with a choir and a specially written verse. {W^} won {sc}.",
+   "{GX^} came to the {date} game dressed as judges, on account of the {scandal} of [y{sy}], and passed sentence on {Y} every inning.",
+   "{GX^} unrolled a banner about the {scandal} of [y{sy}] on {date}. It had a spelling mistake, and {GY} have never stopped mentioning it.",
+   "{GX^} passed a hat round for {Y} on {date}, for legal fees, after the {scandal} of [y{sy}]. It was delivered to the dugout."
+  ],
+  "remember": [
+   "The clubs met on {date} for the first time since the deaths of [y{sy}]. Both sets of supporters stood together before the game. Nobody sang."
+  ],
+  "truce": [
+   "{GX^} and {GY} signed a truce on the back of a scorecard.",
+   "{GX^} and {GY} agreed to stop. The terms ran to two lines, and both sides framed a copy.",
+   "After {ref}, {GX} and {GY} called a truce. It covered fists and bottles. It did not cover songs.",
+   "Mothers of both sets of supporters met first and settled it. {GX^} and {GY} were told afterwards.",
+   "{GX^} and {GY} played each other at baseball to settle it. It was a draw, stopped by darkness, and the truce has been dated from there."
+  ],
+  "broken": [
+   "The truce of [y{sy}] ended on {date}, when somebody among {GX} set off a firecracker during the introductions.",
+   "The truce lasted {k}. A banner over {GX} ended it on {date}. Both clubs agreed not to repeat what it said.",
+   "The truce of [y{sy}] ended on {date}, over a seat. {n^} people were hurt.",
+   "The truce of [y{sy}] did not survive {W's} {sc} win on {date}, or rather the song about it.",
+   "A drum went missing during the {date} game, and the truce went with it, {k} old."
+  ],
+  "years": [
+   "{k^} after {moment}, both clubs marked it on {date}, each as a victory. {W^} won {sc}.",
+   "{moment^} was {k} old on {date}. {GX^} acted it out in the stand, with the parts they prefer.",
+   "{k^} on from {moment}, a plaque was put up. It says who was to blame. A second plaque, across the street, says it was the others.",
+   "For the {date} game, {k} after {moment}, both clubs printed the story of it in their programs. The two stories share a date.",
+   "{moment^}, {k} on, became a play in {cityX}. {GY^} bought half the seats on opening night in order to leave."
+  ],
+  "prank": [
+   "The fire bell rang three times at {Y's} hotel the night before the {date} game. {W^} won {sc}.",
+   "{GX^} took out an advertisement in a {cityY} newspaper offering condolences before the {date} game. {W^} won it, {sc}.",
+   "A goat in {Y's} colors got onto the field at {park} on {date}. It took eight minutes to catch. {GX^} asked for it back.",
+   "{GX^} carried a coffin through {cityY} for {Y's} season, behind a band, on the morning of {date}. {W^} won {sc}.",
+   "For two innings on {date} the scoreboard at {park} spelled the visitors' name wrong. The operator said it was an accident, both times.",
+   "Somebody painted a statue in {cityY} in {X's} colors the night before the {date} game. {GX^} said it was an improvement.",
+   "{GX^} learned {Y's} own song for the {date} game and sang it back with new words. The new words stuck.",
+   "{GY^} found on {date} that their section had been painted overnight in {X's} colors. The paint was not dry.",
+   "{GX^} sent flowers to {Y's} pitching staff before the {date} game, with a card that said \"Get well soon.\" {W^} won {sc}.",
+   "{GX^} bought two rows in the middle of {GY} for the {date} game, and sat there reading newspapers.",
+   "A cake was delivered to {Y's} clubhouse on {date}, iced with a list of the seasons they would rather forget. {W^} won {sc}.",
+   "{GX^} put {Y} up for sale in the small ads before the {date} game: one ball club, some wear, no reasonable offer refused.",
+   "Every seat in the visitors' section at {park} had a parking ticket on it on {date}. They were quite convincing, and eleven were paid.",
+   "{GX^} hired a brass band to follow {Y} from the hotel to {park} on {date}, playing a funeral march, very slowly.",
+   "A telegram told {Y} that the {date} game had been moved forward an hour. They warmed up in front of nobody.",
+   "{GX^} joined {GY} for one day on {date}, all of them, and voted to change the group's colors.",
+   "{Y's} lucky hat was sent out for cleaning before the {date} game. It came back two sizes smaller. {W^} won {sc}.",
+   "{GX^} brought a very large mirror to the {date} game and turned it to face {GY}.",
+   "The organist at {park} played {X's} song by mistake on {date}. He was asked whether it was a mistake and said it was a good song.",
+   "{GX^} named a donkey after {Y} and entered it in a race. It won, which spoiled the joke.",
+   "{GX^} put a wreath on {Y's} dugout steps before the {date} game. {Y^} wore the ribbons on their caps. {W^} won {sc}.",
+   "On the morning of the {date} game all the road signs to {park} pointed to the zoo. {W^} won {sc} in front of a late crowd.",
+   "{GX^} sang the same four notes for all nine innings on {date}. {GY^} asked for it to be made against the rules.",
+   "{GX^} sent {Y} a map of the way home before the {date} game. {W^} won {sc}."
+  ]
+ },
+ "state": {
+  "won": [
+   "Pyongyang won {sc} on {date}. The state declared a holiday, and the newspaper gave the game nine pages and the credit to the Leader's guidance.",
+   "Pyongyang won {sc} on {date}. A mural of the final out was finished in four days. The players in it are taller.",
+   "Pyongyang beat Seoul {sc} on {date}. The film of it opened in every theater in the North the next week, and ran all year.",
+   "Pyongyang won {sc} on {date}. The ball was put in a museum, in a room of its own, with a guard.",
+   "Pyongyang won {sc} on {date}. The Cheering Corps sang for another two hours. Nobody told them to stop."
+  ],
+  "lost": [
+   "Pyongyang lost {sc} on {date}. State radio reported a technical fault in the middle innings and never went back to the game.",
+   "Pyongyang lost {sc} on {date}. The state newspaper reported that a game had been played, that the weather was fine, and that the players had shown spirit.",
+   "Seoul won {sc} on {date} and had the score read out over the border loudspeakers for an hour. The North played marches until it stopped.",
+   "Pyongyang lost {sc} on {date}. Its report to the league listed the result as \"under study\".",
+   "Pyongyang lost {sc} on {date}. The scoreboard at home showed the first inning for the rest of the day."
+  ],
+  "any": [
+   "Pyongyang sent 300 members of its cheering corps to the {date} game. They sang in unison for nine innings, never looked at the scoreboard, and left in step. {W^} won {sc}.",
+   "The wrong flag went up on the scoreboard before the {date} game. Pyongyang stayed in the clubhouse for 65 minutes, until the right one was found and an apology was read out twice. {W^} won {sc}.",
+   "The clubs could not agree which name for the country should go on the tickets for {date}. They were printed blank. {W^} won {sc}.",
+   "Pyongyang asked for a taller flagpole than Seoul's before the {date} game. Seoul added a yard to its own. The poles are now higher than the stands."
+  ]
+ },
+ "scandals": {
+  "umpire": [
+   "umpire scandal",
+   "whistles"
+  ],
+  "books": [
+   "bookkeeping scandal",
+   "paper money"
+  ],
+  "signs": [
+   "sign-stealing scandal",
+   "toy telescopes"
+  ],
+  "gamble": [
+   "gambling scandal",
+   "dice"
+  ],
+  "build": [
+   "press box scandal",
+   "sawdust"
+  ],
+  "tickets": [
+   "ticket scandal",
+   "used tickets"
+  ],
+  "ages": [
+   "age scandal",
+   "birthday candles"
+  ],
+  "mound": [
+   "mound affair",
+   "tape measures"
+  ],
+  "ice": [
+   "icebox affair",
+   "ice cubes"
+  ],
+  "ghosts": [
+   "ghost usher scandal",
+   "empty pay envelopes"
+  ],
+  "trip": [
+   "expenses scandal",
+   "postcards"
+  ],
+  "watches": [
+   "gold watch affair",
+   "toy watches"
+  ],
+  "land": [
+   "land scandal",
+   "handfuls of soil"
+  ],
+  "crowd": [
+   "attendance scandal",
+   "paper people"
+  ]
+ },
+ "cases": {
+  "build": {
+   "from": 1885,
+   "steps": [
+    [
+     0,
+     [
+      "{T^} gave the contract for a new press box at {park} to a builder who turned out to be a director's brother-in-law.",
+      "The new press box at {park} cost three times the estimate. The builder was a director's son."
+     ]
+    ],
+    [
+     1,
+     [
+      "The league asked {T} for the other bids on the press box. There had not been any.",
+      "{T^} handed over the losing bids for the press box. All three were in the same handwriting."
+     ]
+    ],
+    [
+     2,
+     [
+      "The director resigned, to spend more time with his building interests. {T^} paid a fine.",
+      "{T's} director was banned for life. The builder was paid in full."
+     ]
+    ],
+    [
+     17,
+     [
+      "The press box of {T's} [y{sy}] scandal was condemned. It had been put up with half the steel it was billed for.",
+      "The roof of {T's} [y{sy}] press box came in during a rainstorm. The writers filed on it at length."
+     ]
+    ]
+   ]
+  },
+  "gamble": {
+   "from": 1880,
+   "game": 1,
+   "steps": [
+    [
+     0,
+     [
+      "A gambler told a newspaper he had paid for {T's} {sc} loss to {opp} on {date}. He would not say whom he had paid.",
+      "So much money was bet against {T} before their {sc} loss to {opp} on {date} that three bookmakers closed early. The league opened an inquiry."
+     ]
+    ],
+    [
+     1,
+     [
+      "The inquiry into {T} heard eleven witnesses. Two changed their stories on the stairs. The result stood.",
+      "The inquiry into {T} asked for the bookmakers' ledgers. There had been a small fire."
+     ]
+    ],
+    [
+     2,
+     [
+      "The gamblers were banned from every ballpark in the league. {T^} were cleared, and nobody in the other stands has ever let them forget it.",
+      "A clerk in {T's} front office was banned for life for selling the lineup. Nobody on the field was charged."
+     ]
+    ]
+   ]
+  },
+  "tickets": {
+   "from": 1890,
+   "po": 1,
+   "steps": [
+    [
+     0,
+     [
+      "Half the seats for {T's} postseason games were gone before the ticket office opened.",
+      "The best seats for {T's} postseason games were on sale at a cigar shop, at five times the price, a day before they were on sale at {park}."
+     ]
+    ],
+    [
+     1,
+     [
+      "The missing tickets were traced to {T's} own box office, and from there to a drawer.",
+      "The touts told the inquiry they had bought from somebody at {T} \"with a key and a nice coat\"."
+     ]
+    ],
+    [
+     2,
+     [
+      "{T's} box office manager was banned, and the club sold a section at a dollar a seat for a season, as an apology.",
+      "{T^} paid a fine and gave 500 seats to schools. A number of them were resold."
+     ]
+    ]
+   ]
+  },
+  "mound": {
+   "from": 1905,
+   "steps": [
+    [
+     0,
+     [
+      "Visiting pitchers kept complaining about the mound at {park}. {T's} mound was measured and found to be four inches too high.",
+      "The mound in the visitors' bullpen at {park} was found to slope the wrong way. {T's} own did not."
+     ]
+    ],
+    [
+     1,
+     [
+      "{T^} rebuilt the mound. It was measured again and found to be three inches too low.",
+      "{T^} said the ground had settled. A geologist was asked. It had not."
+     ]
+    ],
+    [
+     2,
+     [
+      "The league fined {T} and sent the groundskeeper a ruler.",
+      "The league took over measuring {T's} mound. The groundskeeper has framed the letter."
+     ]
+    ]
+   ]
+  },
+  "ice": {
+   "from": 1910,
+   "steps": [
+    [
+     0,
+     [
+      "An umpire looking for a cold drink at {park} opened {T's} icebox and found four dozen baseballs in it.",
+      "Visiting hitters said the ball did not carry at {park}. One was cut open, and {T} had frozen it through."
+     ]
+    ],
+    [
+     1,
+     [
+      "{T^} told the league the baseballs were there to keep them fresh.",
+      "{T^} said the icebox was broken. It was tested. It was an excellent icebox."
+     ]
+    ],
+    [
+     2,
+     [
+      "{T^} were fined. For a long time after that, umpires brought the baseballs to {park} themselves.",
+      "{T^} were fined, and the icebox was sold at auction to a supporter of another club."
+     ]
+    ]
+   ]
+  },
+  "ghosts": {
+   "from": 1920,
+   "steps": [
+    [
+     0,
+     [
+      "An accountant noticed that {T} were paying forty ushers for a gate that had been bricked up for years.",
+      "{T's} payroll was found to include a night watchman for a ballpark they had never owned."
+     ]
+    ],
+    [
+     1,
+     [
+      "The wages of {T's} missing staff were traced to one address, which had a new porch.",
+      "{T^} produced several of the missing staff for the inquiry. They were all the same man."
+     ]
+    ],
+    [
+     2,
+     [
+      "{T's} business manager was banned for life.",
+      "The money was paid back, in part. {T^} were fined for the rest."
+     ]
+    ]
+   ]
+  },
+  "trip": {
+   "from": 1950,
+   "steps": [
+    [
+     0,
+     [
+      "A director of {T} billed the club for a seven-week scouting trip. There was no ballpark in the town he filed from. There was a casino.",
+      "{T's} expenses for the winter included a yacht, entered as \"scouting, coastal\"."
+     ]
+    ],
+    [
+     1,
+     [
+      "The report from {T's} scouting trip praised a left-hander with a live arm. He was the barman at the hotel.",
+      "Asked what he had seen, {T's} director told the inquiry he had seen a great deal. Asked about baseball, he asked for a break."
+     ]
+    ],
+    [
+     2,
+     [
+      "{T's} director paid the money back and kept his seat on the board.",
+      "{T's} director was banned for five years. The hotel has named a drink after the trip."
+     ]
+    ]
+   ]
+  },
+  "ages": {
+   "from": 1955,
+   "steps": [
+    [
+     0,
+     [
+      "A prospect in {T's} farm system turned out to be four years older than his papers. So did six others.",
+      "A teammate's birthday cake gave {T} away: the candles did not match the papers of a prospect in their farm system."
+     ]
+    ],
+    [
+     1,
+     [
+      "The false papers in {T's} farm system had all been stamped by one office. The office did not exist.",
+      "An inquiry checked every birth certificate in {T's} farm system. Two were for the same mother, five months apart."
+     ]
+    ],
+    [
+     2,
+     [
+      "Two of {T's} scouts were banned for life, and the club was fined.",
+      "{T^} paid a fine. The players kept their places and got their real birthdays back."
+     ]
+    ]
+   ]
+  },
+  "watches": {
+   "from": 1885,
+   "to": 1965,
+   "steps": [
+    [
+     0,
+     [
+      "Every umpire who worked at {park} got a gold watch from {T} for Christmas.",
+      "An umpire was asked the time during a game and took out a watch engraved with {T's} name."
+     ]
+    ],
+    [
+     1,
+     [
+      "The umpires told the league they had thought every club did it. Only {T} did.",
+      "{T^} said the watches were so that games would start on time."
+     ]
+    ],
+    [
+     2,
+     [
+      "{T's} watches were handed back. The count was one short.",
+      "The league auctioned the watches for charity. {T^} bought them all."
+     ]
+    ]
+   ]
+  },
+  "land": {
+   "from": 1950,
+   "steps": [
+    [
+     0,
+     [
+      "{T's} owners bought the fields beside {park} a week before the city announced a road through them.",
+      "The parking lots at {park} were sold to a company with no telephone. Its address was {T's} own."
+     ]
+    ],
+    [
+     1,
+     [
+      "A councilman told the inquiry he had met {T's} directors only once: at a wedding, at a boat launch, and at both his birthdays.",
+      "The papers on {T's} land deal were delivered to the inquiry wet."
+     ]
+    ],
+    [
+     2,
+     [
+      "The sale was cancelled, and two of {T's} directors were banned. The road was built somewhere else.",
+      "{T^} were fined less than they had made."
+     ]
+    ]
+   ]
+  },
+  "crowd": {
+   "from": 1900,
+   "steps": [
+    [
+     0,
+     [
+      "{T^} announced a sellout at {park}. A reporter counted the crowd by hand, twice, and got a third of it.",
+      "{T^} reported their best crowd in years. The company that made the turnstiles said they had been disconnected since spring."
+     ]
+    ],
+    [
+     1,
+     [
+      "{T^} said the reporter had missed everyone in line for the toilets.",
+      "{T^} said their figure included people who had meant to come."
+     ]
+    ],
+    [
+     2,
+     [
+      "{T^} were fined: they had been paying the visitors' share on one figure and borrowing from the bank on another.",
+      "{T^} paid a fine and agreed to count properly from then on."
+     ]
+    ]
+   ]
+  }
+ },
+ "votes": {
+  "1984": {
+   "1979": "A Tokyo newspaper printed the letter behind the fine: a promise of ballpark work, on the Baltimore bid's paper, with the names of three delegations blacked out. The league opened a second inquiry. It wanted to ask about the eleven countries that had backed Calcutta until it went out, and then voted for Baltimore.",
+   "1980": "Tokyo's committee took a petition for a new vote to the Classic in Nairobi. Twenty-nine countries signed it, as many as had voted for Tokyo. It needed thirty-four. Baltimore's committee held a crab dinner across the street and invited everyone who had not signed.",
+   "1981": "Japan said it would not play in Baltimore. India said it was thinking about it. Cuba said it had been against Baltimore since the vote, and would certainly be going. Baltimore put up a sign at the airport that read \"Welcome, Tokyo\", which was taken two ways.",
+   "1982": "The painting and rewiring of {park} for the Classic went to the builder from the letter. The committee said he had made the lowest bid. It was also the highest. It was the only one. The second inquiry reported that it could not say who had been promised what, because the page was missing.",
+   "1983": "Japan called off its boycott, at a price: every country's ballot in a host vote is now made public, the vote for 1984 included, which is why the whole count is printed on this site. Eleven delegations asked for theirs to be left out, and were refused.",
+   "1984": "The Classic came to Baltimore. Tokyo's committee took the seats it had been offered at {park}, behind a pillar, and sent back a polite note about the view. {champ}",
+   "1985": "The league closed the Baltimore file with the page still missing. Tokyo's committee said it would keep its own copy open."
+  }
+ },
+ "voteSteps": [
+  [
+   1,
+   [
+    "{rival^} asked for the ballots to be counted again. They were, and came out the same, which {rival} said was exactly the problem.",
+    "A list of dinners given for delegates by {host's} committee reached the newspapers. One delegate had eaten in three cities on one night.",
+    "A delegate who had voted for {host} was asked about his new car. He said it was not new."
+   ]
+  ],
+  [
+   2,
+   [
+    "{rcountry^} said it might not play in {host}. It was asked to say so in writing, and is still drafting the letter.",
+    "{rival's} committee sent {host's} an invoice for its whole campaign.",
+    "Supporters in {rival} held a mock Classic of their own, hosted by {rival}. {rival^} won."
+   ]
+  ],
+  [
+   4,
+   [
+    "An auditor went through {host's} accounts and found a payment marked \"miscellaneous, urgent\". Nobody could remember what had been so urgent.",
+    "{host's} committee was reorganized. The same people came back with different titles.",
+    "The inquiry's report was published with every name crossed out. In one copy, by mistake, they were not. It was bought within the hour."
+   ]
+  ],
+  [
+   6,
+   [
+    "The Classic opened in {host} with {rival's} committee in the stand. It had asked to sit near the exit. {champ}",
+    "{host^} staged the Classic it had won so noisily. {rival^} sent flowers, and an accountant. {champ}"
+   ]
+  ]
+ ]
+}
