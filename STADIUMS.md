@@ -6,7 +6,7 @@ Enter each change in OOTP (the autopilot does it from `autopilot/offseason.json`
 
 Club legends go with the club: each park holds the club's Hall of Fame gallery and statues (`hof.js`), which move to a new park when it opens; `autopilot/offseason.json` lists them as `legends` on each new park. When naming a future park or part of one, a club legend already in its hall is a good name.
 
-Club kinds: 20 lifers, 105 traditional, 55 movers.
+Club kinds: 21 lifers, 105 traditional, 56 movers.
 
 | Season | Club | Change | Park | Capacity | Notes |
 |---|---|---|---|---|---|
@@ -938,7 +938,9 @@ Club kinds: 20 lifers, 105 traditional, 55 movers.
 | 1969 | Tampa Bay Rays | New ballpark | Tampa Bay Stadium | 48,800 | municipal stadium: a round concrete bowl on the old army airfield; the outfield drains straight into a retention pond behind center |
 | 1970 | Cincinnati Reds | New ballpark | Ohio River Stadium | 48,700 | municipal stadium: on the river landing, built up on a garage above the flood line; the towboats blow for every Reds home run |
 | 1970 | Dallas Rangers | New ballpark | Dallas Memorial Stadium | 37,200 | municipal stadium: sunk forty feet below the prairie, so the wind passes over the top and the upper deck is at street level |
+| 1970 | Dhaka Rickshaws | New ballpark | Dacca Stadium | 33,000 | the park the club joined the league with |
 | 1970 | Guadalajara Mariachis | Expansion | Parque Agua Azul | 58,300 | an expanded upper deck |
+| 1970 | Knoxville Smokies | New ballpark | Knoxville Municipal Stadium | 27,000 | the park the club joined the league with |
 | 1970 | Milwaukee Brewers | Renovation | Menomonee Field | 47,400 | rebuilt in place, same name; center comes in from 420 feet to 405 |
 | 1970 | Minnesota Twins | New ballpark | Minnesota Memorial Stadium | 41,900 | municipal stadium: out among the beet fields south of the Twin Cities, all steel and colored panels, with snow piled behind left until May |
 | 1970 | Pyongyang Supreme Leaders | Expansion | Moran Hill Ground | 45,000 | extra seats along the foul lines |
@@ -1029,6 +1031,7 @@ Club kinds: 20 lifers, 105 traditional, 55 movers.
 | 1977 | Delhi Rajas | Expansion | Yamuna Park | 36,700 | an expanded upper deck |
 | 1977 | Guatemala City Quetzales | Expansion | Estadio La Aurora | 32,800 | an expanded upper deck |
 | 1977 | Kaohsiung Whales | Expansion | Kaohsiung Municipal Stadium | 37,200 | an expanded upper deck |
+| 1977 | Knoxville Smokies | Expansion | Knoxville Municipal Stadium | 35,600 | new bleachers in the outfield |
 | 1977 | Peking Phoenix | New ballpark | Capital Stadium | 49,500 | municipal stadium: a wide ring by the western avenue, with card displays in the stands; dust off the Gobi yellows the sky in April |
 | 1977 | Rome Eagles | New ballpark | Stadio dell'EUR | 47,300 | municipal stadium: among the white marble arcades of the EUR quarter, with a colonnade standing over the center-field fence |
 | 1977 | San Antonio Missions | Expansion | Mission Road Park | 47,900 | an expanded upper deck |
@@ -1092,6 +1095,7 @@ Club kinds: 20 lifers, 105 traditional, 55 movers.
 | 1982 | Bordeaux Vignerons | Expansion | Parc Lescure | 36,900 | a second deck over the grandstand |
 | 1982 | Charleston Palmettos | Expansion | Charleston Harbor Stadium | 49,400 | new bleachers in the outfield |
 | 1982 | Chihuahua Revolucionarios | Expansion | Parque Nombre de Dios | 37,100 | an expanded upper deck |
+| 1982 | Dhaka Rickshaws | Expansion | Dacca Stadium | 36,000 | new bleachers in the outfield |
 | 1982 | Havana Almendares Alacranes | Expansion | Estadio Ribera del Almendares | 55,500 | new bleachers in the outfield |
 | 1982 | Hiroshima Carp | Expansion | Hiroshima Shimin Kyujo | 43,400 | a second deck over the grandstand |
 | 1982 | Hollywood Stars | Expansion | Cahuenga Stadium | 54,200 | a second deck over the grandstand |
@@ -1106,6 +1110,7 @@ Club kinds: 20 lifers, 105 traditional, 55 movers.
 | 1983 | Barranquilla Caimanes | Expansion | Parque El Prado | 47,300 | a second deck over the grandstand |
 | 1983 | Busan Seagulls | Expansion | Busan Civic Stadium | 60,300 | new bleachers in the outfield |
 | 1983 | Hong Kong Junks | Expansion | Causeway Bay Ground | 33,400 | an expanded upper deck |
+| 1983 | Knoxville Smokies | Expansion | Knoxville Municipal Stadium | 42,000 | extra seats along the foul lines |
 | 1983 | Kuala Lumpur Harimau | Expansion | Ampang Stadium | 41,100 | new bleachers in the outfield |
 | 1983 | Lima Incas | Expansion | Estadio del Rímac | 37,700 | an expanded upper deck |
 | 1983 | London Monarchs | Expansion | London Stadium | 69,900 | extra seats along the foul lines |
@@ -1196,6 +1201,7 @@ Club kinds: 20 lifers, 105 traditional, 55 movers.
 | 1990 | Brooklyn Robins | Expansion | Brooklyn Municipal Stadium | 56,300 | extra seats along the foul lines |
 | 1990 | Buenos Aires Gauchos | New ballpark | Nuevo Estadio Buenos Aires | 40,200 | modern ballpark: a new home |
 | 1990 | Copenhagen Vikings | Renovation | Fælled Stadion | 41,700 | rebuilt in place, same name |
+| 1990 | Dhaka Rickshaws | Expansion | Dacca Stadium | 40,200 | an expanded upper deck |
 | 1990 | Guatemala City Quetzales | Renovation | Estadio La Aurora | 37,400 | rebuilt in place, same name |
 | 1990 | Hiroshima Carp | Modernization | Hiroshima Shimin Kyujo | 41,900 | new seats, scoreboard and concourses |
 | 1990 | London Monarchs | New ballpark | Monarchs Ballpark | 41,800 | modern ballpark: a new home |
@@ -1295,6 +1301,7 @@ Club kinds: 20 lifers, 105 traditional, 55 movers.
 | 1997 | Delhi Rajas | Modernization | Yamuna Park | 40,400 | suites added, the outfield rebuilt |
 | 1997 | Denver Grizzlies | New ballpark | Union Station Park | 42,400 | modern ballpark: a new home |
 | 1997 | Hong Kong Junks | Modernization | Causeway Bay Ground | 32,100 | new seats, scoreboard and concourses |
+| 1997 | Knoxville Smokies | New ballpark | Knoxville Ballpark | 39,700 | modern ballpark: a new home |
 | 1997 | Mérida Henequeneros | Expansion | Estadio Itzimná | 41,900 | extra seats along the foul lines |
 | 1997 | Miami Marlins | New ballpark | Marlins Ballpark | 48,000 | modern ballpark: a new home |
 | 1997 | Portland Beavers | Modernization | Willamette Heights Park | 39,500 | new clubhouses and press box, a few seats removed |
@@ -1306,6 +1313,7 @@ Club kinds: 20 lifers, 105 traditional, 55 movers.
 | 1998 | Austin Bats | Renovation | Shoal Creek Park | 39,500 | rebuilt in place, same name |
 | 1998 | Buffalo Bisons | New ballpark | Elevator Alley Park | 39,500 | modern ballpark: a new home |
 | 1998 | Cairo Pharaohs | New ballpark | Cairo Yards | 45,100 | modern ballpark: a new home |
+| 1998 | Dhaka Rickshaws | Modernization | Dacca Stadium | 39,000 | suites added, the outfield rebuilt |
 | 1998 | Fukuoka Hawks | New ballpark | Fukuoka Ballpark | 44,800 | modern ballpark: a new home |
 | 1998 | Manchester Bees | New ballpark | Manchester Yards | 38,700 | modern ballpark: a new home |
 | 1998 | Manila Typhoons | New ballpark | Manila Yards | 45,700 | modern ballpark: a new home |
@@ -1431,6 +1439,7 @@ Club kinds: 20 lifers, 105 traditional, 55 movers.
 | 2008 | Tampa Bay Rays | New ballpark | Tampa Bay Yards | 42,000 | modern ballpark: a new home |
 | 2008 | Tel Aviv Sabras | Modernization | Yarkon Stadium | 36,200 | new seats, scoreboard and concourses |
 | 2009 | Brooklyn Robins | New ballpark | Gowanus Yards | 41,900 | modern ballpark: a new home |
+| 2009 | Dhaka Rickshaws | Renovation | Dacca Stadium | 46,300 | rebuilt in place, same name |
 | 2009 | Hollywood Stars | New ballpark | Sunset Boulevard Park | 40,200 | modern ballpark: a new home |
 | 2009 | Madrid Blancos | Modernization | Estadio de la Castellana | 39,000 | new seats, scoreboard and concourses |
 | 2009 | Mumbai Monsoon | Renovation | Dadar Ground | 46,400 | rebuilt in place, same name; center comes in from 415 feet to 400 |
@@ -1442,6 +1451,7 @@ Club kinds: 20 lifers, 105 traditional, 55 movers.
 | 2010 | Barcelona Blaugrana | New ballpark | Nuevo Estadio Barcelona | 41,800 | modern ballpark: a new home |
 | 2010 | Chicago White Sox | Modernization | Bridgeport Park | 69,000 | new seats, scoreboard and concourses |
 | 2010 | Edinburgh Unicorns | Renovation | Powderhall Park | 35,400 | rebuilt in place, same name |
+| 2010 | Knoxville Smokies | Modernization | Knoxville Ballpark | 38,800 | suites added, the outfield rebuilt |
 | 2010 | Medellín Paisas | Modernization | Estadio Atanasio Girardot | 44,100 | new clubhouses and press box, a few seats removed |
 | 2010 | Panama City Canaleros | New ballpark | Estadio de los Canaleros | 42,700 | modern ballpark: a new home |
 | 2010 | Surabaya Sharks | New ballpark | Kalimas Park | 39,600 | modern ballpark: a new home |
@@ -1534,7 +1544,9 @@ Club kinds: 20 lifers, 105 traditional, 55 movers.
 | 2022 | Shizuoka Fujiyamas | Modernization | Sunpu Field | 47,000 | new clubhouses and press box, a few seats removed |
 | 2023 | Bogotá Libertadores | Modernization | Parque Monserrate | 38,700 | new seats, scoreboard and concourses |
 | 2023 | Copenhagen Vikings | Renovation | Fælled Stadion | 44,800 | rebuilt in place, same name |
+| 2023 | Dhaka Rickshaws | Modernization | Dacca Stadium | 44,900 | suites added, the outfield rebuilt |
 | 2023 | Sydney Waratahs | Modernization | Parramatta River Park | 38,300 | new seats, scoreboard and concourses |
+| 2024 | Knoxville Smokies | Modernization | Knoxville Ballpark | 37,200 | suites added, the outfield rebuilt |
 | 2024 | Lima Incas | Modernization | Parque Costa Verde | 38,400 | new clubhouses and press box, a few seats removed |
 | 2024 | Portland Beavers | Modernization | Willamette Heights Park | 41,300 | new clubhouses and press box, a few seats removed |
 | 2024 | Saigon Rivermen | Modernization | Bach Dang Park | 41,500 | new clubhouses and press box, a few seats removed |
