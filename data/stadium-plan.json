@@ -461,12 +461,11 @@
 "type": "New ballpark",
 "park": "St. Louis Memorial Stadium",
 "capacity": 40600,
-"note": "municipal stadium: a new home",
+"note": "municipal stadium: a ring of thin concrete arches near the riverfront; in August the heat sits in the bowl and the ball carries",
 "dims": {
 "lines": [330,360,380,400,380,360,330],
 "walls": [10,10,10,10,10,10,10],
-"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
-"draft": true
+"quirk": "a ring of thin concrete arches near the riverfront; in August the heat sits in the bowl and the ball carries"
 }
 },
 {
@@ -1355,12 +1354,11 @@
 "type": "New ballpark",
 "park": "Dallas Memorial Stadium",
 "capacity": 37200,
-"note": "municipal stadium: a new home",
+"note": "municipal stadium: sunk forty feet below the prairie, so the wind passes over the top and the upper deck is at street level",
 "dims": {
 "lines": [330,360,375,405,375,360,330],
 "walls": [8,8,8,8,8,8,8],
-"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
-"draft": true
+"quirk": "sunk forty feet below the prairie, so the wind passes over the top and the upper deck is at street level"
 }
 },
 {
@@ -3293,12 +3291,11 @@
 "type": "New ballpark",
 "park": "Tampa Bay Stadium",
 "capacity": 48800,
-"note": "municipal stadium: a new home",
+"note": "municipal stadium: a round concrete bowl on the old army airfield; the outfield drains straight into a retention pond behind center",
 "dims": {
 "lines": [325,355,375,410,375,355,325],
 "walls": [12,12,12,12,12,12,12],
-"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
-"draft": true
+"quirk": "a round concrete bowl on the old army airfield; the outfield drains straight into a retention pond behind center"
 }
 },
 {
@@ -3866,12 +3863,11 @@
 "type": "New ballpark",
 "park": "Minnesota Memorial Stadium",
 "capacity": 41900,
-"note": "municipal stadium: a new home",
+"note": "municipal stadium: out among the beet fields south of the Twin Cities, all steel and colored panels, with snow piled behind left until May",
 "dims": {
 "lines": [330,360,380,405,380,360,330],
 "walls": [10,10,10,10,10,10,10],
-"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
-"draft": true
+"quirk": "out among the beet fields south of the Twin Cities, all steel and colored panels, with snow piled behind left until May"
 }
 },
 {
@@ -7050,12 +7046,11 @@
 "type": "New ballpark",
 "park": "Shanghai Intercontinental Stadium",
 "capacity": 41800,
-"note": "municipal stadium: a new home",
+"note": "municipal stadium: a wide ring of white concrete with a moat between the seats and the field to keep the crowds off it",
 "dims": {
 "lines": [335,365,380,405,380,365,335],
 "walls": [10,10,10,10,10,10,10],
-"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
-"draft": true
+"quirk": "a wide ring of white concrete with a moat between the seats and the field to keep the crowds off it"
 }
 },
 {
@@ -9709,12 +9704,11 @@
 "type": "New ballpark",
 "park": "Ohio River Stadium",
 "capacity": 48700,
-"note": "municipal stadium: a new home",
+"note": "municipal stadium: on the river landing, built up on a garage above the flood line; the towboats blow for every Reds home run",
 "dims": {
 "lines": [335,360,375,405,375,360,335],
 "walls": [12,12,12,12,12,12,12],
-"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
-"draft": true
+"quirk": "on the river landing, built up on a garage above the flood line; the towboats blow for every Reds home run"
 }
 },
 {
@@ -10444,12 +10438,11 @@
 "type": "New ballpark",
 "park": "Estadi Municipal de València",
 "capacity": 41300,
-"note": "municipal stadium: a new home",
+"note": "municipal stadium: round and tiled in blue and white, on the road to the orange groves; the smoke of the March fireworks hangs in the bowl",
 "dims": {
 "lines": [330,360,375,405,375,360,330],
 "walls": [10,10,10,10,10,10,10],
-"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
-"draft": true
+"quirk": "round and tiled in blue and white, on the road to the orange groves; the smoke of the March fireworks hangs in the bowl"
 }
 },
 {

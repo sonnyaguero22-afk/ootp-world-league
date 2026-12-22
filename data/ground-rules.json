@@ -12,6 +12,7 @@
   "Rainier Valley Park": "A ball that goes under the right-field fence into the woods is a double, and the outfielder has to raise both hands to claim it."
  },
  "5": {
+  "St. Louis Memorial Stadium": "A ball that lodges in one of the open arches above the outfield wall is a double, even if it drops back onto the field.",
   "Grand Avenue Park": "A ball over the right-field corner that lands on a streetcar roof is a home run wherever the car takes it."
  },
  "6": {
@@ -42,6 +43,7 @@
   "Riverview Field": "When a storm siren sounds, the play in progress is finished before anyone leaves the field."
  },
  "15": {
+  "Dallas Memorial Stadium": "A tumbleweed on the field is part of the field: a ball that hits one is in play.",
   "Trinity Field": "The foot of the levee is in play in left. A fielder may climb it to make a catch."
  },
  "16": {
@@ -102,6 +104,7 @@
   "Parc Maisonneuve": "A ball that stops in the snow bank at the fence is a double. The bank is measured before each game until it melts."
  },
  "35": {
+  "Tampa Bay Stadium": "If a wading bird from the pond is standing on the field, play stops; a ball that strikes one is dead and the batter goes back.",
   "Hillsborough Park": "A ball caught in the spanish moss over the first-base stand is foul, however long it takes to fall."
  },
  "36": {
@@ -120,6 +123,7 @@
   "Lexington Avenue Park": "A ball that sticks in the forty-foot screen is a double. One that climbs it and drops over is a home run."
  },
  "41": {
+  "Minnesota Memorial Stadium": "A ball that goes under the tarpaulin over the April snowbank in left is a double.",
   "Lake Street Park": "A ball that breaks a window across Lake Street is a home run, and the club pays for the glass."
  },
  "42": {
@@ -219,6 +223,7 @@
   "Rushcutters Bay Ground": "At the highest tides, water comes up through the drain in left. A ball that floats is a double."
  },
  "74": {
+  "Shanghai Intercontinental Stadium": "A fair ball that bounces into the moat is a double; a fielder who falls in after a catch still has his out.",
   "Kiangwan Field": "The carriage lane down each foul line is in play, and no carriage may stand in it once the game begins."
  },
  "75": {
@@ -303,6 +308,7 @@
   "Flatbush Field": "The right-field wall bends in the middle. A ball that sticks in the angle is a double, and the left half of the bend belongs to the center fielder."
  },
  "418": {
+  "Ohio River Stadium": "When the river stands over the flood mark on the center field pier, the two lower gates are shut and any ball rolling to them is a double.",
   "Queen City Field": "The terrace in left is in play. A fielder who goes down on it is given no second chance at the ball."
  },
  "419": {
@@ -327,6 +333,7 @@
   "Parque del Paseo Bravo": "When ash from Popocatépetl falls, the umpire dusts the plate and the bases between batters and play goes on."
  },
  "514": {
+  "Estadi Municipal de València": "During the Falles, a pitch thrown as a firecracker goes off is no pitch, if the umpire heard it too.",
   "Camp del Grau": "Orange crates stacked against the fence in right are in play. A ball that ends up inside one is a double."
  },
  "521": {
