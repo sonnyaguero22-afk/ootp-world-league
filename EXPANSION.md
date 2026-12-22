@@ -201,6 +201,8 @@ Generated from `data/expansion-plan.json` by `node expansion.js` (edit the JSON,
 | 1977 | Matsuyama Mandarins (MAT) | Japan | Ishite River Kyujo, 23,500: on the Ishite River below the castle hill, with an all-dirt infield and terraces of mandarin trees on the slopes behind right field; the fruit is ripe for opening day and the scent of the blossom comes in May | Takamatsu Udon Makers | Kochi Bonitos | Uwajima Ox Demons |
 | 1979 | Jacksonville Suns (JAX) | Atlantic Coast | St. Johns River Stadium, 26,000: on the north bank of the wide St. Johns, with shipyard cranes past center field; the sea breeze turns in around the fourth inning and knocks down flies to right | Gainesville Sandhill Cranes | Daytona Beach Sand Racers | Tallahassee Magnolias |
 | 1979 | Paris Gargoyles (PAG) | Atlantic Europe | Stade de la Villette, 28,000: beside the Ourcq canal on the ground of the old slaughterhouses, closed in 1974, with the iron cattle hall left standing past left field | Rouen Faience Painters | Orléans Vinegar Makers | Amiens Hortillons |
+| 1980 | Salt Lake City Trappers (SLC) | Southwest | Jordan River Stadium, 27,000: 4,200 feet up between the Wasatch and the Great Salt Lake; the thin air carries the ball, so the fences are set deep, and the evening light turns the peaks past left field pink | Ogden Golden Spikes | Provo Open Hearths | Logan Cheesemakers |
+| 1980 | Suva Iguanas (SUV) | Oceania | Laucala Bay Park, 24,000: beside the old flying-boat base on Laucala Bay, in one of the rainiest cities in the league; the trade wind blows in off the lagoon and the outfield is always soft | Lautoka Cane Trains | Nadi Frigatebirds | Labasa Drua Sailors |
 
 ## The 1969 realignment
 

@@ -6423,7 +6423,64 @@
      "sub": 0,
      "div": 4,
      "divFrom1969": 4,
-     "park": "municipal stadium"
+     "park": "municipal stadium",
+     "abbr": "SLC",
+     "logo": "salt_lake_city_trappers.png",
+     "colors": [
+      "#6A3B1F",
+      "#8CC4E0",
+      "#FFFFFF",
+      "#6A3B1F"
+     ],
+     "ootp": {
+      "nation": 206,
+      "cityId": 69520
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Ogden",
+       "nick": "Golden Spikes"
+      },
+      {
+       "level": "AA",
+       "city": "Provo",
+       "nick": "Open Hearths"
+      },
+      {
+       "level": "A",
+       "city": "Logan",
+       "nick": "Cheesemakers"
+      }
+     ],
+     "farmAbbr": [
+      "OGD",
+      "PVO",
+      "LOG"
+     ],
+     "firstPark": {
+      "park": "Jordan River Stadium",
+      "capacity": 27000,
+      "lines": [
+       338,
+       372,
+       398,
+       418,
+       396,
+       370,
+       335
+      ],
+      "walls": [
+       10,
+       10,
+       10,
+       12,
+       10,
+       10,
+       10
+      ],
+      "quirk": "4,200 feet up between the Wasatch and the Great Salt Lake; the thin air carries the ball, so the fences are set deep, and the evening light turns the peaks past left field pink"
+     }
     },
     {
      "city": "Suva",
@@ -6434,7 +6491,64 @@
      "divFrom1969": 9,
      "park": "municipal stadium",
      "note": "the Fiji crested iguana",
-     "added": "240-club plan"
+     "added": "240-club plan",
+     "abbr": "SUV",
+     "logo": "suva_iguanas.png",
+     "colors": [
+      "#2E9E44",
+      "#68BFE5",
+      "#FFFFFF",
+      "#2E9E44"
+     ],
+     "ootp": {
+      "nation": 68,
+      "cityId": 77110
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Lautoka",
+       "nick": "Cane Trains"
+      },
+      {
+       "level": "AA",
+       "city": "Nadi",
+       "nick": "Frigatebirds"
+      },
+      {
+       "level": "A",
+       "city": "Labasa",
+       "nick": "Drua Sailors"
+      }
+     ],
+     "farmAbbr": [
+      "LAU",
+      "NAD",
+      "LAB"
+     ],
+     "firstPark": {
+      "park": "Laucala Bay Park",
+      "capacity": 24000,
+      "lines": [
+       328,
+       360,
+       382,
+       405,
+       380,
+       356,
+       326
+      ],
+      "walls": [
+       8,
+       8,
+       8,
+       8,
+       8,
+       8,
+       8
+      ],
+      "quirk": "beside the old flying-boat base on Laucala Bay, in one of the rainiest cities in the league; the trade wind blows in off the lagoon and the outfield is always soft"
+     }
     }
    ]
   },
