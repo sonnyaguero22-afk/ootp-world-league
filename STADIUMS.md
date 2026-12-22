@@ -8,7 +8,7 @@ Enter each change in OOTP (the autopilot does it from `autopilot/offseason.json`
 
 Club legends go with the club: each park holds the club's Hall of Fame gallery and statues (`hof.js`), which move to a new park when it opens; `autopilot/offseason.json` lists them as `legends` on each new park. When naming a future park or part of one, a club legend already in its hall is a good name.
 
-Club kinds: 22 lifers, 110 traditional, 56 movers.
+Club kinds: 24 lifers, 110 traditional, 56 movers.
 
 | Season | Club | Change | Park | Capacity | Notes |
 |---|---|---|---|---|---|
@@ -529,11 +529,11 @@ Club kinds: 22 lifers, 110 traditional, 56 movers.
 | 1938 | Bogotá Libertadores | New ballpark | Estadio de Teusaquillo | 23,000 | the park the club joined the league with |
 | 1938 | Brooklyn Robins | Lights | Flatbush Field |  | lights installed for night games |
 | 1938 | Chicago White Sox | Lights | Bridgeport Park |  | lights installed for night games |
+| 1938 | Ho Chi Minh City Rivermen | New ballpark | Thi Nghe Ground | 22,800 | the park the club joined the league with |
 | 1938 | Mexico City Diablos Rojos | Expansion | Estadio de la Condesa | 37,800 | new bleachers in the outfield |
 | 1938 | Montevideo Charrúas | Lights | Parque Capurro |  | lights installed for night games |
 | 1938 | Nairobi Runners | Expansion | Ngong Road Ground | 35,900 | new bleachers in the outfield |
 | 1938 | Paris Musketeers | Lights | Stade de Vincennes |  | lights installed for night games |
-| 1938 | Saigon Rivermen | New ballpark | Thi Nghe Ground | 22,800 | the park the club joined the league with |
 | 1938 | San Francisco Giants | Expansion | Potrero Field | 31,800 | a second deck over the grandstand |
 | 1938 | Shanghai Dragons | Lights | Kiangwan Field |  | lights installed for night games |
 | 1938 | Toronto Blue Jays | Expansion | Don Valley Park | 30,800 | extra seats along the foul lines |
@@ -1040,12 +1040,14 @@ Club kinds: 22 lifers, 110 traditional, 56 movers.
 | 1977 | Guatemala City Quetzales | Expansion | Estadio La Aurora | 32,800 | an expanded upper deck |
 | 1977 | Kaohsiung Whales | Expansion | Kaohsiung Municipal Stadium | 37,200 | an expanded upper deck |
 | 1977 | Knoxville Smokies | Expansion | Knoxville Municipal Stadium | 35,600 | new bleachers in the outfield |
+| 1977 | Matsuyama Mandarins | New ballpark | Ishite River Kyujo | 23,500 | the park the club joined the league with |
 | 1977 | Peking Phoenix | New ballpark | Capital Stadium | 49,500 | municipal stadium: a wide ring by the western avenue, with card displays in the stands; dust off the Gobi yellows the sky in April |
 | 1977 | Rome Eagles | New ballpark | Stadio dell'EUR | 47,300 | municipal stadium: among the white marble arcades of the EUR quarter, with a colonnade standing over the center-field fence |
 | 1977 | San Antonio Missions | Expansion | Mission Road Park | 47,900 | an expanded upper deck |
 | 1977 | Sapporo Fighters | Expansion | Maruyama Kyujo | 39,200 | an expanded upper deck |
 | 1977 | Surabaya Sharks | Expansion | Stadion Wonokromo | 34,000 | new bleachers in the outfield |
 | 1977 | Tehran Simurghs | Expansion | Amjadieh Ground | 32,700 | an expanded upper deck |
+| 1977 | Tulsa Drillers | New ballpark | Tulsa Fairgrounds Stadium | 25,500 | the park the club joined the league with |
 | 1977 | Winnipeg Grain Kings | Modernization | Red River Stadium | 39,200 | new clubhouses and press box, a few seats removed |
 | 1977 | Yokohama BayStars | Expansion | Yokohama Koen Yakyujo | 49,500 | extra seats along the foul lines |
 | 1978 | Adelaide Magpies | Renovation | Jubilee Oval | 33,400 | rebuilt in place, same name |
@@ -1056,9 +1058,9 @@ Club kinds: 22 lifers, 110 traditional, 56 movers.
 | 1979 | Amarillo Armadillos | Renovation | Palo Duro Field | 28,100 | rebuilt in place, same name |
 | 1979 | Culiacán Tomateros | Expansion | Estadio Municipal de Culiacán | 32,100 | an expanded upper deck |
 | 1979 | Havana Industriales | Expansion | Parque del Cerro | 28,500 | new bleachers in the outfield |
+| 1979 | Ho Chi Minh City Rivermen | Renovation | Thi Nghe Ground | 27,400 | rebuilt in place, same name; center comes in from 405 feet to 400 |
 | 1979 | Memphis Chicks | Modernization | Mid-South Stadium | 42,600 | new clubhouses and press box, a few seats removed |
 | 1979 | Nagoya Shachi | Renovation | Atsuta Kyujo | 31,200 | rebuilt in place, same name |
-| 1979 | Saigon Rivermen | Renovation | Thi Nghe Ground | 27,400 | rebuilt in place, same name; center comes in from 405 feet to 400 |
 | 1979 | Tel Aviv Sabras | Expansion | Yarkon Stadium | 31,400 | an expanded upper deck |
 | 1980 | Mazatlán Faroleros | Expansion | Estadio Olas Altas | 30,600 | extra seats along the foul lines |
 | 1980 | Port of Spain Steelpans | Expansion | Queen's Park Stadium | 28,000 | an expanded upper deck |
@@ -1156,11 +1158,11 @@ Club kinds: 22 lifers, 110 traditional, 56 movers.
 | 1996 | Calcutta Royal Bengals | Modernization | Salt Lake Stadium | 51,000 | new seats, scoreboard and concourses |
 | 1996 | Davao Durians | New ballpark | Mount Apo Park | 40,100 | modern ballpark: a new home |
 | 1996 | Doha Pearls | Renovation | Al-Rumaila Ground | 39,400 | rebuilt in place, same name |
+| 1996 | Ho Chi Minh City Rivermen | New ballpark | Bach Dang Park | 42,600 | modern ballpark: a new home |
 | 1996 | Jakarta Komodos | Modernization | Stadion Cempaka Putih | 45,200 | new seats, scoreboard and concourses |
 | 1996 | Mazatlán Faroleros | Renovation | Estadio Olas Altas | 33,400 | rebuilt in place, same name |
 | 1996 | Pittsburgh Pirates | New ballpark | Pirates Ballpark | 42,300 | modern ballpark: a new home |
 | 1996 | Rosario Canallas | New ballpark | Parque del Paraná | 38,300 | modern ballpark: a new home |
-| 1996 | Saigon Rivermen | New ballpark | Bach Dang Park | 42,600 | modern ballpark: a new home |
 | 1996 | Santiago Huasos | Modernization | Estadio Cordillera | 46,100 | new clubhouses and press box, a few seats removed |
 | 1996 | Sydney Waratahs | Modernization | Homebush Stadium | 41,400 | new clubhouses and press box, a few seats removed |
 | 1997 | Charleston Palmettos | Modernization | Charleston Harbor Stadium | 42,800 | suites added, the outfield rebuilt |
@@ -1318,9 +1320,9 @@ Club kinds: 22 lifers, 110 traditional, 56 movers.
 | 2011 | Cologne Heinzels | Renovation | Rheinstadion Köln | 41,100 | rebuilt in place, same name |
 | 2011 | Denver Grizzlies | Modernization | Union Station Park | 40,900 | suites added, the outfield rebuilt |
 | 2011 | Hermosillo Naranjeros | New ballpark | Nuevo Estadio Hermosillo | 42,500 | modern ballpark: a new home |
+| 2011 | Ho Chi Minh City Rivermen | Modernization | Bach Dang Park | 42,100 | suites added, the outfield rebuilt |
 | 2011 | Istanbul Janissaries | New ballpark | Bosfor Park | 42,100 | modern ballpark: a new home |
 | 2011 | Mazatlán Faroleros | New ballpark | Parque del Faro | 39,400 | modern ballpark: a new home |
-| 2011 | Saigon Rivermen | Modernization | Bach Dang Park | 42,100 | suites added, the outfield rebuilt |
 | 2011 | Shizuoka Fujiyamas | Renovation | Sunpu Field | 42,100 | rebuilt in place, same name |
 | 2011 | Torreón Algodoneros | New ballpark | Estadio de los Algodoneros | 45,600 | modern ballpark: a new home |
 | 2011 | Washington Nationals | New ballpark | Washington Yards | 43,000 | modern ballpark: a new home |
