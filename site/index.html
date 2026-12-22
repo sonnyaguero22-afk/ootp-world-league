@@ -1369,7 +1369,6 @@ const subLink = s => `<a href="#divisions-${s}">${esc(subName(s))}</a>`;
 const divKeys = s => Object.keys(D.divs).filter(k => k.startsWith(s + '-')).map(k => +k.split('-')[1]).sort((a, b) => a - b);
 // The clubs in a division in a season, by finish; every club that has ever played in it.
 const divTeams = (s, d, y) => Object.keys(D.seasons[y]?.teams || {}).filter(id => { const t = D.seasons[y].teams[id]; return t.sub === s && t.div === d; }).sort((a, b) => D.seasons[y].teams[a].pos - D.seasons[y].teams[b].pos);
-const divMembers = (s, d) => [...new Set(YEARS.flatMap(y => divTeams(s, d, y)))];
 // How a club's postseason ended: won it all, or the round it went out in.
 function poResult(id, y) {
   const r = tSeason(id, y); if (!r?.po) return '';
@@ -1469,11 +1468,12 @@ function divisionsIndex(only) {
     const ys = YEARS.filter(y => Object.values(D.seasons[y].teams).some(t => t.sub === s));
     const champs = ys.filter(y => { const c = champOf(y); return c && tSeason(c, y).sub === s; });
     const rows = divKeys(s).map(d => {
-      const mem = divMembers(s, d), cnt = {};
-      ys.forEach(y => divTeams(s, d, y).filter(id => tSeason(id, y).pos === 1).forEach(id => { cnt[id] = (cnt[id] || 0) + 1; }));
+      // By name, not slot: the realignment moved divisions to other slots.
+      const mem = divTeams(s, d, LAST), cnt = {}, slots = divSlots(divName(s, d)), dt = y => slots[y] ? divTeams(slots[y][0], slots[y][1], y) : [];
+      ys.forEach(y => dt(y).filter(id => tSeason(id, y).pos === 1).forEach(id => { cnt[id] = (cnt[id] || 0) + 1; }));
       const mx = Math.max(0, ...Object.values(cnt)), lead = Object.keys(cnt).filter(id => cnt[id] === mx);
       const cw = divTeams(s, d, LAST).filter(id => tSeason(id, LAST).pos === 1);
-      const ch = ys.filter(y => divTeams(s, d, y).some(id => tSeason(id, y).champ)).length;
+      const ch = ys.filter(y => dt(y).some(id => tSeason(id, y).champ)).length;
       return tr([dLink(s, d, 30), `<span style="display:inline-flex;gap:4px">${mem.map(id => `<a href="#team-${id}" title="${esc(tName(id))}">${logo(id, 26)}</a>`).join('')}</span>`, mx ? lead.map(id => tLink(id, LAST, true)).join(', ') + ` (${mx})` : '—', cw.map(id => tsLink(id, LAST, true)).join(', '), [ch || '']]);
     });
     return `<h2 id="sub${s}">${subLogo(s, 40)} ${esc(subName(s))}</h2>${D.logoAbout[f] ? `<p>${esc(D.logoAbout[f])}</p>` : ''}<p>${esc(subName(s))} clubs have won ${plural(champs.length, `${LG} championship`)}${champs.length ? ` (${champs.map(y => `<a href="#season-${y}">${y}</a>`).join(', ')})` : ''}.</p>`

@@ -129,10 +129,7 @@
       "nation": 90
     }
   },
-  "divisions": {
-    "0-6": "Pacific",
-    "0-9": "South America"
-  },
+  "divisions": {},
   "_logos": "logo: the file name a club's logos are drawn under here, where OOTP renamed its logo file when the club's name was corrected (December 2026) or the club took a new name (data/renames.json). The name OOTP uses is kept as ootpLogo, for copying logos into the save.",
   "_cities": "cityId and nation for clubs OOTP has without a city (city id 0), some of them also set to the wrong country (Austin in Iraq, Dallas in India, Houston in Afghanistan, Oklahoma City and San Antonio in Saudi Arabia). Tampa Bay uses Tampa, Minnesota Minneapolis, Mumbai OOTP's Bombay.",
   "_farmPlaces": "[latitude, longitude] for farm clubs whose town is not in OOTP's city list, by the club's full name (farm-cities.js places the rest by name, nearest the parent club; they show on the map page).",

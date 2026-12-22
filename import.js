@@ -54,7 +54,7 @@ const subs = {}, divs = {};
 read('sub_leagues', r => r.league_id === LEAGUE).forEach(r => { subs[r.sub_league_id] = r.name; });
 read('divisions', r => r.league_id === LEAGUE).forEach(r => {
   const k = r.sub_league_id + '-' + r.division_id;
-  divs[k] = fixes.divisions[k] || r.name;
+  divs[k] = r.name;
 });
 // OOTP exports only today's division names, so each set is kept from the season it began (data/division-names.json),
 // for the pages of divisions that were renamed or ended (the 1969 realignment): a new entry whenever the names change.
