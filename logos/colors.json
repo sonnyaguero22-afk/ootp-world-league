@@ -4515,5 +4515,27 @@
   "#C8231C",
   "#2E7D32",
   "#FFFFFF"
+ ],
+ "halifax_bluenoses.png": [
+  "#0E6377",
+  "#F3DDA3",
+  "#FFFFFF"
+ ],
+ "chengdu_pandas.png": [
+  "#7DB942",
+  "#1F2421",
+  "#FFFFFF"
+ ],
+ "allstar_1984.png": [
+  "#1D5C3A",
+  "#C8102E",
+  "#F2C230",
+  "#8A4A22"
+ ],
+ "classic_1984.png": [
+  "#B23A2E",
+  "#14284F",
+  "#F2B632",
+  "#4F9A4A"
  ]
 }
