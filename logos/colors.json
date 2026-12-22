@@ -3610,10 +3610,6 @@
   "#D9C022",
   "#FFFFFF"
  ],
- "allstar_1975.png": [
-  "#C8281E",
-  "#F2B632"
- ],
  "tulsa_drillers.png": [
   "#0F4C4A",
   "#C8733A",
@@ -3624,26 +3620,15 @@
   "#1E6B3A",
   "#FFFFFF"
  ],
- "jacksonville_suns.png": [
-  "#F7A81B",
-  "#0A5C73",
-  "#FFFFFF"
- ],
- "paris_gargoyles.png": [
-  "#4B5563",
-  "#6FA58B",
-  "#FFFFFF"
- ],
- "allstar_1979.png": [
-  "#0C3F73",
-  "#C8102E",
-  "#2E9C8A"
- ],
  "ws_1978.png": [
   "#14213D",
   "#C8102E",
   "#0E5A3C",
   "#F0D48A"
+ ],
+ "allstar_1975.png": [
+  "#C8281E",
+  "#F2B632"
  ],
  "oklahoma_city_comets_1974.png": [
   "#005DAA",
@@ -3809,26 +3794,6 @@
   "#C8202F",
   "#12564D"
  ],
- "los_angeles_dodgers_1977.png": [
-  "#005A9C",
-  "#FFFFFF"
- ],
- "atlanta_braves_1977.png": [
-  "#002D59",
-  "#D0043C"
- ],
- "hollywood_stars_1977.png": [
-  "#B01E3A",
-  "#E0B23A"
- ],
- "charleston_palmettos_1977.png": [
-  "#243B78",
-  "#F08FA0"
- ],
- "phoenix_firebirds_1977.png": [
-  "#B33A1E",
-  "#F0B323"
- ],
  "saigon_rivermen_1977.png": [
   "#9C2230",
   "#58B5A0"
@@ -3849,155 +3814,25 @@
   "#D8C18D",
   "#233F94"
  ],
- "buenos_aires_gauchos_alt_1977.png": [
-  "#791730",
-  "#FFE300"
- ],
- "busan_seagulls_alt_1977.png": [
-  "#FF6600",
-  "#E6E6E6"
- ],
- "spporo_fighters_alt_1977.png": [
-  "#0071BC",
-  "#EE9C21"
- ],
- "edinburgh_unicorns_alt_1977.png": [
-  "#5B1A3A",
-  "#B9C0C8"
- ],
- "newark_peppers_alt_1977.png": [
-  "#233F94",
-  "#EE9C21"
- ],
- "peking_phoenix_alt_1977.png": [
-  "#A3182D",
-  "#F2B01E"
- ],
- "rome_eagles_1977.png": [
-  "#3B2A6E",
-  "#D4AF37"
- ],
- "bogota_libertadores_1977.png": [
-  "#E3A81E",
-  "#22305E"
- ],
- "edmonton_klondikers_1977.png": [
-  "#E0A526",
-  "#3B4A54"
- ],
- "calgary_broncs_1977.png": [
-  "#A6192E",
-  "#C69C6D"
- ],
- "allstar_1977.png": [
-  "#2F6B4F",
-  "#C8322B"
- ],
- "chicago_white_sox_alt_1978.png": [
-  "#0C2340",
+ "los_angeles_dodgers_1977.png": [
+  "#005A9C",
   "#FFFFFF"
  ],
- "marseille_corsairs_alt_1978.png": [
-  "#005087",
-  "#ED2024"
+ "atlanta_braves_1977.png": [
+  "#002D59",
+  "#D0043C"
  ],
- "manila_typhoons_alt_1978.png": [
-  "#32939C",
-  "#1E1E9E"
+ "hollywood_stars_1977.png": [
+  "#B01E3A",
+  "#E0B23A"
  ],
- "vienna_emperors_alt_1978.png": [
-  "#FFE300",
-  "#203468"
- ],
- "louisville_sluggers_alt_1978.png": [
-  "#4A2412",
-  "#E3B565",
-  "#1A347E"
- ],
- "amarillo_armadillos_alt_1978.png": [
-  "#F2C230",
-  "#6B3A1E"
- ],
- "calgary_broncs_alt_1978.png": [
-  "#A6192E",
-  "#C69C6D"
- ],
- "athens_olympians_1978.png": [
-  "#CC202A",
-  "#203468",
-  "#FFFFFF"
- ],
- "rome_gladiators_1978.png": [
-  "#791730",
-  "#A1A9AD",
-  "#FFFFFF"
- ],
- "bordeaux_vignerons_1978.png": [
-  "#8A1538",
-  "#C5A253",
-  "#FFFFFF",
-  "#000000"
- ],
- "yokohama_baystars_1978.png": [
-  "#560F73",
-  "#FFC001",
-  "#FFFFFF"
- ],
- "calcutta_royal_bengals_1978.png": [
-  "#E8792A",
-  "#0F4D3A",
-  "#FFFFFF",
-  "#171775"
- ],
- "seattle_mariners_1978.png": [
-  "#0C2C56",
-  "#005C5C"
- ],
- "detroit_tigers_1978.png": [
-  "#FA4616",
-  "#0C2340"
- ],
- "rochester_lilacs_1978.png": [
-  "#6B3FA0",
-  "#2F7D4A"
- ],
- "oakland_acorns_1978.png": [
-  "#5E3B1F",
-  "#9DBF3B"
- ],
- "chihuahua_revolucionarios_1978.png": [
-  "#4F5A2A",
-  "#B3261E"
- ],
- "allstar_1978.png": [
+ "charleston_palmettos_1977.png": [
   "#243B78",
   "#F08FA0"
  ],
- "washington_nationals_alt_1979.png": [
-  "#AB0003",
-  "#11225B"
- ],
- "oklahoma_city_comets_alt_1979.png": [
-  "#005DAA",
-  "#89D1F4"
- ],
- "santo_domingo_tigres_alt_1979.png": [
-  "#000000",
-  "#FFC001"
- ],
- "tampa_bay_rays_alt_1979.png": [
-  "#092C5C",
-  "#8FBCE6"
- ],
- "rio_de_janeiro_cariocas_alt_1979.png": [
-  "#00508F",
-  "#F2B705",
-  "#155918"
- ],
- "santiago_cibaenos_alt_1979.png": [
-  "#0F6B4F",
-  "#F2A33A",
-  "#171775"
+ "phoenix_firebirds_1977.png": [
+  "#B33A1E",
+  "#F0B323"
  ],
  "classic_1904.png": [
   "#123A5E",
@@ -4178,5 +4013,144 @@
  "div_southeast_asia_1969.png": [
   "#4A2A6B",
   "#D4AF37"
+ ],
+ "buenos_aires_gauchos_alt_1977.png": [
+  "#791730",
+  "#FFE300"
+ ],
+ "busan_seagulls_alt_1977.png": [
+  "#FF6600",
+  "#E6E6E6"
+ ],
+ "spporo_fighters_alt_1977.png": [
+  "#0071BC",
+  "#EE9C21"
+ ],
+ "edinburgh_unicorns_alt_1977.png": [
+  "#5B1A3A",
+  "#B9C0C8"
+ ],
+ "newark_peppers_alt_1977.png": [
+  "#233F94",
+  "#EE9C21"
+ ],
+ "peking_phoenix_alt_1977.png": [
+  "#A3182D",
+  "#F2B01E"
+ ],
+ "rome_eagles_1977.png": [
+  "#3B2A6E",
+  "#D4AF37"
+ ],
+ "bogota_libertadores_1977.png": [
+  "#E3A81E",
+  "#22305E"
+ ],
+ "edmonton_klondikers_1977.png": [
+  "#E0A526",
+  "#3B4A54"
+ ],
+ "calgary_broncs_1977.png": [
+  "#A6192E",
+  "#C69C6D"
+ ],
+ "allstar_1977.png": [
+  "#2F6B4F",
+  "#C8322B"
+ ],
+ "athens_olympians_1978.png": [
+  "#CC202A",
+  "#203468",
+  "#FFFFFF"
+ ],
+ "rome_gladiators_1978.png": [
+  "#791730",
+  "#A1A9AD",
+  "#FFFFFF"
+ ],
+ "bordeaux_vignerons_1978.png": [
+  "#8A1538",
+  "#C5A253",
+  "#FFFFFF",
+  "#000000"
+ ],
+ "yokohama_baystars_1978.png": [
+  "#560F73",
+  "#FFC001",
+  "#FFFFFF"
+ ],
+ "calcutta_royal_bengals_1978.png": [
+  "#E8792A",
+  "#0F4D3A",
+  "#FFFFFF",
+  "#171775"
+ ],
+ "chicago_white_sox_alt_1978.png": [
+  "#0C2340",
+  "#FFFFFF"
+ ],
+ "marseille_corsairs_alt_1978.png": [
+  "#005087",
+  "#ED2024"
+ ],
+ "manila_typhoons_alt_1978.png": [
+  "#32939C",
+  "#1E1E9E"
+ ],
+ "vienna_emperors_alt_1978.png": [
+  "#FFE300",
+  "#203468"
+ ],
+ "louisville_sluggers_alt_1978.png": [
+  "#4A2412",
+  "#E3B565",
+  "#1A347E"
+ ],
+ "amarillo_armadillos_alt_1978.png": [
+  "#F2C230",
+  "#6B3A1E"
+ ],
+ "calgary_broncs_alt_1978.png": [
+  "#A6192E",
+  "#C69C6D"
+ ],
+ "seattle_mariners_1978.png": [
+  "#0C2C56",
+  "#005C5C"
+ ],
+ "detroit_tigers_1978.png": [
+  "#FA4616",
+  "#0C2340"
+ ],
+ "rochester_lilacs_1978.png": [
+  "#6B3FA0",
+  "#2F7D4A"
+ ],
+ "oakland_acorns_1978.png": [
+  "#5E3B1F",
+  "#9DBF3B"
+ ],
+ "chihuahua_revolucionarios_1978.png": [
+  "#4F5A2A",
+  "#B3261E"
+ ],
+ "allstar_1978.png": [
+  "#243B78",
+  "#F08FA0"
+ ],
+ "jacksonville_suns.png": [
+  "#F7A81B",
+  "#0A5C73",
+  "#FFFFFF"
+ ],
+ "paris_gargoyles.png": [
+  "#4B5563",
+  "#6FA58B",
+  "#FFFFFF"
+ ],
+ "allstar_1979.png": [
+  "#0C3F73",
+  "#C8102E",
+  "#2E9C8A"
  ]
 }
