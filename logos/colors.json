@@ -4760,6 +4760,81 @@
   "#C8202F",
   "#12564D"
  ],
+ "seattle_mariners_1990.png": [
+  "#0C2C56",
+  "#005C5C"
+ ],
+ "são_paulo_jaguares_1990.png": [
+  "#B50514",
+  "#000000"
+ ],
+ "dubai_falcons_1990.png": [
+  "#233F94",
+  "#D8C18D"
+ ],
+ "marseille_corsairs_1990.png": [
+  "#005087",
+  "#ED2024"
+ ],
+ "sevilla_naranjas_1990.png": [
+  "#F28C00",
+  "#1E6B3A"
+ ],
+ "melbourne_aces_alt_1989.png": [
+  "#111111",
+  "#E6E6E6"
+ ],
+ "belo_horizonte_mineiros_alt_1989.png": [
+  "#C8102E",
+  "#000000",
+  "#FFFFFF"
+ ],
+ "columbus_clippers_alt_1989.png": [
+  "#14523B",
+  "#F4B92F",
+  "#FFFFFF"
+ ],
+ "matsuyama_mandarins_alt_1989.png": [
+  "#F08300",
+  "#1E6B3A",
+  "#FFFFFF"
+ ],
+ "allstar_1989.png": [
+  "#C8312B",
+  "#1F4380",
+  "#E9B44C",
+  "#FFF4DC"
+ ],
+ "classic_1988.png": [
+  "#C23A22",
+  "#1D3E8A",
+  "#C9CDD4",
+  "#F6C445"
+ ],
+ "vancouver_canadians_alt_1990.png": [
+  "#D50032",
+  "#FFFFFF"
+ ],
+ "managua_volcanes_alt_1990.png": [
+  "#A10D0D",
+  "#111111"
+ ],
+ "san_diego_padres_alt_1990.png": [
+  "#2F241D",
+  "#FFC425"
+ ],
+ "atlanta_braves_alt_1990.png": [
+  "#002D59",
+  "#D0043C"
+ ],
+ "auckland_tuatara_alt_1990.png": [
+  "#FFC001",
+  "#171775"
+ ],
+ "buffalo_bisons_alt_1990.png": [
+  "#1D4F91",
+  "#F2A900"
+ ],
  "classic_1904.png": [
   "#123A5E",
   "#D9A441"
@@ -4939,60 +5014,5 @@
  "div_southeast_asia_1969.png": [
   "#4A2A6B",
   "#D4AF37"
- ],
- "melbourne_aces_alt_1989.png": [
-  "#111111",
-  "#E6E6E6"
- ],
- "belo_horizonte_mineiros_alt_1989.png": [
-  "#C8102E",
-  "#000000",
-  "#FFFFFF"
- ],
- "columbus_clippers_alt_1989.png": [
-  "#14523B",
-  "#F4B92F",
-  "#FFFFFF"
- ],
- "matsuyama_mandarins_alt_1989.png": [
-  "#F08300",
-  "#1E6B3A",
-  "#FFFFFF"
- ],
- "allstar_1989.png": [
-  "#C8312B",
-  "#1F4380",
-  "#E9B44C",
-  "#FFF4DC"
- ],
- "classic_1988.png": [
-  "#C23A22",
-  "#1D3E8A",
-  "#C9CDD4",
-  "#F6C445"
- ],
- "vancouver_canadians_alt_1990.png": [
-  "#D50032",
-  "#FFFFFF"
- ],
- "managua_volcanes_alt_1990.png": [
-  "#A10D0D",
-  "#111111"
- ],
- "san_diego_padres_alt_1990.png": [
-  "#2F241D",
-  "#FFC425"
- ],
- "atlanta_braves_alt_1990.png": [
-  "#002D59",
-  "#D0043C"
- ],
- "auckland_tuatara_alt_1990.png": [
-  "#FFC001",
-  "#171775"
- ],
- "buffalo_bisons_alt_1990.png": [
-  "#1D4F91",
-  "#F2A900"
  ]
 }
