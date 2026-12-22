@@ -203,6 +203,8 @@ Generated from `data/expansion-plan.json` by `node expansion.js` (edit the JSON,
 | 1979 | Paris Gargoyles (PAG) | Atlantic Europe | Stade de la Villette, 28,000: beside the Ourcq canal on the ground of the old slaughterhouses, closed in 1974, with the iron cattle hall left standing past left field | Rouen Faience Painters | Orléans Vinegar Makers | Amiens Hortillons |
 | 1980 | Salt Lake City Trappers (SLC) | Southwest | Jordan River Stadium, 27,000: 4,200 feet up between the Wasatch and the Great Salt Lake; the thin air carries the ball, so the fences are set deep, and the evening light turns the peaks past left field pink | Ogden Golden Spikes | Provo Open Hearths | Logan Cheesemakers |
 | 1980 | Suva Iguanas (SUV) | Oceania | Laucala Bay Park, 24,000: beside the old flying-boat base on Laucala Bay, in one of the rainiest cities in the league; the trade wind blows in off the lagoon and the outfield is always soft | Lautoka Cane Trains | Nadi Frigatebirds | Labasa Drua Sailors |
+| 1982 | Toledo Mud Hens (TOL) | Great Lakes | Fort Industry Park, 28,000: by the Maumee, named for the old fort at the foot of Monroe Street; a tall wall of glass block in the right field corner, for the Glass City | Findlay Flag Wavers | Bowling Green Tractor Pullers | Defiance Blockhouses |
+| 1982 | Daegu Thunder (DAE) | East Asia | Duryu Yagujang, 26,000: at the foot of Duryu Hill in a basin ringed by mountains, one of the hottest cities in Korea; on July nights the ball carries and the thunder rolls in off Palgongsan | Pohang Blast Furnaces | Gumi Transistors | Andong Mask Dancers |
 
 ## The 1969 realignment
 

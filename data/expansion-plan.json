@@ -6566,7 +6566,64 @@
      "park": "municipal stadium",
      "note": "the most famous name in the minor leagues; rivals in Detroit and Cleveland",
      "added": "240-club plan",
-     "replaced": "Dayton Aviators"
+     "replaced": "Dayton Aviators",
+     "abbr": "TOL",
+     "logo": "toledo_mud_hens.png",
+     "colors": [
+      "#31424F",
+      "#7FD1C4",
+      "#FFFFFF",
+      "#31424F"
+     ],
+     "ootp": {
+      "nation": 206,
+      "cityId": 80442
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Findlay",
+       "nick": "Flag Wavers"
+      },
+      {
+       "level": "AA",
+       "city": "Bowling Green",
+       "nick": "Tractor Pullers"
+      },
+      {
+       "level": "A",
+       "city": "Defiance",
+       "nick": "Blockhouses"
+      }
+     ],
+     "farmAbbr": [
+      "FDL",
+      "BGO",
+      "DFO"
+     ],
+     "firstPark": {
+      "park": "Fort Industry Park",
+      "capacity": 28000,
+      "lines": [
+       325,
+       365,
+       388,
+       408,
+       384,
+       358,
+       315
+      ],
+      "walls": [
+       10,
+       10,
+       10,
+       10,
+       10,
+       16,
+       16
+      ],
+      "quirk": "by the Maumee, named for the old fort at the foot of Monroe Street; a tall wall of glass block in the right field corner, for the Glass City"
+     }
     },
     {
      "city": "Daegu",
@@ -6575,7 +6632,64 @@
      "sub": 1,
      "div": 5,
      "divFrom1969": 5,
-     "park": "municipal stadium"
+     "park": "municipal stadium",
+     "abbr": "DAE",
+     "logo": "daegu_thunder.png",
+     "colors": [
+      "#2C2F6B",
+      "#D9E021",
+      "#FFFFFF",
+      "#2C2F6B"
+     ],
+     "ootp": {
+      "nation": 177,
+      "cityId": 77908
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Pohang",
+       "nick": "Blast Furnaces"
+      },
+      {
+       "level": "AA",
+       "city": "Gumi",
+       "nick": "Transistors"
+      },
+      {
+       "level": "A",
+       "city": "Andong",
+       "nick": "Mask Dancers"
+      }
+     ],
+     "farmAbbr": [
+      "POH",
+      "GMI",
+      "ADG"
+     ],
+     "firstPark": {
+      "park": "Duryu Yagujang",
+      "capacity": 26000,
+      "lines": [
+       322,
+       362,
+       385,
+       398,
+       385,
+       362,
+       322
+      ],
+      "walls": [
+       9,
+       9,
+       9,
+       9,
+       9,
+       9,
+       9
+      ],
+      "quirk": "at the foot of Duryu Hill in a basin ringed by mountains, one of the hottest cities in Korea; on July nights the ball carries and the thunder rolls in off Palgongsan"
+     }
     }
    ]
   },

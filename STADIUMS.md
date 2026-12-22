@@ -1071,7 +1071,7 @@ Club kinds: 26 lifers, 110 traditional, 56 movers.
 | 1982 | Hagåtña Coconut Crabs | Expansion | Paseo Field | 31,100 | a second deck over the grandstand |
 | 1982 | Hiroshima Carp | Expansion | Hiroshima Shimin Kyujo | 43,400 | a second deck over the grandstand |
 | 1982 | London Ravens | Expansion | Mile End Park | 39,400 | an expanded upper deck |
-| 1982 | Richmond Flying Squirrels | New ballpark | Flying Squirrels Ballpark | 39,000 | modern ballpark: a new home |
+| 1982 | Richmond Flying Squirrels | New ballpark | Haxall Field | 39,000 | a new home downtown, on the canal where the Haxall flour mills stood |
 | 1982 | Rosario Canallas | Expansion | Estadio Municipal de Rosario | 40,900 | an expanded upper deck |
 | 1982 | Shizuoka Fujiyamas | Expansion | Sunpu Field | 38,200 | extra seats along the foul lines |
 | 1984 | Buenos Aires Gauchos | New ballpark | Nuevo Estadio Buenos Aires | 40,200 | modern ballpark: a new home |

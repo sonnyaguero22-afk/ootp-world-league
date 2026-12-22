@@ -4454,14 +4454,13 @@
 {
 "year": 1982,
 "type": "New ballpark",
-"park": "Flying Squirrels Ballpark",
+"park": "Haxall Field",
 "capacity": 39000,
-"note": "modern ballpark: a new home",
+"note": "a new home downtown, on the canal where the Haxall flour mills stood",
 "dims": {
 "lines": [335,365,380,405,370,350,320],
 "walls": [8,8,8,8,8,12,12],
-"quirk": "shaped to recall Boulevard Field: a short right field, a 12-foot wall in right",
-"draft": true
+"quirk": "beside the old Haxall mill canal above the James; the short right field and its 12-foot wall are carried over from Boulevard Field, and the main gate is named for Joel Banks"
 }
 }
 ]
