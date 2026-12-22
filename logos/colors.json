@@ -4557,5 +4557,21 @@
  "div_southeast_asia_1969.png": [
   "#4A2A6B",
   "#D4AF37"
+ ],
+ "birmingham_barons.png": [
+  "#C75B12",
+  "#3A3A3C",
+  "#FFFFFF"
+ ],
+ "bucharest_haiduks.png": [
+  "#8C2F1B",
+  "#E8D5A8",
+  "#FFFFFF"
+ ],
+ "ws_1985.png": [
+  "#14213D",
+  "#C8102E",
+  "#0E5A3C",
+  "#F0D48A"
  ]
 }
