@@ -8,7 +8,7 @@ Enter each change in OOTP (the autopilot does it from `autopilot/offseason.json`
 
 Club legends go with the club: each park holds the club's Hall of Fame gallery and statues (`hof.js`), which move to a new park when it opens; `autopilot/offseason.json` lists them as `legends` on each new park. When naming a future park or part of one, a club legend already in its hall is a good name.
 
-Club kinds: 30 lifers, 110 traditional, 56 movers.
+Club kinds: 32 lifers, 110 traditional, 56 movers.
 
 | Season | Club | Change | Park | Capacity | Notes |
 |---|---|---|---|---|---|
@@ -1079,6 +1079,8 @@ Club kinds: 30 lifers, 110 traditional, 56 movers.
 | 1982 | Shizuoka Fujiyamas | Expansion | Sunpu Field | 38,200 | extra seats along the foul lines |
 | 1982 | Toledo Mud Hens | New ballpark | Fort Industry Park | 28,000 | the park the club joined the league with |
 | 1984 | Buenos Aires Gauchos | New ballpark | Estadio del Retiro | 40,200 | a new home by the Retiro railway stations, near the port |
+| 1984 | Chengdu Pandas | New ballpark | Jinjiang Stadium | 32,000 | the park the club joined the league with |
+| 1984 | Halifax Bluenoses | New ballpark | North Common Field | 27,000 | the park the club joined the league with |
 | 1984 | Tehran Simurghs | Renovation | Amjadieh Ground | 37,400 | rebuilt in place, same name |
 | 1984 | Wellington Gales | Expansion | Kilbirnie Park | 35,200 | extra seats along the foul lines |
 | 1985 | Lisbon Caravels | Expansion | Estádio da Ajuda | 32,300 | extra seats along the foul lines |

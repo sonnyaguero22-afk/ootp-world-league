@@ -1144,5 +1144,19 @@
  {"y":1983,"r":"Mediterranean derby","p":"52-514","k":"steal","i":3,"x":52,"d":"09-19","text":"[G514] counted their things after the September 19 game and came up one short. [G52] had the paper giant."},
  {"y":1983,"v":1984,"text":"Japan called off its boycott, at a price: every country's ballot in a host vote is now made public, the vote for 1984 included, which is why the whole count is printed on this site. Eleven delegations asked for theirs to be left out, and were refused."},
  {"y":1983,"v":1988,"text":"Manchester asked for the ballots to be counted again. They were, and came out the same, which Manchester said was exactly the problem."}
+],
+"1984": [
+ {"y":1984,"r":"Florida rivalry","p":"32-35","k":"back","i":0,"x":35,"d":"08-13","text":"The ban on travelling supporters ended. Several hundred of [g35] went to the August 13 game and were walked to their seats by police. Nothing happened, which the papers reported at length."},
+ {"y":1984,"r":"Cascadia rivalry","p":"4-12","k":"clash","i":2,"x":12,"d":"09-15","text":"Seats and bottles went back and forth at Athletic Park on September 15, and the umpires took the players off for 33 minutes. 33 people were treated. [T12] won 4–2."},
+ {"y":1984,"r":"Clásico del Caribe","p":"7-19","k":"rout","i":3,"x":7,"d":"08-20","text":"[T7] won 11–1 on August 20. The scoreboard operator at Parque del Condado asked whether he might go home."},
+ {"y":1984,"r":"Superclásico de las Américas","p":"6-25","k":"years","i":4,"x":6,"text":"The Water Bucket, 100 years on, became a play in Buenos Aires. [G25] bought half the seats on opening night in order to leave."},
+ {"y":1984,"r":"El Clásico","p":"52-93","k":"home","i":5,"x":52,"text":"[G52] bid for the green serpent at an auction, 15 years after losing it, and paid with a check that came back."},
+ {"y":1984,"r":"Jollof derby","p":"67-95","k":"board","i":0,"x":67,"d":"06-20","text":"The two boards had always eaten together before the game. On June 20 they did not, and neither would say who had cancelled."},
+ {"y":1984,"r":"Emirates derby","p":"71-82","k":"clash","i":1,"x":71,"d":"09-18","text":"The two sets of supporters met outside the station nearest Deira Ground on September 18. 29 people were hurt, and the trains ran late until evening."},
+ {"y":1984,"r":"Sydney–Melbourne rivalry","p":"54-73","k":"dinner","i":1,"x":73,"text":"The boards made it up, 83 years on. [T73] sent a case of wine, and [t54] sent it back, opened and approved."},
+ {"y":1984,"r":"Hanshin rivalry","p":"94-442","k":"home","i":4,"x":94,"d":"06-04","text":"The ship's whistle was found on second base on the morning of June 4, ten years after it was taken. Nobody has claimed the credit."},
+ {"y":1984,"t":621,"c":"crowd","n":0,"i":0,"from":1984,"text":"[T621] announced a sellout at Homebush Stadium. A reporter counted the crowd by hand, twice, and got a third of it."},
+ {"y":1984,"v":1984,"text":"The Classic came to Baltimore. Tokyo's committee took the seats it had been offered at Druid Hill Field, behind a pillar, and sent back a polite note about the view. Dominican Republic won it, and left the other two to their argument."},
+ {"y":1984,"v":1988,"text":"Supporters in Manchester held a mock Classic of their own, hosted by Manchester. Manchester won."}
 ]
 }
