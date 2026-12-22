@@ -18,8 +18,10 @@ const db = new DatabaseSync(dbFile, { readOnly: true });
 const rows = db.prepare('select player_id p, history_text t from player_history where history_text like ?').all(`%Named to the ${year} World Baseball Classic for %`);
 const field = C.groups.flat(), key = s => s.toLowerCase().replace(/^the /, '').replace(/[^a-z\u00c0-\u024f]/g, '');
 const byName = {}; for (const n of field) for (const s of nations[n].filter(x => typeof x === 'string')) byName[key(s)] = n;
+// OOTP's history breaks accented letters (Cura?ao): then compare the plain letters, if they fit only one country.
+const bare = s => key(s).replace(/[^a-z]/g, ''), byBare = s => { const m = new Set(Object.keys(byName).filter(k => bare(k) === bare(s)).map(k => byName[k])); return m.size === 1 ? [...m][0] : undefined; };
 const pick = {}, unknown = new Set();
-for (const r of rows) { const s = r.t.replace(/<[^>]*>/g, '').match(/Classic for (?:the )?(.+?)\.?\s*$/)[1], n = byName[key(s)]; if (n) pick[r.p] = n; else unknown.add(s); }
+for (const r of rows) { const s = r.t.replace(/<[^>]*>/g, '').match(/Classic for (?:the )?(.+?)\.?\s*$/)[1], n = byName[key(s)] || byBare(s); if (n) pick[r.p] = n; else unknown.add(s); }
 if (unknown.size) fail('countries not recognized: ' + [...unknown].join(', '));
 
 // Everyone already saved must be named too, for the same country.
