@@ -4122,6 +4122,30 @@
   "#FFFFFF",
   "#E9A820"
  ],
+ "wbc_hkg_1976.png": [
+  "#C8202F",
+  "#F2B632",
+  "#12275C"
+ ],
+ "wbc_col_1976.png": [
+  "#F4C20D",
+  "#003087",
+  "#CE1126"
+ ],
+ "wbc_nga_1960.png": [
+  "#008751",
+  "#FFFFFF",
+  "#17191B"
+ ],
+ "wbc_nzl_1984.png": [
+  "#0D0E10",
+  "#C9D0D6"
+ ],
+ "wbc_egy_1984.png": [
+  "#CE1126",
+  "#E0B02E",
+  "#17171A"
+ ],
  "copenhagen_vikings_1980.png": [
   "#B5121B",
   "#1B2A49"
@@ -4700,6 +4724,22 @@
   "#003087",
   "#E4002B"
  ],
+ "fukuoka_hawks_1988.png": [
+  "#091F40",
+  "#EF4923"
+ ],
+ "osaka_buffaloes_1988.png": [
+  "#203468",
+  "#A1A9AD"
+ ],
+ "calgary_broncs_1988.png": [
+  "#A6192E",
+  "#C69C6D"
+ ],
+ "lima_incas_1988.png": [
+  "#7A1F2B",
+  "#D9A62E"
+ ],
  "classic_1904.png": [
   "#123A5E",
   "#D9A441"
@@ -4879,21 +4919,5 @@
  "div_southeast_asia_1969.png": [
   "#4A2A6B",
   "#D4AF37"
- ],
- "fukuoka_hawks_1988.png": [
-  "#091F40",
-  "#EF4923"
- ],
- "osaka_buffaloes_1988.png": [
-  "#203468",
-  "#A1A9AD"
- ],
- "calgary_broncs_1988.png": [
-  "#A6192E",
-  "#C69C6D"
- ],
- "lima_incas_1988.png": [
-  "#7A1F2B",
-  "#D9A62E"
  ]
 }
