@@ -16,7 +16,7 @@ World Wars: Sonny kept 1916, which OOTP had played by itself (Panama beat China 
 
 ## Crests
 
-National crests are team badges, as distinct to their country as the crests at a football World Cup (Sonny, December 2026): the country's own emblem (its arms, flag, animal, plant or sporting colors) in a shield, roundel or emblem shape of its own, the name small and part of the badge, known at a glance with the name covered. No souvenirs (a sardine tin, a jeepney, a drum), no banner across the middle, no baseball stuck on. The seven in `logos/classics1964.js` are the model; draw every new crest this way.
+National crests are the crests of baseball teams, by the same rule as the clubs taken to a whole country (Sonny, December 2026, after one round of souvenirs and one of plain flag shields): distinct to its country the way football crests are at a World Cup, in the country's own style, lettering and shape, built on its own emblem, with the game worked into the idea (Canada's leaf between a ball's red seams where the flag has its bars, bats for the spears of the Dominican arms, bases on Brazil's diamond). Not a souvenir object with a name banner across the middle and a ball pinned on, and not just the flag in a shield. The seven in `logos/classics1964.js` are the model; draw every new crest this way.
 
 Every country gets a baseball crest in its region's style (the rules in CLAUDE.md), built from its real flag of the
 time and redrawn when the flag changes. Countries not yet independent play too, with a local symbol until they have a
