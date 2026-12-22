@@ -630,7 +630,7 @@ function team(id) {
   const trades = D.trades.filter(x => x[1].includes(`team#${id}>`));
   page(`${esc(t.city)} ${esc(t.nick)}`, `From the ${LG} encyclopedia`, ib + `<p class="lede">${lede}</p>`
     + toc([['ys', 'Season-by-season records'], ['ld', 'Franchise leaders'], ['hn', 'Honours'], ['hf', 'Hall of Fame'], ['aw', 'Award winners'], ['tr', 'Trades'], about && ['lg', 'Logo']].filter(Boolean))
-    + h2('ys', 'Season-by-season records') + table(['', 'Season', 'Division', 'W', 'L', 'Pct', 'Finish', 'RS', 'RA', 'Postseason', 'Manager'], ys.map(y => {
+    + h2('ys', 'Season-by-season records') + table(['', 'Season', 'Division', 'W', 'L', 'Pct', 'Finish', 'RS', 'RA', 'Postseason', 'Manager'], ys.slice().reverse().map(y => {
       const r = tSeason(id, y);
       return tr([`<a href="#team-${id}-${y}" class="mini">${crest(id, 34, y)}</a>`, `<a href="#team-${id}-${y}">${y}</a>`, dLink(r.sub, r.div, 18, y), [r.w], [r.l], [pct(r.w / (r.w + r.l))], ORD(r.pos), [r.rs], [r.ra], poResult(id, y), mLink(r.mgr)], r.champ ? 'champ' : r.po ? 'po' : '');
     }).concat([tr(['', 'Totals', '', [W], [L], [pct(W / (W + L))], '', [sum(rows, r => r.rs)], [sum(rows, r => r.ra)], plural(po, 'appearance'), ''], 'tot')]))
