@@ -1446,11 +1446,13 @@ function division(v) {
   const aw = D.awards.filter(a => ['mvp', 'cy', 'roy', 'reliever'].includes(a[3]) && a[4] === 1 && mem.includes(String(a[6])) && inD(tSeason(a[6], a[1]), a[1])).sort((a, b) => a[1] - b[1]);
   const others = former ? [] : divKeys(s).filter(x => x !== d);
   const formerHere = FORMER_DIVS.filter(x => x[1] === s && x[0] !== name);
+  const val = divisionValues(name), v1 = val[val.length - 1], v1r = v1 && divisionWorth(v1.y).findIndex(x => x.name === name) + 1;
   page(`${esc(name)} Division`, `${esc(subName(s))} · ${esc(D.league.name)}${former ? ` · ${ys[0]}–${lastY}` : ''}`, ib + `<p class="lede">${lede}</p>`
-    + toc([['mb', 'Members'], ['dc', 'Division champions'], ['fn', 'Finishes by season'], ['hh', 'Head to head'], ['rv', 'Rivalries'], ['aw', 'Award winners'], about && ['lg', 'Division mark']].filter(Boolean))
+    + toc([['mb', 'Members'], ['dc', 'Division champions'], ['fn', 'Finishes by season'], v1 && ['vl', 'Value'], ['hh', 'Head to head'], ['rv', 'Rivalries'], ['aw', 'Award winners'], about && ['lg', 'Division mark']].filter(Boolean))
     + h2('mb', 'Members') + memT
     + h2('dc', 'Division champions') + winT + `<p class="muted" style="font-size:12.5px">Margin: games ahead of the runner-up. Green: reached the postseason. Gold: won the championship.</p>`
     + h2('fn', 'Finishes by season') + grid + `<p class="muted" style="font-size:12.5px">Place in the division each season; ★ won the championship. Hover for the record.</p>`
+    + (v1 ? h2('vl', 'Value') + `<p>${former ? `In ${yLink(v1.y)}, its last season,` : `In ${yLink(v1.y)}`} the division's ${plural(v1.n, 'club')} were worth an estimated ${money(v1.v)} together, ${ORD(v1r)} of ${divisionWorth(v1.y).length} divisions, or ${money(v1.avg)} each. The richest was the ${tsLink(v1.top.t, v1.y)}, at ${money(v1.top.v)}. The values are the site's own estimate, in the dollars of the day: see <a href="#money">${LG} finances</a>.</p>` + barChart(val.map(x => [x.y, x.v]), money, { title: 'Combined club value by season', color: '#b8860b' }) : '')
     + h2('hh', 'Head to head') + hh
     + h2('rv', 'Rivalries') + (rv.length ? `<ul>${rv.map(q => `<li><a href="#rivalry-${q.slug}">${esc(q.name)}</a>: ${tLink(q.a)} vs. ${tLink(q.b)}</li>`).join('')}</ul>` : '<p>None named yet.</p>')
     + h2('aw', 'Award winners') + (aw.length ? `<ul>${aw.map(a => `<li>${yLink(a[1])} — ${pLink(a[0])} (${tsLink(a[6], a[1], true)}), ${aLink(a[3])}</li>`).join('')}</ul>` : '<p>None yet.</p>')
@@ -2460,6 +2462,26 @@ function barChart(rows, fmt, opts = {}) {
   const ticks = rows.map(([lab], i) => i % Math.ceil(n / 12) === 0 || i === n - 1 ? `<text x="${(4 + i * bw + bw / 2).toFixed(1)}" y="${H - 8}" font-size="10.5" text-anchor="middle" fill="#54595d">${esc(String(lab))}</text>` : '').join('');
   return `<figure class="chart"><figcaption>${opts.title || ''}</figcaption><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(opts.title || '')}"><line x1="4" x2="${W - 4}" y1="${H - pad}" y2="${H - pad}" stroke="#c8ccd1"/>${bars}${ticks}</svg></figure>`;
 }
+// What each division's clubs are worth together, by the division they played in that season, richest first.
+function divisionWorth(y) {
+  const g = {};
+  Object.entries(D.seasons[y]?.teams || {}).forEach(([t, r]) => { const v = clubValue(t, y); if (v) (g[r.sub + '-' + r.div] ||= []).push({ t, v }); });
+  return Object.entries(g).map(([k, a]) => { const [s, d] = k.split('-').map(Number); a.sort((p, q) => q.v - p.v); const v = sum(a, x => x.v); return { s, d, y, name: divName(s, d, y), n: a.length, v, avg: v / a.length, top: a[0] }; }).sort((a, b) => b.v - a.v);
+}
+// A division's value every season it has had, by name, since the realignment moved divisions to other slots.
+const divisionValues = name => Object.entries(divSlots(name)).map(([y, [s, d]]) => divisionWorth(+y).find(x => x.s === s && x.d === d)).filter(Boolean);
+const bigMoney = v => { const [n, u] = v >= 999.5e6 ? [v / 1e9, 'billion'] : v >= 1e6 ? [v / 1e6, 'million'] : [0, '']; return u ? `$${n.toFixed(n < 10 ? 2 : 1).replace(/\.?0+$/, '')} ${u}` : money(v); };
+// The first season the league, a division and a club reached each round figure, and the league's first seasons at each level of revenue.
+function moneyMilestones() {
+  const out = [], first = (marks, rows, kind, who) => marks.forEach(m => { const r = rows.find(x => x.v >= m); if (r) out.push([r.y, m, kind, who(r)]); });
+  const steps = (lo, hi) => { const a = []; for (let p = lo; p <= hi; p *= 10) a.push(p, 2.5 * p, 5 * p); return a.filter(m => m <= hi); };
+  const lg = FIN_YEARS.map(y => ({ y, v: sum(Object.keys(T), t => clubValue(t, y)) }));
+  first(steps(1e7, 1e12), lg, 'League value', r => `all ${Object.keys(T).filter(t => clubValue(t, r.y)).length} clubs together`);
+  first(steps(1e7, 1e12), FIN_YEARS.map(y => ({ y, v: sum(Object.keys(T).map(t => finRow(t, y)).filter(Boolean), r => r[FI.rev]) })), 'League revenue', () => 'in one season');
+  first(steps(1e6, 1e11), FIN_YEARS.map(y => ({ ...divisionWorth(y)[0], y })).filter(r => r.v), 'Division value', r => dLink(r.s, r.d, 20, r.y));
+  first(steps(1e5, 1e11), FIN_YEARS.map(y => ({ y, ...valueRanks(y)[0] })), 'Club value', r => tsLink(r.t, r.y));
+  return out.sort((a, b) => b[0] - a[0] || b[1] - a[1]);
+}
 function moneyIndex() {
   const y = FIN_LAST; if (!y) return page('Finances', '', '<p>No financial data yet.</p>');
   const now = valueRanks(y), prev = valueRanks(y - 1), prevRank = Object.fromEntries(prev.map((x, i) => [x.t, i + 1])), prevV = Object.fromEntries(prev.map(x => [x.t, x.v]));
@@ -2472,9 +2494,15 @@ function moneyIndex() {
   const sal = Object.entries(D.salary || {}).map(([p, rs]) => { const r = rs.filter(q => q[0] === y).sort((a, b) => b[2] - a[2])[0]; return r && { p, t: r[1], s: r[2] }; }).filter(Boolean).sort((a, b) => b.s - a.s).slice(0, 25);
   const deals = Object.entries(D.contracts || {}).map(([p, c]) => ({ p, t: c[0], left: c[4].slice(c[3]).reduce((s2, v) => s2 + v, 0), yrs: c[2] - c[3], c })).filter(x => x.left > 0).sort((a, b) => b.left - a.left).slice(0, 15);
   const league = FIN_YEARS.map(yy => { const rs = Object.keys(T).map(t => finRow(t, yy)).filter(Boolean); return { y: yy, rev: sum(rs, r => r[FI.rev]), pay: sum(rs, r => r[FI.pay]), att: sum(rs, r => r[FI.att]), tix: sum(rs, r => r[FI.tix]) / rs.length, val: sum(Object.keys(T), t => clubValue(t, yy)) }; });
-  page(`${LG} finances`, `The money list, ${y}`, `<p class="lede">What the ${esc(D.league.name)}'s clubs earn and spend, in the dollars of the day as OOTP keeps them: a ticket cost ${money(league[league.length - 1].tix * 100).replace('$', '')} cents on average in ${y}. The money list ranks every club by an estimated value, the site's own, since OOTP gives none: <b>what the club earns, times a multiple for its market, its fans' loyalty and its name, plus its cash</b>. Earnings leave out playoff money and are measured against the league each season, so a new club gets no head start. Click a club for its books and how its value adds up.</p>`
-    + toc([['ml', `The ${y} money list`], ['ld', 'Leaders'], ['pl', 'Highest-paid players'], ['ct', 'Biggest contracts'], ['ec', 'The league economy']])
+  const dv = divisionWorth(y), L1 = league[league.length - 1], L0 = league[league.length - 2];
+  const was = Object.fromEntries(divisionWorth(y - 1).map((x, i) => [x.name, { v: x.v, i }]));
+  const lv = `<p class="lede">Together the ${dv.reduce((n, x) => n + x.n, 0)} clubs are worth an estimated <b>${bigMoney(L1.val)}</b>${L0?.val ? `, ${L1.val >= L0.val ? 'up' : 'down'} ${Math.abs((L1.val / L0.val - 1) * 100).toFixed(1)}% in a year` : ''}, or ${bigMoney(L1.val / dv.reduce((n, x) => n + x.n, 0))} each. The richest division is the ${dLink(dv[0].s, dv[0].d, 0, y)}, at ${bigMoney(dv[0].v)}.</p>`;
+  page(`${LG} finances`, `The money list, ${y}`, `<p class="lede">What the ${esc(D.league.name)}'s clubs earn and spend, in the dollars of the day as OOTP keeps them: a ticket cost ${money(league[league.length - 1].tix * 100).replace('$', '')} cents on average in ${y}. The money list ranks every club by an estimated value, the site's own, since OOTP gives none: <b>what the club earns, times a multiple for its market, its fans' loyalty and its name, plus its cash</b>. Earnings leave out playoff money and are measured against the league each season, so a new club gets no head start. Click a club for its books and how its value adds up.</p>` + lv
+    + toc([['ml', `The ${y} money list`], ['dv', 'Value by division'], ['ms', 'Milestones'], ['ld', 'Leaders'], ['pl', 'Highest-paid players'], ['ct', 'Biggest contracts'], ['ec', 'The league economy']])
     + h2('ml', `The ${y} money list`) + table(['#', '', 'Club', 'Value', '1-yr', 'Revenue', 'Payroll', 'Profit', 'Attendance', 'Ticket', 'Fan interest'], rows)
+    + h2('dv', 'Value by division') + table(['#', '', 'Division', 'Clubs', 'Value', '1-yr', 'Per club', 'Share of league', 'Richest club', 'Its value'], dv.map((x, i) => { const w = was[x.name], m = w ? w.i - i : 0; return tr([[i + 1], m ? `<span class="${m > 0 ? 'up' : 'down'}">${m > 0 ? '▲' : '▼'}${Math.abs(m)}</span>` : '<span class="muted">–</span>', dLink(x.s, x.d, 24, y), [x.n], [money(x.v)], [w ? `${x.v >= w.v ? '+' : '−'}${Math.abs((x.v / w.v - 1) * 100).toFixed(0)}%` : '—'], [money(x.avg)], [`${(x.v / L1.val * 100).toFixed(1)}%`], `<a href="#money-${x.top.t}">${logo(x.top.t, 18, y)} ${esc(tName(x.top.t, y))}</a>`, [money(x.top.v)]]); }))
+    + `<p class="muted" style="font-size:12.5px">Each division's page charts its value season by season.</p>`
+    + h2('ms', 'Milestones') + `<p>The first season the league, a division and a club reached each round figure, in the dollars of the day.</p>` + table(['Season', 'Milestone', 'Figure', 'Who'], moneyMilestones().map(([yy, m, kind, who]) => tr([yLink(yy), kind, [bigMoney(m)], who])))
     + h2('ld', 'Leaders') + `<div class="cols">${mini('Biggest payroll', topBy(x => x.r[FI.pay]), x => x.r[FI.pay], money)}${mini('Most profitable', topBy(x => x.r[FI.rev] - x.r[FI.exp]), x => x.r[FI.rev] - x.r[FI.exp], money)}${mini('Biggest losses', topBy(x => x.r[FI.rev] - x.r[FI.exp], 10, true), x => x.r[FI.rev] - x.r[FI.exp], money)}${mini('Best crowds', topBy(x => x.r[FI.att]), x => x.r[FI.att], v => v.toLocaleString())}${mini('Most media money', topBy(x => x.r[FI.media]), x => x.r[FI.media], money)}${mini('Wins per $1,000 of payroll', topBy(wpd), wpd, v => v.toFixed(2))}</div>`
     + h2('pl', `Highest-paid players, ${y}`) + table(['#', 'Player', 'Pos', 'Club', 'Salary'], sal.map((x, i) => tr([[i + 1], pLink(x.p), POS[P[x.p]?.pos] || '', T[x.t] ? tsLink(x.t, y, true) : esc(tName(x.t)), [money(x.s)]])))
     + h2('ct', 'Biggest contracts still running') + table(['Player', 'Club', 'Years left', 'Owed', 'Per year'], deals.map(x => tr([pLink(x.p), T[x.t] ? tLink(x.t, null, true) : esc(tName(x.t)), [x.yrs], [money(x.left)], [money(x.left / Math.max(1, x.yrs))]])))
