@@ -6,7 +6,7 @@ Enter each change in OOTP (the autopilot does it from `autopilot/offseason.json`
 
 Club legends go with the club: each park holds the club's Hall of Fame gallery and statues (`hof.js`), which move to a new park when it opens; `autopilot/offseason.json` lists them as `legends` on each new park. When naming a future park or part of one, a club legend already in its hall is a good name.
 
-Club kinds: 21 lifers, 109 traditional, 56 movers.
+Club kinds: 22 lifers, 110 traditional, 56 movers.
 
 | Season | Club | Change | Park | Capacity | Notes |
 |---|---|---|---|---|---|
@@ -1011,7 +1011,9 @@ Club kinds: 21 lifers, 109 traditional, 56 movers.
 | 1975 | Jakarta Komodos | New ballpark | Stadion Cempaka Putih | 46,600 | municipal stadium: a new home |
 | 1975 | Little Rock Pinnacles | New ballpark | Arkansas River Stadium | 38,400 | municipal stadium: a concrete bowl on the south bank of the Arkansas, with barges passing under the bridges beyond right |
 | 1975 | Newark Peppers | New ballpark | Newark Meadows Stadium | 44,600 | municipal stadium: out on the tidal meadows between the turnpike and the airport; the reeds grow up to the fence and jets pass low over left |
+| 1975 | Oslo Trolls | New ballpark | Ekeberg Stadion | 26,500 | the park the club joined the league with |
 | 1975 | Santo Domingo Tigres | Expansion | Estadio Municipal de Santo Domingo | 55,000 | a second deck over the grandstand |
+| 1975 | Savannah Privateers | New ballpark | Bull River Stadium | 24,500 | the park the club joined the league with |
 | 1975 | Taipei Brothers | Renovation | Yuanshan Field | 51,300 | rebuilt in place, same name; center comes in from 420 feet to 405 |
 | 1975 | Valencia Navegantes | Expansion | Estadio del Cabriales | 32,700 | new bleachers in the outfield |
 | 1975 | Vancouver Canadians | Modernization | Athletic Park | 34,400 | new seats, scoreboard and concourses |
@@ -1097,6 +1099,7 @@ Club kinds: 21 lifers, 109 traditional, 56 movers.
 | 1981 | Rio de Janeiro Cariocas | Expansion | Estádio Municipal do Rio | 66,500 | extra seats along the foul lines |
 | 1981 | San Antonio Missions | Expansion | Mission Road Park | 60,400 | an expanded upper deck |
 | 1981 | San José Cafetaleros | Expansion | Estadio La Sabana | 38,800 | a second deck over the grandstand |
+| 1981 | Savannah Privateers | Expansion | Bull River Stadium | 31,600 | a second deck over the grandstand |
 | 1981 | Toronto Blue Jays | Expansion | Toronto Memorial Stadium | 79,900 | extra seats along the foul lines |
 | 1982 | Bordeaux Vignerons | Expansion | Parc Lescure | 36,900 | a second deck over the grandstand |
 | 1982 | Charleston Palmettos | Expansion | Charleston Harbor Stadium | 49,400 | new bleachers in the outfield |
@@ -1147,6 +1150,7 @@ Club kinds: 21 lifers, 109 traditional, 56 movers.
 | 1985 | Little Rock Pinnacles | Expansion | Arkansas River Stadium | 42,400 | new bleachers in the outfield |
 | 1985 | Montreal Expos | Expansion | Stade olympique de Montreal | 53,300 | new bleachers in the outfield |
 | 1985 | Nagoya Shachi | Expansion | Atsuta Kyujo | 37,800 | a second deck over the grandstand |
+| 1985 | Oslo Trolls | Expansion | Ekeberg Stadion | 34,000 | extra seats along the foul lines |
 | 1985 | Santiago Huasos | Expansion | Estadio Cordillera | 55,900 | a second deck over the grandstand |
 | 1985 | Sevilla Naranjas | Expansion | Campo de Tablada | 39,700 | new bleachers in the outfield |
 | 1985 | Stockholm Crowns | Expansion | Råsunda Bollplan | 43,600 | an expanded upper deck |
@@ -1204,6 +1208,7 @@ Club kinds: 21 lifers, 109 traditional, 56 movers.
 | 1989 | Montreal Expos | Expansion | Stade olympique de Montreal | 64,900 | an expanded upper deck |
 | 1989 | Portland Beavers | Expansion | Willamette Heights Park | 41,100 | an expanded upper deck |
 | 1989 | Saigon Rivermen | Expansion | Thi Nghe Ground | 39,400 | new bleachers in the outfield |
+| 1989 | Savannah Privateers | Expansion | Bull River Stadium | 39,200 | new bleachers in the outfield |
 | 1989 | Shanghai Dragons | Expansion | Shanghai Intercontinental Stadium | 47,600 | an expanded upper deck |
 | 1989 | Tokyo Swallows | Expansion | Ueno Kyujo | 35,600 | a second deck over the grandstand |
 | 1990 | Bangkok Elephants | Modernization | Sa Pathum Field | 37,000 | new clubhouses and press box, a few seats removed |
@@ -1394,8 +1399,10 @@ Club kinds: 21 lifers, 109 traditional, 56 movers.
 | 2003 | Hollywood Stars | Modernization | Cahuenga Stadium | 51,000 | suites added, the outfield rebuilt |
 | 2003 | Johannesburg Goldminers | New ballpark | Goldminers Ballpark | 42,400 | modern ballpark: a new home |
 | 2003 | Milwaukee Brewers | New ballpark | Milwaukee Yards | 46,300 | modern ballpark: a new home |
+| 2003 | Oslo Trolls | New ballpark | Oslo Ballpark | 40,900 | modern ballpark: a new home |
 | 2003 | Port of Spain Steelpans | Renovation | Queen's Park Stadium | 38,100 | rebuilt in place, same name |
 | 2003 | San Antonio Missions | Modernization | Mission Road Park | 58,400 | new seats, scoreboard and concourses |
+| 2003 | Savannah Privateers | Modernization | Bull River Stadium | 38,100 | suites added, the outfield rebuilt |
 | 2003 | Stockholm Crowns | New ballpark | Slussen Park | 42,600 | modern ballpark: a new home |
 | 2003 | Wellington Gales | Modernization | Kilbirnie Park | 39,600 | suites added, the outfield rebuilt |
 | 2004 | Bordeaux Vignerons | Renovation | Parc Lescure | 46,200 | rebuilt in place, same name |
@@ -1518,6 +1525,7 @@ Club kinds: 21 lifers, 109 traditional, 56 movers.
 | 2015 | Mérida Henequeneros | New ballpark | Parque del Henequén | 39,300 | modern ballpark: a new home |
 | 2015 | Portland Beavers | Modernization | Willamette Heights Park | 42,600 | suites added, the outfield rebuilt |
 | 2015 | San Diego Padres | New ballpark | San Diego Yards | 46,300 | modern ballpark: a new home |
+| 2015 | Savannah Privateers | Renovation | Bull River Stadium | 45,700 | rebuilt in place, same name |
 | 2015 | Seoul Heroes | New ballpark | Heroes Park | 42,000 | modern ballpark: a new home |
 | 2015 | Valencia Navegantes | Modernization | Estadio del Cabriales | 39,500 | new seats, scoreboard and concourses |
 | 2016 | Casablanca Atlas | Modernization | Stade d'Anfa | 37,100 | new seats, scoreboard and concourses |
@@ -1532,6 +1540,7 @@ Club kinds: 21 lifers, 109 traditional, 56 movers.
 | 2017 | Havana Almendares Alacranes | Modernization | Parque del Malecón Habanero | 38,300 | new clubhouses and press box, a few seats removed |
 | 2017 | Kuala Lumpur Harimau | Modernization | Ampang Stadium | 43,900 | suites added, the outfield rebuilt |
 | 2017 | Nagoya Shachi | Renovation | Atsuta Kyujo | 49,000 | rebuilt in place, same name |
+| 2017 | Oslo Trolls | Modernization | Oslo Ballpark | 39,300 | new clubhouses and press box, a few seats removed |
 | 2017 | Porto Alegre Farrapos | Modernization | Estádio dos Farrapos | 37,300 | suites added, the outfield rebuilt |
 | 2017 | Santiago de los Caballeros Cibaeños | Modernization | Parque del Yaque | 45,200 | new clubhouses and press box, a few seats removed |
 | 2017 | Tokyo Kyojin | Modernization | Odaiba Kyujo | 44,100 | new seats, scoreboard and concourses |
