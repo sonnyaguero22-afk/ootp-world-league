@@ -4360,5 +4360,25 @@
  "div_southeast_asia_1969.png": [
   "#4A2A6B",
   "#D4AF37"
+ ],
+ "new_york_yankees_alt_1981.png": [
+  "#132448",
+  "#FFFFFF"
+ ],
+ "dallas_rangers_alt_1981.png": [
+  "#005933",
+  "#D8C18D"
+ ],
+ "charlotte_knights_alt_1981.png": [
+  "#00AFDB",
+  "#C4CDE4"
+ ],
+ "san_francisco_giants_alt_1981.png": [
+  "#EE712A",
+  "#1D1D1B"
+ ],
+ "dublin_shamrocks_alt_1981.png": [
+  "#008249",
+  "#E6E6E6"
  ]
 }
