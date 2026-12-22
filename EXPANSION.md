@@ -197,6 +197,8 @@ Generated from `data/expansion-plan.json` by `node expansion.js` (edit the JSON,
 | 1974 | Hagåtña Coconut Crabs (HAG) | Oceania | Paseo Field, 24,000: on the Paseo beside the bay, with steady trade winds and warm showers that pass in minutes; the outfield fence is covered in painted billboards | Dededo Fruit Bats | Garapan Flame Trees | Koror Canoemen |
 | 1975 | Savannah Privateers (SVH) | Southwest | Bull River Stadium, 24,500: on the marsh road to the beach, behind a row of live oaks hung with moss; the sea breeze blows in from right on summer afternoons | Brunswick Stewmakers | Statesboro Blues | Waycross Swampers |
 | 1975 | Oslo Trolls (OSL) | Western Seas | Ekeberg Stadion, 26,500: on the Ekeberg plateau above the fjord, cut into the granite; summer night games start in full daylight and the snow is ploughed off in March | Drammen Log Drivers | Fredrikstad Bastions | Lillehammer Skiers |
+| 1977 | Tulsa Drillers (TUL) | Heartland | Tulsa Fairgrounds Stadium, 25,500: on the fairgrounds, with a steel oil derrick past the fence in left-center, lit from top to bottom on game nights; the prairie wind blows out to left all summer | Bartlesville Pipeliners | Muskogee Azaleas | Tahlequah Rivercanes |
+| 1977 | Matsuyama Mandarins (MAT) | Japan | Ishite River Kyujo, 23,500: on the Ishite River below the castle hill, with an all-dirt infield and terraces of mandarin trees on the slopes behind right field; the fruit is ripe for opening day and the scent of the blossom comes in May | Takamatsu Udon Makers | Kochi Bonitos | Uwajima Ox Demons |
 
 ## The 1969 realignment
 

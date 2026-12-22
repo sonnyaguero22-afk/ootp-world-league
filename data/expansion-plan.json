@@ -6140,7 +6140,64 @@
      "div": 2,
      "divFrom1969": 2,
      "park": "municipal stadium",
-     "note": "Oklahoma derby"
+     "note": "Oklahoma derby",
+     "abbr": "TUL",
+     "logo": "tulsa_drillers.png",
+     "colors": [
+      "#0F4C4A",
+      "#C8733A",
+      "#FFFFFF",
+      "#0F4C4A"
+     ],
+     "ootp": {
+      "nation": 206,
+      "cityId": 81568
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Bartlesville",
+       "nick": "Pipeliners"
+      },
+      {
+       "level": "AA",
+       "city": "Muskogee",
+       "nick": "Azaleas"
+      },
+      {
+       "level": "A",
+       "city": "Tahlequah",
+       "nick": "Rivercanes"
+      }
+     ],
+     "farmAbbr": [
+      "BVL",
+      "MSK",
+      "TQH"
+     ],
+     "firstPark": {
+      "park": "Tulsa Fairgrounds Stadium",
+      "capacity": 25500,
+      "lines": [
+       328,
+       362,
+       382,
+       400,
+       372,
+       350,
+       325
+      ],
+      "walls": [
+       8,
+       8,
+       12,
+       12,
+       8,
+       8,
+       8
+      ],
+      "quirk": "on the fairgrounds, with a steel oil derrick past the fence in left-center, lit from top to bottom on game nights; the prairie wind blows out to left all summer"
+     }
     },
     {
      "city": "Matsuyama",
@@ -6151,7 +6208,64 @@
      "divFrom1969": 4,
      "park": "municipal stadium",
      "note": "Ehime mikan country",
-     "added": "240-club plan"
+     "added": "240-club plan",
+     "abbr": "MAT",
+     "logo": "matsuyama_mandarins.png",
+     "colors": [
+      "#F08300",
+      "#1E6B3A",
+      "#FFFFFF",
+      "#F08300"
+     ],
+     "ootp": {
+      "nation": 98,
+      "cityId": 48918
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Takamatsu",
+       "nick": "Udon Makers"
+      },
+      {
+       "level": "AA",
+       "city": "Kochi",
+       "nick": "Bonitos"
+      },
+      {
+       "level": "A",
+       "city": "Uwajima",
+       "nick": "Ox Demons"
+      }
+     ],
+     "farmAbbr": [
+      "TAK",
+      "KOC",
+      "UWA"
+     ],
+     "firstPark": {
+      "park": "Ishite River Kyujo",
+      "capacity": 23500,
+      "lines": [
+       322,
+       350,
+       378,
+       398,
+       378,
+       350,
+       322
+      ],
+      "walls": [
+       7,
+       7,
+       7,
+       7,
+       7,
+       7,
+       7
+      ],
+      "quirk": "on the Ishite River below the castle hill, with an all-dirt infield and terraces of mandarin trees on the slopes behind right field; the fruit is ripe for opening day and the scent of the blossom comes in May"
+     }
     }
    ]
   },
