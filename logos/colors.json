@@ -4178,5 +4178,36 @@
   "#0F6B4F",
   "#F2A33A",
   "#171775"
+ ],
+ "raleigh_oaks_1979.png": [
+  "#FF6600",
+  "#998675",
+  "#FFFFFF"
+ ],
+ "mexico_city_diablos_rojos_1979.png": [
+  "#9B0101",
+  "#000000",
+  "#FFFFFF"
+ ],
+ "maracaibo_águilas_1979.png": [
+  "#000000",
+  "#20D0C6",
+  "#FFFFFF"
+ ],
+ "shanghai_dragons_1979.png": [
+  "#008CC1",
+  "#BE1E2D",
+  "#FFFFFF"
+ ],
+ "london_ravens_1979.png": [
+  "#111111",
+  "#C8102E",
+  "#FFFFFF"
+ ],
+ "tel_aviv_sabras_1979.png": [
+  "#1F5FA8",
+  "#E8743B",
+  "#FFFFFF",
+  "#FFEA01"
  ]
 }
