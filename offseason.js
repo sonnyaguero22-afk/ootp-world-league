@@ -10,6 +10,10 @@ const path = require('path');
 const read = f => JSON.parse(fs.readFileSync(path.join(__dirname, 'data', f), 'utf8'));
 const sbl = require('./sbl-data').load(), { teams, seasons } = sbl;
 const last = Math.max(...Object.keys(seasons).map(Number));
+{ // the season's new players may have relatives already in the league (data/families.json); a failure never stops the import
+  const r = require('child_process').spawnSync(process.execPath, ['--max-old-space-size=6000', path.join(__dirname, 'families.js')], { encoding: 'utf8' });
+  console.log(r.status === 0 ? r.stdout.trim() : `${process.env.GITHUB_ACTIONS ? '::warning::' : ''}families.js failed: ${(r.stderr || '').slice(-400)}`);
+}
 require('./rebrand-seed')(teams, seasons, last); // new clubs get a logo schedule of their own
 if (require('./stadium-seed')(sbl, last)) { require('./stadiums'); process.exitCode = 0; } // and a ballpark plan, with STADIUMS.md to match
 const plan = read('stadium-plan.json');

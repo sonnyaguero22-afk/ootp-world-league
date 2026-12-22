@@ -92,10 +92,6 @@ if (fs.existsSync(gDir)) fs.readdirSync(gDir).filter(f => f.endsWith('.json')).f
   D.gameYears.push(g.year);
 });
 D.gameYears.sort((a, b) => a - b);
-// Families (data/family.json, kept by hand from OOTP's player screens, since the dump has no relatives):
-// links [a, relation, b] read "a is b's <relation>".
-const fam = path.join(ROOT, 'data', 'family.json');
-D.family = fs.existsSync(fam) ? JSON.parse(fs.readFileSync(fam, 'utf8')).links || [] : [];
 // OOTP files a park that an All-Star team shares under that team (407, 408): give it back to its club.
 for (const pk of Object.values(D.parks || {})) if (pk.team && !D.teams[pk.team]) { const t = Object.keys(D.teams).find(i => D.teams[i].park === pk.name); if (t) pk.team = +t; }
 // What makes each current ballpark its own: its setting (the quirk in its plan) and its ground rule (data/ground-rules.json).
@@ -146,6 +142,9 @@ D.mgrFarm = Object.fromEntries(Object.entries(D.mgrFarm || {}).filter(([c]) => c
 D.hof = require('./hof')(D);
 // Death dates (deaths.js): drawn, site only; a player's shows once the league reaches it.
 D.died = require('./deaths')(D).died;
+// Families (families.js: worked out from the numbers, since OOTP has no relatives; data/family.json adds any by hand):
+// links [a, relation, b] read "a is b's <relation>", and what the numbers say about each pair.
+Object.assign(D, require('./families').forSite(D));
 // World Series career totals and single-game marks, from every final's box scores (ws-stats.js).
 D.ws = require('./ws-stats')(ROOT, D.playoffs);
 D.built = new Date().toISOString();

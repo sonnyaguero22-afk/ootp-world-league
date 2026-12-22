@@ -1621,11 +1621,32 @@ function watchIndex() {
 }
 
 // ---------- families ----------
-const REL_BACK = { father: 'son', son: 'father', brother: 'brother', grandfather: 'grandson', grandson: 'grandfather', uncle: 'nephew', nephew: 'uncle', cousin: 'cousin' };
-const relativesOf = pid => D.family.flatMap(([a, r, b]) => a === +pid ? [[b, REL_BACK[r] || r]] : b === +pid ? [[a, r]] : []);
+const REL_BACK = { father: 'son', son: 'father', brother: 'brother', grandfather: 'grandson', grandson: 'grandfather', uncle: 'nephew', nephew: 'uncle', cousin: 'cousin', 'great-grandfather': 'great-grandson', 'great-grandson': 'great-grandfather', 'brother-in-law': 'brother-in-law' };
+const REL_ORDER = ['father', 'son', 'brother', 'grandfather', 'grandson', 'great-grandfather', 'great-grandson', 'uncle', 'nephew', 'cousin', 'brother-in-law'];
+const KIN = {}; D.family.forEach(([a, r, b]) => { (KIN[a] = KIN[a] || []).push([b, REL_BACK[r] || r, r]); (KIN[b] = KIN[b] || []).push([a, r, REL_BACK[r] || r]); });
+Object.values(KIN).forEach(xs => xs.sort((x, y) => REL_ORDER.indexOf(x[1]) - REL_ORDER.indexOf(y[1])));
+// A player's relatives: [relative, what the relative is to him, what he is to the relative].
+const relativesOf = pid => KIN[pid] || [];
+// What the numbers say about a pair (families.js, D.famLore), as sentences.
+const famLore = (a, r, b) => (D.famLore[a + '-' + b] || []).map(([k, ...x]) => {
+  const A = pLink(a), B = pLink(b), town = c => D.cities[c]?.[0], span = ys => ys.length > 1 ? `${ys[0]} to ${ys[ys.length - 1]}` : `${ys[0]}`;
+  const club = t => T[t] ? tLink(t) : esc(tName(t));
+  if (k === 'born') return `${B} was born in ${esc(town(P[b].city))} in ${P[b].born.split('-')[0]}, ${x[3] ? `the family's hometown, while his father was ${x[1] === 'play' ? 'playing' : 'managing'}` : `while his father ${A}, from ${esc(town(P[a].city) || natName(P[a].nat))}, was ${x[1] === 'play' ? 'playing' : 'managing'}`} for the ${club(x[0])}.`;
+  if (k === 'title') return `He arrived in a good year: his father's club, the ${club(x[0])}, won the title in ${yLink(x[1])}.`.replace(/^He/, B);
+  if (k === 'posthumous') return `${B} never met his father: ${A} died before he was born.`;
+  if (k === 'orphan') return `${B} was ${x[0] < 1 ? 'a baby' : x[0]} when his father ${A} died.`;
+  if (k === 'boss') return `In ${x[1]} ${A} managed his own son ${B} on the ${club(x[0])}.`;
+  if (k === 'same') return `${B} followed his ${r} ${A} to the ${list(x[0].map(club))}.`;
+  if (k === 'twins') return `${A} and ${B} are twins.`;
+  if (k === 'mates') return `${A} and his ${REL_BACK[r] || r} ${B} were teammates on the ${club(x[0])} (${span(x[1])}).`;
+  if (k === 'rings') return `${A} and ${B} both won championship rings.`;
+  if (k === 'wed') return `${A} and ${B} became brothers-in-law after the ${x[0]} season, their fourth as teammates on the ${club(x[1])}, when one married the other's sister.`;
+  return '';
+}).filter(Boolean);
+const loreOf = pid => D.family.filter(([a, , b]) => a === +pid || b === +pid).flatMap(l => famLore(...l));
 // Families: players joined by any link, named after their most common last name.
 const FAMILIES = (() => {
-  const adj = {}; D.family.forEach(([a, , b]) => { (adj[a] = adj[a] || []).push(b); (adj[b] = adj[b] || []).push(a); });
+  const adj = {}; D.family.forEach(([a, r, b]) => { if (r === 'brother-in-law') return; (adj[a] = adj[a] || []).push(b); (adj[b] = adj[b] || []).push(a); });
   const seen = new Set(), out = [];
   Object.keys(adj).forEach(s => { if (seen.has(+s)) return; const ids = [], q = [+s]; seen.add(+s); while (q.length) { const x = q.pop(); ids.push(x); (adj[x] || []).forEach(y => { if (!seen.has(y)) { seen.add(y); q.push(y); } }); }
     const last = {}; ids.forEach(id => { const ln = (P[id]?.n || '').split(' ').pop(); last[ln] = (last[ln] || 0) + 1; });
@@ -1639,18 +1660,28 @@ function family(slug) {
   const rank = FAMILIES.indexOf(f) + 1;
   // Generations: fathers and grandfathers sit above their sons.
   const gen = {}; f.ids.forEach(id => { gen[id] = 0; });
-  for (let k = 0; k < f.ids.length; k++) D.family.forEach(([a, r, b]) => { if (gen[a] === undefined) return; const up = { father: 1, grandfather: 2, uncle: 1, son: -1, grandson: -2, nephew: -1 }[r] || 0; if (gen[b] < gen[a] + up) gen[b] = gen[a] + up; });
+  for (let k = 0; k < f.ids.length; k++) D.family.forEach(([a, r, b]) => { if (gen[a] === undefined) return; if (r === 'brother-in-law' || gen[b] === undefined) return; const up = { father: 1, grandfather: 2, 'great-grandfather': 3, uncle: 1, son: -1, grandson: -2, nephew: -1 }[r] || 0; if (gen[b] < gen[a] + up) gen[b] = gen[a] + up; else if (gen[a] < gen[b] - up) gen[a] = gen[b] - up; });
   const lv = [...new Set(Object.values(gen))].sort((a, b) => a - b);
   const tree = `<div class="tree">${lv.map(g => `<div class="gen">${f.ids.filter(id => gen[id] === g).map(id => `<div class="node">${pLink(id)}<small>${POS[P[id]?.pos] || ''} · ${yearsIn(id).length ? `${yearsIn(id)[0]}–${yearsIn(id).slice(-1)[0]}` : 'no ' + LG + ' games'} · ${careerWar(id).toFixed(1)} WAR</small></div>`).join('')}</div>`).join('')}</div>`;
   page(`The ${esc(f.name)} family`, `${LG} families`, `<p class="lede">The <b>${esc(f.name)} family</b> has sent ${plural(f.ids.length, 'player')} to the ${esc(D.league.name)}, with ${f.war.toFixed(1)} wins above replacement between them, ${ORD(rank)} among the league's families.</p>`
     + h2('tr', 'Family tree') + tree
-    + h2('mb', 'Members') + table(['Player', 'Relatives', 'Pos', 'Seasons', 'Teams', 'WAR'], f.ids.sort((a, b) => careerWar(b) - careerWar(a)).map(id => { const ts = [...new Set([...sblBat(id), ...sblPit(id)].map(r => r[1]))]; return tr([pLink(id), relativesOf(id).map(([o, r]) => `${r} of ${pLink(o)}`).join('<br>'), POS[P[id]?.pos] || '', [yearsIn(id).length], ts.map(t => tLink(t, null, true)).join(', '), [careerWar(id).toFixed(1)]]); }))
+    + (() => { const s = D.family.filter(([a, , b]) => f.ids.includes(a) && f.ids.includes(b)).flatMap(l => famLore(...l)); return s.length ? h2('fs', 'Family stories') + `<ul>${s.map(x => `<li>${x}</li>`).join('')}</ul>` : ''; })()
+    + h2('mb', 'Members') + table(['Player', 'Relatives', 'Pos', 'Seasons', 'Teams', 'WAR'], f.ids.sort((a, b) => careerWar(b) - careerWar(a)).map(id => { const ts = [...new Set([...sblBat(id), ...sblPit(id)].map(r => r[1]))]; return tr([pLink(id), relativesOf(id).map(([o, , r]) => `${r} of ${pLink(o)}`).join('<br>'), POS[P[id]?.pos] || '', [yearsIn(id).length], ts.map(t => tLink(t, null, true)).join(', '), [careerWar(id).toFixed(1)]]); }))
     + h2('sa', 'See also') + `<ul><li><a href="#families">${LG} families and the Best Bloodline ranking</a></li></ul>`);
 }
+// The newest relatives to debut, and sons born where their fathers were playing.
+function familyNews() {
+  const debut = id => yearsIn(id)[0] || 0, blood = D.family.filter(([, r]) => r === 'father' || r === 'brother');
+  const fresh = blood.map(l => [Math.max(debut(l[0]), debut(l[2])), l]).filter(x => debut(x[1][0]) && debut(x[1][2])).sort((a, b) => b[0] - a[0]).slice(0, 15);
+  const road = D.family.filter(([a, r, b]) => r === 'father' && (D.famLore[a + '-' + b] || []).some(l => l[0] === 'born' && !l[4])).sort((x, y) => careerWar(y[0]) + careerWar(y[2]) - careerWar(x[0]) - careerWar(x[2])).slice(0, 20);
+  return (fresh.length ? h2('nw', 'Newest arrivals') + `<ul>${fresh.map(([y, [a, r, b]]) => { const late = debut(a) > debut(b) ? [a, REL_BACK[r], b] : [b, REL_BACK[r], a]; return `<li>${yLink(y)}: ${pLink(late[0])}, ${late[1]} of ${pLink(late[2])}</li>`; }).join('')}</ul>` : '')
+    + (road.length ? h2('rd', 'Born on the road') + `<p>Sons born in or near the city where their fathers were playing or managing, away from the family's hometown.</p><ul>${road.map(l => `<li>${famLore(...l)[0]}</li>`).join('')}</ul>` : '');
+}
 function familiesIndex() {
-  page(`${LG} families`, 'Fathers, sons, brothers and cousins', `<p class="lede">Baseball runs in families. These are the families that have sent more than one player to the ${esc(D.league.name)}, ranked as the <b>Best Bloodline</b>: the combined career wins above replacement of every member.</p>`
-    + (FAMILIES.length ? table(['#', 'Family', 'Players', 'Combined WAR', 'Best player'], FAMILIES.map((f, i) => { const best = f.ids.slice().sort((a, b) => careerWar(b) - careerWar(a))[0]; return tr([[i + 1], `<a href="#family-${f.slug}">The ${esc(f.name)} family</a>`, [f.ids.length], [f.war.toFixed(1)], `${pLink(best)} (${careerWar(best).toFixed(1)})`]); }))
-      : `<p>No families recorded yet. The league is young: the first sons of its 1870s players won't arrive until the 1890s. OOTP shows relatives on a player's profile, and each family is added here as it appears.</p>`));
+  page(`${LG} families`, 'Fathers, sons, brothers and cousins', `<p class="lede">Baseball runs in families. These are the families that have sent more than one player to the ${esc(D.league.name)}, ranked as the <b>Best Bloodline</b>: the combined career wins above replacement of every member. OOTP keeps no family records, so this encyclopedia works them out from the players' names, birthplaces and birth dates, and from where their fathers were playing at the time; once found, a family never changes.</p>`
+    + familyNews() + h2('bb', 'Best Bloodline') + (FAMILIES.length > 100 ? `<p>The top 100 of ${FAMILIES.length.toLocaleString()} families.</p>` : '')
+    + (FAMILIES.length ? table(['#', 'Family', 'Players', 'Combined WAR', 'Best player'], FAMILIES.slice(0, 100).map((f, i) => { const best = f.ids.slice().sort((a, b) => careerWar(b) - careerWar(a))[0]; return tr([[i + 1], `<a href="#family-${f.slug}">The ${esc(f.name)} family</a>`, [f.ids.length], [f.war.toFixed(1)], `${pLink(best)} (${careerWar(best).toFixed(1)})`]); }))
+      : `<p>No families recorded yet. Each is added here as its second member debuts.</p>`));
 }
 
 // ---------- storylines: what the numbers say ----------
@@ -2230,7 +2261,7 @@ function playerBio(id) {
     later.push(`${cap(S())} died on ${dateStr(p.died)}, at ${a}${lastY && dy - lastY <= 2 && !mg.length ? `, ${dy === lastY ? 'in the year of his last season' : 'not long after his last season'}` : ''}.${HOF_OF[id] && dy < HOF_OF[id].y ? ` He did not live to see his election to the Hall of Fame in ${HOF_OF[id].y}.` : ''}`);
   }
   if (later.length) parts.push([p.died ? 'Later life and death' : 'Later life', later]);
-  const rel = relativesOf(id); if (rel.length) parts.push(['Family', [`${cap(sur)} is the ${list(rel.map(([o, r]) => `${r} of ${pLink(o)}`))}${familyOf(id) ? `, of the <a href="#family-${familyOf(id).slug}">${esc(familyOf(id).name)} family</a>` : ''}.`]]);
+  const rel = relativesOf(id); if (rel.length) parts.push(['Family', [`${cap(sur)} is the ${list(rel.map(([o, , r]) => `${r} of ${pLink(o)}`))}${familyOf(id) ? `, of the <a href="#family-${familyOf(id).slug}">${esc(familyOf(id).name)} family</a>` : ''}. ${loreOf(id).join(' ')}`]]);
   // Long stints break into paragraphs of a few sentences, so a 20-season career is not one wall of text.
   const paras = ss => { const out = [[]]; let n = 0; ss.forEach(x => { if (n > 520) { out.push([]); n = 0; } out[out.length - 1].push(x); n += x.replace(/<[^>]+>/g, '').length; }); return out.map(p => `<p>${p.join(' ')}</p>`).join(''); };
   return parts.map(([h, ss]) => `<h3>${h}</h3>${paras(ss)}`).join('');
