@@ -1,6 +1,8 @@
 # Stadium plan
 
-How each club's home changes over the years, as in real baseball: most clubs expand and modernize the park they have, a few keep one great park forever (lifers, like Fenway or Wrigley), others move into a new park in most eras. Lights for night games arrive in the 1930s and 1940s. From 1937 many clubs move their deep fences in, as real ones did; a few never do. Fixed per club (seeded), like the logo rebrands. An expansion club gets its own plan on the first import after it joins (`stadium-seed.js`).
+How each club's home changes over the years, as in real baseball: most clubs expand and modernize the park they have, a few keep one great park forever (lifers, like Fenway or Wrigley), others move into a new park in most eras. Lights for night games arrive in the 1930s and 1940s. From 1937 many clubs move their deep fences in, as real ones did; a few never do. Fixed per club (seeded), like the logo rebrands. An expansion club that joins from 1977 on keeps the park it opens with (`stadium-seed.js`).
+
+Revised December 2026 (Sonny), from 1978 on: the average park was only about 40% full in 1976, so from 1978 to 1989 only clubs that filled at least 60% of their seats that year expand, five clubs open new parks in the 1980s, later expansions are for parks under 36,000 seats, and no expansion passes 56,000. Building ends in 2015: no new parks and no other changes after that.
 
 Enter each change in OOTP (the autopilot does it from `autopilot/offseason.json`, see AUTOPILOT.md; or by hand: Commissioner Mode, the team's ballpark: name, capacity, dimensions for a new park) in the offseason before the season listed. The site picks it up from the next dump and keeps the earlier park in its history.
 
@@ -1048,174 +1050,49 @@ Club kinds: 22 lifers, 110 traditional, 56 movers.
 | 1977 | Yokohama BayStars | Expansion | Yokohama Koen Yakyujo | 49,500 | extra seats along the foul lines |
 | 1978 | Adelaide Magpies | Renovation | Jubilee Oval | 33,400 | rebuilt in place, same name |
 | 1978 | Denver Grizzlies | Expansion | Cherry Creek Stadium | 33,600 | extra seats along the foul lines |
-| 1978 | Doha Pearls | Expansion | Al-Rumaila Ground | 34,600 | extra seats along the foul lines |
-| 1978 | Fukuoka Hawks | Expansion | Najima Kyujo | 51,500 | a second deck over the grandstand |
-| 1978 | Medellín Paisas | Expansion | Estadio Atanasio Girardot | 36,900 | a second deck over the grandstand |
-| 1978 | Nairobi Runners | Expansion | Athi Plains Stadium | 50,800 | new bleachers in the outfield |
-| 1978 | Philadelphia Phillies | Expansion | Strawberry Mansion Park | 51,500 | new bleachers in the outfield |
 | 1978 | Phoenix Firebirds | Expansion | Papago Park Stadium | 35,100 | a second deck over the grandstand |
-| 1978 | Puebla Pericos | Expansion | Estadio Municipal de Puebla | 50,900 | an expanded upper deck |
-| 1978 | Richmond Flying Squirrels | Expansion | Boulevard Field | 48,100 | an expanded upper deck |
 | 1978 | Santiago de los Caballeros Cibaeños | Renovation | Parque del Yaque | 31,000 | rebuilt in place, same name; center comes in from 410 feet to 400 |
-| 1978 | Singapore Merlions | Expansion | Tanjong Rhu Stadium | 46,000 | a second deck over the grandstand |
 | 1978 | Sydney Waratahs | New ballpark | Homebush Stadium | 42,700 | municipal stadium: on the old brickworks land at Homebush; open to the south, where the cold change comes in and turns the wind around in minutes |
-| 1979 | Addis Ababa Walias | Expansion | Addis Ababa Stadium | 34,200 | new bleachers in the outfield |
 | 1979 | Amarillo Armadillos | Renovation | Palo Duro Field | 28,100 | rebuilt in place, same name |
-| 1979 | Bogotá Libertadores | Expansion | Estadio Distrital de Bogotá | 53,600 | a second deck over the grandstand |
-| 1979 | Copenhagen Vikings | Expansion | Fælled Stadion | 31,800 | an expanded upper deck |
 | 1979 | Culiacán Tomateros | Expansion | Estadio Municipal de Culiacán | 32,100 | an expanded upper deck |
 | 1979 | Havana Industriales | Expansion | Parque del Cerro | 28,500 | new bleachers in the outfield |
 | 1979 | Memphis Chicks | Modernization | Mid-South Stadium | 42,600 | new clubhouses and press box, a few seats removed |
-| 1979 | Mérida Henequeneros | Expansion | Estadio Itzimná | 32,900 | new bleachers in the outfield |
-| 1979 | Nagoya Shachi | Renovation | Atsuta Kyujo | 32,500 | rebuilt in place, same name |
-| 1979 | Porto Alegre Farrapos | Expansion | Estádio dos Farrapos | 33,700 | a second deck over the grandstand |
-| 1979 | Saigon Rivermen | Renovation | Thi Nghe Ground | 31,900 | rebuilt in place, same name; center comes in from 405 feet to 400 |
+| 1979 | Nagoya Shachi | Renovation | Atsuta Kyujo | 31,200 | rebuilt in place, same name |
+| 1979 | Saigon Rivermen | Renovation | Thi Nghe Ground | 27,400 | rebuilt in place, same name; center comes in from 405 feet to 400 |
 | 1979 | Tel Aviv Sabras | Expansion | Yarkon Stadium | 31,400 | an expanded upper deck |
-| 1979 | Vienna Waltz | Expansion | Volksparkstadion Wien | 47,400 | new bleachers in the outfield |
-| 1979 | Zurich Gnomes | Expansion | Stadion Sihlfeld | 64,200 | new bleachers in the outfield |
-| 1980 | Cairo Pharaohs | Expansion | Shubra Ground | 35,200 | extra seats along the foul lines |
-| 1980 | Karachi Kings | Expansion | Karachi Municipal Stadium | 39,800 | new bleachers in the outfield |
-| 1980 | Kinshasa Leopards | Expansion | Stade du Fleuve | 38,200 | new bleachers in the outfield |
-| 1980 | Managua Volcanes | Expansion | Estadio Municipal de Managua | 64,800 | new bleachers in the outfield |
-| 1980 | Marseille Corsairs | Expansion | Stade du Rouet | 44,700 | new bleachers in the outfield |
 | 1980 | Mazatlán Faroleros | Expansion | Estadio Olas Altas | 30,600 | extra seats along the foul lines |
-| 1980 | Mexico City Diablos Rojos | Expansion | Estadio de la Condesa | 37,800 | extra seats along the foul lines |
-| 1980 | Minnesota Twins | Expansion | Minnesota Memorial Stadium | 51,700 | an expanded upper deck |
-| 1980 | Munich Monks | Expansion | Stadion Sendling | 51,500 | new bleachers in the outfield |
-| 1980 | Oakland Acorns | Expansion | Lake Merritt Stadium | 37,400 | an expanded upper deck |
-| 1980 | Oklahoma City Comets | Expansion | Oklahoma City Memorial Stadium | 70,600 | extra seats along the foul lines |
 | 1980 | Port of Spain Steelpans | Expansion | Queen's Park Stadium | 28,000 | an expanded upper deck |
-| 1980 | Porto Dragões | Expansion | Estádio Nacional de Beisebol | 56,600 | new bleachers in the outfield |
-| 1980 | St. Louis Cardinals | Expansion | St. Louis Memorial Stadium | 48,100 | new bleachers in the outfield |
-| 1981 | Amsterdam Ajax | Expansion | Amstelstadion | 31,500 | new bleachers in the outfield |
 | 1981 | Belo Horizonte Mineiros | Expansion | Mineirão | 40,300 | extra seats along the foul lines |
-| 1981 | Boise Spuds | Expansion | Boise Municipal Stadium | 36,600 | an expanded upper deck |
-| 1981 | Cape Town Penguins | Expansion | Cape Town Memorial Stadium | 54,600 | an expanded upper deck |
-| 1981 | Davao Durians | Expansion | Bankerohan Field | 35,100 | new bleachers in the outfield |
-| 1981 | Dubai Falcons | Expansion | Deira Ground | 57,900 | an expanded upper deck |
-| 1981 | Indianapolis Racers | Expansion | Indianapolis Memorial Stadium | 54,100 | an expanded upper deck |
-| 1981 | Jakarta Komodos | Expansion | Stadion Cempaka Putih | 62,100 | extra seats along the foul lines |
 | 1981 | Portland Beavers | Expansion | Willamette Heights Park | 37,900 | a second deck over the grandstand |
-| 1981 | Rio de Janeiro Cariocas | Expansion | Estádio Municipal do Rio | 66,500 | extra seats along the foul lines |
-| 1981 | San Antonio Missions | Expansion | Mission Road Park | 60,400 | an expanded upper deck |
-| 1981 | San José Cafetaleros | Expansion | Estadio La Sabana | 38,800 | a second deck over the grandstand |
-| 1981 | Savannah Privateers | Expansion | Bull River Stadium | 31,600 | a second deck over the grandstand |
-| 1981 | Toronto Blue Jays | Expansion | Toronto Memorial Stadium | 79,900 | extra seats along the foul lines |
-| 1982 | Bordeaux Vignerons | Expansion | Parc Lescure | 36,900 | a second deck over the grandstand |
-| 1982 | Charleston Palmettos | Expansion | Charleston Harbor Stadium | 49,400 | new bleachers in the outfield |
-| 1982 | Chihuahua Revolucionarios | Expansion | Parque Nombre de Dios | 37,100 | an expanded upper deck |
-| 1982 | Dhaka Rickshaws | Expansion | Dacca Stadium | 36,000 | new bleachers in the outfield |
 | 1982 | Hagåtña Coconut Crabs | Expansion | Paseo Field | 31,100 | a second deck over the grandstand |
-| 1982 | Havana Almendares Alacranes | Expansion | Estadio Ribera del Almendares | 55,500 | new bleachers in the outfield |
 | 1982 | Hiroshima Carp | Expansion | Hiroshima Shimin Kyujo | 43,400 | a second deck over the grandstand |
-| 1982 | Hollywood Stars | Expansion | Cahuenga Stadium | 54,200 | a second deck over the grandstand |
 | 1982 | London Ravens | Expansion | Mile End Park | 39,400 | an expanded upper deck |
-| 1982 | Milan Vipers | Expansion | Stadio del Sempione | 39,500 | a second deck over the grandstand |
+| 1982 | Richmond Flying Squirrels | New ballpark | Flying Squirrels Ballpark | 39,000 | modern ballpark: a new home |
 | 1982 | Rosario Canallas | Expansion | Estadio Municipal de Rosario | 40,900 | an expanded upper deck |
 | 1982 | Shizuoka Fujiyamas | Expansion | Sunpu Field | 38,200 | extra seats along the foul lines |
-| 1982 | Tokyo Swallows | Expansion | Ueno Kyujo | 31,200 | an expanded upper deck |
-| 1982 | Vancouver Canadians | Expansion | Athletic Park | 36,500 | new bleachers in the outfield |
-| 1983 | Abidjan Lagunaires | Expansion | Stade de la Lagune | 40,600 | extra seats along the foul lines |
-| 1983 | Athens Olympians | Expansion | Athens Stadium | 57,700 | a second deck over the grandstand |
-| 1983 | Barranquilla Caimanes | Expansion | Parque El Prado | 47,300 | a second deck over the grandstand |
-| 1983 | Busan Seagulls | Expansion | Busan Civic Stadium | 60,300 | new bleachers in the outfield |
-| 1983 | Hong Kong Junks | Expansion | Causeway Bay Ground | 33,400 | an expanded upper deck |
-| 1983 | Knoxville Smokies | Expansion | Knoxville Municipal Stadium | 42,000 | extra seats along the foul lines |
-| 1983 | Kuala Lumpur Harimau | Expansion | Ampang Stadium | 41,100 | new bleachers in the outfield |
-| 1983 | Lima Incas | Expansion | Estadio del Rímac | 37,700 | an expanded upper deck |
-| 1983 | London Monarchs | Expansion | London Stadium | 69,900 | extra seats along the foul lines |
-| 1983 | Montevideo Charrúas | Expansion | Estadio del Cerro | 49,800 | an expanded upper deck |
-| 1983 | San Diego Padres | Expansion | Balboa Field | 35,600 | a second deck over the grandstand |
-| 1983 | São Paulo Jaguares | Expansion | Estádio Municipal de São Paulo | 59,200 | a second deck over the grandstand |
-| 1983 | Singapore Merlions | Expansion | Tanjong Rhu Stadium | 53,100 | extra seats along the foul lines |
-| 1983 | Vienna Waltz | Expansion | Volksparkstadion Wien | 54,200 | extra seats along the foul lines |
-| 1984 | Algiers Fennecs | Expansion | Stade du 5 Juillet | 43,400 | new bleachers in the outfield |
-| 1984 | Belgrade Wolves | Expansion | Stadion Novi Beograd | 49,700 | an expanded upper deck |
-| 1984 | Calgary Broncs | Expansion | Bow River Stadium | 39,500 | a second deck over the grandstand |
-| 1984 | Cincinnati Reds | Expansion | Ohio River Stadium | 53,100 | an expanded upper deck |
-| 1984 | Columbus Clippers | Expansion | Scioto Municipal Stadium | 38,000 | new bleachers in the outfield |
-| 1984 | Havana Industriales | Expansion | Parque del Cerro | 33,600 | extra seats along the foul lines |
-| 1984 | Minnesota Twins | Expansion | Minnesota Memorial Stadium | 58,200 | a second deck over the grandstand |
-| 1984 | New York Yankees | Expansion | Mott Haven Stadium | 60,000 | new bleachers in the outfield |
-| 1984 | Newark Peppers | Expansion | Newark Meadows Stadium | 51,200 | extra seats along the foul lines |
-| 1984 | Paris Musketeers | Expansion | Stade municipal de Paris | 52,100 | new bleachers in the outfield |
-| 1984 | Rome Gladiators | Expansion | Stadio della Rondinella | 37,600 | new bleachers in the outfield |
-| 1984 | San Francisco Giants | Expansion | San Francisco Stadium | 49,800 | a second deck over the grandstand |
+| 1984 | Buenos Aires Gauchos | New ballpark | Nuevo Estadio Buenos Aires | 40,200 | modern ballpark: a new home |
 | 1984 | Tehran Simurghs | Renovation | Amjadieh Ground | 37,400 | rebuilt in place, same name |
 | 1984 | Wellington Gales | Expansion | Kilbirnie Park | 35,200 | extra seats along the foul lines |
-| 1985 | Dakar Baobabs | Expansion | Stade de la Teranga | 47,300 | extra seats along the foul lines |
-| 1985 | Dubai Falcons | Expansion | Deira Ground | 71,100 | an expanded upper deck |
-| 1985 | Indianapolis Racers | Expansion | Indianapolis Memorial Stadium | 67,000 | extra seats along the foul lines |
 | 1985 | Lisbon Caravels | Expansion | Estádio da Ajuda | 32,300 | extra seats along the foul lines |
-| 1985 | Little Rock Pinnacles | Expansion | Arkansas River Stadium | 42,400 | new bleachers in the outfield |
-| 1985 | Montreal Expos | Expansion | Stade olympique de Montreal | 53,300 | new bleachers in the outfield |
-| 1985 | Nagoya Shachi | Expansion | Atsuta Kyujo | 37,800 | a second deck over the grandstand |
-| 1985 | Oslo Trolls | Expansion | Ekeberg Stadion | 34,000 | extra seats along the foul lines |
-| 1985 | Santiago Huasos | Expansion | Estadio Cordillera | 55,900 | a second deck over the grandstand |
 | 1985 | Sevilla Naranjas | Expansion | Campo de Tablada | 39,700 | new bleachers in the outfield |
-| 1985 | Stockholm Crowns | Expansion | Råsunda Bollplan | 43,600 | an expanded upper deck |
 | 1985 | Tel Aviv Sabras | Renovation | Yarkon Stadium | 38,700 | rebuilt in place, same name |
-| 1985 | Valencia Navegantes | Expansion | Estadio del Cabriales | 38,600 | a second deck over the grandstand |
-| 1985 | Veracruz Jarochos | Expansion | Parque del Malecón | 41,400 | extra seats along the foul lines |
-| 1986 | Addis Ababa Walias | Expansion | Addis Ababa Stadium | 37,400 | a second deck over the grandstand |
-| 1986 | Berlin Bears | Expansion | Städtisches Stadion Berlin | 48,900 | new bleachers in the outfield |
-| 1986 | Buenos Aires Gauchos | Expansion | Campo de Belgrano | 38,300 | an expanded upper deck |
-| 1986 | Calcutta Royal Bengals | Expansion | Salt Lake Stadium | 58,000 | new bleachers in the outfield |
-| 1986 | Delhi Rajas | Expansion | Yamuna Park | 41,100 | a second deck over the grandstand |
-| 1986 | Edmonton Klondikers | Renovation | Rossdale Field | 39,300 | rebuilt in place, same name |
-| 1986 | Madrid Blancos | Expansion | Estadio de la Castellana | 40,400 | a second deck over the grandstand |
-| 1986 | Mazatlán Faroleros | Expansion | Estadio Olas Altas | 38,300 | an expanded upper deck |
-| 1986 | Monterrey Sultanes | Expansion | Parque del Obispado | 64,000 | an expanded upper deck |
-| 1986 | Perth Heat | Expansion | Burswood Park | 61,300 | an expanded upper deck |
-| 1986 | Riyadh Stallions | Expansion | Riyadh Stadium | 52,800 | an expanded upper deck |
-| 1986 | Seoul Heroes | Expansion | Seoul Civic Stadium | 59,800 | an expanded upper deck |
-| 1986 | Washington Nationals | Expansion | Federal City Stadium | 57,400 | an expanded upper deck |
-| 1987 | Athens Olympians | Expansion | Athens Stadium | 70,800 | a second deck over the grandstand |
-| 1987 | Boise Spuds | Expansion | Boise Municipal Stadium | 40,400 | new bleachers in the outfield |
-| 1987 | Boston Red Sox | Expansion | Kenmore Park | 47,600 | an expanded upper deck |
-| 1987 | Detroit Tigers | Expansion | Corktown Park | 46,100 | an expanded upper deck |
-| 1987 | Kaohsiung Whales | Expansion | Kaohsiung Municipal Stadium | 42,400 | new bleachers in the outfield |
+| 1986 | Edmonton Klondikers | Renovation | Rossdale Field | 37,000 | rebuilt in place, same name |
+| 1986 | Madrid Gatos | New ballpark | Estadio Puente de Vallecas | 40,400 | modern ballpark: a new home |
 | 1987 | Liverpool Liverbirds | Expansion | Wavertree Stadium | 39,100 | new bleachers in the outfield |
-| 1987 | Madrid Gatos | Expansion | Campo de Vallecas | 38,700 | a second deck over the grandstand |
-| 1987 | Mexico City Diablos Rojos | Expansion | Estadio de la Condesa | 37,800 | an expanded upper deck |
-| 1987 | New Orleans Pelicans | Expansion | New Orleans Stadium | 48,600 | an expanded upper deck |
-| 1987 | San Diego Padres | Expansion | Balboa Field | 36,300 | an expanded upper deck |
-| 1987 | San José Cafetaleros | Renovation | Estadio La Sabana | 47,100 | rebuilt in place, same name |
+| 1987 | San José Cafetaleros | Renovation | Estadio La Sabana | 37,800 | rebuilt in place, same name |
 | 1987 | Santiago de los Caballeros Cibaeños | Expansion | Parque del Yaque | 38,000 | a second deck over the grandstand |
-| 1987 | St. Louis Cardinals | Expansion | St. Louis Memorial Stadium | 61,800 | a second deck over the grandstand |
-| 1988 | Bogotá Libertadores | Expansion | Estadio Distrital de Bogotá | 58,000 | new bleachers in the outfield |
 | 1988 | Edinburgh Unicorns | Modernization | Powderhall Park | 31,800 | new seats, scoreboard and concourses |
-| 1988 | Istanbul Janissaries | Expansion | Balmumcu Stadyumu | 49,900 | an expanded upper deck |
-| 1988 | Mérida Henequeneros | Renovation | Estadio Itzimná | 37,400 | rebuilt in place, same name |
-| 1988 | Milan Vipers | Expansion | Stadio del Sempione | 44,300 | extra seats along the foul lines |
-| 1988 | Phoenix Firebirds | Expansion | Papago Park Stadium | 38,500 | extra seats along the foul lines |
-| 1988 | Pittsburgh Pirates | Expansion | Allegheny Field | 30,100 | an expanded upper deck |
-| 1988 | Porto Alegre Farrapos | Expansion | Estádio dos Farrapos | 36,400 | extra seats along the foul lines |
-| 1988 | Prague Golems | Expansion | Stadion Vinohrady | 59,200 | new bleachers in the outfield |
-| 1988 | Rome Eagles | Expansion | Stadio dell'EUR | 57,000 | an expanded upper deck |
+| 1988 | Mérida Henequeneros | Renovation | Estadio Itzimná | 29,600 | rebuilt in place, same name |
+| 1988 | Santo Domingo Tigres | New ballpark | Estadio de los Tigres | 41,200 | modern ballpark: a new home |
 | 1988 | Surabaya Sharks | Renovation | Stadion Wonokromo | 39,700 | rebuilt in place, same name |
-| 1988 | Sydney Waratahs | Expansion | Homebush Stadium | 46,700 | an expanded upper deck |
-| 1988 | Zurich Gnomes | Expansion | Stadion Sihlfeld | 75,100 | an expanded upper deck |
-| 1989 | Baltimore Orioles | Expansion | Druid Hill Field | 59,600 | a second deck over the grandstand |
 | 1989 | Casablanca Atlas | Renovation | Stade d'Anfa | 39,300 | rebuilt in place, same name |
 | 1989 | Chicago Whales | Renovation | Weeghman Park | 33,800 | rebuilt in place, same name; center comes in from 440 feet to 410 |
-| 1989 | Cleveland Guardians | Expansion | Cleveland Stadium | 53,900 | an expanded upper deck |
-| 1989 | Cologne Heinzels | Expansion | Rheinstadion Köln | 46,600 | new bleachers in the outfield |
 | 1989 | Culiacán Tomateros | Expansion | Estadio Municipal de Culiacán | 39,200 | extra seats along the foul lines |
-| 1989 | Davao Durians | Modernization | Bankerohan Field | 34,700 | new clubhouses and press box, a few seats removed |
-| 1989 | Denver Grizzlies | Expansion | Cherry Creek Stadium | 40,400 | new bleachers in the outfield |
-| 1989 | Medellín Paisas | Expansion | Estadio Atanasio Girardot | 41,000 | extra seats along the foul lines |
-| 1989 | Montreal Expos | Expansion | Stade olympique de Montreal | 64,900 | an expanded upper deck |
-| 1989 | Portland Beavers | Expansion | Willamette Heights Park | 41,100 | an expanded upper deck |
-| 1989 | Saigon Rivermen | Expansion | Thi Nghe Ground | 39,400 | new bleachers in the outfield |
-| 1989 | Savannah Privateers | Expansion | Bull River Stadium | 39,200 | new bleachers in the outfield |
-| 1989 | Shanghai Dragons | Expansion | Shanghai Intercontinental Stadium | 47,600 | an expanded upper deck |
-| 1989 | Tokyo Swallows | Expansion | Ueno Kyujo | 35,600 | a second deck over the grandstand |
+| 1989 | Davao Durians | Modernization | Bankerohan Field | 27,900 | new clubhouses and press box, a few seats removed |
+| 1989 | Oakland Acorns | New ballpark | Jack London Park | 43,100 | modern ballpark: a new home |
 | 1990 | Bangkok Elephants | Modernization | Sa Pathum Field | 37,000 | new clubhouses and press box, a few seats removed |
-| 1990 | Brooklyn Robins | Expansion | Brooklyn Municipal Stadium | 56,300 | extra seats along the foul lines |
-| 1990 | Buenos Aires Gauchos | New ballpark | Nuevo Estadio Buenos Aires | 40,200 | modern ballpark: a new home |
-| 1990 | Copenhagen Vikings | Renovation | Fælled Stadion | 41,700 | rebuilt in place, same name |
-| 1990 | Dhaka Rickshaws | Expansion | Dacca Stadium | 40,200 | an expanded upper deck |
+| 1990 | Copenhagen Vikings | Renovation | Fælled Stadion | 31,200 | rebuilt in place, same name |
+| 1990 | Dhaka Rickshaws | Expansion | Dacca Stadium | 36,900 | an expanded upper deck |
 | 1990 | Guatemala City Quetzales | Renovation | Estadio La Aurora | 37,400 | rebuilt in place, same name |
 | 1990 | Hagåtña Coconut Crabs | Expansion | Paseo Field | 38,400 | new bleachers in the outfield |
 | 1990 | Hiroshima Carp | Modernization | Hiroshima Shimin Kyujo | 41,900 | new seats, scoreboard and concourses |
@@ -1225,198 +1102,157 @@ Club kinds: 22 lifers, 110 traditional, 56 movers.
 | 1990 | Seattle Mariners | Expansion | Rainier Valley Park | 40,800 | new bleachers in the outfield |
 | 1990 | Shizuoka Fujiyamas | Modernization | Sunpu Field | 37,300 | new seats, scoreboard and concourses |
 | 1990 | Singapore Merlions | New ballpark | Singapore Yards | 37,500 | modern ballpark: a new home |
-| 1990 | Washington Nationals | Expansion | Federal City Stadium | 68,300 | extra seats along the foul lines |
-| 1991 | Abidjan Lagunaires | Modernization | Stade de la Lagune | 39,200 | new seats, scoreboard and concourses |
+| 1991 | Abidjan Lagunaires | Modernization | Stade de la Lagune | 34,100 | new seats, scoreboard and concourses |
 | 1991 | Amarillo Armadillos | Expansion | Palo Duro Field | 34,400 | a second deck over the grandstand |
-| 1991 | Bordeaux Vignerons | Expansion | Parc Lescure | 41,200 | an expanded upper deck |
+| 1991 | Bordeaux Vignerons | Expansion | Parc Lescure | 32,700 | an expanded upper deck |
 | 1991 | Glasgow Thistles | Modernization | Clydeside Park | 34,800 | new seats, scoreboard and concourses |
-| 1991 | Kuala Lumpur Harimau | Renovation | Ampang Stadium | 45,400 | rebuilt in place, same name |
+| 1991 | Kuala Lumpur Harimau | Renovation | Ampang Stadium | 35,100 | rebuilt in place, same name |
 | 1991 | Los Angeles Dodgers | New ballpark | Los Angeles Yards | 42,900 | modern ballpark: a new home |
-| 1991 | Miami Marlins | Expansion | Miami Memorial Stadium | 60,100 | a second deck over the grandstand |
-| 1991 | New Orleans Pelicans | Expansion | New Orleans Stadium | 60,700 | an expanded upper deck |
-| 1991 | Newark Peppers | Modernization | Newark Meadows Stadium | 49,600 | new seats, scoreboard and concourses |
-| 1991 | Oakland Acorns | New ballpark | Jack London Park | 43,100 | modern ballpark: a new home |
+| 1991 | Newark Peppers | Modernization | Newark Meadows Stadium | 43,200 | new seats, scoreboard and concourses |
 | 1991 | Peking Phoenix | Modernization | Capital Stadium | 48,000 | new seats, scoreboard and concourses |
-| 1991 | Pyongyang Supreme Leaders | Expansion | Moran Hill Ground | 58,200 | an expanded upper deck |
-| 1991 | Valencia Navegantes | Renovation | Estadio del Cabriales | 42,200 | rebuilt in place, same name |
+| 1991 | Valencia Navegantes | Renovation | Estadio del Cabriales | 35,700 | rebuilt in place, same name |
 | 1991 | Wellington Gales | Renovation | Kilbirnie Park | 40,700 | rebuilt in place, same name |
-| 1992 | Auckland Tuatara | Expansion | Auckland Stadium | 61,400 | extra seats along the foul lines |
-| 1992 | Barcelona Blaugrana | Expansion | Estadio Municipal de Barcelona | 55,700 | a second deck over the grandstand |
-| 1992 | Boston Red Sox | Modernization | Kenmore Park | 44,700 | suites added, the outfield rebuilt |
+| 1992 | Boston Red Sox | Modernization | Kenmore Park | 39,000 | suites added, the outfield rebuilt |
 | 1992 | Dublin Shamrocks | New ballpark | Dublin Yards | 40,500 | modern ballpark: a new home |
-| 1992 | Fukuoka Hawks | Expansion | Najima Kyujo | 58,200 | new bleachers in the outfield |
-| 1992 | Havana Industriales | Renovation | Parque del Cerro | 38,200 | rebuilt in place, same name; center comes in from 415 feet to 400 |
-| 1992 | Kansas City Royals | Expansion | Blue Valley Park | 57,800 | new bleachers in the outfield |
+| 1992 | Havana Industriales | Renovation | Parque del Cerro | 32,400 | rebuilt in place, same name; center comes in from 415 feet to 400 |
 | 1992 | Lisbon Caravels | Modernization | Estádio da Ajuda | 31,300 | new clubhouses and press box, a few seats removed |
-| 1992 | Manila Typhoons | Expansion | Manila Memorial Stadium | 45,900 | an expanded upper deck |
-| 1992 | Melbourne Aces | Expansion | Jolimont Park | 66,800 | new bleachers in the outfield |
-| 1992 | Milan Vipers | Expansion | Stadio del Sempione | 48,600 | an expanded upper deck |
-| 1992 | Pittsburgh Pirates | Expansion | Allegheny Field | 34,700 | an expanded upper deck |
-| 1992 | Richmond Flying Squirrels | New ballpark | Flying Squirrels Ballpark | 39,000 | modern ballpark: a new home |
-| 1992 | Rome Gladiators | Expansion | Stadio della Rondinella | 46,300 | new bleachers in the outfield |
+| 1992 | Milan Vipers | Expansion | Stadio del Sempione | 33,400 | an expanded upper deck |
+| 1992 | Pittsburgh Pirates | Expansion | Allegheny Field | 31,400 | an expanded upper deck |
+| 1992 | Rome Gladiators | Expansion | Stadio della Rondinella | 40,400 | new bleachers in the outfield |
 | 1992 | Sevilla Naranjas | Modernization | Campo de Tablada | 37,000 | new clubhouses and press box, a few seats removed |
 | 1992 | Valencia Ratpenats | Renovation | Estadi Municipal de València | 39,900 | rebuilt in place, same name |
 | 1993 | Belo Horizonte Mineiros | Modernization | Mineirão | 39,200 | new clubhouses and press box, a few seats removed |
-| 1993 | Busan Seagulls | Expansion | Busan Civic Stadium | 67,900 | extra seats along the foul lines |
-| 1993 | Chicago White Sox | Expansion | Bridgeport Park | 56,300 | extra seats along the foul lines |
-| 1993 | Detroit Tigers | Expansion | Corktown Park | 53,200 | an expanded upper deck |
-| 1993 | Hermosillo Naranjeros | Expansion | Estadio de la Alameda | 38,200 | a second deck over the grandstand |
+| 1993 | Detroit Tigers | Expansion | Corktown Park | 39,800 | an expanded upper deck |
 | 1993 | Maracaibo Águilas | New ballpark | Nuevo Estadio Maracaibo | 39,100 | modern ballpark: a new home |
-| 1993 | Milwaukee Brewers | Expansion | Menomonee Field | 53,800 | a second deck over the grandstand |
 | 1993 | Minnesota Twins | New ballpark | Twins Ballpark | 42,200 | modern ballpark: a new home |
 | 1993 | Montreal Expos | New ballpark | Stade des Expos | 43,600 | modern ballpark: a new home |
-| 1993 | Panama City Canaleros | Expansion | Estadio Municipal de Panamá | 50,300 | extra seats along the foul lines |
-| 1993 | Santo Domingo Tigres | New ballpark | Estadio de los Tigres | 41,200 | modern ballpark: a new home |
 | 1993 | São Paulo Jaguares | New ballpark | Novo Estádio de São Paulo | 46,300 | modern ballpark: a new home |
-| 1993 | Taipei Brothers | Expansion | Yuanshan Field | 57,300 | extra seats along the foul lines |
 | 1993 | Vienna Waltz | New ballpark | Emperors-Arena | 38,200 | modern ballpark: a new home |
-| 1994 | Amsterdam Ajax | Renovation | Amstelstadion | 39,100 | rebuilt in place, same name; center comes in from 415 feet to 405 |
-| 1994 | Belgrade Wolves | Modernization | Stadion Novi Beograd | 47,900 | new clubhouses and press box, a few seats removed |
+| 1994 | Amsterdam Ajax | Renovation | Amstelstadion | 33,100 | rebuilt in place, same name; center comes in from 415 feet to 405 |
+| 1994 | Belgrade Wolves | Modernization | Stadion Novi Beograd | 40,100 | new clubhouses and press box, a few seats removed |
 | 1994 | Calgary Broncs | New ballpark | Stampede Park | 40,200 | modern ballpark: a new home |
-| 1994 | Havana Almendares Alacranes | Modernization | Estadio Ribera del Almendares | 54,700 | new seats, scoreboard and concourses |
-| 1994 | Hollywood Stars | Modernization | Cahuenga Stadium | 51,700 | new seats, scoreboard and concourses |
+| 1994 | Havana Almendares Alacranes | Modernization | Estadio Ribera del Almendares | 45,800 | new seats, scoreboard and concourses |
+| 1994 | Hollywood Stars | Modernization | Cahuenga Stadium | 43,100 | new seats, scoreboard and concourses |
 | 1994 | Kinshasa Leopards | New ballpark | Stade des Léopards du Congo | 41,900 | modern ballpark: a new home |
-| 1994 | Little Rock Pinnacles | Modernization | Arkansas River Stadium | 41,100 | new clubhouses and press box, a few seats removed |
+| 1994 | Little Rock Pinnacles | Modernization | Arkansas River Stadium | 37,200 | new clubhouses and press box, a few seats removed |
 | 1994 | London Ravens | Modernization | Mile End Park | 37,700 | suites added, the outfield rebuilt |
-| 1994 | Madrid Gatos | New ballpark | Estadio Puente de Vallecas | 40,400 | modern ballpark: a new home |
-| 1994 | Nagoya Shachi | Expansion | Atsuta Kyujo | 41,400 | new bleachers in the outfield |
-| 1994 | Perth Heat | Expansion | Burswood Park | 73,600 | extra seats along the foul lines |
-| 1994 | Stockholm Crowns | Modernization | Råsunda Bollplan | 42,700 | suites added, the outfield rebuilt |
+| 1994 | Nagoya Shachi | Expansion | Atsuta Kyujo | 34,200 | new bleachers in the outfield |
+| 1994 | Stockholm Crowns | Modernization | Råsunda Bollplan | 36,100 | suites added, the outfield rebuilt |
 | 1994 | Tel Aviv Sabras | Modernization | Yarkon Stadium | 38,100 | new clubhouses and press box, a few seats removed |
-| 1994 | Veracruz Jarochos | Modernization | Parque del Malecón | 40,600 | new clubhouses and press box, a few seats removed |
-| 1995 | Barranquilla Caimanes | Renovation | Parque El Prado | 60,400 | rebuilt in place, same name |
-| 1995 | Caracas Leones | Expansion | Estadio Nacional de Béisbol | 54,400 | an expanded upper deck |
+| 1994 | Veracruz Jarochos | Modernization | Parque del Malecón | 31,200 | new clubhouses and press box, a few seats removed |
+| 1995 | Barranquilla Caimanes | Renovation | Parque El Prado | 36,000 | rebuilt in place, same name |
 | 1995 | Cleveland Guardians | New ballpark | Cleveland Yards | 40,100 | modern ballpark: a new home |
-| 1995 | Karachi Kings | Modernization | Karachi Municipal Stadium | 38,000 | new clubhouses and press box, a few seats removed |
+| 1995 | Karachi Kings | Modernization | Karachi Municipal Stadium | 34,400 | new clubhouses and press box, a few seats removed |
 | 1995 | Kobe Blue Wave | Renovation | Kobe Shimin Kyujo | 44,800 | rebuilt in place, same name |
-| 1995 | Lima Incas | Expansion | Estadio del Rímac | 42,400 | new bleachers in the outfield |
+| 1995 | Lima Incas | Expansion | Estadio del Rímac | 37,300 | new bleachers in the outfield |
 | 1995 | Marseille Corsairs | New ballpark | Stade des Corsairs | 47,900 | modern ballpark: a new home |
-| 1995 | Nashville Sounds | Expansion | Nashville Stadium | 49,500 | a second deck over the grandstand |
 | 1995 | New Orleans Pelicans | New ballpark | New Orleans Yards | 43,100 | modern ballpark: a new home |
 | 1995 | New York Yankees | New ballpark | Yankees Ballpark | 45,200 | modern ballpark: a new home |
-| 1995 | Porto Alegre Farrapos | Renovation | Estádio dos Farrapos | 40,800 | rebuilt in place, same name |
-| 1995 | Pyongyang Supreme Leaders | Renovation | Moran Hill Ground | 67,900 | rebuilt in place, same name |
+| 1995 | Porto Alegre Farrapos | Renovation | Estádio dos Farrapos | 30,800 | rebuilt in place, same name |
+| 1995 | Pyongyang Supreme Leaders | Renovation | Moran Hill Ground | 43,700 | rebuilt in place, same name |
 | 1995 | Surabaya Sharks | Modernization | Stadion Wonokromo | 38,000 | new seats, scoreboard and concourses |
-| 1995 | Tehran Simurghs | Expansion | Amjadieh Ground | 41,700 | a second deck over the grandstand |
 | 1996 | Abu Dhabi Oryx | Expansion | Al-Bateen Ground | 34,500 | a second deck over the grandstand |
-| 1996 | Boise Spuds | Modernization | Boise Municipal Stadium | 38,600 | new seats, scoreboard and concourses |
-| 1996 | Calcutta Royal Bengals | Modernization | Salt Lake Stadium | 55,200 | new seats, scoreboard and concourses |
+| 1996 | Boise Spuds | Modernization | Boise Municipal Stadium | 31,800 | new seats, scoreboard and concourses |
+| 1996 | Calcutta Royal Bengals | Modernization | Salt Lake Stadium | 51,000 | new seats, scoreboard and concourses |
 | 1996 | Davao Durians | New ballpark | Mount Apo Park | 40,100 | modern ballpark: a new home |
-| 1996 | Doha Pearls | Renovation | Al-Rumaila Ground | 43,700 | rebuilt in place, same name |
-| 1996 | Jakarta Komodos | Modernization | Stadion Cempaka Putih | 64,000 | new seats, scoreboard and concourses |
-| 1996 | Mazatlán Faroleros | Renovation | Estadio Olas Altas | 41,800 | rebuilt in place, same name |
-| 1996 | Osaka Buffaloes | Expansion | Sakuranomiya Kyujo | 32,600 | a second deck over the grandstand |
+| 1996 | Doha Pearls | Renovation | Al-Rumaila Ground | 39,400 | rebuilt in place, same name |
+| 1996 | Jakarta Komodos | Modernization | Stadion Cempaka Putih | 45,200 | new seats, scoreboard and concourses |
+| 1996 | Mazatlán Faroleros | Renovation | Estadio Olas Altas | 33,400 | rebuilt in place, same name |
 | 1996 | Pittsburgh Pirates | New ballpark | Pirates Ballpark | 42,300 | modern ballpark: a new home |
 | 1996 | Rosario Canallas | New ballpark | Parque del Paraná | 38,300 | modern ballpark: a new home |
 | 1996 | Saigon Rivermen | New ballpark | Bach Dang Park | 42,600 | modern ballpark: a new home |
-| 1996 | Santiago Huasos | Modernization | Estadio Cordillera | 53,500 | new clubhouses and press box, a few seats removed |
-| 1996 | Sydney Blue Sox | Expansion | Rushcutters Bay Ground | 44,600 | a second deck over the grandstand |
-| 1996 | Sydney Waratahs | Modernization | Homebush Stadium | 45,300 | new clubhouses and press box, a few seats removed |
-| 1997 | Charleston Palmettos | Modernization | Charleston Harbor Stadium | 48,300 | suites added, the outfield rebuilt |
-| 1997 | Chihuahua Revolucionarios | Expansion | Parque Nombre de Dios | 42,000 | extra seats along the foul lines |
-| 1997 | Columbus Clippers | Expansion | Scioto Municipal Stadium | 41,200 | extra seats along the foul lines |
-| 1997 | Delhi Rajas | Modernization | Yamuna Park | 40,400 | suites added, the outfield rebuilt |
+| 1996 | Santiago Huasos | Modernization | Estadio Cordillera | 46,100 | new clubhouses and press box, a few seats removed |
+| 1996 | Sydney Waratahs | Modernization | Homebush Stadium | 41,400 | new clubhouses and press box, a few seats removed |
+| 1997 | Charleston Palmettos | Modernization | Charleston Harbor Stadium | 42,800 | suites added, the outfield rebuilt |
+| 1997 | Chihuahua Revolucionarios | Expansion | Parque Nombre de Dios | 32,400 | extra seats along the foul lines |
+| 1997 | Columbus Clippers | Expansion | Scioto Municipal Stadium | 34,700 | extra seats along the foul lines |
+| 1997 | Delhi Rajas | Modernization | Yamuna Park | 36,100 | suites added, the outfield rebuilt |
 | 1997 | Denver Grizzlies | New ballpark | Union Station Park | 42,400 | modern ballpark: a new home |
-| 1997 | Hong Kong Junks | Modernization | Causeway Bay Ground | 32,100 | new seats, scoreboard and concourses |
+| 1997 | Hong Kong Junks | Modernization | Causeway Bay Ground | 29,600 | new seats, scoreboard and concourses |
 | 1997 | Knoxville Smokies | New ballpark | Knoxville Ballpark | 39,700 | modern ballpark: a new home |
-| 1997 | Mérida Henequeneros | Expansion | Estadio Itzimná | 41,900 | extra seats along the foul lines |
+| 1997 | Mérida Henequeneros | Expansion | Estadio Itzimná | 33,200 | extra seats along the foul lines |
 | 1997 | Miami Marlins | New ballpark | Marlins Ballpark | 48,000 | modern ballpark: a new home |
-| 1997 | Portland Beavers | Modernization | Willamette Heights Park | 39,500 | new clubhouses and press box, a few seats removed |
+| 1997 | Portland Beavers | Modernization | Willamette Heights Park | 36,400 | new clubhouses and press box, a few seats removed |
 | 1997 | Riyadh Stallions | New ballpark | Stallions Ballpark | 46,300 | modern ballpark: a new home |
-| 1997 | Rome Eagles | Modernization | Stadio dell'EUR | 55,400 | new clubhouses and press box, a few seats removed |
-| 1997 | Santiago de los Caballeros Cibaeños | Expansion | Parque del Yaque | 42,600 | an expanded upper deck |
+| 1997 | Rome Eagles | Modernization | Stadio dell'EUR | 46,000 | new clubhouses and press box, a few seats removed |
 | 1997 | Tokyo Kyojin | New ballpark | Odaiba Kyujo | 44,900 | modern ballpark: a new home, back on the bay |
-| 1998 | Athens Olympians | Modernization | Athens Stadium | 66,900 | new seats, scoreboard and concourses |
-| 1998 | Austin Bats | Renovation | Shoal Creek Park | 39,500 | rebuilt in place, same name |
+| 1998 | Athens Olympians | Modernization | Athens Stadium | 41,800 | new seats, scoreboard and concourses |
+| 1998 | Austin Bats | Renovation | Shoal Creek Park | 39,200 | rebuilt in place, same name |
 | 1998 | Buffalo Bisons | New ballpark | Elevator Alley Park | 39,500 | modern ballpark: a new home |
 | 1998 | Cairo Pharaohs | New ballpark | Cairo Yards | 45,100 | modern ballpark: a new home |
-| 1998 | Dhaka Rickshaws | Modernization | Dacca Stadium | 39,000 | suites added, the outfield rebuilt |
+| 1998 | Dhaka Rickshaws | Modernization | Dacca Stadium | 35,800 | suites added, the outfield rebuilt |
 | 1998 | Fukuoka Hawks | New ballpark | Fukuoka Ballpark | 44,800 | modern ballpark: a new home |
 | 1998 | Manchester Bees | New ballpark | Manchester Yards | 38,700 | modern ballpark: a new home |
 | 1998 | Manila Typhoons | New ballpark | Manila Yards | 45,700 | modern ballpark: a new home |
 | 1998 | Monterrey Sultanes | New ballpark | Estadio de los Sultanes | 47,200 | modern ballpark: a new home |
-| 1998 | Rome Gladiators | Renovation | Stadio della Rondinella | 59,000 | rebuilt in place, same name; center comes in from 425 feet to 405 |
-| 1998 | Tampa Bay Rays | Expansion | Tampa Bay Stadium | 62,400 | a second deck over the grandstand |
-| 1998 | Torreón Algodoneros | Expansion | Estadio Municipal de Torreón | 54,100 | a second deck over the grandstand |
-| 1998 | Yokohama BayStars | Renovation | Yokohama Koen Yakyujo | 52,400 | rebuilt in place, same name |
+| 1998 | Rome Gladiators | Renovation | Stadio della Rondinella | 39,200 | rebuilt in place, same name; center comes in from 425 feet to 405 |
+| 1998 | Yokohama BayStars | Renovation | Yokohama Koen Yakyujo | 48,000 | rebuilt in place, same name |
 | 1999 | Algiers Fennecs | New ballpark | Stade de la Casbah | 42,400 | modern ballpark: a new home |
 | 1999 | Amarillo Armadillos | New ballpark | Route 66 Park | 41,500 | modern ballpark: a new home |
 | 1999 | Bogotá Libertadores | New ballpark | Parque Monserrate | 40,500 | modern ballpark: a new home |
-| 1999 | Caracas Leones | Renovation | Estadio Nacional de Béisbol | 66,500 | rebuilt in place, same name |
-| 1999 | Cologne Heinzels | Modernization | Rheinstadion Köln | 46,100 | new clubhouses and press box, a few seats removed |
+| 1999 | Caracas Leones | Renovation | Estadio Nacional de Béisbol | 47,900 | rebuilt in place, same name |
+| 1999 | Cologne Heinzels | Modernization | Rheinstadion Köln | 42,400 | new clubhouses and press box, a few seats removed |
 | 1999 | Liverpool Liverbirds | New ballpark | Mersey Docks Park | 42,600 | modern ballpark: a new home |
-| 1999 | Munich Monks | Expansion | Stadion Sendling | 62,100 | a second deck over the grandstand |
-| 1999 | Nairobi Runners | Expansion | Athi Plains Stadium | 57,200 | extra seats along the foul lines |
-| 1999 | Nashville Sounds | Expansion | Nashville Stadium | 56,900 | extra seats along the foul lines |
 | 1999 | Rio de Janeiro Cariocas | New ballpark | Arena Guanabara | 47,800 | modern ballpark: a new home |
 | 1999 | San Francisco Giants | New ballpark | San Francisco Yards | 44,600 | modern ballpark: a new home |
-| 1999 | Shizuoka Fujiyamas | Expansion | Sunpu Field | 43,400 | new bleachers in the outfield |
-| 1999 | Vancouver Canadians | Modernization | Athletic Park | 36,500 | new seats, scoreboard and concourses |
-| 2000 | Accra Black Stars | Expansion | Accra Memorial Stadium | 45,200 | a second deck over the grandstand |
 | 2000 | Culiacán Tomateros | Modernization | Estadio Municipal de Culiacán | 38,300 | suites added, the outfield rebuilt |
 | 2000 | Dubai Falcons | New ballpark | Falcons Ballpark | 45,400 | modern ballpark: a new home |
 | 2000 | Louisville Sluggers | New ballpark | Falls of the Ohio Park | 39,800 | modern ballpark: a new home |
 | 2000 | Memphis Chicks | New ballpark | Union Avenue Park | 39,200 | modern ballpark: a new home |
 | 2000 | Osaka Buffaloes | Renovation | Sakuranomiya Kyujo | 35,600 | rebuilt in place, same name |
-| 2000 | Paris Musketeers | Modernization | Stade municipal de Paris | 52,500 | new seats, scoreboard and concourses |
-| 2000 | Prague Golems | Expansion | Stadion Vinohrady | 64,800 | an expanded upper deck |
+| 2000 | Paris Musketeers | Modernization | Stade municipal de Paris | 40,400 | new seats, scoreboard and concourses |
 | 2000 | Seattle Mariners | New ballpark | Seattle Yards | 43,000 | modern ballpark: a new home |
-| 2000 | Sydney Blue Sox | Expansion | Rushcutters Bay Ground | 44,600 | new bleachers in the outfield |
 | 2000 | Taipei Brothers | New ballpark | Taipei Yards | 40,200 | modern ballpark: a new home |
-| 2000 | Tokyo Swallows | Modernization | Ueno Kyujo | 33,900 | new seats, scoreboard and concourses |
+| 2000 | Tokyo Swallows | Modernization | Ueno Kyujo | 25,600 | new seats, scoreboard and concourses |
 | 2000 | Winnipeg Grain Kings | New ballpark | The Forks Park | 36,800 | modern ballpark: a new home |
 | 2001 | Addis Ababa Walias | New ballpark | Entoto Park | 42,400 | modern ballpark: a new home |
-| 2001 | Auckland Tuatara | Expansion | Auckland Stadium | 73,300 | new bleachers in the outfield |
 | 2001 | Busan Seagulls | New ballpark | Busan Dome | 47,300 | modern ballpark: a new home |
-| 2001 | Charlotte Knights | Renovation | Dilworth Park | 71,400 | rebuilt in place, same name |
+| 2001 | Charlotte Knights | Renovation | Dilworth Park | 53,400 | rebuilt in place, same name |
 | 2001 | Dallas Rangers | New ballpark | Dallas Yards | 43,100 | modern ballpark: a new home |
-| 2001 | Edmonton Klondikers | Modernization | Rossdale Field | 37,700 | new seats, scoreboard and concourses |
+| 2001 | Edmonton Klondikers | Modernization | Rossdale Field | 35,500 | new seats, scoreboard and concourses |
 | 2001 | Hagåtña Coconut Crabs | Modernization | Paseo Field | 37,400 | suites added, the outfield rebuilt |
-| 2001 | Lagos Lions | Expansion | Yaba Ground | 53,400 | an expanded upper deck |
 | 2001 | Lima Incas | New ballpark | Parque Costa Verde | 40,800 | modern ballpark: a new home |
-| 2001 | Newark Peppers | Modernization | Newark Meadows Stadium | 49,100 | new clubhouses and press box, a few seats removed |
+| 2001 | Newark Peppers | Modernization | Newark Meadows Stadium | 42,800 | new clubhouses and press box, a few seats removed |
 | 2001 | Puebla Pericos | New ballpark | Parque de los Volcanes | 39,600 | modern ballpark: a new home |
 | 2001 | Rochester Lilacs | New ballpark | High Falls Park | 38,400 | modern ballpark: a new home |
-| 2001 | San José Cafetaleros | Modernization | Estadio La Sabana | 46,200 | suites added, the outfield rebuilt |
-| 2002 | Atlanta Braves | Expansion | Atlanta Memorial Stadium | 57,800 | a second deck over the grandstand |
+| 2001 | San José Cafetaleros | Modernization | Estadio La Sabana | 37,100 | suites added, the outfield rebuilt |
 | 2002 | Belo Horizonte Mineiros | New ballpark | Parque da Pampulha | 40,600 | modern ballpark: a new home |
 | 2002 | Berlin Bears | New ballpark | Bears-Arena | 38,800 | modern ballpark: a new home |
-| 2002 | Copenhagen Vikings | Modernization | Fælled Stadion | 40,500 | suites added, the outfield rebuilt |
-| 2002 | Detroit Tigers | Renovation | Corktown Park | 60,800 | rebuilt in place, same name |
+| 2002 | Copenhagen Vikings | Modernization | Fælled Stadion | 30,300 | suites added, the outfield rebuilt |
+| 2002 | Detroit Tigers | Renovation | Corktown Park | 38,600 | rebuilt in place, same name |
 | 2002 | Hiroshima Carp | Modernization | Hiroshima Shimin Kyujo | 40,800 | new seats, scoreboard and concourses |
-| 2002 | Medellín Paisas | Renovation | Estadio Atanasio Girardot | 45,700 | rebuilt in place, same name |
+| 2002 | Medellín Paisas | Renovation | Estadio Atanasio Girardot | 33,400 | rebuilt in place, same name |
 | 2002 | Milan Vipers | New ballpark | Ballpark Milano | 40,400 | modern ballpark: a new home |
 | 2002 | Oakland Acorns | Modernization | Jack London Park | 42,500 | new seats, scoreboard and concourses |
 | 2002 | Peking Phoenix | New ballpark | Drum Tower Park | 42,400 | modern ballpark: a new home |
-| 2002 | Philadelphia Phillies | Renovation | Strawberry Mansion Park | 56,000 | rebuilt in place, same name |
+| 2002 | Philadelphia Phillies | Renovation | Strawberry Mansion Park | 44,900 | rebuilt in place, same name |
 | 2002 | Shanghai Dragons | New ballpark | Shanghai Ballpark | 37,500 | modern ballpark: a new home |
 | 2002 | St. Louis Cardinals | New ballpark | Cardinals Ballpark | 45,900 | modern ballpark: a new home |
-| 2003 | Belgrade Wolves | Modernization | Stadion Novi Beograd | 47,000 | suites added, the outfield rebuilt |
+| 2003 | Belgrade Wolves | Modernization | Stadion Novi Beograd | 39,300 | suites added, the outfield rebuilt |
 | 2003 | Calcutta Royal Bengals | New ballpark | Howrah Bridge Park | 39,400 | modern ballpark: a new home |
 | 2003 | Casablanca Atlas | Modernization | Stade d'Anfa | 38,200 | new seats, scoreboard and concourses |
 | 2003 | Cincinnati Reds | New ballpark | Cincinnati Landing | 42,300 | modern ballpark: a new home |
 | 2003 | Hamburg Hanseatics | New ballpark | Hanse-Hafenpark | 43,600 | modern ballpark: a new home |
-| 2003 | Hollywood Stars | Modernization | Cahuenga Stadium | 51,000 | suites added, the outfield rebuilt |
+| 2003 | Hollywood Stars | Modernization | Cahuenga Stadium | 42,500 | suites added, the outfield rebuilt |
 | 2003 | Johannesburg Goldminers | New ballpark | Goldminers Ballpark | 42,400 | modern ballpark: a new home |
 | 2003 | Milwaukee Brewers | New ballpark | Milwaukee Yards | 46,300 | modern ballpark: a new home |
 | 2003 | Oslo Trolls | New ballpark | Oslo Ballpark | 40,900 | modern ballpark: a new home |
 | 2003 | Port of Spain Steelpans | Renovation | Queen's Park Stadium | 38,100 | rebuilt in place, same name |
-| 2003 | San Antonio Missions | Modernization | Mission Road Park | 58,400 | new seats, scoreboard and concourses |
-| 2003 | Savannah Privateers | Modernization | Bull River Stadium | 38,100 | suites added, the outfield rebuilt |
+| 2003 | San Antonio Missions | Modernization | Mission Road Park | 46,300 | new seats, scoreboard and concourses |
+| 2003 | Savannah Privateers | Modernization | Bull River Stadium | 23,800 | suites added, the outfield rebuilt |
 | 2003 | Stockholm Crowns | New ballpark | Slussen Park | 42,600 | modern ballpark: a new home |
 | 2003 | Wellington Gales | Modernization | Kilbirnie Park | 39,600 | suites added, the outfield rebuilt |
-| 2004 | Bordeaux Vignerons | Renovation | Parc Lescure | 46,200 | rebuilt in place, same name |
-| 2004 | Chicago White Sox | Expansion | Bridgeport Park | 69,000 | a second deck over the grandstand |
+| 2004 | Bordeaux Vignerons | Renovation | Parc Lescure | 36,700 | rebuilt in place, same name |
 | 2004 | Delhi Rajas | New ballpark | Red Fort Park | 39,900 | modern ballpark: a new home |
 | 2004 | Indianapolis Racers | New ballpark | Indianapolis Yards | 39,700 | modern ballpark: a new home |
 | 2004 | Kaohsiung Whales | New ballpark | Love River Park | 42,100 | modern ballpark: a new home |
-| 2004 | Kuala Lumpur Harimau | Modernization | Ampang Stadium | 44,700 | new clubhouses and press box, a few seats removed |
-| 2004 | Nagoya Shachi | Modernization | Atsuta Kyujo | 40,700 | suites added, the outfield rebuilt |
+| 2004 | Kuala Lumpur Harimau | Modernization | Ampang Stadium | 34,600 | new clubhouses and press box, a few seats removed |
+| 2004 | Nagoya Shachi | Modernization | Atsuta Kyujo | 33,600 | suites added, the outfield rebuilt |
 | 2004 | Nairobi Runners | New ballpark | Nairobi Yards | 40,200 | modern ballpark: a new home |
 | 2004 | Omaha Storm Chasers | New ballpark | Storm Chasers Ballpark | 39,400 | modern ballpark: a new home |
-| 2004 | Portland Beavers | Renovation | Willamette Heights Park | 43,900 | rebuilt in place, same name |
+| 2004 | Portland Beavers | Renovation | Willamette Heights Park | 35,300 | rebuilt in place, same name |
 | 2004 | Rome Eagles | New ballpark | Stadio Tor di Quinto | 41,300 | modern ballpark: a new home |
-| 2004 | Valencia Navegantes | Modernization | Estadio del Cabriales | 40,900 | new seats, scoreboard and concourses |
+| 2004 | Valencia Navegantes | Modernization | Estadio del Cabriales | 34,600 | new seats, scoreboard and concourses |
 | 2005 | Calgary Broncs | Modernization | Stampede Park | 39,600 | suites added, the outfield rebuilt |
 | 2005 | Cape Town Penguins | New ballpark | Cape Town Yards | 46,700 | modern ballpark: a new home |
 | 2005 | Charleston Palmettos | New ballpark | Palmetto Park | 42,900 | modern ballpark: a new home |
@@ -1424,31 +1260,28 @@ Club kinds: 22 lifers, 110 traditional, 56 movers.
 | 2005 | Karachi Kings | New ballpark | Karachi Ballpark | 40,600 | modern ballpark: a new home |
 | 2005 | Little Rock Pinnacles | New ballpark | River Market Park | 41,700 | modern ballpark: a new home |
 | 2005 | Mumbai Monsoon | Expansion | Dadar Ground | 36,900 | extra seats along the foul lines |
-| 2005 | Panama City Canaleros | Expansion | Estadio Municipal de Panamá | 57,600 | new bleachers in the outfield |
-| 2005 | Perth Heat | Modernization | Burswood Park | 73,600 | new seats, scoreboard and concourses |
 | 2005 | Phoenix Firebirds | New ballpark | Camelback Park | 39,600 | modern ballpark: a new home |
-| 2005 | Tehran Simurghs | Modernization | Amjadieh Ground | 40,500 | new seats, scoreboard and concourses |
+| 2005 | Tehran Simurghs | Modernization | Amjadieh Ground | 36,300 | new seats, scoreboard and concourses |
 | 2006 | Abidjan Lagunaires | New ballpark | Stade du Plateau | 40,900 | modern ballpark: a new home |
 | 2006 | Baltimore Orioles | New ballpark | Baltimore Yards | 44,500 | modern ballpark: a new home |
 | 2006 | Boise Spuds | New ballpark | Grove Street Park | 40,000 | modern ballpark: a new home |
 | 2006 | Davao Durians | Modernization | Mount Apo Park | 39,200 | new seats, scoreboard and concourses |
 | 2006 | Madrid Gatos | Modernization | Estadio Puente de Vallecas | 39,100 | new clubhouses and press box, a few seats removed |
-| 2006 | Melbourne Aces | Modernization | Jolimont Park | 66,800 | new clubhouses and press box, a few seats removed |
-| 2006 | Mérida Henequeneros | Modernization | Estadio Itzimná | 41,000 | suites added, the outfield rebuilt |
+| 2006 | Mérida Henequeneros | Modernization | Estadio Itzimná | 32,500 | suites added, the outfield rebuilt |
 | 2006 | Mexico City Diablos Rojos | New ballpark | Estadio de los Diablos Rojos | 48,300 | modern ballpark: a new home |
 | 2006 | Montevideo Charrúas | New ballpark | Parque de la Rambla | 39,600 | modern ballpark: a new home |
-| 2006 | Porto Alegre Farrapos | Modernization | Estádio dos Farrapos | 39,100 | new seats, scoreboard and concourses |
+| 2006 | Porto Alegre Farrapos | Modernization | Estádio dos Farrapos | 29,500 | new seats, scoreboard and concourses |
 | 2006 | Sydney Blue Sox | New ballpark | Sydney Yards | 47,800 | modern ballpark: a new home |
-| 2006 | Sydney Waratahs | Modernization | Homebush Stadium | 43,500 | new seats, scoreboard and concourses |
+| 2006 | Sydney Waratahs | Modernization | Homebush Stadium | 39,800 | new seats, scoreboard and concourses |
 | 2007 | Amarillo Armadillos | Modernization | Route 66 Park | 40,800 | suites added, the outfield rebuilt |
 | 2007 | Auckland Tuatara | New ballpark | Auckland Yards | 40,100 | modern ballpark: a new home |
-| 2007 | Chihuahua Revolucionarios | Renovation | Parque Nombre de Dios | 47,100 | rebuilt in place, same name |
+| 2007 | Chihuahua Revolucionarios | Renovation | Parque Nombre de Dios | 36,300 | rebuilt in place, same name |
 | 2007 | Culiacán Tomateros | New ballpark | Nuevo Estadio Culiacán | 40,800 | modern ballpark: a new home |
 | 2007 | Glasgow Thistles | New ballpark | Broomielaw Park | 41,300 | modern ballpark: a new home |
 | 2007 | Guatemala City Quetzales | New ballpark | Parque del Quetzal | 39,900 | modern ballpark: a new home |
 | 2007 | Kinshasa Leopards | Modernization | Stade des Léopards du Congo | 40,400 | new clubhouses and press box, a few seats removed |
-| 2007 | London Ravens | Renovation | Mile End Park | 44,800 | rebuilt in place, same name |
-| 2007 | Munich Monks | Modernization | Stadion Sendling | 61,400 | suites added, the outfield rebuilt |
+| 2007 | London Ravens | Renovation | Mile End Park | 36,600 | rebuilt in place, same name |
+| 2007 | Munich Monks | Modernization | Stadion Sendling | 45,300 | suites added, the outfield rebuilt |
 | 2007 | Santiago Huasos | New ballpark | Parque Mapocho | 41,200 | modern ballpark: a new home |
 | 2007 | Sapporo Fighters | New ballpark | Fighters Dome | 39,400 | modern ballpark: a new home |
 | 2008 | Accra Black Stars | New ballpark | Black Stars Ballpark | 42,400 | modern ballpark: a new home |
@@ -1458,46 +1291,44 @@ Club kinds: 22 lifers, 110 traditional, 56 movers.
 | 2008 | Managua Volcanes | New ballpark | Nuevo Estadio Managua | 48,500 | modern ballpark: a new home |
 | 2008 | Oklahoma City Comets | New ballpark | Comets Ballpark | 39,400 | modern ballpark: a new home |
 | 2008 | Rosario Canallas | Modernization | Parque del Paraná | 37,800 | suites added, the outfield rebuilt |
-| 2008 | Santiago de los Caballeros Cibaeños | Renovation | Parque del Yaque | 46,200 | rebuilt in place, same name |
+| 2008 | Santiago de los Caballeros Cibaeños | Renovation | Parque del Yaque | 36,900 | rebuilt in place, same name |
 | 2008 | Tampa Bay Rays | New ballpark | Tampa Bay Yards | 42,000 | modern ballpark: a new home |
 | 2008 | Tel Aviv Sabras | Modernization | Yarkon Stadium | 36,200 | new seats, scoreboard and concourses |
 | 2009 | Brooklyn Robins | New ballpark | Gowanus Yards | 41,900 | modern ballpark: a new home |
 | 2009 | Columbus Clippers | New ballpark | Columbus Ballpark | 40,700 | modern ballpark: a new home |
-| 2009 | Dhaka Rickshaws | Renovation | Dacca Stadium | 46,300 | rebuilt in place, same name |
+| 2009 | Dhaka Rickshaws | Renovation | Dacca Stadium | 42,500 | rebuilt in place, same name |
 | 2009 | Hollywood Stars | New ballpark | Sunset Boulevard Park | 40,200 | modern ballpark: a new home |
 | 2009 | Madrid Blancos | Modernization | Estadio de la Castellana | 39,000 | new seats, scoreboard and concourses |
-| 2009 | Mumbai Monsoon | Renovation | Dadar Ground | 46,400 | rebuilt in place, same name; center comes in from 415 feet to 400 |
+| 2009 | Mumbai Monsoon | Renovation | Dadar Ground | 35,800 | rebuilt in place, same name; center comes in from 415 feet to 400 |
 | 2009 | Newark Peppers | New ballpark | Passaic Riverfront Park | 40,800 | modern ballpark: a new home |
 | 2009 | Port of Spain Steelpans | Modernization | Queen's Park Stadium | 36,600 | new seats, scoreboard and concourses |
 | 2009 | Prague Golems | New ballpark | Ballpark Praha | 42,800 | modern ballpark: a new home |
 | 2009 | San José Cafetaleros | New ballpark | Parque del Café | 38,700 | modern ballpark: a new home |
-| 2009 | San Juan Senadores | Renovation | Parque del Condado | 56,000 | rebuilt in place, same name |
+| 2009 | San Juan Senadores | Renovation | Parque del Condado | 46,600 | rebuilt in place, same name |
 | 2010 | Barcelona Blaugrana | New ballpark | Nuevo Estadio Barcelona | 41,800 | modern ballpark: a new home |
-| 2010 | Chicago White Sox | Modernization | Bridgeport Park | 69,000 | new seats, scoreboard and concourses |
 | 2010 | Edinburgh Unicorns | Renovation | Powderhall Park | 35,400 | rebuilt in place, same name |
 | 2010 | Hagåtña Coconut Crabs | New ballpark | Hagåtña Ballpark | 38,300 | modern ballpark: a new home |
 | 2010 | Knoxville Smokies | Modernization | Knoxville Ballpark | 38,800 | suites added, the outfield rebuilt |
-| 2010 | Medellín Paisas | Modernization | Estadio Atanasio Girardot | 44,100 | new clubhouses and press box, a few seats removed |
+| 2010 | Medellín Paisas | Modernization | Estadio Atanasio Girardot | 32,200 | new clubhouses and press box, a few seats removed |
 | 2010 | Panama City Canaleros | New ballpark | Estadio de los Canaleros | 42,700 | modern ballpark: a new home |
 | 2010 | Surabaya Sharks | New ballpark | Kalimas Park | 39,600 | modern ballpark: a new home |
 | 2010 | Toronto Blue Jays | New ballpark | Blue Jays Ballpark | 42,700 | modern ballpark: a new home |
 | 2010 | Valencia Ratpenats | Modernization | Estadi Municipal de València | 38,700 | new seats, scoreboard and concourses |
 | 2010 | Zurich Gnomes | New ballpark | Ballpark Zürich | 42,000 | modern ballpark: a new home |
-| 2011 | Cologne Heinzels | Renovation | Rheinstadion Köln | 55,500 | rebuilt in place, same name |
+| 2011 | Cologne Heinzels | Renovation | Rheinstadion Köln | 41,100 | rebuilt in place, same name |
 | 2011 | Denver Grizzlies | Modernization | Union Station Park | 40,900 | suites added, the outfield rebuilt |
 | 2011 | Hermosillo Naranjeros | New ballpark | Nuevo Estadio Hermosillo | 42,500 | modern ballpark: a new home |
 | 2011 | Istanbul Janissaries | New ballpark | Bosfor Park | 42,100 | modern ballpark: a new home |
 | 2011 | Mazatlán Faroleros | New ballpark | Parque del Faro | 39,400 | modern ballpark: a new home |
 | 2011 | Saigon Rivermen | Modernization | Bach Dang Park | 42,100 | suites added, the outfield rebuilt |
-| 2011 | Shizuoka Fujiyamas | Renovation | Sunpu Field | 49,000 | rebuilt in place, same name |
+| 2011 | Shizuoka Fujiyamas | Renovation | Sunpu Field | 42,100 | rebuilt in place, same name |
 | 2011 | Torreón Algodoneros | New ballpark | Estadio de los Algodoneros | 45,600 | modern ballpark: a new home |
 | 2011 | Washington Nationals | New ballpark | Washington Yards | 43,000 | modern ballpark: a new home |
 | 2012 | Abu Dhabi Oryx | Modernization | Al-Bateen Ground | 32,300 | suites added, the outfield rebuilt |
-| 2012 | Adelaide Magpies | Renovation | Jubilee Oval | 33,400 | rebuilt in place, same name |
 | 2012 | Belgrade Wolves | New ballpark | Park Ušće | 41,400 | modern ballpark: a new home |
-| 2012 | Copenhagen Vikings | Modernization | Fælled Stadion | 40,100 | new seats, scoreboard and concourses |
+| 2012 | Copenhagen Vikings | Modernization | Fælled Stadion | 30,000 | new seats, scoreboard and concourses |
 | 2012 | Kobe Blue Wave | New ballpark | Port Island Park | 41,000 | modern ballpark: a new home |
-| 2012 | Lagos Lions | Modernization | Yaba Ground | 55,700 | new seats, scoreboard and concourses |
+| 2012 | Lagos Lions | Modernization | Yaba Ground | 46,500 | new seats, scoreboard and concourses |
 | 2012 | Nashville Sounds | New ballpark | Sounds Ballpark | 38,700 | modern ballpark: a new home |
 | 2012 | Veracruz Jarochos | New ballpark | Parque San Juan de Ulúa | 41,200 | modern ballpark: a new home |
 | 2012 | Wellington Gales | New ballpark | Lambton Quay Park | 39,700 | modern ballpark: a new home |
@@ -1513,7 +1344,7 @@ Club kinds: 22 lifers, 110 traditional, 56 movers.
 | 2014 | Addis Ababa Walias | Modernization | Entoto Park | 41,300 | new clubhouses and press box, a few seats removed |
 | 2014 | Brisbane Bandits | New ballpark | Bandits Ballpark | 40,800 | modern ballpark: a new home |
 | 2014 | Guadalajara Mariachis | New ballpark | Estadio de los Mariachis | 48,400 | modern ballpark: a new home |
-| 2014 | Kansas City Royals | Renovation | Blue Valley Park | 65,100 | rebuilt in place, same name |
+| 2014 | Kansas City Royals | Renovation | Blue Valley Park | 43,500 | rebuilt in place, same name |
 | 2014 | Karachi Kings | Modernization | Karachi Ballpark | 39,700 | new clubhouses and press box, a few seats removed |
 | 2014 | Liverpool Liverbirds | Modernization | Mersey Docks Park | 41,500 | new clubhouses and press box, a few seats removed |
 | 2014 | Rome Eagles | Modernization | Stadio Tor di Quinto | 39,800 | suites added, the outfield rebuilt |
@@ -1521,66 +1352,10 @@ Club kinds: 22 lifers, 110 traditional, 56 movers.
 | 2014 | Tel Aviv Sabras | New ballpark | Jaffa Port Park | 38,300 | modern ballpark: a new home |
 | 2015 | Belo Horizonte Mineiros | Modernization | Parque da Pampulha | 39,500 | new seats, scoreboard and concourses |
 | 2015 | Chicago Whales | Modernization | Weeghman Park | 34,600 | new seats, scoreboard and concourses |
-| 2015 | Edmonton Klondikers | Expansion | Rossdale Field | 43,400 | a second deck over the grandstand |
+| 2015 | Edmonton Klondikers | Expansion | Rossdale Field | 40,900 | a second deck over the grandstand |
 | 2015 | Mérida Henequeneros | New ballpark | Parque del Henequén | 39,300 | modern ballpark: a new home |
-| 2015 | Portland Beavers | Modernization | Willamette Heights Park | 42,600 | suites added, the outfield rebuilt |
+| 2015 | Portland Beavers | Modernization | Willamette Heights Park | 34,300 | suites added, the outfield rebuilt |
 | 2015 | San Diego Padres | New ballpark | San Diego Yards | 46,300 | modern ballpark: a new home |
-| 2015 | Savannah Privateers | Renovation | Bull River Stadium | 45,700 | rebuilt in place, same name |
+| 2015 | Savannah Privateers | Renovation | Bull River Stadium | 28,500 | rebuilt in place, same name |
 | 2015 | Seoul Heroes | New ballpark | Heroes Park | 42,000 | modern ballpark: a new home |
-| 2015 | Valencia Navegantes | Modernization | Estadio del Cabriales | 39,500 | new seats, scoreboard and concourses |
-| 2016 | Casablanca Atlas | Modernization | Stade d'Anfa | 37,100 | new seats, scoreboard and concourses |
-| 2016 | Chihuahua Revolucionarios | Modernization | Parque Nombre de Dios | 45,000 | suites added, the outfield rebuilt |
-| 2016 | Culiacán Tomateros | Modernization | Nuevo Estadio Culiacán | 40,000 | suites added, the outfield rebuilt |
-| 2016 | Davao Durians | Modernization | Mount Apo Park | 37,800 | suites added, the outfield rebuilt |
-| 2016 | Little Rock Pinnacles | Modernization | River Market Park | 40,000 | suites added, the outfield rebuilt |
-| 2016 | London Ravens | Modernization | Mile End Park | 43,100 | new seats, scoreboard and concourses |
-| 2016 | Peking Phoenix | Modernization | Drum Tower Park | 41,300 | new clubhouses and press box, a few seats removed |
-| 2016 | Phoenix Firebirds | Modernization | Camelback Park | 38,800 | new clubhouses and press box, a few seats removed |
-| 2017 | Delhi Rajas | Modernization | Red Fort Park | 38,400 | new seats, scoreboard and concourses |
-| 2017 | Havana Almendares Alacranes | Modernization | Parque del Malecón Habanero | 38,300 | new clubhouses and press box, a few seats removed |
-| 2017 | Kuala Lumpur Harimau | Modernization | Ampang Stadium | 43,900 | suites added, the outfield rebuilt |
-| 2017 | Nagoya Shachi | Renovation | Atsuta Kyujo | 49,000 | rebuilt in place, same name |
-| 2017 | Oslo Trolls | Modernization | Oslo Ballpark | 39,300 | new clubhouses and press box, a few seats removed |
-| 2017 | Porto Alegre Farrapos | Modernization | Estádio dos Farrapos | 37,300 | suites added, the outfield rebuilt |
-| 2017 | Santiago de los Caballeros Cibaeños | Modernization | Parque del Yaque | 45,200 | new clubhouses and press box, a few seats removed |
-| 2017 | Tokyo Kyojin | Modernization | Odaiba Kyujo | 44,100 | new seats, scoreboard and concourses |
-| 2018 | Amarillo Armadillos | Modernization | Route 66 Park | 40,000 | new seats, scoreboard and concourses |
-| 2018 | Bordeaux Vignerons | Modernization | Parc Lescure | 44,300 | suites added, the outfield rebuilt |
-| 2018 | Calgary Broncs | Modernization | Stampede Park | 39,100 | new seats, scoreboard and concourses |
-| 2018 | Charleston Palmettos | Modernization | Palmetto Park | 41,400 | new clubhouses and press box, a few seats removed |
-| 2018 | Kaohsiung Whales | Modernization | Love River Park | 40,300 | new clubhouses and press box, a few seats removed |
-| 2018 | Stockholm Crowns | Modernization | Slussen Park | 41,200 | new seats, scoreboard and concourses |
-| 2018 | Tehran Simurghs | Renovation | Amjadieh Ground | 48,700 | rebuilt in place, same name |
-| 2019 | Algiers Fennecs | Modernization | Stade de la Casbah | 39,200 | new clubhouses and press box, a few seats removed |
-| 2019 | Guatemala City Quetzales | Modernization | Parque del Quetzal | 38,500 | new clubhouses and press box, a few seats removed |
-| 2019 | Hollywood Stars | Modernization | Sunset Boulevard Park | 39,700 | suites added, the outfield rebuilt |
-| 2019 | Kinshasa Leopards | Modernization | Stade des Léopards du Congo | 38,900 | new seats, scoreboard and concourses |
-| 2019 | Santiago Huasos | Modernization | Parque Mapocho | 39,300 | suites added, the outfield rebuilt |
-| 2019 | Wellington Gales | Modernization | Lambton Quay Park | 38,900 | suites added, the outfield rebuilt |
-| 2020 | Boise Spuds | Modernization | Grove Street Park | 38,200 | new seats, scoreboard and concourses |
-| 2020 | Columbus Clippers | Modernization | Columbus Ballpark | 39,000 | new seats, scoreboard and concourses |
-| 2020 | Madrid Gatos | Modernization | Estadio Puente de Vallecas | 38,300 | new clubhouses and press box, a few seats removed |
-| 2020 | Rome Eagles | Modernization | Stadio Tor di Quinto | 38,500 | suites added, the outfield rebuilt |
-| 2020 | Rosario Canallas | Modernization | Parque del Paraná | 37,200 | new clubhouses and press box, a few seats removed |
-| 2020 | San José Cafetaleros | Modernization | Parque del Café | 36,800 | new seats, scoreboard and concourses |
-| 2021 | Abidjan Lagunaires | Modernization | Stade du Plateau | 40,500 | new clubhouses and press box, a few seats removed |
-| 2021 | Belgrade Wolves | Modernization | Park Ušće | 39,400 | suites added, the outfield rebuilt |
-| 2021 | Medellín Paisas | Modernization | Estadio Atanasio Girardot | 42,700 | new seats, scoreboard and concourses |
-| 2021 | Newark Peppers | Modernization | Passaic Riverfront Park | 39,800 | suites added, the outfield rebuilt |
-| 2021 | Surabaya Sharks | Modernization | Kalimas Park | 39,100 | suites added, the outfield rebuilt |
-| 2022 | Cologne Heinzels | Modernization | Rheinstadion Köln | 53,800 | new seats, scoreboard and concourses |
-| 2022 | Denver Grizzlies | Modernization | Union Station Park | 39,800 | new clubhouses and press box, a few seats removed |
-| 2022 | Hagåtña Coconut Crabs | Modernization | Hagåtña Ballpark | 36,900 | suites added, the outfield rebuilt |
-| 2022 | Port of Spain Steelpans | Expansion | Queen's Park Stadium | 40,600 | extra seats along the foul lines |
-| 2022 | Shizuoka Fujiyamas | Modernization | Sunpu Field | 47,000 | new clubhouses and press box, a few seats removed |
-| 2023 | Bogotá Libertadores | Modernization | Parque Monserrate | 38,700 | new seats, scoreboard and concourses |
-| 2023 | Copenhagen Vikings | Renovation | Fælled Stadion | 44,800 | rebuilt in place, same name |
-| 2023 | Dhaka Rickshaws | Modernization | Dacca Stadium | 44,900 | suites added, the outfield rebuilt |
-| 2023 | Sydney Waratahs | Modernization | Parramatta River Park | 38,300 | new seats, scoreboard and concourses |
-| 2024 | Knoxville Smokies | Modernization | Knoxville Ballpark | 37,200 | suites added, the outfield rebuilt |
-| 2024 | Lima Incas | Modernization | Parque Costa Verde | 38,400 | new clubhouses and press box, a few seats removed |
-| 2024 | Portland Beavers | Modernization | Willamette Heights Park | 41,300 | new clubhouses and press box, a few seats removed |
-| 2024 | Saigon Rivermen | Modernization | Bach Dang Park | 41,500 | new clubhouses and press box, a few seats removed |
-| 2025 | Hiroshima Carp | Modernization | Otagawa Kyujo | 39,600 | new seats, scoreboard and concourses |
-| 2025 | Liverpool Liverbirds | Modernization | Mersey Docks Park | 40,600 | new seats, scoreboard and concourses |
-| 2025 | London Ravens | Modernization | Mile End Park | 42,100 | new seats, scoreboard and concourses |
+| 2015 | Valencia Navegantes | Modernization | Estadio del Cabriales | 33,400 | new seats, scoreboard and concourses |

@@ -15,7 +15,7 @@ const last = Math.max(...Object.keys(seasons).map(Number));
   console.log(r.status === 0 ? r.stdout.trim() : `${process.env.GITHUB_ACTIONS ? '::warning::' : ''}families.js failed: ${(r.stderr || '').slice(-400)}`);
 }
 require('./rebrand-seed')(teams, seasons, last); // new clubs get a logo schedule of their own
-if (require('./stadium-seed')(sbl, last)) { require('./stadiums'); process.exitCode = 0; } // and a ballpark plan, with STADIUMS.md to match
+if (require('./stadium-seed')(sbl)) { require('./stadiums'); process.exitCode = 0; } // and an entry for their first ballpark, with STADIUMS.md to match
 const plan = read('stadium-plan.json');
 const rebrands = read('rebrands.json');
 const renames = read('renames.json');
