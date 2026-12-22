@@ -5189,5 +5189,25 @@
   "#C8102E",
   "#0E5A3C",
   "#F0D48A"
+ ],
+ "cairo_pharohs_1992.png": [
+  "#F37A03",
+  "#1F3A8A",
+  "#FFFFFF"
+ ],
+ "rome_gladiators_1992.png": [
+  "#791730",
+  "#A1A9AD",
+  "#FFFFFF"
+ ],
+ "dakar_baobabs_1992.png": [
+  "#12813F",
+  "#F2B705"
+ ],
+ "tel_aviv_sabras_1992.png": [
+  "#1F5FA8",
+  "#E8743B",
+  "#FFFFFF",
+  "#FFEA01"
  ]
 }
