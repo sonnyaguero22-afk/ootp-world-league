@@ -1711,14 +1711,13 @@
 {
 "year": 1991,
 "type": "New ballpark",
-"park": "Los Angeles Yards",
+"park": "Cornfield Park",
 "capacity": 42900,
 "note": "modern ballpark: a new home",
 "dims": {
-"lines": [335,365,385,405,385,365,330],
-"walls": [8,8,8,8,8,8,8],
-"quirk": "shaped to recall Arroyo Seco Field, with the same easy, even fence",
-"draft": true
+"lines": [332, 368, 388, 402, 385, 362, 328],
+"walls": [8, 8, 8, 8, 8, 12, 12],
+"quirk": "beside the old rail yards below Chinatown that everyone calls the Cornfield; downtown stands up past right-center and the freight trains still blow for the crossing"
 }
 }
 ]
@@ -2173,14 +2172,13 @@
 {
 "year": 1993,
 "type": "New ballpark",
-"park": "Novo Estádio de São Paulo",
+"park": "Estádio da Barra Funda",
 "capacity": 46300,
 "note": "modern ballpark: a new home",
 "dims": {
-"lines": [330,360,380,405,380,365,335],
-"walls": [8,8,8,8,8,8,8],
-"quirk": "shaped to recall Estádio da Ponte Grande, with the same easy, even fence",
-"draft": true
+"lines": [330, 362, 380, 403, 378, 365, 335],
+"walls": [8, 8, 8, 8, 10, 10, 10],
+"quirk": "on railway land at Barra Funda, all bare concrete and red steel; the evening drizzle the city is known for hangs in the lights"
 }
 }
 ]
@@ -2968,14 +2966,13 @@
 {
 "year": 1993,
 "type": "New ballpark",
-"park": "Stade des Expos",
+"park": "Parc du Canal",
 "capacity": 43600,
 "note": "modern ballpark: a new home",
 "dims": {
-"lines": [330,365,385,405,380,365,335],
-"walls": [7,7,7,7,7,7,7],
-"quirk": "shaped to recall Parc Maisonneuve, with the same easy, even fence",
-"draft": true
+"lines": [330, 365, 388, 407, 380, 362, 335],
+"walls": [7, 7, 7, 7, 7, 7, 7],
+"quirk": "by the Lachine Canal among old brick mills; the low fence lets an outfielder reach over, and April games are cold"
 }
 }
 ]
@@ -3587,14 +3584,13 @@
 {
 "year": 1993,
 "type": "New ballpark",
-"park": "Twins Ballpark",
+"park": "Mill City Park",
 "capacity": 42200,
 "note": "modern ballpark: a new home",
 "dims": {
-"lines": [330,365,385,405,370,345,310],
-"walls": [8,8,8,8,8,25,25],
-"quirk": "shaped to recall Lake Street Park: a short right field, a 25-foot wall in right",
-"draft": true
+"lines": [332, 365, 388, 405, 372, 342, 312],
+"walls": [8, 8, 8, 8, 8, 24, 24],
+"quirk": "on the Minneapolis riverfront among the empty flour mills; a 24-foot wall of old mill limestone stands in short right field"
 }
 }
 ]
@@ -4063,14 +4059,13 @@
 {
 "year": 1993,
 "type": "New ballpark",
-"park": "Nuevo Estadio Maracaibo",
+"park": "Estadio Santa Lucía",
 "capacity": 39100,
 "note": "modern ballpark: a new home",
 "dims": {
-"lines": [330,365,385,405,380,360,330],
-"walls": [8,8,8,8,8,8,8],
-"quirk": "shaped to recall Estadio del Milagro, with the same easy, even fence",
-"draft": true
+"lines": [330, 363, 385, 402, 380, 358, 328],
+"walls": [9, 9, 9, 9, 9, 9, 9],
+"quirk": "in the old quarter of Santa Lucía, with its painted houses past the fence; the lake breeze is the only relief from the heat"
 }
 }
 ]
@@ -5439,14 +5434,13 @@
 {
 "year": 1992,
 "type": "New ballpark",
-"park": "Dublin Yards",
+"park": "Ringsend Ground",
 "capacity": 40500,
 "note": "modern ballpark: a new home",
 "dims": {
-"lines": [315,345,365,400,375,360,330],
-"walls": [8,8,8,8,8,8,8],
-"quirk": "shaped to recall Ballsbridge Field: a short left field",
-"draft": true
+"lines": [315, 345, 365, 400, 378, 360, 332],
+"walls": [12, 12, 8, 8, 8, 8, 8],
+"quirk": "on the old docks at Ringsend, a short left field against a brick mill wall, as at Jones's Road a century before; the wind comes up the Liffey"
 }
 }
 ]
@@ -8447,14 +8441,13 @@
 {
 "year": 1993,
 "type": "New ballpark",
-"park": "Emperors-Arena",
+"park": "Gasometer-Stadion",
 "capacity": 38200,
 "note": "modern ballpark: a new home",
 "dims": {
-"lines": [330,360,380,405,370,350,320],
-"walls": [10,10,10,10,10,18,18],
-"quirk": "shaped to recall Stadion Simmering: a short right field, a 18-foot wall in right",
-"draft": true
+"lines": [330, 360, 382, 403, 370, 348, 320],
+"walls": [10, 10, 10, 10, 10, 18, 18],
+"quirk": "beside the four brick gasholders of Simmering, whose round shadows cross the outfield; a short right field behind an 18-foot wall, as in the old park"
 }
 }
 ]
@@ -9874,7 +9867,8 @@
 "705":{"kind":"traditional","events":[{"year":1953,"type":"New ballpark","park":"Yarkon Stadium","capacity":25500,"note":"the park the club joined the league with","dims":{"lines":[325,360,380,405,390,370,345],"walls":[12,12,8,8,8,8,8],"quirk":"white concrete with rounded corners, like the apartment houses around it, on the bank of the Yarkon River; the afternoon sea breeze blows in from left and knocks down fly balls"}},{"year":1979,"park":"Yarkon Stadium","type":"Expansion","capacity":31400,"note":"an expanded upper deck"},{"year":1985,"park":"Yarkon Stadium","type":"Renovation","capacity":38700,"note":"rebuilt in place, same name"},{"year":1994,"park":"Yarkon Stadium","type":"Modernization","capacity":38100,"note":"new clubhouses and press box, a few seats removed"},{"year":2008,"park":"Yarkon Stadium","type":"Modernization","capacity":36200,"note":"new seats, scoreboard and concourses"},{"year":2014,"type":"New ballpark","park":"Jaffa Port Park","capacity":38300,"note":"modern ballpark: a new home","dims":{"lines":[320,350,370,405,385,360,335],"walls":[12,12,9,9,9,9,9],"quirk":"shaped to recall Yarkon Stadium: a short left field, a 12-foot wall in left","draft":true}}]},
 "712":{"kind":"mover","events":[{"year":1954,"type":"New ballpark","park":"Estadio La Sabana","capacity":25000,"note":"the park the club joined the league with","dims":{"lines":[340,370,390,415,385,360,330],"walls":[8,8,8,8,12,12,12],"quirk":"on the big meadow at the west end of the city, 3,800 feet up among the coffee hills; most afternoons from May on bring rain, so games start at eleven in the morning"}},{"year":1972,"park":"Estadio La Sabana","type":"Expansion","capacity":31500,"note":"new bleachers in the outfield"},{"year":1987,"park":"Estadio La Sabana","type":"Renovation","capacity":37800,"note":"rebuilt in place, same name"},{"year":2001,"park":"Estadio La Sabana","type":"Modernization","capacity":37100,"note":"suites added, the outfield rebuilt"},{"year":2009,"type":"New ballpark","park":"Parque del Café","capacity":38700,"note":"modern ballpark: a new home","dims":{"lines":[330,365,380,415,370,350,315],"walls":[9,9,9,9,9,12,12],"quirk":"shaped to recall Estadio La Sabana: a short right field, a 12-foot wall in right, a center field deeper than the fashion","draft":true}}]},
 "713":{"kind":"lifer","events":[{"year":1954,"type":"New ballpark","park":"Ampang Stadium","capacity":26000,"note":"the park the club joined the league with","dims":{"lines":[320,365,390,410,380,350,325],"walls":[14,10,8,8,8,8,8],"quirk":"built on leveled tin-mine ground, with an old mining pool behind left field that catches the longest home runs; the damp, heavy air holds up everything else"}},{"year":1973,"park":"Ampang Stadium","type":"Expansion","capacity":31800,"note":"extra seats along the foul lines"},{"year":1991,"park":"Ampang Stadium","type":"Renovation","capacity":35100,"note":"rebuilt in place, same name"},{"year":2004,"park":"Ampang Stadium","type":"Modernization","capacity":34600,"note":"new clubhouses and press box, a few seats removed"}]},
-"720":{"kind":"traditional","events":[{"year":1955,"type":"New ballpark","park":"Bow River Stadium","capacity":25500,"note":"the park the club joined the league with","dims":{"lines":[335,375,395,420,400,380,345],"walls":[10,10,10,10,8,8,8],"quirk":"3,400 feet up on the river flats, where a chinook can warm an April night by thirty degrees between innings and blow hard toward right field, so right field is the deeper side"}},{"year":1975,"park":"Bow River Stadium","type":"Expansion","capacity":33600,"note":"extra seats along the foul lines"},{"year":1994,"type":"New ballpark","park":"Stampede Park","capacity":40200,"note":"modern ballpark: a new home","dims":{"lines":[315,350,370,415,380,360,330],"walls":[9,9,9,9,9,9,9],"quirk":"shaped to recall Bow River Stadium: a short left field, a center field deeper than the fashion","draft":true}},{"year":2005,"park":"Stampede Park","type":"Modernization","capacity":39600,"note":"suites added, the outfield rebuilt"}]},
+"720":{"kind":"traditional","events":[{"year":1955,"type":"New ballpark","park":"Bow River Stadium","capacity":25500,"note":"the park the club joined the league with","dims":{"lines":[335,375,395,420,400,380,345],"walls":[10,10,10,10,8,8,8],"quirk":"3,400 feet up on the river flats, where a chinook can warm an April night by thirty degrees between innings and blow hard toward right field, so right field is the deeper side"}},{"year":1975,"park":"Bow River Stadium","type":"Expansion","capacity":33600,"note":"extra seats along the foul lines"},{"year":1994,"type":"New ballpark","park":"Confluence Park","capacity":40200,"note":"modern ballpark: a new home","dims":{"lines": [318, 350, 372, 412, 382, 360, 330],"walls": [9, 9, 9, 9, 9, 9, 9],"quirk":"where the Elbow runs into the Bow; a short left field, a deep center, and a dry chinook wind that can turn a winter day warm by the third inning"
+}},{"year":2005,"park":"Confluence Park","type":"Modernization","capacity":39600,"note":"suites added, the outfield rebuilt"}]},
 "721":{"kind":"traditional","events":[{"year":1955,"type":"New ballpark","park":"Stadion Wonokromo","capacity":26500,"note":"the park the club joined the league with","dims":{"lines":[330,360,380,405,385,375,350],"walls":[10,10,8,8,8,8,8],"quirk":"next door to the city zoo, whose gibbons call through the early innings; the outfield drains into a canal behind right field, so the grass there is always slow"}},{"year":1977,"park":"Stadion Wonokromo","type":"Expansion","capacity":34000,"note":"new bleachers in the outfield"},{"year":1988,"park":"Stadion Wonokromo","type":"Renovation","capacity":39700,"note":"rebuilt in place, same name"},{"year":1995,"park":"Stadion Wonokromo","type":"Modernization","capacity":38000,"note":"new seats, scoreboard and concourses"},{"year":2010,"type":"New ballpark","park":"Kalimas Park","capacity":39600,"note":"modern ballpark: a new home","dims":{"lines":[320,350,370,405,385,365,330],"walls":[8,8,8,8,8,8,8],"quirk":"shaped to recall Stadion Wonokromo: a short left field","draft":true}}]},
 "728":{"kind":"traditional","events":[{"year":1956,"type":"New ballpark","park":"Cherry Creek Stadium","capacity":27000,"note":"the park the club joined the league with","dims":{"lines":[345,385,405,425,405,380,340],"walls":[8,8,10,10,10,8,8],"quirk":"a mile above the sea, with a row of seats painted purple at exactly 5,280 feet; the ball carries farther here than anywhere in the league, so the outfield is the biggest of the new parks"}},{"year":1978,"park":"Cherry Creek Stadium","type":"Expansion","capacity":33600,"note":"extra seats along the foul lines"},{"year":1997,"type":"New ballpark","park":"Union Station Park","capacity":42400,"note":"modern ballpark: a new home","dims":{"lines":[330,365,380,415,385,365,335],"walls":[10,10,10,10,10,10,10],"quirk":"shaped to recall Cherry Creek Stadium: a center field deeper than the fashion","draft":true}},{"year":2011,"park":"Union Station Park","type":"Modernization","capacity":40900,"note":"suites added, the outfield rebuilt"}]},
 "729":{"kind":"traditional","events":[{"year":1956,"type":"New ballpark","park":"Fælled Stadion","capacity":26000,"note":"the park the club joined the league with","dims":{"lines":[330,365,380,400,375,355,325],"walls":[8,8,8,8,12,12,12],"quirk":"set in the old city common, with stands for four thousand bicycles by the gates; in June the twilight lasts so long that evening games start without the lights"}},{"year":1990,"park":"Fælled Stadion","type":"Renovation","capacity":31200,"note":"rebuilt in place, same name"},{"year":2002,"park":"Fælled Stadion","type":"Modernization","capacity":30300,"note":"suites added, the outfield rebuilt"},{"year":2012,"park":"Fælled Stadion","type":"Modernization","capacity":30000,"note":"new seats, scoreboard and concourses"}]},
@@ -9887,7 +9881,8 @@
 "761":{"kind":"traditional","events":[{"year":1961,"type":"New ballpark","park":"Papago Park Stadium","capacity":28000,"note":"the park the club joined the league with","dims":{"lines":[340,370,390,415,390,370,340],"walls":[10,10,10,10,10,10,10],"quirk":"among the red buttes of Papago Park; the dry desert air carries the ball, so the fences sit deep, and night games start after sundown when the stands have cooled"}},{"year":1978,"park":"Papago Park Stadium","type":"Expansion","capacity":35100,"note":"a second deck over the grandstand"},{"year":2005,"type":"New ballpark","park":"Camelback Park","capacity":39600,"note":"modern ballpark: a new home","dims":{"lines":[330,360,385,415,385,360,335],"walls":[8,8,8,8,8,8,8],"quirk":"shaped to recall Papago Park Stadium: a center field deeper than the fashion","draft":true}}]},
 "762":{"kind":"traditional","events":[{"year":1961,"type":"New ballpark","park":"Hiroshima Shimin Kyujo","capacity":30500,"note":"the park the club joined the league with","dims":{"lines":[325,360,380,400,380,360,325],"walls":[10,10,10,10,10,10,10],"quirk":"across the river from the Peace Park, built by a city that raised the money barrel by barrel from its own citizens; the lights were the first in western Japan"}},{"year":1971,"park":"Hiroshima Shimin Kyujo","type":"Expansion","capacity":38000,"note":"extra seats along the foul lines"},{"year":1982,"park":"Hiroshima Shimin Kyujo","type":"Expansion","capacity":43400,"note":"a second deck over the grandstand"},{"year":1990,"park":"Hiroshima Shimin Kyujo","type":"Modernization","capacity":41900,"note":"new seats, scoreboard and concourses"},{"year":2002,"park":"Hiroshima Shimin Kyujo","type":"Modernization","capacity":40800,"note":"new seats, scoreboard and concourses"},{"year":2013,"type":"New ballpark","park":"Otagawa Kyujo","capacity":41100,"note":"modern ballpark: a new home","dims":{"lines":[335,360,385,405,385,360,335],"walls":[8,8,8,8,8,8,8],"quirk":"shaped to recall Hiroshima Shimin Kyujo, with the same easy, even fence","draft":true}}]},
 "769":{"kind":"traditional","events":[{"year":1962,"type":"New ballpark","park":"Estádio dos Farrapos","capacity":27500,"note":"the park the club joined the league with","dims":{"lines":[330,365,385,405,385,365,330],"walls":[10,10,10,10,10,10,10],"quirk":"by the Guaíba waterfront, where the minuano wind blows cold off the pampas in winter and knocks down fly balls to right; gaúcho fans pass the chimarrão gourd along the rows"}},{"year":1995,"park":"Estádio dos Farrapos","type":"Renovation","capacity":30800,"note":"rebuilt in place, same name"},{"year":2006,"park":"Estádio dos Farrapos","type":"Modernization","capacity":29500,"note":"new seats, scoreboard and concourses"}]},
-"770":{"kind":"mover","events":[{"year":1962,"type":"New ballpark","park":"Stade du Fleuve","capacity":30000,"note":"the park the club joined the league with","dims":{"lines":[330,360,380,405,380,360,330],"walls":[10,10,10,10,10,10,10],"quirk":"on the bank of the Congo across from Brazzaville, the only park in the league with another capital city in view; rumba bands play between innings and the river mist rolls in at night"}},{"year":1994,"type":"New ballpark","park":"Stade des Léopards du Congo","capacity":41900,"note":"modern ballpark: a new home","dims":{"lines":[335,360,385,400,380,360,335],"walls":[9,9,9,9,9,9,9],"quirk":"shaped to recall Stade du Fleuve, with the same easy, even fence","draft":true}},{"year":2007,"park":"Stade des Léopards du Congo","type":"Modernization","capacity":40400,"note":"new clubhouses and press box, a few seats removed"}]},
+"770":{"kind":"mover","events":[{"year":1962,"type":"New ballpark","park":"Stade du Fleuve","capacity":30000,"note":"the park the club joined the league with","dims":{"lines":[330,360,380,405,380,360,330],"walls":[10,10,10,10,10,10,10],"quirk":"on the bank of the Congo across from Brazzaville, the only park in the league with another capital city in view; rumba bands play between innings and the river mist rolls in at night"}},{"year":1994,"type":"New ballpark","park":"Stade de Matonge","capacity":41900,"note":"modern ballpark: a new home","dims":{"lines": [335, 362, 385, 398, 382, 360, 333],"walls": [9, 9, 9, 9, 9, 9, 9],"quirk":"in Matonge, the music quarter of Kinshasa, where the bars play until morning; the ball is hard to hear off the bat over the bands"
+}},{"year":2007,"park":"Stade de Matonge","type":"Modernization","capacity":40400,"note":"new clubhouses and press box, a few seats removed"}]},
 "777":{"kind":"traditional","events":[{"year":1963,"type":"New ballpark","park":"Boise Municipal Stadium","capacity":26000,"note":"the park the club joined the league with","dims":{"lines":[330,370,390,410,390,370,330],"walls":[10,10,10,10,10,10,10],"quirk":"2,700 feet up on the Boise River greenbelt, where the thin dry air carries the ball; the foothills rise beyond center field"}},{"year":1972,"park":"Boise Municipal Stadium","type":"Expansion","capacity":33300,"note":"new bleachers in the outfield"},{"year":1996,"park":"Boise Municipal Stadium","type":"Modernization","capacity":31800,"note":"new seats, scoreboard and concourses"},{"year":2006,"type":"New ballpark","park":"Grove Street Park","capacity":40000,"note":"modern ballpark: a new home","dims":{"lines":[330,365,380,400,385,360,335],"walls":[10,10,10,10,10,10,10],"quirk":"shaped to recall Boise Municipal Stadium, with the same easy, even fence","draft":true}}]},
 "778":{"kind":"traditional","events":[{"year":1963,"type":"New ballpark","park":"Stade de la Lagune","capacity":32000,"note":"the park the club joined the league with","dims":{"lines":[325,360,385,405,385,360,325],"walls":[9,9,9,9,9,9,9],"quirk":"on the shore of the Ébrié Lagoon facing the Plateau towers; the sea breeze off the Gulf of Guinea blows in from right, and pirogues gather beyond the outfield on game nights"}},{"year":1973,"park":"Stade de la Lagune","type":"Expansion","capacity":35300,"note":"a second deck over the grandstand"},{"year":1991,"park":"Stade de la Lagune","type":"Modernization","capacity":34100,"note":"new seats, scoreboard and concourses"},{"year":2006,"type":"New ballpark","park":"Stade du Plateau","capacity":40900,"note":"modern ballpark: a new home","dims":{"lines":[335,360,380,400,380,360,330],"walls":[9,9,9,9,9,9,9],"quirk":"shaped to recall Stade de la Lagune, with the same easy, even fence","draft":true}}]},
 "785":{"kind":"traditional","events":[{"year":1969,"type":"New ballpark","park":"Estadio Municipal de Rosario","capacity":31000,"note":"the park the club joined the league with","dims":{"lines":[330,360,380,405,380,360,330],"walls":[10,10,10,10,10,10,10],"quirk":"on the bank of the Paraná by the Flag Monument; the river wind blows in from right-center on summer nights"}},{"year":1982,"park":"Estadio Municipal de Rosario","type":"Expansion","capacity":40900,"note":"an expanded upper deck"},{"year":1996,"type":"New ballpark","park":"Parque del Paraná","capacity":38300,"note":"modern ballpark: a new home","dims":{"lines":[330,365,380,400,385,360,330],"walls":[8,8,8,8,8,8,8],"quirk":"shaped to recall Estadio Municipal de Rosario, with the same easy, even fence","draft":true}},{"year":2008,"park":"Parque del Paraná","type":"Modernization","capacity":37800,"note":"suites added, the outfield rebuilt"}]},

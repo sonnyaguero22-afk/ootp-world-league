@@ -64,6 +64,7 @@
   "Parque del Cerro": "Ground fog from the hot outfield does not stop play unless the center fielder cannot see home plate."
  },
  "20": {
+  "Cornfield Park": "A train may not hold up a game. A pitcher startled by its horn who balks is charged with the balk.",
   "Arroyo Seco Field": "After a flood the wash leaves boulders along the left-field line, and they are in play until the groundskeepers can move them."
  },
  "21": {
@@ -80,6 +81,7 @@
   "Estadio de la Alameda": "The water cart stays on the field in foul ground, in play, when the heat passes a hundred degrees."
  },
  "25": {
+  "Estádio da Barra Funda": "The city's drizzle is not rain. Only the umpires may call it rain, and only after an hour.",
   "Estádio da Ponte Grande": "A ball over the right-field line that lands among the rowing boats is foul, and the club that finds it keeps it."
  },
  "26": {
@@ -107,6 +109,7 @@
   "Dilworth Park": "A ball lost in the pines behind left is a home run, but a ball that drops back out of them is in play."
  },
  "34": {
+  "Parc du Canal": "Snow on the field is swept, not waited for. A ball that rolls under a snowbank is a double until May.",
   "Parc Maisonneuve": "A ball that stops in the snow bank at the fence is a double. The bank is measured before each game until it melts."
  },
  "35": {
@@ -129,6 +132,7 @@
   "Lexington Avenue Park": "A ball that sticks in the forty-foot screen is a double. One that climbs it and drops over is a home run."
  },
  "41": {
+  "Mill City Park": "A ball that lodges between the stones of the right field wall is a double. The fielder must raise both hands and not climb.",
   "Minnesota Memorial Stadium": "A ball that goes under the tarpaulin over the April snowbank in left is a double.",
   "Lake Street Park": "A ball that breaks a window across Lake Street is a home run, and the club pays for the glass."
  },
@@ -145,6 +149,7 @@
   "Druid Hill Field": "A ball that clears the stone wall in left and rolls back down the hill over it is a home run all the same."
  },
  "46": {
+  "Estadio Santa Lucía": "In great heat the umpire may stop the game in the fifth inning for water, for as long as one gaita lasts.",
   "Estadio del Milagro": "A fly blown back over the fence by the lake wind is a fair ball in play, and it has cost more than one batter his trot."
  },
  "47": {
@@ -194,6 +199,7 @@
   "Stadio del Sempione": "The old exhibition fountain in foul ground is out of play. A catch made with one foot in it counts."
  },
  "61": {
+  "Ringsend Ground": "A gull that carries off a ball has made no catch: the batter takes two bases, and the club buys a new ball.",
   "Ballsbridge Field": "The show-ground ponies have the right of way through the left-field gate until one hour before the first pitch, not after."
  },
  "62": {
@@ -304,6 +310,7 @@
   "Yaba Ground": "A ball that lands on the platform of Yaba station on the fly is a home run. On the rails, play on if it comes back."
  },
  "96": {
+  "Gasometer-Stadion": "A ball that strikes a gasholder on the fly is a home run. No one has ever been paid for the brick.",
   "Stadion Simmering": "A fly that rings off the gas tank beyond right is a home run, and the whole city can hear it."
  },
  "97": {
@@ -542,6 +549,12 @@
  },
  "891": {
   "Stadionul Obor": "If the lights fail, the game stands as it was at the last completed inning and is finished the next afternoon."
+ },
+ "720": {
+  "Confluence Park": "When a chinook blows the flags straight out, either manager may ask for the tarpaulin to be tied down, once."
+ },
+ "770": {
+  "Stade de Matonge": "Every call must be made by hand signal, since nobody can hear the umpire."
  },
  "_how": "One ground rule for each ballpark, written from its own setting (Sonny, December 2026: keep the parks unique). Keyed by OOTP team id, then by the ballpark's name; shown on its page. Site lore only: OOTP has no ground rules. Write one for every new park when it opens, never the same one twice."
 }

@@ -1117,13 +1117,13 @@ Club kinds: 32 lifers, 110 traditional, 56 movers.
 | 1991 | Bordeaux Vignerons | Expansion | Parc Lescure | 32,700 | an expanded upper deck |
 | 1991 | Glasgow Thistles | Modernization | Clydeside Park | 34,800 | new seats, scoreboard and concourses |
 | 1991 | Kuala Lumpur Harimau | Renovation | Ampang Stadium | 35,100 | rebuilt in place, same name |
-| 1991 | Los Angeles Dodgers | New ballpark | Los Angeles Yards | 42,900 | modern ballpark: a new home |
+| 1991 | Los Angeles Dodgers | New ballpark | Cornfield Park | 42,900 | modern ballpark: a new home |
 | 1991 | Newark Peppers | Modernization | Newark Meadows Stadium | 43,200 | new seats, scoreboard and concourses |
 | 1991 | Peking Phoenix | Modernization | Capital Stadium | 48,000 | new seats, scoreboard and concourses |
 | 1991 | Valencia Navegantes | Renovation | Estadio del Cabriales | 35,700 | rebuilt in place, same name |
 | 1991 | Wellington Gales | Renovation | Kilbirnie Park | 40,700 | rebuilt in place, same name |
 | 1992 | Boston Red Sox | Modernization | Kenmore Park | 39,000 | suites added, the outfield rebuilt |
-| 1992 | Dublin Shamrocks | New ballpark | Dublin Yards | 40,500 | modern ballpark: a new home |
+| 1992 | Dublin Shamrocks | New ballpark | Ringsend Ground | 40,500 | modern ballpark: a new home |
 | 1992 | Havana Industriales | Renovation | Parque del Cerro | 32,400 | rebuilt in place, same name; center comes in from 415 feet to 400 |
 | 1992 | Lisbon Caravels | Modernization | Estádio da Ajuda | 31,300 | new clubhouses and press box, a few seats removed |
 | 1992 | Milan Vipers | Expansion | Stadio del Sempione | 33,400 | an expanded upper deck |
@@ -1133,17 +1133,17 @@ Club kinds: 32 lifers, 110 traditional, 56 movers.
 | 1992 | Valencia Ratpenats | Renovation | Estadi Municipal de València | 39,900 | rebuilt in place, same name |
 | 1993 | Belo Horizonte Mineiros | Modernization | Mineirão | 39,200 | new clubhouses and press box, a few seats removed |
 | 1993 | Detroit Tigers | Expansion | Corktown Park | 39,800 | an expanded upper deck |
-| 1993 | Maracaibo Águilas | New ballpark | Nuevo Estadio Maracaibo | 39,100 | modern ballpark: a new home |
-| 1993 | Minnesota Twins | New ballpark | Twins Ballpark | 42,200 | modern ballpark: a new home |
-| 1993 | Montreal Expos | New ballpark | Stade des Expos | 43,600 | modern ballpark: a new home |
-| 1993 | São Paulo Jaguares | New ballpark | Novo Estádio de São Paulo | 46,300 | modern ballpark: a new home |
-| 1993 | Vienna Waltz | New ballpark | Emperors-Arena | 38,200 | modern ballpark: a new home |
+| 1993 | Maracaibo Águilas | New ballpark | Estadio Santa Lucía | 39,100 | modern ballpark: a new home |
+| 1993 | Minnesota Twins | New ballpark | Mill City Park | 42,200 | modern ballpark: a new home |
+| 1993 | Montreal Expos | New ballpark | Parc du Canal | 43,600 | modern ballpark: a new home |
+| 1993 | São Paulo Jaguares | New ballpark | Estádio da Barra Funda | 46,300 | modern ballpark: a new home |
+| 1993 | Vienna Waltz | New ballpark | Gasometer-Stadion | 38,200 | modern ballpark: a new home |
 | 1994 | Amsterdam Ajax | Renovation | Amstelstadion | 33,100 | rebuilt in place, same name; center comes in from 415 feet to 405 |
 | 1994 | Belgrade Wolves | Modernization | Stadion Novi Beograd | 40,100 | new clubhouses and press box, a few seats removed |
-| 1994 | Calgary Broncs | New ballpark | Stampede Park | 40,200 | modern ballpark: a new home |
+| 1994 | Calgary Broncs | New ballpark | Confluence Park | 40,200 | modern ballpark: a new home |
 | 1994 | Havana Almendares Alacranes | Modernization | Estadio Ribera del Almendares | 45,800 | new seats, scoreboard and concourses |
 | 1994 | Hollywood Stars | Modernization | Cahuenga Stadium | 43,100 | new seats, scoreboard and concourses |
-| 1994 | Kinshasa Leopards | New ballpark | Stade des Léopards du Congo | 41,900 | modern ballpark: a new home |
+| 1994 | Kinshasa Leopards | New ballpark | Stade de Matonge | 41,900 | modern ballpark: a new home |
 | 1994 | Little Rock Pinnacles | Modernization | Arkansas River Stadium | 37,200 | new clubhouses and press box, a few seats removed |
 | 1994 | London Ravens | Modernization | Mile End Park | 37,700 | suites added, the outfield rebuilt |
 | 1994 | Nagoya Shachi | Expansion | Atsuta Kyujo | 34,200 | new bleachers in the outfield |
@@ -1263,7 +1263,7 @@ Club kinds: 32 lifers, 110 traditional, 56 movers.
 | 2004 | Portland Beavers | Renovation | Willamette Heights Park | 35,300 | rebuilt in place, same name |
 | 2004 | Rome Eagles | New ballpark | Stadio Tor di Quinto | 41,300 | modern ballpark: a new home |
 | 2004 | Valencia Navegantes | Modernization | Estadio del Cabriales | 34,600 | new seats, scoreboard and concourses |
-| 2005 | Calgary Broncs | Modernization | Stampede Park | 39,600 | suites added, the outfield rebuilt |
+| 2005 | Calgary Broncs | Modernization | Confluence Park | 39,600 | suites added, the outfield rebuilt |
 | 2005 | Cape Town Penguins | New ballpark | Cape Town Yards | 46,700 | modern ballpark: a new home |
 | 2005 | Charleston Palmettos | New ballpark | Palmetto Park | 42,900 | modern ballpark: a new home |
 | 2005 | Havana Almendares Alacranes | New ballpark | Parque del Malecón Habanero | 40,100 | modern ballpark: a new home |
@@ -1289,7 +1289,7 @@ Club kinds: 32 lifers, 110 traditional, 56 movers.
 | 2007 | Culiacán Tomateros | New ballpark | Nuevo Estadio Culiacán | 40,800 | modern ballpark: a new home |
 | 2007 | Glasgow Thistles | New ballpark | Broomielaw Park | 41,300 | modern ballpark: a new home |
 | 2007 | Guatemala City Quetzales | New ballpark | Parque del Quetzal | 39,900 | modern ballpark: a new home |
-| 2007 | Kinshasa Leopards | Modernization | Stade des Léopards du Congo | 40,400 | new clubhouses and press box, a few seats removed |
+| 2007 | Kinshasa Leopards | Modernization | Stade de Matonge | 40,400 | new clubhouses and press box, a few seats removed |
 | 2007 | London Ravens | Renovation | Mile End Park | 36,600 | rebuilt in place, same name |
 | 2007 | Munich Monks | Modernization | Stadion Sendling | 45,300 | suites added, the outfield rebuilt |
 | 2007 | Santiago Huasos | New ballpark | Parque Mapocho | 41,200 | modern ballpark: a new home |
