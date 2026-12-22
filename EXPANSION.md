@@ -207,6 +207,8 @@ Generated from `data/expansion-plan.json` by `node expansion.js` (edit the JSON,
 | 1982 | Daegu Thunder (DAE) | East Asia | Duryu Yagujang, 26,000: at the foot of Duryu Hill in a basin ringed by mountains, one of the hottest cities in Korea; on July nights the ball carries and the thunder rolls in off Palgongsan | Pohang Blast Furnaces | Gumi Transistors | Andong Mask Dancers |
 | 1984 | Halifax Bluenoses (HFX) | Northeast | North Common Field, 27,000: on the old Common below Citadel Hill, where the noon gun sounds over the outfield; fog off the harbour can hang in right field | Moncton Tidal Bores | Saint John Loyalists | Lunenburg Dorymen |
 | 1984 | Chengdu Pandas (CTU) | East Asia | Jinjiang Stadium, 32,000: beside the Jin River, the Brocade River; bamboo chairs and tea by the pot down the left field line, as in the city's teahouses, and a low grey sky most of the season | Zigong Dinosaurs | Yibin Bamboo Cutters | Leshan Helmsmen |
+| 1985 | Birmingham Barons (BHM) | Heartland | Sloss Field, 30,000: beside the old Sloss blast furnaces, cold since 1971 and now a museum; the stacks stand over the left field bleachers | Huntsville Rocketeers | Tuscaloosa Druids | Gadsden Tire Builders |
+| 1985 | Bucharest Haiduks (BUC) | Mediterranean | Stadionul Obor, 34,000: by the old Obor market in the east of the city; a plain, even concrete bowl with little lighting, as power is rationed, so most games are played by day | Constanta Lighthouse Keepers | Ploiesti Refiners | Sibiu Shepherds |
 
 ## The 1969 realignment
 

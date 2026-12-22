@@ -6845,7 +6845,64 @@
      "sub": 0,
      "div": 4,
      "divFrom1969": 2,
-     "park": "municipal stadium"
+     "park": "municipal stadium",
+     "abbr": "BHM",
+     "logo": "birmingham_barons.png",
+     "colors": [
+      "#C75B12",
+      "#3A3A3C",
+      "#FFFFFF",
+      "#C75B12"
+     ],
+     "ootp": {
+      "nation": 206,
+      "cityId": 9691
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Huntsville",
+       "nick": "Rocketeers"
+      },
+      {
+       "level": "AA",
+       "city": "Tuscaloosa",
+       "nick": "Druids"
+      },
+      {
+       "level": "A",
+       "city": "Gadsden",
+       "nick": "Tire Builders"
+      }
+     ],
+     "farmAbbr": [
+      "HSV",
+      "TCL",
+      "GAD"
+     ],
+     "firstPark": {
+      "park": "Sloss Field",
+      "capacity": 30000,
+      "lines": [
+       328,
+       368,
+       392,
+       410,
+       388,
+       362,
+       320
+      ],
+      "walls": [
+       10,
+       10,
+       10,
+       10,
+       10,
+       14,
+       14
+      ],
+      "quirk": "beside the old Sloss blast furnaces, cold since 1971 and now a museum; the stacks stand over the left field bleachers"
+     }
     },
     {
      "city": "Bucharest",
@@ -6857,7 +6914,64 @@
      "park": "municipal stadium",
      "note": "the outlaws of Romanian ballads; Romania has its own bat-and-ball game, oină",
      "added": "swap, December 2026",
-     "replaced": "Lyon Canuts"
+     "replaced": "Lyon Canuts",
+     "abbr": "BUC",
+     "logo": "bucharest_haiduks.png",
+     "colors": [
+      "#8C2F1B",
+      "#E8D5A8",
+      "#FFFFFF",
+      "#8C2F1B"
+     ],
+     "ootp": {
+      "nation": 155,
+      "cityId": 12152
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Constanta",
+       "nick": "Lighthouse Keepers"
+      },
+      {
+       "level": "AA",
+       "city": "Ploiesti",
+       "nick": "Refiners"
+      },
+      {
+       "level": "A",
+       "city": "Sibiu",
+       "nick": "Shepherds"
+      }
+     ],
+     "farmAbbr": [
+      "CTA",
+      "PLO",
+      "SIB"
+     ],
+     "firstPark": {
+      "park": "Stadionul Obor",
+      "capacity": 34000,
+      "lines": [
+       325,
+       365,
+       388,
+       402,
+       388,
+       365,
+       325
+      ],
+      "walls": [
+       8,
+       8,
+       8,
+       8,
+       8,
+       8,
+       8
+      ],
+      "quirk": "by the old Obor market in the east of the city; a plain, even concrete bowl with little lighting, as power is rationed, so most games are played by day"
+     }
     }
    ]
   },
