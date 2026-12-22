@@ -4283,6 +4283,27 @@
   "#FFC63A",
   "#E9D3A6"
  ],
+ "vancouver_canadians_1983.png": [
+  "#D50032",
+  "#FFFFFF"
+ ],
+ "hermosillo_naranjeros_1983.png": [
+  "#008253",
+  "#F58A1F"
+ ],
+ "mumbai_monsoon_1983.png": [
+  "#008253",
+  "#E3B23C"
+ ],
+ "taipei_brothers_1983.png": [
+  "#1A347E",
+  "#32939C"
+ ],
+ "allstar_1983.png": [
+  "#B8582A",
+  "#F6C426",
+  "#15307A"
+ ],
  "classic_1904.png": [
   "#123A5E",
   "#D9A441"
@@ -4462,26 +4483,5 @@
  "div_southeast_asia_1969.png": [
   "#4A2A6B",
   "#D4AF37"
- ],
- "vancouver_canadians_1983.png": [
-  "#D50032",
-  "#FFFFFF"
- ],
- "hermosillo_naranjeros_1983.png": [
-  "#008253",
-  "#F58A1F"
- ],
- "mumbai_monsoon_1983.png": [
-  "#008253",
-  "#E3B23C"
- ],
- "taipei_brothers_1983.png": [
-  "#1A347E",
-  "#32939C"
- ],
- "allstar_1983.png": [
-  "#B8582A",
-  "#F6C426",
-  "#15307A"
  ]
 }
