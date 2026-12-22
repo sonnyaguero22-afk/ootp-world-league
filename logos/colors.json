@@ -4775,5 +4775,30 @@
  "london_monarchs_alt_1988.png": [
   "#E41E2D",
   "#203468"
+ ],
+ "havana_industriales_alt_1987.png": [
+  "#000000",
+  "#FFFFFF",
+  "#1B62B5"
+ ],
+ "ger_royals_alt_1987.png": [
+  "#00685E",
+  "#FDB515"
+ ],
+ "new_orleans_pelicans_alt_1987.png": [
+  "#EF4923",
+  "#203468"
+ ],
+ "houston_astros_alt_1987.png": [
+  "#002D62",
+  "#EB6E1F"
+ ],
+ "mazatlan_faroleros_alt_1987.png": [
+  "#0B3C5D",
+  "#F2A900"
+ ],
+ "lima_incas_alt_1987.png": [
+  "#7A1F2B",
+  "#D9A62E"
  ]
 }
