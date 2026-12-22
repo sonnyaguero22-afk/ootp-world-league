@@ -4598,5 +4598,27 @@
   "#8A1538",
   "#C5A253",
   "#FFFFFF"
+ ],
+ "wbc_tpe_1981.png": [
+  "#0B2A8C",
+  "#D9142B",
+  "#FFFFFF"
+ ],
+ "wbc_esp_1981.png": [
+  "#C1121F",
+  "#F6BD16"
+ ],
+ "wbc_aus_1984.png": [
+  "#00843D",
+  "#FFCD00"
+ ],
+ "wbc_prk_1984.png": [
+  "#ED1C27",
+  "#024FA2"
+ ],
+ "wbc_idn_1980.png": [
+  "#CE1126",
+  "#FFFFFF",
+  "#E9A820"
  ]
 }
