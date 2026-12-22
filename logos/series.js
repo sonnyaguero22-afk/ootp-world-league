@@ -45,6 +45,49 @@ module.exports = ({ SANS }) => {
         + ci(104, C, 9, N) + `<clipPath id="ws85b"><circle cx="${cx}" cy="${cy}" r="100"/></clipPath><g clip-path="url(#ws85b)"><path d="M${cx + 60},${cy - 90} C${cx + 96},${cy + 10} ${cx + 20},${cy + 90} ${cx - 80},${cy + 70} V${cy + 120} H${cx + 120} V${cy - 90} Z" fill="#DCD9CF"/>` + seam(178, R, 1) + seam(322, G, -1) + '</g>'
         // the name
         + g('ws85w', '#FFFFFF', S, SD) + two(0, 0, C, C, 27) + `<path d="M70,344 H410 V400 H70 Z" fill="${N}"/>` + two(6, 7, N, N, 17) + two(0, 0, N, N, 15) + two(0, 0, 'url(#ws85w)'); } };
+
+  // 1992-1997: the hat on a trophy, one design with only the year changing
+  const NOTES = {
+    1992: 'It is the league\'s first World Series logo with the year in it, and the design stays the same through 1997 while the year changes.',
+    1993: 'The design is the one of 1992, with the new year on the base.', 1994: 'The third year of the design that came in with 1992.', 1995: 'The fourth year of the design that came in with 1992.',
+    1996: 'The fifth year of the design that came in with 1992.', 1997: 'The sixth and last year of the design that came in with 1992.' };
+  for (const y of Object.keys(NOTES)) out[`ws_${y}.png`] = { colors: [N, R, G, S],
+    about: `The straw boater of the league, cast in gold on top of a trophy. ${NOTES[y]} One ribbon is red for the Americas and the other green for the World, and they meet at the cup. Behind it is the diamond. No club or city appears on it.`,
+    svg: () => { const YH = '#FFF6D2', YL = '#F7D774', Y = '#DDA32E', YD = '#9C6411', YX = '#57340A', K = '#0A1226', NL = '#2F4576', NM = '#1E2F57', RL = '#EE4A5C', RD = '#84091C', GL = '#2E8E63', GD = '#06311F', FN = 'Rockwell Extra Bold, Rockwell, DejaVu Serif, serif';
+      const p = (d, f, w = 0, s = 'none', e = '') => `<path d="${d}" fill="${f}" stroke="${s}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"${e}/>`, ln = (d, c, w) => p(d, 'none', w, c);
+      const el = (cx, cy, rx, ry, f, w = 0, s = 'none') => `<ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" fill="${f}" stroke="${s}" stroke-width="${w}"/>`;
+      const clip = (id, d, x) => `<clipPath id="${id}"><path d="${d}"/></clipPath><g clip-path="url(#${id})">${x}</g>`;
+      const DIA = 'M210,54 H290 L486,246 L250,478 L14,246 Z';
+      const CROWN = 'M164,112 L172,40 C172,18 328,18 328,40 L336,112 C336,136 164,136 164,112 Z';
+      const CUP = 'M168,136 C172,206 196,246 226,262 L226,300 L274,300 L274,262 C304,246 328,206 332,136 Z';
+      const STEM = 'M226,262 H274 L282,356 C284,384 308,398 322,412 H178 C192,398 216,384 218,356 Z';
+      const RIB = 'M250,262 C190,250 110,250 30,276 L-22,262 L-4,312 L-30,366 L30,362 C110,334 190,334 250,346 Z', RIB2 = 'M250,262 C310,250 390,250 470,276 L522,262 L504,312 L530,366 L470,362 C390,334 310,334 250,346 Z';
+      const BASE = 'M92,404 H408 L430,532 H70 Z';
+      const sil = (c, w) => [DIA, CROWN, CUP, STEM, RIB, RIB2, BASE].map(d => p(d, c, w, c)).join('') + el(250, 112, 158, 38, c, w, c);
+      const at = (id, x) => (f, e = '') => `<text font-family="${FN}" font-size="62" fill="${f}" text-anchor="middle"${e}><textPath href="#${id}" startOffset="50%" textLength="${x[1]}" lengthAdjust="spacingAndGlyphs">${x[0]}</textPath></text>`;
+      const st = (c, w) => ` stroke="${c}" stroke-width="${w}" stroke-linejoin="round" paint-order="stroke"`;
+      const A = at('wsnA' + y, ['WORLD', 172]), B = at('wsnB' + y, ['SERIES', 172]);
+      const yr = (dy, f, e = '') => `<text x="250" y="${512 + dy}" font-family="${FN}" font-size="112" fill="${f}" text-anchor="middle" textLength="292" lengthAdjust="spacingAndGlyphs"${e}>${y}</text>`;
+      return `<defs><path id="wsnA${y}" d="M24,340 C100,316 170,312 232,320"/><path id="wsnB${y}" d="M268,320 C330,312 400,316 476,340"/><linearGradient id="wsng${y}" x1="0" y1="0" x2="0" y2="1"><stop offset=".22" stop-color="${YH}"/><stop offset=".56" stop-color="${YL}"/><stop offset=".56" stop-color="${Y}"/><stop offset=".9" stop-color="${YL}"/></linearGradient></defs>`
+        + '<rect data-edge="" x="-52" y="-2" width="604" height="562" fill="none"/>' + sil(K, 46) + sil(C, 28) + sil(K, 12)
+        // the diamond, beveled in gold, with its four bases
+        + p(DIA, Y, 8, K) + p('M210,54 H290 L486,246 H14 Z', YL) + p('M210,54 L14,246 L42,246 L238,54 Z', YH) + p(DIA, 'none', 8, K) + p('M250,46 L454,246 L250,446 L46,246 Z', N, 7, K)
+        + clip('wsnd' + y, 'M250,50 L450,246 L250,442 L50,246 Z', Array.from({ length: 9 }, (_, i) => p(`M250,150 L${-190 + i * 110},-40 h52 Z`, NL, 0, 'none', ' opacity=".55"')).join('') + Array.from({ length: 5 }, (_, i) => p(`M250,190 L${-60} ,${120 + i * 60} v26 Z M250,190 L560,${120 + i * 60} v26 Z`, NM)).join(''))
+        // the cup
+        + p(STEM, Y, 9, K) + clip('wsns' + y, STEM, p('M178,250 H236 V420 H178 Z', YL) + p('M262,250 H330 V420 H262 Z', YD) + ln('M232,300 C234,350 230,380 206,406', YH, 6)) + p(STEM, 'none', 8, K)
+        + p(CUP, Y, 9, K) + clip('wsnc' + y, CUP, p('M160,130 H214 C212,200 226,240 240,300 H200 Z', YL) + p('M184,130 H200 C200,190 212,230 228,262 C200,240 186,200 184,130 Z', YH) + p('M288,130 H340 V300 H262 C282,240 290,200 288,130 Z', YD) + p('M160,130 H340 V166 C300,184 200,184 160,166 Z', YX, 0, 'none', ' opacity=".55"')) + p(CUP, 'none', 8, K)
+        // the hat
+        + el(250, 124, 158, 38, YD, 10, K) + el(250, 112, 158, 38, YL, 9, K) + el(250, 112, 140, 30, Y, 4, YD) + el(250, 110, 122, 25, YL, 4, YD) + ln('M104,104 C122,88 150,82 176,78', YH, 7)
+        + p(CROWN, YL, 9, K) + clip('wsnh' + y, CROWN, p('M292,10 H350 V150 H284 Z', Y) + p('M318,10 H350 V150 H312 Z', YD) + Array.from({ length: 4 }, (_, i) => ln(`M150,${50 + i * 13} C200,${64 + i * 13} 300,${64 + i * 13} 350,${50 + i * 13}`, i === 3 ? YD : Y, 4)).join('')
+          + p('M150,72 C200,90 300,90 350,72 V116 C300,138 200,138 150,116 Z', K) + p('M150,80 C185,92 220,94 250,94 V126 C214,126 184,122 150,108 Z', R) + p('M350,80 C315,92 280,94 250,94 V126 C286,126 316,122 350,108 Z', G) + ln('M172,92 C196,100 222,102 240,102', RL, 5) + ln('M260,102 C280,102 300,100 320,94', GL, 5))
+        + p(CROWN, 'none', 9, K) + el(250, 40, 78, 16, YH, 7, K) + el(250, 40, 56, 9, 'none', 4, Y)
+        // the two ribbons
+        + p(RIB, R, 9, K) + p(RIB2, G, 9, K) + clip('wsnr' + y, RIB, p('M-40,240 H34 V380 H-40 Z', RD) + ln('M34,284 C110,260 190,260 250,272', RL, 7) + ln('M34,354 C110,328 190,328 250,338', RD, 8)) + clip('wsnq' + y, RIB2, p('M466,240 H540 V380 H466 Z', GD) + ln('M466,284 C390,260 310,260 250,272', GL, 7) + ln('M466,354 C390,328 310,328 250,338', GD, 8))
+        + p(RIB, 'none', 9, K) + p(RIB2, 'none', 9, K) + ln('M34,276 V360 M466,276 V360 M250,264 V344', K, 7)
+        + A(K, st(K, 15)) + A(C) + B(K, st(K, 15)) + B(C)
+        // the base with the year
+        + p(BASE, N, 9, K) + p('M92,404 H408 L411,420 H89 Z', YL) + p('M73,516 H427 L430,532 H70 Z', Y) + p('M92,420 H250 L190,516 H76 Z', NM) + ln('M89,421 H411 M74,515 H426', K, 5) + p(BASE, 'none', 9, K)
+        + yr(5, K, st(K, 26)) + yr(0, K, st(K, 26)) + yr(5, YD, st(YD, 4)) + yr(0, `url(#wsng${y})`, st(YH, 2)); } };
   return out;
 };
 Object.assign(module.exports, { KEEP, wsFile });
