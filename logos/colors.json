@@ -3665,12 +3665,6 @@
   "#0E5A3C",
   "#F0D48A"
  ],
- "ws_1985.png": [
-  "#14213D",
-  "#C8102E",
-  "#0E5A3C",
-  "#F0D48A"
- ],
  "oklahoma_city_comets_1974.png": [
   "#005DAA",
   "#89D1F4"
@@ -4100,28 +4094,6 @@
   "#1557A6",
   "#F4B62A"
  ],
- "wbc_tpe_1981.png": [
-  "#0B2A8C",
-  "#D9142B",
-  "#FFFFFF"
- ],
- "wbc_esp_1981.png": [
-  "#C1121F",
-  "#F6BD16"
- ],
- "wbc_aus_1984.png": [
-  "#00843D",
-  "#FFCD00"
- ],
- "wbc_prk_1984.png": [
-  "#ED1C27",
-  "#024FA2"
- ],
- "wbc_idn_1980.png": [
-  "#CE1126",
-  "#FFFFFF",
-  "#E9A820"
- ],
  "copenhagen_vikings_1980.png": [
   "#B5121B",
   "#1B2A49"
@@ -4376,16 +4348,6 @@
   "#F2B632",
   "#4F9A4A"
  ],
- "birmingham_barons.png": [
-  "#C75B12",
-  "#3A3A3C",
-  "#FFFFFF"
- ],
- "bucharest_haiduks.png": [
-  "#8C2F1B",
-  "#E8D5A8",
-  "#FFFFFF"
- ],
  "torreón_algodoneros_alt_1984.png": [
   "#155918",
   "#FFC001",
@@ -4415,290 +4377,6 @@
   "#C8231C",
   "#2E7D32",
   "#FFFFFF"
- ],
- "singapore_merlions_1985.png": [
-  "#560F73",
-  "#111111",
-  "#F2B632",
-  "#FFFFFF"
- ],
- "manila_typhoons_1985.png": [
-  "#32939C",
-  "#1E1E9E",
-  "#FFFFFF"
- ],
- "perth_heat_1985.png": [
-  "#E41E2D",
-  "#E6E6E6",
-  "#141416",
-  "#F7941D"
- ],
- "allstar_1985.png": [
-  "#F6C21C",
-  "#2E6B3A",
-  "#FFFFFF",
-  "#B3202C"
- ],
- "monterrey_sultanes_alt_1985.png": [
-  "#155918",
-  "#FFC001"
- ],
- "milan_vipers_alt_1985.png": [
-  "#111111",
-  "#D8C18D",
-  "#FFFFFF",
-  "#C8102E"
- ],
- "cairo_pharohs_alt_1985.png": [
-  "#F37A03",
-  "#1F3A8A",
-  "#FFFFFF"
- ],
- "chicago_whales_alt_1985.png": [
-  "#12457A",
-  "#C8102E",
-  "#FFFFFF"
- ],
- "bordeaux_vignerons_alt_1985.png": [
-  "#8A1538",
-  "#C5A253",
-  "#FFFFFF"
- ],
- "washington_nationals_1985.png": [
-  "#AB0003",
-  "#11225B"
- ],
- "oklahoma_city_comets_1985.png": [
-  "#005DAA",
-  "#89D1F4"
- ],
- "san_diego_padres_1985.png": [
-  "#2F241D",
-  "#FFC425"
- ],
- "vienna_emperors_1985.png": [
-  "#203468",
-  "#FFE300"
- ],
- "santiago_huasos_alt_1985.png": [
-  "#A51E2D",
-  "#1F3A5F",
-  "#FFFFFF"
- ],
- "calcutta_royal_bengals_alt_1985.png": [
-  "#E8792A",
-  "#0F4D3A",
-  "#FFFFFF"
- ],
- "tehran_simurghs_alt_1985.png": [
-  "#6A2C70",
-  "#F2A541",
-  "#FFFFFF",
-  "#C8283C"
- ],
- "boise_spuds_alt_1985.png": [
-  "#6B4226",
-  "#F2C14E",
-  "#FFFFFF"
- ],
- "knoxville_smokies_alt_1985.png": [
-  "#2F5D7C",
-  "#E58A2B",
-  "#FFFFFF"
- ],
- "seattle_mariners_alt_1986.png": [
-  "#0C2C56",
-  "#005C5C",
-  "#FFFFFF"
- ],
- "indianapolis_racers_alt_1986.png": [
-  "#FF6600",
-  "#111111",
-  "#FFFFFF"
- ],
- "omaha_storm_chasers_alt_1986.png": [
-  "#85714D",
-  "#002D72",
-  "#FFFFFF"
- ],
- "caracas_leones_alt_1986.png": [
-  "#1A347E",
-  "#C8102E",
-  "#FFFFFF"
- ],
- "san_antonio_missions_alt_1986.png": [
-  "#002E5F",
-  "#D5B079",
-  "#FFFFFF"
- ],
- "barranquilla_caimanes_1986.png": [
-  "#008253",
-  "#FFFFFF",
-  "#F2B632"
- ],
- "lisbon_caravels_1986.png": [
-  "#00613A",
-  "#D21034",
-  "#F2C230"
- ],
- "nagoya_shachi_1986.png": [
-  "#1F6F5C",
-  "#D9A520",
-  "#FFFFFF"
- ],
- "allstar_1986.png": [
-  "#C8713A",
-  "#1F4E8C",
-  "#F6EBD3",
-  "#F2B632"
- ],
- "maracaibo_águilas_alt_1986.png": [
-  "#111111",
-  "#20D0C6",
-  "#FFFFFF"
- ],
- "pyongyang_supreme_leaders_alt_1986.png": [
-  "#560F73",
-  "#FFEA01",
-  "#D3222A"
- ],
- "jakarta_komodos_alt_1986.png": [
-  "#1D556C",
-  "#FFC001"
- ],
- "bangkok_elephants_alt_1986.png": [
-  "#233F94",
-  "#E6E6E6",
-  "#E5A823"
- ],
- "hiroshima_carp_alt_1986.png": [
-  "#C8102E",
-  "#1A1A1A",
-  "#FFFFFF"
- ],
- "amarillo_armadillos_1987.png": [
-  "#F2C230",
-  "#6B3A1E"
- ],
- "surabaya_sharks_1987.png": [
-  "#0B6E6E",
-  "#A7B1B7"
- ],
- "porto_alegre_farrapos_1987.png": [
-  "#1D5C3A",
-  "#C8102E"
- ],
- "guadalajara_mariachis_alt_1988.png": [
-  "#1E1E9E",
-  "#FFC001"
- ],
- "london_monarchs_alt_1988.png": [
-  "#E41E2D",
-  "#203468"
- ],
- "havana_industriales_alt_1987.png": [
-  "#000000",
-  "#FFFFFF",
-  "#1B62B5"
- ],
- "ger_royals_alt_1987.png": [
-  "#00685E",
-  "#FDB515"
- ],
- "new_orleans_pelicans_alt_1987.png": [
-  "#EF4923",
-  "#203468"
- ],
- "houston_astros_alt_1987.png": [
-  "#002D62",
-  "#EB6E1F"
- ],
- "mazatlan_faroleros_alt_1987.png": [
-  "#0B3C5D",
-  "#F2A900"
- ],
- "lima_incas_alt_1987.png": [
-  "#7A1F2B",
-  "#D9A62E"
- ],
- "naples_vesuvians_1987.png": [
-  "#1E1E9E",
-  "#F37A03",
-  "#FFFFFF"
- ],
- "louisville_sluggers_1987.png": [
-  "#4A2412",
-  "#E3B565",
-  "#1A347E"
- ],
- "casablanca_atlas_1987.png": [
-  "#C1272D",
-  "#006233",
-  "#F7EBD0",
-  "#E0A33A"
- ],
- "allstar_1987.png": [
-  "#B3262B",
-  "#8E9AA6",
-  "#FECC00",
-  "#F4ECD8"
- ],
- "cape_town_penguins_alt_1987.png": [
-  "#EE9C21",
-  "#111111"
- ],
- "zurich_gnomes_alt_1987.png": [
-  "#FFD700",
-  "#111111"
- ],
- "paris_musketeers_alt_1987.png": [
-  "#13285E",
-  "#C8102E"
- ],
- "naples_vesuvians_alt_1987.png": [
-  "#1E1E9E",
-  "#F37A03"
- ],
- "riyadh_stallions_alt_1987.png": [
-  "#111111",
-  "#D8C18D"
- ],
- "karachi_kings_alt_1987.png": [
-  "#0E4C6D",
-  "#E8B23A",
-  "#FFFFFF"
- ],
- "asuncion_guaranies.png": [
-  "#A63A1E",
-  "#F2E6CF",
-  "#FFFFFF"
- ],
- "colombo_cobras.png": [
-  "#5E7A1F",
-  "#F2B632",
-  "#FFFFFF"
- ],
- "allstar_1988.png": [
-  "#8A4A22",
-  "#F0E2C4",
-  "#1F7A3F"
- ],
- "panama_city_canaleros_1988.png": [
-  "#008253",
-  "#FFFFFF"
- ],
- "new_york_yankees_1988.png": [
-  "#132448",
-  "#FFFFFF"
- ],
- "caracas_leones_1988.png": [
-  "#1A347E",
-  "#C8102E",
-  "#FFFFFF"
- ],
- "montreal_expos_1988.png": [
-  "#003087",
-  "#E4002B"
  ],
  "classic_1904.png": [
   "#123A5E",
@@ -4879,5 +4557,310 @@
  "div_southeast_asia_1969.png": [
   "#4A2A6B",
   "#D4AF37"
+ ],
+ "birmingham_barons.png": [
+  "#C75B12",
+  "#3A3A3C",
+  "#FFFFFF"
+ ],
+ "bucharest_haiduks.png": [
+  "#8C2F1B",
+  "#E8D5A8",
+  "#FFFFFF"
+ ],
+ "ws_1985.png": [
+  "#14213D",
+  "#C8102E",
+  "#0E5A3C",
+  "#F0D48A"
+ ],
+ "monterrey_sultanes_alt_1985.png": [
+  "#155918",
+  "#FFC001"
+ ],
+ "milan_vipers_alt_1985.png": [
+  "#111111",
+  "#D8C18D",
+  "#FFFFFF",
+  "#C8102E"
+ ],
+ "cairo_pharohs_alt_1985.png": [
+  "#F37A03",
+  "#1F3A8A",
+  "#FFFFFF"
+ ],
+ "chicago_whales_alt_1985.png": [
+  "#12457A",
+  "#C8102E",
+  "#FFFFFF"
+ ],
+ "bordeaux_vignerons_alt_1985.png": [
+  "#8A1538",
+  "#C5A253",
+  "#FFFFFF"
+ ],
+ "wbc_tpe_1981.png": [
+  "#0B2A8C",
+  "#D9142B",
+  "#FFFFFF"
+ ],
+ "wbc_esp_1981.png": [
+  "#C1121F",
+  "#F6BD16"
+ ],
+ "wbc_aus_1984.png": [
+  "#00843D",
+  "#FFCD00"
+ ],
+ "wbc_prk_1984.png": [
+  "#ED1C27",
+  "#024FA2"
+ ],
+ "wbc_idn_1980.png": [
+  "#CE1126",
+  "#FFFFFF",
+  "#E9A820"
+ ],
+ "washington_nationals_1985.png": [
+  "#AB0003",
+  "#11225B"
+ ],
+ "oklahoma_city_comets_1985.png": [
+  "#005DAA",
+  "#89D1F4"
+ ],
+ "san_diego_padres_1985.png": [
+  "#2F241D",
+  "#FFC425"
+ ],
+ "vienna_emperors_1985.png": [
+  "#203468",
+  "#FFE300"
+ ],
+ "santiago_huasos_alt_1985.png": [
+  "#A51E2D",
+  "#1F3A5F",
+  "#FFFFFF"
+ ],
+ "calcutta_royal_bengals_alt_1985.png": [
+  "#E8792A",
+  "#0F4D3A",
+  "#FFFFFF"
+ ],
+ "tehran_simurghs_alt_1985.png": [
+  "#6A2C70",
+  "#F2A541",
+  "#FFFFFF",
+  "#C8283C"
+ ],
+ "boise_spuds_alt_1985.png": [
+  "#6B4226",
+  "#F2C14E",
+  "#FFFFFF"
+ ],
+ "knoxville_smokies_alt_1985.png": [
+  "#2F5D7C",
+  "#E58A2B",
+  "#FFFFFF"
+ ],
+ "singapore_merlions_1985.png": [
+  "#560F73",
+  "#111111",
+  "#F2B632",
+  "#FFFFFF"
+ ],
+ "manila_typhoons_1985.png": [
+  "#32939C",
+  "#1E1E9E",
+  "#FFFFFF"
+ ],
+ "perth_heat_1985.png": [
+  "#E41E2D",
+  "#E6E6E6",
+  "#141416",
+  "#F7941D"
+ ],
+ "allstar_1985.png": [
+  "#F6C21C",
+  "#2E6B3A",
+  "#FFFFFF",
+  "#B3202C"
+ ],
+ "seattle_mariners_alt_1986.png": [
+  "#0C2C56",
+  "#005C5C",
+  "#FFFFFF"
+ ],
+ "indianapolis_racers_alt_1986.png": [
+  "#FF6600",
+  "#111111",
+  "#FFFFFF"
+ ],
+ "omaha_storm_chasers_alt_1986.png": [
+  "#85714D",
+  "#002D72",
+  "#FFFFFF"
+ ],
+ "caracas_leones_alt_1986.png": [
+  "#1A347E",
+  "#C8102E",
+  "#FFFFFF"
+ ],
+ "san_antonio_missions_alt_1986.png": [
+  "#002E5F",
+  "#D5B079",
+  "#FFFFFF"
+ ],
+ "barranquilla_caimanes_1986.png": [
+  "#008253",
+  "#FFFFFF",
+  "#F2B632"
+ ],
+ "lisbon_caravels_1986.png": [
+  "#00613A",
+  "#D21034",
+  "#F2C230"
+ ],
+ "nagoya_shachi_1986.png": [
+  "#1F6F5C",
+  "#D9A520",
+  "#FFFFFF"
+ ],
+ "allstar_1986.png": [
+  "#C8713A",
+  "#1F4E8C",
+  "#F6EBD3",
+  "#F2B632"
+ ],
+ "maracaibo_águilas_alt_1986.png": [
+  "#111111",
+  "#20D0C6",
+  "#FFFFFF"
+ ],
+ "pyongyang_supreme_leaders_alt_1986.png": [
+  "#560F73",
+  "#FFEA01",
+  "#D3222A"
+ ],
+ "jakarta_komodos_alt_1986.png": [
+  "#1D556C",
+  "#FFC001"
+ ],
+ "bangkok_elephants_alt_1986.png": [
+  "#233F94",
+  "#E6E6E6",
+  "#E5A823"
+ ],
+ "hiroshima_carp_alt_1986.png": [
+  "#C8102E",
+  "#1A1A1A",
+  "#FFFFFF"
+ ],
+ "amarillo_armadillos_1987.png": [
+  "#F2C230",
+  "#6B3A1E"
+ ],
+ "surabaya_sharks_1987.png": [
+  "#0B6E6E",
+  "#A7B1B7"
+ ],
+ "porto_alegre_farrapos_1987.png": [
+  "#1D5C3A",
+  "#C8102E"
+ ],
+ "guadalajara_mariachis_alt_1988.png": [
+  "#1E1E9E",
+  "#FFC001"
+ ],
+ "london_monarchs_alt_1988.png": [
+  "#E41E2D",
+  "#203468"
+ ],
+ "havana_industriales_alt_1987.png": [
+  "#000000",
+  "#FFFFFF",
+  "#1B62B5"
+ ],
+ "ger_royals_alt_1987.png": [
+  "#00685E",
+  "#FDB515"
+ ],
+ "new_orleans_pelicans_alt_1987.png": [
+  "#EF4923",
+  "#203468"
+ ],
+ "houston_astros_alt_1987.png": [
+  "#002D62",
+  "#EB6E1F"
+ ],
+ "mazatlan_faroleros_alt_1987.png": [
+  "#0B3C5D",
+  "#F2A900"
+ ],
+ "lima_incas_alt_1987.png": [
+  "#7A1F2B",
+  "#D9A62E"
+ ],
+ "naples_vesuvians_1987.png": [
+  "#1E1E9E",
+  "#F37A03",
+  "#FFFFFF"
+ ],
+ "louisville_sluggers_1987.png": [
+  "#4A2412",
+  "#E3B565",
+  "#1A347E"
+ ],
+ "casablanca_atlas_1987.png": [
+  "#C1272D",
+  "#006233",
+  "#F7EBD0",
+  "#E0A33A"
+ ],
+ "allstar_1987.png": [
+  "#B3262B",
+  "#8E9AA6",
+  "#FECC00",
+  "#F4ECD8"
+ ],
+ "cape_town_penguins_alt_1987.png": [
+  "#EE9C21",
+  "#111111"
+ ],
+ "zurich_gnomes_alt_1987.png": [
+  "#FFD700",
+  "#111111"
+ ],
+ "paris_musketeers_alt_1987.png": [
+  "#13285E",
+  "#C8102E"
+ ],
+ "naples_vesuvians_alt_1987.png": [
+  "#1E1E9E",
+  "#F37A03"
+ ],
+ "riyadh_stallions_alt_1987.png": [
+  "#111111",
+  "#D8C18D"
+ ],
+ "karachi_kings_alt_1987.png": [
+  "#0E4C6D",
+  "#E8B23A",
+  "#FFFFFF"
+ ],
+ "asuncion_guaranies.png": [
+  "#A63A1E",
+  "#F2E6CF",
+  "#FFFFFF"
+ ],
+ "colombo_cobras.png": [
+  "#5E7A1F",
+  "#F2B632",
+  "#FFFFFF"
+ ],
+ "allstar_1988.png": [
+  "#8A4A22",
+  "#F0E2C4",
+  "#1F7A3F"
  ]
 }
