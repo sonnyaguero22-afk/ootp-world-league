@@ -15,7 +15,7 @@ module.exports = () => {
   const pol = (cx, cy, r, a) => `${n1(cx + r * Math.cos(a))},${n1(cy + r * Math.sin(a))}`;
 
   // ---------- Pyongyang: a picture made of cards ----------
-  out['pyongyang_supreme_leaders_1974.png'] = { colors: ['#560F73', '#FFEA01'], about: 'By 1974 the cult around Kim Il Sung ran through all of life in North Korea. A gilded statue of him had gone up in Pyongyang for his sixtieth birthday in 1972, and in April 1974 his son and chosen heir, Kim Jong Il, issued ten principles that demanded absolute loyalty to him. The country\'s mass games turn a grandstand of schoolchildren into one huge picture, each child holding up a colored card on command. The 1974 crest is such a picture, the club\'s winged horse, the Chollima, over the city\'s name in Hangul (평양). One seat in it is empty, for the people the state sent to its prison camps or made disappear. The crest is kept as a record of that time, with no portrait and no baseball.',
+  out['pyongyang_supreme_leaders_1974.png'] = { colors: ['#560F73', '#FFEA01'], about: 'By 1974 the cult around Kim Il Sung ran through all of life in North Korea. A gilded statue of him had gone up in Pyongyang for his sixtieth birthday in 1972, and in April 1974 his son and chosen heir, Kim Jong Il, issued ten principles that demanded absolute loyalty to him. The country\'s mass games turn a grandstand of schoolchildren into one huge picture, each child holding up a colored card on command. The 1974 crest is such a picture, with every card in place: the club\'s winged horse, the Chollima, which the state had made the emblem of its drive for ever faster production, charges at a red star whose rays fill the stand, over the city\'s name in Hangul (평양). It is propaganda, as anything a club in Pyongyang wore would have been. The same state held its opponents, and their families, in prison camps. The crest is kept as a record of that time, with no portrait and no baseball.',
     svg: () => { const D = '#1D0529', C = '#FFF7D6';
       const inside = (pts, x, y) => { let r = false; for (let i = 0, j = pts.length - 1; i < pts.length; j = i++) { const [a, b] = pts[i], [c, d] = pts[j]; if (b > y !== d > y && x < (c - a) * (y - b) / (d - b) + a) r = !r; } return r; };
       const P = s => s.split(' ').map(q => q.split(',').map(Number));
@@ -33,13 +33,16 @@ module.exports = () => {
         for (const [pts, k] of horse) { let hit = 0; for (const a of [-3, 0, 3]) for (const b of [-3, 0, 3]) hit += inside(pts, x + a, y + b); if (hit >= 5) col = k; }
         if (col === LI) for (const b of barbs) if (inside(b, x, y) || inside(b, x + 3, y) || inside(b, x - 3, y)) col = MI;
         if (c === 37 && r === 7) col = D;
+        if (c >= 39 && r >= 1 && r < 8 && STAR[r - 1][c - 39] === '#') return '#E8112D';
         const hr = r - 28, h0 = c - 9, h1 = c - 26;
         if (hr >= 0 && hr < 11) { if (h0 >= 0 && h0 < 11 && HAN[0][hr][h0] === '#') return C; if (h1 >= 0 && h1 < 11 && HAN[1][hr][h1] === '#') return C; }
         if (col) return col;
-        if (Math.abs(c - 42) < 2 && Math.abs(r - 4) < 2) return '#8A4BB0';
         if (r === 26 || r === 40) return YE; if (r > 26) return ['#8A1B4F', '#941F55', '#7F1748'][(c * 7 + r * 5) % 3];
-        return ['#560F73', '#5E1580', '#4C0B67', '#6A2190', '#560F73'][(c * 13 + r * 7 + (c * r) % 5) % 5]; };
-      const by = {}; for (let r = 0; r < NR; r++) for (let c = 0; c < NC; c++) { if (c === 42 && r === 4) continue; const k = at(c, r), x = X0 + c * S, y = Y0 + r * S + bow(x + S / 2); (by[k] = by[k] || []).push(`M${n1(x + 0.6)},${n1(y + 0.6)}h${n1(S - 1.2)}v${n1(S - 1.2)}h${n1(1.2 - S)}Z`); }
+        // the star's rays, light and dark, across the whole stand
+        const ray = Math.floor((Math.atan2(r - 4, c - 42) + Math.PI) / (Math.PI / 14)) % 2;
+        return (ray ? ['#8433A8', '#7D2CA1', '#8B3AAF'] : ['#4C0B67', '#520D6E', '#470A61'])[(c * 13 + r * 7) % 3]; };
+      const STAR = ['...#...', '...#...', '#######', '.#####.', '..###..', '.##.##.', '.#...#.'];
+      const by = {}; for (let r = 0; r < NR; r++) for (let c = 0; c < NC; c++) { const k = at(c, r), x = X0 + c * S, y = Y0 + r * S + bow(x + S / 2); (by[k] = by[k] || []).push(`M${n1(x + 0.6)},${n1(y + 0.6)}h${n1(S - 1.2)}v${n1(S - 1.2)}h${n1(1.2 - S)}Z`); }
       const X1 = 500 - X0;
       const E = `M${X0 - 12},${Y0 - 40} Q250,${Y0 + 14} ${X1 + 12},${Y0 - 40} V${Y0 + NR * S - 22} L${X1 - 8},488 Q250,512 ${X0 + 8},488 L${X0 - 12},${Y0 + NR * S - 22} Z`;
       return edge(E, D, 10, D) + Object.entries(by).map(([k, v]) => f(v.join(''), k)).join('')

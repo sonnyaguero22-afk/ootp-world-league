@@ -3639,6 +3639,26 @@
   "#C8102E",
   "#2E9C8A"
  ],
+ "salt_lake_city_trappers.png": [
+  "#6A3B1F",
+  "#8CC4E0",
+  "#FFFFFF"
+ ],
+ "suva_iguanas.png": [
+  "#2E9E44",
+  "#68BFE5",
+  "#FFFFFF"
+ ],
+ "allstar_1980.png": [
+  "#C8102E",
+  "#151014",
+  "#F2B632"
+ ],
+ "classic_1980.png": [
+  "#B5121B",
+  "#0B6B3A",
+  "#F39A1E"
+ ],
  "ws_1978.png": [
   "#14213D",
   "#C8102E",
@@ -4070,6 +4090,59 @@
   "#8A1538",
   "#FFFFFF"
  ],
+ "copenhagen_vikings_1980.png": [
+  "#B5121B",
+  "#1B2A49"
+ ],
+ "leopoldville_leopards_1980.png": [
+  "#007A5E",
+  "#F7D618"
+ ],
+ "boise_spuds_1980.png": [
+  "#6B4226",
+  "#F2C14E"
+ ],
+ "montreal_expos_alt_1980.png": [
+  "#003087",
+  "#E4002B"
+ ],
+ "rome_eagles_alt_1980.png": [
+  "#3B2A6E",
+  "#D4AF37"
+ ],
+ "phoenix_firebirds_alt_1980.png": [
+  "#B33A1E",
+  "#F0B323",
+  "#008249"
+ ],
+ "buenos_aires_gauchos_1980.png": [
+  "#791730",
+  "#FFE300",
+  "#FFFFFF"
+ ],
+ "pittsburgh_pirates_1980.png": [
+  "#FDB827",
+  "#000000",
+  "#FFFFFF",
+  "#8D959B"
+ ],
+ "winnipeg_grain_kings_1980.png": [
+  "#1B3F8B",
+  "#E0A526",
+  "#FFFFFF",
+  "#B3282D"
+ ],
+ "tehran_simurghs_1980.png": [
+  "#6A2C70",
+  "#F2A541",
+  "#FFFFFF",
+  "#C8283C"
+ ],
+ "denver_grizzlies_1980.png": [
+  "#23395B",
+  "#C8963E",
+  "#FFFFFF"
+ ],
  "classic_1904.png": [
   "#123A5E",
   "#D9A441"
@@ -4249,78 +4322,5 @@
  "div_southeast_asia_1969.png": [
   "#4A2A6B",
   "#D4AF37"
- ],
- "salt_lake_city_trappers.png": [
-  "#6A3B1F",
-  "#8CC4E0",
-  "#FFFFFF"
- ],
- "suva_iguanas.png": [
-  "#2E9E44",
-  "#68BFE5",
-  "#FFFFFF"
- ],
- "allstar_1980.png": [
-  "#C8102E",
-  "#151014",
-  "#F2B632"
- ],
- "classic_1980.png": [
-  "#B5121B",
-  "#0B6B3A",
-  "#F39A1E"
- ],
- "copenhagen_vikings_1980.png": [
-  "#B5121B",
-  "#1B2A49"
- ],
- "leopoldville_leopards_1980.png": [
-  "#007A5E",
-  "#F7D618"
- ],
- "boise_spuds_1980.png": [
-  "#6B4226",
-  "#F2C14E"
- ],
- "montreal_expos_alt_1980.png": [
-  "#003087",
-  "#E4002B"
- ],
- "rome_eagles_alt_1980.png": [
-  "#3B2A6E",
-  "#D4AF37"
- ],
- "phoenix_firebirds_alt_1980.png": [
-  "#B33A1E",
-  "#F0B323",
-  "#008249"
- ],
- "buenos_aires_gauchos_1980.png": [
-  "#791730",
-  "#FFE300",
-  "#FFFFFF"
- ],
- "pittsburgh_pirates_1980.png": [
-  "#FDB827",
-  "#000000",
-  "#FFFFFF",
-  "#8D959B"
- ],
- "winnipeg_grain_kings_1980.png": [
-  "#1B3F8B",
-  "#E0A526",
-  "#FFFFFF",
-  "#B3282D"
- ],
- "tehran_simurghs_1980.png": [
-  "#6A2C70",
-  "#F2A541",
-  "#FFFFFF",
-  "#C8283C"
- ],
- "denver_grizzlies_1980.png": [
-  "#23395B",
-  "#C8963E",
-  "#FFFFFF"
  ]
 }
