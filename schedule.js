@@ -90,6 +90,11 @@ if (args.plan) {
     structure[c.sub].divs[after ? c.divFrom1969 : c.div].teams.push(cid);
     if (!known) nameOf[cid] = full;
   }
+  // Clubs that change division on their own after the realignment (P.moves), from that season on.
+  for (const m of P.moves || []) if (m.year <= year) {
+    for (const d of structure[m.sub].divs) d.teams = d.teams.filter(id => id !== m.id);
+    structure[m.sub].divs[m.to].teams.push(m.id);
+  }
   for (const s of P.seasons) if (s.year <= year) { planGames = s.games; if (s.div !== undefined) planDiv = s.div; if (s.inter !== undefined) planInter = s.inter; if (s.start !== undefined) planStart = s.start; }
 }
 // A club that takes a new name for this season already has it in OOTP, while the data still has last season's.

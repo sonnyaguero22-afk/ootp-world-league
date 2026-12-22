@@ -3,7 +3,7 @@
 Generated from `data/expansion-plan.json` by `node expansion.js` (edit the JSON, not this page). Agreed with Sonny December 2026, cities and nicknames included; grown from 200 to 240 clubs the same month, to reach the places still missing (Russia among them) without dropping any planned club.
 
 - **Pace:** 140 new clubs in pairs, one for the Americas and one for the World, from 1901 to 2030: 100 clubs at first, 120 by 1913, 144 by 1938, 180 at the 1969 realignment, 214 by 1998, 240 in 2030. The pairs meant for 1897 and 1899 join with 1901's, so the New Century wave is six clubs. No expansion during the Great War (1914-19), the early Depression or the Second World War (1939-47); a postwar boom as in the majors.
-- **Divisions:** always 20. New clubs join today's divisions until **1969**, when the league is redrawn once, as the majors were that year: the seven US and Canada divisions become six, South America splits into the Northern Cone and the Southern Cone, the Gulf clubs join India and its neighbors as the Indian Ocean division, Cairo moves to the Mediterranean, and Iberia takes in Bordeaux, Casablanca and Algiers as Western Seas, later with Oslo and Reykjavík. Eight clubs join that year, so every division starts it with 7 to 10 clubs, and every one ends with 12.
+- **Divisions:** always 20. New clubs join today's divisions until **1969**, when the league is redrawn once, as the majors were that year: the seven US and Canada divisions become six, South America splits into the Northern Cone and the Southern Cone, the Gulf clubs join India and its neighbors as the Indian Ocean division, Cairo moves to the Mediterranean, and Iberia takes in Bordeaux, Casablanca and Algiers as Western Seas, later with Marseille and Reykjavík. Eight clubs join that year, so every division starts it with 7 to 10 clubs, and every one ends with 12.
 - **Playoffs:** 10 division winners and 6 wild cards per sub-league (32 clubs) until **1995**, the year the majors first played a wild card. Then 24 a side (48), NFL-style (Sonny, December 2026): all 10 division winners plus 14 wild cards; division winners are always seeded above every wild card and host their series; the 8 best division winners get a bye through the first round, and the other 2 host wild cards. Still five rounds, so the calendar keeps its length. Test byes and the seeding rule on a copy of the save first (OOTP League Settings, playoffs); if OOTP cannot seed division winners first, say so before 1995.
 - **Seasons:** growing as the majors did, to 154 games from 1904 and 162 from 1961 (table below). Each year's schedule comes from `node schedule.js --plan --year Y`, which reads this plan: about 60% of games in the division until 1969 (smaller divisions play each rival more often, up to 18 games), 70% in 1969 and 1970, and 60% again from 1971, when interleague play begins (Sonny, December 2026): each Americas division meets one World division a season, a three-game series between every pair of clubs (about 27 games a club, 36 once divisions have 12), and the pairing moves on every year, so every club meets every club of the other sub-league once in ten years.
 - **Each new club needs, in the offseason before its first season:** the club added in OOTP (Commissioner Mode), its AAA, AA and A farm clubs in its own region, a ballpark of its era (named in the local language, added to `data/stadium-plan.json`), a logo in its regional style, and a new schedule file. Farm clubs, park names and logos are planned a wave or two ahead, not all now.
@@ -86,7 +86,7 @@ Generated from `data/expansion-plan.json` by `node expansion.js` (edit the JSON,
 | 1985 | Birmingham Barons | Heartland | Bucharest Haiduks (the outlaws of Romanian ballads; Romania has its own bat-and-ball game, oină) | Mediterranean | 200 |
 | 1988 | Asunción Guaraníes | Southern Cone | Colombo Cobras | Indian Ocean | 202 |
 | 1990 | Willemstad Flamingos (Curaçao, a cradle of big-league talent; Netherlands Antilles until 2010) | Caribbean | Moscow Cosmonauts (the Soviets take up baseball for the Olympics; Russia from 1992) | Central Europe | 204 |
-| 1991 | Ottawa Lynx | Northeast | Budapest Hussars (after the Iron Curtain falls) | Central Europe | 206 |
+| 1991 | Ottawa Lynx | Northeast | Budapest Hussars (after the Iron Curtain falls) | Mediterranean | 206 |
 | 1993 | Orlando Manatees (Florida derby) | Atlantic Coast | Honolulu Islanders | Oceania | 208 |
 | 1995 | Guayaquil Astilleros | Northern Cone | Warsaw Sirens | Central Europe | 210 |
 | 1996 | Albuquerque Roadrunners | Southwest | Ulaanbaatar Khans (the land of Genghis Khan) | East Asia | 212 |
@@ -225,16 +225,23 @@ Clubs in each division once all 240 have joined; *italic* clubs are still to com
 
 | Division | Clubs |
 |---|---|
-| Western Seas | Barcelona Blaugrana, Lisbon Caravels, Porto Dragões, Madrid Blancos, Sevilla Naranjas, Valencia Ratpenats, Bordeaux Vignerons, Madrid Gatos, Casablanca Atlas, Algiers Fennecs, *Oslo Trolls (1975)*, *Reykjavík Puffins (2016)* |
+| Western Seas | Barcelona Blaugrana, Lisbon Caravels, Porto Dragões, Madrid Blancos, Sevilla Naranjas, Valencia Ratpenats, Bordeaux Vignerons, Madrid Gatos, Casablanca Atlas, Algiers Fennecs, *Reykjavík Puffins (2016)*, Marseille Corsairs (from 1978) |
 | Atlantic Europe | Manchester Bees, Dublin Shamrocks, London Monarchs, Paris Musketeers, Amsterdam Ajax, Glasgow Thistles, Edinburgh Unicorns, London Ravens, Cologne Heinzels, Liverpool Liverbirds, *Paris Gargoyles (1979)*, *Brussels Atoms (2001)* |
-| Central Europe | Zurich Gnomes, Munich Monks, Prague Golems, Berlin Bears, Vienna Waltz, Hamburg Hanseatics, St. Petersburg Horsemen, Copenhagen Vikings, Stockholm Crowns, *Moscow Cosmonauts (1990)*, *Budapest Hussars (1991)*, *Warsaw Sirens (1995)* |
-| Mediterranean | Athens Olympians, Milan Vipers, Naples Vesuvians, Cairo Pharaohs, Rome Gladiators, Marseille Corsairs, Istanbul Janissaries (first the Constantinople Janissaries), Rome Eagles, Belgrade Wolves, Tel Aviv Sabras, *Bucharest Haiduks (1985)*, *Tunis Carthaginians (2025)* |
+| Central Europe | Zurich Gnomes, Munich Monks, Prague Golems, Berlin Bears, Vienna Waltz, Hamburg Hanseatics, St. Petersburg Horsemen, Copenhagen Vikings, Stockholm Crowns, *Moscow Cosmonauts (1990)*, *Warsaw Sirens (1995)*, Oslo Trolls (from 1978) |
+| Mediterranean | Athens Olympians, Milan Vipers, Naples Vesuvians, Cairo Pharaohs, Rome Gladiators, Istanbul Janissaries (first the Constantinople Janissaries), Rome Eagles, Belgrade Wolves, Tel Aviv Sabras, *Bucharest Haiduks (1985)*, *Budapest Hussars (1991)*, *Tunis Carthaginians (2025)* |
 | Japan | Yokohama BayStars, Tokyo Swallows, Fukuoka Hawks, Sapporo Fighters, Osaka Buffaloes, Kobe Blue Wave, Tokyo Kyojin, Shizuoka Fujiyamas, Nagoya Shachi, Hiroshima Carp, *Matsuyama Mandarins (1977)*, *Sendai Crescents (2030)* |
 | East Asia | Pyongyang Supreme Leaders, Busan Seagulls, Shanghai Dragons, Taipei Brothers, Seoul Heroes, Hong Kong Junks, Peking Phoenix, Kaohsiung Whales, *Daegu Thunder (1982)*, *Chengdu Pandas (1984)*, *Ulaanbaatar Khans (1996)*, *Guangzhou Rams (2004)* |
 | Southeast Asia | Singapore Merlions, Jakarta Komodos, Bangkok Elephants, Manila Typhoons, Calcutta Royal Bengals, Ho Chi Minh City Rivermen (first the Saigon Rivermen), Kuala Lumpur Harimau, Surabaya Sharks, Davao Durians, *Chennai Catamarans (1998)*, *Phnom Penh Nagas (2005)*, *Yangon Pagodas (2022)* |
 | Africa | Cape Town Penguins, Accra Black Stars, Lagos Lions, Nairobi Runners, Johannesburg Goldminers, Dakar Baobabs, Kinshasa Leopards (first the Léopoldville Leopards), Abidjan Lagunaires, Addis Ababa Walias, *Dar es Salaam Dhows (2007)*, *Kampala Cranes (2012)*, *Praia Mornas (2028)* |
 | Indian Ocean | Doha Pearls, Abu Dhabi Oryx, Dubai Falcons, Riyadh Stallions, Mumbai Monsoon, Tehran Simurghs, Delhi Rajas, *Dhaka Rickshaws (1970)*, *Karachi Kings (1972)*, *Colombo Cobras (1988)*, *Baghdad Scribes (2010)*, *Bangalore Blasters (2013)* |
 | Oceania | Melbourne Aces, Brisbane Bandits, Sydney Blue Sox, Auckland Tuatara, Perth Heat, Adelaide Magpies, Sydney Waratahs, Wellington Gales, *Hagåtña Coconut Crabs (1974)*, *Suva Iguanas (1980)*, *Honolulu Islanders (1993)*, *Port Moresby Raggianas (2019)* |
+
+## Clubs that change division
+
+| Season | Club | From | To | Why |
+|---|---|---|---|---|
+| 1978 | Oslo Trolls | Western Seas | Central Europe | to Stockholm and Copenhagen, its Nordic neighbors |
+| 1978 | Marseille Corsairs | Mediterranean | Western Seas | up the coast from Barcelona, with Bordeaux and Algiers |
 
 ## Name changes
 
