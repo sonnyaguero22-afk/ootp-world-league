@@ -1,5 +1,5 @@
-// Five more national crests for the 1984 World Baseball Classic, whose field changed after the 1983 season: Hong Kong, Colombia,
-// Nigeria, New Zealand and Egypt (CLASSIC.md, data/classic-crests.json), each the crest of a baseball team built on its country's
+// Four more national crests for the 1984 World Baseball Classic, whose field changed after the 1983 season (Hong Kong, Colombia,
+// Nigeria and New Zealand), and Egypt's from 1985 (CLASSIC.md, data/classic-crests.json), each the crest of a baseball team built on its country's
 // own emblem. `data-edge` marks the outline the renderer trims to.
 module.exports = () => {
   const out = {};
@@ -150,8 +150,8 @@ module.exports = () => {
         + nm(0, K, 34) + p(SUB, K, 12, K) + nm(8, Sk, 6) + nm(0, K, 12) + nm(0, S, 0) + clip('nz84n', 'M-20,370 H520 V409 H-20 Z', nm(0, W, 0)) + `<text x="243" y="485" font-family="${F}" font-size="30" fill="${S}" text-anchor="middle" textLength="236" lengthAdjust="spacing" font-weight="bold">AOTEAROA</text>`; } };
 
   // ---------- Egypt: the eagle of Saladin ----------
-  out['wbc_egy_1984.png'] = { colors: ['#CE1126', '#E0B02E', '#17171A'],
-    about: 'The eagle of Saladin came in with the revolution of 1952 and went out in 1972, when Egypt joined Libya and Syria in a federation whose emblem was a hawk. It returned to the arms and the flag on October 4, 1984, seven months after that year\'s Classic, so this team wore it a little early. Tradition ties it to the eagle carved on the west wall of the Cairo Citadel, which Saladin built, though that one has lost its head and some see a vulture. The shield on its breast is red, white and black, and the white is the leather of a baseball between its two seams. In its talons is the name مصر, Misr, which is Egypt in Arabic.',
+  out['wbc_egy_1985.png'] = { colors: ['#CE1126', '#E0B02E', '#17171A'],
+    about: 'The eagle of Saladin came in with the revolution of 1952 and went out in 1972, when Egypt joined Libya and Syria in a federation whose emblem was a hawk. It returned to the arms and the flag on October 4, 1984, too late for that March\'s Classic, where Egypt still had the hawk, so this crest dates from 1985. Tradition ties it to the eagle carved on the west wall of the Cairo Citadel, which Saladin built, though that one has lost its head and some see a vulture. The shield on its breast is red, white and black, and the white is the leather of a baseball between its two seams. In its talons is the name مصر, Misr, which is Egypt in Arabic.',
     svg: () => { const R = '#CE1126', Rd = '#860818', Rl = '#F0525A', Y = '#E0B02E', Yl = '#FFE08A', Yx = '#FFF5D0', Yd = '#A8740F', Yk = '#6E4506', W = '#FFFFFF', K = '#120C04', K2 = '#3C3428';
       const PLATE = 'M52,384 H448 C452,400 464,408 482,410 C474,424 474,440 482,454 C464,456 452,466 448,486 H52 C48,466 36,456 18,454 C26,440 26,424 18,410 C36,408 48,400 52,384 Z';
       const HEAD = 'M206,150 C214,122 204,104 206,84 C210,48 246,30 276,44 C302,56 308,86 302,112 C298,132 300,144 306,160 L298,190 H200 Z';
