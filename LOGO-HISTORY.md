@@ -14,7 +14,7 @@ Drawn December 2026 (`logos/war.js`): Seoul, Busan and Pyongyang without Hangul 
 Prague without its golem 1940 to 1945; Taipei read as Taihoku 1940 to 1945; Paris without its colors 1941 to 1944; all eight Japanese clubs in
 Japanese only 1941 to 1945 (English was dropped in the fall of 1940); Shanghai's shut gate 1943; São Paulo's state flag back in 1947.
 Also: Madrid Gatos with air force wings 1940 to 1946; Valencia as Murciélagos, in Spanish, 1941 to 1976; Hong Kong without English 1942 to 1945;
-Singapore as Syonan 1943 to 1945; Manila's Bagyo 1943 to 1945; Belgrade's red star from 1946 (take it off about 1992); Amsterdam's 1947 patch.
+Singapore as Syonan 1943 to 1945; Manila's Bagyo 1943 to 1945; Belgrade's red star from 1946 (off in 1992, drawn); Amsterdam's 1947 patch.
 
 Looked at and left alone for 1937 to 1945, since nothing on the badge was forced to change as far as found: Peking (the name and
 characters match what the occupiers used; the city was officially Peiping 1928 to 1949), Jakarta (the Japanese rename of 1942 gave it the name the
