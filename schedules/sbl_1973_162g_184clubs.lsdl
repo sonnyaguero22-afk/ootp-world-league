@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="ISO-8859-1"?>
-<SCHEDULE type="ILY_BGN_G162_SL1_D1_T9_D2_T10_D3_T10_D4_T9_D5_T8_D6_T10_D7_T11_D8_T9_D9_T8_D10_T8_SL2_D1_T10_D2_T10_D3_T9_D4_T10_D5_T10_D6_T8_D7_T9_D8_T9_D9_T9_D10_T8_C_" inter_league="1" balanced_games="0" games_per_team="162" start_day_of_week="2" start_month="3" start_day="19" allstar_game_day="102">
+<SCHEDULE type="ILY_BGN_G162_SL1_D1_T9_D2_T10_D3_T10_D4_T9_D5_T8_D6_T10_D7_T11_D8_T9_D9_T8_D10_T8_SL2_D1_T10_D2_T10_D3_T9_D4_T10_D5_T10_D6_T8_D7_T9_D8_T9_D9_T9_D10_T8_C_" inter_league="1" balanced_games="0" games_per_team="162" start_day_of_week="2" start_month="3" start_day="26" allstar_game_day="102">
 <GAMES>
 <Game day="1" time="1530" away="4" home="3" />
 <Game day="1" time="1530" away="1" home="5" />
