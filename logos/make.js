@@ -3573,7 +3573,7 @@ Object.assign(LOGOS, require('./crests.js')(LOGOS, { ring, star, baseball, SERIF
 Object.assign(LOGOS, require('./war.js')(LOGOS, { star, baseball, SERIF, SANS }));
 Object.assign(LOGOS, require('./fifties.js')({ star, baseball, SERIF, SANS }));
 Object.assign(LOGOS, require('./sixties.js')({ star, baseball, SERIF, SANS }));
-for (const m of ['rebrands1898', 'rebrands1901', 'rebrands1963', 'rebrands1965', 'rebrands1966', 'rebrands1967', 'allstars1958', 'allstars1963', 'rebrands1969', 'rebrands1969b', 'clubs1962', 'clubs1969a', 'clubs1969b']) Object.assign(LOGOS, require('./' + m + '.js')({ star, baseball, SERIF, SANS }));
+for (const m of ['rebrands1898', 'rebrands1901', 'rebrands1963', 'rebrands1965', 'rebrands1966', 'rebrands1967', 'allstars1958', 'allstars1963', 'rebrands1969', 'rebrands1969b', 'clubs1962', 'clubs1969a', 'clubs1969b', 'rebrands1970']) Object.assign(LOGOS, require('./' + m + '.js')({ star, baseball, SERIF, SANS }));
 Object.assign(LOGOS, require('./classics.js')({ baseball, SERIF, SANS }));
 Object.assign(LOGOS, require('./marks.js')({ star, baseball, SERIF, SANS }));
 
