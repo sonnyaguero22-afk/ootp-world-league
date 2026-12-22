@@ -3544,6 +3544,30 @@
   "#1B3F8B",
   "#E0A526"
  ],
+ "san_juan_senadores_alt_1975.png": [
+  "#1E1E9E",
+  "#C0C0C0"
+ ],
+ "são_paulo_jaguares_alt_1975.png": [
+  "#B50514",
+  "#000000"
+ ],
+ "cleveland_guardians_alt_1975.png": [
+  "#E31937",
+  "#002B5C"
+ ],
+ "abu_dhabi_oryx_alt_1975.png": [
+  "#32939C",
+  "#FFC001"
+ ],
+ "charleston_palmettos_alt_1975.png": [
+  "#243B78",
+  "#F08FA0"
+ ],
+ "surabaya_sharks_alt_1975.png": [
+  "#0B6E6E",
+  "#A7B1B7"
+ ],
  "culiacan_tomateros.png": [
   "#C8231C",
   "#2E7D32",
@@ -3575,6 +3599,20 @@
   "#E8622A",
   "#34307E",
   "#FFFFFF"
+ ],
+ "savannah_privateers.png": [
+  "#5A1F1B",
+  "#8CC7C4",
+  "#FFFFFF"
+ ],
+ "oslo_trolls.png": [
+  "#47525C",
+  "#D9C022",
+  "#FFFFFF"
+ ],
+ "allstar_1975.png": [
+  "#C8281E",
+  "#F2B632"
  ],
  "oklahoma_city_comets_1974.png": [
   "#005DAA",
@@ -3779,19 +3817,5 @@
  "div_southeast_asia_1969.png": [
   "#4A2A6B",
   "#D4AF37"
- ],
- "savannah_privateers.png": [
-  "#5A1F1B",
-  "#8CC7C4",
-  "#FFFFFF"
- ],
- "oslo_trolls.png": [
-  "#47525C",
-  "#D9C022",
-  "#FFFFFF"
- ],
- "allstar_1975.png": [
-  "#C8281E",
-  "#F2B632"
  ]
 }
