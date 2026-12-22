@@ -1099,5 +1099,22 @@
  {"y":1980,"t":77,"c":"mound","n":1,"i":0,"from":1979,"text":"[T77] rebuilt the mound. It was measured again and found to be three inches too low."},
  {"y":1980,"t":44,"c":"build","n":0,"i":0,"from":1980,"text":"[T44] gave the contract for a new press box at Estadio de la Condesa to a builder who turned out to be a director's brother-in-law."},
  {"y":1980,"v":1984,"text":"Tokyo's committee took a petition for a new vote to the Classic in Nairobi. Twenty-nine countries signed it, as many as had voted for Tokyo. It needed thirty-four. Baltimore's committee held a crab dinner across the street and invited everyone who had not signed."}
+],
+"1981": [
+ {"y":1981,"r":"Lake Erie rivalry","p":"10-40","k":"prank","i":6,"x":10,"d":"05-10","text":"[G10] learned [s40] own song for the May 10 game and sang it back with new words. The new words stuck."},
+ {"y":1981,"r":"Missouri rivalry","p":"5-21","k":"prank","i":11,"x":21,"d":"09-09","text":"[G21] put [t5] up for sale in the small ads before the September 9 game: one ball club, some wear, no reasonable offer refused."},
+ {"y":1981,"r":"Florida rivalry","p":"32-35","k":"sneak","i":1,"x":35,"d":"05-05","text":"Travelling supporters were still barred, so thirty of [g35] took jobs as peanut vendors at Miami Memorial Stadium for May 5. They sold nothing and sang all afternoon."},
+ {"y":1981,"r":"I-35 rivalry","p":"2-42","k":"clash","i":3,"x":42,"d":"05-30","text":"A row in the May 30 crowd spread from one section to six. 50 people were hurt. Each side said the other had started it, and both published a diagram."},
+ {"y":1981,"r":"Cascadia rivalry","p":"4-12","k":"prank","i":8,"x":4,"d":"07-12","text":"[G4] sent flowers to [s12] pitching staff before the July 12 game, with a card that said \"Get well soon.\" [T12] won 8–2."},
+ {"y":1981,"r":"Clásico Nacional","p":"27-44","k":"mock","i":0,"x":27,"d":"10-05","text":"[G27] had not forgotten the press box scandal of [y1980]. They greeted [t44] on October 5 by throwing sawdust, and play stopped while it was swept up."},
+ {"y":1981,"r":"Clásico del Caribe","p":"7-19","k":"years","i":3,"x":7,"d":"07-08","text":"For the July 8 game, 75 years after the Rooster Game, both clubs printed the story of it in their programs. The two stories share a date."},
+ {"y":1981,"r":"Superclásico de las Américas","p":"6-25","k":"steal","i":6,"x":25,"text":"The silver mate was on its way to be repaired when two very helpful men took it off the cart. [G25] say it was in a terrible state."},
+ {"y":1981,"r":"North–South rivalry","p":"59-62","k":"prank","i":5,"x":59,"d":"09-10","text":"Somebody painted a statue in London in [s59] colors the night before the September 10 game. [G59] said it was an improvement."},
+ {"y":1981,"r":"Kantō–Kansai rivalry","p":"70-94","k":"moment","i":0,"x":94,"d":"08-26","title":"The Balloon Game","text":"Somebody let the visitors' balloons go in the second inning on August 26 instead of the seventh, all six thousand of them. It is a breach of manners that has not been forgiven. [T94] won 1–0."},
+ {"y":1981,"r":"Emirates derby","p":"71-82","k":"show","i":7,"x":71,"text":"A postcard of the coffee pot on a beach arrived at [s82] offices. The message was that it was happy where it was."},
+ {"y":1981,"r":"East River rivalry","p":"8-417","k":"truce","i":4,"x":8,"text":"[G8] and [g417] played each other at baseball to settle it. It was a draw, stopped by darkness, and the truce has been dated from there."},
+ {"y":1981,"t":77,"c":"mound","n":2,"i":0,"from":1979,"text":"The league fined [t77] and sent the groundskeeper a ruler."},
+ {"y":1981,"t":44,"c":"build","n":1,"i":0,"from":1980,"text":"The league asked [t44] for the other bids on the press box. There had not been any."},
+ {"y":1981,"v":1984,"text":"Japan said it would not play in Baltimore. India said it was thinking about it. Cuba said it had been against Baltimore since the vote, and would certainly be going. Baltimore put up a sign at the airport that read \"Welcome, Tokyo\", which was taken two ways."}
 ]
 }
