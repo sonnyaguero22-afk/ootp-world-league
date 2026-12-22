@@ -27,8 +27,8 @@ module.exports = ({ SERIF, SANS }) => {
   const arm = (js, fill, k, w = 7) => limb(js, k, w) + limb(js, fill);
 
   // ---------- Raleigh: the squirrel with an oak leaf for a tail ----------
-  out['raleigh_oaks_1979.png'] = { colors: ['#FF6600', '#998675', '#FFFFFF'], about: 'Wherever there are oaks there are gray squirrels, and Raleigh, the City of Oaks since it was laid out in 1792, has plenty of both. North Carolina made the gray squirrel its state mammal in 1969. The club had worn the leaf, the tree, the acorn and the timber; the 1979 mark finally went to the one who lives in it. His tail is an oak leaf in its October orange, the color of the city when the State Fair is on, and he stands in to bat on top of the name, in the fat striped lettering of the 1970s.',
-    svg: () => { const O = '#FF6600', Od = '#C94A00', T = '#998675', Td = '#6F5E4F', K = '#2A1608', C = '#FFF3DF', G = '#FFB25A';
+  out['raleigh_oaks_1979.png'] = { colors: ['#1F4D2B', '#C9A227', '#FFFFFF'], about: 'Wherever there are oaks there are gray squirrels, and Raleigh, the City of Oaks since it was laid out in 1792, has plenty of both. North Carolina made the gray squirrel its state mammal in 1969. The club had worn the leaf, the tree, the acorn and the timber; the 1979 mark finally went to the one who lives in it. His tail is an oak leaf in the summer green, and he stands in to bat on top of the name, in the fat striped lettering of the 1970s.',
+    svg: () => { const O = '#1F4D2B', Od = '#143620', T = '#998675', Td = '#6F5E4F', K = '#2A1608', C = '#FFF3DF', G = '#E0B93A';
       const L = ['M88,356 C56,356 48,376 48,402 C48,430 56,450 88,450 C120,450 128,430 128,402 C128,376 120,356 88,356 Z', 'M156,450 L196,356 L236,450 M174,424 H218', 'M270,356 V450 M338,356 L274,408 M290,398 L342,450', 'M446,372 C434,350 376,348 376,378 C376,408 450,396 450,428 C450,458 386,456 374,432'];
       const ltr = (c, w) => L.map(d => ln(d, c, w)).join('');
       const half = 'C24,-132 40,-112 31,-90 C54,-104 78,-84 64,-58 C60,-50 50,-46 42,-42 C76,-54 104,-26 88,4 C80,18 60,20 46,20 C76,20 90,50 70,70 C54,82 34,74 23,64';
