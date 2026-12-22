@@ -16,34 +16,16 @@ module.exports = ({ SERIF, SANS }) => {
   const rad = a => a * Math.PI / 180;
   const at = (x, y, a, k, s) => `<g transform="translate(${n1(x)} ${n1(y)}) rotate(${n1(a)}) scale(${k})">${s}</g>`;
 
-  // ---------- New York: Liberty, as played by a pigeon ----------
-  out['new_york_yankees_alt_1981.png'] = { colors: ['#132448', '#FFFFFF'], about: 'The bird that really runs New York has taken the job in the harbor. Pigeons are not from here either: European settlers brought them across the Atlantic in the 1600s, and the ones that got loose never left. This one wears Liberty\'s crown, with its seven rays, and carries her tablet under one wing. The torch the club has used since 1871 must have been too heavy, so the pigeon holds up a soft pretzel, which has been sold on the city\'s streets since at least the 1820s and was probably dropped by somebody.',
-    svg: () => { const N = '#132448', K = '#0A142B', M = '#3D5488', L = '#7C92BF', W = '#FFFFFF', V = '#5FA58E', Vd = '#397561', Vl = '#A5D6C3', P = '#C9803A', Pd = '#8A4E1C', Pl = '#EDB36C', O = '#F39A2B', U = '#7A5AA6';
-      const BODY = 'M138,206 C134,254 96,288 78,350 C64,406 74,456 92,488 H346 C372,444 372,372 338,318 C312,280 298,256 296,222 Z';
-      const HEAD = 'M136,214 C122,150 158,104 214,104 C264,104 294,136 296,176 C297,198 296,214 298,232 C270,258 160,254 136,214 Z';
-      const ARM = 'M262,392 C314,392 352,356 366,300 C376,262 372,232 366,206 C360,188 378,178 388,190 C390,170 410,166 416,184 C424,168 444,172 444,190 C458,184 468,198 462,212 C470,280 448,372 400,430 C360,474 300,470 262,452 Z';
-      const PRET = 'M412,166 C370,150 342,112 356,78 C368,50 404,50 416,82 C428,50 464,50 476,78 C490,112 460,150 420,166 M416,82 C416,112 392,128 368,142 M416,82 C416,112 440,128 464,142';
-      const RAYS = range(7, i => { const a = -96 + i * 23, c = [212, 152], q = (r, b) => `${n1(c[0] + r * Math.sin(rad(b)))},${n1(c[1] - r * Math.cos(rad(b)))}`; return `M${q(70, a - 8)} L${q(146, a)} L${q(70, a + 8)} Z `; });
-      const BAND = 'M122,170 C118,112 160,72 214,72 C258,72 290,92 304,124 L284,142 C268,122 246,110 214,110 C174,110 148,136 150,178 Z';
-      const TAB = 'M58,332 L206,296 L238,430 L90,466 Z';
-      const all = (c, w) => [BODY, HEAD, ARM, BAND, TAB].map(d => p(d, c, w, c)).join('') + p(RAYS, c, w, c) + ln(PRET, c, 28 + w) + p('M292,160 L346,186 L336,204 L292,204 Z', c, w, c) + p('M46,350 C36,400 56,452 100,484 L130,484 Z', c, w, c);
-      const sc = (x, y, c) => ln(`M${x - 15},${y - 7} q15,20 30,0`, c, 5);
-      const neck = range(4, j => range(8, i => sc(128 + i * 27 + (j % 2) * 13 - j * 2, 234 + j * 19, [V, U, V, L][j])));
-      const breast = range(6, j => range(7, i => sc(214 + i * 27 + (j % 2) * 13, 322 + j * 26, L)));
-      return box(28, -26, 480, 546) + all(K, 48) + all(W, 32) + all(K, 14)
-        + p(BODY, M, 8, K) + clip('ny81b', BODY, f('M60,200 H400 V300 C300,330 180,320 60,300 Z', N) + neck + breast) + ln(BODY, K, 8)
-        + p(RAYS, V, 7, K) + range(7, i => { const a = -96 + i * 23; return ln(`M${n1(212 + 84 * Math.sin(rad(a)))},${n1(152 - 84 * Math.cos(rad(a)))} L${n1(212 + 122 * Math.sin(rad(a)))},${n1(152 - 122 * Math.cos(rad(a)))}`, Vl, 4); })
-        + p(HEAD, M, 8, K) + clip('ny81h', HEAD, f('M120,210 C160,250 260,250 310,216 V270 H120 Z', N) + f('M144,190 C146,140 180,116 220,118 C186,132 168,156 166,196 Z', L)) + ln(HEAD, K, 8)
-        + p('M290,170 C314,166 340,178 350,194 C352,202 344,206 336,204 C322,200 306,200 290,204 Z', '#4A4E5C', 7, K) + p('M290,166 C302,156 318,160 320,172 C312,180 300,182 290,180 Z', W, 6, K) + ln('M294,192 C312,190 330,192 340,198', K, 5)
-        + p(BAND, V, 8, K) + range(7, i => { const a = -72 + i * 21.5, x = 213 + 82 * Math.sin(rad(a)), y = 172 - 82 * Math.cos(rad(a)); return at(x, y, a, 1, `<rect x="-7" y="-8" width="14" height="15" rx="3" fill="${K}"/>`); })
-        + dot(248, 170, 23, W, 7, K) + dot(250, 171, 15, O) + dot(252, 171, 8, K) + dot(248, 167, 3, W) + p('M222,164 C230,144 262,142 274,162 C256,158 238,158 222,164 Z', N, 6, K)
-        + ln(PRET, K, 40) + ln(PRET, Pd, 27) + ln(PRET, P, 22) + ln('M362,82 C370,66 392,64 404,82 M428,82 C440,64 462,66 470,82', Pl, 6)
-        + [[358, 104], [368, 128], [390, 151], [474, 104], [464, 126], [442, 151], [402, 116], [430, 116], [384, 64], [448, 64]].map(([x, y], i) => `<rect x="${x - 4}" y="${y - 4}" width="8" height="8" fill="${W}" transform="rotate(${i * 25} ${x} ${y})"/>`).join('')
-        + p(ARM, M, 8, K) + clip('ny81a', ARM, f('M440,160 C446,280 420,380 330,470 H480 V160 Z', N) + f('M376,200 C384,270 380,340 330,392 L360,410 C410,360 420,280 412,196 Z', L) + ln('M392,206 C398,240 398,262 394,290 M418,200 C426,240 424,274 418,306 M442,206 C448,240 446,270 440,300', K, 6)) + ln(ARM, K, 8)
-        + p(TAB, V, 8, K) + p('M71,340 L198,309 L225,422 L98,453 Z', 'none', 4, Vd)
-        + `<g transform="translate(155 366) rotate(-13.7)" ${SERIF} fill="${W}" stroke="${K}" stroke-width="8" stroke-linejoin="round" paint-order="stroke" text-anchor="middle"><text y="-7" font-size="36" textLength="92" lengthAdjust="spacingAndGlyphs">NEW</text><text y="26" font-size="36" textLength="104" lengthAdjust="spacingAndGlyphs">YORK</text></g>`
-        + p('M50,346 C32,396 44,446 88,488 H176 C190,480 188,468 172,466 C188,460 184,445 166,446 C174,436 164,426 148,431 C112,436 82,418 73,340 C66,332 56,334 50,346 Z', M, 8, K) + ln('M60,364 C60,410 84,448 124,462 M96,470 C110,476 130,478 146,476', L, 6);
-    } };
+  // ---------- New York: Liberty's crown ----------
+  out['new_york_yankees_alt_1981.png'] = { colors: ['#132448', '#FFFFFF'], about: 'A sleeve patch in the club\'s navy and white. The Yankees have carried the torch of the Statue of Liberty since 1871. This is her crown, with its seven rays and the row of windows that visitors look out of, over the name of the city.',
+    svg: () => { const N = '#132448', W = '#FFFFFF', c = [250, 300], q = (r, a) => `${n1(c[0] + r * Math.sin(rad(a)))},${n1(c[1] - r * Math.cos(rad(a)))}`;
+      const RAYS = range(7, i => { const a = -69 + i * 23; return `M${q(140, a - 9)} L${q(268, a)} L${q(140, a + 9)} Z `; });
+      const BAND = `M${q(172, -90)} A172,172 0 0 1 ${q(172, 90)} L${q(98, 90)} A98,98 0 0 0 ${q(98, -90)} Z`, NAME = 'M20,322 H480 V420 H20 Z';
+      const sil = (k, w) => [RAYS, BAND, NAME].map(d => p(d, k, w, k)).join('');
+      return box(-22, 10, 544, 434) + sil(N, 40) + sil(W, 26) + sil(N, 10)
+        + p(`M${q(156, -84)} A156,156 0 0 1 ${q(156, 84)}`, 'none', 7, W)
+        + range(7, i => { const a = -66 + i * 22; return f(`M${q(112, a - 7)} L${q(141, a - 7)} L${q(141, a + 7)} L${q(112, a + 7)} Z`, W); })
+        + `<text x="250" y="400" ${SERIF} font-size="76" fill="${W}" text-anchor="middle" textLength="424" lengthAdjust="spacingAndGlyphs">NEW YORK</text>`; } };
 
   // ---------- Dallas: a D in carved saddle leather ----------
   out['dallas_rangers_alt_1981.png'] = { colors: ['#005933', '#D8C18D'], about: 'A cap letter cut from saddle leather. Before oil and banking, Dallas made saddles: Padgitt Brothers, in business here from the 1870s, had rivals in town such as Schoellkopf and Tennison. The D is carved and stamped the way a saddlemaker decorates a skirt, with flowers and curling leaves on a beaten background, and stitched around the edge. The hole in the middle looks out on the newest thing on the skyline. Reunion Tower opened in 1978, 561 feet tall, with a ball of lights on top.',
@@ -100,39 +82,14 @@ module.exports = ({ SERIF, SANS }) => {
         + FLW.map(a => flower(...a)).join('') + H.map(([x, y, a, k, s]) => el(x - 8 * s, y - 6, n1(56 * k), n1(40 * k), Sl)).join('') + hs;
     } };
 
-  // ---------- San Francisco: a giant in a Victorian ----------
-  out['san_francisco_giants_alt_1981.png'] = { colors: ['#EE712A', '#1D1D1B'], about: 'Many of San Francisco\'s wooden Victorians had gone gray under dull paint by 1963, when an artist named Butch Kardum did his own in loud blues and greens. Some neighbors complained and others copied him, whole streets followed, and in 1978 a book about the houses called them Painted Ladies. This one is in the club\'s orange, black and cream, and the giant has moved in. He gets the bay window, he keeps his shoes by the front door because they will not go anywhere else, and the number over it is the year the club was founded.',
-    svg: () => { const O = '#EE712A', Od = '#B84A10', Ol = '#FFA766', K = '#1D1D1B', C = '#FFF1D6', W = '#FFFFFF', F = '#F2BC8E', Fd = '#D18C58', H = '#7A3A14', Hd = '#4F230A', Y = '#FFD36B', S = '#5C5A55';
-      const WALL = 'M112,190 H388 V458 H112 Z', ROOF = 'M250,-6 L402,142 V190 H98 V142 Z', BAY = 'M112,214 L142,196 H358 L388,214 V322 L358,340 H142 L112,322 Z', STEP = 'M92,452 H408 V476 H430 V502 H70 V476 H92 Z';
-      const SL = 'M124,344 C78,340 34,356 34,388 C34,412 62,424 96,424';
-      const FIST = 'M84,392 C96,380 118,382 126,394 C138,398 142,414 136,426 C132,444 110,454 92,448 C76,442 72,406 84,392 Z';
-      const FIN = 'M242,-34 H258 L262,4 H238 Z', GAB = 'M250,28 L372,146 V160 H128 V146 Z';
-      const sil = (c, w) => p(WALL, c, w, c) + p(ROOF, c, w, c) + p(STEP, c, w, c) + p(FIN, c, w, c) + flip(ln(SL, c, w + 44));
-      const boards = range(24, j => ln(`M100,${194 + j * 12} H400`, Od, 3));
-      const shingles = range(8, j => range(14, i => ln(`M${84 + i * 24 + (j % 2) * 12},${34 + j * 19} q12,16 24,0`, Od, 4)));
-      const brk = x => p(`M${x - 9},190 H${x + 9} V204 C${x + 9},214 ${x - 3},214 ${x - 3},224 H${x - 9} Z`, C, 5, K);
-      const wd = (x, w) => `M${x},318 V236 C${x},214 ${x + w},214 ${x + w},236 V318 Z`;
-      const win = (x, w, inner, id) => p(wd(x, w), Hd, 13, K) + clip(id, wd(x, w), inner) + ln(wd(x, w), C, 6);
-      // the face, seen through three windows: an eye in each side one and the nose out of the middle
-      const eye = s => el(s, 266, 25, 23, W, 6, K) + dot(s + (s < 250 ? 7 : -7), 270, 12, H) + dot(s + (s < 250 ? 7 : -7), 270, 7, K) + dot(s + (s < 250 ? 3 : -11), 265, 3.6, W);
-      const face = f('M100,200 H400 V330 H100 Z', F) + f('M100,300 H400 V330 H100 Z', Fd);
-      const brow = p('M136,250 C140,228 176,222 204,240 C200,252 196,254 190,252 C172,244 152,246 136,250 Z', H, 6, K) + ln('M150,240 L156,232 M166,238 L170,230 M182,240 L188,234', Ol, 3);
-      const nose = p('M232,250 C234,240 266,240 268,250 C270,272 288,282 286,300 C284,318 262,322 250,318 C238,322 216,318 214,300 C212,282 230,272 232,250 Z', F, 7, K) + ln('M244,254 C242,268 238,280 230,290', '#FFE0C0', 6) + ln('M232,310 q6,-7 12,-1 M256,309 q6,-6 12,1', K, 5);
-      const TACHE = 'M250,322 C236,308 206,312 188,326 C172,338 152,336 142,324 C142,352 172,370 206,364 C228,360 244,350 250,340 C256,350 272,360 294,364 C328,370 358,352 358,324 C348,336 328,338 312,326 C294,312 264,308 250,322 Z';
-      const shoe = p('M176,452 C170,426 176,404 196,402 C216,400 240,404 242,424 V474 C242,492 230,498 208,498 C184,498 172,484 172,470 C172,462 174,458 176,452 Z', K, 6, K) + p('M174,466 C172,440 188,428 208,428 C228,428 242,440 242,466 C242,490 230,494 208,494 C184,494 174,484 174,466 Z', S, 6, K) + ln('M184,462 C186,446 196,438 208,438', '#A5A29A', 6) + ln('M196,410 L222,418 M222,410 L196,418', O, 6) + ln('M176,478 C190,488 226,488 240,478', C, 5);
-      const sleeve = ln(SL, K, 50) + ln(SL, C, 36) + `<path d="${SL}" fill="none" stroke="${O}" stroke-width="36" stroke-dasharray="11 13"/>` + p(FIST, F, 7, K) + ln('M106,398 C118,400 126,404 130,412 M104,414 C116,414 126,418 130,426 M100,430 C110,430 118,434 122,440', K, 5);
-      return box(-10, -60, 520, 588) + sil(K, 46) + sil(C, 30) + sil(K, 12)
-        + p(WALL, O, 8, K) + clip('sf81w', WALL, boards) + ln(WALL, K, 8)
-        + p(FIN, C, 6, K) + dot(250, -34, 9, O, 6, K) + p(ROOF, C, 8, K) + p(GAB, O, 7, K) + clip('sf81r', GAB, shingles) + ln(GAB, K, 7)
-        // the sunburst in the gable
-        + p('M186,160 A64,64 0 0 1 314,160 Z', C, 7, K) + range(9, i => { const a = rad(180 + (i + 0.5) * 20); return i % 2 ? '' : f(`M250,160 L${n1(250 + 58 * Math.cos(a - 0.17))},${n1(160 + 58 * Math.sin(a - 0.17))} L${n1(250 + 58 * Math.cos(a + 0.17))},${n1(160 + 58 * Math.sin(a + 0.17))} Z`, O); }) + p('M226,160 A24,24 0 0 1 274,160 Z', Y, 6, K)
-        + p('M94,158 H406 V188 H94 Z', C, 7, K) + range(19, i => `<rect x="${n1(104 + i * 15.6)}" y="172" width="8" height="12" fill="${K}"/>`)
-        + p(BAY, O, 8, K) + clip('sf81b', BAY, f('M112,196 H142 V340 H112 Z M358,196 H388 V340 H358 Z', Od)) + ln(BAY, K, 8)
-        + win(134, 72, face + eye(172), 'sf81l') + win(294, 72, face + eye(328), 'sf81m') + win(222, 56, face, 'sf81c')
-        + flip(brow) + p('M106,322 H394 V340 H106 Z', C, 7, K) + nose + p(TACHE, H, 8, K) + flip(ln('M236,332 C218,322 200,326 186,338 M226,346 C206,350 184,350 166,344', '#B0622C', 5)) + flip(brk(122))
-        + p('M160,456 V392 C160,376 172,370 184,370 H316 C328,370 340,376 340,392 V456 Z', C, 7, K) + p('M174,456 V398 H326 V456 Z', Hd, 6, K) + `<text x="250" y="392" ${SERIF} font-size="21" fill="${K}" text-anchor="middle" textLength="62" lengthAdjust="spacingAndGlyphs">1871</text>`
-        + p(STEP, C, 8, K) + ln('M92,476 H408', K, 6) + flip(shoe) + sleeve + `<g transform="translate(500 0) scale(-1 1)">${sleeve}</g>`;
-    } };
+  // ---------- San Francisco: the Pyramid ----------
+  out['san_francisco_giants_alt_1981.png'] = { colors: ['#EE712A', '#1D1D1B'], about: 'A sleeve patch in orange and black. The Transamerica Pyramid was finished in 1972, 853 feet high, the tallest building in San Francisco: the giant of the skyline. It stands on a black disc and breaks out of the top, with its two wings at its sides.',
+    svg: () => { const O = '#EE712A', K = '#1D1D1B', C = '#FFF6E6', T = 'M250,4 L338,352 H162 Z', WG = 'M164,352 V206 L200,164 V352 Z M336,352 V206 L300,164 V352 Z', cx = 250, cy = 290;
+      const sil = (k, w) => dot(cx, cy, 186, k, w, k) + p(T, k, w, k);
+      return box(38, -16, 424, 518) + sil(K, 40) + sil(C, 26) + sil(K, 10)
+        + `<circle cx="${cx}" cy="${cy}" r="176" fill="none" stroke="${O}" stroke-width="13"/>` + p(T, K, 34, K)
+        + f(WG, O) + p(T, K, 12, K) + f('M250,4 L338,352 H254 V4 Z', O) + f('M250,4 L162,352 H254 V4 Z', C) + ln('M222,112 H278', K, 8)
+        + p('M58,356 H442 V436 H58 Z', K, 16, K) + p('M58,356 H442 V436 H58 Z', O) + `<text x="250" y="420" ${SERIF} font-size="68" fill="${K}" text-anchor="middle" textLength="340" lengthAdjust="spacingAndGlyphs">GIANTS</text>`; } };
 
   // ---------- Dublin: a coal hole cover ----------
   out['dublin_shamrocks_alt_1981.png'] = { colors: ['#008249', '#E6E6E6'], about: 'Look down in Georgian Dublin. Outside the old houses, small round iron lids are set into the pavement, each over a hole where the coal went down to the cellar. The foundries cast them in patterns, flowers in the older ones, stars and rings in the later, which gave a foot some grip in the rain, and many put their own names on. The sleeve patch is one in its square of granite, painted the club\'s green and worn bright where people step, with a shamrock for the flower and the city in the foundry\'s place, in English and in Irish.',

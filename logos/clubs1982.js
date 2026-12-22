@@ -17,74 +17,45 @@ module.exports = () => {
   const polar = (cx, cy, r, deg) => [cx + r * Math.cos(deg * Math.PI / 180), cy + r * Math.sin(deg * Math.PI / 180)];
   const flipX = s => s + `<g transform="translate(500 0) scale(-1 1)">${s}</g>`;
 
-  // ---------- Toledo: the coot at the blowpipe ----------
-  out['toledo_mud_hens.png'] = { colors: ['#31424F', '#7FD1C4', '#FFFFFF'],
-    about: 'A mud hen is the American coot, a stout gray bird of the marshes with a white bill. Toledo\'s ball club of 1896 played at Bay View Park, next to a marsh full of them, and the name has stayed with the city\'s baseball for most of the years since. The other thing Toledo is known for is glass. Edward Drummond Libbey brought the New England Glass Company here from Massachusetts in 1888, and in 1903 a company opened to put the automatic bottle machine of one of his men, Michael Owens, to work. So the bird has taken a job in the Glass City: cheeks full, one lobed foot on the blowpipe, it blows a bubble of aqua glass with the club\'s name in it, still orange where it meets the hot iron. The cattails are from the marsh. The club joined in 1982.',
-    svg: () => { const D = '#31424F', DD = '#1F2C36', DL = '#5C7485', A = '#7FD1C4', AL = '#C4EFE7', AD = '#3F9E95', W = '#FFFFFF', K = '#111A21', O = '#F58A2B', Y = '#FFD257', F = '#A9B84A', FD = '#6F7F27', R = '#C8202F', B = '#8A5A34', BL = '#B98352', I = '#D5DCE0';
-      const CO = 'Cooper Black, Rockwell Extra Bold, DejaVu Serif, serif';
-      const GL = 'M20,384 C14,322 92,276 214,270 C286,266 346,274 388,290 C398,288 404,276 414,262 L440,286 C430,298 428,308 436,318 C462,336 480,358 480,386 C480,452 380,492 246,492 C112,492 26,452 20,384 Z';
-      const BODY = 'M34,214 C52,208 74,204 96,206 C126,186 152,172 172,140 C184,96 220,76 262,92 C300,110 300,150 292,186 C312,214 326,250 324,300 C250,330 130,330 82,290 C72,262 56,240 34,214 Z';
-      const TAIL = 'M112,214 L30,176 L34,206 L14,216 L38,232 L34,254 L104,276 Z';
-      const HEAD = 'M-54,4 C-54,-34 -30,-54 2,-54 C28,-54 46,-40 52,-20 C60,-2 56,40 24,50 C-14,60 -54,44 -54,4 Z';
-      const BILL = 'M14,-54 C32,-68 54,-56 62,-36 C92,-32 118,-12 124,8 C112,26 84,36 46,34 C36,16 36,-2 34,-16 C32,-34 24,-46 14,-54 Z';
-      const PIPE = 'M306,174 L428,276';
-      const reed = (d, x, y, a) => [d, at(x, y, a, 1, `<rect x="-13" y="-38" width="26" height="76" rx="13" fill="${B}" stroke="${K}" stroke-width="7"/>` + ln('M-4,-24 V22', BL, 5)), at(x, y, a, 1, `<rect x="-13" y="-38" width="26" height="76" rx="13"/>`), a];
-      const R1 = reed('M456,330 C460,250 456,170 446,80', 447, 104, -4), R2 = reed('M416,300 C412,240 408,190 398,130', 402, 152, -7);
-      const BLADE = 'M464,340 C468,280 474,226 496,172 C498,230 494,290 482,350 Z';
-      const sil = (c, w) => [GL, BODY, TAIL, BLADE].map(d => p(d, c, w, c)).join('') + at(214, 108, 33, 1, p(HEAD, c, w, c) + p(BILL, c, w, c)) + ln(PIPE, c, 16 + w) + [R1, R2].map(r => ln(r[0], c, 10 + w) + `<g fill="${c}" stroke="${c}" stroke-width="${w}">${r[2]}</g>`).join('') + ln('M446,70 L443,44 M398,118 L393,92', c, 6 + w);
-      const toe = (d, lobes) => ln(d, K, 18) + lobes.map(([x, y, r]) => dot(x, y, r, F, 5, K)).join('') + ln(d, F, 9) + lobes.map(([x, y, r]) => dot(x, y, r - 2.4, F)).join('');
-      return box(0, 26, 500, 484) + sil(K, 38) + sil(W, 24) + sil(K, 9)
-        // the marsh
-        + p(BLADE, AD, 6, K) + [R2, R1].map(r => ln(r[0], K, 13) + ln(r[0], FD, 6)).join('') + ln('M446,70 L443,44 M398,118 L393,92', K, 11) + ln('M446,70 L443,46 M398,118 L393,94', BL, 4) + R2[1] + R1[1]
-        // the bird
-        + p(TAIL, W, 7, K) + p('M112,214 L30,176 L36,206 L72,226 Z', DD, 5, K) + p(BODY, D, 8, K)
-        + clip('tol82b', BODY, p('M330,150 C288,190 270,250 280,330 H340 Z', DL) + ln('M170,150 C160,172 146,186 128,198', DL, 7) + ln('M196,166 C188,178 180,186 172,192 M218,176 C212,190 204,200 194,208 M242,178 C240,194 234,206 226,216', DL, 5))
-        + p('M58,222 C96,196 150,196 196,222 C220,238 230,262 226,292 C168,300 96,290 58,222 Z', DD, 7, K) + ln('M84,228 C120,214 160,222 196,248 M100,250 C132,240 164,248 194,272 M122,272 C146,266 166,270 184,284', DL, 7) + ln('M66,226 C98,250 122,276 150,292', W, 5)
-        // the blowpipe, cool to hot
-        + ln(PIPE, K, 26) + ln(PIPE, '#7F95A3', 14) + ln('M392,243 L424,272', O, 12) + ln('M410,260 L424,272', Y, 9) + ln('M318,180 L384,238', '#DCE6EB', 4)
-        + at(214, 108, 33, 1, p(HEAD, DD, 8, K) + p('M-40,-14 C-34,-36 -14,-44 6,-42 C-8,-34 -22,-24 -28,-8 Z', DL) + p('M44,20 C46,46 20,60 -6,48 C-22,38 -16,14 4,10 C20,6 36,10 44,20 Z', D, 6, K) + ln('M-2,26 C2,20 10,17 18,18', DL, 6)
-          + p(BILL, W, 7, K) + p('M42,4 C70,2 96,4 121,9 C108,24 82,33 48,31 C44,22 42,14 42,4 Z', I) + ln('M42,4 C70,1 94,3 116,8', K, 5) + p('M94,-20 L106,-11 C101,2 101,10 103,21 L90,27 C86,10 88,-6 94,-20 Z', '#7A2B2B') + el(42, -46, 9, 6, '#9A2F28')
-          + dot(8, -18, 16, R, 6, W) + dot(8, -18, 19, 'none', 4, K) + dot(12, -17, 7.5, K) + dot(15, -21, 3.6, W))
-        // one foot on the pipe, with the lobes that coots have instead of webs
-        + ln('M268,268 C304,272 336,266 360,242', K, 24) + ln('M268,268 C304,272 336,266 360,242', F, 13) + ln('M296,265 v10 M314,264 l3,10 M332,258 l5,9', FD, 4)
-        + toe('M356,244 C346,222 350,200 364,188', [[349, 218, 12], [363, 190, 11]]) + toe('M356,244 C372,216 392,206 414,208', [[378, 216, 13], [408, 207, 12]]) + toe('M356,244 C378,240 398,246 410,262', [[381, 242, 13], [406, 258, 11]]) + dot(357, 243, 11, F)
-        + ln('M364,188 l3,-12 M414,208 l11,3 M410,262 l3,10', K, 6)
-        // the bubble
-        + p(GL, A, 9, K) + clip('tol82g', GL, p('M0,400 C60,480 420,490 500,380 V520 H0 Z', AD) + p('M352,250 H470 V330 C440,346 392,330 352,284 Z', O) + p('M392,250 H460 V306 C430,318 408,304 392,284 Z', Y) + ln('M376,288 C396,322 426,334 462,336', AL, 7)
-          + p('M36,372 C40,326 104,292 200,286 C120,304 72,330 60,378 C56,392 36,390 36,372 Z', W) + ln('M222,285 H262', W, 9) + p('M96,470 C190,494 330,492 410,456 C340,474 190,482 96,470 Z', AL) + dot(452, 400, 9, AL) + dot(444, 424, 5, AL) + dot(48, 414, 6, AL)) + ln(GL, K, 7)
-        + text(251, 408, 104, W, CO, 'Mud Hens', fit(368) + halo(K, 20)) + text(251, 408, 104, W, CO, 'Mud Hens', fit(368) + halo(D, 9))
-        + text(250, 455, 34, W, CO, 'TOLEDO', fit(168) + halo(K, 11)); } };
+  // Block letters with cut corners, 100 high: outer edge, then any hole
+  const GLYPH = { M: [66, '0,0 18,0 33,40 48,0 66,0 66,100 49,100 49,46 33,82 17,46 17,100 0,100'], U: [55, '0,0 17,0 17,78 22,83 33,83 38,78 38,0 55,0 55,87 42,100 13,100 0,87'],
+    D: [55, '0,0 42,0 55,13 55,87 42,100 0,100', '17,17 33,17 38,22 38,78 33,83 17,83'], H: [55, '0,0 17,0 17,41 38,41 38,0 55,0 55,100 38,100 38,58 17,58 17,100 0,100'],
+    E: [48, '0,0 48,0 48,17 17,17 17,41 42,41 42,58 17,58 17,83 48,83 48,100 0,100'], N: [57, '0,0 17,0 40,52 40,0 57,0 57,100 40,100 17,48 17,100 0,100'],
+    S: [55, '13,0 42,0 55,13 55,31 38,31 38,22 33,17 22,17 17,22 17,36 22,41 42,41 55,54 55,87 42,100 13,100 0,87 0,69 17,69 17,78 22,83 33,83 38,78 38,63 33,58 13,58 0,45 0,13'],
+    T: [52, '0,0 52,0 52,17 34.5,17 34.5,100 17.5,100 17.5,17 0,17'], R: [55, '0,0 42,0 55,13 55,47 45,58 55,100 37,100 28,60 17,60 17,100 0,100', '17,17 33,17 38,22 38,38 33,43 17,43'] };
+  // The word as one path, x0 to x1, from y down h, leaning by `lean` across its height
+  const block = (word, x0, x1, y, h, gap = 9, lean = 0) => { const tot = [...word].reduce((n, c) => n + (c === ' ' ? 20 : GLYPH[c][0]) + gap, -gap), k = (x1 - x0) / tot; let x = 0;
+    return [...word].map(c => { if (c === ' ') { x += 20 + gap; return ''; } const [w, ...q] = GLYPH[c], d = q.map(r => 'M' + r.split(' ').map(a => { const [u, v] = a.split(',').map(Number); return n1(x0 + (x + u) * k + lean * (1 - v / 100)) + ',' + n1(y + v * h / 100); }).join(' L') + ' Z').join(' '); x += w + gap; return d; }).join(' '); };
+  const even = ' fill-rule="evenodd"';
 
-  // ---------- Daegu: the cloud that came with music ----------
+  // ---------- Toledo: the head of the coot ----------
+  out['toledo_mud_hens.png'] = { colors: ['#31424F', '#7FD1C4', '#FFFFFF'],
+    about: 'A mud hen is the American coot, a dark marsh bird with a white bill that runs up its forehead and a red eye. Toledo\'s ball club of 1896 played at Bay View Park, next to a marsh full of them, and the name has stayed with the city\'s baseball for most of the years since. The mark is the bird\'s head over the name in block letters. The pale green is for glass: Edward Drummond Libbey brought the New England Glass Company to Toledo from Massachusetts in 1888, and it has been the Glass City since. The club joined in 1982.',
+    svg: () => { const D = '#31424F', A = '#7FD1C4', W = '#FFFFFF', R = '#D6323A';
+      const HEAD = 'M286,62 C248,14 152,16 116,78 C96,112 106,146 84,176 L22,184 L74,212 L28,240 L84,252 L58,290 H318 C304,264 300,238 306,206 Z';
+      const BILL = 'M258,44 C308,40 344,72 352,110 C390,120 420,146 434,180 C404,212 350,224 298,208 C284,164 292,98 258,44 Z';
+      const WORD = block('MUD HENS', 24, 476, 296, 112, 9);
+      const sil = (c, w) => [HEAD, BILL, WORD].map(d => p(d, c, w, c)).join('') + p('M150,412 H350 V452 H150 Z', c, w, c);
+      return box(-1, 4, 502, 474) + sil(D, 48) + sil(W, 34) + sil(D, 21) + p('M34,300 H466 V404 H34 Z', D)
+        + p('M136,100 C152,58 206,40 250,62 C206,62 170,84 158,122 C150,150 142,176 122,196 C134,160 124,136 136,100 Z', A) + p('M118,236 C164,226 196,196 210,164 C218,206 190,250 140,276 L150,254 Z', A) + p('M206,276 C238,250 252,224 254,196 C270,226 262,256 244,282 Z', A)
+        + p(BILL, W, 9, D) + ln('M308,164 C346,158 386,164 420,180', D, 9)
+        + p('M190,98 L268,124 C264,152 214,152 190,98 Z', W, 9, D) + dot(242, 127, 13, R) + p('M182,82 L276,112 L272,128 L190,102 Z', D)
+        + p(WORD, A, 0, 'none', even)
+        + text(250, 448, 39, W, 'DejaVu Sans, sans-serif', 'TOLEDO', ' font-weight="bold"' + fit(196)); } };
+
+  // ---------- Daegu: the drum ----------
   out['daegu_thunder.png'] = { colors: ['#2C2F6B', '#D9E021', '#FFFFFF'],
-    about: 'Bisan-dong, a neighborhood in the west of Daegu, has a story about its name. A woman washing clothes at the stream heard music in the western sky, looked up and saw a cloud in the shape of a mountain flying toward her. She cried out, and it came down and became a hill. They called it Nalmoe, the mountain that flew, and Bisan is the same name in Chinese characters. The neighborhood is also the home of Nalmoe Bukchum, a dance that grew out of its village rites and is danced to drums, a dozen of them, by dancers in white with white bands around their heads; the city listed it as part of its heritage in 1984. The club\'s thunder is that cloud, with its three peaks, a dancer\'s headband and white sleeves, and a drum. The yellow cords zigzag around the drum like lightning, and the skin has the city\'s name, 대구. The club joined in 1982.',
-    svg: () => { const N = '#2C2F6B', ND = '#1A1C47', NL = '#5A5FB4', NLL = '#9EA3DE', Y = '#D9E021', YD = '#A3AA0C', W = '#FFFFFF', C = '#FBFAEE', K = '#0E0F2A', G = '#C9CDE8', WD = '#B5622F', R = '#D8343A';
-      const KO = 'WenQuanYi Zen Hei, Malgun Gothic, sans-serif', EN = 'Impact, DejaVu Sans, sans-serif';
-      const cx = 250, cy = 432;
-      const CL = 'M84,304 C44,300 32,258 58,238 C44,212 62,184 88,186 C88,150 128,138 146,164 C140,134 150,112 164,106 C158,72 184,52 206,58 C212,14 288,14 294,58 C316,52 342,72 336,106 C350,112 360,134 354,164 C372,138 412,150 412,186 C438,184 456,212 442,238 C468,258 456,300 416,304 C400,350 100,350 84,304 Z';
-      const SPIKE = [150, 178, 226, 182, 220, 178, 214, 184, 214, 178, 220, 182, 226, 178];
-      const BURST = 'M' + SPIKE.map((r, i) => polar(cx, cy, r, -90 + i * 360 / 14).map(n1).join(',') + ' L' + polar(cx, cy, 146, -90 + (i + .5) * 360 / 14).map(n1).join(',')).join(' L') + ' Z';
-      const ARM = 'M96,268 C56,276 22,262 20,226 C19,204 24,190 32,176', STK = 'M34,166 L96,56';
-      const SL = 'M112,262 C84,268 62,250 62,218 L60,186 L4,178 C-12,240 6,308 62,322 C88,328 112,322 128,312 Z';
-      const sil = (c, w) => p(CL, c, w, c) + p(BURST, c, w, c) + flipX(p(SL, c, w, c) + ln(STK, c, 15 + w) + dot(34, 166, 27, c, w, c) + dot(98, 52, 10, c, w, c));
-      const stick = ln(STK, K, 22) + ln(STK, WD, 11) + ln('M40,150 L92,58', '#E09A5E', 3.5) + dot(98, 52, 12, WD, 6, K);
-      const fist = p('M8,158 C10,142 24,138 36,142 L54,150 C64,156 62,170 58,178 C56,190 46,196 34,194 L16,190 C4,184 4,170 8,158 Z', NL, 7, K) + ln('M30,156 L58,166 M26,168 L56,178', K, 5);
-      const sleeve = p(SL, W, 7, K) + ln('M18,208 C14,250 28,288 64,300 M40,206 C38,242 48,268 78,282', G, 6) + p('M4,178 L60,186 L61,202 L2,194 Z', Y, 5, K);
-      const lace = (r0, r1, n) => 'M' + Array.from({ length: n * 2 + 1 }, (_, i) => polar(cx, cy, i % 2 ? r1 : r0, -90 + i * 180 / n).map(n1).join(',')).join(' L');
-      return box(-26, 4, 552, 660) + sil(K, 40) + sil(W, 25) + sil(K, 9)
-        + flipX(stick) + p(CL, '#7E83CF', 8, K)
-        + clip('dae82', CL, p('M0,360 V270 C60,300 100,250 130,262 C160,230 200,256 250,250 C300,256 340,230 370,262 C400,250 440,300 500,270 V360 Z', NL) + p('M0,370 V312 C80,320 120,290 160,300 H340 C380,290 420,320 500,312 V370 Z', N)
-          + p('M172,104 C162,78 186,60 212,68 C216,28 280,22 288,60 C262,44 236,56 232,84 C208,76 190,84 172,104 Z', W) + p('M94,200 C94,160 126,150 142,174 C120,168 110,182 108,206 C84,196 66,212 72,240 C54,216 68,194 94,200 Z', W) + p('M366,178 C378,152 404,160 406,190 C392,176 378,174 366,178 Z M416,194 C436,194 444,214 434,234 C434,212 428,200 416,194 Z', W))
-        // the headband
-        + p('M346,114 C366,92 392,98 408,78 C416,104 398,124 372,130 C390,132 408,142 412,160 C386,166 358,152 346,134 Z', W, 7, K) + ln('M362,118 C376,110 390,108 400,96 M364,134 C378,142 388,148 398,152', G, 4)
-        + p('M158,112 C206,90 294,90 342,112 L350,142 C296,118 204,118 150,142 Z', W, 7, K) + ln('M166,128 C210,109 290,109 334,128', G, 4) + dot(348, 126, 14, W, 6, K)
-        // the face
-        + flipX(p('M168,170 C176,146 222,148 230,178 C228,200 178,204 168,170 Z', W, 7, K) + dot(206, 177, 14, K) + dot(210, 172, 5, W) + ln('M154,152 C176,136 208,142 232,166', K, 13) + p('M118,216 C122,206 146,206 150,216 C146,226 122,226 118,216 Z', '#D98BC0'))
-        + p('M200,206 C222,216 278,216 300,206 C302,250 280,274 250,274 C220,274 198,250 200,206 Z', K, 7, K) + p('M210,215 C232,222 268,222 290,215 L288,228 C266,234 234,234 212,228 Z', W) + p('M222,258 C230,242 270,242 278,258 C264,272 236,272 222,258 Z', R)
-        // the sound, and the drum
-        + p(BURST, Y, 8, K) + dot(cx, cy, 144, K) + dot(cx, cy, 136, N) + ln(lace(131, 108, 16), K, 11) + ln(lace(131, 108, 16), Y, 5.5) + dot(cx, cy, 107, W, 8, K) + dot(cx, cy, 100, C) + `<circle cx="${cx}" cy="${cy}" r="94" fill="none" stroke="${G}" stroke-width="4"/>`
-        + `<text x="250" y="452" lang="ko" font-family="${KO}" font-weight="bold" font-size="100" fill="${N}" text-anchor="middle"${fit(168)}${halo(N, 5)}>대구</text>` + text(250, 494, 32, K, EN, 'THUNDER', fit(126))
-        + flipX(sleeve + fist); } };
+    about: 'Thunder in Daegu is a drum. Bisan-dong, in the west of the city, is the home of Nalmoe Bukchum, a dance that grew out of its village rites and is danced to a dozen drums at once. The mark is a drum seen from the front over two crossed sticks, with three bolts of lightning chasing each other around the rim and the city\'s name, 대구, on the skin. The name leans forward in block letters under it. The club joined in 1982.',
+    svg: () => { const N = '#2C2F6B', Y = '#D9E021', W = '#FFFFFF', KO = 'WenQuanYi Zen Hei, Malgun Gothic, sans-serif', cx = 250, cy = 190;
+      const WORD = block('THUNDER', 6, 470, 352, 106, 9, 24), STICKS = 'M84,44 L416,336 M416,44 L84,336';
+      // one bolt, bent around the rim: [degrees, radius]
+      const B = [[0, 128], [54, 165], [50, 144], [113, 152], [58, 117], [63, 139], [0, 128]];
+      const bolt = o => 'M' + B.slice(1).flatMap((b, i) => Array.from({ length: 8 }, (_, k) => polar(cx, cy, B[i][1] + (b[1] - B[i][1]) * k / 8, o + B[i][0] + (b[0] - B[i][0]) * k / 8).map(n1).join(','))).join(' L') + ' Z';
+      const sil = (c, w) => dot(cx, cy, 168, c, w, c) + ln(STICKS, c, 26 + w) + p(WORD, c, w, c);
+      return box(-10, 0, 520, 484) + sil(N, 42) + sil(W, 28) + sil(N, 14)
+        + ln(STICKS, Y, 24) + dot(cx, cy, 174, N) + [-90, 30, 150].map(a => p(bolt(a), Y, 5, Y)).join('') + dot(cx, cy, 108, W)
+        + `<text x="250" y="229" lang="ko" font-family="${KO}" font-weight="bold" font-size="108" fill="${N}" text-anchor="middle"${fit(186)}${halo(N, 5)}>대구</text>`
+        + p(WORD, Y, 0, 'none', even); } };
 
   // ---------- Torreón: the noa ----------
   out['allstar_1982.png'] = { colors: ['#2F7043', '#C9285F', '#FFC63A', '#E9D3A6'],

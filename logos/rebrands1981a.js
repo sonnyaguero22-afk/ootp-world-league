@@ -19,41 +19,17 @@ module.exports = () => {
   // A limb: a thick line with an outline
   const limb = (d, c, w, k, o = 12) => ln(d, k, w + o) + ln(d, c, w);
 
-  // ---------- Doha: the diver in the oyster ----------
-  out['doha_pearls_1981.png'] = { colors: ['#1E1E9E', '#FFFFFF'], about: 'The diver of the old pearl banks swims back into the badge, inside the oyster he went down for. For the descent he tied a weight to one foot and shut his nose with a clip, al fitam, here in the tan of its wood or bone. He carried the net basket at his neck that was the whole of the 1941 crest, and a man in the boat above held his rope and hauled him up when he tugged on it. Cultured pearls and then oil had ended the trade, and by 1981 Qatar had been an independent country for ten years, but men who had dived as boys were still alive to tell of it. The city\'s name is in Arabic, الدوحة, large on the shell, and the club\'s is in English under it.',
-    svg: () => { const B = '#1E1E9E', Bd = '#12125E', Bm = '#3A4FC8', Bl = '#8FA6F0', K = '#0B0B33', W = '#FFFFFF', C = '#F6F1E6', T = '#C99A55', Td = '#8F6428', S = '#9A6038', Sl = '#C38A5A', H = '#17110F', N = '#C9D3F7';
-      // Scalloped edges, a lobe for each rib of the shell
-      const lobes = (n, a0, a1, cx, cy, rx, ry, k) => range(n, i => { const g = t => [cx + rx * Math.cos(t), cy + ry * Math.sin(t)], t0 = a0 + (a1 - a0) * i / n, t1 = a0 + (a1 - a0) * (i + 1) / n, m = (t0 + t1) / 2, [x, y] = g(t1), [u, v] = [cx + rx * k * Math.cos(m), cy + ry * k * Math.sin(m)]; return ' Q' + n1(u) + ',' + n1(v) + ' ' + n1(x) + ',' + n1(y); });
-      const TOP = 'M56,292' + lobes(13, Math.PI * 1.13, Math.PI * 1.87, 250, 236, 228, 224, 1.13).replace(/^/, ' L' + n1(250 + 228 * Math.cos(Math.PI * 1.13)) + ',' + n1(236 + 224 * Math.sin(Math.PI * 1.13))) + ' L444,292 Z';
-      const IN = 'M78,290 C44,254 36,198 56,150 C84,84 160,42 250,42 C340,42 416,84 444,150 C464,198 456,254 422,290 Z';
-      const LOW = 'M18,290 C70,322 150,336 250,336 C350,336 430,322 482,290' + lobes(11, 0.02, Math.PI - 0.02, 250, 296, 232, 172, 1.14) + ' Z';
-      const HO = 'M22,292 C70,262 150,250 250,250 C350,250 430,262 478,292 C430,322 350,336 250,336 C150,336 70,322 22,292 Z';
-      const rays = range(13, i => { const a = Math.PI * (1.13 + 0.74 * (i + 0.5) / 13 - 1); return ln(`M${n1(250 - 60 * Math.cos(a))},${n1(236 - 40 * Math.sin(a))} L${n1(250 - 300 * Math.cos(a))},${n1(236 - 300 * Math.sin(a))}`, i % 2 ? Bl : W, 10); });
-      const sea = p(IN, B) + p('M0,0 H500 V96 C420,120 340,84 250,104 C160,124 80,86 0,108 Z', Bm) + p('M0,0 H500 V66 C420,86 340,58 250,74 C160,88 80,58 0,76 Z', Bl)
-        + [[150, 40, 90, 300], [260, 40, 235, 300], [360, 40, 390, 300]].map(([a, b, c, d]) => p(`M${a - 12},${b} H${a + 12} L${c + 30},${d} H${c - 30} Z`, W, 0, 'none', ' opacity=".13"')).join('');
-      const fish = (x, y, s, c) => at(x, y, 0, s, p('M-26,0 C-14,-14 10,-14 22,0 C10,14 -14,14 -26,0 Z M20,0 L38,-12 L34,0 L38,12 Z', c, 5, K) + dot(-15, -2, 2.6, K));
-      const legF = 'M322,116 C350,96 372,98 392,112 L424,132', legN = 'M318,130 C348,134 366,152 386,168 L412,186';
-      const armF = 'M196,166 C172,186 160,206 172,226 L196,252', armN = 'M218,170 C232,196 240,212 238,226 L246,254';
-      const TOR = 'M186,158 C200,136 232,126 262,122 C290,116 312,104 332,108 C346,114 344,136 330,146 C300,160 262,170 234,186 C214,196 196,192 188,180 Z';
-      const basket = p('M250,190 C276,182 304,186 318,196 C320,224 308,246 286,250 C262,250 248,220 250,190 Z', Td, 7, K) + clip('do81b', 'M250,190 C276,182 304,186 318,196 C320,224 308,246 286,250 C262,250 248,220 250,190 Z', range(9, i => ln(`M${232 + i * 13},180 l34,76 M${340 - i * 13},180 l-34,76`, T, 3.4)))
-        + ln('M248,191 C270,181 304,184 320,197', K, 11) + ln('M248,191 C270,181 304,184 320,197', T, 5) + el(268, 186, 14, 9, N, 5, K) + el(294, 186, 14, 9, C, 5, K);
-      const foot = (x, y, a) => at(x, y, a, 1, p('M-8,-9 C6,-12 26,-10 36,-3 C38,4 30,8 18,8 L-8,9 Z', S, 6, K));
-      const diver = foot(424, 132, 32) + limb(legF, S, 20, K) + limb(armF, S, 15, K)
-        + ln('M206,178 C224,204 246,202 256,192 M214,150 C250,150 290,168 312,194', K, 9) + ln('M206,178 C224,204 246,202 256,192 M214,150 C250,150 290,168 312,194', T, 4) + basket
-        + foot(412, 186, 34) + limb(legN, S, 22, K) + p(TOR, S, 7, K) + ln('M214,150 C238,140 262,136 282,132', Sl, 6)
-        + p('M280,117 C300,110 318,98 338,100 C362,98 386,102 404,112 L396,142 C384,134 374,132 366,134 L388,158 L366,184 C340,166 318,156 296,158 C284,148 278,132 280,117 Z', W, 7, K) + ln('M296,122 C304,134 306,144 304,152 M340,110 C340,122 344,130 354,136 M322,140 C338,142 354,154 366,168 M362,112 C374,114 384,118 392,124', Bl, 4)
-        + limb(armN, S, 16, K) + ln('M222,178 C234,196 241,212 240,226', Sl, 4)
-        // the head, looking down at the pearl
-        + at(166, 178, -28, 1, p('M-32,-6 C-34,-32 -12,-44 10,-40 C32,-36 40,-18 36,0 C34,18 22,30 4,32 C-10,34 -22,30 -26,22 L-30,14 L-40,8 L-32,-2 Z', S, 7, K) + p('M-31,-12 C-32,-34 -10,-46 12,-41 C36,-36 42,-14 36,4 C30,10 24,8 20,2 C22,-8 16,-14 8,-14 C-4,-20 -18,-20 -31,-12 Z', H, 4, K)
-          + p('M-6,18 C2,22 16,18 24,4 L34,8 C30,22 18,32 4,33 C-8,34 -18,32 -22,26 C-18,20 -12,18 -6,18 Z', H) + el(20, 2, 5, 7, S, 3.5, K) + ln('M-26,-7 C-20,-12 -14,-11 -9,-8', K, 4) + dot(-18, -1, 4, K) + p('M-41,2 L-30,-1 L-28,9 L-38,12 Z', T, 3.5, K) + ln('M-24,20 h9', K, 4))
-        + dot(246, 256, 10, S, 6, K) + dot(198, 254, 10, S, 6, K);
-      const PR = dot(224, 290, 41, C, 8, K) + clip('do81p', 'M183,290 a41,41 0 1 0 82,0 a41,41 0 1 0 -82,0 Z', dot(224, 290, 40, N) + dot(216, 280, 34, C) + dot(212, 274, 22, W)) + ln('M200,284 C202,274 208,268 216,266', W, 6) + ln('M200,300 C208,316 230,322 246,308', Bl, 5);
-      const low = p(LOW, K, 12, K) + clip('do81l', LOW, p(LOW, B) + [0.9, 0.76, 0.6, 0.42].map((q, j) => ln('M' + n1(250 + 232 * q) + ',296' + lobes(11, 0.02, Math.PI - 0.02, 250, 300, 232 * q, 172 * q, 1.12), j % 2 ? Bm : Bd, 7)).join('') + ln('M10,312 C70,342 150,356 250,356 C350,356 430,342 490,312', K, 6) + ln('M10,302 C70,334 150,346 250,346 C350,346 430,334 490,302', W, 11));
-      return box(4, 6, 492, 492) + p(TOP, K, 12, K) + clip('do81t', TOP, p(TOP, Bm) + rays + ln(TOP, B, 12)) + p(IN, K, 9, K) + clip('do81i', IN, sea + fish(98, 158, 0.9, W) + fish(74, 200, 0.66, Bl) + fish(420, 240, 0.8, Bl)) + ln(IN, N, 4)
-        + clip('do81h', 'M0,0 H500 V292 H478 C430,322 350,336 250,336 C150,336 70,322 22,292 H0 Z', p(HO, K, 9, K) + p(HO, C) + clip('do81ho', HO, p('M40,300 C110,266 180,262 250,262 C320,262 390,266 460,300 C390,330 110,330 40,300 Z', N) + p('M80,304 C140,278 200,274 250,274 C300,274 360,278 420,304 C360,326 140,326 80,304 Z', Bl)))
-        + clip('do81d', IN + ' M60,240 H440 V300 H60 Z', ln('M306,110 C318,84 316,62 312,20', K, 13) + ln('M306,110 C318,84 316,62 312,20', T, 5) + at(28, 28, 0, 0.88, diver)) + PR + low
-        + `<text x="250" y="406" direction="rtl" lang="ar" font-family="Dubai, Noto Naskh Arabic, DejaVu Sans, sans-serif" font-weight="bold" font-size="76" fill="${W}" text-anchor="middle"${halo(K, 12)}>الدوحة</text>`
-        + text(250, 446, 35, W, 'Rockwell Extra Bold, Rockwell, DejaVu Serif, serif', 'PEARLS', fit(180) + halo(K, 10)); } };
+  // ---------- Doha: the shell and the pearl ----------
+  out['doha_pearls_1981.png'] = { colors: ['#1E1E9E', '#FFFFFF'], about: 'A football club\'s shield in blue and white, as the clubs of the Gulf wear. The open shell and its pearl have been Doha\'s mark since 1871, for the divers who worked the oyster banks before there was oil. The top of the shield ends in the saw-toothed edge of the flag of Qatar, independent since 1971, and carries the city\'s name in Arabic, الدوحة.',
+    svg: () => { const B = '#1E1E9E', W = '#FFFFFF', L = '#A9B8F2';
+      const SH = 'M50,30 H450 V262 C450,376 362,448 250,490 C138,448 50,376 50,262 Z';
+      const q = (r, a) => [250 + r * Math.cos(a * Math.PI / 180), 352 + r * 0.92 * Math.sin(a * Math.PI / 180)].map(n1).join(',');
+      const FAN = 'M' + q(40, 170) + ' L' + q(142, -166) + range(7, i => { const a = -166 + i * 152 / 7, b = a + 152 / 7; return ' Q' + q(176, (a + b) / 2) + ' ' + q(142, b); }) + ' L' + q(40, 10) + ' Z';
+      const CUP = 'M106,336 C160,356 340,356 394,336 C384,392 326,424 250,424 C174,424 116,392 106,336 Z';
+      return box(32, 12, 436, 496) + p(SH, B, 38, B) + p(SH, W, 24, W) + p(SH, B, 8, B)
+        + clip('do81s', SH, p('M40,20 H460 V142 ' + range(5, i => `L${n1(460 - (i + .5) * 84)},188 L${n1(460 - (i + 1) * 84)},142 `) + 'Z', W)) + p('M50,30 H450 V262 C450,376 362,448 250,490 C138,448 50,376 50,262 Z', 'none', 8, B)
+        + p(FAN, W) + range(6, i => ln('M' + q(52, -166 + (i + 1) * 152 / 7) + ' L' + q(140, -166 + (i + 1) * 152 / 7), B, 8)) + p(CUP, L, 9, B) + dot(250, 336, 40, W, 10, B)
+        + `<text x="250" y="126" direction="rtl" lang="ar" font-family="Dubai, Noto Naskh Arabic, DejaVu Sans, sans-serif" font-weight="bold" font-size="104" fill="${B}" text-anchor="middle">الدوحة</text>`; } };
 
   // ---------- Tokyo: the swallow on the express ----------
   out['tokyo_swallos_1981.png'] = { colors: ['#CC202A', '#203468'], about: 'Tsubame, swallow, was the name of a train before it was the name of this club\'s bird. The express of that name first left Tokyo in October 1930. It stopped in the war, came back in 1950, lost its Tokyo run to the bullet train in 1964 and disappeared in 1975, when the new line reached Hakata. The mark is the front of a national railways express in the club\'s red and navy, with the name on the board where such trains carry theirs. In October 1978 the boards of the electric expresses, until then only lettering, began to carry pictures, three years too late for the Tsubame. The club paints it the one it missed, and the swallow is too big to stay on the board. The letters under it are TOKYO and つばめ, tsubame.',
