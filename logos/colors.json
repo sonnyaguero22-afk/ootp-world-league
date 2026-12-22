@@ -3702,6 +3702,82 @@
   "#111111",
   "#C8102E"
  ],
+ "zurich_gnomes_1976.png": [
+  "#FFD700",
+  "#000000"
+ ],
+ "dakar_baobabs_1976.png": [
+  "#12813F",
+  "#F2B705"
+ ],
+ "santiago_cibaenos_1976.png": [
+  "#0F6B4F",
+  "#F2A33A"
+ ],
+ "sydney_blue_sox_1976.png": [
+  "#233F94",
+  "#D8C18D"
+ ],
+ "auckland_tuatara_1976.png": [
+  "#FFC001",
+  "#171775"
+ ],
+ "classic_1976.png": [
+  "#17305E",
+  "#D8232A"
+ ],
+ "wbc_por_1976.png": [
+  "#046A38",
+  "#DA291C"
+ ],
+ "wbc_ita_1976.png": [
+  "#1B5FB4",
+  "#009246"
+ ],
+ "wbc_eng_1976.png": [
+  "#CE1124",
+  "#1B2A5C"
+ ],
+ "wbc_ned_1974.png": [
+  "#F36C21",
+  "#21468B"
+ ],
+ "wbc_ind_1976.png": [
+  "#FF9933",
+  "#138808"
+ ],
+ "wbc_chn_1976.png": [
+  "#DE2910",
+  "#FFDE00"
+ ],
+ "wbc_ksa_1973.png": [
+  "#006C35",
+  "#FFFFFF"
+ ],
+ "wbc_pan_1976.png": [
+  "#DA121A",
+  "#072357"
+ ],
+ "wbc_aru_1976.png": [
+  "#418FDE",
+  "#EF3340"
+ ],
+ "wbc_aut_1976.png": [
+  "#D5202C",
+  "#111111"
+ ],
+ "san_antonio_missions_1976.png": [
+  "#002E5F",
+  "#D5B079"
+ ],
+ "buffalo_bisons_1976.png": [
+  "#1D4F91",
+  "#F2A900"
+ ],
+ "veracruz_jarochos_1976.png": [
+  "#C8202F",
+  "#12564D"
+ ],
  "classic_1904.png": [
   "#123A5E",
   "#D9A441"
@@ -3881,77 +3957,5 @@
  "div_southeast_asia_1969.png": [
   "#4A2A6B",
   "#D4AF37"
- ],
- "classic_1976.png": [
-  "#17305E",
-  "#D8232A"
- ],
- "wbc_por_1976.png": [
-  "#046A38",
-  "#DA291C"
- ],
- "wbc_ita_1976.png": [
-  "#1B5FB4",
-  "#009246"
- ],
- "wbc_eng_1976.png": [
-  "#CE1124",
-  "#1B2A5C"
- ],
- "wbc_ned_1974.png": [
-  "#F36C21",
-  "#21468B"
- ],
- "wbc_ind_1976.png": [
-  "#FF9933",
-  "#138808"
- ],
- "wbc_chn_1976.png": [
-  "#DE2910",
-  "#FFDE00"
- ],
- "wbc_ksa_1973.png": [
-  "#006C35",
-  "#FFFFFF"
- ],
- "wbc_pan_1976.png": [
-  "#DA121A",
-  "#072357"
- ],
- "wbc_aru_1976.png": [
-  "#418FDE",
-  "#EF3340"
- ],
- "sydney_blue_sox_1976.png": [
-  "#233F94",
-  "#D8C18D"
- ],
- "auckland_tuatara_1976.png": [
-  "#FFC001",
-  "#171775"
- ],
- "san_antonio_missions_1976.png": [
-  "#002E5F",
-  "#D5B079"
- ],
- "buffalo_bisons_1976.png": [
-  "#1D4F91",
-  "#F2A900"
- ],
- "veracruz_jarochos_1976.png": [
-  "#C8202F",
-  "#12564D"
- ],
- "zurich_gnomes_1976.png": [
-  "#FFD700",
-  "#000000"
- ],
- "dakar_baobabs_1976.png": [
-  "#12813F",
-  "#F2B705"
- ],
- "santiago_cibaenos_1976.png": [
-  "#0F6B4F",
-  "#F2A33A"
  ]
 }
