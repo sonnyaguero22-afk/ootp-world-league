@@ -193,6 +193,8 @@ Generated from `data/expansion-plan.json` by `node expansion.js` (edit the JSON,
 | 1970 | Dhaka Rickshaws (DHA) | Indian Ocean | Dacca Stadium, 33,000: a round city stadium; the outfield is slow and heavy in the monsoon months | Chittagong Shipbreakers | Khulna Jute Millers | Sylhet Tea Planters |
 | 1972 | Culiacán Tomateros (CLC) | Caribbean | Estadio Municipal de Culiacán, 26,000: by the river where the Humaya and the Tamazula meet; warm, still winter nights and tomato fields past the lights | Guasave Camaroneros | El Fuerte Zorros | Escuinapa Salineros |
 | 1972 | Karachi Kings (KHI) | Indian Ocean | Karachi Municipal Stadium, 36,000: open to the sea breeze off the Arabian Sea, which blows in from right field every afternoon | Hyderabad Bangle Makers | Sukkur Boatmen | Thatta Tilemakers |
+| 1974 | Columbus Clippers (CLB) | Great Lakes | Scioto Municipal Stadium, 32,000: an even concrete bowl on the river flats, with the downtown skyline past center field; a row of old-style lit arches stands over the main gate | Zanesville Y-Bridgers | Chillicothe Majestics | Marietta Sternwheelers |
+| 1974 | Hagåtña Coconut Crabs (HAG) | Oceania | Paseo Field, 24,000: on the Paseo beside the bay, with steady trade winds and warm showers that pass in minutes; the outfield fence is covered in painted billboards | Dededo Fruit Bats | Garapan Flame Trees | Koror Canoemen |
 
 ## The 1969 realignment
 

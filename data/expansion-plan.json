@@ -5892,7 +5892,30 @@
       "ZAN",
       "CHL",
       "MRT"
-     ]
+     ],
+     "firstPark": {
+      "park": "Scioto Municipal Stadium",
+      "capacity": 32000,
+      "lines": [
+       330,
+       365,
+       385,
+       405,
+       385,
+       365,
+       330
+      ],
+      "walls": [
+       10,
+       10,
+       10,
+       12,
+       10,
+       10,
+       10
+      ],
+      "quirk": "an even concrete bowl on the river flats, with the downtown skyline past center field; a row of old-style lit arches stands over the main gate"
+     }
     },
     {
      "city": "Hagåtña",
@@ -5937,7 +5960,30 @@
       "DED",
       "GRP",
       "KRR"
-     ]
+     ],
+     "firstPark": {
+      "park": "Paseo Field",
+      "capacity": 24000,
+      "lines": [
+       325,
+       355,
+       375,
+       400,
+       375,
+       355,
+       325
+      ],
+      "walls": [
+       8,
+       8,
+       8,
+       8,
+       8,
+       8,
+       8
+      ],
+      "quirk": "on the Paseo beside the bay, with steady trade winds and warm showers that pass in minutes; the outfield fence is covered in painted billboards"
+     }
     }
    ]
   },
