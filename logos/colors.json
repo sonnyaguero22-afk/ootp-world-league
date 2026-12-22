@@ -4057,5 +4057,32 @@
  "allstar_1977.png": [
   "#2F6B4F",
   "#C8322B"
+ ],
+ "athens_olympians_1978.png": [
+  "#CC202A",
+  "#203468",
+  "#FFFFFF"
+ ],
+ "rome_gladiators_1978.png": [
+  "#791730",
+  "#A1A9AD",
+  "#FFFFFF"
+ ],
+ "bordeaux_vignerons_1978.png": [
+  "#8A1538",
+  "#C5A253",
+  "#FFFFFF",
+  "#000000"
+ ],
+ "yokohama_baystars_1978.png": [
+  "#560F73",
+  "#FFC001",
+  "#FFFFFF"
+ ],
+ "calcutta_royal_bengals_1978.png": [
+  "#E8792A",
+  "#0F4D3A",
+  "#FFFFFF",
+  "#171775"
  ]
 }
