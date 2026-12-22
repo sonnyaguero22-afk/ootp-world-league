@@ -7126,7 +7126,65 @@
      "divFrom1969": 7,
      "park": "municipal stadium",
      "note": "Curaçao, a cradle of big-league talent; Netherlands Antilles until 2010",
-     "added": "240-club plan"
+     "added": "240-club plan",
+     "abbr": "WLM",
+     "logo": "willemstad_flamingos.png",
+     "colors": [
+      "#EE6C8A",
+      "#0B7A8C",
+      "#FFFFFF",
+      "#EE6C8A"
+     ],
+     "ootp": {
+      "nation": 231,
+      "cityId": 87084
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Oranjestad",
+       "nick": "Aloe Growers"
+      },
+      {
+       "level": "AA",
+       "city": "Kralendijk",
+       "nick": "Salt Rakers"
+      },
+      {
+       "level": "A",
+       "city": "Barber",
+       "nick": "Harvest Dancers"
+      }
+     ],
+     "farmAbbr": [
+      "ORJ",
+      "KDK",
+      "BRB"
+     ],
+     "firstPark": {
+      "park": "Stadion Otrobanda",
+      "capacity": 23000,
+      "lines": [
+       330,
+       366,
+       386,
+       396,
+       374,
+       350,
+       318
+      ],
+      "walls": [
+       10,
+       10,
+       8,
+       8,
+       8,
+       8,
+       8
+      ],
+      "quirk": "in Otrobanda, across the floating Queen Emma Bridge from the old town; rain is rare and the infield is baked hard, and the trade wind from the east blows across the field toward left almost every day",
+      "rule": "An iguana sunning itself on the warning track is part of the field. A ball that glances off one stays in play, and nobody may move it but the groundskeeper."
+     }
     },
     {
      "city": "Moscow",
@@ -7137,7 +7195,65 @@
      "divFrom1969": 2,
      "park": "municipal stadium",
      "note": "the Soviets take up baseball for the Olympics; Russia from 1992",
-     "added": "240-club plan"
+     "added": "240-club plan",
+     "abbr": "MOS",
+     "logo": "moscow_cosmonauts.png",
+     "colors": [
+      "#F2641E",
+      "#1B1E3C",
+      "#FFFFFF",
+      "#F2641E"
+     ],
+     "ootp": {
+      "nation": 156,
+      "cityId": 51979
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Tula",
+       "nick": "Samovar Makers"
+      },
+      {
+       "level": "AA",
+       "city": "Ivanovo",
+       "nick": "Calico Printers"
+      },
+      {
+       "level": "A",
+       "city": "Kaluga",
+       "nick": "Rocket Dreamers"
+      }
+     ],
+     "farmAbbr": [
+      "TUA",
+      "IVA",
+      "KLG"
+     ],
+     "firstPark": {
+      "park": "Stadion Ostankino",
+      "capacity": 38000,
+      "lines": [
+       328,
+       367,
+       389,
+       400,
+       389,
+       367,
+       328
+      ],
+      "walls": [
+       10,
+       10,
+       10,
+       10,
+       10,
+       10,
+       10
+      ],
+      "quirk": "beside the Exhibition of Achievements of the National Economy, an even bowl measured out in metres, 100 down the lines; the titanium rocket of the space monument climbs past left field and the Ostankino television tower stands behind right",
+      "rule": "A fly ball lost in the glare off the titanium rocket is scored a hit, never an error."
+     }
     }
    ]
   },
@@ -7152,7 +7268,65 @@
      "sub": 0,
      "div": 0,
      "divFrom1969": 0,
-     "park": "modern ballpark"
+     "park": "modern ballpark",
+     "abbr": "OTT",
+     "logo": "ottawa_lynx.png",
+     "colors": [
+      "#58A08A",
+      "#4A3B32",
+      "#FFFFFF",
+      "#58A08A"
+     ],
+     "ootp": {
+      "nation": 36,
+      "cityId": 57981
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Gatineau",
+       "nick": "Draveurs"
+      },
+      {
+       "level": "AA",
+       "city": "Cornwall",
+       "nick": "Stickmakers"
+      },
+      {
+       "level": "A",
+       "city": "Brockville",
+       "nick": "Tunnellers"
+      }
+     ],
+     "farmAbbr": [
+      "GTN",
+      "CWL",
+      "BKV"
+     ],
+     "firstPark": {
+      "park": "LeBreton Flats Park",
+      "capacity": 32000,
+      "lines": [
+       325,
+       372,
+       384,
+       404,
+       378,
+       354,
+       320
+      ],
+      "walls": [
+       8,
+       12,
+       12,
+       8,
+       8,
+       8,
+       8
+      ],
+      "quirk": "on LeBreton Flats west of Parliament Hill, a neighbourhood cleared in the 1960s and left empty ever since; the open aqueduct of the 1874 stone waterworks runs past the park, and a limestone wall fills left-center",
+      "rule": "The batting order is handed in in English and in French. If the two do not agree, the one the umpire read out first stands."
+     }
     },
     {
      "city": "Budapest",
@@ -7162,7 +7336,65 @@
      "div": 3,
      "divFrom1969": 3,
      "park": "modern ballpark",
-     "note": "after the Iron Curtain falls"
+     "note": "after the Iron Curtain falls",
+     "abbr": "BUD",
+     "logo": "budapest_hussars.png",
+     "colors": [
+      "#2C6E49",
+      "#E3B23C",
+      "#FFFFFF",
+      "#2C6E49"
+     ],
+     "ootp": {
+      "nation": 88,
+      "cityId": 12217
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Szeged",
+       "nick": "Paprika Millers"
+      },
+      {
+       "level": "AA",
+       "city": "Pécs",
+       "nick": "Tile Glazers"
+      },
+      {
+       "level": "A",
+       "city": "Eger",
+       "nick": "Bull's Bloods"
+      }
+     ],
+     "farmAbbr": [
+      "SZG",
+      "PCS",
+      "EGR"
+     ],
+     "firstPark": {
+      "park": "Népligeti Stadion",
+      "capacity": 34000,
+      "lines": [
+       332,
+       364,
+       388,
+       406,
+       382,
+       368,
+       326
+      ],
+      "walls": [
+       7,
+       7,
+       9,
+       9,
+       9,
+       7,
+       7
+      ],
+      "quirk": "in the Népliget, the People's Park, inside the old road circuit where the first Hungarian Grand Prix was run in 1936 and cars raced until 1972; the dome of the planetarium shows over the trees",
+      "rule": "A length of the old racing kerb still lies in foul ground beyond third base. A ball that jumps off it is live, whichever way it goes."
+     }
     }
    ]
   },
