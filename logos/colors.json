@@ -4573,5 +4573,30 @@
   "#C8102E",
   "#0E5A3C",
   "#F0D48A"
+ ],
+ "monterrey_sultanes_alt_1985.png": [
+  "#155918",
+  "#FFC001"
+ ],
+ "milan_vipers_alt_1985.png": [
+  "#111111",
+  "#D8C18D",
+  "#FFFFFF",
+  "#C8102E"
+ ],
+ "cairo_pharohs_alt_1985.png": [
+  "#F37A03",
+  "#1F3A8A",
+  "#FFFFFF"
+ ],
+ "chicago_whales_alt_1985.png": [
+  "#12457A",
+  "#C8102E",
+  "#FFFFFF"
+ ],
+ "bordeaux_vignerons_alt_1985.png": [
+  "#8A1538",
+  "#C5A253",
+  "#FFFFFF"
  ]
 }
