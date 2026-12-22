@@ -209,6 +209,8 @@ Generated from `data/expansion-plan.json` by `node expansion.js` (edit the JSON,
 | 1984 | Chengdu Pandas (CTU) | East Asia | Jinjiang Stadium, 32,000: beside the Jin River, the Brocade River; bamboo chairs and tea by the pot down the left field line, as in the city's teahouses, and a low grey sky most of the season | Zigong Dinosaurs | Yibin Bamboo Cutters | Leshan Helmsmen |
 | 1985 | Birmingham Barons (BHM) | Heartland | Sloss Field, 30,000: beside the old Sloss blast furnaces, cold since 1971 and now a museum; the stacks stand over the left field bleachers | Huntsville Rocketeers | Tuscaloosa Druids | Gadsden Tire Builders |
 | 1985 | Bucharest Haiduks (BUC) | Mediterranean | Stadionul Obor, 34,000: by the old Obor market in the east of the city; a plain, even concrete bowl with little lighting, as power is rationed, so most games are played by day | Constanta Lighthouse Keepers | Ploiesti Refiners | Sibiu Shepherds |
+| 1988 | Asunción Guaraníes (ANC) | Southern Cone | Estadio Sajonia, 31,000: in the Sajonia quarter near the bay of Asunción, with red earth for an infield and lapacho trees behind right field that turn pink in the cool months | Encarnación Harpists | Concepción Yerbateros | Villarrica Guitarists |
+| 1988 | Colombo Cobras (CMB) | Indian Ocean | Galle Face Ground, 33,000: at the end of the long green on the Indian Ocean; the sea wind blows in from right field, and the screen there keeps the ball off the promenade | Kandy Temple Drummers | Galle Stilt Fishermen | Ratnapura Gem Cutters |
 
 ## The 1969 realignment
 

@@ -6986,7 +6986,64 @@
      "sub": 0,
      "div": 9,
      "divFrom1969": 9,
-     "park": "municipal stadium"
+     "park": "municipal stadium",
+     "abbr": "ANC",
+     "logo": "asuncion_guaranies.png",
+     "colors": [
+      "#A63A1E",
+      "#F2E6CF",
+      "#FFFFFF",
+      "#A63A1E"
+     ],
+     "ootp": {
+      "nation": 147,
+      "cityId": 4587
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Encarnación",
+       "nick": "Harpists"
+      },
+      {
+       "level": "AA",
+       "city": "Concepción",
+       "nick": "Yerbateros"
+      },
+      {
+       "level": "A",
+       "city": "Villarrica",
+       "nick": "Guitarists"
+      }
+     ],
+     "farmAbbr": [
+      "ENC",
+      "CNP",
+      "VRR"
+     ],
+     "firstPark": {
+      "park": "Estadio Sajonia",
+      "capacity": 31000,
+      "lines": [
+       330,
+       370,
+       392,
+       408,
+       388,
+       362,
+       325
+      ],
+      "walls": [
+       9,
+       9,
+       9,
+       9,
+       9,
+       9,
+       9
+      ],
+      "quirk": "in the Sajonia quarter near the bay of Asunción, with red earth for an infield and lapacho trees behind right field that turn pink in the cool months"
+     }
     },
     {
      "city": "Colombo",
@@ -6995,7 +7052,64 @@
      "sub": 1,
      "div": 8,
      "divFrom1969": 8,
-     "park": "municipal stadium"
+     "park": "municipal stadium",
+     "abbr": "CMB",
+     "logo": "colombo_cobras.png",
+     "colors": [
+      "#5E7A1F",
+      "#F2B632",
+      "#FFFFFF",
+      "#5E7A1F"
+     ],
+     "ootp": {
+      "nation": 179,
+      "cityId": 14512
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Kandy",
+       "nick": "Temple Drummers"
+      },
+      {
+       "level": "AA",
+       "city": "Galle",
+       "nick": "Stilt Fishermen"
+      },
+      {
+       "level": "A",
+       "city": "Ratnapura",
+       "nick": "Gem Cutters"
+      }
+     ],
+     "farmAbbr": [
+      "KDY",
+      "GLL",
+      "RAT"
+     ],
+     "firstPark": {
+      "park": "Galle Face Ground",
+      "capacity": 33000,
+      "lines": [
+       322,
+       362,
+       385,
+       398,
+       380,
+       358,
+       318
+      ],
+      "walls": [
+       8,
+       8,
+       8,
+       8,
+       8,
+       12,
+       12
+      ],
+      "quirk": "at the end of the long green on the Indian Ocean; the sea wind blows in from right field, and the screen there keeps the ball off the promenade"
+     }
     }
    ]
   },
