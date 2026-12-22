@@ -4662,5 +4662,28 @@
   "#2F5D7C",
   "#E58A2B",
   "#FFFFFF"
+ ],
+ "singapore_merlions_1985.png": [
+  "#560F73",
+  "#111111",
+  "#F2B632",
+  "#FFFFFF"
+ ],
+ "manila_typhoons_1985.png": [
+  "#32939C",
+  "#1E1E9E",
+  "#FFFFFF"
+ ],
+ "perth_heat_1985.png": [
+  "#E41E2D",
+  "#E6E6E6",
+  "#141416",
+  "#F7941D"
+ ],
+ "allstar_1985.png": [
+  "#F6C21C",
+  "#2E6B3A",
+  "#FFFFFF",
+  "#B3202C"
  ]
 }
