@@ -4620,5 +4620,21 @@
   "#CE1126",
   "#FFFFFF",
   "#E9A820"
+ ],
+ "washington_nationals_1985.png": [
+  "#AB0003",
+  "#11225B"
+ ],
+ "oklahoma_city_comets_1985.png": [
+  "#005DAA",
+  "#89D1F4"
+ ],
+ "san_diego_padres_1985.png": [
+  "#2F241D",
+  "#FFC425"
+ ],
+ "vienna_emperors_1985.png": [
+  "#203468",
+  "#FFE300"
  ]
 }
