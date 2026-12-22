@@ -4822,5 +4822,30 @@
   "#8E9AA6",
   "#FECC00",
   "#F4ECD8"
+ ],
+ "cape_town_penguins_alt_1987.png": [
+  "#EE9C21",
+  "#111111"
+ ],
+ "zurich_gnomes_alt_1987.png": [
+  "#FFD700",
+  "#111111"
+ ],
+ "paris_musketeers_alt_1987.png": [
+  "#13285E",
+  "#C8102E"
+ ],
+ "naples_vesuvians_alt_1987.png": [
+  "#1E1E9E",
+  "#F37A03"
+ ],
+ "riyadh_stallions_alt_1987.png": [
+  "#111111",
+  "#D8C18D"
+ ],
+ "karachi_kings_alt_1987.png": [
+  "#0E4C6D",
+  "#E8B23A",
+  "#FFFFFF"
  ]
 }
