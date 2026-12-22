@@ -4710,5 +4710,26 @@
   "#002E5F",
   "#D5B079",
   "#FFFFFF"
+ ],
+ "barranquilla_caimanes_1986.png": [
+  "#008253",
+  "#FFFFFF",
+  "#F2B632"
+ ],
+ "lisbon_caravels_1986.png": [
+  "#00613A",
+  "#D21034",
+  "#F2C230"
+ ],
+ "nagoya_shachi_1986.png": [
+  "#1F6F5C",
+  "#D9A520",
+  "#FFFFFF"
+ ],
+ "allstar_1986.png": [
+  "#C8713A",
+  "#1F4E8C",
+  "#F6EBD3",
+  "#F2B632"
  ]
 }
