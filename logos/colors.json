@@ -4269,5 +4269,30 @@
   "#B5121B",
   "#0B6B3A",
   "#F39A1E"
+ ],
+ "copenhagen_vikings_1980.png": [
+  "#B5121B",
+  "#1B2A49"
+ ],
+ "leopoldville_leopards_1980.png": [
+  "#007A5E",
+  "#F7D618"
+ ],
+ "boise_spuds_1980.png": [
+  "#6B4226",
+  "#F2C14E"
+ ],
+ "montreal_expos_alt_1980.png": [
+  "#003087",
+  "#E4002B"
+ ],
+ "rome_eagles_alt_1980.png": [
+  "#3B2A6E",
+  "#D4AF37"
+ ],
+ "phoenix_firebirds_alt_1980.png": [
+  "#B33A1E",
+  "#F0B323",
+  "#008249"
  ]
 }
