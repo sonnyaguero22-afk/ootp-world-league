@@ -373,31 +373,38 @@
   "Shibaura Kyujo": "When a barge docks, the reclaimed ground shakes. A ball that moves on its own because of it is in play, and the runners may go."
  },
  "576": {
-  "Kavanaugh Field": "When the cicadas are too loud for the umpire to be heard, he gives every call by hand, and the hand is final."
+  "Kavanaugh Field": "When the cicadas are too loud for the umpire to be heard, he gives every call by hand, and the hand is final.",
+  "Arkansas River Stadium": "A ball that carries onto the river bridge beyond right is a home run; one that strikes the bridge and drops back inside the fence is still a home run."
  },
  "577": {
   "Parc Lescure": "A ball that stays in a plane tree along the left wall is a double. Leaves on the line in autumn are brushed before each pitch."
  },
  "584": {
-  "La Brea Park": "A ball that rolls into the tar seep past the right-field line is dead and gone. Fair balls that reach it are doubles."
+  "La Brea Park": "A ball that rolls into the tar seep past the right-field line is dead and gone. Fair balls that reach it are doubles.",
+  "Cahuenga Stadium": "A ball that rolls under the canyon gate in left is a double, and the gatekeeper may not kick it back."
  },
  "585": {
   "Mile End Park": "The loading doors of the warehouse form part of the right-field wall. Open or shut, a ball that goes in is a double."
  },
  "592": {
-  "Parque del Vedado": "When the sea comes over the Malecón, salt water in the outfield is in play up to the fielder's ankles."
+  "Parque del Vedado": "When the sea comes over the Malecón, salt water in the outfield is in play up to the fielder's ankles.",
+  "Estadio Ribera del Almendares": "A ball fouled into the Almendares is dead, and the boys in the rowboats may keep it."
  },
  "593": {
-  "Campo Flaminio": "An umbrella pine shades the bullpen in right, and a ball that lands on top of it stays a home run even if it rolls off."
+  "Campo Flaminio": "An umbrella pine shades the bullpen in right, and a ball that lands on top of it stays a home run even if it rolls off.",
+  "Stadio dell'EUR": "A ball that strikes the marble colonnade above the center-field fence is a home run, wherever it comes down."
  },
  "604": {
-  "Ashley River Park": "Marsh birds on the outfield are in play. The umpire calls time only for an alligator."
+  "Ashley River Park": "Marsh birds on the outfield are in play. The umpire calls time only for an alligator.",
+  "Charleston Harbor Stadium": "When a ship's horn sounds in the pitcher's motion the pitch stands; only the umpire may call time for the harbor."
  },
  "605": {
-  "Topcider Park": "Fans may walk their horses along the ridge behind center, but must dismount when a runner is on third."
+  "Topcider Park": "Fans may walk their horses along the ridge behind center, but must dismount when a runner is on third.",
+  "Stadion Novi Beograd": "A ball that lodges between the concrete ribs over the outfield wall is a double."
  },
  "612": {
-  "Campo de Ñuñoa": "In a small earthquake play goes on. In a large one, the runners return to their bases when the ground stops."
+  "Campo de Ñuñoa": "In a small earthquake play goes on. In a large one, the runners return to their bases when the ground stops.",
+  "Estadio Cordillera": "If an earth tremor stops play, any ball in flight is dead and the pitch is thrown again."
  },
  "613": {
   "Campo de Vallecas": "Tile dust from the kilns marks the top of the left-field wall red. A ball that comes back with red on it was a home run."
@@ -406,19 +413,29 @@
   "Willamette Heights Park": "Between the first-base line and the hill the grass stays wet until June, and a ball that stops dead in it is in play."
  },
  "621": {
-  "Birchgrove Ground": "A ferry that sounds its horn during a pitch does not void it."
+  "Birchgrove Ground": "A ferry that sounds its horn during a pitch does not void it.",
+  "Homebush Stadium": "A magpie that swoops a fielder is part of the field, and the ball stays in play."
  },
  "628": {
   "Parque Nombre de Dios": "A burro on the outfield is part of the field until its owner is found. A ball that hits one is in play."
  },
  "629": {
-  "Poller Wiesen": "The flood mark painted on the right-field fence is the top of the wall. A ball off the boards above it is a home run."
+  "Poller Wiesen": "The flood mark painted on the right-field fence is the top of the wall. A ball off the boards above it is a home run.",
+  "Rheinstadion Köln": "In river fog the umpire shall hit a ball to center himself; if he cannot see it caught, the game waits."
  },
  "636": {
-  "Ironbound Park": "A ball that goes over the fence and lands on a moving train is a home run, and so is one that the fireman throws back."
+  "Ironbound Park": "A ball that goes over the fence and lands on a moving train is a home run, and so is one that the fireman throws back.",
+  "Newark Meadows Stadium": "A ball that goes through the tall reeds under the left-field fence is a double, unless the outfielder brings it out in his glove."
  },
  "637": {
-  "Tianqiao Field": "The yellow dust from the Gobi may hide the fences. While it does, a ball out of sight is a double."
+  "Tianqiao Field": "The yellow dust from the Gobi may hide the fences. While it does, a ball out of sight is a double.",
+  "Capital Stadium": "A kite that comes down on the field is cleared between batters; a ball that touches its string stays in play."
+ },
+ "645": {
+  "Salt Lake Stadium": "When the outfield stands in water, a ball that stops dead in a puddle is in play, and the runner may take what he can."
+ },
+ "661": {
+  "Estadio Distrital de Bogotá": "When a cloud comes down over the field, a fly ball that no umpire sees land is a double."
  },
  "_how": "One ground rule for each ballpark, written from its own setting (Sonny, December 2026: keep the parks unique). Keyed by OOTP team id, then by the ballpark's name; shown on its page. Site lore only: OOTP has no ground rules. Write one for every new park when it opens, never the same one twice."
 }

@@ -8,10 +8,11 @@
 const fs = require('fs');
 const path = require('path');
 const read = f => JSON.parse(fs.readFileSync(path.join(__dirname, 'data', f), 'utf8'));
-const plan = read('stadium-plan.json');
 const sbl = require('./sbl-data').load(), { teams, seasons } = sbl;
 const last = Math.max(...Object.keys(seasons).map(Number));
 require('./rebrand-seed')(teams, seasons, last); // new clubs get a logo schedule of their own
+if (require('./stadium-seed')(sbl, last)) { require('./stadiums'); process.exitCode = 0; } // and a ballpark plan, with STADIUMS.md to match
+const plan = read('stadium-plan.json');
 const rebrands = read('rebrands.json');
 const renames = read('renames.json');
 const halls = require('./hof')(sbl).teams;
@@ -97,6 +98,11 @@ fs.mkdirSync(path.join(__dirname, 'autopilot'), { recursive: true });
 fs.writeFileSync(path.join(__dirname, 'autopilot', 'offseason.json'),
   '{\n"_how": "Changes to make in OOTP in the offseason BEFORE each season (written by offseason.js; do not edit by hand). allstar: set this club as the All-Star Game location. names: give the club whose logo file is logoFile this city, nickname and (if listed) abbreviation. parks: set the club\'s ballpark name and capacity. logos: copy the file over the club\'s logo in the save (drawn: false means it is not drawn yet; skip it and note it). legends: the club Hall of Famers whose plaques and statues move to a new park (site lore from hof.js; nothing to enter in OOTP). era (only when the league has drifted from real MLB two seasons running): multiply the SBL home run or strikeout modifier in the league setup by multiplyModifierBy; with no era entry, leave the modifiers alone.",\n'
   + Object.entries(sorted).map(([y, s]) => `${JSON.stringify(y)}: ${JSON.stringify(s)}`).join(',\n') + '\n}\n');
+
+// New ballparks opening within three seasons that still carry a stand-in name, setting or no ground rule of their own.
+const rules = read('ground-rules.json');
+const drafts = Object.entries(plan).filter(([id]) => teams[id]).flatMap(([id, p]) => p.events.filter(e => e.type === 'New ballpark' && e.year > last && e.year <= last + 3 && (e.dims?.draft || !rules[id]?.[e.park])).map(e => `${e.year} ${club(id)} (${e.park})`)).sort();
+if (drafts.length) console.log(`${process.env.GITHUB_ACTIONS ? '::warning::' : ''}New ballparks still needing a name, setting or ground rule of their own: ${drafts.join(', ')}`);
 
 // Every All-Star Game gets its own logo once its host is known: list the ones still to draw (Sonny, December 2026, after
 // 1900 to 1903 slipped by).
