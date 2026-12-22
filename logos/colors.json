@@ -3841,5 +3841,25 @@
  "div_southeast_asia_1969.png": [
   "#4A2A6B",
   "#D4AF37"
+ ],
+ "los_angeles_dodgers_alt_1976.png": [
+  "#005A9C",
+  "#FFFFFF"
+ ],
+ "barcelona_blaugrana_alt_1976.png": [
+  "#F37A03",
+  "#171775"
+ ],
+ "berlin_bears_alt_1976.png": [
+  "#7DC3D9",
+  "#091F40"
+ ],
+ "adelaide_magpies_alt_1976.png": [
+  "#111111",
+  "#1FA6A0"
+ ],
+ "london_ravens_alt_1976.png": [
+  "#111111",
+  "#C8102E"
  ]
 }
