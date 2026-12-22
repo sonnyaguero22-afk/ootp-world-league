@@ -1,5 +1,5 @@
-// 1990: Bogotá, Delhi, Medellín, Stockholm and Savannah redrawn: a split fruit, a peacock's train, an axe that is a
-// letter, a king's head on a crest and the mouth of a gun. Each has an outline of its own; `data-edge` marks what the
+// 1990: Bogotá, Delhi, Medellín, Stockholm and Savannah redrawn: a split fruit, a peacock's train, an axe behind
+// its club's name, a king's head on a crest and the mouth of a gun. Each has an outline of its own; `data-edge` marks what the
 // renderer trims to.
 module.exports = () => {
   const out = {};
@@ -75,26 +75,28 @@ module.exports = () => {
         + text(250, 429, 84, K, HI, RAJA, ' font-weight="bold"' + halo(K, 12)) + text(250, 429, 84, OL, HI, RAJA, ' font-weight="bold"')
         + both(at(112, 394, 0, 1, p('M0,-20 L11,0 L0,20 L-11,0 Z', O, 4, K) + p('M0,-14 L-7,0 L0,14 Z', OH))); } };
 
-  // ---------- Medellín: the axe is the P ----------
+  // ---------- Medellín: the settler's axe ----------
   out['medellin_paisas_1990.png'] = { colors: ['#006633', '#FFD100'],
-    about: 'The first letter is an axe, the tool the Paisas cleared their mountains with. The words of Antioquia\'s anthem, from a poem of 1868 by Epifanio Mejía, call it an inheritance from the elders, and the settler in Horizontes, the painting that Francisco Antonio Cano made in 1913 for a hundred years of Antioquia\'s independence, holds one while he looks at the land ahead. The green and the yellow stay, and the flowers of the first badge are gone. In 1990 Medellín was at war. Pablo Escobar\'s cartel was fighting the state and paying for the murder of policemen, and car bombs went off in the streets. It was not yet the worst: in 1991 the city counted 6,349 murders.',
+    about: 'An axe, the tool the Paisas cleared their mountains with, stands behind their name. The words of Antioquia\'s anthem, from a poem of 1868 by Epifanio Mejía, call it an inheritance from the elders, and the settler in Horizontes, the painting that Francisco Antonio Cano made in 1913 for a hundred years of Antioquia\'s independence, holds one while he looks at the land ahead. The green and the yellow stay, and the flowers of the first badge are gone. In 1990 Medellín was at war. Pablo Escobar\'s cartel was fighting the state and paying for the murder of policemen, and car bombs went off in the streets. It was not yet the worst: in 1991 the city counted 6,349 murders.',
     svg: () => { const G = '#006633', GD = '#00411F', GL = '#2C9A5C', GH = '#8AD3A0', Y = '#FFD100', YD = '#D99A00', YL = '#FFEB85', K = '#04200F', W = '#FFFFFF', S = '#DCE6E4', SD = '#8FA3A0', WD = '#9A5A24', WDD = '#6A3812', WL = '#D08C46', WH = '#F0BE7C', FN = "'Gill Sans Ultra Bold', Impact, sans-serif";
       const HAFT = 'M74,20 C92,10 118,10 134,20 C130,90 128,160 134,230 C140,300 142,350 156,402 C160,424 150,436 128,438 L74,438 C56,436 50,420 58,402 C70,350 74,300 74,230 C76,160 76,90 74,20 Z';
       const HEAD = 'M28,62 C50,56 150,58 182,58 C260,56 326,40 392,8 C446,66 456,196 408,272 C352,222 270,184 182,176 C150,176 50,178 28,172 C22,140 22,94 28,62 Z';
       const EDGE = 'M392,8 C446,66 456,196 408,272 C396,262 380,250 362,239 C392,176 390,86 350,28 C364,22 378,15 392,8 Z';
       const HOLLOW = 'M196,82 C256,80 306,66 344,48 C374,100 376,168 354,218 C304,190 250,168 196,156 C186,132 186,106 196,82 Z';
-      const PLATE = 'M44,436 H470 L490,464 L470,492 H44 L24,464 Z';
-      const word = (c, x = '', dy = 0) => text(326, 410 + dy, 148, c, FN, 'AISAS', fit(330) + x);
-      const all = (c, w) => p(HAFT, c, w, c) + p(HEAD, c, w, c) + p(PLATE, c, w, c) + word(c, halo(c, w + 4)) + p('M140,330 H468 V450 H140 Z', c);
-      return box(-8, -14, 530, 528) + all(K, 36) + all(W, 23)
-        + p(HAFT, WD, 10, K) + clip('md90h', HAFT, p('M112,0 C108,150 112,280 134,450 H170 V0 Z', WDD) + p('M82,14 C86,150 84,280 72,440 H86 C98,300 98,150 96,14 Z', WL) + p('M84,190 C84,280 80,340 72,400 C84,350 92,280 91,190 Z', WH) + ln('M106,180 C106,260 108,320 116,430 M120,190 C122,280 128,340 142,410 M100,300 C98,350 98,390 100,436', K, 3))
+      const PLATE = 'M72,420 H428 L446,443 L428,466 H72 L54,443 Z';
+      const word = (c, x = '', dy = 0) => text(250, 402 + dy, 140, c, FN, 'PAISAS', fit(452) + x);
+      // the axe leans, so that the handle comes out under the middle of the name
+      const lean = q => `<g transform="translate(124 212) rotate(-22) translate(-104 -118)">${q}</g>`;
+      const all = (c, w) => lean(p(HAFT, c, w, c) + p(HEAD, c, w, c)) + p(PLATE, c, w, c) + word(c, halo(c, w + 4)) + p('M60,330 H440 V440 H60 Z', c);
+      return box(-10, -20, 520, 552) + all(K, 36) + all(W, 23)
+        + lean(p(HAFT, WD, 10, K) + clip('md90h', HAFT, p('M112,0 C108,150 112,280 134,450 H170 V0 Z', WDD) + p('M82,14 C86,150 84,280 72,440 H86 C98,300 98,150 96,14 Z', WL) + p('M84,190 C84,280 80,340 72,400 C84,350 92,280 91,190 Z', WH) + ln('M106,180 C106,260 108,320 116,430 M120,190 C122,280 128,340 142,410 M100,300 C98,350 98,390 100,436', K, 3))
         // the head
         + p(HEAD, G, 11, K) + clip('md90x', HEAD, p('M20,120 C120,124 250,130 440,280 L380,300 L20,190 Z', GD) + p('M20,66 C120,62 240,66 350,24 L356,34 C250,78 120,74 20,78 Z', GH) + p(HOLLOW, GD, 5, K) + p('M202,146 C256,158 304,178 350,204 C362,172 364,140 358,112 C310,130 256,136 194,134 Z', GL) + p('M202,90 C256,88 306,74 340,58 L344,66 C306,84 256,96 201,98 Z', '#022A14')
           + ln('M66,58 V178 M146,56 V178', K, 5) + p('M71,66 H140 V84 H71 Z', GL)
           + p(EDGE, S, 6, K) + p('M400,30 C440,90 444,190 408,258 L398,250 C424,190 422,100 388,24 Z', W) + p('M352,34 C392,96 392,176 366,238 L372,240 C400,180 402,96 362,30 Z', SD)) + ln(HEAD, K, 6)
-        + dot(106, 118, 13, YD, 5, K) + dot(103, 115, 5, YL)
-        + word(K, halo(K, 19), 6) + word(K, halo(K, 19)) + word(Y) + '<clipPath id="md90w"><rect x="140" y="250" width="380" height="102"/></clipPath><g clip-path="url(#md90w)">' + word(YL) + '</g>'
-        + p(PLATE, G, 9, K) + p('M50,443 H464 L470,452 H42 Z', GL) + p('M38,476 H476 L464,486 H50 Z', GD) + text(257, 479, 40, W, "'Gill Sans MT', sans-serif", 'MEDELL&#205;N', ' font-weight="bold"' + fit(320)); } };
+        + dot(106, 118, 13, YD, 5, K) + dot(103, 115, 5, YL))
+        + p('M50,312 H450 V422 H50 Z', K) + word(K, halo(K, 19), 6) + word(K, halo(K, 19)) + word(Y) + '<clipPath id="md90w"><rect x="0" y="250" width="500" height="98"/></clipPath><g clip-path="url(#md90w)">' + word(YL) + '</g>'
+        + p(PLATE, G, 9, K) + p('M76,426 H424 L429,433 H71 Z', GL) + p('M67,453 H433 L426,461 H74 Z', GD) + text(250, 456, 34, W, "'Gill Sans MT', sans-serif", 'MEDELL&#205;N', ' font-weight="bold"' + fit(272)); } };
 
   // ---------- Stockholm: Saint Erik's head on a club crest ----------
   out['stockholm_crowns_1990.png'] = { colors: ['#006AA7', '#FECC00', '#FFFFFF'],
