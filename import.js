@@ -26,18 +26,28 @@ function parseLine(line) {
   out.push(cur);
   return out;
 }
+// Read a piece at a time: a file over 512 MB is too long for one string in Node (the career fielding table, from the 1976 dump).
 function read(name, keep) {
   const file = path.join(SRC, name + '.csv');
   if (!fs.existsSync(file)) { console.warn(`missing ${name}.csv`); return []; }
-  const lines = fs.readFileSync(file, 'utf8').replace(/^﻿/, '').split(/\r?\n/);
-  const head = parseLine(lines[0]);
-  const rows = [];
-  for (let i = 1; i < lines.length; i++) {
-    if (!lines[i]) continue;
-    const v = parseLine(lines[i]), r = {};
+  const rows = [], buf = Buffer.allocUnsafe(1 << 24), dec = new (require('string_decoder').StringDecoder)('utf8');
+  let head = null, rest = '';
+  const take = line => {
+    if (line.endsWith('\r')) line = line.slice(0, -1);
+    if (!head) { head = parseLine(line.replace(/^\uFEFF/, '')); return; }
+    if (!line) return;
+    const v = parseLine(line), r = {};
     head.forEach((h, j) => { r[h] = v[j]; });
     if (!keep || keep(r)) rows.push(r);
+  };
+  const fd = fs.openSync(file, 'r');
+  for (let got; (got = fs.readSync(fd, buf, 0, buf.length, null)) > 0;) {
+    const lines = (rest + dec.write(buf.subarray(0, got))).split('\n');
+    rest = lines.pop();
+    lines.forEach(take);
   }
+  fs.closeSync(fd);
+  take(rest + dec.end());
   return rows;
 }
 const n = x => { const v = +x; return Number.isFinite(v) ? v : 0; };
