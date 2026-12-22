@@ -35,79 +35,62 @@ module.exports = ({ star, baseball, SERIF, SANS }) => {
         + pc('M6,344 H494 V430 H6 Z', N, 13) + t('CLASSIQUE MONDIALE DE BASEBALL', 250, 379, 24, W, 446, { sans: true }) + t('WORLD BASEBALL CLASSIC', 250, 414, 28, Y, 446, { sans: true })
         + pc('M170,430 H330 V484 H170 Z', C, 12) + t('1968', 250, 472, 42, N, 124, { sans: true }); } };
 
-  // ---------- the crests ----------
+  // ---------- the crests: real national-team badges (Sonny, December 2026): the country's own emblem in a crest of its own
+  // shape, the name small and part of the badge, no banner across the middle and no baseball stuck on ----------
   out['wbc_usa_1961.png'] = { colors: ['#22335F', '#B22234'],
-    about: 'Hawaii\'s star made fifty on July 4, 1960, and the flag has not changed since. The crest is a Mercury capsule, the one-man spacecraft that carried Alan Shepard into space in May 1961 and John Glenn around the Earth in February 1962. One big star rides on its cone and the stripes run around its heat shield.',
-    svg: () => { const B = '#22335F', Rd = '#B22234', S = '#C6CCD2', D = '#7C868F';
-      const P = 'M206,104 H294 L416,372 H84 Z';
-      const shield = 'M58,372 H442 C436,424 360,474 250,474 C140,474 64,424 58,372 Z';
-      return pc('M226,20 H274 V46 H226 Z', S, 10) + pc('M196,46 H304 L298,104 H202 Z', S, 12) + `<path d="M222,58 V94 M250,58 V94 M278,58 V94" stroke="${D}" stroke-width="7"/>`
-        + clip('us61', P, R(0, 90, 500, 300, B) + `<path d="M0,170 H500 M0,304 H500" stroke="${S}" stroke-width="4"/>`) + baseball(250, 138, 25, K) + star(250, 244, 62, W)
-        + clip('us61b', shield, Array.from({ length: 13 }, (_, i) => R(58 + i * 29.6, 372, 30, 110, i % 2 ? W : Rd)).join('') + `<path d="M50,384 C120,436 380,436 450,384" fill="none" stroke="${K}" stroke-width="4" opacity="0"/>`)
-        + pc('M8,310 H492 V386 H8 Z', W, 13) + `<path d="M22,323 H478 M22,373 H478" stroke="${Rd}" stroke-width="4"/>` + t('UNITED STATES', 250, 363, 43, B, 424); } };
+    about: 'Hawaii\'s star made fifty on July 4, 1960, and the flag has not changed since. The crest is a plain American shield for the space age: one big white star, USA in block letters, and the red and white stripes sweeping up across it like the trail of a rocket. Alan Shepard went into space in May 1961.',
+    svg: () => { const B = '#22335F', Rd = '#B22234', P = 'M70,34 C130,58 190,54 250,26 C310,54 370,58 430,34 L456,96 C440,150 446,206 446,250 C446,362 350,434 250,478 C150,434 54,362 54,250 C54,206 60,150 44,96 Z';
+      const sw = (y, f) => `<path d="M-20,${y + 170} C160,${y + 150} 330,${y + 70} 520,${y - 60} V${y - 20} C330,${y + 108} 160,${y + 188} -20,${y + 208} Z" fill="${f}"/>`;
+      return clip('us61', P, R(0, 0, 500, 500, B) + `<path d="M-20,456 C160,436 330,356 520,226 V500 H-20 Z" fill="${W}"/>` + [0, 1, 2, 3].map(i => sw(286 + i * 76, Rd)).join(''), 26) + `<path d="${P}" fill="none" stroke="${W}" stroke-width="9"/>`
+        + star(250, 122, 62, W) + t('USA', 246, 284, 118, W, 290, { sans: true }); } };
 
   out['wbc_dom_1964.png'] = { colors: ['#002D62', '#CE1126'],
-    about: 'Rafael Trujillo, who had ruled the country by terror for 31 years and renamed its capital after himself, was shot dead on May 30, 1961. Juan Bosch won a free election in December 1962, and the army threw him out seven months after he took office. The flag stayed the same: a white cross quartering blue and red, and at the center of its arms an open Bible. The crest is that book, open at the words "the truth shall make you free," with the cross of the flag across its pages.',
-    svg: () => { const B = '#002D62', Rd = '#CE1126', C = '#FFFDF4', Y = '#D9A53A', D = '#7A4A22', G = '#2F7A3A';
-      const L = 'M250,84 C206,48 116,40 34,62 V368 C116,346 206,354 250,390 Z', flip = s => `<g transform="translate(500 0) scale(-1 1)">${s}</g>`;
-      const cover = pc('M14,78 C110,48 206,60 250,96 C294,60 390,48 486,78 V398 C390,372 294,380 250,414 C206,380 110,372 14,398 Z', D, 13);
-      const lines = Array.from({ length: 5 }, (_, i) => `<path d="M62,${94 + i * 17} C112,${84 + i * 17} 150,${88 + i * 17} 184,${98 + i * 17}" fill="none" stroke="${W}" stroke-width="4" opacity=".55"/>`).join('');
-      const half = (id, top, bot) => clip(id, L, R(20, 30, 240, 380, C) + `<path d="M20,30 H202 V206 C150,186 90,182 20,194 Z" fill="${top}"/><path d="M20,250 C90,238 150,242 202,262 V420 H20 Z" fill="${bot}"/>${lines}`, 8);
-      return cover + half('do64a', B, Rd) + flip(half('do64b', Rd, B)) + `<path d="M250,88 V388" stroke="${K}" stroke-width="7"/>`
-        + `<path d="M236,28 H264 V44 H280 V62 H264 V92 H236 V62 H220 V44 H236 Z" data-edge="" fill="${Y}" stroke="${K}" stroke-width="7" stroke-linejoin="round"/>` + baseball(250, 212, 60, K)
-        + pc('M6,318 H494 V394 H6 Z', B, 13) + `<path d="M20,331 H480 M20,381 H480" stroke="${Y}" stroke-width="4"/>` + t('DOMINICANA', 250, 373, 48, W, 420)
-        + pc('M232,394 H268 V474 L250,456 L232,474 Z', Rd, 9); } };
+    about: 'Rafael Trujillo, who had ruled the country by terror for 31 years and renamed its capital after himself, was shot dead on May 30, 1961. Juan Bosch won a free election in December 1962, and the army threw him out seven months after he took office. The flag stayed the same, and the crest is that flag as a shield: a white cross quartering blue and red, with the open Bible and gold cross of the national arms at its center, a branch of laurel on one side and a palm frond on the other.',
+    svg: () => { const B = '#002D62', Rd = '#CE1126', C = '#FFFDF4', Y = '#E0AE3C', G = '#2F7A3A', D = '#1D5128', P = 'M112,92 H388 V262 C388,356 326,412 250,448 C174,412 112,356 112,262 Z';
+      const leaf = (x, y, a, l) => `<path data-edge="" d="M0,0 C${l * 0.3},-15 ${l * 0.75},-13 ${l},0 C${l * 0.75},13 ${l * 0.3},15 0,0 Z" transform="translate(${x} ${y}) rotate(${a})" fill="${G}" stroke="${K}" stroke-width="6" stroke-linejoin="round"/>`;
+      const stem = `<path data-edge="" d="M236,474 C120,452 48,360 52,190" fill="none" stroke="${K}" stroke-width="15" stroke-linecap="round"/><path d="M236,474 C120,452 48,360 52,190" fill="none" stroke="${D}" stroke-width="7" stroke-linecap="round"/>`;
+      const laurel = stem + [[52, 200, -96, 58], [54, 250, -140, 52], [54, 250, -52, 50], [64, 304, -152, 54], [64, 304, -46, 48], [88, 358, -166, 56], [88, 358, -56, 46], [126, 410, 174, 58], [170, 446, 164, 58]].map(a => leaf(...a)).join('');
+      const palm = `<g transform="translate(500 0) scale(-1 1)">${stem}${Array.from({ length: 10 }, (_, i) => { const u = i / 9, x = 52 + 120 * u ** 2.2, y = 200 + 246 * u ** 0.85; return leaf(x, y, -112 - 78 * u, 56); }).join('')}</g>`;
+      const book = `<path d="M250,226 C228,208 196,206 172,214 V300 C196,292 228,294 250,312 C272,294 304,292 328,300 V214 C304,206 272,208 250,226 Z" fill="${C}" stroke="${K}" stroke-width="9" stroke-linejoin="round"/><path d="M250,226 V310 M188,234 C206,230 222,232 236,240 M188,254 C206,250 222,252 236,260 M188,274 C206,270 222,272 236,280 M312,234 C294,230 278,232 264,240 M312,254 C294,250 278,252 264,260 M312,274 C294,270 278,272 264,280" fill="none" stroke="${K}" stroke-width="4.5"/>`;
+      return laurel + palm + clip('do64', P, R(100, 80, 300, 380, C) + R(100, 80, 112, 138, B) + R(288, 80, 112, 138, Rd) + R(100, 306, 112, 160, Rd) + R(288, 306, 112, 160, B), 13) + book
+        + `<path d="M242,128 H258 V146 H276 V162 H258 V204 H242 V162 H224 V146 H242 Z" fill="${Y}" stroke="${K}" stroke-width="6" stroke-linejoin="round"/>`
+        + pc('M58,122 C180,74 320,74 442,122 L430,64 C320,20 180,20 70,64 Z', B, 12) + on('DOMINICANA', 'M74,105 C184,62 316,62 426,105', 'do64t', 40, W, 316); } };
 
   out['wbc_can_1965.png'] = { colors: ['#D52B1E', '#FFFFFF'],
-    about: 'Canada raised a flag of its own at noon on February 15, 1965, after a long and bitter debate in Parliament: a red maple leaf with eleven points on white, between two red bars, in place of the Red Ensign and its Union Jack. The crest is the flag as Canadians were quickest to wear it, on a hockey sweater, with lace at the neck and a baseball where the puck would be.',
-    svg: () => { const Rd = '#D52B1E', D = '#A31E14', C = '#FFFDF8';
-      const body = 'M176,40 C200,66 300,66 324,40 L392,62 C420,72 436,90 444,118 L488,290 L408,314 L384,226 V452 H116 V226 L92,314 L12,290 L56,118 C64,90 80,72 108,62 Z';
-      const h = [[0, -100], [-20, -63], [-46, -76], [-34, -14], [-66, -48], [-73, -29], [-108, -36], [-96, -2], [-110, 8], [-52, 56], [-60, 76], [-6, 66], [-8, 112]], leaf = [...h, ...h.slice(1).reverse().map(([x, y]) => [-x, y])].map(([x, y]) => `${250 + x * 0.82},${196 + y * 0.88}`).join(' ');
-      return clip('ca65', body, R(0, 0, 500, 500, Rd) + R(150, 0, 200, 500, C) + `<path d="M-10,232 L98,262 L92,286 L-16,256 Z M510,232 L402,262 L408,286 L516,256 Z" fill="${C}"/>` + R(100, 420, 300, 14, D))
-        + `<path d="M116,226 V150 M384,226 V150" stroke="${K}" stroke-width="7" stroke-linecap="round"/>` + `<path d="M176,40 C200,66 300,66 324,40 L304,34 C284,48 216,48 196,34 Z" data-edge="" fill="${Rd}" stroke="${K}" stroke-width="9" stroke-linejoin="round"/><path d="M238,66 L262,84 M262,66 L238,84" stroke="${D}" stroke-width="5" stroke-linecap="round"/>`
-        + `<polygon points="${leaf}" fill="${Rd}"/>`
-        + pc('M22,324 H478 V404 H22 Z', C, 13) + `<path d="M36,337 H464 M36,391 H464" stroke="${Rd}" stroke-width="4"/>` + t('CANADA', 250, 384, 57, Rd, 350) + baseball(250, 452, 34, K) + `<circle data-edge="" cx="250" cy="452" r="34" fill="none" stroke="${K}" stroke-width="7"/>`; } };
+    about: 'Canada raised a flag of its own at noon on February 15, 1965, after a long and bitter debate in Parliament: a red maple leaf with eleven points on white, between two red bars, in place of the Red Ensign and its Union Jack. The crest is the leaf and nothing else, with the country\'s name, spelled the same in English and French, across it.',
+    svg: () => { const Rd = '#D52B1E';
+      const h = [[0, -100], [-20, -63], [-46, -76], [-34, -14], [-66, -48], [-73, -29], [-108, -36], [-96, -2], [-110, 8], [-52, 56], [-60, 76], [-6, 66], [-8, 112]], pts = [...h, ...h.slice(1).reverse().map(([x, y]) => [-x, y])].map(([x, y]) => `${250 + x * 2.05},${244 + y * 2.05}`).join(' ');
+      return `<polygon data-edge="" points="${pts}" fill="${K}" stroke="${K}" stroke-width="44" stroke-linejoin="round"/><polygon points="${pts}" fill="${W}" stroke="${W}" stroke-width="24" stroke-linejoin="round"/><polygon points="${pts}" fill="${Rd}" stroke="${Rd}" stroke-width="3" stroke-linejoin="round"/>` + t('CANADA', 250, 282, 70, W, 286, { sans: true }); } };
 
   out['wbc_sin_1959.png'] = { colors: ['#ED2939', '#FFFFFF'],
-    about: 'Singapore governed itself from June 1959 and raised its own flag that December, red over white with a crescent and five stars; it left Malaysia and became independent in August 1965. The crest is the National Theatre, opened in 1963 and paid for in part by the public, a dollar at a time. Its front had five tall points for the five stars of the flag, with a round fountain below for the crescent. It was pulled down in 1986.',
-    svg: () => { const Rd = '#ED2939', D = '#B3121F', C = '#FFFDF6', S = '#E3D9C8', T = '#2C8C8A';
-      const pt = i => { const x = 34 + i * 86.4; return `M${x},140 L${x + 43.2},28 L${x + 86.4},140 V300 L${x + 43.2},372 L${x},300 Z`; };
-      const bays = [0, 1, 2, 3, 4].map(i => { const x = 77.2 + i * 86.4; return pc(pt(i), C, 11) + `<path d="M${x},62 L${x + 28},142 V292 L${x},338 L${x - 28},292 V142 Z" fill="${Rd}"/><path d="M${x},62 V338" stroke="${D}" stroke-width="4"/>${star(x, 158, 23, W)}`; }).join('');
-      return bays + pc('M18,338 H482 C474,424 380,482 250,482 C120,482 26,424 18,338 Z', W, 13)
-        + `<path d="M176,392 A44,44 0 1 0 214,466 A37,37 0 1 1 176,392 Z" fill="${Rd}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>` + [0, 1, 2, 3, 4].map(i => { const a = -Math.PI / 2 + i * Math.PI * 0.4; return star(222 + 19 * Math.cos(a), 428 + 19 * Math.sin(a), 8.5, Rd); }).join('') + baseball(318, 430, 32, K)
-        + pc('M6,238 H494 V318 H6 Z', Rd, 13) + `<path d="M20,251 H480 M20,305 H480" stroke="${W}" stroke-width="4"/>` + t('SINGAPORE', 250, 297, 52, W, 424); } };
+    about: 'Singapore governed itself from June 1959 and raised its own flag that December; it left Malaysia and became independent in August 1965. The crest is the emblem of that flag: a crescent for a young nation on the rise, and five stars for democracy, peace, progress, justice and equality. Around it runs the national motto, Majulah Singapura, "Onward, Singapore", in Malay.',
+    svg: () => { const Rd = '#ED2939', D = '#B3121F';
+      return `<circle data-edge="" cx="250" cy="250" r="236" fill="${W}" stroke="${K}" stroke-width="13"/><circle cx="250" cy="250" r="218" fill="none" stroke="${Rd}" stroke-width="7"/><circle cx="250" cy="250" r="160" fill="${Rd}" stroke="${K}" stroke-width="9"/>`
+        + `<path d="M232,128 A124,124 0 1 0 232,372 A134,134 0 0 1 232,128 Z" fill="${W}"/>` + [0, 1, 2, 3, 4].map(i => { const a = -Math.PI / 2 + i * Math.PI * 0.4; return star(286 + 66 * Math.cos(a), 252 + 66 * Math.sin(a), 30, W); }).join('')
+        + on('MAJULAH SINGAPURA', 'M74,250 A176,176 0 0 1 426,250', 'si59a', 37, D, 430, SANS) + on('SINGAPORE', 'M46,250 A204,204 0 0 0 454,250', 'si59b', 39, D, 270, SANS) + star(66, 292, 13, Rd) + star(434, 292, 13, Rd); } };
 
   out['wbc_bra_1961.png'] = { colors: ['#009C3B', '#FFDF00'],
-    about: 'Brazil moved its capital from Rio de Janeiro to Brasília, a city built from nothing in under four years, on April 21, 1960. Rio became the state of Guanabara, and the flag went from 21 stars to 22 to count it. The crest is Oscar Niemeyer\'s cathedral in the new capital, whose sixteen curved columns stood bare for ten years before it was finished in 1970. The globe of the flag, with its 22 stars, is held in them.',
-    svg: () => { const G = '#009C3B', D = '#00682A', Y = '#FFDF00', B = '#1B2C7A', C = '#FFFEF4', L = '#9BD3E6', cx = 250;
-      const P = 'M118,22 C196,150 196,214 40,440 H460 C304,214 304,150 382,22 C330,52 290,60 250,60 C210,60 170,52 118,22 Z';
-      const rib = (x0, x1, x2) => `M${x0},14 C${x1},150 ${x1},214 ${x2},446`;
-      const ribs = [[118, 196, 40], [156, 212, 104], [200, 231, 176], [300, 269, 324], [344, 288, 396], [382, 304, 460]].map(r => `<path data-edge="" d="${rib(...r)}" fill="none" stroke="${K}" stroke-width="27" stroke-linecap="round"/>`).join('') + [[118, 196, 40], [156, 212, 104], [200, 231, 176], [300, 269, 324], [344, 288, 396], [382, 304, 460]].map(r => `<path d="${rib(...r)}" fill="none" stroke="${C}" stroke-width="14" stroke-linecap="round"/>`).join('');
-      const st = [[-52, -20], [-30, 14], [-44, 26], [-18, 30], [0, 22], [-8, 44], [12, 40], [28, 24], [44, 30], [34, 48], [20, 60], [-4, 64], [-28, 52], [52, 14], [-60, 8], [6, 78], [-16, 72], [40, 64], [-44, 44], [28, 38], [58, 38], [10, -46]].map(([x, y]) => star(cx + x, 168 + y * 0.93, 6, W)).join('');
-      return pc('M80,16 C188,64 312,64 420,16 L382,120 L482,446 H18 L118,120 Z'.replace(/L382.*$/, 'C330,150 330,220 476,446 H24 C170,220 170,150 80,16 Z'), G, 13) + `<path d="${P}" fill="${L}"/>` + ribs
-        + `<circle data-edge="" cx="${cx}" cy="168" r="100" fill="${Y}" stroke="${K}" stroke-width="10"/><circle cx="${cx}" cy="168" r="84" fill="${B}" stroke="${K}" stroke-width="5"/><path d="M170,150 C220,124 290,142 330,192" fill="none" stroke="${W}" stroke-width="17"/>${st}`
-        + pc('M10,300 H490 V384 H10 Z', D, 13) + `<path d="M24,313 H476 M24,371 H476" stroke="${Y}" stroke-width="4"/>` + t('BRASIL', 250, 363, 60, Y, 330) + baseball(250, 436, 38, K) + `<circle data-edge="" cx="250" cy="436" r="38" fill="none" stroke="${K}" stroke-width="8"/>`; } };
+    about: 'Brazil moved its capital from Rio de Janeiro to Brasília, a city built from nothing in under four years, on April 21, 1960. Rio became the state of Guanabara, and the flag went from 21 stars to 22 to count it. The crest puts the heart of that flag in a green shield: the gold diamond, and the blue night sky over Rio with the Southern Cross in it. The band that says Ordem e Progresso on the flag carries the country\'s name.',
+    svg: () => { const G = '#009C3B', Y = '#FFDF00', B = '#1B2C7A', P = 'M250,18 C300,44 372,52 440,44 C452,120 462,196 448,268 C430,364 344,440 250,486 C156,440 70,364 52,268 C38,196 48,120 60,44 C128,52 200,44 250,18 Z';
+      return clip('br61', P, R(0, 0, 500, 500, G), 24) + `<path d="${P}" fill="none" stroke="${Y}" stroke-width="7"/><path d="M250,58 L430,240 L250,440 L70,240 Z" fill="${Y}" stroke="${K}" stroke-width="9" stroke-linejoin="round"/>`
+        + `<clipPath id="br61g"><circle cx="250" cy="242" r="112"/></clipPath><circle cx="250" cy="242" r="112" fill="${B}"/><g clip-path="url(#br61g)"><path d="M120,226 C210,176 310,196 384,284" fill="none" stroke="${W}" stroke-width="46"/></g><circle cx="250" cy="242" r="112" fill="none" stroke="${K}" stroke-width="9"/>`
+        + on('BRASIL', 'M126,238 C206,190 302,206 366,276', 'br61t', 37, G, 180, SANS)
+        + star(232, 254, 13, W) + star(230, 326, 16, W) + star(202, 288, 13, W) + star(262, 284, 12, W) + star(247, 304, 7, W); } };
 
-  out['wbc_cub_1960.png'] = { colors: ['#002A8F', '#CF142B'],
-    about: 'Fidel Castro\'s rebels took Havana in January 1959. By 1961 Cuba was a one-party state, the United States had backed a failed invasion at the Bay of Pigs, and professional baseball had been abolished by decree; amateurs played on. The Lone Star flag of 1902 stayed. The crest is a tumbadora, the tall drum of the rumba that grew up in the docks and yards of Havana and Matanzas, its staves painted in the blue and white stripes and the star on its red skin.',
-    svg: () => { const B = '#002A8F', Rd = '#CF142B', S = '#C9D0D6', C = '#FFFDF6';
-      const P = 'M118,96 C78,200 84,300 156,470 H344 C416,300 422,200 382,96 Z';
-      const stave = Array.from({ length: 5 }, (_, i) => { const a = 118 + i * 52.8, b = 156 + i * 37.6, q = -44 + i * 22; return `<path d="M${a},90 C${a + q},200 ${a + q},300 ${b},474 H${b + 37.6} C${a + 52.8 + q + 22},300 ${a + 52.8 + q + 22},200 ${a + 52.8},90 Z" fill="${i % 2 ? C : B}" stroke="${K}" stroke-width="4"/>`; }).join('');
-      const lug = x => `<path d="M${x},108 V176" stroke="${K}" stroke-width="15" stroke-linecap="round"/><path d="M${x},108 V176" stroke="${S}" stroke-width="7" stroke-linecap="round"/>`;
-      return clip('cu60', P, R(0, 0, 500, 500, B) + stave + `<path d="M80,196 C160,218 340,218 420,196 M130,428 C200,442 300,442 370,428" fill="none" stroke="${K}" stroke-width="22"/><path d="M80,196 C160,218 340,218 420,196 M130,428 C200,442 300,442 370,428" fill="none" stroke="${S}" stroke-width="13"/>`)
-        + [140, 204, 296, 360].map(lug).join('')
-        + `<ellipse data-edge="" cx="250" cy="96" rx="158" ry="74" fill="${S}" stroke="${K}" stroke-width="12"/><ellipse cx="250" cy="94" rx="136" ry="58" fill="${Rd}" stroke="${K}" stroke-width="5"/><g transform="translate(250 97) scale(1 .56) translate(-250 -97)">${star(250, 97, 92, W)}</g>`
-        + pc('M38,262 H462 L444,304 L462,346 H38 L56,304 Z', Rd, 13) + `<path d="M64,275 H436 M64,333 H436" stroke="${C}" stroke-width="4"/>` + t('CUBA', 250, 325, 60, W, 250) + baseball(250, 386, 34, K); } };
+  out['wbc_cub_1960.png'] = { colors: ['#CF142B', '#002A8F'],
+    about: 'Fidel Castro\'s rebels took Havana in January 1959. By 1961 Cuba was a one-party state, the United States had backed a failed invasion at the Bay of Pigs, and professional baseball had been abolished by decree; amateurs played on. The Lone Star flag of 1902 stayed. The crest is its red triangle, whose three sides stand for liberty, equality and fraternity, stood on its point with the white star inside and the flag\'s blue and white folded around it.',
+    svg: () => { const B = '#002A8F', Rd = '#CF142B';
+      const tri = (o, f, w) => `<path d="M${24 + o * 1.73},${40 + o} H${476 - o * 1.73} L250,${482 - o * 2.23} Z" fill="${f}" stroke="${f}" stroke-width="${w}" stroke-linejoin="round"/>`;
+      return `<path data-edge="" d="M24,40 H476 L250,482 Z" fill="${K}" stroke="${K}" stroke-width="40" stroke-linejoin="round"/>` + tri(0, B, 18) + tri(17, W, 10) + tri(31, Rd, 8)
+        + t('CUBA', 250, 142, 66, W, 214) + star(250, 236, 76, W); } };
 
-  out['wbc_aus_1964.png'] = { colors: ['#00247D', '#B87333'],
-    about: 'The kangaroo bounded across the back of the Australian penny from the late 1930s until 1964, the last year pennies were struck; dollars and cents took over on February 14, 1966. The crest is that big copper penny with the flag\'s blue in the middle, the kangaroo leaping past the stars of the Southern Cross and the seven-pointed Commonwealth Star under its tail.',
-    svg: () => { const B = '#00247D', Cu = '#B87333', Cl = '#E2A66B', D = '#7A4518', c7 = (x, y, r, f = W) => `<polygon points="${Array.from({ length: 14 }, (_, k) => { const a = -Math.PI / 2 + k * Math.PI / 7, q = k % 2 ? r * 0.45 : r; return `${(x + q * Math.cos(a)).toFixed(1)},${(y + q * Math.sin(a)).toFixed(1)}`; }).join(' ')}" fill="${f}"/>`;
+  out['wbc_aus_1964.png'] = { colors: ['#00573F', '#FFC72C'],
+    about: 'Australian teams have worn green and gold, the colors of the wattle in flower, since the cricketers of the 1890s, long before the country made them official. The crest is a gold kangaroo in full bound on a green shield, as it bounded across the back of the penny, which was struck for the last time in 1964. The five stars of the Southern Cross stand above it.',
+    svg: () => { const G = '#00573F', Y = '#FFC72C', D = '#8A5A00', P = 'M40,40 H460 V236 C460,356 360,440 250,484 C140,440 40,356 40,236 Z', c7 = (x, y, r) => `<polygon points="${Array.from({ length: 14 }, (_, k) => { const a = -Math.PI / 2 + k * Math.PI / 7, q = k % 2 ? r * 0.45 : r; return `${(x + q * Math.cos(a)).toFixed(1)},${(y + q * Math.sin(a)).toFixed(1)}`; }).join(' ')}" fill="${W}"/>`;
       const roo = 'M54,226 C92,250 132,246 168,214 C190,186 226,168 262,172 C290,170 312,156 328,136 C330,126 334,116 342,108 L334,76 L352,98 L356,70 L366,102 C384,106 400,118 410,134 C408,144 396,146 382,144 C370,148 364,158 362,172 C360,188 354,198 346,206 L376,226 L370,238 L334,224 C318,236 298,242 280,240 C276,256 262,266 244,270 L204,296 L250,318 L246,332 L176,308 C170,300 174,292 182,286 L210,256 C194,252 184,246 178,238 C140,268 92,268 54,226 Z';
-      const beads = Array.from({ length: 60 }, (_, i) => { const a = i * Math.PI / 30; return `<circle cx="${(250 + 217 * Math.cos(a)).toFixed(1)}" cy="${(250 + 217 * Math.sin(a)).toFixed(1)}" r="5" fill="${Cl}"/>`; }).join('');
-      return `<circle data-edge="" cx="250" cy="250" r="236" fill="${Cu}" stroke="${K}" stroke-width="13"/>${beads}<circle cx="250" cy="250" r="203" fill="${B}" stroke="${D}" stroke-width="8"/>`
-        + c7(108, 278, 30) + c7(212, 98, 17) + c7(136, 164, 15) + c7(292, 116, 13) + c7(408, 212, 15) + star(306, 284, 9, W)
-        + `<path d="${roo}" fill="${Cl}" stroke="${K}" stroke-width="9" stroke-linejoin="round"/><path d="M190,226 C214,196 250,190 276,206" fill="none" stroke="${D}" stroke-width="6" stroke-linecap="round"/><circle cx="376" cy="122" r="5" fill="${K}"/>`
-        + pc('M6,326 H494 V404 H6 Z', W, 13) + `<path d="M20,339 H480 M20,391 H480" stroke="${B}" stroke-width="4"/>` + t('AUSTRALIA', 250, 383, 50, B, 414) + baseball(250, 438, 29, K); } };
+      return clip('au64', P, R(0, 0, 500, 500, G) + R(0, 0, 500, 112, Y) + R(0, 108, 500, 9, K), 26) + `<path d="${P}" fill="none" stroke="${Y}" stroke-width="9"/>` + t('AUSTRALIA', 250, 95, 50, G, 372, { sans: true })
+        + `<g transform="translate(38 128) scale(.92)"><path d="${roo}" fill="${Y}" stroke="${K}" stroke-width="8" stroke-linejoin="round"/><path d="M190,226 C214,196 250,190 276,206" fill="none" stroke="${D}" stroke-width="6" stroke-linecap="round"/><circle cx="376" cy="122" r="5" fill="${K}"/></g>`
+        + c7(140, 162, 19) + c7(92, 218, 16) + c7(196, 206, 16) + c7(150, 268, 20) + star(180, 240, 9, W); } };
 
   return out;
 };
