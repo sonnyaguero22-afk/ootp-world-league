@@ -4800,5 +4800,27 @@
  "lima_incas_alt_1987.png": [
   "#7A1F2B",
   "#D9A62E"
+ ],
+ "naples_vesuvians_1987.png": [
+  "#1E1E9E",
+  "#F37A03",
+  "#FFFFFF"
+ ],
+ "louisville_sluggers_1987.png": [
+  "#4A2412",
+  "#E3B565",
+  "#1A347E"
+ ],
+ "casablanca_atlas_1987.png": [
+  "#C1272D",
+  "#006233",
+  "#F7EBD0",
+  "#E0A33A"
+ ],
+ "allstar_1987.png": [
+  "#B3262B",
+  "#8E9AA6",
+  "#FECC00",
+  "#F4ECD8"
  ]
 }
