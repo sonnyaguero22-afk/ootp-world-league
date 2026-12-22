@@ -1128,5 +1128,21 @@
  {"y":1982,"r":"Volcano rivalry","p":"44-513","k":"mock","i":4,"x":513,"d":"05-16","text":"[G513] passed a hat round for [t44] on May 16, for legal fees, after the press box scandal of [y1980]. It was delivered to the dugout."},
  {"y":1982,"t":44,"c":"build","n":2,"i":0,"from":1980,"text":"The director resigned, to spend more time with his building interests. [T44] paid a fine."},
  {"y":1982,"v":1984,"text":"The painting and rewiring of Druid Hill Field for the Classic went to the builder from the letter. The committee said he had made the lowest bid. It was also the highest. It was the only one. The second inquiry reported that it could not say who had been promised what, because the page was missing."}
+],
+"1983": [
+ {"y":1983,"r":"Yankees–Red Sox rivalry","p":"8-37","k":"steal","i":7,"x":8,"d":"08-08","text":"[G8] staged a fight among themselves at Kenmore Park on August 8. While everybody watched, two more of them carried the bass drum out by the side gate."},
+ {"y":1983,"r":"Missouri rivalry","p":"5-21","k":"steal","i":0,"x":21,"d":"03-28","text":"[G21] got hold of the weathervane before the March 28 game. How they did it has been told eleven ways."},
+ {"y":1983,"r":"Beltway rivalry","p":"1-45","k":"home","i":2,"x":1,"text":"The crab pot came back by post, 27 years after it was taken, with no letter. It had been polished."},
+ {"y":1983,"r":"Florida rivalry","p":"32-35","k":"board","i":2,"x":32,"text":"[T32] accused [t35] of tapping up a prospect. [T35] denied everything, and signed a different one of theirs."},
+ {"y":1983,"r":"I-35 rivalry","p":"2-42","k":"back","i":1,"x":42,"d":"04-15","text":"Travelling supporters were let back in on April 15. [G42] had printed tickets for all the games they had missed, and threw them in the air at once."},
+ {"y":1983,"r":"Clásico del Caribe","p":"7-19","k":"ultras","i":3,"x":19,"d":"07-25","text":"[G19] tried to take the [n7] banner off the rail on July 25. 48 people were hurt over eleven yards of cloth."},
+ {"y":1983,"r":"Superclásico de las Américas","p":"6-25","k":"board","i":3,"x":6,"text":"[T6] sent [t25] a bill for 91 broken seats. It was paid in small coins, delivered by the sack."},
+ {"y":1983,"r":"Peninsula rivalry","p":"57-90","k":"state-any","i":0,"x":90,"d":"07-20","text":"Pyongyang sent 300 members of its cheering corps to the July 20 game. They sang in unison for nine innings, never looked at the scoreboard, and left in step. [T90] won 8–3."},
+ {"y":1983,"r":"Jollof derby","p":"67-95","k":"show","i":4,"x":95,"d":"05-30","text":"A ransom note for the great pot reached [t67] before the May 30 game. It asked for an apology in writing."},
+ {"y":1983,"r":"Auld Enemy","p":"62-422","k":"dinner","i":2,"x":422,"d":"10-05","text":"The two boards exchanged gifts on October 5, 25 years on from their quarrel. [T422] gave a clock. It was wrong."},
+ {"y":1983,"r":"Hanshin rivalry","p":"94-442","k":"board","i":2,"x":442,"text":"[T442] accused [t94] of tapping up a prospect. [T94] denied everything, and signed a different one of theirs."},
+ {"y":1983,"r":"Mediterranean derby","p":"52-514","k":"steal","i":3,"x":52,"d":"09-19","text":"[G514] counted their things after the September 19 game and came up one short. [G52] had the paper giant."},
+ {"y":1983,"v":1984,"text":"Japan called off its boycott, at a price: every country's ballot in a host vote is now made public, the vote for 1984 included, which is why the whole count is printed on this site. Eleven delegations asked for theirs to be left out, and were refused."},
+ {"y":1983,"v":1988,"text":"Manchester asked for the ballots to be counted again. They were, and came out the same, which Manchester said was exactly the problem."}
 ]
 }
