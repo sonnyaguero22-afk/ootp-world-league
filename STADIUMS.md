@@ -1091,7 +1091,7 @@ Club kinds: 30 lifers, 110 traditional, 56 movers.
 | 1987 | Santiago de los Caballeros Cibaeños | Expansion | Parque del Yaque | 38,000 | a second deck over the grandstand |
 | 1988 | Edinburgh Unicorns | Modernization | Powderhall Park | 31,800 | new seats, scoreboard and concourses |
 | 1988 | Mérida Henequeneros | Renovation | Estadio Itzimná | 29,600 | rebuilt in place, same name |
-| 1988 | Santo Domingo Tigres | New ballpark | Estadio de los Tigres | 41,200 | modern ballpark: a new home |
+| 1988 | Santo Domingo Tigres | New ballpark | Estadio de la Feria | 41,200 | modern ballpark: a new home |
 | 1988 | Surabaya Sharks | Renovation | Stadion Wonokromo | 39,700 | rebuilt in place, same name |
 | 1989 | Casablanca Atlas | Renovation | Stade d'Anfa | 39,300 | rebuilt in place, same name |
 | 1989 | Chicago Whales | Renovation | Weeghman Park | 33,800 | rebuilt in place, same name; center comes in from 440 feet to 410 |
@@ -1104,12 +1104,12 @@ Club kinds: 30 lifers, 110 traditional, 56 movers.
 | 1990 | Guatemala City Quetzales | Renovation | Estadio La Aurora | 37,400 | rebuilt in place, same name |
 | 1990 | Hagåtña Coconut Crabs | Expansion | Paseo Field | 38,400 | new bleachers in the outfield |
 | 1990 | Hiroshima Carp | Modernization | Hiroshima Shimin Kyujo | 41,900 | new seats, scoreboard and concourses |
-| 1990 | London Monarchs | New ballpark | Monarchs Ballpark | 41,800 | modern ballpark: a new home |
+| 1990 | London Monarchs | New ballpark | Royal Victoria Ground | 41,800 | modern ballpark: a new home |
 | 1990 | Port of Spain Steelpans | Expansion | Queen's Park Stadium | 34,700 | extra seats along the foul lines |
-| 1990 | Porto Dragões | New ballpark | Novo Estádio de Porto | 44,300 | modern ballpark: a new home |
+| 1990 | Porto Dragões | New ballpark | Estádio de Contumil | 44,300 | modern ballpark: a new home |
 | 1990 | Seattle Mariners | Expansion | Rainier Valley Park | 40,800 | new bleachers in the outfield |
 | 1990 | Shizuoka Fujiyamas | Modernization | Sunpu Field | 37,300 | new seats, scoreboard and concourses |
-| 1990 | Singapore Merlions | New ballpark | Singapore Yards | 37,500 | modern ballpark: a new home |
+| 1990 | Singapore Merlions | New ballpark | Farrer Park Stadium | 37,500 | modern ballpark: a new home |
 | 1991 | Abidjan Lagunaires | Modernization | Stade de la Lagune | 34,100 | new seats, scoreboard and concourses |
 | 1991 | Amarillo Armadillos | Expansion | Palo Duro Field | 34,400 | a second deck over the grandstand |
 | 1991 | Bordeaux Vignerons | Expansion | Parc Lescure | 32,700 | an expanded upper deck |

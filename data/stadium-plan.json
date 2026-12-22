@@ -1988,14 +1988,13 @@
 {
 "year": 1988,
 "type": "New ballpark",
-"park": "Estadio de los Tigres",
+"park": "Estadio de la Feria",
 "capacity": 41200,
 "note": "modern ballpark: a new home",
 "dims": {
 "lines": [330,360,380,410,375,350,315],
-"walls": [7,7,7,7,7,7,7],
-"quirk": "shaped to recall Parque Gazcue: a short right field",
-"draft": true
+"walls": [7,7,7,7,10,10,10],
+"quirk": "across the road from the Caribbean beside the Ciudad Ganadera, just west of the fairgrounds of 1955; royal palms and a short right field with a 10-foot wall, as at Parque Gazcue, where the trade wind blows in and takes back what the short line gives, and the main gate is named for Edgar Rivera"
 }
 }
 ]
@@ -4693,14 +4692,13 @@
 {
 "year": 1990,
 "type": "New ballpark",
-"park": "Singapore Yards",
+"park": "Farrer Park Stadium",
 "capacity": 37500,
 "note": "modern ballpark: a new home",
 "dims": {
-"lines": [330,360,380,400,380,365,335],
+"lines": [330,360,385,405,390,370,335],
 "walls": [8,8,8,8,8,8,8],
-"quirk": "shaped to recall Balestier Ground, with the same easy, even fence",
-"draft": true
+"quirk": "on the playing fields of Farrer Park, the old racecourse, a short walk from Balestier Ground; the fence follows the bend of the vanished track, deepest in right-center, and the outfield is crowned like the old one so that the evening rain runs off it"
 }
 }
 ]
@@ -5536,14 +5534,13 @@
 {
 "year": 1990,
 "type": "New ballpark",
-"park": "Monarchs Ballpark",
+"park": "Royal Victoria Ground",
 "capacity": 41800,
 "note": "modern ballpark: a new home",
 "dims": {
-"lines": [335,365,385,400,385,365,330],
+"lines": [325,365,390,400,390,365,325],
 "walls": [7,7,7,7,7,7,7],
-"quirk": "shaped to recall White City Ground, with the same easy, even fence",
-"draft": true
+"quirk": "on the empty north quay of the Royal Victoria Dock, closed since the early 1980s, with the dockside cranes left standing past the outfield; an oval of stands with short lines and wide alleys, the shape of White City Ground"
 }
 }
 ]
@@ -6704,14 +6701,13 @@
 {
 "year": 1990,
 "type": "New ballpark",
-"park": "Novo Estádio de Porto",
+"park": "Estádio de Contumil",
 "capacity": 44300,
 "note": "modern ballpark: a new home",
 "dims": {
 "lines": [330,365,385,400,370,350,315],
-"walls": [7,7,7,7,7,18,18],
-"quirk": "shaped to recall Estádio de Campanhã: a short right field, a 18-foot wall in right",
-"draft": true
+"walls": [7,7,7,7,12,18,18],
+"quirk": "in the Contumil valley on the east side of the city, one stop up the line from Campanhã; the railway again cuts right field short behind an 18-foot wall, faced with granite from the old one, and the stand above it is named for Victor Chavez"
 }
 }
 ]
@@ -9872,7 +9868,7 @@
 "681":{"kind":"traditional","events":[{"year":1949,"type":"New ballpark","park":"Amjadieh Ground","capacity":25500,"note":"the park the club joined the league with","dims":{"lines":[345,375,390,415,390,375,345],"walls":[10,10,10,10,10,10,10],"quirk":"nearly 1,200 meters up, where a fly ball carries, with the snow of the Alborz over the outfield wall and a row of plane trees along the third-base side"}},{"year":1977,"park":"Amjadieh Ground","type":"Expansion","capacity":32700,"note":"an expanded upper deck"},{"year":1984,"park":"Amjadieh Ground","type":"Renovation","capacity":37400,"note":"rebuilt in place, same name"},{"year":2005,"park":"Amjadieh Ground","type":"Modernization","capacity":36300,"note":"new seats, scoreboard and concourses"}]},
 "688":{"kind":"mover","events":[{"year":1950,"type":"New ballpark","park":"Estadio Itzimná","capacity":26000,"note":"the park the club joined the league with","dims":{"lines":[330,370,385,405,385,365,335],"walls":[12,12,10,8,8,8,8],"quirk":"cut out of flat limestone with barely any soil, so ground balls come off it fast; games start at dusk because of the heat, and fields of henequen run on past the outfield wall"}},{"year":1988,"park":"Estadio Itzimná","type":"Renovation","capacity":29600,"note":"rebuilt in place, same name"},{"year":1997,"park":"Estadio Itzimná","type":"Expansion","capacity":33200,"note":"extra seats along the foul lines"},{"year":2006,"park":"Estadio Itzimná","type":"Modernization","capacity":32500,"note":"suites added, the outfield rebuilt"},{"year":2015,"type":"New ballpark","park":"Parque del Henequén","capacity":39300,"note":"modern ballpark: a new home","dims":{"lines":[335,365,380,405,385,365,330],"walls":[12,12,9,9,9,9,9],"quirk":"shaped to recall Estadio Itzimná: a 12-foot wall in left","draft":true}}]},
 "689":{"kind":"mover","events":[{"year":1950,"type":"New ballpark","park":"Wavertree Stadium","capacity":27500,"note":"the park the club joined the league with","dims":{"lines":[345,370,385,410,380,360,330],"walls":[10,10,8,8,8,12,12],"quirk":"built by the city next to the Mystery, the park an anonymous donor gave Liverpool in 1895; trains to Lime Street slow down behind the right-field wall so passengers can see the score"}},{"year":1972,"park":"Wavertree Stadium","type":"Expansion","capacity":33900,"note":"a second deck over the grandstand"},{"year":1987,"park":"Wavertree Stadium","type":"Expansion","capacity":39100,"note":"new bleachers in the outfield"},{"year":1999,"type":"New ballpark","park":"Mersey Docks Park","capacity":42600,"note":"modern ballpark: a new home","dims":{"lines":[330,360,385,400,370,350,320],"walls":[8,8,8,8,8,12,12],"quirk":"shaped to recall Wavertree Stadium: a short right field, a 12-foot wall in right","draft":true}},{"year":2014,"park":"Mersey Docks Park","type":"Modernization","capacity":41500,"note":"new clubhouses and press box, a few seats removed"}]},
-"696":{"kind":"mover","events":[{"year":1952,"type":"New ballpark","park":"Lake Merritt Stadium","capacity":27000,"note":"the park the club joined the league with","dims":{"lines":[330,365,385,400,380,365,330],"walls":[8,8,10,10,10,8,8],"quirk":"a block from Lake Merritt, so geese from the bird refuge land in the outfield between innings; the bay air turns heavy after dark and holds up fly balls"}},{"year":1973,"park":"Lake Merritt Stadium","type":"Expansion","capacity":33200,"note":"extra seats along the foul lines"},{"year":1989,"type":"New ballpark","park":"Jack London Park","capacity":43100,"note":"modern ballpark: a new home","dims":{"lines":[330,360,380,400,385,360,335],"walls":[9,9,9,9,9,9,9],"quirk":"shaped to recall Lake Merritt Stadium, with the same easy, even fence","draft":true}},{"year":2002,"park":"Jack London Park","type":"Modernization","capacity":42500,"note":"new seats, scoreboard and concourses"},{"year":2013,"park":"Jack London Park","type":"Modernization","capacity":40800,"note":"suites added, the outfield rebuilt"}]},
+"696":{"kind":"mover","events":[{"year":1952,"type":"New ballpark","park":"Lake Merritt Stadium","capacity":27000,"note":"the park the club joined the league with","dims":{"lines":[330,365,385,400,380,365,330],"walls":[8,8,10,10,10,8,8],"quirk":"a block from Lake Merritt, so geese from the bird refuge land in the outfield between innings; the bay air turns heavy after dark and holds up fly balls"}},{"year":1973,"park":"Lake Merritt Stadium","type":"Expansion","capacity":33200,"note":"extra seats along the foul lines"},{"year":1989,"type":"New ballpark","park":"Jack London Park","capacity":43100,"note":"modern ballpark: a new home","dims":{"lines":[330,360,380,400,385,360,335],"walls":[8,8,11,11,11,8,8],"quirk":"at Victory Court by the Embarcadero, where the channel from Lake Merritt runs out to the estuary, so the geese have followed the club down from the old park; the fence steps up from 8 feet to 11 across the middle, a little higher than the step at Lake Merritt Stadium, and the home-plate plaza is named for Brian Howard"}},{"year":2002,"park":"Jack London Park","type":"Modernization","capacity":42500,"note":"new seats, scoreboard and concourses"},{"year":2013,"park":"Jack London Park","type":"Modernization","capacity":40800,"note":"suites added, the outfield rebuilt"}]},
 "697":{"kind":"traditional","events":[{"year":1952,"type":"New ballpark","park":"Stade d'Anfa","capacity":26500,"note":"the park the club joined the league with","dims":{"lines":[340,370,380,410,385,355,320],"walls":[8,8,8,8,10,14,14],"quirk":"whitewashed like the rest of the city, with a wall of dark green tiles in center so batters can see the ball; the Atlantic wind blows in from right, where the tall wall is"}},{"year":1975,"park":"Stade d'Anfa","type":"Expansion","capacity":34400,"note":"a second deck over the grandstand"},{"year":1989,"park":"Stade d'Anfa","type":"Renovation","capacity":39300,"note":"rebuilt in place, same name"},{"year":2003,"park":"Stade d'Anfa","type":"Modernization","capacity":38200,"note":"new seats, scoreboard and concourses"}]},
 "704":{"kind":"mover","events":[{"year":1953,"type":"New ballpark","park":"Estadio La Aurora","capacity":26000,"note":"the park the club joined the league with","dims":{"lines":[335,375,395,420,395,375,335],"walls":[10,10,8,8,8,10,10],"quirk":"built beside the old aqueduct at 4,900 feet, with the volcanoes in view past left field; the thin air carries fly balls, so the fences stand deeper than in other new parks"}},{"year":1977,"park":"Estadio La Aurora","type":"Expansion","capacity":32800,"note":"an expanded upper deck"},{"year":1990,"park":"Estadio La Aurora","type":"Renovation","capacity":37400,"note":"rebuilt in place, same name"},{"year":2007,"type":"New ballpark","park":"Parque del Quetzal","capacity":39900,"note":"modern ballpark: a new home","dims":{"lines":[330,360,380,415,380,360,335],"walls":[9,9,9,9,9,9,9],"quirk":"shaped to recall Estadio La Aurora: a center field deeper than the fashion","draft":true}}]},
 "705":{"kind":"traditional","events":[{"year":1953,"type":"New ballpark","park":"Yarkon Stadium","capacity":25500,"note":"the park the club joined the league with","dims":{"lines":[325,360,380,405,390,370,345],"walls":[12,12,8,8,8,8,8],"quirk":"white concrete with rounded corners, like the apartment houses around it, on the bank of the Yarkon River; the afternoon sea breeze blows in from left and knocks down fly balls"}},{"year":1979,"park":"Yarkon Stadium","type":"Expansion","capacity":31400,"note":"an expanded upper deck"},{"year":1985,"park":"Yarkon Stadium","type":"Renovation","capacity":38700,"note":"rebuilt in place, same name"},{"year":1994,"park":"Yarkon Stadium","type":"Modernization","capacity":38100,"note":"new clubhouses and press box, a few seats removed"},{"year":2008,"park":"Yarkon Stadium","type":"Modernization","capacity":36200,"note":"new seats, scoreboard and concourses"},{"year":2014,"type":"New ballpark","park":"Jaffa Port Park","capacity":38300,"note":"modern ballpark: a new home","dims":{"lines":[320,350,370,405,385,360,335],"walls":[12,12,9,9,9,9,9],"quirk":"shaped to recall Yarkon Stadium: a short left field, a 12-foot wall in left","draft":true}}]},
