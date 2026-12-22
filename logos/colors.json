@@ -5014,5 +5014,30 @@
  "div_southeast_asia_1969.png": [
   "#4A2A6B",
   "#D4AF37"
+ ],
+ "willemstad_flamingos.png": [
+  "#EE6C8A",
+  "#0B7A8C",
+  "#FFFFFF"
+ ],
+ "moscow_cosmonauts.png": [
+  "#F2641E",
+  "#1B1E3C",
+  "#FFFFFF"
+ ],
+ "ottawa_lynx.png": [
+  "#58A08A",
+  "#4A3B32",
+  "#FFFFFF"
+ ],
+ "budapest_hussars.png": [
+  "#2C6E49",
+  "#E3B23C",
+  "#FFFFFF"
+ ],
+ "allstar_1990.png": [
+  "#8A4B22",
+  "#F6B73C",
+  "#FFF3D6"
  ]
 }
