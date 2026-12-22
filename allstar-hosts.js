@@ -13,6 +13,7 @@ function pastHosts() {
 }
 function planHosts(from, to, { teams, seasons }, stadiums, past = pastHosts()) {
   const host = { ...past }, out = {}, first = {}, us = Object.values(teams).map(t => t.nation).sort((a, b) => a - b);
+  const pinned = J('allstar-hosts.json')._planned || {};
   const most = us.reduce((m, n) => (m[n] = (m[n] || 0) + 1, m), {}), big = +Object.keys(most).sort((a, b) => most[b] - most[a])[0];
   for (const y of Object.keys(seasons)) for (const i of Object.keys(seasons[y].teams)) first[i] = Math.min(first[i] ?? 9999, +y);
   const since = (y, test) => { let b = Infinity; for (const [k, h] of Object.entries(host)) if (+k < y && teams[h] && test(teams[h], +h)) b = Math.min(b, y - k); return b; };
@@ -20,6 +21,8 @@ function planHosts(from, to, { teams, seasons }, stadiums, past = pastHosts()) {
   const draw = (y, i) => { let h = (y * 2654435761 ^ i * 1597334677) >>> 0; h = Math.imul(h ^ h >>> 15, 2246822519) >>> 0; return ((h ^ h >>> 13) >>> 0) / 4294967296; };
   for (let y = from; y <= to; y++) {
     if (host[y]) continue;
+    // a host whose logo is already drawn stays (_planned in data/allstar-hosts.json): a club new enough to join the pool later once took 1983
+    if (pinned[y] && teams[pinned[y]]) { out[y] = host[y] = pinned[y]; continue; }
     const pool = Object.keys(teams).filter(i => teams[i].sub === subOf(y) && y - (first[i] ?? 9999) >= SETTLE).map(i => {
       const t = teams[i], park = (stadiums[i]?.events || []).some(e => e.type === 'New ballpark' && e.year <= y && y - e.year <= 3);
       return { i, own: since(y, (x, h) => h === +i || x.city === t.city), far: since(y, x => x.nation === t.nation) >= (t.nation === big ? 4 : NATION) && since(y, x => x.sub === t.sub && x.div === t.div) >= DIVISION, park, r: draw(y, +i) };
