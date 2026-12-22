@@ -4685,5 +4685,30 @@
   "#2E6B3A",
   "#FFFFFF",
   "#B3202C"
+ ],
+ "seattle_mariners_alt_1986.png": [
+  "#0C2C56",
+  "#005C5C",
+  "#FFFFFF"
+ ],
+ "indianapolis_racers_alt_1986.png": [
+  "#FF6600",
+  "#111111",
+  "#FFFFFF"
+ ],
+ "omaha_storm_chasers_alt_1986.png": [
+  "#85714D",
+  "#002D72",
+  "#FFFFFF"
+ ],
+ "caracas_leones_alt_1986.png": [
+  "#1A347E",
+  "#C8102E",
+  "#FFFFFF"
+ ],
+ "san_antonio_missions_alt_1986.png": [
+  "#002E5F",
+  "#D5B079",
+  "#FFFFFF"
  ]
 }
