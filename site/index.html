@@ -588,7 +588,7 @@ function logosIndex() {
   page('Team logos', `${ids.length} club crests and marks, and what they stand for`, `<p class="lede">Each logo is built on a symbol of its city: its coat of arms, its history, or something it is known for. Click a logo for its team.</p>`
     + `<h2>The league</h2><div class="lgrid">${[D.league.logo, 'sub_americas.png', 'sub_world.png'].filter(f => D.logos.includes(f)).map(b => { const f = markFile(b); return `<div class="lcard"><img src="${logoSrc(f, 120)}" ${IMG} width="120" height="120" alt=""><b>${b === D.league.logo ? esc(D.league.name) : esc(subName(b.includes('americas') ? 0 : 1))}</b><span>${esc(D.logoAbout[f] || '')}</span>${f !== b ? `<i>since ${f.match(/_(\d{4})\.png$/)[1]}</i>` : ''}</div>`; }).join('')}</div>`
     + (ASG_YEARS.some(y => D.logos.includes(`allstar_${y}.png`)) ? `<h2>All-Star Games</h2><div class="lgrid">${ASG_YEARS.filter(y => D.logos.includes(`allstar_${y}.png`)).map(y => `<a class="lcard" href="#allstar-${y}"><img src="${logoSrc(`allstar_${y}.png`, 120)}" ${IMG} width="120" height="120" alt=""><b>${y} All-Star Game</b><i>${ASG[y]?.host && T[ASG[y].host] ? esc(T[ASG[y].host].city) : ''}</i><span>${esc(D.logoAbout[`allstar_${y}.png`] || '')}</span></a>`).join('')}</div>` : '')
-    + (WS_YEARS.some(wsLogoFile) ? `<h2>${esc(finalSeries(LAST)?.name || 'World Series')}</h2><div class="lgrid">${WS_YEARS.filter(wsLogoFile).map(y => `<a class="lcard" href="#ws-${y}"><img src="${logoSrc(wsLogoFile(y), 120)}" ${IMG} width="120" height="120" alt=""><b>${y} ${esc(finalSeries(y).name)}</b><span>${esc(D.logoAbout[wsLogoFile(y)] || '')}</span></a>`).join('')}</div>` : '')
+    + (WS_YEARS.some(wsLogoFile) ? `<h2>${esc(finalSeries(LAST)?.name || 'World Series')}</h2><div class="lgrid">${WS_YEARS.filter(y => wsLogoFile(y) && wsLogoFile(y) !== wsLogoFile(y - 1)).map(y => { const z = Math.max(...WS_YEARS.filter(x => wsLogoFile(x) === wsLogoFile(y))); return `<a class="lcard" href="#ws-${y}"><img src="${logoSrc(wsLogoFile(y), 120)}" ${IMG} width="120" height="120" alt=""><b>${y}${z > y ? `–${z}` : ''} ${esc(finalSeries(y).name)}</b><span>${esc(D.logoAbout[wsLogoFile(y)] || '')}</span></a>`; }).join('')}</div>` : '')
     + `<h2>Divisions</h2><div class="lgrid">${Object.keys(D.divs).map(k => { const [sb, dv] = k.split('-').map(Number), f = markFile(`div_${divName(sb, dv).toLowerCase().replace(/[^a-z]+/g, '_')}.png`); return D.logos.includes(f) ? `<a class="lcard" href="#division-${sb}-${dv}"><img src="${logoSrc(f, 120)}" ${IMG} width="120" height="120" alt=""><b>${esc(divName(sb, dv))}</b><i>${esc(subName(sb))}</i><span>${esc(D.logoAbout[f] || '')}</span></a>` : ''; }).join('')}</div>` + oldMarks()
     + bySub.map(([name, xs]) => `<h2>${esc(name)}</h2><div class="lgrid">${xs.map(id => `<a class="lcard" href="#team-${id}-logo"><img src="${logoSrc(logoFile(id), 120)}" ${IMG} width="120" height="120" alt=""><b>${esc(T[id].city)} ${esc(T[id].nick)}</b><i>${esc(divName(T[id].sub, T[id].div))}</i><span>${esc(D.logoAbout[logoFile(id)] || D.logoAbout[T[id].logo])}</span>${logoEras(id).length > 1 ? `<i>since ${logoEras(id).slice(-1)[0][0]}</i>` : ''}</a>`).join('')}</div>`).join(''));
 }
@@ -2283,8 +2283,13 @@ function finalSeries(y) {
 }
 const WS_YEARS = YEARS.filter(y => finalSeries(y));
 // The final gets its own logo once MLB's did (CLAUDE.md, World Series logos): none before 1978, then logos/png/ws_<year>.png (logos/series.js).
+// D.wsKeep ({first year: last year}) says how long a design stays in use, so the years between show it too.
 const WS_LOGO_FROM = 1978;
-const wsLogoFile = y => y >= WS_LOGO_FROM && y <= LAST && D.logos.includes(`ws_${y}.png`) ? `ws_${y}.png` : '';
+const wsLogoFile = y => {
+  if (y < WS_LOGO_FROM || y > LAST) return '';
+  const has = k => D.logos.includes(`ws_${k}.png`), k = has(y) ? y : Object.keys(D.wsKeep || {}).find(k => k <= y && y <= D.wsKeep[k]);
+  return k && has(k) ? `ws_${k}.png` : '';
+};
 const wsLogo = (y, size) => wsLogoFile(y) ? markImg(wsLogoFile(y), size, `${y} ${finalSeries(y)?.name || 'World Series'}`) : '';
 const wsLink = (y, text) => finalSeries(y) ? `<a href="#ws-${y}">${text || `${y} ${esc(finalSeries(y).name)}`}</a>` : (text || String(y));
 // The story of one game, from its line score and box score.

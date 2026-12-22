@@ -19,6 +19,7 @@ fs.mkdirSync(path.join(PUB, 'logos'), { recursive: true });
 const logoDir = path.join(ROOT, 'logos', 'png');
 D.logos = fs.existsSync(logoDir) ? fs.readdirSync(logoDir).filter(f => f.endsWith('.png')) : [];
 D.logos.forEach(f => fs.copyFileSync(path.join(logoDir, f), path.join(PUB, 'logos', f)));
+D.wsKeep = require('./logos/series.js').KEEP; // how long each World Series logo stays in use
 // Small copies (logos/thumbs.py) for icons and crests, so a page of logos doesn't pull 500px PNGs; the page falls back to the full file.
 D.thumbs = {};
 ['sm', 'md'].forEach(sz => {

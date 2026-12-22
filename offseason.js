@@ -91,7 +91,9 @@ for (const [y, e] of Object.entries(marks)) {
 }
 
 // The championship series gets its own logo from 1978 (CLAUDE.md, World Series logos): draw them a few years ahead.
-const wsDue = Array.from({ length: 4 }, (_, i) => last + 1 + i).filter(y => y >= 1978 && !png(`ws_${y}.png`));
+// A plain design serves several seasons (KEEP in logos/series.js), so only the years no design covers are listed.
+const { wsFile } = require('./logos/series.js');
+const wsDue = Array.from({ length: 4 }, (_, i) => last + 1 + i).filter(y => y >= 1978 && !wsFile(y, png));
 if (wsDue.length) console.log(`${process.env.GITHUB_ACTIONS ? '::warning::' : ''}World Series logos still to draw (logos/series.js): ${wsDue.join(', ')}`);
 
 // Who hosts the All-Star Game, for the next ten seasons (allstar-hosts.js).
