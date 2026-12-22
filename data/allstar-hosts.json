@@ -1,5 +1,5 @@
 {
-"_planned": {"1983":713,"1984":769,"1985":786,"1986":4,"1987":792,"1988":789,"1989":788},
+"_planned": {"1983":713,"1984":769,"1985":786,"1986":4,"1987":792,"1988":789,"1989":788,"1990":818},
 "_how": "Where each All-Star Game was really played, as SBL team ids. OOTP's export never names the park (games.js read the all-star team's own park until December 2026, which is wrong), so write each host here: from the box score's Ballpark line, or the All-Star Game Location set in the preseason. games.js uses it when it saves a season, allstar-hosts.js when it plans. 1903, 1904 and 1906 were read from box scores in old backups; the pages and logos of 1873 to 1906 still show the old guesses.",
 "1903": 74,
 "1904": 71,
