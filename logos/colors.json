@@ -3671,6 +3671,42 @@
   "#0E5A3C",
   "#F0D48A"
  ],
+ "ws_1992.png": [
+  "#14213D",
+  "#C8102E",
+  "#0E5A3C",
+  "#F0D48A"
+ ],
+ "ws_1993.png": [
+  "#14213D",
+  "#C8102E",
+  "#0E5A3C",
+  "#F0D48A"
+ ],
+ "ws_1994.png": [
+  "#14213D",
+  "#C8102E",
+  "#0E5A3C",
+  "#F0D48A"
+ ],
+ "ws_1995.png": [
+  "#14213D",
+  "#C8102E",
+  "#0E5A3C",
+  "#F0D48A"
+ ],
+ "ws_1996.png": [
+  "#14213D",
+  "#C8102E",
+  "#0E5A3C",
+  "#F0D48A"
+ ],
+ "ws_1997.png": [
+  "#14213D",
+  "#C8102E",
+  "#0E5A3C",
+  "#F0D48A"
+ ],
  "oklahoma_city_comets_1974.png": [
   "#005DAA",
   "#89D1F4"
@@ -4959,6 +4995,109 @@
   "#0E5A5A",
   "#7FA62E"
  ],
+ "cairo_pharohs_1992.png": [
+  "#F37A03",
+  "#1F3A8A",
+  "#FFFFFF"
+ ],
+ "rome_gladiators_1992.png": [
+  "#791730",
+  "#A1A9AD",
+  "#FFFFFF"
+ ],
+ "dakar_baobabs_1992.png": [
+  "#12813F",
+  "#F2B705"
+ ],
+ "tel_aviv_sabras_1992.png": [
+  "#1F5FA8",
+  "#E8743B",
+  "#FFFFFF",
+  "#FFEA01"
+ ],
+ "vancouver_canadians_1993.png": [
+  "#D50032",
+  "#FFFFFF"
+ ],
+ "houston_astros_1993.png": [
+  "#002D62",
+  "#EB6E1F",
+  "#FFFFFF"
+ ],
+ "brisbane_bandits_1993.png": [
+  "#D8C18D",
+  "#CC202A"
+ ],
+ "monterrey_sultanes_1993.png": [
+  "#155918",
+  "#FFC001"
+ ],
+ "belgrade_wolves_1992.png": [
+  "#56616E",
+  "#C6363C"
+ ],
+ "moscow_cosmonauts_1992.png": [
+  "#F2641E",
+  "#1B1E3C",
+  "#FFFFFF"
+ ],
+ "allstar_1992.png": [
+  "#EF5A3C",
+  "#8CC63F",
+  "#4C4B55",
+  "#FFF3D6"
+ ],
+ "santiago_huasos_1993.png": [
+  "#A51E2D",
+  "#1F3A5F",
+  "#FFFFFF"
+ ],
+ "rosario_canallas_1993.png": [
+  "#00337F",
+  "#FFD100",
+  "#FFFFFF"
+ ],
+ "port_of_spain_steelpans_1993.png": [
+  "#CE1126",
+  "#000000",
+  "#FFFFFF"
+ ],
+ "minnesota_twins_alt_1993.png": [
+  "#031F40",
+  "#E20E32",
+  "#FFFFFF"
+ ],
+ "milwaukee_brewers_alt_1993.png": [
+  "#0A2351",
+  "#B6922E",
+  "#FFFFFF"
+ ],
+ "shanghai_dragons_alt_1993.png": [
+  "#008CC1",
+  "#BE1E2D",
+  "#FFFFFF"
+ ],
+ "dhaka_rickshaws_alt_1993.png": [
+  "#D81B60",
+  "#FFC72C",
+  "#141012",
+  "#FFFFFF"
+ ],
+ "orlando_manatees.png": [
+  "#5E8FA6",
+  "#F28C28",
+  "#FFFFFF"
+ ],
+ "honolulu_islanders.png": [
+  "#C8375F",
+  "#0F5C5A",
+  "#FFFFFF"
+ ],
+ "allstar_1993.png": [
+  "#8C4A22",
+  "#23407F",
+  "#F2B33D"
+ ],
  "classic_1904.png": [
   "#123A5E",
   "#D9A441"
@@ -5138,108 +5277,5 @@
  "div_southeast_asia_1969.png": [
   "#4A2A6B",
   "#D4AF37"
- ],
- "belgrade_wolves_1992.png": [
-  "#56616E",
-  "#C6363C"
- ],
- "moscow_cosmonauts_1992.png": [
-  "#F2641E",
-  "#1B1E3C",
-  "#FFFFFF"
- ],
- "allstar_1992.png": [
-  "#EF5A3C",
-  "#8CC63F",
-  "#4C4B55",
-  "#FFF3D6"
- ],
- "ws_1992.png": [
-  "#14213D",
-  "#C8102E",
-  "#0E5A3C",
-  "#F0D48A"
- ],
- "ws_1993.png": [
-  "#14213D",
-  "#C8102E",
-  "#0E5A3C",
-  "#F0D48A"
- ],
- "ws_1994.png": [
-  "#14213D",
-  "#C8102E",
-  "#0E5A3C",
-  "#F0D48A"
- ],
- "ws_1995.png": [
-  "#14213D",
-  "#C8102E",
-  "#0E5A3C",
-  "#F0D48A"
- ],
- "ws_1996.png": [
-  "#14213D",
-  "#C8102E",
-  "#0E5A3C",
-  "#F0D48A"
- ],
- "ws_1997.png": [
-  "#14213D",
-  "#C8102E",
-  "#0E5A3C",
-  "#F0D48A"
- ],
- "cairo_pharohs_1992.png": [
-  "#F37A03",
-  "#1F3A8A",
-  "#FFFFFF"
- ],
- "rome_gladiators_1992.png": [
-  "#791730",
-  "#A1A9AD",
-  "#FFFFFF"
- ],
- "dakar_baobabs_1992.png": [
-  "#12813F",
-  "#F2B705"
- ],
- "tel_aviv_sabras_1992.png": [
-  "#1F5FA8",
-  "#E8743B",
-  "#FFFFFF",
-  "#FFEA01"
- ],
- "orlando_manatees.png": [
-  "#5E8FA6",
-  "#F28C28",
-  "#FFFFFF"
- ],
- "honolulu_islanders.png": [
-  "#C8375F",
-  "#0F5C5A",
-  "#FFFFFF"
- ],
- "allstar_1993.png": [
-  "#8C4A22",
-  "#23407F",
-  "#F2B33D"
- ],
- "vancouver_canadians_1993.png": [
-  "#D50032",
-  "#FFFFFF"
- ],
- "houston_astros_1993.png": [
-  "#002D62",
-  "#EB6E1F",
-  "#FFFFFF"
- ],
- "brisbane_bandits_1993.png": [
-  "#D8C18D",
-  "#CC202A"
- ],
- "monterrey_sultanes_1993.png": [
-  "#155918",
-  "#FFC001"
  ]
 }
