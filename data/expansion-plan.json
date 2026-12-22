@@ -5570,7 +5570,64 @@
      "park": "municipal stadium",
      "added": "240-club plan",
      "note": "the Great Smoky Mountains; a Tennessee rival for Nashville and Memphis",
-     "replaced": "Chattanooga Choo-Choos"
+     "replaced": "Chattanooga Choo-Choos",
+     "abbr": "KNX",
+     "logo": "knoxville_smokies.png",
+     "colors": [
+      "#2F5D7C",
+      "#E58A2B",
+      "#FFFFFF",
+      "#2F5D7C"
+     ],
+     "ootp": {
+      "nation": 206,
+      "cityId": 39092
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Johnson City",
+       "nick": "Switchmen"
+      },
+      {
+       "level": "AA",
+       "city": "Kingsport",
+       "nick": "Bookbinders"
+      },
+      {
+       "level": "A",
+       "city": "Oak Ridge",
+       "nick": "Neutrons"
+      }
+     ],
+     "farmAbbr": [
+      "JCY",
+      "KPT",
+      "OKR"
+     ],
+     "firstPark": {
+      "park": "Knoxville Municipal Stadium",
+      "capacity": 27000,
+      "lines": [
+       330,
+       360,
+       385,
+       405,
+       385,
+       360,
+       330
+      ],
+      "walls": [
+       10,
+       10,
+       10,
+       10,
+       10,
+       10,
+       10
+      ],
+      "quirk": "below the Smokies, with the ridge line showing over the center field fence on a clear day"
+     }
     },
     {
      "city": "Dhaka",
@@ -5581,7 +5638,64 @@
      "divFrom1969": 8,
      "park": "municipal stadium",
      "note": "Dacca, East Pakistan; Bangladesh from 1971, spelled Dhaka from 1982",
-     "added": "240-club plan"
+     "added": "240-club plan",
+     "abbr": "DHA",
+     "logo": "dhaka_rickshaws.png",
+     "colors": [
+      "#D81B60",
+      "#FFC72C",
+      "#FFFFFF",
+      "#D81B60"
+     ],
+     "ootp": {
+      "nation": 17,
+      "cityId": 20405
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Chittagong",
+       "nick": "Shipbreakers"
+      },
+      {
+       "level": "AA",
+       "city": "Khulna",
+       "nick": "Jute Millers"
+      },
+      {
+       "level": "A",
+       "city": "Sylhet",
+       "nick": "Tea Planters"
+      }
+     ],
+     "farmAbbr": [
+      "CGP",
+      "KHL",
+      "SYT"
+     ],
+     "firstPark": {
+      "park": "Dacca Stadium",
+      "capacity": 33000,
+      "lines": [
+       335,
+       365,
+       385,
+       410,
+       385,
+       365,
+       335
+      ],
+      "walls": [
+       8,
+       8,
+       8,
+       8,
+       8,
+       8,
+       8
+      ],
+      "quirk": "a round city stadium; the outfield is slow and heavy in the monsoon months"
+     }
     }
    ]
   },

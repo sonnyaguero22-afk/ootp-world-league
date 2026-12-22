@@ -188,6 +188,8 @@ Generated from `data/expansion-plan.json` by `node expansion.js` (edit the JSON,
 | 1969 | Algiers Fennecs (ALG) | Iberia | Stade du 5 Juillet, 30,000: named for independence day, 5 July 1962; above the bay, with a sea breeze in the evening that knocks down fly balls to left | Oran Gazelles | Constantine Cirtans | Sétif Highlanders |
 | 1969 | Belo Horizonte Mineiros (BHZ) | South America | Mineirão, 34,000: by the Pampulha lake, with the Serra do Curral behind the plate; a big, round field for Minas Gerais | Uberlândia Zebus | Juiz de Fora Tupis | Contagem Metalúrgicos |
 | 1969 | Stockholm Crowns (STO) | Central Europe | Råsunda Bollplan, 28,000: in Solna beside the football ground; long June evenings mean games end in daylight near midnight | Göteborg Herrings | Uppsala Runes | Västerås Hammers |
+| 1970 | Knoxville Smokies (KNX) | Heartland | Knoxville Municipal Stadium, 27,000: below the Smokies, with the ridge line showing over the center field fence on a clear day | Johnson City Switchmen | Kingsport Bookbinders | Oak Ridge Neutrons |
+| 1970 | Dhaka Rickshaws (DHA) | Arabia | Dacca Stadium, 33,000: a round city stadium; the outfield is slow and heavy in the monsoon months | Chittagong Shipbreakers | Khulna Jute Millers | Sylhet Tea Planters |
 
 ## The 1969 realignment
 
@@ -198,7 +200,7 @@ Clubs in each division once all 240 have joined; *italic* clubs are still to com
 | Division | Clubs |
 |---|---|
 | Northeast | New York Yankees, Philadelphia Phillies, Montreal Expos, Boston Red Sox, Toronto Blue Jays, Brooklyn Robins (first the Brooklyn Bridegrooms), Buffalo Bisons, Rochester Lilacs, Newark Peppers, *Halifax Bluenoses (1984)*, *Ottawa Lynx (1991)*, *Quebec City Voltigeurs (2022)* |
-| Great Lakes | Detroit Tigers, Chicago White Sox, Pittsburgh Pirates, Milwaukee Brewers, Cleveland Guardians, Indianapolis Racers, Minnesota Twins, Cincinnati Reds (first the Cincinnati Red Stockings), Winnipeg Grain Kings, Chicago Whales, *Columbus Clippers (1974)*, *Toledo Mud Hens (1982)* |
+| Great Lakes | Detroit Tigers, Chicago White Sox, Pittsburgh Blue Chips, Milwaukee Brewers, Cleveland Guardians, Indianapolis Racers, Minnesota Twins, Cincinnati Reds (first the Cincinnati Red Stockings), Winnipeg Grain Kings, Chicago Whales, *Columbus Clippers (1974)*, *Toledo Mud Hens (1982)* |
 | Heartland | St. Louis Cardinals, Omaha Storm Chasers, Kansas City Royals, Nashville Sounds, New Orleans Pelicans, Oklahoma City Comets, Louisville Sluggers, Memphis Chicks, Little Rock Pinnacles, *Knoxville Smokies (1970)*, *Tulsa Drillers (1977)*, *Birmingham Barons (1985)* |
 | Atlantic Coast | Washington Nationals, Raleigh Oaks, Charlotte Knights, Baltimore Orioles, Richmond Flying Squirrels, Miami Marlins, Tampa Bay Rays, Atlanta Braves, Charleston Palmettos, *Savannah Privateers (1975)*, *Jacksonville Suns (1979)*, *Orlando Manatees (1993)* |
 | Southwest | Austin Bats, Dallas Rangers, Houston Astros, San Antonio Missions, Amarillo Armadillos, Denver Grizzlies, Phoenix Firebirds, Boise Spuds, *Salt Lake City Trappers (1980)*, *Albuquerque Roadrunners (1996)*, *Las Vegas High Rollers (1998)*, *El Paso Chihuahuas (2007)* |
