@@ -74,7 +74,7 @@ Generated from `data/expansion-plan.json` by `node expansion.js` (edit the JSON,
 | 1969 | Medellín Paisas (derby with Bogotá) | Northern Cone | Algiers Fennecs (the desert fox, Algeria's national animal) | Western Seas | 180 |
 | 1969 | Belo Horizonte Mineiros | Southern Cone | Stockholm Crowns | Central Europe | 180 |
 | 1970 | Knoxville Smokies (the Great Smoky Mountains; a Tennessee rival for Nashville and Memphis) | Heartland | Dhaka Rickshaws (Dacca, East Pakistan; Bangladesh from 1971, spelled Dhaka from 1982) | Indian Ocean | 182 |
-| 1972 | Culiacán Tomateros | Mexico | Karachi Kings | Indian Ocean | 184 |
+| 1972 | Culiacán Tomateros (the vegetable capital of Sinaloa, named for its tomatoes) | Mexico | Karachi Kings (the port on the Arabian Sea, Pakistan's largest city) | Indian Ocean | 184 |
 | 1974 | Columbus Clippers (Ohio derby with Cincinnati and Cleveland) | Great Lakes | Hagåtña Coconut Crabs (Guam) | Oceania | 186 |
 | 1975 | Savannah Privateers | Atlantic Coast | Oslo Trolls | Western Seas | 188 |
 | **New markets** | | | | | |
@@ -191,6 +191,8 @@ Generated from `data/expansion-plan.json` by `node expansion.js` (edit the JSON,
 | 1969 | Stockholm Crowns (STO) | Central Europe | Råsunda Bollplan, 28,000: in Solna beside the football ground; long June evenings mean games end in daylight near midnight | Göteborg Herrings | Uppsala Runes | Västerås Hammers |
 | 1970 | Knoxville Smokies (KNX) | Heartland | Knoxville Municipal Stadium, 27,000: below the Smokies, with the ridge line showing over the center field fence on a clear day | Johnson City Switchmen | Kingsport Bookbinders | Oak Ridge Neutrons |
 | 1970 | Dhaka Rickshaws (DHA) | Indian Ocean | Dacca Stadium, 33,000: a round city stadium; the outfield is slow and heavy in the monsoon months | Chittagong Shipbreakers | Khulna Jute Millers | Sylhet Tea Planters |
+| 1972 | Culiacán Tomateros (CLN) | Caribbean | Estadio Municipal de Culiacán, 26,000: by the river where the Humaya and the Tamazula meet; warm, still winter nights and tomato fields past the lights | Guasave Camaroneros | El Fuerte Zorros | Escuinapa Salineros |
+| 1972 | Karachi Kings (KHI) | Indian Ocean | Karachi Municipal Stadium, 36,000: open to the sea breeze off the Arabian Sea, which blows in from right field every afternoon | Hyderabad Bangle Makers | Sukkur Boatmen | Thatta Tilemakers |
 
 ## The 1969 realignment
 

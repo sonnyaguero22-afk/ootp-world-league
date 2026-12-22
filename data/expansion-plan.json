@@ -5717,7 +5717,65 @@
      "sub": 0,
      "div": 7,
      "divFrom1969": 6,
-     "park": "municipal stadium"
+     "park": "municipal stadium",
+     "note": "the vegetable capital of Sinaloa, named for its tomatoes",
+     "abbr": "CLN",
+     "logo": "culiacan_tomateros.png",
+     "colors": [
+      "#C8231C",
+      "#2E7D32",
+      "#FFFFFF",
+      "#C8231C"
+     ],
+     "ootp": {
+      "nation": 124,
+      "cityId": 15963
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Guasave",
+       "nick": "Camaroneros"
+      },
+      {
+       "level": "AA",
+       "city": "El Fuerte",
+       "nick": "Zorros"
+      },
+      {
+       "level": "A",
+       "city": "Escuinapa",
+       "nick": "Salineros"
+      }
+     ],
+     "farmAbbr": [
+      "GSV",
+      "FUE",
+      "ESC"
+     ],
+     "firstPark": {
+      "park": "Estadio Municipal de Culiacán",
+      "capacity": 26000,
+      "lines": [
+       335,
+       365,
+       380,
+       405,
+       380,
+       365,
+       335
+      ],
+      "walls": [
+       10,
+       10,
+       10,
+       10,
+       10,
+       10,
+       10
+      ],
+      "quirk": "by the river where the Humaya and the Tamazula meet; warm, still winter nights and tomato fields past the lights"
+     }
     },
     {
      "city": "Karachi",
@@ -5726,7 +5784,65 @@
      "sub": 1,
      "div": 8,
      "divFrom1969": 8,
-     "park": "municipal stadium"
+     "park": "municipal stadium",
+     "note": "the port on the Arabian Sea, Pakistan's largest city",
+     "abbr": "KHI",
+     "logo": "karachi_kings.png",
+     "colors": [
+      "#0E4C6D",
+      "#E8B23A",
+      "#FFFFFF",
+      "#0E4C6D"
+     ],
+     "ootp": {
+      "nation": 143,
+      "cityId": 37012
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Hyderabad",
+       "nick": "Bangle Makers"
+      },
+      {
+       "level": "AA",
+       "city": "Sukkur",
+       "nick": "Boatmen"
+      },
+      {
+       "level": "A",
+       "city": "Thatta",
+       "nick": "Tilemakers"
+      }
+     ],
+     "farmAbbr": [
+      "HDS",
+      "SUK",
+      "THT"
+     ],
+     "firstPark": {
+      "park": "Karachi Municipal Stadium",
+      "capacity": 36000,
+      "lines": [
+       330,
+       360,
+       380,
+       410,
+       380,
+       360,
+       330
+      ],
+      "walls": [
+       8,
+       8,
+       8,
+       8,
+       8,
+       8,
+       8
+      ],
+      "quirk": "open to the sea breeze off the Arabian Sea, which blows in from right field every afternoon"
+     }
     }
    ]
   },
