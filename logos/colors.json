@@ -3941,5 +3941,17 @@
  "veracruz_jarochos_1976.png": [
   "#C8202F",
   "#12564D"
+ ],
+ "zurich_gnomes_1976.png": [
+  "#FFD700",
+  "#000000"
+ ],
+ "dakar_baobabs_1976.png": [
+  "#12813F",
+  "#F2B705"
+ ],
+ "santiago_cibaenos_1976.png": [
+  "#0F6B4F",
+  "#F2A33A"
  ]
 }
