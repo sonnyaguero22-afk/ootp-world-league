@@ -4306,6 +4306,78 @@
   "#F6C426",
   "#15307A"
  ],
+ "santo_domingo_tigres_1984.png": [
+  "#000000",
+  "#FFC001"
+ ],
+ "guadalajara_mariachis_1984.png": [
+  "#1E1E9E",
+  "#FFC001"
+ ],
+ "cleveland_guardians_1984.png": [
+  "#E31937",
+  "#002B5C"
+ ],
+ "bangkok_elephants_1984.png": [
+  "#233F94",
+  "#E6E6E6"
+ ],
+ "wellington_gales_1984.png": [
+  "#1E3A5F",
+  "#9FB4C7"
+ ],
+ "halifax_bluenoses.png": [
+  "#0E6377",
+  "#F3DDA3",
+  "#FFFFFF"
+ ],
+ "chengdu_pandas.png": [
+  "#7DB942",
+  "#1F2421",
+  "#FFFFFF"
+ ],
+ "allstar_1984.png": [
+  "#1D5C3A",
+  "#C8102E",
+  "#F2C230",
+  "#8A4A22"
+ ],
+ "classic_1984.png": [
+  "#B23A2E",
+  "#14284F",
+  "#F2B632",
+  "#4F9A4A"
+ ],
+ "torreón_algodoneros_alt_1984.png": [
+  "#155918",
+  "#FFC001",
+  "#FFFFFF"
+ ],
+ "little_rock_pinnacles_alt_1984.png": [
+  "#14532D",
+  "#A9D6E5",
+  "#FFFFFF"
+ ],
+ "veracruz_jarochos_alt_1984.png": [
+  "#C8202F",
+  "#12564D",
+  "#FFFFFF"
+ ],
+ "algiers_fennecs_alt_1984.png": [
+  "#006233",
+  "#FFFFFF",
+  "#D21034"
+ ],
+ "stockholm_crowns_alt_1984.png": [
+  "#006AA7",
+  "#FECC00",
+  "#FFFFFF"
+ ],
+ "culiacan_tomateros_alt_1984.png": [
+  "#C8231C",
+  "#2E7D32",
+  "#FFFFFF"
+ ],
  "classic_1904.png": [
   "#123A5E",
   "#D9A441"
@@ -4485,57 +4557,5 @@
  "div_southeast_asia_1969.png": [
   "#4A2A6B",
   "#D4AF37"
- ],
- "torreón_algodoneros_alt_1984.png": [
-  "#155918",
-  "#FFC001",
-  "#FFFFFF"
- ],
- "little_rock_pinnacles_alt_1984.png": [
-  "#14532D",
-  "#A9D6E5",
-  "#FFFFFF"
- ],
- "veracruz_jarochos_alt_1984.png": [
-  "#C8202F",
-  "#12564D",
-  "#FFFFFF"
- ],
- "algiers_fennecs_alt_1984.png": [
-  "#006233",
-  "#FFFFFF",
-  "#D21034"
- ],
- "stockholm_crowns_alt_1984.png": [
-  "#006AA7",
-  "#FECC00",
-  "#FFFFFF"
- ],
- "culiacan_tomateros_alt_1984.png": [
-  "#C8231C",
-  "#2E7D32",
-  "#FFFFFF"
- ],
- "halifax_bluenoses.png": [
-  "#0E6377",
-  "#F3DDA3",
-  "#FFFFFF"
- ],
- "chengdu_pandas.png": [
-  "#7DB942",
-  "#1F2421",
-  "#FFFFFF"
- ],
- "allstar_1984.png": [
-  "#1D5C3A",
-  "#C8102E",
-  "#F2C230",
-  "#8A4A22"
- ],
- "classic_1984.png": [
-  "#B23A2E",
-  "#14284F",
-  "#F2B632",
-  "#4F9A4A"
  ]
 }
