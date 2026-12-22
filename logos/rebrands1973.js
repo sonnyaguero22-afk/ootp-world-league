@@ -172,7 +172,7 @@ module.exports = () => {
       const BASE = 'M40,366 C110,356 180,372 250,366 C320,360 390,372 460,362 V470 H40 Z';
       return `<path data-edge="" d="${SC}" fill="${R}" stroke="${Dr}" stroke-width="8" stroke-linejoin="round"/>` + rim + f(FIELD, C) + teeth + clip('pk73f', FIELD, sun + tail + hall + wingA + f(BASE, R)) + body
         + flower(72, 352, 0.62) + flower(428, 358, 0.62) + flower(394, 374, 0.46) + flower(212, 364, 0.42)
-        + tx('北京凤凰', 250, 416, 52, C, { font: HAN, len: 236 }) + tx('BEIJING', 250, 445, 18, Y, { font: SLAB, weight: 800, len: 104 });
+        + tx('北京凤凰', 250, 416, 52, C, { font: HAN, len: 236 }) + tx('PEKING', 250, 445, 18, Y, { font: SLAB, weight: 800, len: 104 });
     } };
 
   return out;
