@@ -4209,5 +4209,29 @@
   "#E8743B",
   "#FFFFFF",
   "#FFEA01"
+ ],
+ "yokohama_baystars_alt_1979.png": [
+  "#560F73",
+  "#FFC001"
+ ],
+ "sydney_blue_sox_alt_1979.png": [
+  "#233F94",
+  "#D8C18D"
+ ],
+ "johannesburg_goldminers_alt_1979.png": [
+  "#FFD700",
+  "#9B0101"
+ ],
+ "saigon_rivermen_alt_1979.png": [
+  "#9C2230",
+  "#58B5A0"
+ ],
+ "liverpool_liverbirds_alt_1979.png": [
+  "#B3122A",
+  "#5BA897"
+ ],
+ "oakland_acorns_alt_1979.png": [
+  "#5E3B1F",
+  "#9DBF3B"
  ]
 }
