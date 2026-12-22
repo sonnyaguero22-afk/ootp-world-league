@@ -147,7 +147,7 @@ module.exports = () => {
       const bam = y => p(`M34,${y} H466 V${y + 22} H34 Z`, Y, 7, ND) + p(`M38,${y + 3} H462 V${y + 9} H38 Z`, YL) + p(`M38,${y + 15} H462 V${y + 20} H38 Z`, YD) + [112, 204, 296, 388].map(x => ln(`M${x},${y - 1} V${y + 23}`, ND, 9) + ln(`M${x},${y + 1} V${y + 21}`, YL, 4)).join('');
       const flower = (x, y, s, r = 0) => at(x, y, r, s, range(5, i => at(0, 0, i * 72, 1, p('M0,-3 C-15,-10 -17,-29 0,-29 C17,-29 15,-10 0,-3 Z', C, 3.5, RX) + p('M0,-5 C-7,-9 -8,-16 0,-18 C8,-16 7,-9 0,-5 Z', PK))) + dot(0, 0, 5.5, Y, 2.5, RX));
       const leaf = (x, y, a, s) => at(x, y, a, s, p('M0,0 C10,-13 26,-13 38,0 C26,11 10,11 0,0 Z', L, 3.5, RX) + ln('M6,0 H28', '#9CC98B', 2.6));
-      const CH = [['&#20840;', 117, 212, -13], ['&#26143;', 205, 228, -4], ['&#26126;', 295, 228, 4], ['&#36093;', 383, 212, 13]];
+      const CH = [['&#20840;', 117, 212, -13], ['&#26126;', 205, 228, -4], ['&#26143;', 295, 228, 4], ['&#36093;', 383, 212, 13]];
       const g = (s, x, y, r, c, w, f) => `<text transform="translate(${x} ${y}) rotate(${r})" lang="zh-Hant" font-family="${ZH}" font-weight="bold" font-size="76" fill="${f}" text-anchor="middle"${halo(c, w)}>${s}</text>`;
       return box(-12, 0, 524, 526) + outline([CAN, SIGN, POLE, TIP, 'M34,308 H466 V330 H34 Z M34,434 H466 V456 H34 Z'], [[ND, 46], [C, 32], [ND, 18]])
         // the pole, and the board under the umbrella
