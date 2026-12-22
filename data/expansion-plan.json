@@ -7410,7 +7410,65 @@
      "div": 3,
      "divFrom1969": 3,
      "park": "modern ballpark",
-     "note": "Florida derby"
+     "note": "Florida derby",
+     "abbr": "ORM",
+     "logo": "orlando_manatees.png",
+     "colors": [
+      "#5E8FA6",
+      "#F28C28",
+      "#FFFFFF",
+      "#5E8FA6"
+     ],
+     "ootp": {
+      "nation": 206,
+      "cityId": 57649
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Lakeland",
+       "nick": "Swan Keepers"
+      },
+      {
+       "level": "AA",
+       "city": "Kissimmee",
+       "nick": "Cowhunters"
+      },
+      {
+       "level": "A",
+       "city": "Titusville",
+       "nick": "Countdown"
+      }
+     ],
+     "farmAbbr": [
+      "LKL",
+      "KSM",
+      "TTV"
+     ],
+     "firstPark": {
+      "park": "Orange Blossom Park",
+      "capacity": 33000,
+      "lines": [
+       328,
+       364,
+       382,
+       400,
+       382,
+       360,
+       330
+      ],
+      "walls": [
+       8,
+       8,
+       8,
+       8,
+       8,
+       8,
+       16
+      ],
+      "quirk": "among the last orange groves inside the city, most of them killed by the freezes of the 1980s; on a clear night a launch from the Cape lights the sky past right field, and in summer it thunders almost every afternoon at four",
+      "rule": "Play stops for a rocket launch. The clock on the scoreboard counts down, and nobody has ever complained."
+     }
     },
     {
      "city": "Honolulu",
@@ -7419,7 +7477,65 @@
      "sub": 1,
      "div": 9,
      "divFrom1969": 9,
-     "park": "modern ballpark"
+     "park": "modern ballpark",
+     "abbr": "HNL",
+     "logo": "honolulu_islanders.png",
+     "colors": [
+      "#C8375F",
+      "#0F5C5A",
+      "#FFFFFF",
+      "#C8375F"
+     ],
+     "ootp": {
+      "nation": 206,
+      "cityId": 32457
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Hilo",
+       "nick": "Black Sands"
+      },
+      {
+       "level": "AA",
+       "city": "Kahului",
+       "nick": "Paniolos"
+      },
+      {
+       "level": "A",
+       "city": "Lihu'e",
+       "nick": "Roosters"
+      }
+     ],
+     "farmAbbr": [
+      "HLO",
+      "KHU",
+      "LIH"
+     ],
+     "firstPark": {
+      "park": "Kewalo Basin Park",
+      "capacity": 30000,
+      "lines": [
+       325,
+       360,
+       380,
+       398,
+       384,
+       366,
+       335
+      ],
+      "walls": [
+       8,
+       8,
+       8,
+       8,
+       10,
+       10,
+       10
+      ],
+      "quirk": "on the Honolulu waterfront between the sampan harbor and Diamond Head; the trade wind blows in from right-center on most evenings and the showers it brings are over before the grounds crew arrives",
+      "rule": "A rainbow behind the pitcher is part of the background. A batter may not ask for time because of one."
+     }
     }
    ]
   },
