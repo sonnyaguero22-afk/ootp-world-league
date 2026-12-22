@@ -1083,5 +1083,21 @@
  {"y":1979,"t":696,"c":"gamble","n":1,"i":1,"from":1978,"text":"The inquiry into [t696] asked for the bookmakers' ledgers. There had been a small fire."},
  {"y":1979,"t":77,"c":"mound","n":0,"i":1,"from":1979,"text":"The mound in the visitors' bullpen at Stade municipal de Paris was found to slope the wrong way. [S77] own did not."},
  {"y":1979,"v":1984,"text":"A Tokyo newspaper printed the letter behind the fine: a promise of ballpark work, on the Baltimore bid's paper, with the names of three delegations blacked out. The league opened a second inquiry. It wanted to ask about the eleven countries that had backed Calcutta until it went out, and then voted for Baltimore."}
+],
+"1980": [
+ {"y":1980,"r":"Missouri rivalry","p":"5-21","k":"board","i":1,"x":21,"d":"04-18","text":"[T21] told the league that [t5] had flooded the infield before the April 18 game. [T5] said it had rained. It had not."},
+ {"y":1980,"r":"Florida rivalry","p":"32-35","k":"ban","i":1,"x":32,"len":4,"text":"After the fighting of May 10, [y1979], both clubs stopped selling tickets to anyone with an address in the other's city. It was to last four seasons."},
+ {"y":1980,"r":"Cascadia rivalry","p":"4-12","k":"home","i":2,"x":4,"text":"The cedar paddle came back by post, 25 years after it was taken, with no letter. It had been polished."},
+ {"y":1980,"r":"Habsburg rivalry","p":"80-96","k":"years","i":3,"x":80,"d":"05-09","text":"For the May 9 game, 75 years after the Waltz, both clubs printed the story of it in their programs. The two stories share a date."},
+ {"y":1980,"r":"Derby del Sole","p":"78-86","k":"years","i":4,"x":78,"text":"The Upside-Down Banner, 50 years on, became a play in Naples. [G86] bought half the seats on opening night in order to leave."},
+ {"y":1980,"r":"Emirates derby","p":"71-82","k":"dinner","i":1,"x":71,"text":"The boards made it up, eight years on. [T71] sent a case of wine, and [t82] sent it back, opened and approved."},
+ {"y":1980,"r":"Sydney–Melbourne rivalry","p":"54-73","k":"rout","i":0,"x":54,"d":"06-10","text":"[T54] won 13–3 on June 10. By morning the score was painted on a wall in Sydney. It has been painted over many times and always comes back."},
+ {"y":1980,"r":"Trans-Tasman rivalry","p":"73-83","k":"board","i":5,"x":83,"d":"04-15","text":"The two presidents would not shake hands before the April 15 game. A photographer waited two hours for it."},
+ {"y":1980,"r":"East River rivalry","p":"8-417","k":"back","i":0,"x":8,"d":"10-06","text":"The ban on travelling supporters ended. Several hundred of [g8] went to the October 6 game and were walked to their seats by police. Nothing happened, which the papers reported at length."},
+ {"y":1980,"r":"Mediterranean derby","p":"52-514","k":"rout","i":0,"x":514,"d":"05-30","text":"[T514] won 12–2 on May 30. By morning the score was painted on a wall in Barcelona. It has been painted over many times and always comes back."},
+ {"y":1980,"t":696,"c":"gamble","n":2,"i":0,"from":1978,"text":"The gamblers were banned from every ballpark in the league. [T696] were cleared, and nobody in the other stands has ever let them forget it."},
+ {"y":1980,"t":77,"c":"mound","n":1,"i":0,"from":1979,"text":"[T77] rebuilt the mound. It was measured again and found to be three inches too low."},
+ {"y":1980,"t":44,"c":"build","n":0,"i":0,"from":1980,"text":"[T44] gave the contract for a new press box at Estadio de la Condesa to a builder who turned out to be a director's brother-in-law."},
+ {"y":1980,"v":1984,"text":"Tokyo's committee took a petition for a new vote to the Classic in Nairobi. Twenty-nine countries signed it, as many as had voted for Tokyo. It needed thirty-four. Baltimore's committee held a crab dinner across the street and invited everyone who had not signed."}
 ]
 }

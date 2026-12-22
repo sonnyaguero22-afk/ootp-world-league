@@ -8,7 +8,7 @@ Enter each change in OOTP (the autopilot does it from `autopilot/offseason.json`
 
 Club legends go with the club: each park holds the club's Hall of Fame gallery and statues (`hof.js`), which move to a new park when it opens; `autopilot/offseason.json` lists them as `legends` on each new park. When naming a future park or part of one, a club legend already in its hall is a good name.
 
-Club kinds: 26 lifers, 110 traditional, 56 movers.
+Club kinds: 28 lifers, 110 traditional, 56 movers.
 
 | Season | Club | Change | Park | Capacity | Notes |
 |---|---|---|---|---|---|
@@ -1066,6 +1066,8 @@ Club kinds: 26 lifers, 110 traditional, 56 movers.
 | 1979 | Tel Aviv Sabras | Expansion | Yarkon Stadium | 31,400 | an expanded upper deck |
 | 1980 | Mazatlán Faroleros | Expansion | Estadio Olas Altas | 30,600 | extra seats along the foul lines |
 | 1980 | Port of Spain Steelpans | Expansion | Queen's Park Stadium | 28,000 | an expanded upper deck |
+| 1980 | Salt Lake City Trappers | New ballpark | Jordan River Stadium | 27,000 | the park the club joined the league with |
+| 1980 | Suva Iguanas | New ballpark | Laucala Bay Park | 24,000 | the park the club joined the league with |
 | 1981 | Belo Horizonte Mineiros | Expansion | Mineirão | 40,300 | extra seats along the foul lines |
 | 1981 | Portland Beavers | Expansion | Willamette Heights Park | 37,900 | a second deck over the grandstand |
 | 1982 | Hagåtña Coconut Crabs | Expansion | Paseo Field | 31,100 | a second deck over the grandstand |
