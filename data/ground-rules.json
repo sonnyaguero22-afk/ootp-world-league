@@ -459,5 +459,89 @@
  "696": {
   "Jack London Park": "The bullpen benches stand in foul ground and are in play. A throw that goes under one gives every runner one base, but a foul fly caught by a fielder sitting on one is an out."
  },
+ "785": {
+  "Estadio Municipal de Rosario": "A paper boat or a hat blown in off the Paraná is dead where it lands. The ball that caused the fuss is not."
+ },
+ "786": {
+  "Addis Ababa Stadium": "A visiting pitcher new to the altitude may ask once for a minute to catch his breath. He may not ask twice."
+ },
+ "787": {
+  "Queen's Park Stadium": "The bands in left must stop when the pitcher takes his sign. If one plays on through the pitch, it is thrown again."
+ },
+ "788": {
+  "Kaohsiung Municipal Stadium": "With a typhoon warning up, the umpires ask the harbor master, not the managers, whether to go on."
+ },
+ "789": {
+  "Estadio Atanasio Girardot": "During the flower fair in August, petals on the base paths stay there; a runner who slips on them runs at his own risk."
+ },
+ "790": {
+  "Stade du 5 Juillet": "A fly ball that the evening breeze carries back from foul ground into play is judged where it comes down, not where it was hit."
+ },
+ "791": {
+  "Mineirão": "Balls that lodge under the lip of the upper stand are doubles, however far they were still going."
+ },
+ "792": {
+  "Råsunda Bollplan": "No game in June may be stopped for darkness."
+ },
+ "817": {
+  "Dacca Stadium": "In the monsoon a ball that sticks in the outfield mud is live. The fielder must pull it out himself."
+ },
+ "818": {
+  "Knoxville Municipal Stadium": "When the haze off the Smokies hides the center field flag, the umpires check it between innings and may move a game to the next day."
+ },
+ "825": {
+  "Estadio Municipal de Culiacán": "A tomato thrown on the field is no interference unless it hits the ball."
+ },
+ "826": {
+  "Karachi Municipal Stadium": "If the sea breeze takes a fielder's cap, the play goes on; if he lets go of the ball to catch the cap, every runner gets a base."
+ },
+ "833": {
+  "Scioto Municipal Stadium": "The shadow of the main gate arches crosses the infield late in the day. A batter may ask for one new ball while it lies on the mound."
+ },
+ "834": {
+  "Paseo Field": "For a passing shower the players stay on the field, and only after ten minutes is the tarpaulin brought out."
+ },
+ "841": {
+  "Bull River Stadium": "Spanish moss that blows in from the oaks is cleared between batters; a ball that rolls into a clump of it is in play."
+ },
+ "842": {
+  "Ekeberg Stadion": "A ball that strikes the granite behind the center field fence and comes back over it is a home run."
+ },
+ "849": {
+  "Tulsa Fairgrounds Stadium": "A ball that hits the oil derrick is a home run, at any height, and the lights on it are run up from the bottom."
+ },
+ "850": {
+  "Ishite River Kyujo": "A mandarin that rolls down onto the field from the terraces is dead; the ball boys may keep it."
+ },
+ "857": {
+  "St. Johns River Stadium": "When a ship's horn sounds on the river in the middle of a pitch, the batter may ask for the pitch to be thrown again."
+ },
+ "858": {
+  "Stade de la Villette": "The iron columns of the cattle hall stand just behind the left field fence: a ball that comes back off one is a home run, and nobody has to argue over the sound."
+ },
+ "865": {
+  "Jordan River Stadium": "A ball lost in the evening glare off the peaks is a hit. No fielder is charged with an error on it after the lights come on."
+ },
+ "866": {
+  "Laucala Bay Park": "The grounds crew may cut a drain in the outfield between innings. A ball that runs into it is a double."
+ },
+ "874": {
+  "Fort Industry Park": "A ball that strikes the glass block wall is in play off any face of it, and a cracked block is worth two bases."
+ },
+ "875": {
+  "Duryu Yagujang": "At the second clap of thunder the infielders may leave the field; at the third everyone must."
+ },
+ "882": {
+  "North Common Field": "No pitch is thrown at noon until the Citadel gun has gone off."
+ },
+ "883": {
+  "Jinjiang Stadium": "A fly ball that lands in a tea table down the left field line is dead, and the club pays for the pot."
+ },
+ "890": {
+  "Sloss Field": "A ball that goes over the left field bleachers and into the furnace yard is a home run. It is left there, since the museum is closed at night."
+ },
+ "891": {
+  "Stadionul Obor": "If the lights fail, the game stands as it was at the last completed inning and is finished the next afternoon."
+ },
  "_how": "One ground rule for each ballpark, written from its own setting (Sonny, December 2026: keep the parks unique). Keyed by OOTP team id, then by the ballpark's name; shown on its page. Site lore only: OOTP has no ground rules. Write one for every new park when it opens, never the same one twice."
 }
