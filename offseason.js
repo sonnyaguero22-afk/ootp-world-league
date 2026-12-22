@@ -98,11 +98,15 @@ if (wsDue.length) console.log(`${process.env.GITHUB_ACTIONS ? '::warning::' : ''
 
 // Who hosts the All-Star Game, for the next ten seasons (allstar-hosts.js).
 for (const [y, id] of Object.entries(require('./allstar-hosts').planHosts(last + 1, last + 10, sbl, plan))) season(y).allstar = { team: id, club: club(id) };
+// Brawls, crowd trouble and scandals of the seasons not yet drawn (incidents.js), after the votes below.
+// Who hosts the World Baseball Classic: the votes due by now are held here (classic-hosts.js), six years ahead.
+for (const [y, [city, nation]] of Object.entries(require('./classic-hosts').classicHosts(sbl))) if (+y > last) season(y).classic = { city, nation, country: sbl.nations[nation][0] };
+require('./incidents').drawIncidents(sbl);
 
 const sorted = Object.fromEntries(Object.keys(out).sort().map(y => [y, out[y]]));
 fs.mkdirSync(path.join(__dirname, 'autopilot'), { recursive: true });
 fs.writeFileSync(path.join(__dirname, 'autopilot', 'offseason.json'),
-  '{\n"_how": "Changes to make in OOTP in the offseason BEFORE each season (written by offseason.js; do not edit by hand). allstar: set this club as the All-Star Game location. names: give the club whose logo file is logoFile this city, nickname and (if listed) abbreviation. parks: set the club\'s ballpark name and capacity. logos: copy the file over the club\'s logo in the save (drawn: false means it is not drawn yet; skip it and note it). legends: the club Hall of Famers whose plaques and statues move to a new park (site lore from hof.js; nothing to enter in OOTP). era (only when the league has drifted from real MLB two seasons running): multiply the SBL home run or strikeout modifier in the league setup by multiplyModifierBy; with no era entry, leave the modifiers alone.",\n'
+  '{\n"_how": "Changes to make in OOTP in the offseason BEFORE each season (written by offseason.js; do not edit by hand). allstar: set this club as the All-Star Game location. classic: the World Baseball Classic of that spring is played in this city (host and all eight group sites). names: give the club whose logo file is logoFile this city, nickname and (if listed) abbreviation. parks: set the club\'s ballpark name and capacity. logos: copy the file over the club\'s logo in the save (drawn: false means it is not drawn yet; skip it and note it). legends: the club Hall of Famers whose plaques and statues move to a new park (site lore from hof.js; nothing to enter in OOTP). era (only when the league has drifted from real MLB two seasons running): multiply the SBL home run or strikeout modifier in the league setup by multiplyModifierBy; with no era entry, leave the modifiers alone.",\n'
   + Object.entries(sorted).map(([y, s]) => `${JSON.stringify(y)}: ${JSON.stringify(s)}`).join(',\n') + '\n}\n');
 
 // New ballparks opening within three seasons that still carry a stand-in name, setting or no ground rule of their own.
@@ -136,6 +140,7 @@ const y = process.argv[2];
 if (y) {
   const s = sorted[y] || { names: [], parks: [], logos: [] };
   console.log(`Before the ${y} season:`);
+  if (s.classic) console.log(`  World Baseball Classic in ${s.classic.city}, ${s.classic.country}`);
   if (s.allstar) console.log(`  all-star game at ${s.allstar.club}`);
   s.names.forEach(r => console.log(`  name  the club with logo ${r.logoFile} becomes the ${r.city} ${r.nick}${r.abbr ? ` (${r.abbr})` : ''}: ${r.why}`));
   s.parks.forEach(p => console.log(`  park  ${p.club}: ${p.park}, capacity ${p.capacity} (${p.type})${p.legends ? `; moving the club Hall of Fame: ${p.legends.map(l => l.player + (l.statue ? ' (statue)' : '')).join(', ')}` : ''}${p.dims ? `\n        lines ${p.dims.lines.join('/')}  walls ${p.dims.walls.join('/')}  ${p.dims.quirk}` : ''}`));

@@ -12,6 +12,8 @@ World Wars: Sonny kept 1916, which OOTP had played by itself (Panama beat China 
 - **Field and draw**: `node classic.js --year Y` picks the 32 strongest countries from the last three seasons, draws the
   groups from four pots (seeded: a year always gives the same draw) and writes `schedules/classic_Y_32.lsdl`. Run it
   again with the newest dump before each Classic.
+- **Host** (Sonny, December 2026, on FIFA's model): `node classic-hosts.js` holds the votes, six years ahead, from 1984 (Baltimore). The rules are at the top of that
+  file. The host qualifies automatically and plays in group A. 1980 (Nairobi) and earlier were picked by hand.
 - **Favorites**: in a 16-team trial with 1896-98 numbers the United States won 20% of one-game knockouts and 26% of best-of-threes.
 
 ## Crests

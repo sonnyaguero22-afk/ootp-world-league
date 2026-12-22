@@ -50,6 +50,7 @@ D.marks = Object.fromEntries(Object.entries(JSON.parse(fs.readFileSync(path.join
 const gDir = path.join(ROOT, 'data', 'games');
 // A partial season (1871: two World Series box scores saved from OOTP's news, no results) goes in D.boxYears only,
 // never in the head-to-head records, streaks, tiebreakers or division share.
+D.routs = []; // the league's most lopsided games, by 20 runs or more: [year, MM-DD, away, home, away runs, home runs]
 D.h2h = {}; D.gameYears = []; D.boxYears = [];
 fs.mkdirSync(path.join(PUB, 'games'), { recursive: true });
 if (fs.existsSync(gDir)) fs.readdirSync(gDir).filter(f => f.endsWith('.json')).forEach(f => {
@@ -57,8 +58,9 @@ if (fs.existsSync(gDir)) fs.readdirSync(gDir).filter(f => f.endsWith('.json')).f
   fs.copyFileSync(path.join(gDir, f), path.join(PUB, 'games', f));
   if (g.partial) { D.boxYears.push(g.year); return; }
   const h = D.h2h[g.year] = {};
-  g.reg.forEach(([, , a, b, ra, rb]) => {
+  g.reg.forEach(([, d, a, b, ra, rb]) => {
     if (ra === rb) return;
+    if (Math.abs(ra - rb) >= 20) D.routs.push([g.year, d, a, b, ra, rb]);
     const [lo, hi] = a < b ? [a, b] : [b, a], k = lo + '-' + hi, w = (ra > rb ? a : b) === lo ? 0 : 1;
     (h[k] = h[k] || [0, 0])[w]++;
   });
@@ -112,7 +114,9 @@ D.world = fs.existsSync(wj) ? JSON.parse(fs.readFileSync(wj, 'utf8')) : {};
 delete D.world._how;
 // World Baseball Classics (data/classic, classic-import.js): results and each player's totals go to every page; the box
 // scores are fetched by the tournament's own page. players: { id: [name, nation, pos, club, batting, pitching] }.
+D.incidents = fs.existsSync(path.join(ROOT, 'data', 'incidents.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'incidents.json'), 'utf8')) : {};
 D.classics = {};
+D.classicBids = fs.existsSync(path.join(ROOT, 'data', 'classic-bids.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'classic-bids.json'), 'utf8')) : {};
 const hostF = path.join(ROOT, 'data', 'classic-hosts.json'), hosts = fs.existsSync(hostF) ? JSON.parse(fs.readFileSync(hostF, 'utf8')) : {};
 const clDir = path.join(ROOT, 'data', 'classic');
 if (fs.existsSync(clDir)) fs.readdirSync(clDir).filter(f => /^\d+\.json$/.test(f)).forEach(f => {

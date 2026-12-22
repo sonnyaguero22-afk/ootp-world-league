@@ -21,12 +21,18 @@ for (const [id, p] of Object.entries(D.players)) {
 }
 // Countries with no team in some years (CLASSIC.md): Austria from its annexation in 1938 until 1945.
 const OUT = { AUT: [1938, 1945], CZE: [1939, 1945] }, plays = c => !OUT[c.abbr] || Y < OUT[c.abbr][0] || Y >= OUT[c.abbr][1];
-const field = Object.values(C).filter(c => c.n >= 20 && c.P >= 5 && plays(c)).map(c => {
+// The host qualifies automatically, as at a World Cup, from the first Classic whose host was voted on (classic-hosts.js).
+const CH = require('./classic-hosts'), hostNat = Y >= CH.FIRST ? CH.classicHosts(D)[Y]?.[1] : null;
+const ranked = Object.values(C).filter(c => c.n >= 20 && c.P >= 5 && plays(c)).map(c => {
   const h = c.h.sort((a, b) => b[1] - a[1]), s = c.s.sort((a, b) => b - a).slice(0, 4);
   let w = 0;
   for (let pos = 2; pos <= 9; pos++) { const i = h.findIndex(x => x[0] == pos); w += i < 0 ? -0.01 : h.splice(i, 1)[0][1]; }
   return { ...c, str: 0.3 + w + (s.length ? s.reduce((a, b) => a + b, 0) / 4 : 0) };
-}).sort((a, b) => b.str - a.str).slice(0, 32);
+}).sort((a, b) => b.str - a.str);
+const hostTeam = ranked.find(c => c.nat === hostNat);
+if (hostNat && !hostTeam) console.log(`The host, ${D.nations[hostNat][0]}, has too few players for a team.`);
+// It is drawn from the first pot, whatever its strength, and pushes out the last of the 32 if it was not among them.
+const field = hostTeam ? [hostTeam, ...ranked.filter(c => c !== hostTeam).slice(0, 31)] : ranked.slice(0, 32);
 if (field.length < 32) { console.error('Only ' + field.length + ' countries are deep enough.'); process.exit(1); }
 
 // Draw: four pots of eight by strength, one from each pot to a group.
@@ -36,6 +42,7 @@ const groups = Array.from({ length: 8 }, () => []);
 for (let pot = 0; pot < 4; pot++) {
   const o = [...groups.keys()];
   for (let i = 7; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [o[i], o[j]] = [o[j], o[i]]; }
+  if (!pot && hostTeam) { const j = o.indexOf(0); [o[0], o[j]] = [o[j], o[0]]; } // the host in group A
   o.forEach((g, i) => groups[g].push(field[pot * 8 + i]));
 }
 
