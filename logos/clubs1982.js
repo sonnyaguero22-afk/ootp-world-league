@@ -30,32 +30,52 @@ module.exports = () => {
 
   // ---------- Toledo: the head of the coot ----------
   out['toledo_mud_hens.png'] = { colors: ['#31424F', '#7FD1C4', '#FFFFFF'],
-    about: 'A mud hen is the American coot, a dark marsh bird with a white bill that runs up its forehead and a red eye. Toledo\'s ball club of 1896 played at Bay View Park, next to a marsh full of them, and the name has stayed with the city\'s baseball for most of the years since. The mark is the bird\'s head over the name in block letters. The pale green is for glass: Edward Drummond Libbey brought the New England Glass Company to Toledo from Massachusetts in 1888, and it has been the Glass City since. The club joined in 1982.',
-    svg: () => { const D = '#31424F', A = '#7FD1C4', W = '#FFFFFF', R = '#D6323A';
+    about: 'A mud hen is the American coot, a dark marsh bird with a white bill that runs up its forehead and a red eye. Toledo\'s ball club of 1896 played at Bay View Park, next to a marsh full of them, and the name has stayed with the city\'s baseball for most of the years since. The mark is the bird\'s head, feather by feather, over the name. The letters are cut like glass, in the pale green of a bottle: Edward Drummond Libbey brought the New England Glass Company to Toledo from Massachusetts in 1888, and it has been the Glass City since. The club joined in 1982.',
+    svg: () => { const D = '#31424F', DD = '#1B262F', DM = '#40566A', DL = '#5F7A8C', A = '#7FD1C4', AL = '#C9F2EB', AD = '#3F9E95', W = '#FFFFFF', S = '#C6D3D9', SD = '#8FA3AE', R = '#D6323A', RD = '#8E1B26';
       const HEAD = 'M286,62 C248,14 152,16 116,78 C96,112 106,146 84,176 L22,184 L74,212 L28,240 L84,252 L58,290 H318 C304,264 300,238 306,206 Z';
       const BILL = 'M258,44 C308,40 344,72 352,110 C390,120 420,146 434,180 C404,212 350,224 298,208 C284,164 292,98 258,44 Z';
-      const WORD = block('MUD HENS', 24, 476, 296, 112, 9);
-      const sil = (c, w) => [HEAD, BILL, WORD].map(d => p(d, c, w, c)).join('') + p('M150,412 H350 V452 H150 Z', c, w, c);
-      return box(-1, 4, 502, 474) + sil(D, 48) + sil(W, 34) + sil(D, 21) + p('M34,300 H466 V404 H34 Z', D)
-        + p('M136,100 C152,58 206,40 250,62 C206,62 170,84 158,122 C150,150 142,176 122,196 C134,160 124,136 136,100 Z', A) + p('M118,236 C164,226 196,196 210,164 C218,206 190,250 140,276 L150,254 Z', A) + p('M206,276 C238,250 252,224 254,196 C270,226 262,256 244,282 Z', A)
-        + p(BILL, W, 9, D) + ln('M308,164 C346,158 386,164 420,180', D, 9)
-        + p('M190,98 L268,124 C264,152 214,152 190,98 Z', W, 9, D) + dot(242, 127, 13, R) + p('M182,82 L276,112 L272,128 L190,102 Z', D)
-        + p(WORD, A, 0, 'none', even)
-        + text(250, 448, 39, W, 'DejaVu Sans, sans-serif', 'TOLEDO', ' font-weight="bold"' + fit(196)); } };
+      const WORD = block('MUD HENS', 24, 476, 296, 112, 9), PLATE = 'M140,408 H360 L346,460 H154 Z';
+      const sil = (c, w) => [HEAD, BILL, WORD, PLATE].map(d => p(d, c, w, c)).join('');
+      // feathers lie back from the bill in rows, the outer row first
+      const px = 292, py = 150, feather = (r, a, len, w, c, hi) => at(...polar(px, py, r, a), a, 1, p(`M-14,${-w * .6} C${n1(len * .3)},${-w} ${n1(len * .7)},${n1(-w * .7)} ${len},0 C${n1(len * .7)},${n1(w * .7)} ${n1(len * .3)},${w} -14,${n1(w * .6)} Z`, c, 4.5, DD) + p(`M-10,${n1(w * .2)} C${n1(len * .3)},${n1(w * .55)} ${n1(len * .6)},${n1(w * .5)} ${n1(len * .9)},${n1(w * .06)} L-10,0 Z`, hi));
+      const row = (r, n, len, w, off, c, hi) => range(n, i => feather(r, 88 + off + i * 180 / (n - 1), len, w, c, hi));
+      const PL = row(236, 19, 64, 21, 0, D, DM) + row(198, 17, 60, 21, 5, DM, DL) + row(160, 15, 58, 20, 0, D, DM) + row(126, 13, 54, 19, 7, A, AL) + row(94, 11, 52, 18, 0, D, DM) + row(64, 8, 48, 17, 10, D, DM);
+      return box(-1, 4, 502, 480) + sil(DD, 48) + sil(W, 34) + sil(DD, 21) + p('M34,300 H466 V404 H34 Z', DD)
+        + clip('tol82h', HEAD, p(HEAD, DD) + PL) + ln(HEAD, DD, 5)
+        // the mask round the eye
+        + p('M262,60 C226,62 190,76 176,104 C186,146 222,166 292,172 C286,130 284,92 262,60 Z', DD) + ln('M186,104 C196,82 222,72 252,72', DL, 5)
+        + p('M190,98 L274,124 C268,156 212,156 190,98 Z', W, 5, D) + dot(243, 127, 16, R, 4, RD) + dot(246, 127, 7.5, DD) + dot(250, 122, 3.6, W) + p('M178,80 L282,112 L278,131 L188,103 Z', DD) + ln('M192,90 L270,114', DL, 4)
+        // the bill
+        + p(BILL, W, 8, DD) + clip('tol82b', BILL, p('M298,166 C346,160 392,166 440,184 V230 H284 Z', S) + p('M296,192 C340,206 392,202 424,184 L430,226 H290 Z', SD) + p('M250,36 C286,70 296,120 298,164 L286,164 C284,120 276,80 250,50 Z', S) + p('M300,62 C326,78 336,100 338,124 L352,124 V60 Z', S)
+          + p('M398,112 L438,150 V196 L400,212 C412,178 410,144 398,112 Z', SD, 0) + p('M410,120 L444,150 V190 L420,204 C424,176 422,146 410,120 Z', S)) + ln('M302,166 C346,158 390,164 428,182', DD, 8) + ln('M314,118 C338,118 362,126 380,138', W, 6) + el(342, 134, 11, 4.5, DD)
+        + el(286, 62, 13, 8, RD) + ln(BILL, DD, 6)
+        // cut glass
+        + p(WORD, A, 0, 'none', even) + `<clipPath id="tol82w"><path d="${WORD}" clip-rule="evenodd"/></clipPath><g clip-path="url(#tol82w)">` + p('M0,290 H500 V326 H0 Z', AL) + p('M0,366 H500 V420 H0 Z', AD) + range(15, i => p(`M${i * 36 - 14},366 l18,-22 l18,22 Z`, AD) + p(`M${i * 36 - 14},326 l18,20 l18,-20 Z`, AL)) + ln('M0,302 H500', W, 5) + '</g>'
+        + p('M150,420 H350 L340,452 H160 Z', D) + text(250, 449, 36, W, 'Rockwell, DejaVu Serif, serif', 'TOLEDO', ' font-weight="800"' + fit(166)); } };
 
   // ---------- Daegu: the drum ----------
   out['daegu_thunder.png'] = { colors: ['#2C2F6B', '#D9E021', '#FFFFFF'],
-    about: 'Thunder in Daegu is a drum. Bisan-dong, in the west of the city, is the home of Nalmoe Bukchum, a dance that grew out of its village rites and is danced to a dozen drums at once. The mark is a drum seen from the front over two crossed sticks, with three bolts of lightning chasing each other around the rim and the city\'s name, 대구, on the skin. The name leans forward in block letters under it. The club joined in 1982.',
-    svg: () => { const N = '#2C2F6B', Y = '#D9E021', W = '#FFFFFF', KO = 'WenQuanYi Zen Hei, Malgun Gothic, sans-serif', cx = 250, cy = 190;
-      const WORD = block('THUNDER', 6, 470, 352, 106, 9, 24), STICKS = 'M84,44 L416,336 M416,44 L84,336';
+    about: 'Thunder in Daegu is a drum. Bisan-dong, in the west of the city, is the home of Nalmoe Bukchum, a dance that grew out of its village rites and is danced to a dozen drums at once. The mark is a drum seen from the front over its two sticks, lacquered in the club\'s indigo, with the skin pulled tight by a row of pegs. Three bolts of lightning chase each other around the rim, and the city\'s name, 대구, is on the skin. The club joined in 1982.',
+    svg: () => { const N = '#2C2F6B', ND = '#15173F', NM = '#434896', NL = '#7D83CC', Y = '#D9E021', YL = '#F4F79A', YD = '#98A10D', W = '#FFFFFF', C = '#FBF7E6', CD = '#E3DCC0', KO = 'WenQuanYi Zen Hei, Malgun Gothic, sans-serif', cx = 250, cy = 190;
+      const WORD = block('THUNDER', 6, 470, 352, 106, 9, 24), LOW = block('THUNDER', 6, 470, 361, 106, 9, 24), STICKS = 'M84,44 L416,336 M416,44 L84,336';
       // one bolt, bent around the rim: [degrees, radius]
-      const B = [[0, 128], [54, 165], [50, 144], [113, 152], [58, 117], [63, 139], [0, 128]];
-      const bolt = o => 'M' + B.slice(1).flatMap((b, i) => Array.from({ length: 8 }, (_, k) => polar(cx, cy, B[i][1] + (b[1] - B[i][1]) * k / 8, o + B[i][0] + (b[0] - B[i][0]) * k / 8).map(n1).join(','))).join(' L') + ' Z';
-      const sil = (c, w) => dot(cx, cy, 168, c, w, c) + ln(STICKS, c, 26 + w) + p(WORD, c, w, c);
-      return box(-10, 0, 520, 484) + sil(N, 42) + sil(W, 28) + sil(N, 14)
-        + ln(STICKS, Y, 24) + dot(cx, cy, 174, N) + [-90, 30, 150].map(a => p(bolt(a), Y, 5, Y)).join('') + dot(cx, cy, 108, W)
-        + `<text x="250" y="229" lang="ko" font-family="${KO}" font-weight="bold" font-size="108" fill="${N}" text-anchor="middle"${fit(186)}${halo(N, 5)}>대구</text>`
-        + p(WORD, Y, 0, 'none', even); } };
+      const B = [[0, 130], [54, 166], [50, 146], [113, 153], [58, 119], [63, 140], [0, 130]];
+      const run = (o, pts) => pts.slice(1).flatMap((b, i) => Array.from({ length: 8 }, (_, k) => polar(cx, cy, pts[i][1] + (b[1] - pts[i][1]) * k / 8, o + pts[i][0] + (b[0] - pts[i][0]) * k / 8).map(n1).join(',')));
+      const bolt = (o, pts) => 'M' + run(o, pts).join(' L') + ' Z';
+      const LIT = [[4, 133], [52, 162], [50, 154], [4, 133]], LIT2 = [[52, 148], [108, 152], [62, 141], [52, 148]];
+      const arc = (r, a, b) => `M${polar(cx, cy, r, a).map(n1)} A${r},${r} 0 0 1 ${polar(cx, cy, r, b).map(n1)}`;
+      const sil = (c, w) => dot(cx, cy, 170, c, w, c) + ln(STICKS, c, 28 + w) + p(WORD, c, w, c) + p(LOW, c, w, c);
+      const stick = a => at(cx, cy, a, 1, `<rect x="-236" y="-14" width="472" height="28" rx="14" fill="${Y}"/><path d="M-224,3 H224 V14 H-224 Z" fill="${YD}"/>` + ln('M-222,-7 H-176 M222,-7 H176', YL, 5) + ln('M-196,-14 V14 M196,-14 V14', ND, 6));
+      return box(-12, -2, 524, 496) + sil(ND, 44) + sil(W, 30) + sil(ND, 16)
+        + stick(41.3) + stick(-41.3)
+        // lacquered rim, lit from the upper left
+        + dot(cx, cy, 178, ND) + dot(cx, cy, 171, N) + ln(arc(163, 185, 280), NM, 14) + ln(arc(166, 196, 258), NL, 5) + dot(cx, cy, 122, ND)
+        + [-90, 30, 150].map(a => p(bolt(a, B), ND, 13, ND) + p(bolt(a, B), Y, 3, Y) + p(bolt(a, LIT), YL) + p(bolt(a, LIT2), YL)).join('')
+        // the skin and its pegs
+        + dot(cx, cy, 115, NM, 5, ND) + range(24, i => { const [x, y] = polar(cx, cy, 107, i * 15); return dot(x, y, 5.6, Y, 2.5, ND); }) + dot(cx, cy, 98, CD, 5, ND) + dot(cx - 3, cy - 4, 90, C) + `<circle cx="${cx}" cy="${cy}" r="83" fill="none" stroke="${CD}" stroke-width="4"/>` + ln(arc(72, 200, 262), W, 7)
+        + `<text x="253" y="227" lang="ko" font-family="${KO}" font-weight="bold" font-size="98" fill="${CD}" text-anchor="middle"${fit(158)}${halo(CD, 6)}>대구</text><text x="249" y="223" lang="ko" font-family="${KO}" font-weight="bold" font-size="98" fill="${N}" text-anchor="middle"${fit(158)}${halo(N, 6)}>대구</text>`
+        // the name, standing off its own shadow
+        + p(LOW, NL, 0, 'none', even) + p(WORD, ND, 9, ND) + p(WORD, Y, 0, 'none', even) + `<clipPath id="dae82w"><path d="${WORD}" clip-rule="evenodd"/></clipPath><g clip-path="url(#dae82w)">` + p('M0,345 H500 V374 L0,386 Z', YL) + p('M0,430 L500,414 V470 H0 Z', YD) + '</g>'; } };
 
   // ---------- Torreón: the noa ----------
   out['allstar_1982.png'] = { colors: ['#2F7043', '#C9285F', '#FFC63A', '#E9D3A6'],

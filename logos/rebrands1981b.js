@@ -17,15 +17,24 @@ module.exports = ({ SERIF, SANS }) => {
   const at = (x, y, a, k, s) => `<g transform="translate(${n1(x)} ${n1(y)}) rotate(${n1(a)}) scale(${k})">${s}</g>`;
 
   // ---------- New York: Liberty's crown ----------
-  out['new_york_yankees_alt_1981.png'] = { colors: ['#132448', '#FFFFFF'], about: 'A sleeve patch in the club\'s navy and white. The Yankees have carried the torch of the Statue of Liberty since 1871. This is her crown, with its seven rays and the row of windows that visitors look out of, over the name of the city.',
-    svg: () => { const N = '#132448', W = '#FFFFFF', c = [250, 300], q = (r, a) => `${n1(c[0] + r * Math.sin(rad(a)))},${n1(c[1] - r * Math.cos(rad(a)))}`;
-      const RAYS = range(7, i => { const a = -69 + i * 23; return `M${q(140, a - 9)} L${q(268, a)} L${q(140, a + 9)} Z `; });
-      const BAND = `M${q(172, -90)} A172,172 0 0 1 ${q(172, 90)} L${q(98, 90)} A98,98 0 0 0 ${q(98, -90)} Z`, NAME = 'M20,322 H480 V420 H20 Z';
-      const sil = (k, w) => [RAYS, BAND, NAME].map(d => p(d, k, w, k)).join('');
-      return box(-22, 10, 544, 434) + sil(N, 40) + sil(W, 26) + sil(N, 10)
-        + p(`M${q(156, -84)} A156,156 0 0 1 ${q(156, 84)}`, 'none', 7, W)
-        + range(7, i => { const a = -66 + i * 22; return f(`M${q(112, a - 7)} L${q(141, a - 7)} L${q(141, a + 7)} L${q(112, a + 7)} Z`, W); })
-        + `<text x="250" y="400" ${SERIF} font-size="76" fill="${W}" text-anchor="middle" textLength="424" lengthAdjust="spacingAndGlyphs">NEW YORK</text>`; } };
+  out['new_york_yankees_alt_1981.png'] = { colors: ['#132448', '#FFFFFF'], about: 'The Yankees have carried the torch of the Statue of Liberty since 1871. The sleeve patch is her crown, in the green that weather has given its copper, with its seven rays and the row of windows that visitors look out of. It stands on a block of stone cut with the name of the city.',
+    svg: () => { const N = '#132448', NM = '#2B4274', NL = '#5B74AB', W = '#FFFFFF', G = '#5FA58E', GL = '#A9DBC8', GD = '#2F6E5E', GX = '#1C4A42', Y = '#FFE9A6', S = '#E8ECF3', SD = '#B4BFD2', c = [250, 292], q = (r, a) => `${n1(c[0] + r * Math.sin(rad(a)))},${n1(c[1] - r * Math.cos(rad(a)))}`;
+      const A7 = Array.from({ length: 7 }, (_, i) => -69 + i * 23), RAY = a => `M${q(150, a - 9)} L${q(272, a)} L${q(150, a + 9)} Z `;
+      const ring = (r, R, a = 90) => `M${q(R, -a)} A${R},${R} 0 0 1 ${q(R, a)} L${q(r, a)} A${r},${r} 0 0 0 ${q(r, -a)} Z`, arc = (r, a, b) => `M${q(r, a)} A${r},${r} 0 0 1 ${q(r, b)}`;
+      const HALF = `M${q(174, -90)} A174,174 0 0 1 ${q(174, 90)} Z`, BASE = 'M46,292 H454 L476,322 V420 H24 V322 Z', FT = 'font-family="Perpetua Titling MT, DejaVu Serif, serif" font-weight="bold"';
+      const sil = (k, w) => p(A7.map(RAY).join(''), k, w, k) + p(HALF, k, w, k) + p(BASE, k, w, k);
+      return box(-22, -2, 544, 446) + sil(N, 42) + sil(W, 28) + sil(N, 13)
+        // copper rays, a ridge down each
+        + A7.map(a => f(RAY(a), GL) + f(`M${q(140, a)} L${q(272, a)} L${q(150, a + 9)} Z`, GD) + f(`M${q(150, a - 9)} L${q(236, a - 1.6)} L${q(150, a - 4)} Z`, W) + ln(RAY(a), N, 5)).join('')
+        // the shadow inside the crown
+        + f(`M${q(110, -90)} A110,110 0 0 1 ${q(110, 90)} Z`, N) + range(9, i => f(`M${q(0, 0)} L${q(96, -84 + i * 20)} L${q(96, -76 + i * 20)} Z`, NM))
+        // the band: moulding, windows, moulding
+        + p(ring(100, 174), G, 7, N) + f(ring(158, 171), GL) + f(ring(146, 157), GD) + ln(arc(146, -90, 90), N, 4) + ln(arc(168, -80, -14), W, 4) + f(ring(103, 112), GD) + ln(arc(113, -90, 90), N, 4)
+        + range(15, i => { const a = -84 + i * 12; return ln(`M${q(148, a + 6)} L${q(156, a + 6)}`, GX, 3); })
+        + range(9, i => { const a = -76 + i * 19; return p(`M${q(119, a - 6)} L${q(141, a - 5.4)} A141,141 0 0 1 ${q(141, a + 5.4)} L${q(119, a + 6)} Z`, N, 4, GX) + f(`M${q(122, a - 4.4)} L${q(138, a - 4)} L${q(138, a + .4)} L${q(122, a + .4)} Z`, Y); })
+        // the stone
+        + p(BASE, S, 7, N) + f('M46,292 H454 L476,322 H24 Z', W) + f('M24,404 H476 V420 H24 Z', SD) + ln('M24,322 H476', N, 5) + p('M42,336 H458 V406 H42 Z', N, 0, N) + ln('M42,406 V336 H458', NL, 4)
+        + `<text x="252" y="392" ${FT} font-size="58" fill="${NL}" text-anchor="middle" textLength="380" lengthAdjust="spacingAndGlyphs">NEW YORK</text><text x="250" y="389" ${FT} font-size="58" fill="${W}" text-anchor="middle" textLength="380" lengthAdjust="spacingAndGlyphs">NEW YORK</text>`; } };
 
   // ---------- Dallas: a D in carved saddle leather ----------
   out['dallas_rangers_alt_1981.png'] = { colors: ['#005933', '#D8C18D'], about: 'A cap letter cut from saddle leather. Before oil and banking, Dallas made saddles: Padgitt Brothers, in business here from the 1870s, had rivals in town such as Schoellkopf and Tennison. The D is carved and stamped the way a saddlemaker decorates a skirt, with flowers and curling leaves on a beaten background, and stitched around the edge. The hole in the middle looks out on the newest thing on the skyline. Reunion Tower opened in 1978, 561 feet tall, with a ball of lights on top.',
@@ -83,13 +92,23 @@ module.exports = ({ SERIF, SANS }) => {
     } };
 
   // ---------- San Francisco: the Pyramid ----------
-  out['san_francisco_giants_alt_1981.png'] = { colors: ['#EE712A', '#1D1D1B'], about: 'A sleeve patch in orange and black. The Transamerica Pyramid was finished in 1972, 853 feet high, the tallest building in San Francisco: the giant of the skyline. It stands on a black disc and breaks out of the top, with its two wings at its sides.',
-    svg: () => { const O = '#EE712A', K = '#1D1D1B', C = '#FFF6E6', T = 'M250,4 L338,352 H162 Z', WG = 'M164,352 V206 L200,164 V352 Z M336,352 V206 L300,164 V352 Z', cx = 250, cy = 290;
-      const sil = (k, w) => dot(cx, cy, 186, k, w, k) + p(T, k, w, k);
-      return box(38, -16, 424, 518) + sil(K, 40) + sil(C, 26) + sil(K, 10)
-        + `<circle cx="${cx}" cy="${cy}" r="176" fill="none" stroke="${O}" stroke-width="13"/>` + p(T, K, 34, K)
-        + f(WG, O) + p(T, K, 12, K) + f('M250,4 L338,352 H254 V4 Z', O) + f('M250,4 L162,352 H254 V4 Z', C) + ln('M222,112 H278', K, 8)
-        + p('M58,356 H442 V436 H58 Z', K, 16, K) + p('M58,356 H442 V436 H58 Z', O) + `<text x="250" y="420" ${SERIF} font-size="68" fill="${K}" text-anchor="middle" textLength="340" lengthAdjust="spacingAndGlyphs">GIANTS</text>`; } };
+  out['san_francisco_giants_alt_1981.png'] = { colors: ['#EE712A', '#1D1D1B'], about: 'The Transamerica Pyramid was finished in 1972, 853 feet high, the tallest building in San Francisco: the giant of the skyline. The sleeve patch stands it on a black disc, one face in the light and one in the club\'s orange, with its rows of windows, its two wings and the bare spire, which breaks out of the top.',
+    svg: () => { const O = '#EE712A', OL = '#FFA45C', OD = '#B4481A', OX = '#6E2A10', K = '#1D1D1B', KL = '#3B3934', C = '#FFF6E6', CD = '#E2CFAE', CX = '#A78D66', cx = 250, cy = 290;
+      const T = 'M250,-2 L346,352 H154 Z', WG = 'M156,352 V204 L200,158 V352 Z M344,352 V204 L300,158 V352 Z', hw = y => (y + 2) / 354 * 96, FT = 'font-family="Elephant, DejaVu Serif, serif"';
+      const sil = (k, w) => dot(cx, cy, 190, k, w, k) + p(T, k, w, k) + p('M46,356 H454 L440,440 H60 Z', k, w, k);
+      // the faces meet a little right of the middle; windows in rows on both
+      const m = y => 250 + hw(y) * .2, rows = Array.from({ length: 13 }, (_, i) => 128 + i * 16.6);
+      const win = rows.map(y => { const L = m(y) - (250 - hw(y)), R = 250 + hw(y) - m(y), a = Math.max(2, Math.round(L / 13)), b = Math.max(1, Math.round(R / 13)); return range(a, i => f(`M${n1(250 - hw(y) + (i + .24) * L / a)},${n1(y)} h${n1(L / a * .56)} v9 h${n1(-L / a * .56)} Z`, CX)) + range(b, i => f(`M${n1(m(y) + (i + .24) * R / b)},${n1(y)} h${n1(R / b * .56)} v9 h${n1(-R / b * .56)} Z`, OX)); }).join('');
+      return box(34, -26, 432, 530) + sil(K, 42) + sil(C, 28) + sil(K, 13)
+        + dot(cx, cy, 189, OD) + dot(cx, cy, 183, O) + ln('M' + n1(cx - 176) + ',290 A176,176 0 0 1 250,114', OL, 6) + dot(cx, cy, 168, K)
+        + '<clipPath id="sf81d"><circle cx="250" cy="290" r="164"/></clipPath><g clip-path="url(#sf81d)">' + range(12, i => f(`M250,352 L${n1(250 + 320 * Math.cos(rad(184 + i * 15)))},${n1(352 + 320 * Math.sin(rad(184 + i * 15)))} L${n1(250 + 320 * Math.cos(rad(191 + i * 15)))},${n1(352 + 320 * Math.sin(rad(191 + i * 15)))} Z`, KL)) + '</g>'
+        + p(T, K, 26, K) + p(WG, K, 12, K) + f('M156,352 V204 L200,158 V352 Z', CD) + f('M344,352 V204 L300,158 V352 Z', OD) + ln('M168,352 V206 M332,352 V206', K, 3)
+        + p(T, K, 10, K) + f(`M250,-2 L${n1(m(352))},352 H154 Z`, C) + f(`M250,-2 L346,352 H${n1(m(352))} Z`, O) + win
+        // the spire, louvred
+        + f(`M250,-2 L${n1(250 - hw(112))},112 H${n1(m(112))} Z`, CD) + f(`M250,-2 L${n1(250 + hw(112))},112 H${n1(m(112))} Z`, OD) + range(6, i => { const y = 48 + i * 11; return ln(`M${n1(250 - hw(y) + 2)},${y} H${n1(250 + hw(y) - 2)}`, K, 2.4); }) + ln(`M${n1(250 - hw(116) - 2)},116 H${n1(250 + hw(116) + 2)}`, K, 6)
+        // the braced legs of its ground floor, and the name
+        + p('M46,356 H454 L440,440 H60 Z', K, 8, K) + p('M50,344 H450 V366 H50 Z', K) + range(20, i => f(`M${56 + i * 19.5},364 l9.7,-16 l9.7,16 Z`, i % 2 ? O : C)) + f('M52,370 H448 L437,436 H63 Z', O) + f('M52,370 H448 L446,380 H54 Z', OL) + f('M65,424 H435 L433,436 H63 Z', OD)
+        + `<text x="250" y="426" ${FT} font-size="66" fill="${K}" text-anchor="middle" textLength="318" lengthAdjust="spacingAndGlyphs" stroke="${K}" stroke-width="9" stroke-linejoin="round">GIANTS</text><text x="250" y="423" ${FT} font-size="66" fill="${C}" text-anchor="middle" textLength="318" lengthAdjust="spacingAndGlyphs">GIANTS</text>`; } };
 
   // ---------- Dublin: a coal hole cover ----------
   out['dublin_shamrocks_alt_1981.png'] = { colors: ['#008249', '#E6E6E6'], about: 'Look down in Georgian Dublin. Outside the old houses, small round iron lids are set into the pavement, each over a hole where the coal went down to the cellar. The foundries cast them in patterns, flowers in the older ones, stars and rings in the later, which gave a foot some grip in the rain, and many put their own names on. The sleeve patch is one in its square of granite, painted the club\'s green and worn bright where people step, with a shamrock for the flower and the city in the foundry\'s place, in English and in Irish.',

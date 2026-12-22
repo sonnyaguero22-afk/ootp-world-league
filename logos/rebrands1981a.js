@@ -20,16 +20,25 @@ module.exports = () => {
   const limb = (d, c, w, k, o = 12) => ln(d, k, w + o) + ln(d, c, w);
 
   // ---------- Doha: the shell and the pearl ----------
-  out['doha_pearls_1981.png'] = { colors: ['#1E1E9E', '#FFFFFF'], about: 'A football club\'s shield in blue and white, as the clubs of the Gulf wear. The open shell and its pearl have been Doha\'s mark since 1871, for the divers who worked the oyster banks before there was oil. The top of the shield ends in the saw-toothed edge of the flag of Qatar, independent since 1971, and carries the city\'s name in Arabic, الدوحة.',
-    svg: () => { const B = '#1E1E9E', W = '#FFFFFF', L = '#A9B8F2';
-      const SH = 'M50,30 H450 V262 C450,376 362,448 250,490 C138,448 50,376 50,262 Z';
-      const q = (r, a) => [250 + r * Math.cos(a * Math.PI / 180), 352 + r * 0.92 * Math.sin(a * Math.PI / 180)].map(n1).join(',');
-      const FAN = 'M' + q(40, 170) + ' L' + q(142, -166) + range(7, i => { const a = -166 + i * 152 / 7, b = a + 152 / 7; return ' Q' + q(176, (a + b) / 2) + ' ' + q(142, b); }) + ' L' + q(40, 10) + ' Z';
-      const CUP = 'M106,336 C160,356 340,356 394,336 C384,392 326,424 250,424 C174,424 116,392 106,336 Z';
-      return box(32, 12, 436, 496) + p(SH, B, 38, B) + p(SH, W, 24, W) + p(SH, B, 8, B)
-        + clip('do81s', SH, p('M40,20 H460 V142 ' + range(5, i => `L${n1(460 - (i + .5) * 84)},188 L${n1(460 - (i + 1) * 84)},142 `) + 'Z', W)) + p('M50,30 H450 V262 C450,376 362,448 250,490 C138,448 50,376 50,262 Z', 'none', 8, B)
-        + p(FAN, W) + range(6, i => ln('M' + q(52, -166 + (i + 1) * 152 / 7) + ' L' + q(140, -166 + (i + 1) * 152 / 7), B, 8)) + p(CUP, L, 9, B) + dot(250, 336, 40, W, 10, B)
-        + `<text x="250" y="126" direction="rtl" lang="ar" font-family="Dubai, Noto Naskh Arabic, DejaVu Sans, sans-serif" font-weight="bold" font-size="104" fill="${B}" text-anchor="middle">الدوحة</text>`; } };
+  out['doha_pearls_1981.png'] = { colors: ['#1E1E9E', '#FFFFFF'], about: 'A football club\'s shield in blue and white, as the clubs of the Gulf wear. The open shell and its pearl have been Doha\'s mark since 1871, for the divers who worked the oyster banks before there was oil. The top of the shield ends in the saw-toothed edge of the flag of Qatar, independent since 1971, and carries the city\'s name in Arabic, الدوحة. The year at the foot is the club\'s first.',
+    svg: () => { const B = '#1E1E9E', BD = '#111163', BM = '#3438C4', BL = '#7F8EEB', W = '#FFFFFF', L = '#C9D3F9', LD = '#93A3E4', S = '#E9EDFB', P = '#F6DDE6', K = '#0C0C45', cx = 250, cy = 336;
+      const SH = 'M50,30 C116,42 184,42 250,22 C316,42 384,42 450,30 V262 C450,376 362,448 250,492 C138,448 50,376 50,262 Z';
+      const q = (r, a, k = .95) => [cx + r * Math.cos(a * Math.PI / 180), cy + r * k * Math.sin(a * Math.PI / 180)].map(n1).join(',');
+      const a0 = -172, sp = 164 / 9, lobes = (r, R) => range(9, i => ' Q' + q(R, a0 + (i + .5) * sp) + ' ' + q(r, a0 + (i + 1) * sp));
+      const FAN = 'M' + q(30, 170) + ' L' + q(138, a0) + lobes(138, 164) + ' L' + q(30, 10) + ' Z', CUP = 'M106,322 C160,346 340,346 394,322 C392,384 328,420 250,420 C172,420 108,384 106,322 Z', LIP = 'M106,322 C160,346 340,346 394,322 C376,372 320,384 250,384 C180,384 124,372 106,322 Z';
+      const saw = y => `M40,10 H460 V${y - 46} ` + range(5, i => `L${n1(460 - (i + .5) * 84)},${y} L${n1(460 - (i + 1) * 84)},${y - 46} `) + 'Z';
+      const AR = (x, y, c, e = '') => `<text x="${x}" y="${y}" direction="rtl" lang="ar" font-family="Dubai, Noto Naskh Arabic, DejaVu Sans, sans-serif" font-weight="bold" font-size="94" fill="${c}" text-anchor="middle"${e}>الدوحة</text>`;
+      return box(30, 2, 440, 510) + p(SH, K, 40, K) + p(SH, W, 26, W) + p(SH, K, 11, K)
+        + clip('do81s', SH, p(SH, B) + range(5, i => p(`M${92 + i * 84 - 21},20 h42 V500 h-42 Z`, i % 2 ? B : BM)) + p('M250,500 V20 H470 V500 Z', BD, 0, 'none', ' opacity=".28"') + p(saw(196), BD) + p(saw(184), W) + p('M40,10 H460 V52 C384,62 316,60 250,42 C184,60 116,62 40,52 Z', L))
+        + ln(SH, K, 6)
+        // the upper shell: each ridge has a lit side and a shaded one, crossed by the lines it grew by
+        + p(FAN, K, 15, K) + p(FAN, W) + clip('do81f', FAN, range(9, i => { const a = a0 + i * sp; return p('M' + q(20, a + sp * .5) + ' L' + q(180, a + sp * .52) + ' L' + q(180, a + sp) + ' L' + q(20, a + sp) + ' Z', L); }) + ln('M' + q(112, a0) + lobes(112, 132), LD, 4) + ln('M' + q(84, a0) + lobes(84, 98), LD, 4)) + range(8, i => ln('M' + q(40, a0 + (i + 1) * sp) + ' L' + q(137, a0 + (i + 1) * sp), K, 5))
+        // the lower one, with mother-of-pearl inside
+        + p(CUP, K, 13, K) + p(CUP, BL) + clip('do81c', CUP, ln('M118,372 C160,404 340,404 382,372', LD, 7) + ln('M140,398 C190,418 310,418 360,398', L, 5)) + p(LIP, S, 5, K) + clip('do81l', LIP, p('M100,316 C150,360 350,360 400,316 V346 C350,376 150,376 100,346 Z', L) + p('M150,352 C190,372 310,372 350,352 C330,382 170,382 150,352 Z', P))
+        // the pearl
+        + dot(250, 330, 45, K) + dot(250, 330, 38, LD) + dot(246, 325, 33, S) + dot(243, 321, 26, W) + ln('M272,350 C281,342 284,330 281,319', P, 6) + el(236, 311, 9, 6, W) + ln('M222,322 C224,313 229,307 236,304', L, 4)
+        + AR(253, 137, LD) + AR(250, 133, B)
+        + text(250, 466, 33, W, 'Rockwell, DejaVu Serif, serif', '1871', ' font-weight="800"' + fit(78) + halo(K, 8)); } };
 
   // ---------- Tokyo: the swallow on the express ----------
   out['tokyo_swallos_1981.png'] = { colors: ['#CC202A', '#203468'], about: 'Tsubame, swallow, was the name of a train before it was the name of this club\'s bird. The express of that name first left Tokyo in October 1930. It stopped in the war, came back in 1950, lost its Tokyo run to the bullet train in 1964 and disappeared in 1975, when the new line reached Hakata. The mark is the front of a national railways express in the club\'s red and navy, with the name on the board where such trains carry theirs. In October 1978 the boards of the electric expresses, until then only lettering, began to carry pictures, three years too late for the Tsubame. The club paints it the one it missed, and the swallow is too big to stay on the board. The letters under it are TOKYO and つばめ, tsubame.',
