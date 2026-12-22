@@ -4970,5 +4970,29 @@
   "#1D3E8A",
   "#C9CDD4",
   "#F6C445"
+ ],
+ "vancouver_canadians_alt_1990.png": [
+  "#D50032",
+  "#FFFFFF"
+ ],
+ "managua_volcanes_alt_1990.png": [
+  "#A10D0D",
+  "#111111"
+ ],
+ "san_diego_padres_alt_1990.png": [
+  "#2F241D",
+  "#FFC425"
+ ],
+ "atlanta_braves_alt_1990.png": [
+  "#002D59",
+  "#D0043C"
+ ],
+ "auckland_tuatara_alt_1990.png": [
+  "#FFC001",
+  "#171775"
+ ],
+ "buffalo_bisons_alt_1990.png": [
+  "#1D4F91",
+  "#F2A900"
  ]
 }
