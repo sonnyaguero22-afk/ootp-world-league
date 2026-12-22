@@ -199,6 +199,8 @@ Generated from `data/expansion-plan.json` by `node expansion.js` (edit the JSON,
 | 1975 | Oslo Trolls (OSL) | Western Seas | Ekeberg Stadion, 26,500: on the Ekeberg plateau above the fjord, cut into the granite; summer night games start in full daylight and the snow is ploughed off in March | Drammen Log Drivers | Fredrikstad Bastions | Lillehammer Skiers |
 | 1977 | Tulsa Drillers (TUL) | Heartland | Tulsa Fairgrounds Stadium, 25,500: on the fairgrounds, with a steel oil derrick past the fence in left-center, lit from top to bottom on game nights; the prairie wind blows out to left all summer | Bartlesville Pipeliners | Muskogee Azaleas | Tahlequah Rivercanes |
 | 1977 | Matsuyama Mandarins (MAT) | Japan | Ishite River Kyujo, 23,500: on the Ishite River below the castle hill, with an all-dirt infield and terraces of mandarin trees on the slopes behind right field; the fruit is ripe for opening day and the scent of the blossom comes in May | Takamatsu Udon Makers | Kochi Bonitos | Uwajima Ox Demons |
+| 1979 | Jacksonville Suns (JAX) | Southwest | St. Johns River Stadium, 26,000: on the north bank of the wide St. Johns, with shipyard cranes past center field; the sea breeze turns in around the fourth inning and knocks down flies to right | Gainesville Sandhill Cranes | Daytona Beach Sand Racers | Tallahassee Springers |
+| 1979 | Paris Gargoyles (PAG) | Atlantic Europe | Stade de la Villette, 28,000: beside the Ourcq canal on the ground of the old slaughterhouses, closed in 1974, with the iron cattle hall left standing past left field | Rouen Spires | Orléans Vinegar Makers | Amiens Water Gardeners |
 
 ## The 1969 realignment
 
