@@ -59,6 +59,11 @@ Follow `autopilot/RESUME-PROMPT.md` and `AUTOPILOT.md`. In short:
    then commits and pushes the logos alone (the site only shows a rebrand once its file is pushed). If a batch is
    unfinished when the run stops, write which logos are left in the log.
 
+**Keep screen control alive.** Full-screen control and app access lapse when unused (2026-12-22: lost after about 32 idle
+minutes while a season simmed; the run then sat still for 5 hours). While a season sims, wait in loops of at most 8 minutes
+and take one small full-screen screenshot after each. If control is lost anyway, ask once, and if nobody answers send Sonny
+a PushNotification at once saying the run is stopped and what to click.
+
 Rules: only the changes in the list (no trades, signings, settings, season length or expansion, apart from what steps 7 to 9 say); if OOTP
 asks for something, take the automatic or AI choice; never stop auto-play mid-season unless needed (stopping saves
 the game); the playoff format is correct, don't change it.
