@@ -25,8 +25,8 @@ module.exports = () => {
   const text = (x, y, size, fill, fam, t, extra = '') => `<text x="${x}" y="${y}" font-family="${fam}" font-size="${size}" fill="${fill}" text-anchor="middle"${extra}>${t}</text>`;
   const SLAB = 'Rockwell Extra Bold, Rockwell, DejaVu Serif, serif', GOTH = 'Old English Text MT, UnifrakturCook, DejaVu Serif, serif';
 
-  // ---------- Buenos Aires: the riderless horse, in fileteado ----------
-  out['buenos_aires_gauchos_1980.png'] = { colors: ['#791730', '#FFE300', '#FFFFFF'], about: 'A gaucho\'s horse stands saddled, its reins on the ground, and there is nobody on it. Every earlier crest had the gaucho or his things. In 1980 Argentina was in the fifth year of a military dictatorship that was kidnapping, torturing and killing thousands of its own people and denying it. In September 1979 the Inter-American Commission on Human Rights came to Buenos Aires, and families lined up to report their missing. Its report, published in 1980, found that agents of the state had killed people after arresting them. A club could not safely have said any of that. The empty saddle stands here for the people who were gone. The dictatorship lasted until December 1983. The painting around the horse is fileteado, the scrolls, flowers and black letter that sign painters of Buenos Aires put on carts, trucks and buses. A 1975 rule had taken it off the city\'s buses.',
+  // ---------- Buenos Aires: the gaucho in the saddle, in fileteado ----------
+  out['buenos_aires_gauchos_1980.png'] = { colors: ['#791730', '#FFE300', '#FFFFFF'], about: 'The gaucho sits his horse out on the pampas, in a flat-brimmed hat and a striped poncho, on a saddle padded with sheepskin. The painting around the horse is fileteado, the scrolls, flowers and black letter that sign painters of Buenos Aires put on carts, trucks and buses. A 1975 rule had taken it off the city\'s buses. In 1980 Argentina was in the fifth year of a military dictatorship that kidnapped, tortured and killed thousands of its own people and denied it. It lasted until December 1983.',
     svg: () => { const M = '#791730', Ml = '#B23A58', Y = '#FFE300', Yd = '#D99A00', K = '#1E0610', C = '#FFF4DC', T = '#2F8F83';
       const D = sym([250, 12], [[[284, 10], [296, 40], [330, 38]], [[366, 36], [392, 16], [424, 36]], [[456, 58], [440, 98], [462, 124]], [[490, 156], [490, 184], [474, 214]], [[462, 238], [490, 262], [490, 300]], [[490, 338], [462, 352], [456, 384]], [[448, 426], [412, 440], [370, 440]], [[326, 440], [306, 462], [288, 480]], [[276, 492], [262, 492], [250, 492]]]);
       const WIN = sym([250, 92], [[[340, 92], [410, 150], [410, 226]], [[410, 300], [350, 346], [250, 346]]]);
@@ -38,8 +38,16 @@ module.exports = () => {
       const saddle = p('M224,150 C246,166 288,168 316,152 C324,176 324,202 316,216 C290,224 252,224 228,216 C220,196 218,170 224,150 Z', M, 6, K) + ln('M231,206 C256,213 290,213 312,206', Y, 5) + ln('M233,195 l8,-8 l8,9 l8,-8 l8,9 l8,-8 l8,9 l8,-8 l8,8 l8,-8 l6,6', Y, 4)
         + p('M218,152 C214,136 226,128 236,136 C252,148 288,148 304,134 C316,126 328,138 322,152 C326,166 318,176 308,172 C302,184 288,184 282,176 C274,186 262,186 256,176 C248,184 234,182 232,170 C222,170 216,162 218,152 Z', C, 6, K) + ln('M232,150 q8,8 16,2 M258,158 q9,7 18,0 M286,152 q8,6 16,-2', '#C9B28A', 4)
         + ln('M264,184 V228', K, 9) + ln('M264,184 V228', '#C9CED2', 4) + dot(264, 239, 11, 'none', 9, K) + dot(264, 239, 11, 'none', 4, Ag);
-      const STR = 'M150,99 L136,126 L148,153 M112,145 L132,167 M136,126 L112,145', REIN = 'M122,158 C126,214 132,280 124,322 C120,336 106,330 92,336';
+      const STR = 'M150,99 L136,126 L148,153 M112,145 L132,167 M136,126 L112,145', REIN = 'M122,158 C140,196 184,172 208,128';
       const bridle = ln(STR, K, 9) + ln(STR, Ag, 4.5) + dot(136, 126, 5, Y, 2.5, K) + ln(REIN, K, 8) + ln(REIN, Y, 3.6) + dot(121, 157, 6, Ag, 3, K);
+      const rider = p('M258,150 C240,158 222,176 220,196 C220,210 232,216 240,214 L238,240 H266 L268,210 C284,200 300,180 304,156 Z', '#EDEFF2', 7, K) + ln('M250,206 C262,200 274,190 280,178', '#AEB6BC', 4)
+        + p('M239,212 H267 L268,246 C268,254 262,256 254,256 H222 C216,256 216,246 224,244 L238,240 Z', B, 7, K) + ln('M212,258 H268', Ag, 6)
+        + p('M250,58 C232,72 214,100 204,124 C200,134 208,142 218,138 L230,134 C226,146 226,154 230,160 C258,172 292,170 318,158 C316,124 304,82 284,60 Z', M, 7, K)
+        + ln('M236,82 C250,90 280,90 296,80', Y, 6) + ln('M221,106 C246,120 288,120 306,106', C, 6) + ln('M232,138 C258,150 292,148 314,138', Y, 6)
+        + dot(207, 131, 9, '#D99A6A', 6, K)
+        + p('M246,22 L244,34 L236,44 L244,48 L244,58 C250,64 262,64 270,62 L282,58 V22 Z', '#D99A6A', 7, K) + p('M262,24 H284 V46 C276,46 268,40 262,24 Z', B) + ln('M242,49 C250,45 256,46 260,50', B, 6) + dot(251, 33, 3.4, K)
+        + p('M244,58 C256,68 276,68 288,56 L292,68 C276,80 254,80 242,70 Z', Y, 6, K)
+        + p('M240,18 C240,-6 248,-12 266,-10 C284,-12 290,-4 290,18 Z', B, 7, K) + ln('M243,12 H287', Y, 6) + p('M212,20 C232,12 298,12 318,20 C312,30 220,30 212,20 Z', B, 7, K);
       const curl = c => p('M0,0 C-6,-34 18,-62 50,-58 C78,-54 86,-22 66,-8 C50,2 34,-10 40,-24 C44,-32 54,-30 54,-22 C62,-30 54,-44 40,-42 C22,-40 16,-18 24,4 C34,16 60,18 78,8 C70,34 24,36 0,0 Z', c, 6, K) + ln('M8,-8 C6,-32 24,-50 48,-49 C62,-47 70,-36 68,-26', C, 4) + ln('M20,14 C34,22 52,22 64,18', C, 3);
       const flower = (x, y, s, c = Ml) => at(x, y, 0, s, range(5, i => at(0, 0, i * 72, 1, p('M0,-4 C-20,-10 -18,-32 0,-32 C18,-32 20,-10 0,-4 Z', c, 5, K) + ln('M-7,-25 C-3,-28 3,-28 7,-25', C, 3))) + dot(0, 0, 10, Y, 4.5, K) + dot(-2, -2, 3, C));
       const leaf = (x, y, a, s) => at(x, y, a, s, p('M0,0 C14,-22 44,-24 62,-6 C44,10 16,14 0,0 Z', T, 5, K) + ln('M8,-1 C24,-8 38,-9 52,-6', C, 3));
@@ -48,9 +56,9 @@ module.exports = () => {
       return edge(D) + p(D, K, 12, K) + clip('ba80', D, p(D, M) + ln(D, Y, 24) + ln(D, K, 12))
         + p(WIN, C, 14, K) + clip('ba80w', WIN, p('M0,0 H500 V500 H0 Z', '#F6C65B') + p('M0,190 C120,172 380,172 500,190 V500 H0 Z', '#FBE08C') + p('M0,238 H500 V262 H0 Z', C) + p('M0,258 C120,250 380,250 500,258 V500 H0 Z', '#9DA64A') + p('M0,318 C160,306 340,306 500,318 V500 H0 Z', '#6E7D34')
           + range(16, i => ln(`M${92 + i * 22},${330 + (i % 3) * 5} l-3,-10 m3,10 l4,-12`, '#46561F', 3))
-          + at(44, 54, 0, 0.83, p(far, Hd, 7, K) + p(tail, B, 6, K) + p(horse, H, 8, K) + clip('ba80h', horse, p('M224,232 C262,246 300,242 340,214 L352,260 L300,270 L220,262 Z M176,190 C182,220 196,240 218,250 L190,262 Z M110,170 C124,170 136,160 150,150 L130,196 L96,196 Z', Hd))
+          + at(90, 104, 0, 0.67, p(far, Hd, 7, K) + p(tail, B, 6, K) + p(horse, H, 8, K) + clip('ba80h', horse, p('M224,232 C262,246 300,242 340,214 L352,260 L300,270 L220,262 Z M176,190 C182,220 196,240 218,250 L190,262 Z M110,170 C124,170 136,160 150,150 L130,196 L96,196 Z', Hd))
             + p('M156,86 C186,90 214,118 231,152 L220,158 C202,130 184,112 154,102 Z', B, 5, K) + dot(140, 115, 5, K) + ln('M104,174 l5,4', K, 5) + ln('M112,186 l8,-6', K, 3)
-            + hoof(196, 333) + hoof(326, 333) + saddle + bridle))
+            + hoof(196, 333) + hoof(326, 333) + saddle + bridle + rider))
         + ln(WIN, Y, 5) + flip(orn) + flower(250, 454, 0.62) + flower(212, 446, 0.4, Y) + flower(288, 446, 0.4, Y)
         + `<path id="ba80t" d="M96,176 C120,96 180,66 250,66 C320,66 380,96 404,176" fill="none"/><text font-family="${GOTH}" font-size="43" fill="${C}" text-anchor="middle" stroke="${K}" stroke-width="7" paint-order="stroke" stroke-linejoin="round"><textPath href="#ba80t" startOffset="50%">Buenos Aires</textPath></text>`
         + L(K, 22, 0, 3) + L(Yd, 0, 3, 4) + L(Y, 0, 0, 0); } };
