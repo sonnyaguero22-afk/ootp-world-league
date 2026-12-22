@@ -61,7 +61,7 @@ const read = f => { const [h, ...l] = fs.readFileSync(path.join(src, f), 'utf8')
     }
   }
   const teams = Object.fromEntries(read('teams.csv').map(t => [t.team_id, `${t.name} ${t.nickname}`])), LV = { 2: 'AAA', 3: 'AA', 4: 'A' };
-  const year = Math.max(...Object.values(first).map(f => f.y), 0) || new Date().getFullYear();
+  const year = Math.max(...Object.values(first).map(f => f.y), 0) || +(/dump_(\d{4})/.exec(args.join(' ')) || [])[1] || new Date().getFullYear();
   const lines = found.map(p => {
     const f = first[p.player_id], full = `${p.first_name} ${p.last_name}`.trim(), ret = p.retired === '1';
     const at = f ? `${f.y} (${full}, ${teams[f.t] || '?'}${f.lv > 1 ? ` (${LV[f.lv]})` : ''}${ret ? ', retired' : ''})` : `${Math.min(+p.draft_year || year, year)} (${full}, ${ret ? 'retired' : 'unsigned'})`;
