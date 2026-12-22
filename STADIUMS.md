@@ -955,11 +955,11 @@ Club kinds: 20 lifers, 105 traditional, 55 movers.
 | 1971 | Havana Industriales | Modernization | Parque del Cerro | 24,400 | suites added, the outfield rebuilt |
 | 1971 | Hiroshima Carp | Expansion | Hiroshima Shimin Kyujo | 38,000 | extra seats along the foul lines |
 | 1971 | London Monarchs | Expansion | London Stadium | 58,500 | new bleachers in the outfield |
-| 1971 | Louisville Sluggers | New ballpark | Louisville Municipal Stadium | 43,900 | municipal stadium: a new home |
+| 1971 | Louisville Sluggers | New ballpark | Louisville Municipal Stadium | 43,900 | municipal stadium: at the state fairgrounds, a concrete horseshoe closed with bleachers; in August the midway lights turn behind center field |
 | 1971 | Mumbai Monsoon | Modernization | Dadar Ground | 30,800 | new seats, scoreboard and concourses |
 | 1971 | Portland Beavers | Renovation | Willamette Heights Park | 29,000 | rebuilt in place, same name; center comes in from 420 feet to 405 |
 | 1971 | Santo Domingo Tigres | Expansion | Estadio Municipal de Santo Domingo | 44,600 | extra seats along the foul lines |
-| 1971 | Torreón Algodoneros | New ballpark | Estadio Municipal de Torreón | 46,300 | municipal stadium: a new home |
+| 1971 | Torreón Algodoneros | New ballpark | Estadio Municipal de Torreón | 46,300 | municipal stadium: an open bowl on the edge of the desert, with cotton fields past the parking lot; dust storms in spring turn the lights brown |
 | 1972 | Amsterdam Ajax | Modernization | Amstelstadion | 27,600 | suites added, the outfield rebuilt |
 | 1972 | Athens Olympians | New ballpark | Athens Stadium | 44,200 | municipal stadium: a new home |
 | 1972 | Boise Spuds | Expansion | Boise Municipal Stadium | 33,300 | new bleachers in the outfield |

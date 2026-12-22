@@ -1164,12 +1164,11 @@
 "type": "New ballpark",
 "park": "Estadio Municipal de Torreón",
 "capacity": 46300,
-"note": "municipal stadium: a new home",
+"note": "municipal stadium: an open bowl on the edge of the desert, with cotton fields past the parking lot; dust storms in spring turn the lights brown",
 "dims": {
 "lines": [325,355,370,405,370,355,325],
 "walls": [8,8,8,8,8,8,8],
-"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
-"draft": true
+"quirk": "an open bowl on the edge of the desert, with cotton fields past the parking lot; dust storms in spring turn the lights brown"
 }
 },
 {
@@ -10176,12 +10175,11 @@
 "type": "New ballpark",
 "park": "Louisville Municipal Stadium",
 "capacity": 43900,
-"note": "municipal stadium: a new home",
+"note": "municipal stadium: at the state fairgrounds, a concrete horseshoe closed with bleachers; in August the midway lights turn behind center field",
 "dims": {
 "lines": [340,365,380,410,380,365,340],
 "walls": [8,8,8,8,8,8,8],
-"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
-"draft": true
+"quirk": "at the state fairgrounds, a concrete horseshoe closed with bleachers; in August the midway lights turn behind center field"
 }
 },
 {
