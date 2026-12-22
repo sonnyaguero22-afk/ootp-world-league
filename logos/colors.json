@@ -5078,5 +5078,28 @@
  "lagos_lions_1991.png": [
   "#233F94",
   "#D8C18D"
+ ],
+ "winnipeg_grain_kings_1991.png": [
+  "#1B3F8B",
+  "#E0A526",
+  "#FFFFFF",
+  "#B3282D"
+ ],
+ "algiers_fennecs_1991.png": [
+  "#006233",
+  "#FFFFFF",
+  "#D21034"
+ ],
+ "dhaka_rickshaws_1991.png": [
+  "#D81B60",
+  "#FFC72C",
+  "#141012",
+  "#FFFFFF"
+ ],
+ "allstar_1991.png": [
+  "#B3202C",
+  "#E0A03A",
+  "#0E5A5A",
+  "#7FA62E"
  ]
 }
