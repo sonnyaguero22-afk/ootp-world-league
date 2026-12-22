@@ -977,17 +977,17 @@ Club kinds: 21 lifers, 105 traditional, 56 movers.
 | 1972 | Shizuoka Fujiyamas | Renovation | Sunpu Field | 31,300 | rebuilt in place, same name |
 | 1973 | Abidjan Lagunaires | Expansion | Stade de la Lagune | 35,300 | a second deck over the grandstand |
 | 1973 | Boston Red Sox | Expansion | Kenmore Park | 41,500 | an expanded upper deck |
-| 1973 | Buffalo Bisons | New ballpark | Erie County Stadium | 44,700 | municipal stadium: a new home |
+| 1973 | Buffalo Bisons | New ballpark | Niagara Frontier Stadium | 44,700 | municipal stadium: on filled land at the outer harbor, open to Lake Erie; the ice held back at the head of the Niagara River keeps April nights near freezing, and a statue of Jody Griffin stands at the main gate |
 | 1973 | Charlotte Knights | Expansion | Dilworth Park | 55,000 | extra seats along the foul lines |
-| 1973 | Fukuoka Hawks | New ballpark | Fukuoka Municipal Stadium | 41,400 | municipal stadium: a new home |
-| 1973 | Istanbul Janissaries | New ballpark | Istanbul Stadyumu | 43,700 | municipal stadium: a new home |
+| 1973 | Fukuoka Hawks | New ballpark | Najima Kyujo | 41,400 | municipal stadium: at Najima, by the mouth of the Tatara River, a plain concrete ring near the old flying-boat station; planes coming in to Itazuke pass low over the lights |
+| 1973 | Istanbul Janissaries | New ballpark | Balmumcu Stadyumu | 43,700 | municipal stadium: on the heights at Balmumcu above Ortaköy, opened the same year as the first bridge over the Bosphorus, whose towers show beyond the high fence in center |
 | 1973 | Kuala Lumpur Harimau | Expansion | Ampang Stadium | 31,800 | extra seats along the foul lines |
 | 1973 | Lima Incas | Expansion | Estadio del Rímac | 33,200 | extra seats along the foul lines |
-| 1973 | Nairobi Runners | New ballpark | Nairobi Stadium | 39,200 | municipal stadium: a new home |
-| 1973 | New York Yankees | New ballpark | New York Stadium | 45,300 | municipal stadium: a new home |
+| 1973 | Nairobi Runners | New ballpark | Athi Plains Stadium | 39,200 | municipal stadium: out the Mombasa road on the edge of the Athi Plains, across from the game park; at 5,400 feet the ball carries, so the fences are the deepest of the new round parks of its year |
+| 1973 | New York Yankees | New ballpark | Mott Haven Stadium | 45,300 | municipal stadium: in the South Bronx near the foot of the Triborough Bridge, a round concrete bowl that keeps a short right field for left-handed hitters; the old park's flagpole stands behind the center-field fence, and a statue of Kane Buckley in the plaza outside |
 | 1973 | Oakland Acorns | Expansion | Lake Merritt Stadium | 33,200 | extra seats along the foul lines |
-| 1973 | Singapore Merlions | New ballpark | Singapore Stadium | 36,300 | municipal stadium: a new home |
-| 1973 | Washington Nationals | New ballpark | Washington Stadium | 50,300 | municipal stadium: a new home |
+| 1973 | Singapore Merlions | New ballpark | Tanjong Rhu Stadium | 36,300 | municipal stadium: on the sandspit at Tanjong Rhu, beside the boatyards of the Kallang Basin; an open monsoon drain runs along the front of the stands to carry off the afternoon rain |
+| 1973 | Washington Nationals | New ballpark | Federal City Stadium | 50,300 | municipal stadium: on Buzzard Point, where the Anacostia meets the Potomac, with the Capitol dome above the left-field rim; the right-field wall is raised a little in memory of the old park's, and a statue of Phil Thorson stands at the home-plate gate |
 | 1974 | Belgrade Wolves | New ballpark | Stadion Novi Beograd | 41,600 | municipal stadium: raw ribbed concrete among the new blocks across the Sava; the košava wind blows across the field from the east in spring |
 | 1974 | Brisbane Bandits | Expansion | Brisbane Stadium | 57,900 | new bleachers in the outfield |
 | 1974 | Cairo Pharaohs | Modernization | Shubra Ground | 28,900 | new seats, scoreboard and concourses |
@@ -1043,15 +1043,15 @@ Club kinds: 21 lifers, 105 traditional, 56 movers.
 | 1978 | Adelaide Magpies | Renovation | Jubilee Oval | 33,400 | rebuilt in place, same name |
 | 1978 | Denver Grizzlies | Expansion | Cherry Creek Stadium | 33,600 | extra seats along the foul lines |
 | 1978 | Doha Pearls | Expansion | Al-Rumaila Ground | 34,600 | extra seats along the foul lines |
-| 1978 | Fukuoka Hawks | Expansion | Fukuoka Municipal Stadium | 51,500 | a second deck over the grandstand |
+| 1978 | Fukuoka Hawks | Expansion | Najima Kyujo | 51,500 | a second deck over the grandstand |
 | 1978 | Medellín Paisas | Expansion | Estadio Atanasio Girardot | 36,900 | a second deck over the grandstand |
-| 1978 | Nairobi Runners | Expansion | Nairobi Stadium | 50,800 | new bleachers in the outfield |
+| 1978 | Nairobi Runners | Expansion | Athi Plains Stadium | 50,800 | new bleachers in the outfield |
 | 1978 | Philadelphia Phillies | Expansion | Strawberry Mansion Park | 51,500 | new bleachers in the outfield |
 | 1978 | Phoenix Firebirds | Expansion | Papago Park Stadium | 35,100 | a second deck over the grandstand |
 | 1978 | Puebla Pericos | Expansion | Estadio Municipal de Puebla | 50,900 | an expanded upper deck |
 | 1978 | Richmond Flying Squirrels | Expansion | Boulevard Field | 48,100 | an expanded upper deck |
 | 1978 | Santiago de los Caballeros Cibaeños | Renovation | Parque del Yaque | 31,000 | rebuilt in place, same name; center comes in from 410 feet to 400 |
-| 1978 | Singapore Merlions | Expansion | Singapore Stadium | 46,000 | a second deck over the grandstand |
+| 1978 | Singapore Merlions | Expansion | Tanjong Rhu Stadium | 46,000 | a second deck over the grandstand |
 | 1978 | Sydney Waratahs | New ballpark | Homebush Stadium | 42,700 | municipal stadium: on the old brickworks land at Homebush; open to the south, where the cold change comes in and turns the wind around in minutes |
 | 1979 | Addis Ababa Walias | Expansion | Addis Ababa Stadium | 34,200 | new bleachers in the outfield |
 | 1979 | Amarillo Armadillos | Renovation | Palo Duro Field | 28,100 | rebuilt in place, same name |
@@ -1117,7 +1117,7 @@ Club kinds: 21 lifers, 105 traditional, 56 movers.
 | 1983 | Montevideo Charrúas | Expansion | Estadio del Cerro | 49,800 | an expanded upper deck |
 | 1983 | San Diego Padres | Expansion | Balboa Field | 35,600 | a second deck over the grandstand |
 | 1983 | São Paulo Jaguares | Expansion | Estádio Municipal de São Paulo | 59,200 | a second deck over the grandstand |
-| 1983 | Singapore Merlions | Expansion | Singapore Stadium | 53,100 | extra seats along the foul lines |
+| 1983 | Singapore Merlions | Expansion | Tanjong Rhu Stadium | 53,100 | extra seats along the foul lines |
 | 1983 | Vienna Waltz | Expansion | Volksparkstadion Wien | 54,200 | extra seats along the foul lines |
 | 1984 | Algiers Fennecs | Expansion | Stade du 5 Juillet | 43,400 | new bleachers in the outfield |
 | 1984 | Belgrade Wolves | Expansion | Stadion Novi Beograd | 49,700 | an expanded upper deck |
@@ -1125,7 +1125,7 @@ Club kinds: 21 lifers, 105 traditional, 56 movers.
 | 1984 | Cincinnati Reds | Expansion | Ohio River Stadium | 53,100 | an expanded upper deck |
 | 1984 | Havana Industriales | Expansion | Parque del Cerro | 33,600 | extra seats along the foul lines |
 | 1984 | Minnesota Twins | Expansion | Minnesota Memorial Stadium | 58,200 | a second deck over the grandstand |
-| 1984 | New York Yankees | Expansion | New York Stadium | 60,000 | new bleachers in the outfield |
+| 1984 | New York Yankees | Expansion | Mott Haven Stadium | 60,000 | new bleachers in the outfield |
 | 1984 | Newark Peppers | Expansion | Newark Meadows Stadium | 51,200 | extra seats along the foul lines |
 | 1984 | Paris Musketeers | Expansion | Stade municipal de Paris | 52,100 | new bleachers in the outfield |
 | 1984 | Rome Gladiators | Expansion | Stadio della Rondinella | 37,600 | new bleachers in the outfield |
@@ -1157,7 +1157,7 @@ Club kinds: 21 lifers, 105 traditional, 56 movers.
 | 1986 | Perth Heat | Expansion | Burswood Park | 61,300 | an expanded upper deck |
 | 1986 | Riyadh Stallions | Expansion | Riyadh Stadium | 52,800 | an expanded upper deck |
 | 1986 | Seoul Heroes | Expansion | Seoul Civic Stadium | 59,800 | an expanded upper deck |
-| 1986 | Washington Nationals | Expansion | Washington Stadium | 57,400 | an expanded upper deck |
+| 1986 | Washington Nationals | Expansion | Federal City Stadium | 57,400 | an expanded upper deck |
 | 1987 | Athens Olympians | Expansion | Athens Stadium | 70,800 | a second deck over the grandstand |
 | 1987 | Boise Spuds | Expansion | Boise Municipal Stadium | 40,400 | new bleachers in the outfield |
 | 1987 | Boston Red Sox | Expansion | Kenmore Park | 47,600 | an expanded upper deck |
@@ -1173,7 +1173,7 @@ Club kinds: 21 lifers, 105 traditional, 56 movers.
 | 1987 | St. Louis Cardinals | Expansion | St. Louis Memorial Stadium | 61,800 | a second deck over the grandstand |
 | 1988 | Bogotá Libertadores | Expansion | Estadio Distrital de Bogotá | 58,000 | new bleachers in the outfield |
 | 1988 | Edinburgh Unicorns | Modernization | Powderhall Park | 31,800 | new seats, scoreboard and concourses |
-| 1988 | Istanbul Janissaries | Expansion | Istanbul Stadyumu | 49,900 | an expanded upper deck |
+| 1988 | Istanbul Janissaries | Expansion | Balmumcu Stadyumu | 49,900 | an expanded upper deck |
 | 1988 | Mérida Henequeneros | Renovation | Estadio Itzimná | 37,400 | rebuilt in place, same name |
 | 1988 | Milan Vipers | Expansion | Stadio del Sempione | 44,300 | extra seats along the foul lines |
 | 1988 | Phoenix Firebirds | Expansion | Papago Park Stadium | 38,500 | extra seats along the foul lines |
@@ -1210,7 +1210,7 @@ Club kinds: 21 lifers, 105 traditional, 56 movers.
 | 1990 | Seattle Mariners | Expansion | Rainier Valley Park | 40,800 | new bleachers in the outfield |
 | 1990 | Shizuoka Fujiyamas | Modernization | Sunpu Field | 37,300 | new seats, scoreboard and concourses |
 | 1990 | Singapore Merlions | New ballpark | Singapore Yards | 37,500 | modern ballpark: a new home |
-| 1990 | Washington Nationals | Expansion | Washington Stadium | 68,300 | extra seats along the foul lines |
+| 1990 | Washington Nationals | Expansion | Federal City Stadium | 68,300 | extra seats along the foul lines |
 | 1991 | Abidjan Lagunaires | Modernization | Stade de la Lagune | 39,200 | new seats, scoreboard and concourses |
 | 1991 | Amarillo Armadillos | Expansion | Palo Duro Field | 34,400 | a second deck over the grandstand |
 | 1991 | Bordeaux Vignerons | Expansion | Parc Lescure | 41,200 | an expanded upper deck |
@@ -1229,7 +1229,7 @@ Club kinds: 21 lifers, 105 traditional, 56 movers.
 | 1992 | Barcelona Blaugrana | Expansion | Estadio Municipal de Barcelona | 55,700 | a second deck over the grandstand |
 | 1992 | Boston Red Sox | Modernization | Kenmore Park | 44,700 | suites added, the outfield rebuilt |
 | 1992 | Dublin Shamrocks | New ballpark | Dublin Yards | 40,500 | modern ballpark: a new home |
-| 1992 | Fukuoka Hawks | Expansion | Fukuoka Municipal Stadium | 58,200 | new bleachers in the outfield |
+| 1992 | Fukuoka Hawks | Expansion | Najima Kyujo | 58,200 | new bleachers in the outfield |
 | 1992 | Havana Industriales | Renovation | Parque del Cerro | 38,200 | rebuilt in place, same name; center comes in from 415 feet to 400 |
 | 1992 | Kansas City Royals | Expansion | Blue Valley Park | 57,800 | new bleachers in the outfield |
 | 1992 | Lisbon Caravels | Modernization | Estádio da Ajuda | 31,300 | new clubhouses and press box, a few seats removed |
@@ -1329,7 +1329,7 @@ Club kinds: 21 lifers, 105 traditional, 56 movers.
 | 1999 | Cologne Heinzels | Modernization | Rheinstadion Köln | 46,100 | new clubhouses and press box, a few seats removed |
 | 1999 | Liverpool Liverbirds | New ballpark | Mersey Docks Park | 42,600 | modern ballpark: a new home |
 | 1999 | Munich Monks | Expansion | Stadion Sendling | 62,100 | a second deck over the grandstand |
-| 1999 | Nairobi Runners | Expansion | Nairobi Stadium | 57,200 | extra seats along the foul lines |
+| 1999 | Nairobi Runners | Expansion | Athi Plains Stadium | 57,200 | extra seats along the foul lines |
 | 1999 | Nashville Sounds | Expansion | Nashville Stadium | 56,900 | extra seats along the foul lines |
 | 1999 | Rio de Janeiro Cariocas | New ballpark | Arena Guanabara | 47,800 | modern ballpark: a new home |
 | 1999 | San Francisco Giants | New ballpark | San Francisco Yards | 44,600 | modern ballpark: a new home |

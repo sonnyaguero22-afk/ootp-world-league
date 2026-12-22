@@ -76,27 +76,26 @@
 {
 "year": 1973,
 "type": "New ballpark",
-"park": "Washington Stadium",
+"park": "Federal City Stadium",
 "capacity": 50300,
-"note": "municipal stadium: a new home",
+"note": "municipal stadium: on Buzzard Point, where the Anacostia meets the Potomac, with the Capitol dome above the left-field rim; the right-field wall is raised a little in memory of the old park's, and a statue of Phil Thorson stands at the home-plate gate",
 "dims": {
-"lines": [335,360,375,400,375,360,335],
-"walls": [8,8,8,8,8,8,8],
-"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
-"draft": true
+"lines": [335,365,385,400,385,365,335],
+"walls": [8,8,8,8,12,12,12],
+"quirk": "on Buzzard Point, where the Anacostia meets the Potomac, with the Capitol dome above the left-field rim; the right-field wall is raised a little in memory of the old park's, and a statue of Phil Thorson stands at the home-plate gate"
 }
 },
 {
 "year": 1986,
 "type": "Expansion",
-"park": "Washington Stadium",
+"park": "Federal City Stadium",
 "capacity": 57400,
 "note": "an expanded upper deck"
 },
 {
 "year": 1990,
 "type": "Expansion",
-"park": "Washington Stadium",
+"park": "Federal City Stadium",
 "capacity": 68300,
 "note": "extra seats along the foul lines"
 },
@@ -727,20 +726,19 @@
 {
 "year": 1973,
 "type": "New ballpark",
-"park": "New York Stadium",
+"park": "Mott Haven Stadium",
 "capacity": 45300,
-"note": "municipal stadium: a new home",
+"note": "municipal stadium: in the South Bronx near the foot of the Triborough Bridge, a round concrete bowl that keeps a short right field for left-handed hitters; the old park's flagpole stands behind the center-field fence, and a statue of Kane Buckley in the plaza outside",
 "dims": {
-"lines": [325,355,375,405,375,355,325],
-"walls": [10,10,10,10,10,10,10],
-"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
-"draft": true
+"lines": [325,360,380,405,375,350,315],
+"walls": [10,10,10,10,8,8,8],
+"quirk": "in the South Bronx near the foot of the Triborough Bridge, a round concrete bowl that keeps a short right field for left-handed hitters; the old park's flagpole stands behind the center-field fence, and a statue of Kane Buckley in the plaza outside"
 }
 },
 {
 "year": 1984,
 "type": "Expansion",
-"park": "New York Stadium",
+"park": "Mott Haven Stadium",
 "capacity": 60000,
 "note": "new bleachers in the outfield"
 },
@@ -5056,27 +5054,26 @@
 {
 "year": 1973,
 "type": "New ballpark",
-"park": "Singapore Stadium",
+"park": "Tanjong Rhu Stadium",
 "capacity": 36300,
-"note": "municipal stadium: a new home",
+"note": "municipal stadium: on the sandspit at Tanjong Rhu, beside the boatyards of the Kallang Basin; an open monsoon drain runs along the front of the stands to carry off the afternoon rain",
 "dims": {
-"lines": [335,360,375,405,375,360,335],
+"lines": [335,360,380,405,380,360,335],
 "walls": [8,8,8,8,8,8,8],
-"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
-"draft": true
+"quirk": "on the sandspit at Tanjong Rhu, beside the boatyards of the Kallang Basin; an open monsoon drain runs along the front of the stands to carry off the afternoon rain"
 }
 },
 {
 "year": 1978,
 "type": "Expansion",
-"park": "Singapore Stadium",
+"park": "Tanjong Rhu Stadium",
 "capacity": 46000,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1983,
 "type": "Expansion",
-"park": "Singapore Stadium",
+"park": "Tanjong Rhu Stadium",
 "capacity": 53100,
 "note": "extra seats along the foul lines"
 },
@@ -7725,27 +7722,26 @@
 {
 "year": 1973,
 "type": "New ballpark",
-"park": "Fukuoka Municipal Stadium",
+"park": "Najima Kyujo",
 "capacity": 41400,
-"note": "municipal stadium: a new home",
+"note": "municipal stadium: at Najima, by the mouth of the Tatara River, a plain concrete ring near the old flying-boat station; planes coming in to Itazuke pass low over the lights",
 "dims": {
-"lines": [330,360,375,405,375,360,330],
-"walls": [10,10,10,10,10,10,10],
-"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
-"draft": true
+"lines": [330,360,380,400,380,360,330],
+"walls": [9,9,9,9,9,9,9],
+"quirk": "at Najima, by the mouth of the Tatara River, a plain concrete ring near the old flying-boat station; planes coming in to Itazuke pass low over the lights"
 }
 },
 {
 "year": 1978,
 "type": "Expansion",
-"park": "Fukuoka Municipal Stadium",
+"park": "Najima Kyujo",
 "capacity": 51500,
 "note": "a second deck over the grandstand"
 },
 {
 "year": 1992,
 "type": "Expansion",
-"park": "Fukuoka Municipal Stadium",
+"park": "Najima Kyujo",
 "capacity": 58200,
 "note": "new bleachers in the outfield"
 },
@@ -9242,27 +9238,26 @@
 {
 "year": 1973,
 "type": "New ballpark",
-"park": "Nairobi Stadium",
+"park": "Athi Plains Stadium",
 "capacity": 39200,
-"note": "municipal stadium: a new home",
+"note": "municipal stadium: out the Mombasa road on the edge of the Athi Plains, across from the game park; at 5,400 feet the ball carries, so the fences are the deepest of the new round parks of its year",
 "dims": {
-"lines": [345,375,390,415,390,375,345],
+"lines": [345,375,395,420,395,375,345],
 "walls": [10,10,10,10,10,10,10],
-"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
-"draft": true
+"quirk": "out the Mombasa road on the edge of the Athi Plains, across from the game park; at 5,400 feet the ball carries, so the fences are the deepest of the new round parks of its year"
 }
 },
 {
 "year": 1978,
 "type": "Expansion",
-"park": "Nairobi Stadium",
+"park": "Athi Plains Stadium",
 "capacity": 50800,
 "note": "new bleachers in the outfield"
 },
 {
 "year": 1999,
 "type": "Expansion",
-"park": "Nairobi Stadium",
+"park": "Athi Plains Stadium",
 "capacity": 57200,
 "note": "extra seats along the foul lines"
 },
@@ -9902,20 +9897,19 @@
 {
 "year": 1973,
 "type": "New ballpark",
-"park": "Istanbul Stadyumu",
+"park": "Balmumcu Stadyumu",
 "capacity": 43700,
-"note": "municipal stadium: a new home",
+"note": "municipal stadium: on the heights at Balmumcu above Ortaköy, opened the same year as the first bridge over the Bosphorus, whose towers show beyond the high fence in center",
 "dims": {
 "lines": [340,365,375,405,375,365,340],
-"walls": [8,8,8,8,8,8,8],
-"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
-"draft": true
+"walls": [8,8,8,12,8,8,8],
+"quirk": "on the heights at Balmumcu above Ortaköy, opened the same year as the first bridge over the Bosphorus, whose towers show beyond the high fence in center"
 }
 },
 {
 "year": 1988,
 "type": "Expansion",
-"park": "Istanbul Stadyumu",
+"park": "Balmumcu Stadyumu",
 "capacity": 49900,
 "note": "an expanded upper deck"
 },
@@ -10527,14 +10521,13 @@
 {
 "year": 1973,
 "type": "New ballpark",
-"park": "Erie County Stadium",
+"park": "Niagara Frontier Stadium",
 "capacity": 44700,
-"note": "municipal stadium: a new home",
+"note": "municipal stadium: on filled land at the outer harbor, open to Lake Erie; the ice held back at the head of the Niagara River keeps April nights near freezing, and a statue of Jody Griffin stands at the main gate",
 "dims": {
-"lines": [330,360,380,410,380,360,330],
-"walls": [12,12,12,12,12,12,12],
-"quirk": "an even, round field, the same on both sides, as the new stadiums of the day are",
-"draft": true
+"lines": [330,365,380,410,380,365,330],
+"walls": [12,12,12,10,12,12,12],
+"quirk": "on filled land at the outer harbor, open to Lake Erie; the ice held back at the head of the Niagara River keeps April nights near freezing, and a statue of Jody Griffin stands at the main gate"
 }
 },
 {

@@ -1,6 +1,7 @@
 {
  "1": {
-  "Seventh Street Park": "A ball that clears the center-field fence and comes back off the row houses behind it is a home run, even if the fielder catches it on the bounce."
+  "Seventh Street Park": "A ball that clears the center-field fence and comes back off the row houses behind it is a home run, even if the fielder catches it on the bounce.",
+  "Federal City Stadium": "When the President throws out the first ball from the box, the player who catches it keeps it, and the game begins with another."
  },
  "2": {
   "Shoal Creek Park": "A ball lodged in the limestone bluff behind left is a double. A ball that strikes a bat in flight at dusk stays in play."
@@ -22,7 +23,8 @@
   "Parque del Condado": "A ball held up by the lagoon wind and dropped back onto the field is in play, even if it had crossed the fence."
  },
  "8": {
-  "Harlem River Field": "The flagpole in left-center stands on the field and is in play. A ball that stops behind it is live until a fielder reaches it."
+  "Harlem River Field": "The flagpole in left-center stands on the field and is in play. A ball that stops behind it is live until a fielder reaches it.",
+  "Mott Haven Stadium": "The flagpole brought over from Harlem River Field is behind the fence now. A ball that strikes it on the fly is a home run, even if it comes back onto the field."
  },
  "9": {
   "Fall Creek Park": "A ball that rolls up the levee and back down is in play. One that stays on top is a double.",
@@ -162,7 +164,8 @@
   "Camp del Guinardó": "A ball that stays on the ledge of the stone bank in left is a double, and a boy with a ladder brings it down."
  },
  "53": {
-  "Balestier Ground": "After a cloudburst the outfield gets fifteen minutes to drain. Puddles that are left are in play."
+  "Balestier Ground": "After a cloudburst the outfield gets fifteen minutes to drain. Puddles that are left are in play.",
+  "Tanjong Rhu Stadium": "A throw that drops into the monsoon drain along the stands gives every runner two bases, whether the drain is wet or dry."
  },
  "54": {
   "Jolimont Park": "The boundary rope of the old cricket oval marks the standing crowd. A ball that rolls into it is a double."
@@ -248,7 +251,8 @@
   "Stadion Vinohrady": "A ball that drops onto the vine terrace over the left wall is a home run, but one resting on top of the wall is a double."
  },
  "81": {
-  "Nishijin Kyujo": "A pine cone blown onto the field is in play like any pebble. The umpire clears the plate only."
+  "Nishijin Kyujo": "A pine cone blown onto the field is in play like any pebble. The umpire clears the plate only.",
+  "Najima Kyujo": "Play does not stop for a plane coming in to land. A fly ball lost against its lights is a live ball, and whatever the runners take is theirs."
  },
  "82": {
   "Deira Ground": "The rail fence has open bars. A ball that passes between them is a double, over the top a home run."
@@ -296,7 +300,8 @@
   "Stadion Simmering": "A fly that rings off the gas tank beyond right is a home run, and the whole city can hear it."
  },
  "97": {
-  "Ngong Road Ground": "A ball that jumps the fence from the hard ground is a double, and the highland wind is never a reason to replay it."
+  "Ngong Road Ground": "A ball that jumps the fence from the hard ground is a double, and the highland wind is never a reason to replay it.",
+  "Athi Plains Stadium": "The marabou storks that roost on the outfield wall count as part of the wall: a ball that comes back off one is in play."
  },
  "98": {
   "Burswood Park": "The afternoon wind has its own flag in center. Once it stands straight out, no fielder may ask for time to find his cap."
@@ -318,7 +323,8 @@
   "Estádio da Tijuca": "A ball that goes up among the standing crowd on the hillside on the fly is a home run. One that rolls back down to the field is a triple."
  },
  "420": {
-  "Haliç Park": "The mooring rings on the old sea wall in left are in play. A ball that goes over the wall into the water is a home run."
+  "Haliç Park": "The mooring rings on the old sea wall in left are in play. A ball that goes over the wall into the water is a home run.",
+  "Balmumcu Stadyumu": "When the lodos wind stops the ferries, the first pitch waits up to an hour for the crowd from the Asian shore."
  },
  "421": {
   "Causeway Bay Ground": "The wall in front of the typhoon shelter has a line painted ten feet up. Below the line a ball off it is in play, above it a double, over it a home run."
@@ -341,7 +347,8 @@
   "Camp del Grau": "Orange crates stacked against the fence in right are in play. A ball that ends up inside one is a double."
  },
  "521": {
-  "Elmwood Field": "The screen over the right-field wall is in play to the top rail. Ice on it, in April, is too."
+  "Elmwood Field": "The screen over the right-field wall is in play to the top rail. Ice on it, in April, is too.",
+  "Niagara Frontier Stadium": "Until the ice is gone from the lake, a pitcher may blow on his hands on the mound, and no ball is called for it."
  },
  "522": {
   "Alsterstadion": "In the steady damp, each club may dry three balls an inning by the stove, with the umpire watching."
