@@ -20,7 +20,9 @@ function crestsToDraw(teams, year, nations, files = drawn(), timeline = J(at('da
 // Every Classic played so far, then the next one, taking the countries that have played as its likely field.
 function crestReport(last, nations) {
   const dir = at('data', 'classic'), played = fs.existsSync(dir) ? fs.readdirSync(dir).filter(f => /^\d{4}\.json$/.test(f)).map(f => J(path.join(dir, f))) : [], out = [];
-  for (const c of played) { const r = crestsToDraw(c.groups.flat(), c.year, nations); if (r.none.length) out.push({ urgent: true, text: `${c.year} teams with no crest: ${r.none.join(', ')}` }); }
+  for (const c of played) { const r = crestsToDraw(c.groups.flat(), c.year, nations); if (r.none.length) out.push({ urgent: true, text: `${c.year} teams with no crest: ${r.none.join(', ')}` });
+    if (r.change.length) out.push({ urgent: true, text: `${c.year} teams still in an outdated crest: ${r.change.join('; ')}` });
+    if (!fs.existsSync(at('logos', 'png', `classic_${c.year}.png`))) out.push({ urgent: true, text: `the ${c.year} Classic has no logo (classic_${c.year}.png)` }); }
   let next = last + 1; while (!isClassic(next)) next++;
   if (!played.some(c => c.year === next)) { const r = crestsToDraw(played.flatMap(c => c.groups.flat()), next, nations); if (r.change.length) out.push({ urgent: next === last + 1, text: `crests that change by the ${next} Classic: ${r.change.join('; ')}` }); }
   return out;

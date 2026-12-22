@@ -2,6 +2,8 @@
 
 Every season Y from 1901 on is played on our own schedule, with the length and division share in
 `data/expansion-plan.json`: 140 games from 1901, 154 from 1904, 126 in 1918 and 1919, 154 from 1920, 162 from 1961.
+From 1971 the plan also has interleague play (`inter` 1, Sonny, December 2026), with 60% of games in the division: `--plan`
+adds it by itself, so change no flag; the output line should say interleague about 17%, and no longer 0%.
 Do this after Y's offseason is entered and saved (January 15), before simming Y. In a quiet year both happen in one stop on
 January 20 (21 in leap years), with one save: see "Two kinds of offseason" in `AUTOPILOT.md`.
 

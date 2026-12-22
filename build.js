@@ -65,6 +65,11 @@ if (fs.existsSync(gDir)) fs.readdirSync(gDir).filter(f => f.endsWith('.json')).f
   const ts = (D.seasons[g.year] || {}).teams || {};
   const inDiv = g.reg.filter(([, , a, b]) => ts[a] && ts[b] && ts[a].sub === ts[b].sub && ts[a].div === ts[b].div).length;
   D.seasons[g.year] && (D.seasons[g.year].divShare = g.reg.length ? inDiv / g.reg.length : null);
+  // Americas against World: wins by sub-league, and by pair of divisions ("Americas division-World division").
+  const il = { n: 0, w: [0, 0], pairs: {} };
+  g.reg.forEach(([, , a, b, ra, rb]) => { const x = ts[a], z = ts[b]; if (!x || !z || x.sub === z.sub || ra === rb) return;
+    const won = (ra > rb ? x : z).sub, k = x.sub === 0 ? x.div + '-' + z.div : z.div + '-' + x.div; il.n++; il.w[won]++; (il.pairs[k] ||= [0, 0])[won]++; });
+  if (D.seasons[g.year] && il.n > g.reg.length * 0.02) D.seasons[g.year].inter = { share: il.n / g.reg.length, w: il.w, ...Object.keys(il.pairs).length <= 20 ? { pairs: il.pairs } : {} };
   // One-game tiebreakers: games between two clubs that had both already played the full schedule
   // (the length most clubs finished with). [MM-DD, away, home, away runs, home runs].
   const lens = {}; Object.values(ts).forEach(t => { const k = t.w + t.l; lens[k] = (lens[k] || 0) + 1; });

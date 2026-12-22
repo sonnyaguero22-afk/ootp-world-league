@@ -546,7 +546,7 @@ function season(y) {
     + (Object.keys(aw).length ? `${list(Object.entries(aw).map(([sub, a]) => `${pLink(a.mvp)} (${subLink(sub)})`))} won the ${aLink('mvp', 'Most Valuable Player')} awards. ` : '')
     + (hrL ? `${pLink(hrL.id)} led the league with ${hrL.v} home runs` : '') + (wL ? `${hrL ? ' and ' : ''}${pLink(wL.id)} with ${wL.v} wins` : '') + '.';
   const ib = infobox(`${y} ${LG} season`, c ? crest(c, 96, y) : '', [
-    ['League', esc(D.league.name)], ['Teams', nTeams], ['Games', g], s.divShare != null && ['Division games', `${Math.round(s.divShare * 100)}% of the schedule`],
+    ['League', esc(D.league.name)], ['Teams', nTeams], ['Games', g], s.divShare != null && ['Division games', `${Math.round(s.divShare * 100)}% of the schedule`], s.inter && ['Interleague games', `${Math.round(s.inter.share * 100)}% of the schedule<br><span class="muted">${s.inter.w[0] === s.inter.w[1] ? `even, ${s.inter.w[0]}–${s.inter.w[1]}` : `${esc(subName(+(s.inter.w[1] > s.inter.w[0])))} ${Math.max(...s.inter.w)}–${Math.min(...s.inter.w)}`}</span>`],
     CL[y] && ['§', `<a href="#classic-${y}">${CLN}</a>`], CL[y] && ['Champions', ntLink(clChamp(y), y)], CL[y] && ['Runners-up', ntLink(clLose(clFinal(y)), y)],
     ['§', 'Postseason'], ['Champions', c ? tLink(c, y) : '—'], f && ['Runner-up', tLink(f.loser, y)], f && ['Result', `${f.wins}–${f.losses}`],
     ['§', 'Regular season'], ['Best record', `${tLink(b, y)} (${bs.w}–${bs.l})`], ASG_YEARS.includes(y) && ['All-Star Game', `${asgLogo(y, 22)} ${asgLink(y, ASG[y]?.played ? `${subName(asgSub(ASG[y].away))} ${ASG[y].ra}, ${subName(asgSub(ASG[y].home))} ${ASG[y].rh}` : 'not played')}${ASG[y]?.host && T[ASG[y].host] ? `<br><span class="muted">at ${esc(T[ASG[y].host].city)}</span>` : ''}`],
@@ -554,16 +554,24 @@ function season(y) {
   ]);
   const nav = `<p class="muted">${idx > 0 ? `← <a href="#season-${YEARS[idx - 1]}">${YEARS[idx - 1]} season</a>` : ''}${idx < YEARS.length - 1 ? ` · <a href="#season-${YEARS[idx + 1]}">${YEARS[idx + 1]} season</a> →` : ''}</p>`;
   page(`${y} ${D.league.name} season`, `From the ${LG} encyclopedia`, ib + `<p class="lede">${lede}</p>` + nav + worldBox(y)
-    + toc([['sl', 'Storylines'], ['st', 'Standings'], ['wc', 'Wild card races'], ['ps', 'Postseason'], ['aw', 'Awards'], ['ld', 'League leaders'], ['tr', 'Trades'], Object.entries(D.died || {}).some(([id, d]) => +d.slice(0, 4) === y && notableDead(id)) && ['de', 'Deaths']].filter(Boolean))
+    + toc([['sl', 'Storylines'], ['st', 'Standings'], ['wc', 'Wild card races'], s.inter?.pairs && ['il', 'Interleague play'], ['ps', 'Postseason'], ['aw', 'Awards'], ['ld', 'League leaders'], ['tr', 'Trades'], Object.entries(D.died || {}).some(([id, d]) => +d.slice(0, 4) === y && notableDead(id)) && ['de', 'Deaths']].filter(Boolean))
     + h2('sl', 'Storylines') + seasonStories(y) + `<p class="muted" style="font-size:12.5px"><a href="#storylines">All-time storylines</a></p>`
     + h2('st', 'Standings') + standings(y)
     + h2('wc', 'Wild card races') + wildCards(y)
+    + (s.inter?.pairs ? h2('il', 'Interleague play') + interPlay(y) : '')
     + h2('ps', 'Postseason') + (D.playoffs[y] ? bracketTree(y) + `<p><b><a href="#postseason-${y}">${y} postseason: ${partialGames(y) ? 'every series, and the box scores that were kept' : 'every series, game and box score'} »</a></b></p>` : bracket(y))
     + h2('aw', 'Awards') + awardTable(y)
     + h2('ld', 'League leaders') + `<h3>Batting</h3>${leaderBoxes(y, BATSEASONS, BATSTATS, qualB, g)}<h3>Pitching</h3>${leaderBoxes(y, PITSEASONS, PITSTATS, qualP, g)}<p class="muted" style="font-size:12.5px">Rate stats need ${(3.1 * g).toFixed(0)} plate appearances or ${g} innings.</p>`
     + h2('tr', 'Trades') + `<p>${plural(trades.length, 'trade')} involving ${LG} organizations were completed in ${y}.</p>` + tradeList(trades)
     + (() => { const all = Object.entries(D.died || {}).filter(([id, d]) => +d.slice(0, 4) === y && P[id] && yearsIn(id).length), ds = all.filter(([id]) => notableDead(id)).sort((a, b) => { const [, m1, d1] = a[1].split('-').map(Number), [, m2, d2] = b[1].split('-').map(Number); return m1 - m2 || d1 - d2; });
       return ds.length ? h2('de', 'Deaths') + `<p class="muted" style="font-size:13px">Notable former ${LG} players who died in ${y}${all.length > ds.length ? ` (${plural(all.length, 'former player')} in all)` : ''}.</p><ul>${ds.map(([id, d]) => { const ys = yearsIn(id); return `<li>${dateStr(d).replace(/, \d+$/, '')} – ${pLink(id)}, ${POSNAME[P[id].pos] || 'player'} (${ys[0]}${ys.length > 1 ? '–' + ys[ys.length - 1] : ''}), aged ${ageAt(P[id].born, d)}${HOF_OF[id] ? ', Hall of Famer' : ''}</li>`; }).join('')}</ul>` : ''; })());
+}
+// Each Americas division meets one World division a season (from 1971): how every pairing came out.
+function interPlay(y) {
+  const { w, pairs } = D.seasons[y].inter, all = YEARS.filter(x => x <= y && D.seasons[x].inter?.pairs), t = [0, 1].map(i => sum(all, x => D.seasons[x].inter.w[i]));
+  const say = ([a, b]) => a === b ? `split their games ${a}–${b}` : `${a > b ? 'won' : 'lost'} the season series ${a}–${b}`;
+  return `<p>The ${subLink(0)} ${say(w)} against the ${subLink(1)}.${all.length > 1 ? ` Since ${yLink(all[0])}, when interleague play began, the ${esc(subName(0))} are ${t[0]}–${t[1]}.` : ' It was the first season of interleague play: each division met one from the other side of the world, and the pairings change every year.'}</p>`
+    + table([esc(subName(0)), 'Won', 'Won', esc(subName(1))], Object.entries(pairs).map(([k, [a, b]]) => [k.split('-').map(Number), a, b]).sort((p, q) => p[0][0] - q[0][0]).map(([[d, e], a, b]) => tr([dLink(0, d, 20, y), a > b ? `<b>${a}</b>` : a, b > a ? `<b>${b}</b>` : b, dLink(1, e, 20, y)])));
 }
 function tradeText(s) {
   return s.replace(/<([^:<>]+):(team|player)#(\d+)>/g, (m, name, kind, id) => kind === 'player' ? (P[id] ? `<a href="#p-${id}">${esc(name)}</a>` : esc(name)) : (T[id] ? `<a href="#team-${id}">${esc(name)}</a>` : esc(name)));
