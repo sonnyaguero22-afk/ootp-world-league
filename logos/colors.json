@@ -4636,5 +4636,31 @@
  "vienna_emperors_1985.png": [
   "#203468",
   "#FFE300"
+ ],
+ "santiago_huasos_alt_1985.png": [
+  "#A51E2D",
+  "#1F3A5F",
+  "#FFFFFF"
+ ],
+ "calcutta_royal_bengals_alt_1985.png": [
+  "#E8792A",
+  "#0F4D3A",
+  "#FFFFFF"
+ ],
+ "tehran_simurghs_alt_1985.png": [
+  "#6A2C70",
+  "#F2A541",
+  "#FFFFFF",
+  "#C8283C"
+ ],
+ "boise_spuds_alt_1985.png": [
+  "#6B4226",
+  "#F2C14E",
+  "#FFFFFF"
+ ],
+ "knoxville_smokies_alt_1985.png": [
+  "#2F5D7C",
+  "#E58A2B",
+  "#FFFFFF"
  ]
 }
