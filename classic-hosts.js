@@ -1,6 +1,8 @@
 // Who hosts the World Baseball Classic (Sonny, December 2026: chosen the way FIFA chooses a World Cup host).
 // - Rotation: a continental confederation that hosted either of the last two Classics cannot bid.
 // - A country that has hosted waits 40 years before it bids again (ours; FIFA has no fixed wait).
+// - A city hosts once (Sonny, December 2026). A country may come back, with another city. The one way round it is a crooked bid:
+//   now and then a past host gets onto the ballot with bought votes, and if it wins, incidents.js always makes it a scandal.
 // - A bid needs a club in the league and a ballpark of 40,000 seats or more, FIFA's smallest for a World Cup.
 // - Each bid gets a technical score out of 100; the best four go to the vote, at most two from one confederation.
 // - The congress votes six years ahead: one vote for each country with a club or a team in the last Classic, bidders left out.
@@ -10,7 +12,7 @@
 //   node classic-hosts.js        votes due by now, and every host so far
 const fs = require('fs'), path = require('path');
 const FILE = path.join(__dirname, 'data', 'classic-bids.json'), J = f => JSON.parse(fs.readFileSync(path.join(__dirname, 'data', f), 'utf8'));
-const FIRST = 1984, AHEAD = 6, WAIT = 40, SEATS = 40000;
+const FIRST = 1984, AHEAD = 6, WAIT = 40, SEATS = 40000, CROOKED = 0.05, BOUGHT = 0.3;
 const CONF = {
   'North America and the Caribbean': ['The United States', 'Canada', 'Mexico', 'Cuba', 'Dominican Republic', 'Puerto Rico', 'Panama', 'Nicaragua', 'Costa Rica', 'Guatemala', 'Trinidad & Tobago', 'Jamaica', 'Aruba', 'Curacao', 'Honduras', 'El Salvador', 'Haiti', 'The Bahamas', 'Bahamas', 'Belize', 'Guyana', 'Suriname'],
   'South America': ['Argentina', 'Brazil', 'Chile', 'Colombia', 'Peru', 'Uruguay', 'Venezuela', 'Paraguay', 'Ecuador', 'Bolivia'],
@@ -28,17 +30,20 @@ function vote(y, D, hosts, played) {
   const barred = before.slice(0, 2).map(([, n]) => confOf(name(n))), clubs = {};
   for (const t of Object.values(D.teams)) (clubs[t.nation] ||= []).push(t);
   const years = Object.keys(played).map(Number), since = test => { const h = before.find(([, n]) => test(n)); return h ? y - h[0] : 80; };
+  const used = new Set(Object.entries(hosts).filter(([k]) => +k < y).map(([, h]) => h[0]));
   const all = Object.entries(clubs).map(([n, l]) => {
-    const conf = confOf(name(n)), best = l.slice().sort((a, b) => b.cap - a.cap)[0], own = since(h => h === +n), zone = since(h => confOf(name(h)) === conf);
+    const byCap = l.slice().sort((a, b) => b.cap - a.cap), old = byCap.find(t => used.has(t.city) && t.cap >= SEATS), crooked = !!old && draw(y, +n, 3) < CROOKED;
+    const best = crooked ? old : byCap.find(t => !used.has(t.city)); if (!best) return null;
+    const conf = confOf(name(n)), own = since(h => h === +n), zone = since(h => confOf(name(h)) === conf);
     const score = 30 * Math.min(1, Math.max(0, best.cap - 30000) / 35000) + 20 * Math.min(1, l.length / 4) + 20 * Math.min(1, own / 80) + 20 * Math.min(1, zone / 60) + 10 * years.filter(k => played[k].includes(+n)).length / (years.length || 1);
-    return { nation: +n, city: best.city, park: best.park, cap: best.cap, conf, own, score: Math.round(score) };
-  });
+    return { nation: +n, city: best.city, park: best.park, cap: best.cap, conf, own, score: Math.round(score), ...(crooked ? { crooked } : {}) };
+  }).filter(Boolean);
   all.filter(b => !b.conf).forEach(b => console.log(`${process.env.GITHUB_ACTIONS ? '::warning::' : ''}classic-hosts.js: no confederation for ${name(b.nation)}`));
   const able = all.filter(b => b.conf && !barred.includes(b.conf) && b.own >= WAIT && b.cap >= SEATS).sort((a, b) => b.score + 25 * draw(y, b.nation, 1) - a.score - 25 * draw(y, a.nation, 1)), bids = [];
   for (const b of able) if (bids.length < 4 && bids.filter(x => x.conf === b.conf).length < 2) bids.push(b);
   if (!bids.length) return null;
   const voters = [...new Set([...Object.keys(clubs).map(Number), ...(played[Math.max(...years)] || [])])].filter(n => !bids.some(b => b.nation === n));
-  const likes = (v, b) => b.score / 100 + (confOf(name(v)) === b.conf ? 0.25 : 0) + 0.7 * draw(y, v, b.nation, 2);
+  const likes = (v, b) => b.score / 100 + (confOf(name(v)) === b.conf ? 0.25 : 0) + (b.crooked ? BOUGHT : 0) + 0.7 * draw(y, v, b.nation, 2);
   let left = bids.slice(); const rounds = [], ballots = Object.fromEntries(voters.map(v => [v, []])); // ballots: how each country voted, round by round
   for (;;) {
     const c = Object.fromEntries(left.map(b => [b.nation, 0]));
@@ -47,7 +52,7 @@ function vote(y, D, hosts, played) {
     if (c[left[0].nation] * 2 > voters.length || left.length === 1) break;
     left.pop();
   }
-  return { decided: y - AHEAD, city: left[0].city, nation: left[0].nation, barred, voters: voters.length, bids: bids.map(({ nation, city, park, cap, conf, score }) => ({ nation, city, park, cap, conf, score })), rounds, ballots, regions: Object.fromEntries(voters.map(v => [v, confOf(name(v))])) };
+  return { decided: y - AHEAD, city: left[0].city, nation: left[0].nation, barred, voters: voters.length, bids: bids.map(({ nation, city, park, cap, conf, score, crooked }) => ({ nation, city, park, cap, conf, score, ...(crooked ? { crooked } : {}) })), rounds, ballots, regions: Object.fromEntries(voters.map(v => [v, confOf(name(v))])) };
 }
 // Holds every vote due by the last season and saves it; returns { year: [city, nation] } for all hosts known.
 function classicHosts(D) {
@@ -60,7 +65,7 @@ function classicHosts(D) {
   if (Object.keys(file).length !== n0) fs.writeFileSync(FILE, '{\n' + Object.entries(file).map(([y, v]) => `${JSON.stringify(y)}: ${JSON.stringify(v)}`).join(',\n') + '\n}\n');
   return hosts;
 }
-module.exports = { classicHosts, confOf, FIRST };
+module.exports = { classicHosts, confOf, FIRST, vote };
 if (require.main === module) {
   const D = require('./sbl-data').load(), h = classicHosts(D), f = bidsFile(), nm = n => D.nations[n][0];
   for (const [y, [c, n]] of Object.entries(h)) console.log(`${y} ${c}, ${nm(n)} (${confOf(nm(n))})`);

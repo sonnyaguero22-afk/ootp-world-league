@@ -30,7 +30,10 @@ function drawIncidents(D) {
         const l = Object.entries(teams).filter(([, t]) => t.w / (t.w + t.l) > 0.54), kinds = y >= 1900 ? ['signs', 'umpire', 'books'] : ['umpire', 'books'];
         if (l.length) out.push({ y, k: kinds[Math.floor(r() * kinds.length)], team: +l[Math.floor(r() * l.length)][0], end: ['cleared', 'fined', 'banned'][Math.floor(r() * 3)], v: Math.floor(r() * 1000) });
       }
-      for (const [cy, v] of Object.entries(bids)) if (v.decided === y && r() < 0.6) out.push({ y, k: 'vote', classic: +cy, end: ['cleared', 'fined', 'banned'][Math.floor(r() * 3)], v: Math.floor(r() * 1000) });
+      for (const [cy, v] of Object.entries(bids)) if (v.decided === y) {
+        const crooked = v.bids.some(b => b.crooked && b.nation === v.nation); // a city hosting twice: always a scandal
+        if (r() < 0.6 || crooked) out.push({ y, k: 'vote', classic: +cy, end: crooked ? 'banned' : ['cleared', 'fined', 'banned'][Math.floor(r() * 3)], v: Math.floor(r() * 1000), ...(crooked ? { crooked: 1 } : {}) });
+      }
       file[y] = out.sort((a, b) => (a.d || '99').localeCompare(b.d || '99')); added++;
     }
     const pf = path.join(__dirname, 'data', 'playoffs', `${y}.json`);
