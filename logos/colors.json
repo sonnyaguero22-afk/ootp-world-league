@@ -5224,5 +5224,22 @@
   "#8C4A22",
   "#23407F",
   "#F2B33D"
+ ],
+ "vancouver_canadians_1993.png": [
+  "#D50032",
+  "#FFFFFF"
+ ],
+ "houston_astros_1993.png": [
+  "#002D62",
+  "#EB6E1F",
+  "#FFFFFF"
+ ],
+ "brisbane_bandits_1993.png": [
+  "#D8C18D",
+  "#CC202A"
+ ],
+ "monterrey_sultanes_1993.png": [
+  "#155918",
+  "#FFC001"
  ]
 }
