@@ -541,6 +541,38 @@ module.exports = ({ SANS }) => {
         + p(CUFF, N, 10, K) + ln('M92,480 H432', NL, 7)
         + words(K, halo(K, 26), 8) + words(K, halo(K, 24)) + words(CD, halo(CD, 4), 6) + words(C)
         + yr(K, halo(K, 14)) + yr('url(#ws13y)'); } };
+  // 2014: the ballpark organ, one keyboard for each league
+  out['ws_2014.png'] = { colors: ['#14213D', '#C8102E', '#0E5A3C', '#F0D48A'],
+    about: "Two keyboards, one tune. The 2014 logo is the ballpark organ, with one row of keys in the Americas' red and the other in the World's green. The first one in a major league park was played at Chicago's Wrigley Field on April 26, 1941, by Ray Nelson, and it was gone again within weeks. Brooklyn hired Gladys Gooding to play at Ebbets Field the next year, and she stayed until 1957. No club appears on it.",
+    svg: () => {
+      const n1 = v => (+v).toFixed(1);
+      const range = (n, g) => Array.from({ length: n }, (_, i) => g(i)).join('');
+      const p = (d, fill, w = 0, stroke = 'none', extra = '') => `<path d="${d}" fill="${fill}" stroke="${stroke}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"${extra}/>`;
+      const ln = (d, c, w, extra = '') => p(d, 'none', w, c, extra);
+      const box = (x, y, w, h) => `<rect data-edge="" x="${x}" y="${y}" width="${w}" height="${h}" fill="none"/>`;
+      const bar = (x, y, w, h, fill, e = '') => `<rect x="${n1(x)}" y="${y}" width="${n1(w)}" height="${h}" fill="${fill}"${e}/>`;
+      const clip = (id, d, inner) => `<clipPath id="${id}"><path d="${d}"/></clipPath><g clip-path="url(#${id})">${inner}</g>`;
+      const lin = (id, stops, dir = 'x1="0" y1="0" x2="0" y2="1"') => `<linearGradient id="${id}" ${dir}>${stops.map(([o, c]) => `<stop offset="${o}" stop-color="${c}"/>`).join('')}</linearGradient>`;
+      const halo = (c, w) => ` stroke="${c}" stroke-width="${w}" paint-order="stroke" stroke-linejoin="round"`;
+      const fit = w => ` textLength="${w}" lengthAdjust="spacingAndGlyphs"`;
+      const N = '#14213D', NL = '#33497A', R = '#C8102E', RL = '#F07A8A', GR = '#0E5A3C', GL = '#4DB585', K = '#0A1226', C = '#FFF8E6', CD = '#D8C79C', Y = '#E0A93A', YL = '#F9DB86', FN = 'Broadway, Rockwell Extra Bold';
+      const TOP = 'M-10,250 C-26,90 90,-50 250,-50 C410,-50 526,90 510,250 Z';
+      const IN = 'M44,250 C36,120 130,18 250,18 C370,18 464,120 456,250 Z';
+      const KB = 'M-46,250 H546 C560,250 566,258 566,270 V398 C566,410 560,418 546,418 H-46 C-60,418 -66,410 -66,398 V270 C-66,258 -60,250 -46,250 Z';
+      const BASE = 'M16,418 H484 L464,520 H494 V552 H6 V520 H36 Z';
+      const all = (c, w) => [TOP, KB, BASE].map(d => p(d, c, w, c)).join('');
+      const arc = (t, id, w, f, e) => `<text font-family="${FN}" font-size="112" fill="${f}" text-anchor="middle"${e}><textPath href="#${id}" startOffset="50%"${fit(w)}>${t}</textPath></text>`;
+      const words = (f, e = '', dy = 0) => `<g transform="translate(0 ${dy})">${arc('WORLD', 'ws14a', 288, f, e)}${arc('SERIES', 'ws14b', 372, f, e)}</g>`;
+      // the stop tabs round the horseshoe
+      const stops = range(19, i => { const a = Math.PI + Math.PI * (i + .5) / 19, x = 250 + 236 * Math.cos(a), y = 224 + 241 * Math.sin(a); return `<g transform="translate(${n1(x)} ${n1(y)}) rotate(${n1(a * 180 / Math.PI + 90)})"><rect x="-13" y="-19" width="26" height="38" rx="8" fill="${[R, C, GR, YL][i % 4]}" stroke="${K}" stroke-width="5"/><path d="M-6,-10 H6" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".6"/></g>`; });
+      const manual = (y, c, l) => { const X0 = -44, n = 21, w = 588 / n; return bar(X0, y, 588, 62, C, ` stroke="${K}" stroke-width="7"`) + bar(X0, y + 48, 588, 12, CD) + range(n - 1, i => ln(`M${n1(X0 + (i + 1) * w)},${y} V${y + 62}`, K, 4))
+        + range(n - 1, i => { const x = X0 + (i + 1) * w; return [0, 1, 3, 4, 5].includes(i % 7) ? bar(x - 9, y, 18, 37, c, ` rx="3" stroke="${K}" stroke-width="4"`) + ln(`M${n1(x - 3)},${y + 6} V${y + 27}`, l, 4) : ''; }); };
+      return `<defs>${lin('ws14w', [[0, '#C98A48'], [.5, '#A0622C'], [1, '#6E3D18']])}${lin('ws14y', [[0, '#FFF4CC'], [.5, YL], [1, Y]])}<path id="ws14a" d="M62,150 C120,84 380,84 438,150"/><path id="ws14b" d="M40,236 C140,204 360,204 460,236"/></defs>` + box(-98, -82, 696, 666) + all(K, 52) + all(C, 35) + all(K, 15)
+        + p(BASE, 'url(#ws14w)', 10, K) + p('M62,436 H438 L424,512 H76 Z', N, 8, K) + ln('M74,446 H426', NL, 6) + ln('M22,535 H478', YL, 8)
+        + p(TOP, 'url(#ws14w)', 10, K) + p(IN, N, 8, K) + clip('ws14c', IN, ln('M58,240 C54,130 140,34 250,34 C360,34 446,130 442,240', NL, 9)) + stops
+        + p(KB, 'url(#ws14w)', 10, K) + bar(-52, 258, 604, 12, R) + manual(268, R, RL) + bar(-52, 334, 604, 12, GR) + manual(346, GR, GL)
+        + words(K, halo(K, 24), 7) + words(K, halo(K, 22)) + words(Y, halo(Y, 4), 4) + words(C)
+        + `<text x="250" y="503" font-family="${FN}" font-size="78" fill="url(#ws14y)" text-anchor="middle"${fit(210)}${halo(K, 10)}>2014</text>`; } };
 
   return out;
 };

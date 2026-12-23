@@ -6357,5 +6357,40 @@
   "#14523B",
   "#F4B92F",
   "#FFFFFF"
+ ],
+ "seattle_mariners_2014.png": [
+  "#0C2C56",
+  "#005C5C"
+ ],
+ "barranquilla_caimanes_2014.png": [
+  "#008253",
+  "#FFFFFF",
+  "#F2B632"
+ ],
+ "manila_typhoons_2014.png": [
+  "#32939C",
+  "#1E1E9E",
+  "#F2B632"
+ ],
+ "porto_alegre_farrapos_2014.png": [
+  "#1D5C3A",
+  "#C8102E",
+  "#F2C230"
+ ],
+ "chengdu_pandas_2014.png": [
+  "#7DB942",
+  "#1F2421",
+  "#FFFFFF"
+ ],
+ "allstar_2014.png": [
+  "#1D4F9C",
+  "#F4B52E",
+  "#E9EEF4"
+ ],
+ "ws_2014.png": [
+  "#14213D",
+  "#C8102E",
+  "#0E5A3C",
+  "#F0D48A"
  ]
 }
