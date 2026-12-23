@@ -742,5 +742,7 @@
  "939": {"Tuul Park":"A ball that rolls under the felt of the bullpen ger is a double, and the fielder must go in by the door."},
  "946": {"Helldorado Park":"A ball that puts out a letter on the neon wall in right is a triple, and the letter stays dark until the next homestand."},
  "947": {"Kasimedu Ground":"When the evening sea breeze lifts the foul-line chalk, the umpire may call for the lines to be wetted from the harbour, and no pitch is thrown until they are."},
- "_how": "One ground rule for each ballpark, written from its own setting (Sonny, December 2026: keep the parks unique). Keyed by OOTP team id, then by the ballpark's name; shown on its page. Site lore only: OOTP has no ground rules. Write one for every new park when it opens, never the same one twice."
+ "_how": "One ground rule for each ballpark, written from its own setting (Sonny, December 2026: keep the parks unique). Keyed by OOTP team id, then by the ballpark's name; shown on its page. Site lore only: OOTP has no ground rules. Write one for every new park when it opens, never the same one twice.",
+"954": {"Estadio Porvenir":"Black ash from the burning cane fields falls on the outfield in the harvest. A fielder who loses a ball in it is still charged with the error."},
+"955": {"Stade d'Osseghem":"A fly ball that drops into a paper cone of fries on the front rail is a ground-rule double, and the club buys the next cone."}
 }
