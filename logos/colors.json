@@ -3857,6 +3857,12 @@
   "#0E5A3C",
   "#F0D48A"
  ],
+ "ws_2025.png": [
+  "#14213D",
+  "#C8102E",
+  "#0E5A3C",
+  "#F0D48A"
+ ],
  "oklahoma_city_comets_1974.png": [
   "#005DAA",
   "#89D1F4"
@@ -6750,6 +6756,36 @@
  "little_rock_pinnacles_2025.png": [
   "#14532D",
   "#A9D6E5"
+ ],
+ "leopoldville_leopards_2025.png": [
+  "#007A5E",
+  "#F7D618"
+ ],
+ "abidjan_lagunaires_2025.png": [
+  "#F77F00",
+  "#009E60"
+ ],
+ "moscow_cosmonauts_2025.png": [
+  "#F2641E",
+  "#1B1E3C",
+  "#FFFFFF"
+ ],
+ "ottawa_lynx_2025.png": [
+  "#58A08A",
+  "#4A3B32",
+  "#FFFFFF"
+ ],
+ "allstar_2025.png": [
+  "#1F8A5B",
+  "#D3222A",
+  "#F2B632",
+  "#3B2A63"
+ ],
+ "classic_2004.png": [
+  "#12265C",
+  "#1BB6D9",
+  "#E6337A",
+  "#F7C531"
  ],
  "classic_1904.png": [
   "#123A5E",

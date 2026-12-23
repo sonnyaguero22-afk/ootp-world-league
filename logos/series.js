@@ -913,6 +913,49 @@ module.exports = ({ SANS }) => {
         + p('M226,474 H274 V500 L282,530 H218 L226,500 Z', 'url(#ws24e)', 9, K) + p('M212,462 H288 V484 H212 Z', 'url(#ws24y)', 9, K) + ln('M236,496 L232,518', YH, 5))
         + `<rect data-edge="" x="-6" y="-96" width="546" height="656" fill="none"/>`; } };
 
+  // 2025: the clubs' equipment trunk, packed (ws_2025.png)
+  out['ws_2025.png'] = { colors: ['#14213D', '#C8102E', '#0E5A3C', '#F0D48A'],
+    about: 'Everything goes in the trunk. The 2025 logo is the one the clubs live out of in October, with the Americas\' red on the lid, the World\'s green on the box and the year on the luggage tag. A World Series is played in two ballparks, and somebody has to pack. The big leagues first tried two games in one city, three in the other and two back in the first in 1924, and that has been the custom ever since, apart from two wartime years when travel was restricted. Nobody knows on the first night how many times the trunk will be opened. It should have room for a trophy, but only one of the two clubs will need it. No club appears on it.',
+    svg: () => {
+      const n1 = v => (+v).toFixed(1);
+      const range = (n, g) => Array.from({ length: n }, (_, i) => g(i)).join('');
+      const p = (d, fill, w = 0, stroke = 'none', extra = '') => `<path d="${d}" fill="${fill}" stroke="${stroke}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"${extra}/>`;
+      const ln = (d, c, w, extra = '') => p(d, 'none', w, c, extra);
+      const dot = (x, y, r, fill, w = 0, stroke = 'none', extra = '') => `<circle cx="${n1(x)}" cy="${n1(y)}" r="${n1(r)}" fill="${fill}" stroke="${stroke}" stroke-width="${w}"${extra}/>`;
+      const g = (t, ...s) => `<g transform="${t}">${s.join('')}</g>`;
+      const clip = (id, d, inner) => `<clipPath id="${id}"><path d="${d}"/></clipPath><g clip-path="url(#${id})">${inner}</g>`;
+      const lin = (id, stops, dir = 'x1="0" y1="0" x2="0" y2="1"') => `<linearGradient id="${id}" ${dir}>${stops.map(([o, c]) => `<stop offset="${o}" stop-color="${c}"/>`).join('')}</linearGradient>`;
+      const W = '#FFFFFF';
+      const sil = (f, k, c = '#FFFFFF', q = [50, 34, 14]) => f(k, q[0]) + f(c, q[1]) + f(k, q[2]);
+      const RD = '#7E0820', R = '#C8102E', RL = '#EE4A5E', GR = '#0E5A3C', GD = '#06301F', GL = '#2A8F63', K = '#0A1226', N = '#14213D', C = '#FFFBEF', Y = '#F0D48A', YL = '#FFE9A8', YH = '#FFF9E2', YD = '#B98A2C', YX = '#7A5714', B = '#8A5A2E', BL = '#BF8650', BD = '#54331A', FN = 'Rockwell" font-weight="900';
+      const LID = 'M-30,236 V128 C-30,60 10,24 84,18 Q250,6 416,18 C490,24 530,60 530,128 V236 Z', BOX = 'M-30,226 H530 V448 H-30 Z', FT = 'M-40,430 H540 V478 H-40 Z';
+      const TAG = 'M352,470 L386,444 H510 C520,444 526,450 526,460 V540 C526,550 520,556 510,556 H386 L352,530 Z';
+      const HD = 'M160,20 C160,-26 190,-44 250,-44 C310,-44 340,-26 340,20 H300 C300,2 286,-6 250,-6 C214,-6 200,2 200,20 Z';
+      const T = s => g('rotate(9 360 440)', s);
+      const all = (c, w) => [HD, LID, BOX, FT].map(d => p(d, c, w, c)).join('') + [[10, 478], [430, 478]].map(([x, y]) => p(`M${x},${y} h60 v22 h-60 Z`, c, w, c)).join('') + T(p(TAG, c, w, c));
+      const halo = (c, w) => ` stroke="${c}" stroke-width="${w}" paint-order="stroke" stroke-linejoin="round"`;
+      const word = (id, s, t, w, f, e = '', dy = 0) => `<g transform="translate(0 ${dy})"><text font-family="${FN}" font-size="${s}" fill="${f}" text-anchor="middle"${e}><textPath href="#${id}" startOffset="50%" textLength="${w}" lengthAdjust="spacingAndGlyphs">${t}</textPath></text></g>`;
+      const lab = (id, s, t, w, f = 'url(#ws25c)') => word(id, s, t, w, K, halo(K, 20), 5) + word(id, s, t, w, K, halo(K, 17)) + word(id, s, t, w, f);
+      const nail = (x, y) => dot(x, y, 5, YL, 3.5, K);
+      const strap = (x, y0, y1) => p(`M${x},${y0} h30 V${y1} h-30 Z`, 'url(#ws25w)', 7, K) + ln(`M${x + 8},${y0 + 8} V${y1 - 8}`, BL, 4);
+      const corner = (x, y, sx, sy) => g(`translate(${x} ${y}) scale(${sx} ${sy})`, p('M0,0 H66 C66,40 40,66 0,66 Z', 'url(#ws25y)', 8, K) + nail(18, 18) + nail(46, 16) + nail(16, 46));
+      const latch = x => p(`M${x - 25},194 h50 v36 h-50 Z`, 'url(#ws25y)', 8, K) + p(`M${x - 18},222 h36 v44 c0,14 -36,14 -36,0 Z`, 'url(#ws25y)', 8, K) + dot(x, 246, 7, K) + p(`M${x - 3},246 h6 v14 h-6 Z`, K) + ln(`M${x - 14},204 h28`, YH, 5);
+      return `<defs>${lin('ws25r', [[0, RL], [.4, R], [1, RD]])}${lin('ws25g', [[0, GL], [.4, GR], [1, GD]])}${lin('ws25y', [[0, YH], [.35, Y], [1, YD]])}${lin('ws25w', [[0, B], [1, BD]])}${lin('ws25c', [[0, W], [.55, C], [1, YL]])}<path id="ws25a" d="M60,176 Q250,164 440,176"/><path id="ws25b" d="M60,398 H440"/></defs>` + sil(all, K)
+        + p(HD, 'url(#ws25w)', 10, K) + ln('M182,8 C184,-18 206,-26 250,-26 C294,-26 316,-18 318,8', BL, 6, ' stroke-dasharray="11 9"')
+        + [[10, 474], [430, 474]].map(([x, y]) => p(`M${x},${y} h60 v26 h-60 Z`, '#2A3558', 9, K)).join('')
+        + p(BOX, 'url(#ws25g)', 11, K) + p(LID, 'url(#ws25r)', 11, K)
+        + clip('ws25l', LID, ln('M-20,120 C-18,72 20,42 84,36 Q250,24 416,36', '#FF9AA6', 8, ' opacity=".8"') + p('M-40,206 H540 V240 H-40 Z', RD))
+        + clip('ws25x', BOX, p('M-40,226 H540 V262 H-40 Z', GD, 0, 'none', ' opacity=".8"') + ln('M36,300 V420', '#FFFFFF', 0))
+        + strap(4, 58, 226) + strap(466, 58, 226) + strap(4, 236, 446) + strap(466, 236, 446)
+        + p('M-40,214 H540 V240 H-40 Z', 'url(#ws25y)', 9, K) + range(15, i => i == 3 || i == 11 ? '' : nail(-18 + i * 38.3, 227))
+        + p(FT, 'url(#ws25w)', 10, K) + ln('M-28,444 H528', BL, 5) + corner(-36, 478, 1, -1) + corner(536, 478, -1, -1)
+        + p(LID, 'none', 11, K) + latch(100) + latch(400)
+        + lab('ws25a', 118, 'WORLD', 390) + lab('ws25b', 118, 'SERIES', 390)
+        + ln('M340,-10 C400,40 470,300 380,490', K, 0)
+        + T(p(TAG, 'url(#ws25y)', 10, K) + p('M364,474 L390,456 H508 C512,456 514,458 514,462 V538 C514,542 512,544 508,544 H390 L364,526 Z', 'none', 4, YX) + dot(376, 500, 9, K) + `<text x="450" y="522" font-family="${FN}" font-size="58" fill="${N}" text-anchor="middle" textLength="112" lengthAdjust="spacingAndGlyphs">2025</text>`)
+        + ln('M376,498 C352,498 340,480 346,452', K, 13) + ln('M376,498 C352,498 340,480 346,452', BL, 6)
+        + `<rect data-edge="" x="-58" y="-62" width="616" height="650" fill="none"/>`; } };
+
   return out;
 };
 Object.assign(module.exports, { KEEP, wsFile });
