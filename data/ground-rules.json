@@ -732,5 +732,11 @@
  "688": {
   "Estadio La Plancha": "Limestone that shows through the grass is part of the field. A ball that jumps off it is in play, and nobody may dig it out during a game."
  },
+ "930": {
+  "Estadio Las Peñas": "A ball hit into the river on the fly is a home run whichever way the tide takes it."
+ },
+ "931": {
+  "Stadion Praski": "At five in the afternoon on the first of August the game stops, wherever the ball is, and everyone stands for a minute."
+ },
  "_how": "One ground rule for each ballpark, written from its own setting (Sonny, December 2026: keep the parks unique). Keyed by OOTP team id, then by the ballpark's name; shown on its page. Site lore only: OOTP has no ground rules. Write one for every new park when it opens, never the same one twice."
 }
