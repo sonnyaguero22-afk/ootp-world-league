@@ -92,6 +92,9 @@ allTeams.filter(t => t.league_id === LEAGUE).forEach(t => {
       .map(f => ({ id: n(f.team_id), name: f.name + ' ' + f.nickname, abbr: f.abbr, level: n(f.level) }))
       .sort((a, b) => a.level - b.level),
   });
+  // OOTP writes accents into the file name (san_pedro_de_macorís_...); ours are drawn without them.
+  const bare = teams[t.team_id].logo.normalize('NFD').replace(/[\u0300-\u036f]/g, ''), drawnAs = f => fs.existsSync(path.join(__dirname, 'logos', 'png', f));
+  if (!drawnAs(teams[t.team_id].logo) && drawnAs(bare)) teams[t.team_id].logo = bare;
   // OOTP renames a club's logo file when its name is corrected; fixes.json keeps the name ours are drawn under.
   if (teams[t.team_id].logo !== t.logo_file_name) teams[t.team_id].ootpLogo = t.logo_file_name;
   if (!fs.existsSync(path.join(__dirname, 'logos', 'png', teams[t.team_id].logo))) console.log(`${process.env.GITHUB_ACTIONS ? '::warning::' : ''}no logo drawn as ${t.logo_file_name} (${t.name} ${t.nickname}): draw it, or set its logo in data/fixes.json if OOTP renamed the file`);
