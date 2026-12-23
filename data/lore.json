@@ -1410,5 +1410,19 @@
  {"y":2000,"r":"Clássico Rio–São Paulo","p":"25-419","k":"years","i":2,"x":25,"text":"75 years on from the Samba Delay, a plaque was put up. It says who was to blame. A second plaque, across the street, says it was the others."},
  {"y":2000,"t":10,"c":"ages","n":0,"i":0,"from":2000,"text":"A prospect in [s10] farm system turned out to be four years older than his papers. So did six others."},
  {"y":2000,"v":2004,"text":"Supporters in Naples held a mock Classic of their own, hosted by Naples. Naples won."}
+],
+"2001": [
+ {"y":2001,"r":"Yankees–Red Sox rivalry","p":"8-37","k":"umpire","i":0,"x":37,"d":"09-19","text":"One call decided the September 19 game. [T8], beaten 5–4, printed a nine-page dossier on the umpire's eyesight and mailed it to every club."},
+ {"y":2001,"r":"Lake Erie rivalry","p":"10-40","k":"clash","i":3,"x":10,"d":"06-01","text":"A row in the June 1 crowd spread from one section to six. 24 people were hurt. Each side said the other had started it, and both published a diagram."},
+ {"y":2001,"r":"Beltway rivalry","p":"1-45","k":"clash","i":0,"x":1,"d":"06-15","text":"Supporters fought outside Federal City Stadium before the June 15 game. Five people were hurt."},
+ {"y":2001,"r":"California rivalry","p":"20-48","k":"prank","i":1,"x":20,"d":"04-19","text":"[G20] took out an advertisement in a San Francisco newspaper offering condolences before the April 19 game. [T48] won it, 6–4."},
+ {"y":2001,"r":"Clásico del Caribe","p":"7-19","k":"ban","i":1,"x":19,"len":4,"text":"After the fighting of July 11, [y2000], both clubs stopped selling tickets to anyone with an address in the other's city. It was to last four seasons."},
+ {"y":2001,"r":"El Clásico","p":"52-93","k":"steal","i":5,"x":93,"d":"08-30","text":"[G93] came to the August 30 game with an empty crate and left with a full one. The green serpent has not been seen in Barcelona since."},
+ {"y":2001,"r":"Derby del Sole","p":"78-86","k":"steal","i":0,"x":86,"d":"07-08","text":"[G86] got hold of the red horn before the July 8 game. How they did it has been told eleven ways."},
+ {"y":2001,"r":"Trans-Tasman rivalry","p":"73-83","k":"ban","i":0,"x":73,"len":2,"text":"After the fighting of September 21, [y2000], the league barred travelling supporters from this fixture for two seasons."},
+ {"y":2001,"r":"East River rivalry","p":"8-417","k":"clash","i":3,"x":417,"d":"06-19","text":"A row in the June 19 crowd spread from one section to six. 50 people were hurt. Each side said the other had started it, and both published a diagram."},
+ {"y":2001,"r":"Ohio rivalry","p":"40-418","k":"steal","i":1,"x":40,"d":"05-06","text":"The red sock vanished on the morning of May 6. A note in its place said \"Borrowed.\" [G40] were seen with it that night."},
+ {"y":2001,"r":"Mediterranean derby","p":"52-514","k":"prank","i":15,"x":52,"d":"04-29","text":"[G52] joined [g514] for one day on April 29, all of them, and voted to change the group's colors."},
+ {"y":2001,"t":10,"c":"ages","n":1,"i":1,"from":2000,"text":"An inquiry checked every birth certificate in [s10] farm system. Two were for the same mother, five months apart."}
 ]
 }

@@ -8,7 +8,7 @@ Enter each change in OOTP (the autopilot does it from `autopilot/offseason.json`
 
 Club legends go with the club: each park holds the club's Hall of Fame gallery and statues (`hof.js`), which move to a new park when it opens; `autopilot/offseason.json` lists them as `legends` on each new park. When naming a future park or part of one, a club legend already in its hall is a good name.
 
-Club kinds: 48 lifers, 110 traditional, 56 movers.
+Club kinds: 50 lifers, 110 traditional, 56 movers.
 
 | Season | Club | Change | Park | Capacity | Notes |
 |---|---|---|---|---|---|
@@ -1232,6 +1232,7 @@ Club kinds: 48 lifers, 110 traditional, 56 movers.
 | 2000 | Tokyo Swallows | Modernization | Ueno Kyujo | 25,600 | new seats, scoreboard and concourses |
 | 2000 | Winnipeg Grain Kings | New ballpark | The Forks Park | 36,800 | modern ballpark: a new home |
 | 2001 | Addis Ababa Walias | New ballpark | Entoto Park | 42,400 | modern ballpark: a new home |
+| 2001 | Brussels Atoms | New ballpark | Stade d'Osseghem | 34,000 | the park the club joined the league with |
 | 2001 | Busan Seagulls | New ballpark | Suyeongman Yagujang | 47,300 | modern ballpark: a new home |
 | 2001 | Charlotte Knights | Renovation | Dilworth Park | 53,400 | rebuilt in place, same name |
 | 2001 | Dallas Rangers | New ballpark | Deep Ellum Park | 43,100 | modern ballpark: a new home |
@@ -1242,6 +1243,7 @@ Club kinds: 48 lifers, 110 traditional, 56 movers.
 | 2001 | Puebla Pericos | New ballpark | Estadio Atoyac | 39,600 | modern ballpark: a new home |
 | 2001 | Rochester Lilacs | New ballpark | High Falls Park | 38,400 | modern ballpark: a new home |
 | 2001 | San José Cafetaleros | Modernization | Estadio La Sabana | 37,100 | suites added, the outfield rebuilt |
+| 2001 | San Pedro de Macorís Estrellas | New ballpark | Estadio Porvenir | 30,000 | the park the club joined the league with |
 | 2002 | Belo Horizonte Mineiros | New ballpark | Parque da Pampulha | 40,600 | modern ballpark: a new home |
 | 2002 | Berlin Bears | New ballpark | Stadion am Gleisdreieck | 38,800 | modern ballpark: a new home |
 | 2002 | Copenhagen Vikings | Modernization | Fælled Stadion | 30,300 | suites added, the outfield rebuilt |
