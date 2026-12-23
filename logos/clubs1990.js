@@ -1,5 +1,5 @@
-// 1990 and 1991: the four clubs that join, Willemstad and Moscow, then Ottawa and Budapest, and the 1990 All-Star Game in
-// Knoxville. Each has an outline of its own; `data-edge` marks what the renderer trims to.
+// 1990 and 1991: the four clubs that join, Willemstad and Moscow, then Ottawa and Budapest, and the All-Star Game in
+// Knoxville, drawn for 1990 and now planned for 2002. Each has an outline of its own; `data-edge` marks what the renderer trims to.
 module.exports = () => {
   const out = {};
   const n1 = v => (+v).toFixed(1);
@@ -158,9 +158,9 @@ module.exports = () => {
         // peak
         + p(VISOR, BK, 9, K) + clip('budv', VISOR, p('M60,440 C160,474 340,474 440,440 L446,454 C340,488 160,488 54,454 Z', BH) + ln('M36,494 C110,540 390,540 464,494', Y, 9)) + p(VISOR, 'none', 6, K) + onPath('budc', 34, YL, FN, 'BUDAPEST', 236, ' font-weight="800"'); } };
 
-  // ---------- 1990 All-Star Game: the radio ----------
-  out['allstar_1990.png'] = { colors: ['#8A4B22', '#F6B73C', '#FFF3D6'],
-    about: 'Knoxville hosts the 1990 All-Star Game, and the logo is a wooden table radio of the 1930s, the kind called a cathedral for its pointed arch, with a star sawn into the front of the loudspeaker and the year on the dial. From 1936 the city\'s station WNOX put on the Mid-Day Merry-Go-Round, a country music show played at noon, six days a week, before an audience on Gay Street, with Lowell Blanchard as host. Roy Acuff, Kitty Wells, Chet Atkins and Don Gibson were all on it on their way up, and so was Mother Maybelle Carter with her daughters. It ran until 1961.',
+  // ---------- 2002 All-Star Game: the radio ----------
+  out['allstar_2002.png'] = { colors: ['#8A4B22', '#F6B73C', '#FFF3D6'],
+    about: 'Knoxville hosts the 2002 All-Star Game, and the logo is a wooden table radio of the 1930s, the kind called a cathedral for its pointed arch, with a star sawn into the front of the loudspeaker and the year on the dial. From 1936 the city\'s station WNOX put on the Mid-Day Merry-Go-Round, a country music show played at noon, six days a week, before an audience on Gay Street, with Lowell Blanchard as host. Roy Acuff, Kitty Wells, Chet Atkins and Don Gibson were all on it on their way up, and so was Mother Maybelle Carter with her daughters. It ran until 1961.',
     svg: () => { const B = '#8A4B22', BL = '#B56C34', BH = '#DB9A58', BD = '#5A2C12', BX = '#38190A', K = '#1C0C05', A = '#F6B73C', AL = '#FFE08A', AD = '#C27C15', C = '#FFF3D6', CL = '#8E2F22', CLL = '#B74A35', CLD = '#5F1912', W = '#FFFFFF', FN = 'Rockwell, DejaVu Serif, serif';
       const arch = (x0, x1, base, top) => { const m = (x0 + x1) / 2, h = base - top, u = m - x0; return `M${x0},${base} V${n1(top + h * .62)} C${x0},${n1(top + h * .3)} ${n1(x0 + u * .5)},${n1(top + h * .1)} ${m},${top} C${n1(x1 - u * .5)},${n1(top + h * .1)} ${x1},${n1(top + h * .3)} ${x1},${n1(top + h * .62)} V${base} Z`; };
       const OUTER = arch(58, 442, 440, -20), IN = arch(88, 412, 440, 18), GR = arch(112, 388, 262, 48);
@@ -180,7 +180,7 @@ module.exports = () => {
         + p(star(250, SY, 78, .46), K, 14, K) + facets(250, SY, 76, .46, AL, AD) + p(star(250, SY, 76, .46), 'none', 5, K)
         // dial and knobs
         + p('M156,392 C156,322 196,284 250,284 C304,284 344,322 344,392 Z', AD, 10, K) + p(DIAL, AL, 6, K) + clip('knxd', DIAL, dot(250, 392, 64, C) + range(13, i => ln(`M${P(at(250, 388, 73, -172 + i * 13.7))} L${P(at(250, 388, i % 3 ? 80 : 85, -172 + i * 13.7))}`, BX, i % 3 ? 3.5 : 6)))
-        + text(250, 376, 40, BX, FN, '1990', fit(104) + ' font-weight="800"')
+        + text(250, 376, 40, BX, FN, '2002', fit(104) + ' font-weight="800"')
         + both(dot(122, 352, 25, BX, 8, K) + range(12, i => ln(`M${P(at(122, 352, 18, i * 30))} L${P(at(122, 352, 23, i * 30))}`, BL, 4)) + dot(122, 352, 14, BL, 4, K)) + ln('M114,348 C116,342 122,340 127,342 M370,348 C372,342 378,340 383,342', BH, 4)
         // plinth with the name
         + p(BASE, B, 10, K) + clip('knxb', BASE, p('M0,412 H500 V428 H0 Z', BH) + p('M0,428 H500 V452 H0 Z', BD) + p('M0,524 H500 V540 H0 Z', BD)) + p(BASE, 'none', 6, K)

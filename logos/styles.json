@@ -371,7 +371,7 @@
  "moscow_cosmonauts.png": "space-helmet-cyrillic",
  "ottawa_lynx.png": "animal-stalking-roof",
  "budapest_hussars.png": "hat-as-crest",
- "allstar_1990.png": "radio-object",
+ "allstar_1990.png": "painted-lettering-over-structure",
  "bogota_libertadores_1990.png": "fruit-split-crescent-name",
  "delhi_rajas_1990.png": "bird-train-local-script",
  "medellin_paisas_1990.png": "tool-behind-wordmark",
@@ -515,5 +515,9 @@
  "san_pedro_de_macoris_estrellas.png": "woven-plant-star-script",
  "brussels_atoms.png": "football-crest-flower-as-atom",
  "allstar_2001.png": "painted-hand-with-sleeve",
- "ws_2001.png": "two-panel-ball-in-lettered-ring"
+ "ws_2001.png": "two-panel-ball-in-lettered-ring",
+ "allstar_2002.png": "radio-object",
+ "milwaukee_brewers_2002.png": "plant-with-building-wings",
+ "boston_red_sox_2002.png": "historic-object-in-wave",
+ "louisville_sluggers_2002.png": "sports-glove-lettered-cuff"
 }

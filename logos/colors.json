@@ -4836,7 +4836,7 @@
   "#E3B23C",
   "#FFFFFF"
  ],
- "allstar_1990.png": [
+ "allstar_2002.png": [
   "#8A4B22",
   "#F6B73C",
   "#FFF3D6"
@@ -5531,6 +5531,26 @@
   "#006AA7",
   "#FECC00",
   "#FFFFFF"
+ ],
+ "allstar_1990.png": [
+  "#A8683A",
+  "#F23D93",
+  "#28B4DC"
+ ],
+ "milwaukee_brewers_2002.png": [
+  "#0A2351",
+  "#B6922E",
+  "#FFFFFF"
+ ],
+ "boston_red_sox_2002.png": [
+  "#BD3039",
+  "#0D2B56",
+  "#FFFFFF"
+ ],
+ "louisville_sluggers_2002.png": [
+  "#4A2412",
+  "#E3B565",
+  "#1A347E"
  ],
  "classic_1904.png": [
   "#123A5E",
