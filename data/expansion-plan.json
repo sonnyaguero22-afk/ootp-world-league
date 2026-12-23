@@ -8261,7 +8261,65 @@
      "divFrom1969": 8,
      "park": "modern ballpark",
      "note": "the highest ballpark in the league",
-     "added": "240-club plan"
+     "added": "240-club plan",
+     "abbr": "LPZ",
+     "logo": "la_paz_alturas.png",
+     "colors": [
+      "#B5176E",
+      "#1C3D5A",
+      "#FFFFFF",
+      "#B5176E"
+     ],
+     "ootp": {
+      "nation": 25,
+      "cityId": 42537
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Cochabamba",
+       "nick": "Colibríes"
+      },
+      {
+       "level": "AA",
+       "city": "Oruro",
+       "nick": "Diableros"
+      },
+      {
+       "level": "A",
+       "city": "Potosí",
+       "nick": "Acuñadores"
+      }
+     ],
+     "farmAbbr": [
+      "CBB",
+      "ORU",
+      "PTS"
+     ],
+     "firstPark": {
+      "park": "Estadio Illimani",
+      "capacity": 30500,
+      "lines": [
+       345,
+       385,
+       410,
+       428,
+       408,
+       383,
+       345
+      ],
+      "walls": [
+       12,
+       12,
+       12,
+       12,
+       12,
+       12,
+       12
+      ],
+      "quirk": "about 3,600 meters up, the highest ballpark in the league, with the snow of Illimani beyond center field; the fences stand far back and high because the ball carries so well in the thin air",
+      "rule": "An oxygen bottle stands in each dugout, and a visiting player who asks for it gets two minutes, with no mound visit or timeout charged to his club."
+     }
     },
     {
      "city": "Phnom Penh",
@@ -8271,7 +8329,66 @@
      "div": 6,
      "divFrom1969": 6,
      "park": "modern ballpark",
-     "added": "240-club plan"
+     "added": "240-club plan",
+     "abbr": "PNH",
+     "logo": "phnom_penh_nagas.png",
+     "colors": [
+      "#233A7C",
+      "#E3A72F",
+      "#FFFFFF",
+      "#233A7C"
+     ],
+     "ootp": {
+      "nation": 34,
+      "cityId": 58735,
+      "search": "Phnum"
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Battambang",
+       "nick": "Norries"
+      },
+      {
+       "level": "AA",
+       "city": "Siem Reap",
+       "nick": "Apsaras"
+      },
+      {
+       "level": "A",
+       "city": "Kep",
+       "nick": "Blue Crabs"
+      }
+     ],
+     "farmAbbr": [
+      "BTB",
+      "SRP",
+      "KEP"
+     ],
+     "firstPark": {
+      "park": "Chaktomuk Stadium",
+      "capacity": 34000,
+      "lines": [
+       328,
+       364,
+       388,
+       404,
+       386,
+       362,
+       328
+      ],
+      "walls": [
+       8,
+       8,
+       8,
+       8,
+       8,
+       8,
+       8
+      ],
+      "quirk": "by the meeting of the rivers that gives it its name, the four faces; stone nagas with seven heads run along the wall on both sides of the field",
+      "rule": "A ball that lodges among the seven heads of the naga at either end of the foul-ground wall is dead, and every runner moves up one base."
+     }
     }
    ]
   },
