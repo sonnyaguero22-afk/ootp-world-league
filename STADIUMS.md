@@ -8,7 +8,7 @@ Enter each change in OOTP (the autopilot does it from `autopilot/offseason.json`
 
 Club legends go with the club: each park holds the club's Hall of Fame gallery and statues (`hof.js`), which move to a new park when it opens; `autopilot/offseason.json` lists them as `legends` on each new park. When naming a future park or part of one, a club legend already in its hall is a good name.
 
-Club kinds: 44 lifers, 110 traditional, 56 movers.
+Club kinds: 46 lifers, 110 traditional, 56 movers.
 
 | Season | Club | Change | Park | Capacity | Notes |
 |---|---|---|---|---|---|
@@ -1174,6 +1174,7 @@ Club kinds: 44 lifers, 110 traditional, 56 movers.
 | 1995 | Surabaya Sharks | Modernization | Stadion Wonokromo | 38,000 | new seats, scoreboard and concourses |
 | 1995 | Warsaw Sirens | New ballpark | Stadion Praski | 37,000 | the park the club joined the league with |
 | 1996 | Abu Dhabi Oryx | Expansion | Al-Bateen Ground | 34,500 | a second deck over the grandstand |
+| 1996 | Albuquerque Roadrunners | New ballpark | Barelas Park | 32,000 | the park the club joined the league with |
 | 1996 | Boise Spuds | Modernization | Boise Municipal Stadium | 31,800 | new seats, scoreboard and concourses |
 | 1996 | Calcutta Royal Bengals | Modernization | Salt Lake Stadium | 51,000 | new seats, scoreboard and concourses |
 | 1996 | Davao Durians | New ballpark | Santa Ana Wharf Park | 40,100 | modern ballpark: a new home |
@@ -1185,6 +1186,7 @@ Club kinds: 44 lifers, 110 traditional, 56 movers.
 | 1996 | Rosario Canallas | New ballpark | Estadio Puerto Norte | 38,300 | modern ballpark: a new home |
 | 1996 | Santiago Huasos | Modernization | Estadio Cordillera | 46,100 | new clubhouses and press box, a few seats removed |
 | 1996 | Sydney Waratahs | Modernization | Homebush Stadium | 41,400 | new clubhouses and press box, a few seats removed |
+| 1996 | Ulaanbaatar Khans | New ballpark | Tuul Park | 30,000 | the park the club joined the league with |
 | 1997 | Charleston Palmettos | Modernization | Charleston Harbor Stadium | 42,800 | suites added, the outfield rebuilt |
 | 1997 | Chihuahua Revolucionarios | Expansion | Parque Nombre de Dios | 32,400 | extra seats along the foul lines |
 | 1997 | Columbus Clippers | Expansion | Scioto Municipal Stadium | 34,700 | extra seats along the foul lines |
