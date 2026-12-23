@@ -1365,5 +1365,20 @@
  {"y":1997,"r":"Trans-Tasman rivalry","p":"73-83","k":"ban","i":0,"x":73,"len":2,"text":"After the fighting of August 16, [y1996], the league barred travelling supporters from this fixture for two seasons."},
  {"y":1997,"r":"East River rivalry","p":"8-417","k":"broken","i":4,"x":417,"d":"04-06","text":"A drum went missing during the April 6 game, and the truce went with it, 16 years old."},
  {"y":1997,"t":44,"c":"build","n":3,"i":1,"from":1980,"text":"The roof of [s44] [y1980] press box came in during a rainstorm. The writers filed on it at length."}
+],
+"1998": [
+ {"y":1998,"r":"Lake Erie rivalry","p":"10-40","k":"home","i":3,"x":40,"d":"05-11","text":"[G40] gave the chrome tiger back on May 11, 22 years after it was taken, on a cushion. A very old cheese was found inside the wrapping."},
+ {"y":1998,"r":"Missouri rivalry","p":"5-21","k":"clash","i":5,"x":5,"d":"07-17","text":"The July 17 game started with one stand empty: both sets of supporters were still outside, fighting over who went in first. 11 people were hurt."},
+ {"y":1998,"r":"Florida rivalry","p":"32-35","k":"years","i":3,"x":32,"d":"09-02","text":"For the September 2 game, 25 years after the Sprinkler Game, both clubs printed the story of it in their programs. The two stories share a date."},
+ {"y":1998,"r":"I-35 rivalry","p":"2-42","k":"moment","i":0,"x":42,"d":"04-08","title":"The Traffic Jam","text":"Both sets of supporters set off for the April 8 game an hour early to beat the other. They met in the middle, stopped, and argued. The first pitch was thrown to four hundred people. [T2] won 8–4."},
+ {"y":1998,"r":"Clásico venezolano","p":"16-46","k":"home","i":1,"x":16,"d":"09-10","text":"[G46] got the gas lantern back on September 10, 39 years after losing it. They have not said how, and [g16] would rather not."},
+ {"y":1998,"r":"Superclásico de las Américas","p":"6-25","k":"back","i":1,"x":25,"d":"09-06","text":"Travelling supporters were let back in on September 6. [G25] had printed tickets for all the games they had missed, and threw them in the air at once."},
+ {"y":1998,"r":"El Clásico","p":"52-93","k":"broken","i":2,"x":93,"d":"08-31","text":"The truce of [y1970] ended on August 31, over a seat. 72 people were hurt."},
+ {"y":1998,"r":"Der Klassiker","p":"75-88","k":"sneak","i":2,"x":88,"d":"05-13","text":"Still barred from Stadion Sendling, [g88] rented every window of the building across the street for the May 13 game and sang from there. [T75] won 19–0."},
+ {"y":1998,"r":"Kantō–Kansai rivalry","p":"70-94","k":"prank","i":6,"x":94,"d":"09-03","text":"[G94] learned [s70] own song for the September 3 game and sang it back with new words. The new words stuck."},
+ {"y":1998,"r":"Peninsula rivalry","p":"57-90","k":"state-any","i":1,"x":90,"d":"09-09","text":"The wrong flag went up on the scoreboard before the September 9 game. Pyongyang stayed in the clubhouse for 65 minutes, until the right one was found and an apology was read out twice. [T90] won 6–2."},
+ {"y":1998,"r":"South African rivalry","p":"66-99","k":"dinner","i":1,"x":99,"text":"The boards made it up, 13 years on. [T99] sent a case of wine, and [t66] sent it back, opened and approved."},
+ {"y":1998,"r":"Trans-Tasman rivalry","p":"73-83","k":"sneak","i":3,"x":83,"d":"04-18","text":"Travelling supporters were still barred. The marching band at Rushcutters Bay Ground on April 18 was larger than usual, and noticeably worse. It was [g83]."},
+ {"y":1998,"r":"Auld Enemy","p":"62-422","k":"prank","i":15,"x":62,"d":"09-05","text":"[G62] joined [g422] for one day on September 5, all of them, and voted to change the group's colors."}
 ]
 }

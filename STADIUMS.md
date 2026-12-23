@@ -8,7 +8,7 @@ Enter each change in OOTP (the autopilot does it from `autopilot/offseason.json`
 
 Club legends go with the club: each park holds the club's Hall of Fame gallery and statues (`hof.js`), which move to a new park when it opens; `autopilot/offseason.json` lists them as `legends` on each new park. When naming a future park or part of one, a club legend already in its hall is a good name.
 
-Club kinds: 46 lifers, 110 traditional, 56 movers.
+Club kinds: 48 lifers, 110 traditional, 56 movers.
 
 | Season | Club | Change | Park | Capacity | Notes |
 |---|---|---|---|---|---|
@@ -1204,8 +1204,10 @@ Club kinds: 46 lifers, 110 traditional, 56 movers.
 | 1998 | Austin Bats | Renovation | Shoal Creek Park | 39,200 | rebuilt in place, same name |
 | 1998 | Buffalo Bisons | New ballpark | Elevator Alley Park | 39,500 | modern ballpark: a new home |
 | 1998 | Cairo Pharaohs | New ballpark | Rod al-Farag Park | 45,100 | modern ballpark: a new home |
+| 1998 | Chennai Catamarans | New ballpark | Kasimedu Ground | 42,000 | the park the club joined the league with |
 | 1998 | Dhaka Rickshaws | Modernization | Dacca Stadium | 35,800 | suites added, the outfield rebuilt |
 | 1998 | Fukuoka Hawks | New ballpark | Nagahama Kyujo | 44,800 | modern ballpark: a new home |
+| 1998 | Las Vegas High Rollers | New ballpark | Helldorado Park | 34,000 | the park the club joined the league with |
 | 1998 | Manchester Bees | New ballpark | Pomona Docks Ground | 38,700 | modern ballpark: a new home |
 | 1998 | Manila Typhoons | New ballpark | Arroceros Field | 45,700 | modern ballpark: a new home |
 | 1998 | Monterrey Sultanes | New ballpark | Estadio Alto Horno | 47,200 | modern ballpark: a new home |
