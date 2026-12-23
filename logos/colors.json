@@ -4220,6 +4220,29 @@
   "#006B3F",
   "#111111"
  ],
+ "wbc_ger_1990.png": [
+  "#111111",
+  "#DD0000",
+  "#FFCC00"
+ ],
+ "wbc_usa_1992.png": [
+  "#B22234",
+  "#FFFFFF",
+  "#23306B"
+ ],
+ "wbc_can_1992.png": [
+  "#D5202E",
+  "#FFFFFF"
+ ],
+ "wbc_nca_1992.png": [
+  "#0067C6",
+  "#FFFFFF"
+ ],
+ "wbc_cze_1990.png": [
+  "#D7141A",
+  "#FFFFFF",
+  "#11457E"
+ ],
  "copenhagen_vikings_1980.png": [
   "#B5121B",
   "#1B2A49"
