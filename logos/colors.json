@@ -3863,6 +3863,36 @@
   "#0E5A3C",
   "#F0D48A"
  ],
+ "ws_2026.png": [
+  "#14213D",
+  "#C8102E",
+  "#0E5A3C",
+  "#F0D48A"
+ ],
+ "ws_2027.png": [
+  "#14213D",
+  "#C8102E",
+  "#0E5A3C",
+  "#F0D48A"
+ ],
+ "ws_2028.png": [
+  "#14213D",
+  "#C8102E",
+  "#0E5A3C",
+  "#F0D48A"
+ ],
+ "ws_2029.png": [
+  "#14213D",
+  "#C8102E",
+  "#0E5A3C",
+  "#F0D48A"
+ ],
+ "ws_2030.png": [
+  "#14213D",
+  "#C8102E",
+  "#0E5A3C",
+  "#F0D48A"
+ ],
  "oklahoma_city_comets_1974.png": [
   "#005DAA",
   "#89D1F4"
@@ -6787,6 +6817,242 @@
   "#E6337A",
   "#F7C531"
  ],
+ "houston_astros_2026.png": [
+  "#002D62",
+  "#EB6E1F",
+  "#FFFFFF"
+ ],
+ "rio_de_janeiro_cariocas_2026.png": [
+  "#00508F",
+  "#F2B705",
+  "#FFFFFF"
+ ],
+ "willemstad_flamingos_2026.png": [
+  "#EE6C8A",
+  "#0B7A8C",
+  "#FFFFFF"
+ ],
+ "sydney_blue_sox_2026.png": [
+  "#233F94",
+  "#D8C18D",
+  "#FFFFFF"
+ ],
+ "allstar_2026.png": [
+  "#D52B1E",
+  "#0038A8",
+  "#FFFFFF",
+  "#F2B632"
+ ],
+ "singapore_merlions_2026.png": [
+  "#560F73",
+  "#111111",
+  "#F2B632",
+  "#FFFFFF"
+ ],
+ "lisbon_caravels_2026.png": [
+  "#00613A",
+  "#D21034",
+  "#F2C230"
+ ],
+ "fukuoka_hawks_2026.png": [
+  "#091F40",
+  "#EF4923"
+ ],
+ "marseille_corsairs_2026.png": [
+  "#005087",
+  "#ED2024"
+ ],
+ "dhaka_rickshaws_2026.png": [
+  "#D81B60",
+  "#FFC72C",
+  "#141012",
+  "#FFFFFF"
+ ],
+ "washington_nationals_2027.png": [
+  "#AB0003",
+  "#11225B"
+ ],
+ "seattle_mariners_2027.png": [
+  "#0C2C56",
+  "#005C5C"
+ ],
+ "new_orleans_pelicans_2027.png": [
+  "#EF4923",
+  "#203468"
+ ],
+ "sevilla_naranjas_2027.png": [
+  "#F28C00",
+  "#1E6B3A"
+ ],
+ "allstar_2027.png": [
+  "#F3C873",
+  "#7A3B1A",
+  "#A3203A",
+  "#FFFFFF"
+ ],
+ "adelaide_magpies_2027.png": [
+  "#111111",
+  "#1FA6A0"
+ ],
+ "nagoya_shachi_2027.png": [
+  "#1F6F5C",
+  "#D9A520"
+ ],
+ "cordoba_serranos.png": [
+  "#7A4A2B",
+  "#8FC1DE"
+ ],
+ "praia_mornas.png": [
+  "#1D64AE",
+  "#F08A24"
+ ],
+ "chihuahua_revolucionarios_2028.png": [
+  "#4F5A2A",
+  "#B3261E"
+ ],
+ "algiers_fennecs_2028.png": [
+  "#006233",
+  "#FFFFFF",
+  "#D21034"
+ ],
+ "allstar_2028.png": [
+  "#8A5426",
+  "#1F4D3A",
+  "#5CC3EA"
+ ],
+ "san_diego_padres_2029.png": [
+  "#2F241D",
+  "#FFC425"
+ ],
+ "charlotte_knights_2029.png": [
+  "#00AFDB",
+  "#C4CDE4"
+ ],
+ "monterrey_sultanes_2029.png": [
+  "#155918",
+  "#FFC001"
+ ],
+ "berlin_bears_2029.png": [
+  "#7DC3D9",
+  "#091F40"
+ ],
+ "tel_aviv_sabras_2029.png": [
+  "#1F5FA8",
+  "#E8743B",
+  "#FFFFFF",
+  "#FFEA01"
+ ],
+ "lima_incas_2029.png": [
+  "#7A1F2B",
+  "#D9A62E"
+ ],
+ "allstar_2029.png": [
+  "#5FA58B",
+  "#E8562A",
+  "#7A3B1E",
+  "#FFFFFF"
+ ],
+ "anchorage_midnight_suns.png": [
+  "#24356B",
+  "#FF9E1B"
+ ],
+ "sendai_crescents.png": [
+  "#14213F",
+  "#E3B938"
+ ],
+ "milwaukee_brewers_2030.png": [
+  "#0A2351",
+  "#B6922E",
+  "#FFFFFF"
+ ],
+ "winnipeg_grain_kings_2030.png": [
+  "#1B3F8B",
+  "#E0A526",
+  "#FFFFFF",
+  "#B3282D"
+ ],
+ "barcelona_blaugrana_2030.png": [
+  "#F37A03",
+  "#171775"
+ ],
+ "hagatna_coconut_crabs_2030.png": [
+  "#E8622A",
+  "#34307E",
+  "#FFFFFF"
+ ],
+ "toledo_mud_hens_2030.png": [
+  "#31424F",
+  "#7FD1C4",
+  "#FFFFFF"
+ ],
+ "budapest_hussars_2030.png": [
+  "#2C6E49",
+  "#E3B23C",
+  "#FFFFFF"
+ ],
+ "albuquerque_roadrunners_2030.png": [
+  "#0F8C8C",
+  "#C4341D",
+  "#F4E3C3"
+ ],
+ "allstar_2030.png": [
+  "#3A3A3C",
+  "#C75B12",
+  "#F6A623"
+ ],
+ "wbc_aru_1986.png": [
+  "#418FDE",
+  "#EF3340",
+  "#FFD100"
+ ],
+ "wbc_cur_1985.png": [
+  "#002B7F",
+  "#F9E814",
+  "#FFFFFF"
+ ],
+ "wbc_qat_2000.png": [
+  "#8A1538",
+  "#FFFFFF"
+ ],
+ "wbc_hkg_1997.png": [
+  "#DE2910",
+  "#FFFFFF"
+ ],
+ "wbc_tur_1984.png": [
+  "#E30A17",
+  "#FFFFFF"
+ ],
+ "wbc_arg_1980.png": [
+  "#75AADB",
+  "#FFFFFF",
+  "#F6B40E"
+ ],
+ "wbc_nga_1992.png": [
+  "#008751",
+  "#FFFFFF",
+  "#D21F2B"
+ ],
+ "wbc_crc_2000.png": [
+  "#002B7F",
+  "#FFFFFF",
+  "#CE1126"
+ ],
+ "wbc_col_2004.png": [
+  "#FCD116",
+  "#003893",
+  "#CE1126"
+ ],
+ "wbc_ned_2004.png": [
+  "#F36C21",
+  "#AE1C28",
+  "#FFFFFF",
+  "#21468B"
+ ],
+ "wbc_tha_2004.png": [
+  "#A51931",
+  "#F4F5F8",
+  "#2D2A4A"
+ ],
  "classic_1904.png": [
   "#123A5E",
   "#D9A441"
@@ -6966,218 +7232,5 @@
  "div_southeast_asia_1969.png": [
   "#4A2A6B",
   "#D4AF37"
- ],
- "singapore_merlions_2026.png": [
-  "#560F73",
-  "#111111",
-  "#F2B632",
-  "#FFFFFF"
- ],
- "lisbon_caravels_2026.png": [
-  "#00613A",
-  "#D21034",
-  "#F2C230"
- ],
- "fukuoka_hawks_2026.png": [
-  "#091F40",
-  "#EF4923"
- ],
- "marseille_corsairs_2026.png": [
-  "#005087",
-  "#ED2024"
- ],
- "dhaka_rickshaws_2026.png": [
-  "#D81B60",
-  "#FFC72C",
-  "#141012",
-  "#FFFFFF"
- ],
- "houston_astros_2026.png": [
-  "#002D62",
-  "#EB6E1F",
-  "#FFFFFF"
- ],
- "rio_de_janeiro_cariocas_2026.png": [
-  "#00508F",
-  "#F2B705",
-  "#FFFFFF"
- ],
- "willemstad_flamingos_2026.png": [
-  "#EE6C8A",
-  "#0B7A8C",
-  "#FFFFFF"
- ],
- "sydney_blue_sox_2026.png": [
-  "#233F94",
-  "#D8C18D",
-  "#FFFFFF"
- ],
- "allstar_2026.png": [
-  "#D52B1E",
-  "#0038A8",
-  "#FFFFFF",
-  "#F2B632"
- ],
- "ws_2026.png": [
-  "#14213D",
-  "#C8102E",
-  "#0E5A3C",
-  "#F0D48A"
- ],
- "washington_nationals_2027.png": [
-  "#AB0003",
-  "#11225B"
- ],
- "seattle_mariners_2027.png": [
-  "#0C2C56",
-  "#005C5C"
- ],
- "new_orleans_pelicans_2027.png": [
-  "#EF4923",
-  "#203468"
- ],
- "sevilla_naranjas_2027.png": [
-  "#F28C00",
-  "#1E6B3A"
- ],
- "allstar_2027.png": [
-  "#F3C873",
-  "#7A3B1A",
-  "#A3203A",
-  "#FFFFFF"
- ],
- "ws_2027.png": [
-  "#14213D",
-  "#C8102E",
-  "#0E5A3C",
-  "#F0D48A"
- ],
- "adelaide_magpies_2027.png": [
-  "#111111",
-  "#1FA6A0"
- ],
- "nagoya_shachi_2027.png": [
-  "#1F6F5C",
-  "#D9A520"
- ],
- "cordoba_serranos.png": [
-  "#7A4A2B",
-  "#8FC1DE"
- ],
- "praia_mornas.png": [
-  "#1D64AE",
-  "#F08A24"
- ],
- "chihuahua_revolucionarios_2028.png": [
-  "#4F5A2A",
-  "#B3261E"
- ],
- "algiers_fennecs_2028.png": [
-  "#006233",
-  "#FFFFFF",
-  "#D21034"
- ],
- "allstar_2028.png": [
-  "#8A5426",
-  "#1F4D3A",
-  "#5CC3EA"
- ],
- "ws_2028.png": [
-  "#14213D",
-  "#C8102E",
-  "#0E5A3C",
-  "#F0D48A"
- ],
- "san_diego_padres_2029.png": [
-  "#2F241D",
-  "#FFC425"
- ],
- "charlotte_knights_2029.png": [
-  "#00AFDB",
-  "#C4CDE4"
- ],
- "monterrey_sultanes_2029.png": [
-  "#155918",
-  "#FFC001"
- ],
- "berlin_bears_2029.png": [
-  "#7DC3D9",
-  "#091F40"
- ],
- "tel_aviv_sabras_2029.png": [
-  "#1F5FA8",
-  "#E8743B",
-  "#FFFFFF",
-  "#FFEA01"
- ],
- "lima_incas_2029.png": [
-  "#7A1F2B",
-  "#D9A62E"
- ],
- "allstar_2029.png": [
-  "#5FA58B",
-  "#E8562A",
-  "#7A3B1E",
-  "#FFFFFF"
- ],
- "ws_2029.png": [
-  "#14213D",
-  "#C8102E",
-  "#0E5A3C",
-  "#F0D48A"
- ],
- "anchorage_midnight_suns.png": [
-  "#24356B",
-  "#FF9E1B"
- ],
- "sendai_crescents.png": [
-  "#14213F",
-  "#E3B938"
- ],
- "milwaukee_brewers_2030.png": [
-  "#0A2351",
-  "#B6922E",
-  "#FFFFFF"
- ],
- "winnipeg_grain_kings_2030.png": [
-  "#1B3F8B",
-  "#E0A526",
-  "#FFFFFF",
-  "#B3282D"
- ],
- "barcelona_blaugrana_2030.png": [
-  "#F37A03",
-  "#171775"
- ],
- "hagatna_coconut_crabs_2030.png": [
-  "#E8622A",
-  "#34307E",
-  "#FFFFFF"
- ],
- "toledo_mud_hens_2030.png": [
-  "#31424F",
-  "#7FD1C4",
-  "#FFFFFF"
- ],
- "budapest_hussars_2030.png": [
-  "#2C6E49",
-  "#E3B23C",
-  "#FFFFFF"
- ],
- "albuquerque_roadrunners_2030.png": [
-  "#0F8C8C",
-  "#C4341D",
-  "#F4E3C3"
- ],
- "allstar_2030.png": [
-  "#3A3A3C",
-  "#C75B12",
-  "#F6A623"
- ],
- "ws_2030.png": [
-  "#14213D",
-  "#C8102E",
-  "#0E5A3C",
-  "#F0D48A"
  ]
 }
