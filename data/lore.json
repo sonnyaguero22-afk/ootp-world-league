@@ -1354,5 +1354,16 @@
  {"y":1996,"r":"Trans-Tasman rivalry","p":"73-83","k":"clash","i":5,"x":73,"d":"08-16","text":"The August 16 game started with one stand empty: both sets of supporters were still outside, fighting over who went in first. 44 people were hurt."},
  {"y":1996,"r":"Aegean rivalry","p":"58-420","k":"prank","i":1,"x":58,"d":"07-13","text":"[G58] took out an advertisement in a Istanbul newspaper offering condolences before the July 13 game. [T58] won it, 3–1."},
  {"y":1996,"r":"Mediterranean derby","p":"52-514","k":"years","i":2,"x":52,"text":"50 years on from the Paella Protest, a plaque was put up. It says who was to blame. A second plaque, across the street, says it was the others."}
+],
+"1997": [
+ {"y":1997,"r":"California rivalry","p":"20-48","k":"years","i":1,"x":48,"d":"09-17","text":"The Fog Game was 75 years old on September 17. [G48] acted it out in the stand, with the parts they prefer."},
+ {"y":1997,"r":"Cascadia rivalry","p":"4-12","k":"dinner","i":1,"x":12,"text":"The boards made it up, 38 years on. [T12] sent a case of wine, and [t4] sent it back, opened and approved."},
+ {"y":1997,"r":"Superclásico de las Américas","p":"6-25","k":"ban","i":0,"x":6,"len":1,"text":"After the fighting of August 20, [y1996], the league barred travelling supporters from this fixture for one season."},
+ {"y":1997,"r":"Der Klassiker","p":"75-88","k":"rout","i":2,"x":75,"d":"04-12","text":"[T75] won 21–1 on April 12. The losing supporters left in the sixth and braced for their tires. They found only a card on each car, with the score."},
+ {"y":1997,"r":"Kantō–Kansai rivalry","p":"70-94","k":"prank","i":20,"x":94,"d":"09-02","text":"[G94] put a wreath on [s70] dugout steps before the September 2 game. [T70] wore the ribbons on their caps. [T94] won 7–2."},
+ {"y":1997,"r":"Jollof derby","p":"67-95","k":"prank","i":0,"x":95,"d":"04-11","text":"The fire bell rang three times at [s67] hotel the night before the April 11 game. [T67] won 3–0."},
+ {"y":1997,"r":"Trans-Tasman rivalry","p":"73-83","k":"ban","i":0,"x":73,"len":2,"text":"After the fighting of August 16, [y1996], the league barred travelling supporters from this fixture for two seasons."},
+ {"y":1997,"r":"East River rivalry","p":"8-417","k":"broken","i":4,"x":417,"d":"04-06","text":"A drum went missing during the April 6 game, and the truce went with it, 16 years old."},
+ {"y":1997,"t":44,"c":"build","n":3,"i":1,"from":1980,"text":"The roof of [s44] [y1980] press box came in during a rainstorm. The writers filed on it at length."}
 ]
 }
