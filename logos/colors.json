@@ -3851,6 +3851,12 @@
   "#0E5A3C",
   "#F0D48A"
  ],
+ "ws_2024.png": [
+  "#14213D",
+  "#C8102E",
+  "#0E5A3C",
+  "#F0D48A"
+ ],
  "oklahoma_city_comets_1974.png": [
   "#005DAA",
   "#89D1F4"
@@ -6701,6 +6707,50 @@
   "#F7D618",
   "#CE1021"
  ],
+ "san_juan_senadores_2024.png": [
+  "#1E1E9E",
+  "#C0C0C0"
+ ],
+ "newark_peppers_2024.png": [
+  "#C9202B",
+  "#2E7A3C"
+ ],
+ "surabaya_sharks_2024.png": [
+  "#0B6E6E",
+  "#A7B1B7"
+ ],
+ "allstar_2024.png": [
+  "#D8321F",
+  "#143A66",
+  "#FFFFFF",
+  "#F6B63C"
+ ],
+ "kingston_doctorbirds.png": [
+  "#0A7D55",
+  "#F2B71C",
+  "#15171A"
+ ],
+ "tunis_carthaginians.png": [
+  "#7B1E57",
+  "#D8A23A",
+  "#1D1A22"
+ ],
+ "vancouver_canadians_2025.png": [
+  "#D50032",
+  "#FFFFFF"
+ ],
+ "jakarta_komodos_2025.png": [
+  "#1D556C",
+  "#FFC001"
+ ],
+ "prague_golems_2025.png": [
+  "#20D0C6",
+  "#0E4F4B"
+ ],
+ "little_rock_pinnacles_2025.png": [
+  "#14532D",
+  "#A9D6E5"
+ ],
  "classic_1904.png": [
   "#123A5E",
   "#D9A441"
@@ -6880,29 +6930,5 @@
  "div_southeast_asia_1969.png": [
   "#4A2A6B",
   "#D4AF37"
- ],
- "san_juan_senadores_2024.png": [
-  "#1E1E9E",
-  "#C0C0C0"
- ],
- "newark_peppers_2024.png": [
-  "#C9202B",
-  "#2E7A3C"
- ],
- "surabaya_sharks_2024.png": [
-  "#0B6E6E",
-  "#A7B1B7"
- ],
- "allstar_2024.png": [
-  "#D8321F",
-  "#143A66",
-  "#FFFFFF",
-  "#F6B63C"
- ],
- "ws_2024.png": [
-  "#14213D",
-  "#C8102E",
-  "#0E5A3C",
-  "#F0D48A"
  ]
 }
