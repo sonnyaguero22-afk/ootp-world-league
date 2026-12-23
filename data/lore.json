@@ -1444,5 +1444,26 @@
  {"y":2002,"t":10,"c":"ages","n":2,"i":1,"from":2000,"text":"[T10] paid a fine. The players kept their places and got their real birthdays back."},
  {"y":2002,"t":25,"c":"gamble","n":0,"i":0,"from":2002,"text":"A gambler told a newspaper he had paid for [s25] 5–1 loss to [t6] on May 12. He would not say whom he had paid."},
  {"y":2002,"v":2004,"text":"The inquiry's report was published with every name crossed out. In one copy, by mistake, they were not. It was bought within the hour."}
+],
+"2003": [
+ {"y":2003,"r":"Canadian rivalry","p":"34-49","k":"dinner","i":2,"x":34,"d":"04-23","text":"The two boards exchanged gifts on April 23, 66 years on from their quarrel. [T34] gave a clock. It was wrong."},
+ {"y":2003,"r":"Lake Erie rivalry","p":"10-40","k":"mock","i":1,"x":40,"d":"08-13","text":"With the age scandal of [y2000] still fresh, [g40] met [t10] on August 13 with a choir and a specially written verse. [T40] won 6–2."},
+ {"y":2003,"r":"Missouri rivalry","p":"5-21","k":"clash","i":3,"x":5,"d":"05-26","text":"A row in the May 26 crowd spread from one section to six. 13 people were hurt. Each side said the other had started it, and both published a diagram."},
+ {"y":2003,"r":"Beltway rivalry","p":"1-45","k":"sneak","i":0,"x":45,"d":"07-09","text":"Travelling supporters were still barred. On July 9 about forty of [g45] got into Federal City Stadium as a wedding party, bride included, and took their coats off in the fourth."},
+ {"y":2003,"r":"California rivalry","p":"20-48","k":"show","i":5,"x":20,"d":"08-09","text":"[G20] held a birthday party for the foghorn before the August 9 game, with a cake."},
+ {"y":2003,"r":"Clásico del Caribe","p":"7-19","k":"sneak","i":3,"x":19,"d":"05-22","text":"Travelling supporters were still barred. The marching band at Parque del Condado on May 22 was larger than usual, and noticeably worse. It was [g19]."},
+ {"y":2003,"r":"Superclásico de las Américas","p":"6-25","k":"mock","i":2,"x":6,"d":"08-24","text":"[G6] came to the August 24 game dressed as judges, on account of the gambling scandal of [y2002], and passed sentence on [t25] every inning."},
+ {"y":2003,"r":"El Clásico","p":"52-93","k":"back","i":1,"x":93,"d":"06-05","text":"Travelling supporters were let back in on June 5. [G93] had printed tickets for all the games they had missed, and threw them in the air at once."},
+ {"y":2003,"r":"Habsburg rivalry","p":"80-96","k":"prank","i":17,"x":80,"d":"05-01","text":"[G80] brought a very large mirror to the May 1 game and turned it to face [g96]."},
+ {"y":2003,"r":"Korean rivalry","p":"69-90","k":"board","i":7,"x":90,"d":"06-01","text":"[T90] raised the price of the visitors' tickets for the June 1 game to five times the usual. [T69] sent one supporter, with a very loud voice."},
+ {"y":2003,"r":"Emirates derby","p":"71-82","k":"rout","i":2,"x":71,"d":"06-17","text":"[T71] won 12–1 on June 17. The losing supporters left in the sixth and braced for their tires. They found only a card on each car, with the score."},
+ {"y":2003,"r":"Sydney–Melbourne rivalry","p":"54-73","k":"board","i":7,"x":73,"d":"04-22","text":"[T73] raised the price of the visitors' tickets for the April 22 game to five times the usual. [T54] sent one supporter, with a very loud voice."},
+ {"y":2003,"r":"Trans-Tasman rivalry","p":"73-83","k":"back","i":0,"x":73,"d":"05-07","text":"The ban on travelling supporters ended. Several hundred of [g73] went to the May 7 game and were walked to their seats by police. Nothing happened, which the papers reported at length."},
+ {"y":2003,"r":"East River rivalry","p":"8-417","k":"show","i":4,"x":417,"d":"04-17","text":"A ransom note for the stoop reached [t417] before the April 17 game. It asked for an apology in writing."},
+ {"y":2003,"r":"Ohio rivalry","p":"40-418","k":"rout","i":1,"x":40,"d":"08-06","text":"[T40] won 17–5 on August 6, and their supporters have brought the score to every meeting since, on a bedsheet."},
+ {"y":2003,"r":"Clássico Rio–São Paulo","p":"25-419","k":"mock","i":3,"x":419,"d":"03-27","text":"[G419] unrolled a banner about the gambling scandal of [y2002] on March 27. It had a spelling mistake, and [g25] have never stopped mentioning it."},
+ {"y":2003,"t":25,"c":"gamble","n":1,"i":0,"from":2002,"text":"The inquiry into [t25] heard eleven witnesses. Two changed their stories on the stairs. The result stood."},
+ {"y":2003,"t":770,"c":"land","n":0,"i":0,"from":2003,"text":"[S770] owners bought the fields beside Stade de Matonge a week before the city announced a road through them."},
+ {"y":2003,"v":2008,"text":"A delegate who had voted for Naples was asked about his new car. He said it was not new."}
 ]
 }
