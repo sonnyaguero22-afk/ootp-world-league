@@ -4,8 +4,8 @@
 //   1978-1984  the straw boater with the double-V W (below)
 //   1985-1991  the hat seen from above, a ball for its crown (ws_1985.png)
 //   1992-1997  one design with only the year changing, a file a season
-//   1998, 1999 one new design for the two; from 2000 a new logo every year
-const KEEP = { 1978: 1984, 1985: 1991 };
+//   1998, 1999 one design for the two, a championship ring with no year on it (ws_1998.png); from 2000 a new logo every year
+const KEEP = { 1978: 1984, 1985: 1991, 1998: 1999 };
 
 // The logo file for a season's series, or '' if none is drawn: its own, or the design still in use from an earlier year.
 // The page has the same rule in wsLogoFile (site/index.html), with KEEP as D.wsKeep.
@@ -88,6 +88,33 @@ module.exports = ({ SANS }) => {
         // the base with the year
         + p(BASE, N, 9, K) + p('M92,404 H408 L411,420 H89 Z', YL) + p('M73,516 H427 L430,532 H70 Z', Y) + p('M92,420 H250 L190,516 H76 Z', NM) + ln('M89,421 H411 M74,515 H426', K, 5) + p(BASE, 'none', 9, K)
         + yr(5, K, st(K, 26)) + yr(0, K, st(K, 26)) + yr(5, YD, st(YD, 4)) + yr(0, `url(#wsng${y})`, st(YH, 2)); } };
+
+  // 1998 and 1999: the championship ring, no year in the art
+  out['ws_1998.png'] = { colors: [N, R, G, S],
+    about: 'What the two clubs are playing for: a championship ring, seen from above with the name of the series around the setting. The stone in the middle is cut like an infield, red on one side for the Americas and green on the other for the World, with a white stone at each base. The band is braided like the straw hat of the older logos, and that is all that is left of the hat. The league used it in 1998 and 1999, which is why it has no year on it. No club or city appears on it.',
+    svg: () => { const n = v => (+v).toFixed(1), K = '#0A1226', NL = '#2F4576', NM = '#1E2F57', YH = '#FFF6D2', YL = '#F7D774', Y = '#DDA32E', YD = '#9C6411', YX = '#57340A', RL = '#F0566A', RH = '#FFB3BC', RD = '#84091C', RX = '#56030F', GL = '#2FA271', GH = '#A8E8C8', GD = '#06402A', GX = '#04261A', W = '#FFFFFF', FN = 'Rockwell, DejaVu Serif, serif';
+      const cx = 250, cy = 210, p = (d, f, w = 0, s = 'none', e = '') => `<path d="${d}" fill="${f}" stroke="${s}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"${e}/>`, ln = (d, c, w, e = '') => p(d, 'none', w, c, e);
+      const el = (rx, ry, f, w = 0, s = 'none', dy = 0) => `<ellipse cx="${cx}" cy="${cy + dy}" rx="${rx}" ry="${ry}" fill="${f}" stroke="${s}" stroke-width="${w}"/>`;
+      const E = (rx, ry, a) => { const t = a * Math.PI / 180; return n(cx + rx * Math.cos(t)) + ',' + n(cy + ry * Math.sin(t)); };
+      const rng = (k, g) => Array.from({ length: k }, (_, i) => g(i)).join('');
+      const BAND = 'M44,250 C44,440 134,588 250,588 C366,588 456,440 456,250 Z', HOLE = 'M94,350 C116,470 186,532 250,532 C314,532 384,470 406,350 Z';
+      const sil = (c, w) => p(BAND, c, w, c) + el(238, 206, c, w, c);
+      // plaits of the band, leaning in from both sides to the bottom
+      const plait = rng(26, i => { const a = 4 + i * 6.9, t = a * Math.PI / 180, q = (r, b) => { const u = b * Math.PI / 180; return n(250 + (148 + r * 62) * Math.cos(u)) + ',' + n(312 + (214 + r * 68) * Math.sin(u)); }, s = a < 90 ? 1 : -1; const lit = Math.cos((a - 130) * Math.PI / 180); return p(`M${q(0, a + 5 * s)} Q${q(.5, a + 4 * s)} ${q(1, a - 4 * s)} L${q(1, a - 4 * s + 6.9)} Q${q(.5, a + 4 * s + 6.9)} ${q(0, a + 5 * s + 6.9)} Z`, lit > .8 ? YL : lit > .1 ? Y : YD, 4, YX) + ln(`M${q(.3, a + 4.4 * s + 2.4)} L${q(.72, a + .5 * s + 2.4)}`, lit > .1 ? YH : Y, 4); });
+      const D = 128, DY = 100, stone = (() => { const T = [cx, cy - DY], B = [cx, cy + DY], L = [cx - D, cy], Rr = [cx + D, cy], k = .5, ins = q => [cx + (q[0] - cx) * k, cy + (q[1] - cy) * k], s = q => q.map(n).join(','), f = (c, ...q) => p('M' + q.map(s).join(' L') + ' Z', c);
+        const half = (X, c) => { const mT = [(T[0] + X[0]) / 2, (T[1] + X[1]) / 2], mB = [(B[0] + X[0]) / 2, (B[1] + X[1]) / 2], t = ins(T), b = ins(B), x = ins(X); return f(c[2], T, t, mT) + f(c[1], t, mT, x) + f(c[3], mT, X, x) + f(c[4], X, x, mB) + f(c[5], x, mB, b) + f(c[4], mB, B, b) + f(c[2], t, x, [cx, cy]) + f(c[4], x, b, [cx, cy]) + ln(`M${s(t)} L${s(x)} L${s(b)} M${s(t)} L${s(mT)} L${s(x)} L${s(mB)} L${s(b)}`, c[0], 2, ' opacity=".55"'); };
+        return half(L, [RH, RL, R, RL, RD, RX]) + half(Rr, [GH, GL, G, GL, GD, GX]); })();
+      const DIA = `M${cx},${cy - DY} L${cx + D},${cy} L${cx},${cy + DY} L${cx - D},${cy} Z`;
+      const base = (x, y) => p(`M${x},${y - 21} L${x + 23},${y} L${x},${y + 21} L${x - 23},${y} Z`, W, 8, K) + p(`M${x},${y - 21} L${x + 23},${y} L${x},${y + 21} Z`, '#BFD0E8') + p(`M${x},${y - 10} L${x + 11},${y} L${x},${y + 10} L${x - 11},${y} Z`, W, 2.5, '#7D93B8');
+      const word = (id, t, w) => (dy, c, e = '') => `<text transform="translate(0 ${dy})" font-family="${FN}" font-size="62" font-weight="800" fill="${c}" text-anchor="middle"${e}><textPath href="#${id}" startOffset="50%" textLength="${w}" lengthAdjust="spacingAndGlyphs">${t}</textPath></text>`, A = word('ws98a', 'WORLD', 330), B = word('ws98b', 'SERIES', 340), h = (c, w) => ` stroke="${c}" stroke-width="${w}" paint-order="stroke" stroke-linejoin="round"`;
+      return `<defs><path id="ws98a" d="M${cx - 172},${cy} A172,127 0 0 1 ${cx + 172},${cy}"/><path id="ws98b" d="M${cx - 202},${cy} A202,170 0 0 0 ${cx + 202},${cy}"/><linearGradient id="ws98g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${YH}"/><stop offset=".3" stop-color="${YL}"/><stop offset=".55" stop-color="${Y}"/><stop offset=".78" stop-color="${YL}"/><stop offset="1" stop-color="${YD}"/></linearGradient></defs>`
+        + '<rect data-edge="" x="-10" y="-16" width="520" height="628" fill="none"/>' + sil(K, 44) + sil(C, 30) + sil(K, 13)
+        // the band
+        + p(BAND, YD, 9, K) + `<clipPath id="ws98c"><path d="${BAND}"/></clipPath><g clip-path="url(#ws98c)">${plait}</g>` + p(BAND, 'none', 9, K) + p(HOLE, YX, 9, K) + `<clipPath id="ws98h"><path d="${HOLE}"/></clipPath><g clip-path="url(#ws98h)">` + p('M80,350 C110,480 188,544 250,544 C312,544 390,480 420,350 V330 H372 C360,440 306,500 250,500 C194,500 140,440 128,330 H80 Z', YD) + p('M128,350 C150,450 202,496 250,496 C298,496 350,450 372,350 Z', K, 7, K) + ln('M146,378 C166,440 206,476 250,480', NM, 7) + ln('M334,488 C360,466 378,434 388,398', YL, 6) + '</g>' + p(HOLE, 'none', 7, K)
+        // the setting: rim, channel with the name, beaded inner rim, the infield
+        + el(238, 206, YX, 9, K, 16) + el(238, 206, 'url(#ws98g)', 9, K) + rng(72, i => { const a = i * 5, lit = Math.cos((a + 125) * Math.PI / 180); return `<circle cx="${E(227, 195, a).split(',')[0]}" cy="${E(227, 195, a).split(',')[1]}" r="6" fill="${lit > -.2 ? YH : YL}" stroke="${YX}" stroke-width="3"/>`; }) + el(214, 182, N, 6, K) + rng(48, i => p(`M${cx},${cy} L${E(210, 178, i * 7.5)} L${E(210, 178, i * 7.5 + 3.75)} Z`, NM))
+        + A(4, YX, h(K, 6)) + A(0, 'url(#ws98g)', h(K, 5)) + A(0, YL) + B(4, YX, h(K, 6)) + B(0, YL, h(K, 5))
+        + p(DIA, K, 34, K) + p(DIA, 'url(#ws98g)', 22, YL) + p(DIA, K, 8, K) + stone + p(DIA, 'none', 5, K) + ln(`M${cx},${cy - DY} V${cy + DY}`, YL, 6) + base(cx, cy - DY) + base(cx + D, cy) + base(cx, cy + DY) + base(cx - D, cy); } };
   return out;
 };
 Object.assign(module.exports, { KEEP, wsFile });

@@ -3707,6 +3707,12 @@
   "#0E5A3C",
   "#F0D48A"
  ],
+ "ws_1998.png": [
+  "#14213D",
+  "#C8102E",
+  "#0E5A3C",
+  "#F0D48A"
+ ],
  "oklahoma_city_comets_1974.png": [
   "#005DAA",
   "#89D1F4"
@@ -5327,6 +5333,21 @@
   "#078930",
   "#FCDD09",
   "#DA121A"
+ ],
+ "las_vegas_high_rollers.png": [
+  "#7A1E5C",
+  "#F5B21A",
+  "#1B1220"
+ ],
+ "chennai_catamarans.png": [
+  "#0E6E8C",
+  "#E4572E",
+  "#FFF3DC"
+ ],
+ "allstar_1998.png": [
+  "#2B5C9E",
+  "#C4322B",
+  "#E9B23C"
  ],
  "tehran_simurghs_1997.png": [
   "#6A2C70",
