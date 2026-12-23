@@ -6444,5 +6444,27 @@
  "div_southeast_asia_1969.png": [
   "#4A2A6B",
   "#D4AF37"
+ ],
+ "tijuana_toros.png": [
+  "#B3202C",
+  "#1D1A1B",
+  "#F3C04B"
+ ],
+ "reykjavik_puffins.png": [
+  "#1E2A44",
+  "#F26A21",
+  "#FFFFFF"
+ ],
+ "allstar_2016.png": [
+  "#F2B632",
+  "#5B2A86",
+  "#19A7A0",
+  "#FFFFFF"
+ ],
+ "ws_2016.png": [
+  "#14213D",
+  "#C8102E",
+  "#0E5A3C",
+  "#F0D48A"
  ]
 }

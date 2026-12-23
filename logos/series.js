@@ -601,6 +601,33 @@ module.exports = ({ SANS }) => {
         + `<g transform="${TILT}">` + p(CONE, R, 10, K) + clip('ws15c', CONE, p(`M-30,0 H640 V-260 H-30 Z`, 'url(#ws15r)') + p(`M-30,0 H640 V260 H-30 Z`, 'url(#ws15g)') + ln(`M10,${-h(10) + 14} L${X1},${n1(-H1 + 20)}`, RL, 9) + ln(`M10,${h(10) - 14} L${X1},${n1(H1 - 20)}`, GL, 7) + ln('M-20,0 H600', K, 9))
         + p(CONE, 'none', 10, K) + p(MP, 'url(#ws15y)', 9, K) + p(RIM, 'url(#ws15y)', 9, K) + words + '</g>'
         + yr(K, halo(K, 20), 8) + yr(K, halo(K, 16)) + yr('url(#ws15y)'); } };
+  // 2016: a strip of three tickets, folded like a fan
+  out['ws_2016.png'] = { colors: ['#14213D', '#C8102E', '#0E5A3C', '#F0D48A'],
+    about: "The hardest thing to get in October. The 2016 logo is a strip of three tickets still folded like a fan: one in the Americas' red, one in the World's green and the last in cream for the year, with a row of perforations at each fold. Around 1889 Abner Powell, who ran the New Orleans club, gave baseball tickets a stub to tear off and keep as a rain check, good for another day if the weather won. No club appears on it.",
+    svg: () => {
+      const n1 = v => (+v).toFixed(1);
+      const p = (d, fill, w = 0, stroke = 'none', extra = '') => `<path d="${d}" fill="${fill}" stroke="${stroke}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"${extra}/>`;
+      const ln = (d, c, w, extra = '') => p(d, 'none', w, c, extra);
+      const lin = (id, stops) => `<linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1">${stops.map(([o, c]) => `<stop offset="${o}" stop-color="${c}"/>`).join('')}</linearGradient>`;
+      const halo = (c, w) => ` stroke="${c}" stroke-width="${w}" paint-order="stroke" stroke-linejoin="round"`;
+      const R = '#C8102E', RD = '#8E0A20', RL = '#E9596B', GR = '#0E5A3C', GD = '#083A26', GL = '#2F8F66', K = '#0A1226', C = '#FFF8E6', CD = '#D9C595', Y = '#E0A93A', YL = '#F9DB86', FN = 'Elephant, Rockwell Extra Bold';
+      // each ticket is a w by h rectangle with bitten corners, leaned one way and then the other
+      const w = 540, h = 168, lean = 46, q = 20;
+      // and a row of little bites down each end, where it was torn off the next one
+      const bites = s => Array.from({ length: 8 }, () => `v${s * 6} a5,5 0 0 0 0,${s * 10}`).join(' ');
+      const T = `M${q},0 H${w - q} A${q},${q} 0 0 0 ${w},${q} ${bites(1)} V${h - q} A${q},${q} 0 0 0 ${w - q},${h} H${q} A${q},${q} 0 0 0 0,${h - q} ${bites(-1)} V${q} A${q},${q} 0 0 0 ${q},0 Z`;
+      const M = i => `matrix(1 0 ${n1((i % 2 ? 1 : -1) * lean / h)} 1 ${i % 2 ? -20 : 26} ${i * h - 10})`;
+      const all = (c, sw) => [0, 1, 2].map(i => `<g transform="${M(i)}">${p(T, c, sw, c)}</g>`).join('');
+      // engraver's waves behind the word
+      const waves = (c, o) => { let s = ''; for (let j = 0; j < 9; j++) { let d = `M74,${32 + j * 13}`; for (let i = 0; i < 14; i++) d += ` q14,${i % 2 ? 12 : -12} 28,0`; s += ln(d, c, 2.5, ` opacity="${o}"`); } return s; };
+      const word = (t, f, x, e = '', dy = 0) => `<text x="${w / 2}" y="${126 + dy}" font-family="${FN}" font-size="116" fill="${f}" text-anchor="middle" textLength="${x}" lengthAdjust="spacingAndGlyphs"${e}>${t}</text>`;
+      const side = (x, a, c, t) => `<text transform="translate(${x} ${h / 2}) rotate(${a})" y="7" font-family="Rockwell Extra Bold" font-size="23" fill="${c}" text-anchor="middle" textLength="112" lengthAdjust="spacingAndGlyphs">${t}</text>`;
+      const tk = (i, bg, line, t, f, x, shade, hw) => `<g transform="${M(i)}">` + p(T, `url(#${bg})`, 10, K) + waves(line, .4) + p(`M68,18 H${w - 68} V${h - 18} H68 Z`, 'none', 4, line) + side(41, -90, i == 2 ? '#8A6420' : C, 'ADMIT ONE') + side(w - 41, 90, i == 2 ? '#8A6420' : C, 'ADMIT ONE')
+        + word(t, K, x, halo(K, hw), 6) + word(t, K, x, halo(K, hw)) + word(t, f, x) + '</g>';
+      const perf = i => { const y = i * h - 10, s = i % 2 ? -20 : 26, x0 = s + 2; return ln(`M${x0 + 22},${y} h${w - 48}`, K, 12) + ln(`M${x0 + 30},${y} h${w - 60}`, C, 6, ' stroke-dasharray="1 15"'); };
+      return `<defs>${lin('ws16r', [[0, RL], [.35, R], [1, RD]])}${lin('ws16g', [[0, GD], [.6, GR], [1, GL]])}${lin('ws16c', [[0, '#FFFDF4'], [.5, C], [1, CD]])}${lin('ws16y', [[0, '#FFF4CC'], [.5, YL], [1, Y]])}</defs><rect data-edge="" x="-46" y="-36" width="${w + 100}" height="${h * 3 + 52}" fill="none"/>` + all(K, 50) + all(C, 34) + all(K, 14)
+        + tk(0, 'ws16r', '#F7A9B2', 'WORLD', C, 376, 0, 18) + tk(1, 'ws16g', '#8CCDB0', 'SERIES', C, 380, 0, 18) + tk(2, 'ws16c', '#B08A3C', '2016', 'url(#ws16y)', 290, 0, 20)
+        + perf(1) + perf(2); } };
 
   return out;
 };
