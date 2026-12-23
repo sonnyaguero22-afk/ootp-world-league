@@ -1256,5 +1256,20 @@
  {"y":1989,"r":"China coast rivalry","p":"74-421","k":"prank","i":8,"x":74,"d":"07-27","text":"[G74] sent flowers to [s421] pitching staff before the July 27 game, with a card that said \"Get well soon.\" [T421] won 5–3."},
  {"y":1989,"r":"Volcano rivalry","p":"44-513","k":"years","i":2,"x":513,"text":"75 years on from the Parrot, a plaque was put up. It says who was to blame. A second plaque, across the street, says it was the others."},
  {"y":1989,"t":567,"c":"trip","n":2,"i":0,"from":1987,"text":"[S567] director paid the money back and kept his seat on the board."}
+],
+"1990": [
+ {"y":1990,"r":"Yankees–Red Sox rivalry","p":"8-37","k":"clash","i":3,"x":8,"d":"05-22","text":"A row in the May 22 crowd spread from one section to six. Four people were hurt. Each side said the other had started it, and both published a diagram."},
+ {"y":1990,"r":"Canadian rivalry","p":"34-49","k":"home","i":5,"x":49,"text":"[G49] bid for the brass megaphone at an auction, 31 years after losing it, and paid with a check that came back."},
+ {"y":1990,"r":"Beltway rivalry","p":"1-45","k":"prank","i":9,"x":1,"d":"09-08","text":"[G1] bought two rows in the middle of [g45] for the September 8 game, and sat there reading newspapers."},
+ {"y":1990,"r":"I-35 rivalry","p":"2-42","k":"clash","i":4,"x":2,"d":"08-06","text":"90 people were hurt when supporters ran at each other across the parking lots at Shoal Creek Park after the August 6 game. [T42] had won 3–1."},
+ {"y":1990,"r":"Clásico Nacional","p":"27-44","k":"broken","i":2,"x":44,"d":"04-22","text":"The truce of [y1979] ended on April 22, over a seat. 39 people were hurt."},
+ {"y":1990,"r":"Clásico del Caribe","p":"7-19","k":"prank","i":21,"x":19,"d":"09-28","text":"On the morning of the September 28 game all the road signs to Parque del Condado pointed to the zoo. [T7] won 6–5 in front of a late crowd."},
+ {"y":1990,"r":"Superclásico de las Américas","p":"6-25","k":"sneak","i":2,"x":6,"d":"06-10","text":"Still barred from Estádio Municipal de São Paulo, [g6] rented every window of the building across the street for the June 10 game and sang from there. [T25] won 5–2."},
+ {"y":1990,"r":"Jollof derby","p":"67-95","k":"sneak","i":1,"x":67,"d":"07-13","text":"Travelling supporters were still barred, so thirty of [g67] took jobs as peanut vendors at Yaba Ground for July 13. They sold nothing and sang all afternoon."},
+ {"y":1990,"r":"Emirates derby","p":"71-82","k":"clash","i":0,"x":82,"d":"03-28","text":"Supporters fought outside Deira Ground before the March 28 game. Four people were hurt."},
+ {"y":1990,"r":"Trans-Tasman rivalry","p":"73-83","k":"rout","i":0,"x":83,"d":"06-11","text":"[T83] won 10–0 on June 11. By morning the score was painted on a wall in Sydney. It has been painted over many times and always comes back."},
+ {"y":1990,"r":"Hanshin rivalry","p":"94-442","k":"sneak","i":0,"x":442,"d":"07-02","text":"Travelling supporters were still barred. On July 2 about forty of [g442] got into Sakuranomiya Kyujo as a wedding party, bride included, and took their coats off in the fourth."},
+ {"y":1990,"r":"Volcano rivalry","p":"44-513","k":"prank","i":12,"x":513,"d":"05-09","text":"Every seat in the visitors' section at Estadio de la Condesa had a parking ticket on it on May 9. They were quite convincing, and eleven were paid."},
+ {"y":1990,"t":721,"c":"tickets","n":0,"i":1,"from":1990,"text":"The best seats for [s721] postseason games were on sale at a cigar shop, at five times the price, a day before they were on sale at Stadion Wonokromo."}
 ]
 }

@@ -8,7 +8,7 @@ Enter each change in OOTP (the autopilot does it from `autopilot/offseason.json`
 
 Club legends go with the club: each park holds the club's Hall of Fame gallery and statues (`hof.js`), which move to a new park when it opens; `autopilot/offseason.json` lists them as `legends` on each new park. When naming a future park or part of one, a club legend already in its hall is a good name.
 
-Club kinds: 36 lifers, 110 traditional, 56 movers.
+Club kinds: 38 lifers, 110 traditional, 56 movers.
 
 | Season | Club | Change | Park | Capacity | Notes |
 |---|---|---|---|---|---|
@@ -1111,11 +1111,13 @@ Club kinds: 36 lifers, 110 traditional, 56 movers.
 | 1990 | Hagåtña Coconut Crabs | Expansion | Paseo Field | 38,400 | new bleachers in the outfield |
 | 1990 | Hiroshima Carp | Modernization | Hiroshima Shimin Kyujo | 41,900 | new seats, scoreboard and concourses |
 | 1990 | London Monarchs | New ballpark | Royal Victoria Ground | 41,800 | modern ballpark: a new home |
+| 1990 | Moscow Cosmonauts | New ballpark | Stadion Ostankino | 38,000 | the park the club joined the league with |
 | 1990 | Port of Spain Steelpans | Expansion | Queen's Park Stadium | 34,700 | extra seats along the foul lines |
 | 1990 | Porto Dragões | New ballpark | Estádio de Contumil | 44,300 | modern ballpark: a new home |
 | 1990 | Seattle Mariners | Expansion | Rainier Valley Park | 40,800 | new bleachers in the outfield |
 | 1990 | Shizuoka Fujiyamas | Modernization | Sunpu Field | 37,300 | new seats, scoreboard and concourses |
 | 1990 | Singapore Merlions | New ballpark | Farrer Park Stadium | 37,500 | modern ballpark: a new home |
+| 1990 | Willemstad Flamingos | New ballpark | Stadion Otrobanda | 23,000 | the park the club joined the league with |
 | 1991 | Abidjan Lagunaires | Modernization | Stade de la Lagune | 34,100 | new seats, scoreboard and concourses |
 | 1991 | Amarillo Armadillos | Expansion | Palo Duro Field | 34,400 | a second deck over the grandstand |
 | 1991 | Bordeaux Vignerons | Expansion | Parc Lescure | 32,700 | an expanded upper deck |
