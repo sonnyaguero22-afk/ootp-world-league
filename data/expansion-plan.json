@@ -7834,7 +7834,65 @@
      "sub": 0,
      "div": 4,
      "divFrom1969": 4,
-     "park": "modern ballpark"
+     "park": "modern ballpark",
+     "abbr": "LVS",
+     "logo": "las_vegas_high_rollers.png",
+     "colors": [
+      "#7A1E5C",
+      "#F5B21A",
+      "#1B1220",
+      "#7A1E5C"
+     ],
+     "ootp": {
+      "nation": 206,
+      "cityId": 43942
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Reno",
+       "nick": "Arches"
+      },
+      {
+       "level": "AA",
+       "city": "Elko",
+       "nick": "Cowboy Poets"
+      },
+      {
+       "level": "A",
+       "city": "Ely",
+       "nick": "Ghost Trains"
+      }
+     ],
+     "farmAbbr": [
+      "RNA",
+      "ELO",
+      "EGT"
+     ],
+     "firstPark": {
+      "park": "Helldorado Park",
+      "capacity": 34000,
+      "lines": [
+       335,
+       372,
+       395,
+       412,
+       392,
+       366,
+       328
+      ],
+      "walls": [
+       8,
+       8,
+       8,
+       8,
+       12,
+       16,
+       16
+      ],
+      "quirk": "named for the Helldorado Days rodeo the city has held since the 1930s, north of the old Fremont Street casinos; the games start after sundown, and the right-field wall is a sixteen-foot bank of old neon signs behind glass",
+      "rule": "A ball that puts out a letter on the neon wall in right is a triple, and the letter stays dark until the next homestand."
+     }
     },
     {
      "city": "Chennai",
@@ -7846,7 +7904,65 @@
      "park": "modern ballpark",
      "note": "the word catamaran comes from Tamil; Madras until 1996",
      "added": "swap, December 2026",
-     "replaced": "Cebu Navigators"
+     "replaced": "Cebu Navigators",
+     "abbr": "CNI",
+     "logo": "chennai_catamarans.png",
+     "colors": [
+      "#0E6E8C",
+      "#E4572E",
+      "#FFF3DC",
+      "#0E6E8C"
+     ],
+     "ootp": {
+      "nation": 90,
+      "cityId": 46571
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Madurai",
+       "nick": "Jasmine Pickers"
+      },
+      {
+       "level": "AA",
+       "city": "Kanchipuram",
+       "nick": "Silk Weavers"
+      },
+      {
+       "level": "A",
+       "city": "Thanjavur",
+       "nick": "Dancing Dolls"
+      }
+     ],
+     "farmAbbr": [
+      "MDU",
+      "KPM",
+      "TJV"
+     ],
+     "firstPark": {
+      "park": "Kasimedu Ground",
+      "capacity": 42000,
+      "lines": [
+       325,
+       365,
+       388,
+       402,
+       384,
+       360,
+       322
+      ],
+      "walls": [
+       9,
+       9,
+       9,
+       9,
+       9,
+       9,
+       9
+      ],
+      "quirk": "beside the fishing harbour in the north of the city, where the log boats the club is named for come in at dawn; the breeze off the Bay of Bengal turns on by the third inning and blows in from center",
+      "rule": "When the evening sea breeze lifts the foul-line chalk, the umpire may call for the lines to be wetted from the harbour, and no pitch is thrown until they are."
+     }
     }
    ]
   },
