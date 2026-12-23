@@ -9411,7 +9411,65 @@
      "park": "modern ballpark",
      "note": "Jamaica's national bird",
      "added": "swap, December 2026",
-     "replaced": "Santiago de Cuba Avispas"
+     "replaced": "Santiago de Cuba Avispas",
+     "abbr": "KGN",
+     "logo": "kingston_doctorbirds.png",
+     "colors": [
+      "#0A7D55",
+      "#F2B71C",
+      "#15171A",
+      "#0A7D55"
+     ],
+     "ootp": {
+      "nation": 97,
+      "cityId": 38612
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Montego Bay",
+       "nick": "Snappers"
+      },
+      {
+       "level": "AA",
+       "city": "Mandeville",
+       "nick": "Pimentos"
+      },
+      {
+       "level": "A",
+       "city": "Port Antonio",
+       "nick": "Tallymen"
+      }
+     ],
+     "farmAbbr": [
+      "MBJ",
+      "MDV",
+      "POT"
+     ],
+     "firstPark": {
+      "park": "Cross Roads Ground",
+      "capacity": 33000,
+      "lines": [
+       332,
+       362,
+       382,
+       402,
+       386,
+       366,
+       336
+      ],
+      "walls": [
+       8,
+       8,
+       8,
+       12,
+       12,
+       8,
+       8
+      ],
+      "quirk": "at Cross Roads, between downtown and uptown, with the Blue Mountains filling the sky past center field; the sea breeze the city calls the Doctor comes up off the harbor every afternoon and blows out toward them, and the 12-foot fence in center and right-center is there to keep it honest",
+      "rule": "The sound system beside the bleachers goes quiet when the pitcher steps on the rubber. If it does not, the pitch is a strike when the home side is batting and a ball when it is not."
+     }
     },
     {
      "city": "Tunis",
@@ -9423,7 +9481,65 @@
      "park": "modern ballpark",
      "note": "Carthage lies beside the city; an old enemy for Rome",
      "added": "swap, December 2026",
-     "replaced": "Genoa Griffins"
+     "replaced": "Genoa Griffins",
+     "abbr": "TNS",
+     "logo": "tunis_carthaginians.png",
+     "colors": [
+      "#7B1E57",
+      "#D8A23A",
+      "#1D1A22",
+      "#7B1E57"
+     ],
+     "ootp": {
+      "nation": 198,
+      "cityId": 81629
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Sfax",
+       "nick": "Olive Pressers"
+      },
+      {
+       "level": "AA",
+       "city": "Kairouan",
+       "nick": "Makrouds"
+      },
+      {
+       "level": "A",
+       "city": "Bizerte",
+       "nick": "Sardines"
+      }
+     ],
+     "farmAbbr": [
+      "SFX",
+      "KRN",
+      "BZT"
+     ],
+     "firstPark": {
+      "park": "Stade du Lac",
+      "capacity": 34000,
+      "lines": [
+       330,
+       364,
+       390,
+       408,
+       390,
+       364,
+       330
+      ],
+      "walls": [
+       9,
+       9,
+       9,
+       9,
+       9,
+       9,
+       9
+      ],
+      "quirk": "on the shore of the Lake of Tunis, between the old city and the hills of Carthage, with flamingos on the shallow water past right field in winter; the outfield fence is one long even curve, like the round war harbor of the Carthaginians",
+      "rule": "If flamingos cross the outfield, the umpire holds play until the last one is past. A ball already in the air stays live."
+     }
     }
    ]
   },
