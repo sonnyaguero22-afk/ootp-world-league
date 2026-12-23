@@ -3779,6 +3779,36 @@
   "#0E5A3C",
   "#F0D48A"
  ],
+ "ws_2011.png": [
+  "#14213D",
+  "#C8102E",
+  "#0E5A3C",
+  "#F0D48A"
+ ],
+ "ws_2012.png": [
+  "#14213D",
+  "#C8102E",
+  "#0E5A3C",
+  "#F0D48A"
+ ],
+ "ws_2013.png": [
+  "#14213D",
+  "#C8102E",
+  "#0E5A3C",
+  "#F0D48A"
+ ],
+ "ws_2014.png": [
+  "#14213D",
+  "#C8102E",
+  "#0E5A3C",
+  "#F0D48A"
+ ],
+ "ws_2015.png": [
+  "#14213D",
+  "#C8102E",
+  "#0E5A3C",
+  "#F0D48A"
+ ],
  "oklahoma_city_comets_1974.png": [
   "#005DAA",
   "#89D1F4"
@@ -5959,6 +5989,36 @@
   "#F4B73B",
   "#4FB3BF"
  ],
+ "guadalajara_mariachis_2010.png": [
+  "#1E1E9E",
+  "#FFC001",
+  "#FFFFFF"
+ ],
+ "portland_beavers_2010.png": [
+  "#1F4D3A",
+  "#C9495B",
+  "#FFFFFF"
+ ],
+ "veracruz_jarochos_2010.png": [
+  "#C8202F",
+  "#12564D",
+  "#FFFFFF"
+ ],
+ "amarillo_armadillos_2010.png": [
+  "#F2C230",
+  "#6B3A1E",
+  "#FFFFFF"
+ ],
+ "denver_grizzlies_2010.png": [
+  "#23395B",
+  "#C8963E",
+  "#FFFFFF"
+ ],
+ "paramaribo_toucans.png": [
+  "#1D2B24",
+  "#F28C1E",
+  "#FFFFFF"
+ ],
  "classic_1996.png": [
   "#C8202F",
   "#0F7A45",
@@ -5970,6 +6030,240 @@
   "#BFE9F5",
   "#C3CCD6",
   "#C8102E"
+ ],
+ "yokohama_baystars_2010.png": [
+  "#560F73",
+  "#FFC001",
+  "#FFFFFF"
+ ],
+ "taipei_brothers_2010.png": [
+  "#1A347E",
+  "#32939C",
+  "#FFFFFF"
+ ],
+ "perth_heat_2010.png": [
+  "#E41E2D",
+  "#E6E6E6",
+  "#141416",
+  "#F7941D"
+ ],
+ "addis_ababa_walias_2010.png": [
+  "#078930",
+  "#FCDD09",
+  "#DA121A"
+ ],
+ "dhaka_rickshaws_2010.png": [
+  "#D81B60",
+  "#FFC72C",
+  "#141012",
+  "#FFFFFF"
+ ],
+ "baghdad_scribes.png": [
+  "#1F4E9E",
+  "#C98B4B",
+  "#FFFFFF"
+ ],
+ "rome_gladiators_2011.png": [
+  "#791730",
+  "#A1A9AD",
+  "#FFFFFF"
+ ],
+ "surabaya_sharks_2011.png": [
+  "#0B6E6E",
+  "#A7B1B7"
+ ],
+ "culiacan_tomateros_2011.png": [
+  "#C8231C",
+  "#2E7D32",
+  "#FFFFFF"
+ ],
+ "allstar_2011.png": [
+  "#4F6B3A",
+  "#C5242B",
+  "#1E7FB8",
+  "#F4B82E"
+ ],
+ "charlotte_knights_2012.png": [
+  "#00AFDB",
+  "#C4CDE4"
+ ],
+ "memphis_chicks_2012.png": [
+  "#14295C",
+  "#F7C52B"
+ ],
+ "charleston_palmettos_2012.png": [
+  "#243B78",
+  "#F08FA0"
+ ],
+ "oakland_acorns_2012.png": [
+  "#5E3B1F",
+  "#9DBF3B"
+ ],
+ "savannah_privateers_2012.png": [
+  "#5A1F1B",
+  "#8CC7C4",
+  "#FFFFFF"
+ ],
+ "sydney_blue_sox_2012.png": [
+  "#233F94",
+  "#D8C18D"
+ ],
+ "kaohsiung_whales_2012.png": [
+  "#0057B8",
+  "#00A3AD",
+  "#FFFFFF"
+ ],
+ "bucharest_haiduks_2012.png": [
+  "#8C2F1B",
+  "#E8D5A8",
+  "#FFFFFF"
+ ],
+ "ushuaia_fueguinos.png": [
+  "#15465F",
+  "#C8452B",
+  "#FFFFFF"
+ ],
+ "kampala_cranes.png": [
+  "#2B2320",
+  "#F0B41C",
+  "#FFFFFF"
+ ],
+ "allstar_2012.png": [
+  "#6FB7E6",
+  "#0E2C5C",
+  "#F2B93B",
+  "#FFFFFF"
+ ],
+ "washington_nationals_2013.png": [
+  "#AB0003",
+  "#11225B"
+ ],
+ "santo_domingo_tigres_2013.png": [
+  "#000000",
+  "#FFC001"
+ ],
+ "tampa_bay_rays_2013.png": [
+  "#092C5C",
+  "#8FBCE6"
+ ],
+ "chicago_whales_2013.png": [
+  "#12457A",
+  "#C8102E",
+  "#FFFFFF"
+ ],
+ "santiago_huasos_2013.png": [
+  "#A51E2D",
+  "#1F3A5F",
+  "#FFFFFF"
+ ],
+ "columbus_clippers_2013.png": [
+  "#14523B",
+  "#F4B92F",
+  "#FFFFFF"
+ ],
+ "melbourne_aces_2013.png": [
+  "#111111",
+  "#E6E6E6"
+ ],
+ "athens_olympians_2013.png": [
+  "#CC202A",
+  "#203468",
+  "#FFFFFF"
+ ],
+ "nagoya_shachi_2013.png": [
+  "#1F6F5C",
+  "#D9A520"
+ ],
+ "victoria_orcas.png": [
+  "#14202B",
+  "#2F9E9A",
+  "#FFFFFF"
+ ],
+ "bangalore_blasters.png": [
+  "#5A2A82",
+  "#F58A1F",
+  "#FFFFFF"
+ ],
+ "allstar_2013.png": [
+  "#C9252C",
+  "#F4B72F",
+  "#1D7A74",
+  "#FFFFFF"
+ ],
+ "seattle_mariners_2014.png": [
+  "#0C2C56",
+  "#005C5C"
+ ],
+ "barranquilla_caimanes_2014.png": [
+  "#008253",
+  "#FFFFFF",
+  "#F2B632"
+ ],
+ "manila_typhoons_2014.png": [
+  "#32939C",
+  "#1E1E9E",
+  "#F2B632"
+ ],
+ "porto_alegre_farrapos_2014.png": [
+  "#1D5C3A",
+  "#C8102E",
+  "#F2C230"
+ ],
+ "chengdu_pandas_2014.png": [
+  "#7DB942",
+  "#1F2421",
+  "#FFFFFF"
+ ],
+ "allstar_2014.png": [
+  "#1D4F9C",
+  "#F4B52E",
+  "#E9EEF4"
+ ],
+ "caracas_leones_2015.png": [
+  "#1A347E",
+  "#C8102E",
+  "#FFFFFF"
+ ],
+ "montreal_expos_2015.png": [
+  "#003087",
+  "#E4002B",
+  "#FFFFFF"
+ ],
+ "atlanta_braves_2015.png": [
+  "#002D59",
+  "#D0043C"
+ ],
+ "havana_almendares_alacranes_2015.png": [
+  "#1F4FA3",
+  "#E9B93A",
+  "#FFFFFF"
+ ],
+ "asuncion_guaranies_2015.png": [
+  "#A63A1E",
+  "#F2E6CF",
+  "#FFFFFF"
+ ],
+ "tel_aviv_sabras_2015.png": [
+  "#1F5FA8",
+  "#E8743B",
+  "#FFFFFF",
+  "#FFEA01"
+ ],
+ "copenhagen_vikings_2015.png": [
+  "#B5121B",
+  "#1B2A49",
+  "#FFFFFF"
+ ],
+ "matsuyama_mandarins_2015.png": [
+  "#F08300",
+  "#1E6B3A",
+  "#FFFFFF"
+ ],
+ "allstar_2015.png": [
+  "#D7352B",
+  "#E7BE82",
+  "#12324F",
+  "#FFFFFF"
  ],
  "classic_1904.png": [
   "#123A5E",
@@ -6150,247 +6444,5 @@
  "div_southeast_asia_1969.png": [
   "#4A2A6B",
   "#D4AF37"
- ],
- "guadalajara_mariachis_2010.png": [
-  "#1E1E9E",
-  "#FFC001",
-  "#FFFFFF"
- ],
- "portland_beavers_2010.png": [
-  "#1F4D3A",
-  "#C9495B",
-  "#FFFFFF"
- ],
- "veracruz_jarochos_2010.png": [
-  "#C8202F",
-  "#12564D",
-  "#FFFFFF"
- ],
- "amarillo_armadillos_2010.png": [
-  "#F2C230",
-  "#6B3A1E",
-  "#FFFFFF"
- ],
- "denver_grizzlies_2010.png": [
-  "#23395B",
-  "#C8963E",
-  "#FFFFFF"
- ],
- "paramaribo_toucans.png": [
-  "#1D2B24",
-  "#F28C1E",
-  "#FFFFFF"
- ],
- "yokohama_baystars_2010.png": [
-  "#560F73",
-  "#FFC001",
-  "#FFFFFF"
- ],
- "taipei_brothers_2010.png": [
-  "#1A347E",
-  "#32939C",
-  "#FFFFFF"
- ],
- "perth_heat_2010.png": [
-  "#E41E2D",
-  "#E6E6E6",
-  "#141416",
-  "#F7941D"
- ],
- "addis_ababa_walias_2010.png": [
-  "#078930",
-  "#FCDD09",
-  "#DA121A"
- ],
- "dhaka_rickshaws_2010.png": [
-  "#D81B60",
-  "#FFC72C",
-  "#141012",
-  "#FFFFFF"
- ],
- "baghdad_scribes.png": [
-  "#1F4E9E",
-  "#C98B4B",
-  "#FFFFFF"
- ],
- "rome_gladiators_2011.png": [
-  "#791730",
-  "#A1A9AD",
-  "#FFFFFF"
- ],
- "surabaya_sharks_2011.png": [
-  "#0B6E6E",
-  "#A7B1B7"
- ],
- "culiacan_tomateros_2011.png": [
-  "#C8231C",
-  "#2E7D32",
-  "#FFFFFF"
- ],
- "allstar_2011.png": [
-  "#4F6B3A",
-  "#C5242B",
-  "#1E7FB8",
-  "#F4B82E"
- ],
- "ws_2011.png": [
-  "#14213D",
-  "#C8102E",
-  "#0E5A3C",
-  "#F0D48A"
- ],
- "charlotte_knights_2012.png": [
-  "#00AFDB",
-  "#C4CDE4"
- ],
- "memphis_chicks_2012.png": [
-  "#14295C",
-  "#F7C52B"
- ],
- "charleston_palmettos_2012.png": [
-  "#243B78",
-  "#F08FA0"
- ],
- "oakland_acorns_2012.png": [
-  "#5E3B1F",
-  "#9DBF3B"
- ],
- "savannah_privateers_2012.png": [
-  "#5A1F1B",
-  "#8CC7C4",
-  "#FFFFFF"
- ],
- "sydney_blue_sox_2012.png": [
-  "#233F94",
-  "#D8C18D"
- ],
- "kaohsiung_whales_2012.png": [
-  "#0057B8",
-  "#00A3AD",
-  "#FFFFFF"
- ],
- "bucharest_haiduks_2012.png": [
-  "#8C2F1B",
-  "#E8D5A8",
-  "#FFFFFF"
- ],
- "ushuaia_fueguinos.png": [
-  "#15465F",
-  "#C8452B",
-  "#FFFFFF"
- ],
- "kampala_cranes.png": [
-  "#2B2320",
-  "#F0B41C",
-  "#FFFFFF"
- ],
- "allstar_2012.png": [
-  "#6FB7E6",
-  "#0E2C5C",
-  "#F2B93B",
-  "#FFFFFF"
- ],
- "ws_2012.png": [
-  "#14213D",
-  "#C8102E",
-  "#0E5A3C",
-  "#F0D48A"
- ],
- "melbourne_aces_2013.png": [
-  "#111111",
-  "#E6E6E6"
- ],
- "athens_olympians_2013.png": [
-  "#CC202A",
-  "#203468",
-  "#FFFFFF"
- ],
- "nagoya_shachi_2013.png": [
-  "#1F6F5C",
-  "#D9A520"
- ],
- "victoria_orcas.png": [
-  "#14202B",
-  "#2F9E9A",
-  "#FFFFFF"
- ],
- "bangalore_blasters.png": [
-  "#5A2A82",
-  "#F58A1F",
-  "#FFFFFF"
- ],
- "allstar_2013.png": [
-  "#C9252C",
-  "#F4B72F",
-  "#1D7A74",
-  "#FFFFFF"
- ],
- "ws_2013.png": [
-  "#14213D",
-  "#C8102E",
-  "#0E5A3C",
-  "#F0D48A"
- ],
- "washington_nationals_2013.png": [
-  "#AB0003",
-  "#11225B"
- ],
- "santo_domingo_tigres_2013.png": [
-  "#000000",
-  "#FFC001"
- ],
- "tampa_bay_rays_2013.png": [
-  "#092C5C",
-  "#8FBCE6"
- ],
- "chicago_whales_2013.png": [
-  "#12457A",
-  "#C8102E",
-  "#FFFFFF"
- ],
- "santiago_huasos_2013.png": [
-  "#A51E2D",
-  "#1F3A5F",
-  "#FFFFFF"
- ],
- "columbus_clippers_2013.png": [
-  "#14523B",
-  "#F4B92F",
-  "#FFFFFF"
- ],
- "seattle_mariners_2014.png": [
-  "#0C2C56",
-  "#005C5C"
- ],
- "barranquilla_caimanes_2014.png": [
-  "#008253",
-  "#FFFFFF",
-  "#F2B632"
- ],
- "manila_typhoons_2014.png": [
-  "#32939C",
-  "#1E1E9E",
-  "#F2B632"
- ],
- "porto_alegre_farrapos_2014.png": [
-  "#1D5C3A",
-  "#C8102E",
-  "#F2C230"
- ],
- "chengdu_pandas_2014.png": [
-  "#7DB942",
-  "#1F2421",
-  "#FFFFFF"
- ],
- "allstar_2014.png": [
-  "#1D4F9C",
-  "#F4B52E",
-  "#E9EEF4"
- ],
- "ws_2014.png": [
-  "#14213D",
-  "#C8102E",
-  "#0E5A3C",
-  "#F0D48A"
  ]
 }

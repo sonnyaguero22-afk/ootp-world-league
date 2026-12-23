@@ -573,6 +573,34 @@ module.exports = ({ SANS }) => {
         + p(KB, 'url(#ws14w)', 10, K) + bar(-52, 258, 604, 12, R) + manual(268, R, RL) + bar(-52, 334, 604, 12, GR) + manual(346, GR, GL)
         + words(K, halo(K, 24), 7) + words(K, halo(K, 22)) + words(Y, halo(Y, 4), 4) + words(C)
         + `<text x="250" y="503" font-family="${FN}" font-size="78" fill="url(#ws14y)" text-anchor="middle"${fit(210)}${halo(K, 10)}>2014</text>`; } };
+  // 2015: the announcer's megaphone, the lettering growing with the cone
+  out['ws_2015.png'] = { colors: ['#14213D', '#C8102E', '#0E5A3C', '#F0D48A'],
+    about: "Now batting, and speak up. Before loudspeakers, a ballpark's announcer had a megaphone and strong legs: Pat Pieper of the Chicago Cubs remembered running up and down the foul lines with one that weighed 14 pounds. The Polo Grounds in New York was the first major league park with a built-in public address system, on July 5, 1929. The 2015 logo brings the megaphone back, half in the Americas' red and half in the World's green, with the name getting louder as it goes. No club appears on it.",
+    svg: () => {
+      const n1 = v => (+v).toFixed(1);
+      const p = (d, fill, w = 0, stroke = 'none', extra = '') => `<path d="${d}" fill="${fill}" stroke="${stroke}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"${extra}/>`;
+      const ln = (d, c, w, extra = '') => p(d, 'none', w, c, extra);
+      const box = (x, y, w, h) => `<rect data-edge="" x="${x}" y="${y}" width="${w}" height="${h}" fill="none"/>`;
+      const clip = (id, d, inner) => `<clipPath id="${id}"><path d="${d}"/></clipPath><g clip-path="url(#${id})">${inner}</g>`;
+      const lin = (id, stops, dir = 'x1="0" y1="0" x2="0" y2="1"') => `<linearGradient id="${id}" ${dir}>${stops.map(([o, c]) => `<stop offset="${o}" stop-color="${c}"/>`).join('')}</linearGradient>`;
+      const halo = (c, w) => ` stroke="${c}" stroke-width="${w}" paint-order="stroke" stroke-linejoin="round"`;
+      const N = '#14213D', NL = '#33497A', R = '#C8102E', RD = '#8E0A20', RL = '#F07A8A', GR = '#0E5A3C', GD = '#083A26', GL = '#4DB585', K = '#0A1226', C = '#FFF8E6', CD = '#D8C79C', Y = '#E0A93A', YL = '#F9DB86', FN = 'Cooper Black';
+      // the cone lies along y = 0, from the mouthpiece at x = 0 to the bell at x = 520; h(x) is half its height
+      const h = x => 40 + x * .305, X1 = 520, H1 = h(X1);
+      const CONE = `M0,${-h(0)} L${X1},${n1(-H1)} C${X1 + 74},${n1(-H1)} ${X1 + 74},${n1(H1)} ${X1},${n1(H1)} L0,${h(0)} C-14,${h(0)} -14,${-h(0)} 0,${-h(0)} Z`;
+      const RIM = `M${X1 - 6},${n1(-H1 - 12)} C${X1 + 104},${n1(-H1 - 12)} ${X1 + 104},${n1(H1 + 12)} ${X1 - 6},${n1(H1 + 12)} L${X1 - 22},${n1(H1 - 2)} C${X1 + 60},${n1(H1 - 20)} ${X1 + 60},${n1(-H1 + 20)} ${X1 - 22},${n1(-H1 + 2)} Z`;
+      const MP = 'M4,-46 L-36,-62 C-52,-62 -52,62 -36,62 L4,46 C-8,30 -8,-30 4,-46 Z';
+      const TILT = 'translate(-30 330) rotate(-14)';
+      const YR = 'translate(196 486) rotate(0)';
+      const yr = (f, e = '', dy = 0) => `<g transform="${YR}"><text x="0" y="${dy}" font-family="${FN}" font-size="132" fill="${f}" text-anchor="middle" textLength="300" lengthAdjust="spacingAndGlyphs"${e}>2015</text></g>`;
+      const all = (c, w) => `<g transform="${TILT}">${[CONE, RIM, MP].map(d => p(d, c, w, c)).join('')}</g>` + yr(c, halo(c, w));
+      const put = (t, up, f, e = '', dy = 0) => [...t].map((ch, i) => { const [x0, x1] = SP[t][i], x = (x0 + x1) / 2, H = h(x), top = up ? -H * .86 : H * .1, bot = up ? -H * .1 : H * .86, k = (bot - top) / 74; return `<g transform="translate(${n1(x)} ${n1(bot + dy)}) skewY(${up ? -8 : 8})"><text font-family="${FN}" font-size="${n1(k * 100)}" fill="${f}" text-anchor="middle" textLength="${n1(x1 - x0)}" lengthAdjust="spacingAndGlyphs"${e}>${ch}</text></g>`; }).join('');
+      const SP = { WORLD: [[14, 118], [120, 208], [212, 312], [318, 404], [410, 524]], SERIES: [[18, 82], [88, 158], [164, 250], [256, 304], [310, 402], [410, 516]] };
+      const words = ['WORLD', 'SERIES'].map((t, i) => put(t, !i, K, halo(K, 16), 5) + put(t, !i, K, halo(K, 14)) + put(t, !i, C)).join('');
+      return `<defs>${lin('ws15r', [[0, RL], [.45, R], [1, RD]])}${lin('ws15g', [[0, GR], [.6, GR], [1, GD]])}${lin('ws15y', [[0, '#FFF4CC'], [.5, YL], [1, Y]])}</defs>` + box(-112, -78, 712, 600) + all(K, 50) + all(C, 34) + all(K, 14)
+        + `<g transform="${TILT}">` + p(CONE, R, 10, K) + clip('ws15c', CONE, p(`M-30,0 H640 V-260 H-30 Z`, 'url(#ws15r)') + p(`M-30,0 H640 V260 H-30 Z`, 'url(#ws15g)') + ln(`M10,${-h(10) + 14} L${X1},${n1(-H1 + 20)}`, RL, 9) + ln(`M10,${h(10) - 14} L${X1},${n1(H1 - 20)}`, GL, 7) + ln('M-20,0 H600', K, 9))
+        + p(CONE, 'none', 10, K) + p(MP, 'url(#ws15y)', 9, K) + p(RIM, 'url(#ws15y)', 9, K) + words + '</g>'
+        + yr(K, halo(K, 20), 8) + yr(K, halo(K, 16)) + yr('url(#ws15y)'); } };
 
   return out;
 };
