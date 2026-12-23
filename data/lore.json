@@ -1236,5 +1236,25 @@
  {"y":1988,"t":1,"c":"ice","n":2,"i":1,"from":1986,"text":"[T1] were fined, and the icebox was sold at auction to a supporter of another club."},
  {"y":1988,"t":567,"c":"trip","n":1,"i":0,"from":1987,"text":"The report from [s567] scouting trip praised a left-hander with a live arm. He was the barman at the hotel."},
  {"y":1988,"v":1988,"text":"The Classic opened in Busan with Manchester's committee in the stand. It had asked to sit near the exit. Mexico won it, and left the other two to their argument."}
+],
+"1989": [
+ {"y":1989,"r":"Yankees–Red Sox rivalry","p":"8-37","k":"dinner","i":3,"x":8,"text":"A new board at [t8] rang [t37] to make peace, four years on. It took three calls: the first two were taken for a joke."},
+ {"y":1989,"r":"Lake Erie rivalry","p":"10-40","k":"umpire","i":1,"x":10,"d":"09-17","text":"[T40] lost 11–10 on September 17 and asked for the game to be replayed. The league said no. They have asked again every spring."},
+ {"y":1989,"r":"Missouri rivalry","p":"5-21","k":"prank","i":17,"x":21,"d":"08-28","text":"[G21] brought a very large mirror to the August 28 game and turned it to face [g5]."},
+ {"y":1989,"r":"Beltway rivalry","p":"1-45","k":"mock","i":1,"x":45,"d":"04-01","text":"With the icebox affair of [y1986] still fresh, [g45] met [t1] on April 1 with a choir and a specially written verse. [T45] won 9–0."},
+ {"y":1989,"r":"Cascadia rivalry","p":"4-12","k":"prank","i":14,"x":4,"d":"06-22","text":"A telegram told [t12] that the June 22 game had been moved forward an hour. They warmed up in front of nobody."},
+ {"y":1989,"r":"Clásico venezolano","p":"16-46","k":"back","i":1,"x":16,"d":"06-19","text":"Travelling supporters were let back in on June 19. [G16] had printed tickets for all the games they had missed, and threw them in the air at once."},
+ {"y":1989,"r":"Superclásico de las Américas","p":"6-25","k":"show","i":8,"x":6,"d":"04-30","text":"[G25] let the silver mate be seen for one inning on April 30, under guard. [G6] got within two rows of it."},
+ {"y":1989,"r":"Der Klassiker","p":"75-88","k":"steal","i":5,"x":88,"d":"05-07","text":"[G88] came to the May 7 game with an empty crate and left with a full one. The beer table has not been seen in Munich since."},
+ {"y":1989,"r":"Derby del Sole","p":"78-86","k":"ultras","i":3,"x":86,"d":"08-17","text":"[G86] tried to take the [n78] banner off the rail on August 17. 17 people were hurt over eleven yards of cloth."},
+ {"y":1989,"r":"Korean rivalry","p":"69-90","k":"ban","i":0,"x":90,"len":2,"text":"After the fighting of August 28, [y1988], the league barred travelling supporters from this fixture for two seasons."},
+ {"y":1989,"r":"Peninsula rivalry","p":"57-90","k":"state-lost","i":2,"x":90,"d":"09-29","text":"Seoul won 5–0 on September 29 and had the score read out over the border loudspeakers for an hour. The North played marches until it stopped."},
+ {"y":1989,"r":"South African rivalry","p":"66-99","k":"prank","i":14,"x":66,"d":"06-04","text":"A telegram told [t99] that the June 4 game had been moved forward an hour. They warmed up in front of nobody."},
+ {"y":1989,"r":"Trans-Tasman rivalry","p":"73-83","k":"rout","i":2,"x":83,"d":"08-19","text":"[T83] won 15–3 on August 19. The losing supporters left in the sixth and braced for their tires. They found only a card on each car, with the score."},
+ {"y":1989,"r":"Clássico Rio–São Paulo","p":"25-419","k":"truce","i":1,"x":419,"text":"[G419] and [g25] agreed to stop. The terms ran to two lines, and both sides framed a copy."},
+ {"y":1989,"r":"Hanshin rivalry","p":"94-442","k":"ban","i":0,"x":94,"len":3,"text":"After the fighting of August 19, [y1988], the league barred travelling supporters from this fixture for three seasons."},
+ {"y":1989,"r":"China coast rivalry","p":"74-421","k":"prank","i":8,"x":74,"d":"07-27","text":"[G74] sent flowers to [s421] pitching staff before the July 27 game, with a card that said \"Get well soon.\" [T421] won 5–3."},
+ {"y":1989,"r":"Volcano rivalry","p":"44-513","k":"years","i":2,"x":513,"text":"75 years on from the Parrot, a plaque was put up. It says who was to blame. A second plaque, across the street, says it was the others."},
+ {"y":1989,"t":567,"c":"trip","n":2,"i":0,"from":1987,"text":"[S567] director paid the money back and kept his seat on the board."}
 ]
 }
