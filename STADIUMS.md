@@ -8,7 +8,7 @@ Enter each change in OOTP (the autopilot does it from `autopilot/offseason.json`
 
 Club legends go with the club: each park holds the club's Hall of Fame gallery and statues (`hof.js`), which move to a new park when it opens; `autopilot/offseason.json` lists them as `legends` on each new park. When naming a future park or part of one, a club legend already in its hall is a good name.
 
-Club kinds: 38 lifers, 110 traditional, 56 movers.
+Club kinds: 40 lifers, 110 traditional, 56 movers.
 
 | Season | Club | Change | Park | Capacity | Notes |
 |---|---|---|---|---|---|
@@ -1121,10 +1121,12 @@ Club kinds: 38 lifers, 110 traditional, 56 movers.
 | 1991 | Abidjan Lagunaires | Modernization | Stade de la Lagune | 34,100 | new seats, scoreboard and concourses |
 | 1991 | Amarillo Armadillos | Expansion | Palo Duro Field | 34,400 | a second deck over the grandstand |
 | 1991 | Bordeaux Vignerons | Expansion | Parc Lescure | 32,700 | an expanded upper deck |
+| 1991 | Budapest Hussars | New ballpark | Népligeti Stadion | 34,000 | the park the club joined the league with |
 | 1991 | Glasgow Thistles | Modernization | Clydeside Park | 34,800 | new seats, scoreboard and concourses |
 | 1991 | Kuala Lumpur Harimau | Renovation | Ampang Stadium | 35,100 | rebuilt in place, same name |
 | 1991 | Los Angeles Dodgers | New ballpark | Cornfield Park | 42,900 | modern ballpark: a new home |
 | 1991 | Newark Peppers | Modernization | Newark Meadows Stadium | 43,200 | new seats, scoreboard and concourses |
+| 1991 | Ottawa Lynx | New ballpark | LeBreton Flats Park | 32,000 | the park the club joined the league with |
 | 1991 | Peking Phoenix | Modernization | Capital Stadium | 48,000 | new seats, scoreboard and concourses |
 | 1991 | Valencia Navegantes | Renovation | Estadio del Cabriales | 35,700 | rebuilt in place, same name |
 | 1991 | Wellington Gales | Renovation | Kilbirnie Park | 40,700 | rebuilt in place, same name |

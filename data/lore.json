@@ -1271,5 +1271,22 @@
  {"y":1990,"r":"Hanshin rivalry","p":"94-442","k":"sneak","i":0,"x":442,"d":"07-02","text":"Travelling supporters were still barred. On July 2 about forty of [g442] got into Sakuranomiya Kyujo as a wedding party, bride included, and took their coats off in the fourth."},
  {"y":1990,"r":"Volcano rivalry","p":"44-513","k":"prank","i":12,"x":513,"d":"05-09","text":"Every seat in the visitors' section at Estadio de la Condesa had a parking ticket on it on May 9. They were quite convincing, and eleven were paid."},
  {"y":1990,"t":721,"c":"tickets","n":0,"i":1,"from":1990,"text":"The best seats for [s721] postseason games were on sale at a cigar shop, at five times the price, a day before they were on sale at Stadion Wonokromo."}
+],
+"1991": [
+ {"y":1991,"r":"Yankees–Red Sox rivalry","p":"8-37","k":"ban","i":0,"x":8,"len":4,"text":"After the fighting of May 22, [y1990], the league barred travelling supporters from this fixture for four seasons."},
+ {"y":1991,"r":"Florida rivalry","p":"32-35","k":"clash","i":3,"x":35,"d":"05-16","text":"A row in the May 16 crowd spread from one section to six. Three people were hurt. Each side said the other had started it, and both published a diagram."},
+ {"y":1991,"r":"El Clásico","p":"52-93","k":"rout","i":0,"x":93,"d":"09-19","text":"[T93] won 13–1 on September 19. By morning the score was painted on a wall in Barcelona. It has been painted over many times and always comes back."},
+ {"y":1991,"r":"Habsburg rivalry","p":"80-96","k":"dinner","i":2,"x":80,"d":"08-13","text":"The two boards exchanged gifts on August 13, 62 years on from their quarrel. [T80] gave a clock. It was wrong."},
+ {"y":1991,"r":"Kantō–Kansai rivalry","p":"70-94","k":"show","i":1,"x":70,"text":"The lucky raccoon spent the season on tour in Tokyo: a bar window, a barber's, and the front row of a wedding photograph."},
+ {"y":1991,"r":"Korean rivalry","p":"69-90","k":"back","i":0,"x":69,"d":"07-10","text":"The ban on travelling supporters ended. Several hundred of [g69] went to the July 10 game and were walked to their seats by police. Nothing happened, which the papers reported at length."},
+ {"y":1991,"r":"Peninsula rivalry","p":"57-90","k":"state-won","i":4,"x":57,"d":"09-30","text":"Pyongyang won 3–2 on September 30. The Cheering Corps sang for another two hours. Nobody told them to stop."},
+ {"y":1991,"r":"Jollof derby","p":"67-95","k":"sneak","i":0,"x":67,"d":"07-01","text":"Travelling supporters were still barred. On July 1 about forty of [g67] got into Yaba Ground as a wedding party, bride included, and took their coats off in the fourth."},
+ {"y":1991,"r":"South African rivalry","p":"66-99","k":"home","i":1,"x":99,"d":"09-17","text":"[G99] got the miner's lamp back on September 17, 61 years after losing it. They have not said how, and [g66] would rather not."},
+ {"y":1991,"r":"Emirates derby","p":"71-82","k":"ban","i":1,"x":82,"len":2,"text":"After the fighting of March 28, [y1990], both clubs stopped selling tickets to anyone with an address in the other's city. It was to last two seasons."},
+ {"y":1991,"r":"Trans-Tasman rivalry","p":"73-83","k":"broken","i":1,"x":73,"d":"04-02","text":"The truce lasted 19 years. A banner over [g73] ended it on April 2. Both clubs agreed not to repeat what it said."},
+ {"y":1991,"r":"Aegean rivalry","p":"58-420","k":"rout","i":2,"x":58,"d":"04-02","text":"[T58] won 10–0 on April 2. The losing supporters left in the sixth and braced for their tires. They found only a card on each car, with the score."},
+ {"y":1991,"r":"Hanshin rivalry","p":"94-442","k":"sneak","i":2,"x":442,"d":"10-07","text":"Still barred from Sakuranomiya Kyujo, [g442] rented every window of the building across the street for the October 7 game and sang from there. [T94] won 6–5."},
+ {"y":1991,"r":"Volcano rivalry","p":"44-513","k":"board","i":7,"x":513,"d":"09-22","text":"[T513] raised the price of the visitors' tickets for the September 22 game to five times the usual. [T44] sent one supporter, with a very loud voice."},
+ {"y":1991,"t":721,"c":"tickets","n":1,"i":1,"from":1990,"text":"The touts told the inquiry they had bought from somebody at [t721] \"with a key and a nice coat\"."}
 ]
 }
