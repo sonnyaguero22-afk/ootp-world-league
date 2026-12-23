@@ -7099,6 +7099,38 @@
   "#EF3340",
   "#FFFFFF"
  ],
+ "wbc_irl_2016.png": [
+  "#169B62",
+  "#FFFFFF",
+  "#FF883E"
+ ],
+ "wbc_can_2016.png": [
+  "#D52B1E",
+  "#FFFFFF",
+  "#17181C"
+ ],
+ "wbc_cub_2016.png": [
+  "#002A8F",
+  "#FFFFFF",
+  "#CB1515"
+ ],
+ "wbc_egy_2016.png": [
+  "#CE1126",
+  "#FFFFFF",
+  "#17130F",
+  "#D9A32B"
+ ],
+ "wbc_idn_2016.png": [
+  "#CE1126",
+  "#FFFFFF",
+  "#E2AC2E",
+  "#1A1412"
+ ],
+ "wbc_sui_2016.png": [
+  "#DA291C",
+  "#FFFFFF",
+  "#A9B4BF"
+ ],
  "wbc_ven_2006.png": [
   "#FFCC00",
   "#00247D",
@@ -7138,6 +7170,44 @@
   "#FFFFFF",
   "#F6B40E",
   "#1D3557"
+ ],
+ "wbc_usa_2020.png": [
+  "#0A2A66",
+  "#C8102E",
+  "#FFFFFF"
+ ],
+ "wbc_nca_2020.png": [
+  "#0067C6",
+  "#FFFFFF",
+  "#E9B44C"
+ ],
+ "wbc_aru_2020.png": [
+  "#418FDE",
+  "#FFD100",
+  "#EF3340",
+  "#FFFFFF"
+ ],
+ "wbc_esp_2020.png": [
+  "#AA151B",
+  "#F1BF00",
+  "#FFFFFF"
+ ],
+ "wbc_ger_2020.png": [
+  "#1A1A1A",
+  "#DD0000",
+  "#FFCC00"
+ ],
+ "wbc_ken_2020.png": [
+  "#141414",
+  "#FFFFFF",
+  "#BB0A1E",
+  "#006B3F"
+ ],
+ "wbc_gha_2020.png": [
+  "#CE1126",
+  "#FCD116",
+  "#006B3F",
+  "#111111"
  ],
  "classic_1904.png": [
   "#123A5E",
@@ -7318,43 +7388,5 @@
  "div_southeast_asia_1969.png": [
   "#4A2A6B",
   "#D4AF37"
- ],
- "wbc_usa_2020.png": [
-  "#0A2A66",
-  "#C8102E",
-  "#FFFFFF"
- ],
- "wbc_nca_2020.png": [
-  "#0067C6",
-  "#FFFFFF",
-  "#E9B44C"
- ],
- "wbc_aru_2020.png": [
-  "#418FDE",
-  "#FFD100",
-  "#EF3340",
-  "#FFFFFF"
- ],
- "wbc_esp_2020.png": [
-  "#AA151B",
-  "#F1BF00",
-  "#FFFFFF"
- ],
- "wbc_ger_2020.png": [
-  "#1A1A1A",
-  "#DD0000",
-  "#FFCC00"
- ],
- "wbc_ken_2020.png": [
-  "#141414",
-  "#FFFFFF",
-  "#BB0A1E",
-  "#006B3F"
- ],
- "wbc_gha_2020.png": [
-  "#CE1126",
-  "#FCD116",
-  "#006B3F",
-  "#111111"
  ]
 }
