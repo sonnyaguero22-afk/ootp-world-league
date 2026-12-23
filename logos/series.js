@@ -329,6 +329,40 @@ module.exports = ({ SANS }) => {
         + word('World', 'ws06a', 372, 118) + word('Series', 'ws06b', 386, 118)
         + p(STRAP, N, 10, K) + ln('M136,562 Q272,596 410,562 M146,628 Q272,664 404,628', NL, 6)
         + yr(K, h(K, 20), 3, 5) + yr(K, h(K, 20)) + yr(YD, '', 3, 4) + yr('url(#ws06y)').replace('url(#ws06y)', YL); } };
+  // 2007: a ballpark from straight above, one half of the outfield in each color
+  out['ws_2007.png'] = { colors: [N, R, G, S],
+    about: "The 2007 logo looks down on the ballpark from straight above on a full night: every seat taken, the lights on, and the name of the series mown across the outfield. The line up the middle, from home plate over second base to the deepest part of center field, is where the two leagues meet, with the Americas' red on one side and the World's green on the other. The infield is the same in every ballpark, 90 feet from base to base. The outfield never was, and each park bends its fence to suit itself, so this one belongs to no city in particular. No club appears on it.",
+    svg: () => { const n = v => (+v).toFixed(1), K = '#0A1226', RL = '#E04358', RD = '#970D24', RH = '#F9A3AC', GL = '#1F7D53', GD = '#07402A', GH = '#83CFA8', C = '#FFF8E6', Y = '#E0A93A', YL = '#F9DB86', YH = '#FFF4CC', YD = '#93600F', NL = '#33497A', NH = '#8FA3CC', D = '#C98A4B', DL = '#E3AE72', DD = '#8E5626', FN = 'Franklin Gothic Heavy, Impact, sans-serif';
+      const p = (d, f, w = 0, s = 'none', e = '') => `<path d="${d}" fill="${f}" stroke="${s}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"${e}/>`, ln = (d, c, w, e = '') => p(d, 'none', w, c, e), h = (c, w) => ` stroke="${c}" stroke-width="${w}" paint-order="stroke" stroke-linejoin="round"`;
+      const HX = 250, HY = 540, at = (deg, r) => [HX + r * Math.sin(deg * Math.PI / 180), HY - r * Math.cos(deg * Math.PI / 180)], q = a => a.map(n).join(',');
+      const fence = a => 408 + 92 * Math.pow(Math.cos(a * Math.PI / 90), 1);
+      const pts = Array.from({ length: 37 }, (_, i) => -45 + i * 2.5);
+      const FAN = `M${HX},${HY} L` + pts.map(a => q(at(a, fence(a)))).join(' L') + ' Z', SKIRT = `M${HX},${HY + 14} L` + pts.map(a => q(at(a, fence(a)))).join(' L') + ' Z';
+      // a row of seats o units outside the wall: along the outfield, down both lines and round behind the plate
+      const row = o => { const c = o * Math.SQRT1_2, a = at(-45, 408), b = at(45, 408); return 'M' + pts.map(d => q(at(d, fence(d) + o))).join(' L') + ` M${n(a[0] - c)},${n(a[1] + c)} L${n(HX - c)},${n(HY + 14 + c)} A${o},${o} 0 0 0 ${n(HX + c)},${n(HY + 14 + c)} L${n(b[0] + c)},${n(b[1] + c)}`; };
+      const rows = [[53, C], [39, RH], [25, C]];
+      const tower = (a, r) => { const [x, y] = at(a, r); return [x, y, a]; }, TW = [tower(-24, 594), tower(24, 594), tower(-51, 488), tower(51, 488)];
+      const lamp = ([x, y, a]) => `<g transform="translate(${n(x)} ${n(y)}) rotate(${a})">`, BANK = 'M-54,-28 H54 V22 H-54 Z';
+      const sil = (c, w) => ln(SKIRT, c, 128 + w) + TW.map(t => lamp(t) + p(BANK, c, w, c) + '</g>').join('');
+      const arc = (r, a = 45) => `M${q(at(-a, r))} A${r},${r} 0 0 1 ${q(at(a, r))}`;
+      const half = (id, x, m, l, k) => `<g clip-path="url(#${id})">` + p(`M${x},-60 h400 V640 h-400 Z`, m) + [0, 1, 2, 3, 4, 5, 6, 7].map(i => ln(arc(276 + i * 34, 60), i % 2 ? l : m, 34)).join('') + '</g>';
+      const word = (t, id, w, s, c) => { const T = (f, e = '', dx = 0, dy = 0) => `<g transform="translate(${dx} ${dy})"><text font-family="${FN}" font-size="${s}" fill="${f}" text-anchor="middle"${e}><textPath href="#${id}" startOffset="50%" textLength="${w}" lengthAdjust="spacingAndGlyphs">${t}</textPath></text></g>`; return T(K, h(K, 20), 0, 7) + T(K, h(K, 20)) + T(C); };
+      const yr = (f, e = '', dx = 0, dy = 0) => `<text x="${250 + dx}" y="${452 + dy}" font-family="${FN}" font-size="112" fill="${f}" text-anchor="middle" textLength="212" lengthAdjust="spacingAndGlyphs"${e}>2007</text>`;
+      const base = (x, y) => p(`M${x},${y - 15} l15,15 l-15,15 l-15,-15 Z`, C, 6, K);
+      return `<defs><clipPath id="ws07f"><path d="${FAN}"/></clipPath><clipPath id="ws07l"><path d="M-200,-60 H250 V640 H-200 Z"/></clipPath><clipPath id="ws07r"><path d="M250,-60 H700 V640 H250 Z"/></clipPath><path id="ws07a" d="${arc(372, 50)}"/><path id="ws07b" d="${arc(263, 60)}"/><linearGradient id="ws07y" x1="0" y1="0" x2="0" y2="1"><stop offset=".2" stop-color="${YH}"/><stop offset=".6" stop-color="${YL}"/><stop offset=".95" stop-color="${Y}"/></linearGradient></defs>`
+        + `<rect data-edge="" x="-204" y="-94" width="908" height="746" fill="none"/>` + sil(K, 48) + sil(C, 32) + sil(K, 14)
+        // the lights
+        + TW.map(t => lamp(t) + p(BANK, N, 8, K) + [0, 1].map(j => [0, 1, 2, 3].map(i => `<circle cx="${-37 + i * 24.6}" cy="${-13 + j * 21}" r="9" fill="${YH}" stroke="${Y}" stroke-width="3.5"/>`).join('')).join('') + '</g>').join('')
+        // the stands, packed: rings of seats
+        + ln(SKIRT, N, 128) + [[118, NL], [98, N], [88, NL], [70, N], [60, NL], [42, N], [32, NL]].map(([w, c]) => ln(SKIRT, c, w)).join('') + rows.map(([o, c]) => ln(row(o), c, 10, ' stroke-dasharray=".1 15.5"')).join('')
+        // the field
+        + p(FAN, G, 14, K) + `<g clip-path="url(#ws07f)">` + half('ws07l', -150, R, RL, RD) + half('ws07r', 250, G, GL, GD) + ln(FAN, D, 34) + ln(FAN, DL, 6)
+        + ln('M250,540 V0', C, 5) + p(`M${HX},${HY} L${q(at(-50, 236))} A236,236 0 0 1 ${q(at(50, 236))} Z`, D, 7, K) + ln(arc(226), DL, 5) + '</g>'
+        + p('M250,516 L142,408 L250,300 V516 Z', R, 6, K) + p('M250,516 L358,408 L250,300 V516 Z', G, 6, K) + ln(`M${HX},${HY} L${q(at(-45, 392))} M${HX},${HY} L${q(at(45, 392))}`, C, 6)
+        + word('WORLD', 'ws07a', 470, 108) + word('SERIES', 'ws07b', 372, 92)
+        + base(124, 412) + base(376, 412)
+        + yr(K, h(K, 26), 3, 6) + yr(K, h(K, 26)) + yr(YD, '', 3, 5) + yr('url(#ws07y)')
+        + p('M233,524 H267 V541 L250,558 L233,541 Z', C, 7, K); } };
   return out;
 };
 Object.assign(module.exports, { KEEP, wsFile });
