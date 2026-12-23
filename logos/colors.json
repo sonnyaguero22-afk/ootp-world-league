@@ -4195,6 +4195,19 @@
   "#00247D",
   "#CF142B"
  ],
+ "wbc_sui_1988.png": [
+  "#DA291C",
+  "#FFFFFF"
+ ],
+ "wbc_sin_1988.png": [
+  "#ED2939",
+  "#FFFFFF"
+ ],
+ "wbc_ken_1988.png": [
+  "#BB0000",
+  "#006600",
+  "#111111"
+ ],
  "copenhagen_vikings_1980.png": [
   "#B5121B",
   "#1B2A49"
@@ -5111,6 +5124,130 @@
   "#23407F",
   "#F2B33D"
  ],
+ "tokyo_swallos_1994.png": [
+  "#CC202A",
+  "#203468"
+ ],
+ "spporo_fighters_1994.png": [
+  "#0071BC",
+  "#EE9C21"
+ ],
+ "seoul_heroes_1994.png": [
+  "#EF4923",
+  "#5C0E67"
+ ],
+ "phoenix_firebirds_1994.png": [
+  "#B33A1E",
+  "#F0B323"
+ ],
+ "guatemala_city_quetzales_1994.png": [
+  "#00704A",
+  "#C8102E"
+ ],
+ "san_josé_cafetaleros_1994.png": [
+  "#4B2A1C",
+  "#D9343B"
+ ],
+ "leopoldville_leopards_1994.png": [
+  "#007A5E",
+  "#F7D618"
+ ],
+ "nashville_sounds_alt_1994.png": [
+  "#DD052B",
+  "#19235F"
+ ],
+ "singapore_merlions_alt_1994.png": [
+  "#560F73",
+  "#111111",
+  "#F2B632",
+  "#FFFFFF"
+ ],
+ "porto_dragões_alt_1994.png": [
+  "#32939C",
+  "#000000"
+ ],
+ "allstar_1994.png": [
+  "#F47B20",
+  "#1C4E9C",
+  "#C8202F",
+  "#FFF3D6"
+ ],
+ "ger_royals_1995.png": [
+  "#00685E",
+  "#FDB515"
+ ],
+ "mexico_city_diablos_rojos_1995.png": [
+  "#9B0101",
+  "#111111"
+ ],
+ "charleston_palmettos_1995.png": [
+  "#243B78",
+  "#F08FA0"
+ ],
+ "merida_henequeneros_1995.png": [
+  "#A8402E",
+  "#E8D5A3"
+ ],
+ "valencia_navegantes_1995.png": [
+  "#004C6D",
+  "#F2B134"
+ ],
+ "guayaquil_astilleros.png": [
+  "#1F9CC9",
+  "#8A4B22",
+  "#FFFFFF"
+ ],
+ "warsaw_sirens.png": [
+  "#9E1B4B",
+  "#D9C27A",
+  "#FFFFFF"
+ ],
+ "allstar_1995.png": [
+  "#A8703A",
+  "#4F7A35",
+  "#2F78B8"
+ ],
+ "tampa_bay_rays_alt_1995.png": [
+  "#092C5C",
+  "#8FBCE6"
+ ],
+ "richmond_flying_squirrels_alt_1995.png": [
+  "#D31245",
+  "#BABCBE"
+ ],
+ "sydney_blue_sox_1995.png": [
+  "#233F94",
+  "#D8C18D"
+ ],
+ "porto_dragões_1995.png": [
+  "#32939C",
+  "#000000"
+ ],
+ "london_ravens_1995.png": [
+  "#111111",
+  "#C8102E",
+  "#FFFFFF"
+ ],
+ "hagatna_coconut_crabs_1995.png": [
+  "#E8622A",
+  "#34307E",
+  "#FFFFFF"
+ ],
+ "raleigh_oaks_alt_1995.png": [
+  "#1F4D2B",
+  "#C9A227",
+  "#FFFFFF"
+ ],
+ "madrid_blancos_alt_1995.png": [
+  "#FFFFFF",
+  "#3D1F7A"
+ ],
+ "casablanca_atlas_alt_1995.png": [
+  "#C1272D",
+  "#006233",
+  "#F7EBD0",
+  "#E0A33A"
+ ],
  "classic_1904.png": [
   "#123A5E",
   "#D9A441"
@@ -5290,129 +5427,5 @@
  "div_southeast_asia_1969.png": [
   "#4A2A6B",
   "#D4AF37"
- ],
- "tokyo_swallos_1994.png": [
-  "#CC202A",
-  "#203468"
- ],
- "spporo_fighters_1994.png": [
-  "#0071BC",
-  "#EE9C21"
- ],
- "seoul_heroes_1994.png": [
-  "#EF4923",
-  "#5C0E67"
- ],
- "phoenix_firebirds_1994.png": [
-  "#B33A1E",
-  "#F0B323"
- ],
- "guatemala_city_quetzales_1994.png": [
-  "#00704A",
-  "#C8102E"
- ],
- "san_josé_cafetaleros_1994.png": [
-  "#4B2A1C",
-  "#D9343B"
- ],
- "leopoldville_leopards_1994.png": [
-  "#007A5E",
-  "#F7D618"
- ],
- "nashville_sounds_alt_1994.png": [
-  "#DD052B",
-  "#19235F"
- ],
- "singapore_merlions_alt_1994.png": [
-  "#560F73",
-  "#111111",
-  "#F2B632",
-  "#FFFFFF"
- ],
- "porto_dragões_alt_1994.png": [
-  "#32939C",
-  "#000000"
- ],
- "allstar_1994.png": [
-  "#F47B20",
-  "#1C4E9C",
-  "#C8202F",
-  "#FFF3D6"
- ],
- "ger_royals_1995.png": [
-  "#00685E",
-  "#FDB515"
- ],
- "mexico_city_diablos_rojos_1995.png": [
-  "#9B0101",
-  "#111111"
- ],
- "charleston_palmettos_1995.png": [
-  "#243B78",
-  "#F08FA0"
- ],
- "merida_henequeneros_1995.png": [
-  "#A8402E",
-  "#E8D5A3"
- ],
- "valencia_navegantes_1995.png": [
-  "#004C6D",
-  "#F2B134"
- ],
- "guayaquil_astilleros.png": [
-  "#1F9CC9",
-  "#8A4B22",
-  "#FFFFFF"
- ],
- "warsaw_sirens.png": [
-  "#9E1B4B",
-  "#D9C27A",
-  "#FFFFFF"
- ],
- "allstar_1995.png": [
-  "#A8703A",
-  "#4F7A35",
-  "#2F78B8"
- ],
- "tampa_bay_rays_alt_1995.png": [
-  "#092C5C",
-  "#8FBCE6"
- ],
- "richmond_flying_squirrels_alt_1995.png": [
-  "#D31245",
-  "#BABCBE"
- ],
- "sydney_blue_sox_1995.png": [
-  "#233F94",
-  "#D8C18D"
- ],
- "porto_dragões_1995.png": [
-  "#32939C",
-  "#000000"
- ],
- "london_ravens_1995.png": [
-  "#111111",
-  "#C8102E",
-  "#FFFFFF"
- ],
- "hagatna_coconut_crabs_1995.png": [
-  "#E8622A",
-  "#34307E",
-  "#FFFFFF"
- ],
- "raleigh_oaks_alt_1995.png": [
-  "#1F4D2B",
-  "#C9A227",
-  "#FFFFFF"
- ],
- "madrid_blancos_alt_1995.png": [
-  "#FFFFFF",
-  "#3D1F7A"
- ],
- "casablanca_atlas_alt_1995.png": [
-  "#C1272D",
-  "#006233",
-  "#F7EBD0",
-  "#E0A33A"
  ]
 }
