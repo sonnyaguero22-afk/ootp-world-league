@@ -3743,6 +3743,24 @@
   "#0E5A3C",
   "#F0D48A"
  ],
+ "ws_2005.png": [
+  "#14213D",
+  "#C8102E",
+  "#0E5A3C",
+  "#F0D48A"
+ ],
+ "ws_2006.png": [
+  "#14213D",
+  "#C8102E",
+  "#0E5A3C",
+  "#F0D48A"
+ ],
+ "ws_2007.png": [
+  "#14213D",
+  "#C8102E",
+  "#0E5A3C",
+  "#F0D48A"
+ ],
  "oklahoma_city_comets_1974.png": [
   "#005DAA",
   "#89D1F4"
@@ -5676,6 +5694,18 @@
   "#2C8C94",
   "#F6E7C4"
  ],
+ "panama_city_canaleros_2005.png": [
+  "#008253",
+  "#F2B632"
+ ],
+ "monterrey_sultanes_2005.png": [
+  "#155918",
+  "#FFC001"
+ ],
+ "tokyo_swallos_2005.png": [
+  "#CC202A",
+  "#203468"
+ ],
  "vienna_emperors_2005.png": [
   "#203468",
   "#FFE300"
@@ -5687,6 +5717,108 @@
  "willemstad_flamingos_2005.png": [
   "#EE6C8A",
   "#0B7A8C",
+  "#FFFFFF"
+ ],
+ "la_paz_alturas.png": [
+  "#B5176E",
+  "#1C3D5A",
+  "#FFFFFF"
+ ],
+ "phnom_penh_nagas.png": [
+  "#233A7C",
+  "#E3A72F",
+  "#FFFFFF"
+ ],
+ "allstar_2005.png": [
+  "#B9C4CE",
+  "#E0B04A",
+  "#A3182D",
+  "#FFFFFF"
+ ],
+ "wellington_gales_2006.png": [
+  "#1E3A5F",
+  "#9FB4C7"
+ ],
+ "hiroshima_carp_2006.png": [
+  "#C8102E",
+  "#1A1A1A",
+  "#FFFFFF"
+ ],
+ "hagatna_coconut_crabs_2006.png": [
+  "#E8622A",
+  "#34307E",
+  "#FFFFFF"
+ ],
+ "são_paulo_jaguares_2006.png": [
+  "#B50514",
+  "#000000"
+ ],
+ "munich_monks_2006.png": [
+  "#111111",
+  "#FFEA01"
+ ],
+ "chihuahua_revolucionarios_2006.png": [
+  "#4F5A2A",
+  "#B3261E"
+ ],
+ "paris_gargoyles_2006.png": [
+  "#4B5563",
+  "#6FA58B",
+  "#FFFFFF"
+ ],
+ "allstar_2006.png": [
+  "#F2A0AE",
+  "#C8102E",
+  "#14213D",
+  "#FFFFFF"
+ ],
+ "omaha_storm_chasers_2007.png": [
+  "#85714D",
+  "#002D72",
+  "#FFFFFF"
+ ],
+ "mexico_city_diablos_rojos_2007.png": [
+  "#9B0101",
+  "#111111",
+  "#FFFFFF"
+ ],
+ "toledo_mud_hens_2007.png": [
+  "#31424F",
+  "#7FD1C4",
+  "#FFFFFF"
+ ],
+ "el_paso_chihuahuas.png": [
+  "#C2512F",
+  "#2B4A57",
+  "#FFFFFF"
+ ],
+ "dar_es_salaam_dhows.png": [
+  "#0E7C86",
+  "#E8B04A",
+  "#FFFFFF"
+ ],
+ "allstar_2007.png": [
+  "#0B7A45",
+  "#E0922F",
+  "#D9382E",
+  "#FFFFFF"
+ ],
+ "pyongyang_supreme_leaders_2007.png": [
+  "#560F73",
+  "#FFEA01"
+ ],
+ "saigon_rivermen_2007.png": [
+  "#9C2230",
+  "#58B5A0"
+ ],
+ "halifax_bluenoses_2007.png": [
+  "#0E6377",
+  "#F3DDA3",
+  "#FFFFFF"
+ ],
+ "colombo_cobras_2007.png": [
+  "#5E7A1F",
+  "#F2B632",
   "#FFFFFF"
  ],
  "classic_1904.png": [
@@ -5868,119 +6000,5 @@
  "div_southeast_asia_1969.png": [
   "#4A2A6B",
   "#D4AF37"
- ],
- "panama_city_canaleros_2005.png": [
-  "#008253",
-  "#F2B632"
- ],
- "monterrey_sultanes_2005.png": [
-  "#155918",
-  "#FFC001"
- ],
- "tokyo_swallos_2005.png": [
-  "#CC202A",
-  "#203468"
- ],
- "la_paz_alturas.png": [
-  "#B5176E",
-  "#1C3D5A",
-  "#FFFFFF"
- ],
- "phnom_penh_nagas.png": [
-  "#233A7C",
-  "#E3A72F",
-  "#FFFFFF"
- ],
- "allstar_2005.png": [
-  "#B9C4CE",
-  "#E0B04A",
-  "#A3182D",
-  "#FFFFFF"
- ],
- "ws_2005.png": [
-  "#14213D",
-  "#C8102E",
-  "#0E5A3C",
-  "#F0D48A"
- ],
- "são_paulo_jaguares_2006.png": [
-  "#B50514",
-  "#000000"
- ],
- "munich_monks_2006.png": [
-  "#111111",
-  "#FFEA01"
- ],
- "chihuahua_revolucionarios_2006.png": [
-  "#4F5A2A",
-  "#B3261E"
- ],
- "paris_gargoyles_2006.png": [
-  "#4B5563",
-  "#6FA58B",
-  "#FFFFFF"
- ],
- "allstar_2006.png": [
-  "#F2A0AE",
-  "#C8102E",
-  "#14213D",
-  "#FFFFFF"
- ],
- "ws_2006.png": [
-  "#14213D",
-  "#C8102E",
-  "#0E5A3C",
-  "#F0D48A"
- ],
- "wellington_gales_2006.png": [
-  "#1E3A5F",
-  "#9FB4C7"
- ],
- "hiroshima_carp_2006.png": [
-  "#C8102E",
-  "#1A1A1A",
-  "#FFFFFF"
- ],
- "hagatna_coconut_crabs_2006.png": [
-  "#E8622A",
-  "#34307E",
-  "#FFFFFF"
- ],
- "omaha_storm_chasers_2007.png": [
-  "#85714D",
-  "#002D72",
-  "#FFFFFF"
- ],
- "mexico_city_diablos_rojos_2007.png": [
-  "#9B0101",
-  "#111111",
-  "#FFFFFF"
- ],
- "toledo_mud_hens_2007.png": [
-  "#31424F",
-  "#7FD1C4",
-  "#FFFFFF"
- ],
- "el_paso_chihuahuas.png": [
-  "#C2512F",
-  "#2B4A57",
-  "#FFFFFF"
- ],
- "dar_es_salaam_dhows.png": [
-  "#0E7C86",
-  "#E8B04A",
-  "#FFFFFF"
- ],
- "allstar_2007.png": [
-  "#0B7A45",
-  "#E0922F",
-  "#D9382E",
-  "#FFFFFF"
- ],
- "ws_2007.png": [
-  "#14213D",
-  "#C8102E",
-  "#0E5A3C",
-  "#F0D48A"
  ]
 }
