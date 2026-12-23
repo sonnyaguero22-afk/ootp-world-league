@@ -1,5 +1,6 @@
 {
  "1": {
+  "Florida Avenue Park": "If a motorcade holds up the umpires, the game waits. If it holds up a player, it does not.",
   "Seventh Street Park": "A ball that clears the center-field fence and comes back off the row houses behind it is a home run, even if the fielder catches it on the bounce.",
   "Federal City Stadium": "When the President throws out the first ball from the box, the player who catches it keeps it, and the game begins with another."
  },
@@ -7,12 +8,15 @@
   "Shoal Creek Park": "A ball lodged in the limestone bluff behind left is a double. A ball that strikes a bat in flight at dusk stays in play."
  },
  "3": {
+  "Estadio Cerro Ancón": "A sloth that climbs onto the outfield fence is left where it is, and a ball that hits the panel under it is a double.",
   "Parque de Bellavista": "When the trade wind brings a palm frond onto the field, the umpire may call time, but never once the pitcher has started his motion."
  },
  "4": {
+  "Interbay Field": "Blackberry vines grow through the foot of the right-field fence. A ball that goes into them is a double, and they are cut back once a year, after the picking.",
   "Rainier Valley Park": "A ball that goes under the right-field fence into the woods is a double, and the outfielder has to raise both hands to claim it."
  },
  "5": {
+  "Cupples Station Park": "The mouth of an old freight tunnel opens behind the first-base dugout. A wild throw that goes down it gives every runner two bases.",
   "St. Louis Memorial Stadium": "A ball that lodges in one of the open arches above the outfield wall is a double, even if it drops back onto the field.",
   "Grand Avenue Park": "A ball over the right-field corner that lands on a streetcar roof is a home run wherever the car takes it."
  },
@@ -24,10 +28,12 @@
   "Parque del Condado": "A ball held up by the lagoon wind and dropped back onto the field is in play, even if it had crossed the fence."
  },
  "8": {
+  "Highbridge Field": "A shelf of Bronx bedrock shows through the turf in foul ground behind third base. A loose ball that strikes it stays live, whichever way it jumps.",
   "Harlem River Field": "The flagpole in left-center stands on the field and is in play. A ball that stops behind it is live until a fielder reaches it.",
   "Mott Haven Stadium": "The flagpole brought over from Harlem River Field is behind the fence now. A ball that strikes it on the fly is a home run, even if it comes back onto the field."
  },
  "9": {
+  "Indiana Avenue Park": "On the day of the five-hundred-mile race, the first pitch waits until the winner has taken the flag.",
   "Fall Creek Park": "A ball that rolls up the levee and back down is in play. One that stays on top is a double.",
   "Indianapolis Memorial Stadium": "A ball that rolls up the entrance ramp in the right-field corner is a double, however far up it stops."
  },
@@ -41,13 +47,16 @@
   "Athletic Park": "Sawdust drifts are part of the field. A ball buried in one is a double once the fielder calls for the umpire."
  },
  "13": {
+  "Estadio de las Noas": "In July and August no evening game begins until the shadow of the hill has reached the plate.",
   "Estadio Municipal de Torreón": "When a dust storm hides the outfield lights, play stops, and a ball already in the air when they vanish is replayed.",
   "Estadio del Nazas": "A ball that goes into a crack in the dry Nazas clay is a double."
  },
  "14": {
+  "Stockyards Field": "An old cattle chute opens in the right-field corner. A ball that rolls into it is a double, and the fielder need not follow it in.",
   "Riverview Field": "When a storm siren sounds, the play in progress is finished before anyone leaves the field."
  },
  "15": {
+  "Deep Ellum Park": "A loading dock from the old cotton gin works stands in foul ground past third. A fielder may catch a ball from on top of it, but he may not climb up there to wait for one.",
   "Dallas Memorial Stadium": "A tumbleweed on the field is part of the field: a ball that hits one is in play.",
   "Trinity Field": "The foot of the levee is in play in left. A fielder may climb it to make a catch."
  },
@@ -55,9 +64,11 @@
   "Parque Sabana Grande": "A ball that lands in the old coffee drying yard beyond left-center on the bounce is a double."
  },
  "17": {
+  "Boylan Heights Park": "Trains turn around on the wye beyond the outfield. A batter with a headlight in his eyes may step out for it, once.",
   "Oakwood Park": "An acorn or a branch from the old oak does not stop play, but a ball caught in its crown over fair ground is a double."
  },
  "18": {
+  "Deep Deuce Park": "A ball that stops against the fence and is rolled along it by the south wind is still in play, however far it goes.",
   "Belle Isle Field": "The fence has a gap at the bottom for prairie water to drain. A ball through it is a double."
  },
  "19": {
@@ -71,6 +82,7 @@
   "Blue Valley Park": "A ball that hits a passing freight car on the bank behind right is a home run."
  },
  "22": {
+  "Estadio Acahualinca": "A spike mark in the wet infield is left until the inning ends. A ball that hops off one is in play.",
   "Parque Tiscapa": "The black cinder warning strip is in play all the way to the boards, and a ball that jumps over them from it is a double."
  },
  "23": {
@@ -78,6 +90,7 @@
   "Estadio de la Feria": "When the city's current fails, every runner keeps the base he had last touched, and the batter resumes his count once the club's own generator has the lights back."
  },
  "24": {
+  "Estadio Villa de Seris": "In the hot months the infield is watered every third inning, and no batter is called up until the water has gone into the ground.",
   "Estadio de la Alameda": "The water cart stays on the field in foul ground, in play, when the heat passes a hundred degrees."
  },
  "25": {
@@ -85,24 +98,30 @@
   "Estádio da Ponte Grande": "A ball over the right-field line that lands among the rowing boats is foul, and the club that finds it keeps it."
  },
  "26": {
+  "Rolling Mill Hill Park": "A towboat's searchlight that sweeps the field stops play until the pilot has turned it back to the river.",
   "Cumberland Park": "The slope in right is in play, and a fielder who falls on it with the ball still has his catch."
  },
  "27": {
+  "Estadio de Analco": "On the twelfth of October, when the Virgin is carried to Zapopan, no game begins until the procession has passed and the streets are open.",
   "Parque Agua Azul": "A ball into the spring channel along the left-field line is a double on either side of the rope."
  },
  "28": {
   "Bridgeport Park": "The cinder path in front of the fence is in play. A ball that bounces from it into the bleachers is a double."
  },
  "29": {
+  "Smallman Street Yards": "One rail of the old yard is set flush in the warning track in right. A ball that runs along it is in play until it stops.",
   "Allegheny Field": "The batting cage is kept in deep left-center during games, in play, because nobody is expected to hit one that far."
  },
  "30": {
+  "Basin Street Park": "A brass band may parade through the stands between innings. It must be off the foul-ground track before the first pitch, and a ball that hits a straggler's horn is in play.",
   "Tulane Avenue Park": "The billboard in right is in play, except the tailor's sign: hit it on the fly and the batter gets a new suit."
  },
  "31": {
+  "Tuna Harbor Park": "When a Navy ship comes up the bay with its crew lining the rail, the game stops between batters until it has passed.",
   "Balboa Field": "A ball that rolls under the center-field fence into the canyon is a double, and nobody is to climb down for it until the inning ends."
  },
  "32": {
+  "Buena Vista Field": "The last orange tree from Allapattah Park was moved to the bullpen behind the right-field fence. A ball that lands in it on the fly is a home run, and the oranges belong to the relievers.",
   "Allapattah Park": "A ball stuck in an orange tree along the right-field line is a double if the trunk is in fair ground."
  },
  "33": {
@@ -113,22 +132,27 @@
   "Parc Maisonneuve": "A ball that stops in the snow bank at the fence is a double. The bank is measured before each game until it melts."
  },
  "35": {
+  "Ybor Channel Park": "The roosters of Ybor City may walk in foul ground as they please. One that crosses a base line stops play until it has gone back.",
   "Tampa Bay Stadium": "If a wading bird from the pond is standing on the field, play stops; a ball that strikes one is dead and the batter goes back.",
   "Hillsborough Park": "A ball caught in the spanish moss over the first-base stand is foul, however long it takes to fall."
  },
  "36": {
+  "Walker's Point Park": "If the scoreboard clock and the big clock tower do not agree, the game starts by the tower.",
   "Menomonee Field": "When the malt house blows its noon whistle, the pitcher may step off without a balk."
  },
  "37": {
   "Kenmore Park": "The ladder on the left-field wall is in play. A ball that bounces off it into the seats is a double."
  },
  "38": {
+  "Allen's Landing Park": "A ball over the right-field wall is a home run whether it reaches the bayou or stays on the bank, and only the groundskeeper's boat may go for it.",
   "Buffalo Bayou Park": "Past the stake in right-center the bayou mud is in play. A ball that sinks out of sight is a double."
  },
  "39": {
+  "Edgewood Avenue Park": "By August the kudzu on the bank has grown over the right-field wall. A ball that stays in it is a double, and it is cut back before each homestand.",
   "Ponce Springs Park": "The magnolia at the foot of the right-field bank is in play, and a ball that stays in it is a double."
  },
  "40": {
+  "Collision Bend Park": "A ball that lands on the deck of an ore boat in the bend is a home run. The boat does not stop to give it back.",
   "Lexington Avenue Park": "A ball that sticks in the forty-foot screen is a double. One that climbs it and drops over is a home run."
  },
  "41": {
@@ -143,9 +167,11 @@
   "Parque El Prado": "A ball that lands on the bandstand roof beyond left on the fly is a home run, and the band plays until the runner is home."
  },
  "44": {
+  "Estadio Buenavista": "The city sinks a little every year. The fence heights are measured again each spring, and the new painted line is the one that counts.",
   "Estadio de la Condesa": "The old racecourse rail still stands in deep center, in play. A ball that rolls under it is a triple."
  },
  "45": {
+  "Jones Falls Park": "Three white marble steps, scrubbed before every game, lead to the gate in the left-field wall. A ball that stays on them is a double; one that comes back down is in play.",
   "Druid Hill Field": "A ball that clears the stone wall in left and rolls back down the hill over it is a home run all the same."
  },
  "46": {
@@ -153,12 +179,15 @@
   "Estadio del Milagro": "A fly blown back over the fence by the lake wind is a fair ball in play, and it has cost more than one batter his trot."
  },
  "47": {
+  "Estadio Alto Horno": "The left-field wall is faced with steel plate and rings when a ball strikes it. The ring settles nothing: the ball is in play until an umpire calls it.",
   "Parque del Obispado": "The iron rings left in the stone wall in left are in play. A ball that hangs up in one is a double."
  },
  "48": {
+  "Mission Bay Field": "The people on the houseboats may throw a home-run ball back. The run counts all the same, and play waits until the ball is off the field.",
   "Potrero Field": "Fog stops play only when the umpire behind second base cannot see either foul pole."
  },
  "49": {
+  "Cherry Street Park": "The whisky barrels that stand against the wall in right are in play. If a ball sets one rolling, the fielder goes around it.",
   "Don Valley Park": "A ball that rolls up the bank in right is in play as high as the white line painted across it."
  },
  "50": {
@@ -169,6 +198,7 @@
   "Al-Rumaila Ground": "Sand drifted above the low fence is cleared by the home club between innings. Until then the fence ends where the sand does."
  },
  "52": {
+  "Camp del Poblenou": "When the castellers build a human tower on the field during the Mercè, the first pitch waits until the last of them is on the ground.",
   "Camp del Guinardó": "A ball that stays on the ledge of the stone bank in left is a double, and a boy with a ladder brings it down."
  },
  "53": {
@@ -180,6 +210,7 @@
   "Jolimont Park": "The boundary rope of the old cricket oval marks the standing crowd. A ball that rolls into it is a double."
  },
  "55": {
+  "Teneriffe Wharf Park": "When the flying foxes cross the lights at dusk, play goes on. A ball lost among them is a hit, and no error is charged.",
   "Kangaroo Point Field": "A ball that hits the cliff in right above the painted line is a home run. Below it, play on."
  },
  "56": {
@@ -193,9 +224,11 @@
   "Athens Stadium": "When the meltemi lifts a cap or a program onto the field, play goes on; a ball that lands under one is a single."
  },
  "59": {
+  "Pomona Docks Ground": "Canada geese nest in the left-field corner each spring, and the strip is roped off until the goslings have gone. A ball that rolls under the rope is a double.",
   "Moss Side Field": "The outfield doors through the brick wall open inward. A ball that rolls through one left open is a double, and the gateman is fined."
  },
  "60": {
+  "Stadio del Portello": "On foggy evenings a red lamp is hung on the center-field fence. When the plate umpire can no longer see it, play stops.",
   "Stadio del Sempione": "The old exhibition fountain in foul ground is out of play. A catch made with one foot in it counts."
  },
  "61": {
@@ -217,15 +250,18 @@
   "Sa Pathum Field": "A ball in the canal on the fly is a home run. One that bounces in is a double, and a boatman brings both back."
  },
  "66": {
+  "Foreshore Park": "A ball that lands on the unfinished highway beyond right is a home run. No car has ever had to stop for one.",
   "Rondebosch Field": "When the south-easter blows the infield dust too thick to see second base, the umpire counts to sixty, then plays on."
  },
  "67": {
+  "Ga Mashie Park": "In the weeks before Homowo, when drumming is banned in the old town, the drums in the stands stay silent too.",
   "Korle Ground": "A ball in the lagoon reeds past the left-field stakes is a double. The fielder is not to go in after it."
  },
  "68": {
   "Estádio da Ajuda": "A ball that comes back off the palace wall in left is in play, and the wall is never to be painted."
  },
  "69": {
+  "Suyeongman Yagujang": "A strip of the old runway is left in foul ground behind first base. A ball that takes a high hop off the concrete is still in play.",
   "Gudeok Ground": "The steps cut into the hill behind right are above the fence line. A ball that lands on them on the fly is a home run, even if it rolls back down."
  },
  "70": {
@@ -235,12 +271,15 @@
   "Al-Bateen Ground": "A ball over the low boards that lands in a dhow under repair is a home run. If the owner sails with it, so be it."
  },
  "72": {
+  "Stadion Hardbrücke": "The first pitch waits for the station clock over the gate, whose second hand stops for a moment before every full minute.",
   "Stadion Sihlfeld": "A ball that hits the cowbell hung on the center-field fence on the fly is a double, however it bounces."
  },
  "73": {
+  "White Bay Park": "When a southerly buster comes up the harbour, every flag turns round at once. A fly ball already in the air is played wherever the new wind puts it.",
   "Rushcutters Bay Ground": "At the highest tides, water comes up through the drain in left. A ball that floats is a double."
  },
  "74": {
+  "Yangshupu Stadium": "A ball that carries over the wall into the settling tanks of the old waterworks is a home run, and it stays there.",
   "Shanghai Intercontinental Stadium": "A fair ball that bounces into the moat is a double; a fielder who falls in after a catch still has his out.",
   "Kiangwan Field": "The carriage lane down each foul line is in play, and no carriage may stand in it once the game begins."
  },
@@ -255,25 +294,32 @@
   "Stade de Vincennes": "The painted kilometer posts on the running track are in play."
  },
  "78": {
+  "Stadio dei Granili": "Washing hung on the balconies beyond left is out of play. A ball that lands in it is a home run, and the club pays for the laundry.",
   "Stadio del Vomero": "The tufa cliff behind left is out of play above the fence. A ball that comes back off it is a home run."
  },
  "79": {
+  "Rod al-Farag Park": "At dusk the pigeon keepers on the roofs past left field fly their flocks, and play does not wait for them. A ball that hits a pigeon loft is a home run, and the club mends the loft.",
   "Shubra Ground": "A ball held in the thorns of an acacia is a double, and the batter's side pays for the glove."
  },
  "80": {
+  "Stadion Karlín": "A ball that reaches the old railway bed on Vítkov above the left-field wall is a home run, and whoever is walking there may keep it.",
   "Stadion Vinohrady": "A ball that drops onto the vine terrace over the left wall is a home run, but one resting on top of the wall is a double."
  },
  "81": {
+  "Nagahama Kyujo": "Steam from the ramen stalls may drift in over the left-field fence. It is no ground for calling time, and neither is the smell.",
   "Nishijin Kyujo": "A pine cone blown onto the field is in play like any pebble. The umpire clears the plate only.",
   "Najima Kyujo": "Play does not stop for a plane coming in to land. A fly ball lost against its lights is a live ball, and whatever the runners take is theirs."
  },
  "82": {
+  "Al-Jaddaf Ground": "In July and August no game begins before sunset, and the home club supplies ice to both dugouts.",
   "Deira Ground": "The rail fence has open bars. A ball that passes between them is a double, over the top a home run."
  },
  "83": {
+  "Viaduct Basin Park": "A ball that strikes the mast of a moored yacht beyond right is a home run, and any hole in a sail is between the owner and the batter.",
   "Western Springs Park": "The grass bank in left is for spectators down to the rope. A ball that rolls up among them is a double."
  },
  "84": {
+  "Huashan Ballpark": "During the plum rains of May and June each pitcher may ask once a game for dry earth on the mound, and it is brought before the next batter.",
   "Yuanshan Field": "Play stops when the typhoon flag goes up on Yuanshan hill, and the score at that moment stands after five innings."
  },
  "85": {
@@ -283,21 +329,27 @@
   "Stadio della Rondinella": "The standing crowd on the bank behind center may not reach over the fence. If one does, the batter takes second and the hand goes home."
  },
  "87": {
+  "Stade d'Arenc": "On days of mistral the foul poles are stayed with wires. A batted ball that touches a wire is fair or foul by the side of the pole the wire is on.",
   "Stade du Rouet": "A foul fly that the mistral blows back into fair ground before it lands is a fair ball."
  },
  "88": {
+  "Stadion am Gleisdreieck": "A buffer stop from the goods yard is left in foul ground past third, padded and in play. A ball wedged under it gives every runner one base.",
   "Stadion Grunewald": "Horses trained on the racecourse around the field until midday. A hoofprint is part of the field."
  },
  "89": {
+  "Naebo Kyujo": "In June the down from the poplars lies on the field like snow. A ball that rolls through it is in play, however much of it comes along.",
   "Maruyama Kyujo": "Snow stacked behind the fence counts as the stands. A ball that sticks in it on the fly is a home run."
  },
  "90": {
+  "Ttukseom Yagujang": "Food may be ordered by telephone to the riverside gate, but the man on the motorbike may not ride on the warning track.",
   "Yongsan Stadium": "Until the ice is off the Han, each side may keep a brazier in the dugout, but no ball may be warmed at it."
  },
  "91": {
+  "Al-Malaz Ground": "When the evening call to prayer is given, play stops at the end of the half-inning and starts again half an hour later.",
   "Manfuhah Ground": "The irrigation channel around the palms is in play in the deep outfield. A ball under the footbridge is a double."
  },
  "92": {
+  "Arroceros Field": "A home run to left that strikes a passing jeepney counts once, and the club repaints the jeepney.",
   "Wallace Field": "A ball that strikes the old city wall above the fence is a home run, and the stone is not to be chipped for souvenirs."
  },
  "93": {
@@ -314,6 +366,7 @@
   "Stadion Simmering": "A fly that rings off the gas tank beyond right is a home run, and the whole city can hear it."
  },
  "97": {
+  "Dagoretti Ground": "The warning track is red murram. Fresh red dirt on the ball is proof enough for the umpire that it touched the ground before the catch.",
   "Ngong Road Ground": "A ball that jumps the fence from the hard ground is a double, and the highland wind is never a reason to replay it.",
   "Athi Plains Stadium": "The marabou storks that roost on the outfield wall count as part of the wall: a ball that comes back off one is in play."
  },
@@ -321,22 +374,27 @@
   "Burswood Park": "The afternoon wind has its own flag in center. Once it stands straight out, no fielder may ask for time to find his cap."
  },
  "99": {
+  "Newtown Park": "The old power station hooter is blown for a home run by the home club. If it is blown too early, the ball is still in play and the runners must keep running.",
   "Braamfontein Field": "Dust from the mine dumps may stop play for ten minutes at a time, no more than twice a game."
  },
  "100": {
   "Campo de Tablada": "A bull that gets loose from the pastures stops play at once, and everyone returns to the base he held."
  },
  "417": {
+  "Gowanus Yards": "A home run into the Gowanus Canal is left there. The water is too foul to fish in, and the club gives the hitter another ball.",
   "Flatbush Field": "The right-field wall bends in the middle. A ball that sticks in the angle is a double, and the left half of the bend belongs to the center fielder."
  },
  "418": {
+  "Queensgate Park": "The slope in left is measured before the first game of each season. The groundskeeper may rake it but not level it.",
   "Ohio River Stadium": "When the river stands over the flood mark on the center field pier, the two lower gates are shut and any ball rolling to them is a double.",
   "Queen City Field": "The terrace in left is in play. A fielder who goes down on it is given no second chance at the ball."
  },
  "419": {
+  "Estádio da Gamboa": "In the weeks before Carnival the samba schools rehearse in the street outside. A batter may not ask for time because of the drums.",
   "Estádio da Tijuca": "A ball that goes up among the standing crowd on the hillside on the fly is a home run. One that rolls back down to the field is a triple."
  },
  "420": {
+  "Yedikule Stadyumu": "The market gardens outside the walls are out of play. A home run that lands among the lettuces belongs to the gardener.",
   "Haliç Park": "The mooring rings on the old sea wall in left are in play. A ball that goes over the wall into the water is a home run.",
   "Balmumcu Stadyumu": "When the lodos wind stops the ferries, the first pitch waits up to an hour for the crowd from the Asian shore."
  },
@@ -344,16 +402,20 @@
   "Causeway Bay Ground": "The wall in front of the typhoon shelter has a line painted ten feet up. Below the line a ball off it is in play, above it a double, over it a home run."
  },
  "422": {
+  "Broomielaw Park": "The left-field wall is ship's plate. A ball that strikes a rivet goes where it likes, and it is in play wherever that is.",
   "Clydeside Park": "When a crane swings a load over left field, play waits until it has gone by."
  },
  "441": {
+  "Butchertown Field": "The bullpens are railed like the old stock pens. A reliever may lean on the rail, but if he touches a live ball the other side's runners take two bases.",
   "Louisville Municipal Stadium": "During the state fair, a batter who loses the pitch in the lights of the big wheel may ask for it again, once a game.",
   "Beargrass Field": "A ball that rolls under the right-field fence into Beargrass Creek is a double, whether or not it floats back."
  },
  "442": {
+  "Nada Kyujo": "A ball of cedar sprigs, the sign of a sake brewer, hangs from the left-field pole. A batted ball that strikes it is a home run.",
   "Rokko Field": "The mountain wind can shut the left-field gate on its own. A ball trapped behind it is a double."
  },
  "513": {
+  "Estadio Atoyac": "The Talavera wall in right has a rounded cap. A ball that lands on the cap and drops back is in play; it has to go over to be a home run.",
   "Parque del Paseo Bravo": "When ash from Popocatépetl falls, the umpire dusts the plate and the bases between batters and play goes on."
  },
  "514": {
@@ -361,31 +423,39 @@
   "Camp del Grau": "Orange crates stacked against the fence in right are in play. A ball that ends up inside one is a double."
  },
  "521": {
+  "Elevator Alley Park": "The right-field wall is poured in half-round bins like the elevators behind it. A ball off the curve is in play, and one that lodges in the groove between two bins is a double.",
   "Elmwood Field": "The screen over the right-field wall is in play to the top rail. Ice on it, in April, is too.",
   "Niagara Frontier Stadium": "Until the ice is gone from the lake, a pitcher may blow on his hands on the mound, and no ball is called for it."
  },
  "522": {
+  "Stadion am Grasbrook": "When the port fires its two warning shots for a storm surge, the inning is finished and the game is stopped for the night.",
   "Alsterstadion": "In the steady damp, each club may dry three balls an inning by the stove, with the umpire watching."
  },
  "531": {
+  "High Falls Park": "A covered mill race runs under the left-field corner, with one iron grate in foul ground. A loose ball that drops through the grate gives every runner one base.",
   "Bay Street Park": "A ball lost in the foul-line hedges is a double if it went in from fair ground. Two fielders may look for it."
  },
  "532": {
+  "Stadion Galernaya Gavan": "The iron flood gates in the left-field fence are shut when the west wind raises the Gulf. Shut, they are part of the fence; open, a ball through them is a double.",
   "Krestovsky Field": "The white nights need no lights, but no inning may begin after the midnight drawbridges go up."
  },
  "539": {
+  "Union Avenue Park": "The young elm does not reach the field yet. When a branch does, the old Red Elm Park rule comes back into force.",
   "Red Elm Park": "The red elm reaches over the third-base stand, and a foul ball that drops from its branches may be caught for an out."
  },
  "540": {
   "Jubilee Oval": "A ball that bounces over the picket fence is a double, and one stuck between the pickets is too."
  },
  "547": {
+  "Parque de la Rambla": "A thermos and a mate may stand on the dugout step but not on the grass. A ball that knocks one over is still in play.",
   "Parque Capurro": "At sunset, when the bugle sounds across the bay from the Cerro, play stops until it ends."
  },
  "548": {
+  "Stade de Soumbédioune": "As at the wrestling, a player may pour water or milk for luck, but only in foul ground and before the first pitch.",
   "Terrain du Plateau": "A ball over the fence that reaches the Atlantic on one bounce is still only one home run."
  },
  "559": {
+  "The Forks Park": "The infield is fogged against mosquitoes before evening games. The first pitch waits until the batter can see the mound.",
   "Happyland Park": "The roller coaster next door runs during games. A ball that hits a car is a home run."
  },
  "560": {
@@ -395,9 +465,11 @@
   "Weeghman Park": "A ball that goes into the open doorway of the right-field bleachers on a bounce is a double."
  },
  "568": {
+  "Odaiba Kyujo": "The ground was dredged from the bay, and shells still work their way up. A pitcher may have one picked out of the mound between batters, and a ball that turns on a shell in the infield is in play.",
   "Shibaura Kyujo": "When a barge docks, the reclaimed ground shakes. A ball that moves on its own because of it is in play, and the runners may go."
  },
  "576": {
+  "River Market Park": "The peach stalls under the third-base stand stay open during day games. A foul ball that lands in a crate is dead, and the club buys the crate.",
   "Kavanaugh Field": "When the cicadas are too loud for the umpire to be heard, he gives every call by hand, and the hand is final.",
   "Arkansas River Stadium": "A ball that carries onto the river bridge beyond right is a home run; one that strikes the bridge and drops back inside the fence is still a home run."
  },
@@ -405,6 +477,7 @@
   "Parc Lescure": "A ball that stays in a plane tree along the left wall is a double. Leaves on the line in autumn are brushed before each pitch."
  },
  "584": {
+  "Sunset Boulevard Park": "When searchlights are out for a film premiere, a fielder who loses the ball in one may not have the play over.",
   "La Brea Park": "A ball that rolls into the tar seep past the right-field line is dead and gone. Fair balls that reach it are doubles.",
   "Cahuenga Stadium": "A ball that rolls under the canyon gate in left is a double, and the gatekeeper may not kick it back."
  },
@@ -412,22 +485,27 @@
   "Mile End Park": "The loading doors of the warehouse form part of the right-field wall. Open or shut, a ball that goes in is a double."
  },
  "592": {
+  "Parque de La Chorrera": "The domino tables behind third base are out of play. A foul ball that lands on one ends that hand, not the inning.",
   "Parque del Vedado": "When the sea comes over the Malecón, salt water in the outfield is in play up to the fielder's ankles.",
   "Estadio Ribera del Almendares": "A ball fouled into the Almendares is dead, and the boys in the rowboats may keep it."
  },
  "593": {
+  "Stadio Tor di Quinto": "A ball that lands on the riding ground beyond left is a home run. It is handed back over the fence when the horses have finished.",
   "Campo Flaminio": "An umbrella pine shades the bullpen in right, and a ball that lands on top of it stays a home run even if it rolls off.",
   "Stadio dell'EUR": "A ball that strikes the marble colonnade above the center-field fence is a home run, wherever it comes down."
  },
  "604": {
+  "Cooper River Park": "When the gnats come up off the marsh, a batter may step out once in each turn to wave them away, and no pitch is thrown while he does.",
   "Ashley River Park": "Marsh birds on the outfield are in play. The umpire calls time only for an alligator.",
   "Charleston Harbor Stadium": "When a ship's horn sounds in the pitcher's motion the pitch stands; only the umpire may call time for the harbor."
  },
  "605": {
+  "Stadion Dorćol": "The košava is said to blow for three days, or seven, or twenty-one. A game may be put off for it once, and is then played in it.",
   "Topcider Park": "Fans may walk their horses along the ridge behind center, but must dismount when a runner is on third.",
   "Stadion Novi Beograd": "A ball that lodges between the concrete ribs over the outfield wall is a double."
  },
  "612": {
+  "Parque Mapocho": "On days when a smog alert is called in the city, the grills outside the gates are put out before the first pitch.",
   "Campo de Ñuñoa": "In a small earthquake play goes on. In a large one, the runners return to their bases when the ground stops.",
   "Estadio Cordillera": "If an earth tremor stops play, any ball in flight is dead and the pitch is thrown again."
  },
@@ -439,6 +517,7 @@
   "Willamette Heights Park": "Between the first-base line and the hill the grass stays wet until June, and a ball that stops dead in it is in play."
  },
  "621": {
+  "Parramatta River Park": "When the tide is too low for the ferry to reach Parramatta, the first pitch waits fifteen minutes for the bus that replaces it.",
   "Birchgrove Ground": "A ferry that sounds its horn during a pitch does not void it.",
   "Homebush Stadium": "A magpie that swoops a fielder is part of the field, and the ball stays in play."
  },
@@ -450,68 +529,84 @@
   "Rheinstadion Köln": "In river fog the umpire shall hit a ball to center himself; if he cannot see it caught, the game waits."
  },
  "636": {
+  "Passaic Riverfront Park": "If one of the railroad lift bridges past the outfield is moving, the batter may wait until it has stopped.",
   "Ironbound Park": "A ball that goes over the fence and lands on a moving train is a home run, and so is one that the fireman throws back.",
   "Newark Meadows Stadium": "A ball that goes through the tall reeds under the left-field fence is a double, unless the outfielder brings it out in his glove."
  },
  "637": {
+  "Drum Tower Park": "When the drums are beaten in the tower, the pitcher may wait until they stop. The batter may not step out for them.",
   "Tianqiao Field": "The yellow dust from the Gobi may hide the fences. While it does, a ball out of sight is a double.",
   "Capital Stadium": "A kite that comes down on the field is cleared between batters; a ball that touches its string stays in play."
  },
  "645": {
+  "Howrah Bridge Park": "A conch blown in the stands during the pitcher's motion does not void the pitch.",
   "Salt Lake Stadium": "When the outfield stands in water, a ball that stops dead in a puddle is in play, and the runner may take what he can."
  },
  "661": {
+  "Parque Paloquemao": "On Sundays the avenues belong to bicycles until two in the afternoon. A club whose bus is held up by them gets half an hour and no more.",
   "Estadio Distrital de Bogotá": "When a cloud comes down over the field, a fly ball that no umpire sees land is a double."
  },
  "696": {
   "Jack London Park": "The bullpen benches stand in foul ground and are in play. A throw that goes under one gives every runner one base, but a foul fly caught by a fielder sitting on one is an out."
  },
  "785": {
+  "Estadio Puerto Norte": "Pigeons come for the spilled grain, and a flock on the outfield is not cleared. A ball that lands among them is live, whether or not the fielder can find it.",
   "Estadio Municipal de Rosario": "A paper boat or a hat blown in off the Paraná is dead where it lands. The ball that caused the fuss is not."
  },
  "786": {
+  "Entoto Park": "On the eve of Meskel in September, no inning starts once the bonfires have been lit.",
   "Addis Ababa Stadium": "A visiting pitcher new to the altitude may ask once for a minute to catch his breath. He may not ask twice."
  },
  "787": {
   "Queen's Park Stadium": "The bands in left must stop when the pitcher takes his sign. If one plays on through the pitch, it is thrown again."
  },
  "788": {
+  "Love River Park": "When a temple procession passes with firecrackers, no pitch is thrown until the smoke has cleared the infield.",
   "Kaohsiung Municipal Stadium": "With a typhoon warning up, the umpires ask the harbor master, not the managers, whether to go on."
  },
  "789": {
   "Estadio Atanasio Girardot": "During the flower fair in August, petals on the base paths stay there; a runner who slips on them runs at his own risk."
  },
  "790": {
+  "Stade du Hamma": "Every bag is opened at the gates. The first pitch waits until the queue outside has been let in.",
   "Stade du 5 Juillet": "A fly ball that the evening breeze carries back from foul ground into play is judged where it comes down, not where it was hit."
  },
  "791": {
+  "Parque da Pampulha": "The wavy concrete roof over the left-field bullpen hangs above the fence. A fair fly that rolls off its edge back onto the field is a double.",
   "Mineirão": "Balls that lodge under the lip of the upper stand are doubles, however far they were still going."
  },
  "792": {
+  "Sickla Udde Bollpark": "On Midsummer Eve the maypole stands in center field until an hour before the game. The hole is filled and rolled, and a ball that hops off the patch is in play.",
   "Råsunda Bollplan": "No game in June may be stopped for darkness."
  },
  "817": {
   "Dacca Stadium": "In the monsoon a ball that sticks in the outfield mud is live. The fielder must pull it out himself."
  },
  "818": {
+  "Second Creek Park": "After a hard rain the umpires walk the creek side of the outfield, and play starts again only when no water is standing in their footprints.",
   "Knoxville Municipal Stadium": "When the haze off the Smokies hides the center field flag, the umpires check it between innings and may move a game to the next day."
  },
  "825": {
+  "Estadio Tres Ríos": "A crop duster on its way home from the tomato fields does not stop play unless it is still spraying.",
   "Estadio Municipal de Culiacán": "A tomato thrown on the field is no interference unless it hits the ball."
  },
  "826": {
+  "Clifton Ground": "Beach sand is swept from the foot of the right-field fence before the first pitch and not again. A ball that dies in it is in play.",
   "Karachi Municipal Stadium": "If the sea breeze takes a fielder's cap, the play goes on; if he lets go of the ball to catch the cap, every runner gets a base."
  },
  "833": {
+  "Franklinton Field": "The storm pumps under the stands may start at any time. Play goes on, and a pitcher startled by them gets no second chance at the pitch.",
   "Scioto Municipal Stadium": "The shadow of the main gate arches crosses the infield late in the day. A batter may ask for one new ball while it lies on the mound."
  },
  "834": {
+  "Apugan Field": "A coconut crab on the base path is not to be picked up by a player. The runner may go around it and is not out for leaving the line.",
   "Paseo Field": "For a passing shower the players stay on the field, and only after ten minutes is the tarpaulin brought out."
  },
  "841": {
   "Bull River Stadium": "Spanish moss that blows in from the oaks is cleared between batters; a ball that rolls into a clump of it is in play."
  },
  "842": {
+  "Nydalen Stadion": "On the seventeenth of May no pitch is thrown until the last school band has gone past the gates.",
   "Ekeberg Stadion": "A ball that strikes the granite behind the center field fence and comes back over it is a home run."
  },
  "849": {
@@ -579,6 +674,63 @@
  },
  "923": {
   "Kewalo Basin Park": "A rainbow behind the pitcher is part of the background. A batter may not ask for time because of one."
+ },
+ "662": {
+  "Bach Dang Park": "Vendors with shoulder poles may cross the foul-ground track between innings. A loose ball that drops into a basket gives every runner one base."
+ },
+ "737": {
+  "Santa Ana Wharf Park": "A durian found in the stands stops play until it has been carried out of the gate, opened or not."
+ },
+ "728": {
+  "Union Station Park": "Hail stops play as soon as it begins to lie on the grass. Stones left there afterwards are part of the field, and a ball that skids on them is live."
+ },
+ "672": {
+  "Route 66 Park": "A pitcher pushed off the rubber by a gust has not balked. He sets himself and starts again."
+ },
+ "689": {
+  "Clarence Dock Ground": "The dock wall in right is rough granite cut in every shape. A ball off it is live however crookedly it comes back."
+ },
+ "744": {
+  "Parque Costa Verde": "A paraglider's shadow crossing the infield is no reason to call time. A paraglider who lands on the field is, and he leaves by the first-base gate."
+ },
+ "753": {
+  "Purana Qila Ground": "When a monkey takes the ball, play stops where it is. Every runner gets the base he was going to, and the umpire puts a new ball in play."
+ },
+ "761": {
+  "Camelback Park": "The water misters under the shade roof are shut off whenever the wind carries their spray as far as the foul line."
+ },
+ "777": {
+  "Grove Street Park": "A pelota wall stands in foul ground beyond first base. A foul ball caught off it on the fly is not an out."
+ },
+ "778": {
+  "Stade du Plateau": "When a curfew is in force in the city, the last inning is announced an hour before it begins, so that everyone can get home across the bridges."
+ },
+ "704": {
+  "Parque Gerona": "In Holy Week the carpets of colored sawdust are laid before the main gate. The crowd goes in by the side gates, and so do the players."
+ },
+ "712": {
+  "Estadio de la Aduana": "A bell is rung at the gate before the first pitch. If the afternoon rain begins before the bell, the game is put off to the next morning."
+ },
+ "721": {
+  "Stadion Jembatan Merah": "At sunset the game stops between batters for the call to prayer from the Ampel mosque, and goes on when it has ended."
+ },
+ "736": {
+  "Estadio Playa Sur": "The beam of El Faro comes around on time all night. A batter who loses a pitch in it may not ask for another."
+ },
+ "644": {
+  "Parque La Huaca": "A danzón begun before the first pitch is played to its end, and the umpires wait for it."
+ },
+ "745": {
+  "Thorndon Quay Park": "The wind is measured at the mound. Above a hundred kilometers an hour the umpires may stop play. Below it, nobody may ask."
+ },
+ "762": {
+  "Otagawa Kyujo": "No game is played here on the sixth of August."
+ },
+ "705": {
+  "Jaffa Port Park": "No inning of a Friday game may begin in the two hours before sunset. A game not finished by then is finished on Sunday."
+ },
+ "688": {
+  "Estadio La Plancha": "Limestone that shows through the grass is part of the field. A ball that jumps off it is in play, and nobody may dig it out during a game."
  },
  "_how": "One ground rule for each ballpark, written from its own setting (Sonny, December 2026: keep the parks unique). Keyed by OOTP team id, then by the ballpark's name; shown on its page. Site lore only: OOTP has no ground rules. Write one for every new park when it opens, never the same one twice."
 }

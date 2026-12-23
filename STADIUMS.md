@@ -1161,26 +1161,26 @@ Club kinds: 42 lifers, 110 traditional, 56 movers.
 | 1994 | Tel Aviv Sabras | Modernization | Yarkon Stadium | 38,100 | new clubhouses and press box, a few seats removed |
 | 1994 | Veracruz Jarochos | Modernization | Parque del Malecón | 31,200 | new clubhouses and press box, a few seats removed |
 | 1995 | Barranquilla Caimanes | Renovation | Parque El Prado | 36,000 | rebuilt in place, same name |
-| 1995 | Cleveland Guardians | New ballpark | Cleveland Yards | 40,100 | modern ballpark: a new home |
+| 1995 | Cleveland Guardians | New ballpark | Collision Bend Park | 40,100 | modern ballpark: a new home |
 | 1995 | Karachi Kings | Modernization | Karachi Municipal Stadium | 34,400 | new clubhouses and press box, a few seats removed |
 | 1995 | Kobe Blue Wave | Renovation | Kobe Shimin Kyujo | 44,800 | rebuilt in place, same name |
 | 1995 | Lima Incas | Expansion | Estadio del Rímac | 37,300 | new bleachers in the outfield |
-| 1995 | Marseille Corsairs | New ballpark | Stade des Corsairs | 47,900 | modern ballpark: a new home |
-| 1995 | New Orleans Pelicans | New ballpark | New Orleans Yards | 43,100 | modern ballpark: a new home |
-| 1995 | New York Yankees | New ballpark | Yankees Ballpark | 45,200 | modern ballpark: a new home |
+| 1995 | Marseille Corsairs | New ballpark | Stade d'Arenc | 47,900 | modern ballpark: a new home |
+| 1995 | New Orleans Pelicans | New ballpark | Basin Street Park | 43,100 | modern ballpark: a new home |
+| 1995 | New York Yankees | New ballpark | Highbridge Field | 45,200 | modern ballpark: a new home |
 | 1995 | Porto Alegre Farrapos | Renovation | Estádio dos Farrapos | 30,800 | rebuilt in place, same name |
 | 1995 | Pyongyang Supreme Leaders | Renovation | Moran Hill Ground | 43,700 | rebuilt in place, same name |
 | 1995 | Surabaya Sharks | Modernization | Stadion Wonokromo | 38,000 | new seats, scoreboard and concourses |
 | 1996 | Abu Dhabi Oryx | Expansion | Al-Bateen Ground | 34,500 | a second deck over the grandstand |
 | 1996 | Boise Spuds | Modernization | Boise Municipal Stadium | 31,800 | new seats, scoreboard and concourses |
 | 1996 | Calcutta Royal Bengals | Modernization | Salt Lake Stadium | 51,000 | new seats, scoreboard and concourses |
-| 1996 | Davao Durians | New ballpark | Mount Apo Park | 40,100 | modern ballpark: a new home |
+| 1996 | Davao Durians | New ballpark | Santa Ana Wharf Park | 40,100 | modern ballpark: a new home |
 | 1996 | Doha Pearls | Renovation | Al-Rumaila Ground | 39,400 | rebuilt in place, same name |
 | 1996 | Ho Chi Minh City Rivermen | New ballpark | Bach Dang Park | 42,600 | modern ballpark: a new home |
 | 1996 | Jakarta Komodos | Modernization | Stadion Cempaka Putih | 45,200 | new seats, scoreboard and concourses |
 | 1996 | Mazatlán Faroleros | Renovation | Estadio Olas Altas | 33,400 | rebuilt in place, same name |
-| 1996 | Pittsburgh Pirates | New ballpark | Pirates Ballpark | 42,300 | modern ballpark: a new home |
-| 1996 | Rosario Canallas | New ballpark | Parque del Paraná | 38,300 | modern ballpark: a new home |
+| 1996 | Pittsburgh Pirates | New ballpark | Smallman Street Yards | 42,300 | modern ballpark: a new home |
+| 1996 | Rosario Canallas | New ballpark | Estadio Puerto Norte | 38,300 | modern ballpark: a new home |
 | 1996 | Santiago Huasos | Modernization | Estadio Cordillera | 46,100 | new clubhouses and press box, a few seats removed |
 | 1996 | Sydney Waratahs | Modernization | Homebush Stadium | 41,400 | new clubhouses and press box, a few seats removed |
 | 1997 | Charleston Palmettos | Modernization | Charleston Harbor Stadium | 42,800 | suites added, the outfield rebuilt |
@@ -1189,193 +1189,193 @@ Club kinds: 42 lifers, 110 traditional, 56 movers.
 | 1997 | Delhi Rajas | Modernization | Yamuna Park | 36,100 | suites added, the outfield rebuilt |
 | 1997 | Denver Grizzlies | New ballpark | Union Station Park | 42,400 | modern ballpark: a new home |
 | 1997 | Hong Kong Junks | Modernization | Causeway Bay Ground | 29,600 | new seats, scoreboard and concourses |
-| 1997 | Knoxville Smokies | New ballpark | Knoxville Ballpark | 39,700 | modern ballpark: a new home |
+| 1997 | Knoxville Smokies | New ballpark | Second Creek Park | 39,700 | modern ballpark: a new home |
 | 1997 | Mérida Henequeneros | Expansion | Estadio Itzimná | 33,200 | extra seats along the foul lines |
-| 1997 | Miami Marlins | New ballpark | Marlins Ballpark | 48,000 | modern ballpark: a new home |
+| 1997 | Miami Marlins | New ballpark | Buena Vista Field | 48,000 | modern ballpark: a new home |
 | 1997 | Portland Beavers | Modernization | Willamette Heights Park | 36,400 | new clubhouses and press box, a few seats removed |
-| 1997 | Riyadh Stallions | New ballpark | Stallions Ballpark | 46,300 | modern ballpark: a new home |
+| 1997 | Riyadh Stallions | New ballpark | Al-Malaz Ground | 46,300 | modern ballpark: a new home |
 | 1997 | Rome Eagles | Modernization | Stadio dell'EUR | 46,000 | new clubhouses and press box, a few seats removed |
 | 1997 | Tokyo Kyojin | New ballpark | Odaiba Kyujo | 44,900 | modern ballpark: a new home, back on the bay |
 | 1998 | Athens Olympians | Modernization | Athens Stadium | 41,800 | new seats, scoreboard and concourses |
 | 1998 | Austin Bats | Renovation | Shoal Creek Park | 39,200 | rebuilt in place, same name |
 | 1998 | Buffalo Bisons | New ballpark | Elevator Alley Park | 39,500 | modern ballpark: a new home |
-| 1998 | Cairo Pharaohs | New ballpark | Cairo Yards | 45,100 | modern ballpark: a new home |
+| 1998 | Cairo Pharaohs | New ballpark | Rod al-Farag Park | 45,100 | modern ballpark: a new home |
 | 1998 | Dhaka Rickshaws | Modernization | Dacca Stadium | 35,800 | suites added, the outfield rebuilt |
-| 1998 | Fukuoka Hawks | New ballpark | Fukuoka Ballpark | 44,800 | modern ballpark: a new home |
-| 1998 | Manchester Bees | New ballpark | Manchester Yards | 38,700 | modern ballpark: a new home |
-| 1998 | Manila Typhoons | New ballpark | Manila Yards | 45,700 | modern ballpark: a new home |
-| 1998 | Monterrey Sultanes | New ballpark | Estadio de los Sultanes | 47,200 | modern ballpark: a new home |
+| 1998 | Fukuoka Hawks | New ballpark | Nagahama Kyujo | 44,800 | modern ballpark: a new home |
+| 1998 | Manchester Bees | New ballpark | Pomona Docks Ground | 38,700 | modern ballpark: a new home |
+| 1998 | Manila Typhoons | New ballpark | Arroceros Field | 45,700 | modern ballpark: a new home |
+| 1998 | Monterrey Sultanes | New ballpark | Estadio Alto Horno | 47,200 | modern ballpark: a new home |
 | 1998 | Rome Gladiators | Renovation | Stadio della Rondinella | 39,200 | rebuilt in place, same name; center comes in from 425 feet to 405 |
 | 1998 | Yokohama BayStars | Renovation | Yokohama Koen Yakyujo | 48,000 | rebuilt in place, same name |
-| 1999 | Algiers Fennecs | New ballpark | Stade de la Casbah | 42,400 | modern ballpark: a new home |
+| 1999 | Algiers Fennecs | New ballpark | Stade du Hamma | 42,400 | modern ballpark: a new home |
 | 1999 | Amarillo Armadillos | New ballpark | Route 66 Park | 41,500 | modern ballpark: a new home |
-| 1999 | Bogotá Libertadores | New ballpark | Parque Monserrate | 40,500 | modern ballpark: a new home |
+| 1999 | Bogotá Libertadores | New ballpark | Parque Paloquemao | 40,500 | modern ballpark: a new home |
 | 1999 | Caracas Leones | Renovation | Estadio Nacional de Béisbol | 47,900 | rebuilt in place, same name |
 | 1999 | Cologne Heinzels | Modernization | Rheinstadion Köln | 42,400 | new clubhouses and press box, a few seats removed |
-| 1999 | Liverpool Liverbirds | New ballpark | Mersey Docks Park | 42,600 | modern ballpark: a new home |
-| 1999 | Rio de Janeiro Cariocas | New ballpark | Arena Guanabara | 47,800 | modern ballpark: a new home |
-| 1999 | San Francisco Giants | New ballpark | San Francisco Yards | 44,600 | modern ballpark: a new home |
+| 1999 | Liverpool Liverbirds | New ballpark | Clarence Dock Ground | 42,600 | modern ballpark: a new home |
+| 1999 | Rio de Janeiro Cariocas | New ballpark | Estádio da Gamboa | 47,800 | modern ballpark: a new home |
+| 1999 | San Francisco Giants | New ballpark | Mission Bay Field | 44,600 | modern ballpark: a new home |
 | 2000 | Culiacán Tomateros | Modernization | Estadio Municipal de Culiacán | 38,300 | suites added, the outfield rebuilt |
-| 2000 | Dubai Falcons | New ballpark | Falcons Ballpark | 45,400 | modern ballpark: a new home |
-| 2000 | Louisville Sluggers | New ballpark | Falls of the Ohio Park | 39,800 | modern ballpark: a new home |
+| 2000 | Dubai Falcons | New ballpark | Al-Jaddaf Ground | 45,400 | modern ballpark: a new home |
+| 2000 | Louisville Sluggers | New ballpark | Butchertown Field | 39,800 | modern ballpark: a new home |
 | 2000 | Memphis Chicks | New ballpark | Union Avenue Park | 39,200 | modern ballpark: a new home |
 | 2000 | Osaka Buffaloes | Renovation | Sakuranomiya Kyujo | 35,600 | rebuilt in place, same name |
 | 2000 | Paris Musketeers | Modernization | Stade municipal de Paris | 40,400 | new seats, scoreboard and concourses |
-| 2000 | Seattle Mariners | New ballpark | Seattle Yards | 43,000 | modern ballpark: a new home |
-| 2000 | Taipei Brothers | New ballpark | Taipei Yards | 40,200 | modern ballpark: a new home |
+| 2000 | Seattle Mariners | New ballpark | Interbay Field | 43,000 | modern ballpark: a new home |
+| 2000 | Taipei Brothers | New ballpark | Huashan Ballpark | 40,200 | modern ballpark: a new home |
 | 2000 | Tokyo Swallows | Modernization | Ueno Kyujo | 25,600 | new seats, scoreboard and concourses |
 | 2000 | Winnipeg Grain Kings | New ballpark | The Forks Park | 36,800 | modern ballpark: a new home |
 | 2001 | Addis Ababa Walias | New ballpark | Entoto Park | 42,400 | modern ballpark: a new home |
-| 2001 | Busan Seagulls | New ballpark | Busan Dome | 47,300 | modern ballpark: a new home |
+| 2001 | Busan Seagulls | New ballpark | Suyeongman Yagujang | 47,300 | modern ballpark: a new home |
 | 2001 | Charlotte Knights | Renovation | Dilworth Park | 53,400 | rebuilt in place, same name |
-| 2001 | Dallas Rangers | New ballpark | Dallas Yards | 43,100 | modern ballpark: a new home |
+| 2001 | Dallas Rangers | New ballpark | Deep Ellum Park | 43,100 | modern ballpark: a new home |
 | 2001 | Edmonton Klondikers | Modernization | Rossdale Field | 35,500 | new seats, scoreboard and concourses |
 | 2001 | Hagåtña Coconut Crabs | Modernization | Paseo Field | 37,400 | suites added, the outfield rebuilt |
 | 2001 | Lima Incas | New ballpark | Parque Costa Verde | 40,800 | modern ballpark: a new home |
 | 2001 | Newark Peppers | Modernization | Newark Meadows Stadium | 42,800 | new clubhouses and press box, a few seats removed |
-| 2001 | Puebla Pericos | New ballpark | Parque de los Volcanes | 39,600 | modern ballpark: a new home |
+| 2001 | Puebla Pericos | New ballpark | Estadio Atoyac | 39,600 | modern ballpark: a new home |
 | 2001 | Rochester Lilacs | New ballpark | High Falls Park | 38,400 | modern ballpark: a new home |
 | 2001 | San José Cafetaleros | Modernization | Estadio La Sabana | 37,100 | suites added, the outfield rebuilt |
 | 2002 | Belo Horizonte Mineiros | New ballpark | Parque da Pampulha | 40,600 | modern ballpark: a new home |
-| 2002 | Berlin Bears | New ballpark | Bears-Arena | 38,800 | modern ballpark: a new home |
+| 2002 | Berlin Bears | New ballpark | Stadion am Gleisdreieck | 38,800 | modern ballpark: a new home |
 | 2002 | Copenhagen Vikings | Modernization | Fælled Stadion | 30,300 | suites added, the outfield rebuilt |
 | 2002 | Detroit Tigers | Renovation | Corktown Park | 38,600 | rebuilt in place, same name |
 | 2002 | Hiroshima Carp | Modernization | Hiroshima Shimin Kyujo | 40,800 | new seats, scoreboard and concourses |
 | 2002 | Medellín Paisas | Renovation | Estadio Atanasio Girardot | 33,400 | rebuilt in place, same name |
-| 2002 | Milan Vipers | New ballpark | Ballpark Milano | 40,400 | modern ballpark: a new home |
+| 2002 | Milan Vipers | New ballpark | Stadio del Portello | 40,400 | modern ballpark: a new home |
 | 2002 | Oakland Acorns | Modernization | Jack London Park | 42,500 | new seats, scoreboard and concourses |
 | 2002 | Peking Phoenix | New ballpark | Drum Tower Park | 42,400 | modern ballpark: a new home |
 | 2002 | Philadelphia Phillies | Renovation | Strawberry Mansion Park | 44,900 | rebuilt in place, same name |
-| 2002 | Shanghai Dragons | New ballpark | Shanghai Ballpark | 37,500 | modern ballpark: a new home |
-| 2002 | St. Louis Cardinals | New ballpark | Cardinals Ballpark | 45,900 | modern ballpark: a new home |
+| 2002 | Shanghai Dragons | New ballpark | Yangshupu Stadium | 37,500 | modern ballpark: a new home |
+| 2002 | St. Louis Cardinals | New ballpark | Cupples Station Park | 45,900 | modern ballpark: a new home |
 | 2003 | Belgrade Wolves | Modernization | Stadion Novi Beograd | 39,300 | suites added, the outfield rebuilt |
 | 2003 | Calcutta Royal Bengals | New ballpark | Howrah Bridge Park | 39,400 | modern ballpark: a new home |
 | 2003 | Casablanca Atlas | Modernization | Stade d'Anfa | 38,200 | new seats, scoreboard and concourses |
-| 2003 | Cincinnati Reds | New ballpark | Cincinnati Landing | 42,300 | modern ballpark: a new home |
-| 2003 | Hamburg Hanseatics | New ballpark | Hanse-Hafenpark | 43,600 | modern ballpark: a new home |
+| 2003 | Cincinnati Reds | New ballpark | Queensgate Park | 42,300 | modern ballpark: a new home |
+| 2003 | Hamburg Hanseatics | New ballpark | Stadion am Grasbrook | 43,600 | modern ballpark: a new home |
 | 2003 | Hollywood Stars | Modernization | Cahuenga Stadium | 42,500 | suites added, the outfield rebuilt |
-| 2003 | Johannesburg Goldminers | New ballpark | Goldminers Ballpark | 42,400 | modern ballpark: a new home |
-| 2003 | Milwaukee Brewers | New ballpark | Milwaukee Yards | 46,300 | modern ballpark: a new home |
-| 2003 | Oslo Trolls | New ballpark | Oslo Ballpark | 40,900 | modern ballpark: a new home |
+| 2003 | Johannesburg Goldminers | New ballpark | Newtown Park | 42,400 | modern ballpark: a new home |
+| 2003 | Milwaukee Brewers | New ballpark | Walker's Point Park | 46,300 | modern ballpark: a new home |
+| 2003 | Oslo Trolls | New ballpark | Nydalen Stadion | 40,900 | modern ballpark: a new home |
 | 2003 | Port of Spain Steelpans | Renovation | Queen's Park Stadium | 38,100 | rebuilt in place, same name |
 | 2003 | San Antonio Missions | Modernization | Mission Road Park | 46,300 | new seats, scoreboard and concourses |
 | 2003 | Savannah Privateers | Modernization | Bull River Stadium | 23,800 | suites added, the outfield rebuilt |
-| 2003 | Stockholm Crowns | New ballpark | Slussen Park | 42,600 | modern ballpark: a new home |
+| 2003 | Stockholm Crowns | New ballpark | Sickla Udde Bollpark | 42,600 | modern ballpark: a new home |
 | 2003 | Wellington Gales | Modernization | Kilbirnie Park | 39,600 | suites added, the outfield rebuilt |
 | 2004 | Bordeaux Vignerons | Renovation | Parc Lescure | 36,700 | rebuilt in place, same name |
-| 2004 | Delhi Rajas | New ballpark | Red Fort Park | 39,900 | modern ballpark: a new home |
-| 2004 | Indianapolis Racers | New ballpark | Indianapolis Yards | 39,700 | modern ballpark: a new home |
+| 2004 | Delhi Rajas | New ballpark | Purana Qila Ground | 39,900 | modern ballpark: a new home |
+| 2004 | Indianapolis Racers | New ballpark | Indiana Avenue Park | 39,700 | modern ballpark: a new home |
 | 2004 | Kaohsiung Whales | New ballpark | Love River Park | 42,100 | modern ballpark: a new home |
 | 2004 | Kuala Lumpur Harimau | Modernization | Ampang Stadium | 34,600 | new clubhouses and press box, a few seats removed |
 | 2004 | Nagoya Shachi | Modernization | Atsuta Kyujo | 33,600 | suites added, the outfield rebuilt |
-| 2004 | Nairobi Runners | New ballpark | Nairobi Yards | 40,200 | modern ballpark: a new home |
-| 2004 | Omaha Storm Chasers | New ballpark | Storm Chasers Ballpark | 39,400 | modern ballpark: a new home |
+| 2004 | Nairobi Runners | New ballpark | Dagoretti Ground | 40,200 | modern ballpark: a new home |
+| 2004 | Omaha Storm Chasers | New ballpark | Stockyards Field | 39,400 | modern ballpark: a new home |
 | 2004 | Portland Beavers | Renovation | Willamette Heights Park | 35,300 | rebuilt in place, same name |
 | 2004 | Rome Eagles | New ballpark | Stadio Tor di Quinto | 41,300 | modern ballpark: a new home |
 | 2004 | Valencia Navegantes | Modernization | Estadio del Cabriales | 34,600 | new seats, scoreboard and concourses |
 | 2005 | Calgary Broncs | Modernization | Confluence Park | 39,600 | suites added, the outfield rebuilt |
-| 2005 | Cape Town Penguins | New ballpark | Cape Town Yards | 46,700 | modern ballpark: a new home |
-| 2005 | Charleston Palmettos | New ballpark | Palmetto Park | 42,900 | modern ballpark: a new home |
-| 2005 | Havana Almendares Alacranes | New ballpark | Parque del Malecón Habanero | 40,100 | modern ballpark: a new home |
-| 2005 | Karachi Kings | New ballpark | Karachi Ballpark | 40,600 | modern ballpark: a new home |
+| 2005 | Cape Town Penguins | New ballpark | Foreshore Park | 46,700 | modern ballpark: a new home |
+| 2005 | Charleston Palmettos | New ballpark | Cooper River Park | 42,900 | modern ballpark: a new home |
+| 2005 | Havana Almendares Alacranes | New ballpark | Parque de La Chorrera | 40,100 | modern ballpark: a new home |
+| 2005 | Karachi Kings | New ballpark | Clifton Ground | 40,600 | modern ballpark: a new home |
 | 2005 | Little Rock Pinnacles | New ballpark | River Market Park | 41,700 | modern ballpark: a new home |
 | 2005 | Mumbai Monsoon | Expansion | Dadar Ground | 36,900 | extra seats along the foul lines |
 | 2005 | Phoenix Firebirds | New ballpark | Camelback Park | 39,600 | modern ballpark: a new home |
 | 2005 | Tehran Simurghs | Modernization | Amjadieh Ground | 36,300 | new seats, scoreboard and concourses |
 | 2006 | Abidjan Lagunaires | New ballpark | Stade du Plateau | 40,900 | modern ballpark: a new home |
-| 2006 | Baltimore Orioles | New ballpark | Baltimore Yards | 44,500 | modern ballpark: a new home |
+| 2006 | Baltimore Orioles | New ballpark | Jones Falls Park | 44,500 | modern ballpark: a new home |
 | 2006 | Boise Spuds | New ballpark | Grove Street Park | 40,000 | modern ballpark: a new home |
-| 2006 | Davao Durians | Modernization | Mount Apo Park | 39,200 | new seats, scoreboard and concourses |
+| 2006 | Davao Durians | Modernization | Santa Ana Wharf Park | 39,200 | new seats, scoreboard and concourses |
 | 2006 | Madrid Gatos | Modernization | Estadio Puente de Vallecas | 39,100 | new clubhouses and press box, a few seats removed |
 | 2006 | Mérida Henequeneros | Modernization | Estadio Itzimná | 32,500 | suites added, the outfield rebuilt |
-| 2006 | Mexico City Diablos Rojos | New ballpark | Estadio de los Diablos Rojos | 48,300 | modern ballpark: a new home |
+| 2006 | Mexico City Diablos Rojos | New ballpark | Estadio Buenavista | 48,300 | modern ballpark: a new home |
 | 2006 | Montevideo Charrúas | New ballpark | Parque de la Rambla | 39,600 | modern ballpark: a new home |
 | 2006 | Porto Alegre Farrapos | Modernization | Estádio dos Farrapos | 29,500 | new seats, scoreboard and concourses |
-| 2006 | Sydney Blue Sox | New ballpark | Sydney Yards | 47,800 | modern ballpark: a new home |
+| 2006 | Sydney Blue Sox | New ballpark | White Bay Park | 47,800 | modern ballpark: a new home |
 | 2006 | Sydney Waratahs | Modernization | Homebush Stadium | 39,800 | new seats, scoreboard and concourses |
 | 2007 | Amarillo Armadillos | Modernization | Route 66 Park | 40,800 | suites added, the outfield rebuilt |
-| 2007 | Auckland Tuatara | New ballpark | Auckland Yards | 40,100 | modern ballpark: a new home |
+| 2007 | Auckland Tuatara | New ballpark | Viaduct Basin Park | 40,100 | modern ballpark: a new home |
 | 2007 | Chihuahua Revolucionarios | Renovation | Parque Nombre de Dios | 36,300 | rebuilt in place, same name |
-| 2007 | Culiacán Tomateros | New ballpark | Nuevo Estadio Culiacán | 40,800 | modern ballpark: a new home |
+| 2007 | Culiacán Tomateros | New ballpark | Estadio Tres Ríos | 40,800 | modern ballpark: a new home |
 | 2007 | Glasgow Thistles | New ballpark | Broomielaw Park | 41,300 | modern ballpark: a new home |
-| 2007 | Guatemala City Quetzales | New ballpark | Parque del Quetzal | 39,900 | modern ballpark: a new home |
+| 2007 | Guatemala City Quetzales | New ballpark | Parque Gerona | 39,900 | modern ballpark: a new home |
 | 2007 | Kinshasa Leopards | Modernization | Stade de Matonge | 40,400 | new clubhouses and press box, a few seats removed |
 | 2007 | London Ravens | Renovation | Mile End Park | 36,600 | rebuilt in place, same name |
 | 2007 | Munich Monks | Modernization | Stadion Sendling | 45,300 | suites added, the outfield rebuilt |
 | 2007 | Santiago Huasos | New ballpark | Parque Mapocho | 41,200 | modern ballpark: a new home |
-| 2007 | Sapporo Fighters | New ballpark | Fighters Dome | 39,400 | modern ballpark: a new home |
-| 2008 | Accra Black Stars | New ballpark | Black Stars Ballpark | 42,400 | modern ballpark: a new home |
-| 2008 | Algiers Fennecs | Modernization | Stade de la Casbah | 40,700 | suites added, the outfield rebuilt |
-| 2008 | Houston Astros | New ballpark | Houston Yards | 43,700 | modern ballpark: a new home |
-| 2008 | Managua Volcanes | New ballpark | Nuevo Estadio Managua | 48,500 | modern ballpark: a new home |
-| 2008 | Oklahoma City Comets | New ballpark | Comets Ballpark | 39,400 | modern ballpark: a new home |
-| 2008 | Rosario Canallas | Modernization | Parque del Paraná | 37,800 | suites added, the outfield rebuilt |
+| 2007 | Sapporo Fighters | New ballpark | Naebo Kyujo | 39,400 | modern ballpark: a new home |
+| 2008 | Accra Black Stars | New ballpark | Ga Mashie Park | 42,400 | modern ballpark: a new home |
+| 2008 | Algiers Fennecs | Modernization | Stade du Hamma | 40,700 | suites added, the outfield rebuilt |
+| 2008 | Houston Astros | New ballpark | Allen's Landing Park | 43,700 | modern ballpark: a new home |
+| 2008 | Managua Volcanes | New ballpark | Estadio Acahualinca | 48,500 | modern ballpark: a new home |
+| 2008 | Oklahoma City Comets | New ballpark | Deep Deuce Park | 39,400 | modern ballpark: a new home |
+| 2008 | Rosario Canallas | Modernization | Estadio Puerto Norte | 37,800 | suites added, the outfield rebuilt |
 | 2008 | Santiago de los Caballeros Cibaeños | Renovation | Parque del Yaque | 36,900 | rebuilt in place, same name |
-| 2008 | St. Petersburg Horsemen | New ballpark | Park Belye Nochi | 45,800 | modern ballpark: a new home |
-| 2008 | Tampa Bay Rays | New ballpark | Tampa Bay Yards | 42,000 | modern ballpark: a new home |
+| 2008 | St. Petersburg Horsemen | New ballpark | Stadion Galernaya Gavan | 45,800 | modern ballpark: a new home |
+| 2008 | Tampa Bay Rays | New ballpark | Ybor Channel Park | 42,000 | modern ballpark: a new home |
 | 2008 | Tel Aviv Sabras | Modernization | Yarkon Stadium | 36,200 | new seats, scoreboard and concourses |
 | 2009 | Brooklyn Robins | New ballpark | Gowanus Yards | 41,900 | modern ballpark: a new home |
-| 2009 | Columbus Clippers | New ballpark | Columbus Ballpark | 40,700 | modern ballpark: a new home |
+| 2009 | Columbus Clippers | New ballpark | Franklinton Field | 40,700 | modern ballpark: a new home |
 | 2009 | Dhaka Rickshaws | Renovation | Dacca Stadium | 42,500 | rebuilt in place, same name |
 | 2009 | Hollywood Stars | New ballpark | Sunset Boulevard Park | 40,200 | modern ballpark: a new home |
 | 2009 | Madrid Blancos | Modernization | Estadio de la Castellana | 39,000 | new seats, scoreboard and concourses |
 | 2009 | Mumbai Monsoon | Renovation | Dadar Ground | 35,800 | rebuilt in place, same name; center comes in from 415 feet to 400 |
 | 2009 | Newark Peppers | New ballpark | Passaic Riverfront Park | 40,800 | modern ballpark: a new home |
 | 2009 | Port of Spain Steelpans | Modernization | Queen's Park Stadium | 36,600 | new seats, scoreboard and concourses |
-| 2009 | Prague Golems | New ballpark | Ballpark Praha | 42,800 | modern ballpark: a new home |
-| 2009 | San José Cafetaleros | New ballpark | Parque del Café | 38,700 | modern ballpark: a new home |
+| 2009 | Prague Golems | New ballpark | Stadion Karlín | 42,800 | modern ballpark: a new home |
+| 2009 | San José Cafetaleros | New ballpark | Estadio de la Aduana | 38,700 | modern ballpark: a new home |
 | 2009 | San Juan Senadores | Renovation | Parque del Condado | 46,600 | rebuilt in place, same name |
-| 2010 | Barcelona Blaugrana | New ballpark | Nuevo Estadio Barcelona | 41,800 | modern ballpark: a new home |
+| 2010 | Barcelona Blaugrana | New ballpark | Camp del Poblenou | 41,800 | modern ballpark: a new home |
 | 2010 | Edinburgh Unicorns | Renovation | Powderhall Park | 35,400 | rebuilt in place, same name |
-| 2010 | Hagåtña Coconut Crabs | New ballpark | Hagåtña Ballpark | 38,300 | modern ballpark: a new home |
-| 2010 | Knoxville Smokies | Modernization | Knoxville Ballpark | 38,800 | suites added, the outfield rebuilt |
+| 2010 | Hagåtña Coconut Crabs | New ballpark | Apugan Field | 38,300 | modern ballpark: a new home |
+| 2010 | Knoxville Smokies | Modernization | Second Creek Park | 38,800 | suites added, the outfield rebuilt |
 | 2010 | Medellín Paisas | Modernization | Estadio Atanasio Girardot | 32,200 | new clubhouses and press box, a few seats removed |
-| 2010 | Panama City Canaleros | New ballpark | Estadio de los Canaleros | 42,700 | modern ballpark: a new home |
-| 2010 | Surabaya Sharks | New ballpark | Kalimas Park | 39,600 | modern ballpark: a new home |
-| 2010 | Toronto Blue Jays | New ballpark | Blue Jays Ballpark | 42,700 | modern ballpark: a new home |
+| 2010 | Panama City Canaleros | New ballpark | Estadio Cerro Ancón | 42,700 | modern ballpark: a new home |
+| 2010 | Surabaya Sharks | New ballpark | Stadion Jembatan Merah | 39,600 | modern ballpark: a new home |
+| 2010 | Toronto Blue Jays | New ballpark | Cherry Street Park | 42,700 | modern ballpark: a new home |
 | 2010 | Valencia Ratpenats | Modernization | Estadi Municipal de València | 38,700 | new seats, scoreboard and concourses |
-| 2010 | Zurich Gnomes | New ballpark | Ballpark Zürich | 42,000 | modern ballpark: a new home |
+| 2010 | Zurich Gnomes | New ballpark | Stadion Hardbrücke | 42,000 | modern ballpark: a new home |
 | 2011 | Cologne Heinzels | Renovation | Rheinstadion Köln | 41,100 | rebuilt in place, same name |
 | 2011 | Denver Grizzlies | Modernization | Union Station Park | 40,900 | suites added, the outfield rebuilt |
-| 2011 | Hermosillo Naranjeros | New ballpark | Nuevo Estadio Hermosillo | 42,500 | modern ballpark: a new home |
+| 2011 | Hermosillo Naranjeros | New ballpark | Estadio Villa de Seris | 42,500 | modern ballpark: a new home |
 | 2011 | Ho Chi Minh City Rivermen | Modernization | Bach Dang Park | 42,100 | suites added, the outfield rebuilt |
-| 2011 | Istanbul Janissaries | New ballpark | Bosfor Park | 42,100 | modern ballpark: a new home |
-| 2011 | Mazatlán Faroleros | New ballpark | Parque del Faro | 39,400 | modern ballpark: a new home |
+| 2011 | Istanbul Janissaries | New ballpark | Yedikule Stadyumu | 42,100 | modern ballpark: a new home |
+| 2011 | Mazatlán Faroleros | New ballpark | Estadio Playa Sur | 39,400 | modern ballpark: a new home |
 | 2011 | Shizuoka Fujiyamas | Renovation | Sunpu Field | 42,100 | rebuilt in place, same name |
-| 2011 | Torreón Algodoneros | New ballpark | Estadio de los Algodoneros | 45,600 | modern ballpark: a new home |
-| 2011 | Washington Nationals | New ballpark | Washington Yards | 43,000 | modern ballpark: a new home |
+| 2011 | Torreón Algodoneros | New ballpark | Estadio de las Noas | 45,600 | modern ballpark: a new home |
+| 2011 | Washington Nationals | New ballpark | Florida Avenue Park | 43,000 | modern ballpark: a new home |
 | 2012 | Abu Dhabi Oryx | Modernization | Al-Bateen Ground | 32,300 | suites added, the outfield rebuilt |
-| 2012 | Belgrade Wolves | New ballpark | Park Ušće | 41,400 | modern ballpark: a new home |
+| 2012 | Belgrade Wolves | New ballpark | Stadion Dorćol | 41,400 | modern ballpark: a new home |
 | 2012 | Copenhagen Vikings | Modernization | Fælled Stadion | 30,000 | new seats, scoreboard and concourses |
-| 2012 | Kobe Blue Wave | New ballpark | Port Island Park | 41,000 | modern ballpark: a new home |
+| 2012 | Kobe Blue Wave | New ballpark | Nada Kyujo | 41,000 | modern ballpark: a new home |
 | 2012 | Lagos Lions | Modernization | Yaba Ground | 46,500 | new seats, scoreboard and concourses |
-| 2012 | Nashville Sounds | New ballpark | Sounds Ballpark | 38,700 | modern ballpark: a new home |
-| 2012 | Veracruz Jarochos | New ballpark | Parque San Juan de Ulúa | 41,200 | modern ballpark: a new home |
-| 2012 | Wellington Gales | New ballpark | Lambton Quay Park | 39,700 | modern ballpark: a new home |
-| 2013 | Atlanta Braves | New ballpark | Atlanta Yards | 43,200 | modern ballpark: a new home |
-| 2013 | Bogotá Libertadores | Modernization | Parque Monserrate | 39,400 | suites added, the outfield rebuilt |
+| 2012 | Nashville Sounds | New ballpark | Rolling Mill Hill Park | 38,700 | modern ballpark: a new home |
+| 2012 | Veracruz Jarochos | New ballpark | Parque La Huaca | 41,200 | modern ballpark: a new home |
+| 2012 | Wellington Gales | New ballpark | Thorndon Quay Park | 39,700 | modern ballpark: a new home |
+| 2013 | Atlanta Braves | New ballpark | Edgewood Avenue Park | 43,200 | modern ballpark: a new home |
+| 2013 | Bogotá Libertadores | Modernization | Parque Paloquemao | 39,400 | suites added, the outfield rebuilt |
 | 2013 | Calcutta Royal Bengals | Modernization | Howrah Bridge Park | 38,900 | suites added, the outfield rebuilt |
-| 2013 | Dakar Baobabs | New ballpark | Parc des Baobabs | 37,900 | modern ballpark: a new home |
+| 2013 | Dakar Baobabs | New ballpark | Stade de Soumbédioune | 37,900 | modern ballpark: a new home |
 | 2013 | Hiroshima Carp | New ballpark | Otagawa Kyujo | 41,100 | modern ballpark: a new home |
 | 2013 | Lima Incas | Modernization | Parque Costa Verde | 39,400 | new seats, scoreboard and concourses |
-| 2013 | Naples Vesuvians | New ballpark | Stadio dei Vesuvians | 39,000 | modern ballpark: a new home |
+| 2013 | Naples Vesuvians | New ballpark | Stadio dei Granili | 39,000 | modern ballpark: a new home |
 | 2013 | Oakland Acorns | Modernization | Jack London Park | 40,800 | suites added, the outfield rebuilt |
-| 2013 | Raleigh Oaks | New ballpark | Raleigh Yards | 38,700 | modern ballpark: a new home |
+| 2013 | Raleigh Oaks | New ballpark | Boylan Heights Park | 38,700 | modern ballpark: a new home |
 | 2014 | Addis Ababa Walias | Modernization | Entoto Park | 41,300 | new clubhouses and press box, a few seats removed |
-| 2014 | Brisbane Bandits | New ballpark | Bandits Ballpark | 40,800 | modern ballpark: a new home |
-| 2014 | Guadalajara Mariachis | New ballpark | Estadio de los Mariachis | 48,400 | modern ballpark: a new home |
+| 2014 | Brisbane Bandits | New ballpark | Teneriffe Wharf Park | 40,800 | modern ballpark: a new home |
+| 2014 | Guadalajara Mariachis | New ballpark | Estadio de Analco | 48,400 | modern ballpark: a new home |
 | 2014 | Kansas City Royals | Renovation | Blue Valley Park | 43,500 | rebuilt in place, same name |
-| 2014 | Karachi Kings | Modernization | Karachi Ballpark | 39,700 | new clubhouses and press box, a few seats removed |
-| 2014 | Liverpool Liverbirds | Modernization | Mersey Docks Park | 41,500 | new clubhouses and press box, a few seats removed |
+| 2014 | Karachi Kings | Modernization | Clifton Ground | 39,700 | new clubhouses and press box, a few seats removed |
+| 2014 | Liverpool Liverbirds | Modernization | Clarence Dock Ground | 41,500 | new clubhouses and press box, a few seats removed |
 | 2014 | Rome Eagles | Modernization | Stadio Tor di Quinto | 39,800 | suites added, the outfield rebuilt |
 | 2014 | Sydney Waratahs | New ballpark | Parramatta River Park | 39,000 | modern ballpark: a new home |
 | 2014 | Tel Aviv Sabras | New ballpark | Jaffa Port Park | 38,300 | modern ballpark: a new home |
 | 2015 | Belo Horizonte Mineiros | Modernization | Parque da Pampulha | 39,500 | new seats, scoreboard and concourses |
 | 2015 | Chicago Whales | Modernization | Weeghman Park | 34,600 | new seats, scoreboard and concourses |
 | 2015 | Edmonton Klondikers | Expansion | Rossdale Field | 40,900 | a second deck over the grandstand |
-| 2015 | Mérida Henequeneros | New ballpark | Parque del Henequén | 39,300 | modern ballpark: a new home |
+| 2015 | Mérida Henequeneros | New ballpark | Estadio La Plancha | 39,300 | modern ballpark: a new home |
 | 2015 | Portland Beavers | Modernization | Willamette Heights Park | 34,300 | suites added, the outfield rebuilt |
-| 2015 | San Diego Padres | New ballpark | San Diego Yards | 46,300 | modern ballpark: a new home |
+| 2015 | San Diego Padres | New ballpark | Tuna Harbor Park | 46,300 | modern ballpark: a new home |
 | 2015 | Savannah Privateers | Renovation | Bull River Stadium | 28,500 | rebuilt in place, same name |
-| 2015 | Seoul Heroes | New ballpark | Heroes Park | 42,000 | modern ballpark: a new home |
+| 2015 | Seoul Heroes | New ballpark | Ttukseom Yagujang | 42,000 | modern ballpark: a new home |
 | 2015 | Valencia Navegantes | Modernization | Estadio del Cabriales | 33,400 | new seats, scoreboard and concourses |
