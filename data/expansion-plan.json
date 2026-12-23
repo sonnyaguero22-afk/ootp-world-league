@@ -9554,7 +9554,65 @@
      "sub": 0,
      "div": 9,
      "divFrom1969": 9,
-     "park": "modern ballpark"
+     "park": "modern ballpark",
+     "abbr": "CBA",
+     "logo": "cordoba_serranos.png",
+     "colors": [
+      "#7A4A2B",
+      "#8FC1DE",
+      "#1B1613",
+      "#7A4A2B"
+     ],
+     "ootp": {
+      "nation": 9,
+      "cityId": 16173
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Río Cuarto",
+       "nick": "Domadores"
+      },
+      {
+       "level": "AA",
+       "city": "Villa María",
+       "nick": "Lecheros"
+      },
+      {
+       "level": "A",
+       "city": "Alta Gracia",
+       "nick": "Relojeros"
+      }
+     ],
+     "farmAbbr": [
+      "RCU",
+      "VMA",
+      "AGR"
+     ],
+     "firstPark": {
+      "park": "Estadio La Cañada",
+      "capacity": 35000,
+      "lines": [
+       330,
+       360,
+       382,
+       404,
+       378,
+       352,
+       322
+      ],
+      "walls": [
+       8,
+       8,
+       8,
+       8,
+       8,
+       14,
+       14
+      ],
+      "quirk": "named for the Cañada, the stream that runs through the middle of the city between high stone walls; the 14-foot wall in right is built of the same pale stone, and the Sierras Chicas stand blue behind home plate at sunset",
+      "rule": "A ball that hits the stone cap of the right field wall and drops back is in play. One that lands on top and stays there is a double."
+     }
     },
     {
      "city": "Praia",
@@ -9566,7 +9624,65 @@
      "park": "modern ballpark",
      "note": "the islands' own music",
      "added": "swap, December 2026",
-     "replaced": "Zaragoza Maños"
+     "replaced": "Zaragoza Maños",
+     "abbr": "PRI",
+     "logo": "praia_mornas.png",
+     "colors": [
+      "#1D64AE",
+      "#F08A24",
+      "#121A28",
+      "#1D64AE"
+     ],
+     "ootp": {
+      "nation": 37,
+      "cityId": 60796
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Mindelo",
+       "nick": "Coladeiras"
+      },
+      {
+       "level": "AA",
+       "city": "Assomada",
+       "nick": "Batuqueiras"
+      },
+      {
+       "level": "A",
+       "city": "São Filipe",
+       "nick": "Cafeeiros"
+      }
+     ],
+     "farmAbbr": [
+      "MND",
+      "ASO",
+      "SFP"
+     ],
+     "firstPark": {
+      "park": "Estádio do Platô",
+      "capacity": 30000,
+      "lines": [
+       336,
+       366,
+       386,
+       406,
+       380,
+       356,
+       328
+      ],
+      "walls": [
+       10,
+       10,
+       8,
+       8,
+       8,
+       8,
+       8
+      ],
+      "quirk": "below the Plateau, the old town on its flat-topped rock, with the Atlantic beyond right field; the northeast trade wind blows in from left most of the year, and in winter it carries dust from the Sahara",
+      "rule": "When the dry haze from the Sahara hides the center field fence from home plate, play stops until the umpire can see it again."
+     }
     }
    ]
   },
