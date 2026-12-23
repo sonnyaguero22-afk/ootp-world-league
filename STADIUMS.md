@@ -8,7 +8,7 @@ Enter each change in OOTP (the autopilot does it from `autopilot/offseason.json`
 
 Club legends go with the club: each park holds the club's Hall of Fame gallery and statues (`hof.js`), which move to a new park when it opens; `autopilot/offseason.json` lists them as `legends` on each new park. When naming a future park or part of one, a club legend already in its hall is a good name.
 
-Club kinds: 32 lifers, 110 traditional, 56 movers.
+Club kinds: 34 lifers, 110 traditional, 56 movers.
 
 | Season | Club | Change | Park | Capacity | Notes |
 |---|---|---|---|---|---|
@@ -1083,6 +1083,8 @@ Club kinds: 32 lifers, 110 traditional, 56 movers.
 | 1984 | Halifax Bluenoses | New ballpark | North Common Field | 27,000 | the park the club joined the league with |
 | 1984 | Tehran Simurghs | Renovation | Amjadieh Ground | 37,400 | rebuilt in place, same name |
 | 1984 | Wellington Gales | Expansion | Kilbirnie Park | 35,200 | extra seats along the foul lines |
+| 1985 | Birmingham Barons | New ballpark | Sloss Field | 30,000 | the park the club joined the league with |
+| 1985 | Bucharest Haiduks | New ballpark | Stadionul Obor | 34,000 | the park the club joined the league with |
 | 1985 | Lisbon Caravels | Expansion | Estádio da Ajuda | 32,300 | extra seats along the foul lines |
 | 1985 | Sevilla Naranjas | Expansion | Campo de Tablada | 39,700 | new bleachers in the outfield |
 | 1985 | Tel Aviv Sabras | Renovation | Yarkon Stadium | 38,700 | rebuilt in place, same name |

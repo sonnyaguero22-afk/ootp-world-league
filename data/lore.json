@@ -1158,5 +1158,20 @@
  {"y":1984,"t":621,"c":"crowd","n":0,"i":0,"from":1984,"text":"[T621] announced a sellout at Homebush Stadium. A reporter counted the crowd by hand, twice, and got a third of it."},
  {"y":1984,"v":1984,"text":"The Classic came to Baltimore. Tokyo's committee took the seats it had been offered at Druid Hill Field, behind a pillar, and sent back a polite note about the view. Dominican Republic won it, and left the other two to their argument."},
  {"y":1984,"v":1988,"text":"Supporters in Manchester held a mock Classic of their own, hosted by Manchester. Manchester won."}
+],
+"1985": [
+ {"y":1985,"r":"Yankees–Red Sox rivalry","p":"8-37","k":"board","i":3,"x":8,"text":"[T8] sent [t37] a bill for three broken seats. It was paid in small coins, delivered by the sack."},
+ {"y":1985,"r":"Cascadia rivalry","p":"4-12","k":"ban","i":1,"x":4,"len":3,"text":"After the fighting of September 15, [y1984], both clubs stopped selling tickets to anyone with an address in the other's city. It was to last three seasons."},
+ {"y":1985,"r":"Clásico venezolano","p":"16-46","k":"clash","i":3,"x":16,"d":"09-23","text":"A row in the September 23 crowd spread from one section to six. 90 people were hurt. Each side said the other had started it, and both published a diagram."},
+ {"y":1985,"r":"O Clássico","p":"68-76","k":"home","i":1,"x":68,"d":"06-16","text":"[G76] got the dragon's head back on June 16, 26 years after losing it. They have not said how, and [g68] would rather not."},
+ {"y":1985,"r":"North–South rivalry","p":"59-62","k":"umpire","i":5,"x":62,"d":"08-27","text":"[T59] lost 2–1 on August 27 and sent the plate umpire a pair of spectacles. He wore them to the next meeting, and called the first pitch a strike."},
+ {"y":1985,"r":"South African rivalry","p":"66-99","k":"board","i":8,"x":66,"d":"09-29","text":"[T66] refused to lend [t99] a tarpaulin when it rained on September 29. [T99] have mentioned it in every annual report since."},
+ {"y":1985,"r":"Emirates derby","p":"71-82","k":"ban","i":0,"x":82,"len":3,"text":"After the fighting of September 18, [y1984], the league barred travelling supporters from this fixture for three seasons."},
+ {"y":1985,"r":"Sydney–Melbourne rivalry","p":"54-73","k":"umpire","i":0,"x":73,"d":"06-12","text":"One call decided the June 12 game. [T73], beaten 7–6, printed a nine-page dossier on the umpire's eyesight and mailed it to every club."},
+ {"y":1985,"r":"Clássico Rio–São Paulo","p":"25-419","k":"home","i":3,"x":25,"d":"08-19","text":"[G25] gave the tram plate back on August 19, 21 years after it was taken, on a cushion. A very old cheese was found inside the wrapping."},
+ {"y":1985,"r":"Mediterranean derby","p":"52-514","k":"show","i":7,"x":52,"text":"A postcard of the paper giant on a beach arrived at [s514] offices. The message was that it was happy where it was."},
+ {"y":1985,"t":621,"c":"crowd","n":1,"i":0,"from":1984,"text":"[T621] said the reporter had missed everyone in line for the toilets."},
+ {"y":1985,"t":76,"c":"land","n":0,"i":1,"from":1985,"text":"The parking lots at Estádio Nacional de Beisebol were sold to a company with no telephone. Its address was [s76] own."},
+ {"y":1985,"v":1984,"text":"The league closed the Baltimore file with the page still missing. Tokyo's committee said it would keep its own copy open."}
 ]
 }
