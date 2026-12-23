@@ -7053,6 +7053,92 @@
   "#F4F5F8",
   "#2D2A4A"
  ],
+ "wbc_cur_2011.png": [
+  "#002B7F",
+  "#F9E814",
+  "#2E9A4E"
+ ],
+ "wbc_fra_2012.png": [
+  "#0055A4",
+  "#FFFFFF",
+  "#EF4135"
+ ],
+ "wbc_gre_2012.png": [
+  "#0D5EAF",
+  "#FFFFFF",
+  "#C98A2B"
+ ],
+ "wbc_phi_2012.png": [
+  "#0038A8",
+  "#CE1126",
+  "#FCD116",
+  "#FFFFFF"
+ ],
+ "wbc_chn_2012.png": [
+  "#DE2910",
+  "#FFDE00",
+  "#FFFFFF"
+ ],
+ "wbc_tpe_2012.png": [
+  "#00247D",
+  "#D3202E",
+  "#FFFFFF"
+ ],
+ "wbc_nzl_2012.png": [
+  "#0B0C0E",
+  "#C7CCD1",
+  "#FFFFFF"
+ ],
+ "wbc_tur_2012.png": [
+  "#E30A17",
+  "#FFFFFF",
+  "#1B4F9C",
+  "#1FA3A8"
+ ],
+ "wbc_sin_2012.png": [
+  "#EF3340",
+  "#FFFFFF"
+ ],
+ "wbc_ven_2006.png": [
+  "#FFCC00",
+  "#00247D",
+  "#CF142B",
+  "#FFFFFF"
+ ],
+ "wbc_ita_2008.png": [
+  "#0B5FB4",
+  "#008C45",
+  "#FFFFFF",
+  "#CD212A"
+ ],
+ "wbc_aut_2008.png": [
+  "#C8102E",
+  "#FFFFFF",
+  "#1B1418"
+ ],
+ "wbc_ind_2008.png": [
+  "#FF9933",
+  "#FFFFFF",
+  "#138808",
+  "#000080"
+ ],
+ "wbc_prk_2008.png": [
+  "#024FA2",
+  "#ED1C27",
+  "#FFFFFF",
+  "#5D6B80"
+ ],
+ "wbc_aus_2008.png": [
+  "#00843D",
+  "#FFCD00",
+  "#FFFFFF"
+ ],
+ "wbc_arg_2008.png": [
+  "#75AADB",
+  "#FFFFFF",
+  "#F6B40E",
+  "#1D3557"
+ ],
  "classic_1904.png": [
   "#123A5E",
   "#D9A441"
@@ -7232,45 +7318,5 @@
  "div_southeast_asia_1969.png": [
   "#4A2A6B",
   "#D4AF37"
- ],
- "wbc_ven_2006.png": [
-  "#FFCC00",
-  "#00247D",
-  "#CF142B",
-  "#FFFFFF"
- ],
- "wbc_ita_2008.png": [
-  "#0B5FB4",
-  "#008C45",
-  "#FFFFFF",
-  "#CD212A"
- ],
- "wbc_aut_2008.png": [
-  "#C8102E",
-  "#FFFFFF",
-  "#1B1418"
- ],
- "wbc_ind_2008.png": [
-  "#FF9933",
-  "#FFFFFF",
-  "#138808",
-  "#000080"
- ],
- "wbc_prk_2008.png": [
-  "#024FA2",
-  "#ED1C27",
-  "#FFFFFF",
-  "#5D6B80"
- ],
- "wbc_aus_2008.png": [
-  "#00843D",
-  "#FFCD00",
-  "#FFFFFF"
- ],
- "wbc_arg_2008.png": [
-  "#75AADB",
-  "#FFFFFF",
-  "#F6B40E",
-  "#1D3557"
  ]
 }
