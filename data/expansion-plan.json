@@ -8977,7 +8977,65 @@
      "sub": 0,
      "div": 6,
      "divFrom1969": 6,
-     "park": "modern ballpark"
+     "park": "modern ballpark",
+     "abbr": "TIJ",
+     "logo": "tijuana_toros.png",
+     "colors": [
+      "#B3202C",
+      "#1D1A1B",
+      "#F3C04B",
+      "#B3202C"
+     ],
+     "ootp": {
+      "nation": 124,
+      "cityId": 79944
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Mexicali",
+       "nick": "Cachanillas"
+      },
+      {
+       "level": "AA",
+       "city": "Ensenada",
+       "nick": "Vaquitas"
+      },
+      {
+       "level": "A",
+       "city": "San Luis Río Colorado",
+       "nick": "Datileros"
+      }
+     ],
+     "farmAbbr": [
+      "MXL",
+      "ESN",
+      "SLR"
+     ],
+     "firstPark": {
+      "park": "Estadio Cerro Colorado",
+      "capacity": 38000,
+      "lines": [
+       328,
+       362,
+       384,
+       403,
+       384,
+       360,
+       326
+      ],
+      "walls": [
+       8,
+       8,
+       8,
+       8,
+       10,
+       12,
+       12
+      ],
+      "quirk": "on the slope under Cerro Colorado, the red hill seen from most of the city, with the lights of San Diego beyond left field; the outfield wall is painted over by a different local muralist every season",
+      "rule": "A ball that strikes the signature on the outfield mural is a double, and the painter throws out the first pitch the next day."
+     }
     },
     {
      "city": "Reykjavík",
@@ -8989,7 +9047,65 @@
      "park": "modern ballpark",
      "note": "the northernmost club",
      "added": "swap, December 2026",
-     "replaced": "Málaga Boquerones"
+     "replaced": "Málaga Boquerones",
+     "abbr": "RVK",
+     "logo": "reykjavik_puffins.png",
+     "colors": [
+      "#1E2A44",
+      "#F26A21",
+      "#FFFFFF",
+      "#1E2A44"
+     ],
+     "ootp": {
+      "nation": 89,
+      "cityId": 67002
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Akureyri",
+       "nick": "Herring Girls"
+      },
+      {
+       "level": "AA",
+       "city": "Selfoss",
+       "nick": "Hot Springs"
+      },
+      {
+       "level": "A",
+       "city": "Húsavík",
+       "nick": "Humpbacks"
+      }
+     ],
+     "farmAbbr": [
+      "AKY",
+      "SFS",
+      "HVK"
+     ],
+     "firstPark": {
+      "park": "Laugardalur Ballpark",
+      "capacity": 24000,
+      "lines": [
+       325,
+       355,
+       375,
+       395,
+       375,
+       355,
+       325
+      ],
+      "walls": [
+       14,
+       14,
+       12,
+       12,
+       12,
+       14,
+       14
+      ],
+      "quirk": "in the valley where the city once washed its clothes in the hot springs; the field is heated from below by the same water, so steam lies over the outfield on cold nights, and in June no lights are needed at all",
+      "rule": "When steam hides an outfielder from the plate umpire, the pitcher waits until he waves his glove."
+     }
     }
    ]
   },
