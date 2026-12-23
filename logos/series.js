@@ -1112,6 +1112,44 @@ module.exports = ({ SANS }) => {
         + `<text x="250" y="156" font-family="${FN}" font-size="62" fill="url(#ws29y)" text-anchor="middle" textLength="132" lengthAdjust="spacingAndGlyphs"${halo(K, 6)}>2029</text>`
         + `<rect data-edge="" x="-64" y="-160" width="628" height="662" fill="none"/>`; } };
 
+  // 2030: the bottle (ws_2030.png)
+  out['ws_2030.png'] = { colors: ['#14213D', '#C8102E', '#0E5A3C', '#F0D48A'],
+    about: 'The 2030 logo has been kept on ice, because nobody is allowed to open it early. The glass is green for the World, the foil and the label are red for the Americas, and it takes both of them to make a bottle. Clubs used to drink champagne when they won. The Pittsburgh Pirates of 1960 are the usual answer to who started throwing it, though beer and champagne had been going over players\' heads for years before that. The clubhouse attendants hang plastic sheets over the lockers in the late innings, and if the other side ties the game they have to take them down again. No club appears on it.',
+    svg: () => {
+      const n1 = v => (+v).toFixed(1);
+      const range = (n, g) => Array.from({ length: n }, (_, i) => g(i)).join('');
+      const p = (d, fill, w = 0, stroke = 'none', extra = '') => `<path d="${d}" fill="${fill}" stroke="${stroke}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"${extra}/>`;
+      const ln = (d, c, w, extra = '') => p(d, 'none', w, c, extra);
+      const dot = (x, y, r, fill, w = 0, stroke = 'none', extra = '') => `<circle cx="${n1(x)}" cy="${n1(y)}" r="${n1(r)}" fill="${fill}" stroke="${stroke}" stroke-width="${w}"${extra}/>`;
+      const g = (t, ...s) => `<g transform="${t}">${s.join('')}</g>`;
+      const clip = (id, d, inner) => `<clipPath id="${id}"><path d="${d}"/></clipPath><g clip-path="url(#${id})">${inner}</g>`;
+      const lin = (id, stops, dir = 'x1="0" y1="0" x2="0" y2="1"') => `<linearGradient id="${id}" ${dir}>${stops.map(([o, c]) => `<stop offset="${o}" stop-color="${c}"/>`).join('')}</linearGradient>`;
+      const W = '#FFFFFF';
+      const sil = (f, k, c = '#FFFFFF', q = [50, 34, 14]) => f(k, q[0]) + f(c, q[1]) + f(k, q[2]);
+      const K = '#0A1226', N = '#14213D', NL = '#3B5088', R = '#C8102E', RL = '#EE4A5E', RD = '#7E0820', G = '#0E5A3C', GL = '#2F9B6C', GH = '#9BE0BE', GD = '#06301F', Y = '#F0D48A', YL = '#FFE9A8', YH = '#FFF9E2', YD = '#B98A2C', C = '#FFFBEF', A = '#CFE3F2', AD = '#8FB3D1', FN = 'Bodoni MT Black';
+      const TILT = 'translate(250 330) rotate(16)';
+      const BT = 'M-46,-250 H46 V-190 C46,-120 142,-96 146,-6 V236 C146,258 134,268 112,268 H-112 C-134,268 -146,258 -146,236 V-6 C-142,-96 -46,-120 -46,-190 Z';
+      const FO = 'M-50,-262 H50 V-190 C52,-150 78,-122 100,-100 L74,-84 L50,-104 L25,-80 L0,-102 L-25,-80 L-50,-104 L-74,-84 L-100,-100 C-78,-122 -52,-150 -50,-190 Z', LIP = 'M-58,-290 H58 C66,-290 66,-258 58,-258 H-58 C-66,-258 -66,-290 -58,-290 Z';
+      const LB = 'M-172,-22 Q0,18 172,-22 V170 Q0,210 -172,170 Z';
+      // the foam: a crown of it out of the neck, and what runs down
+      const FM = [[0, -330, 50], [-52, -322, 40], [50, -326, 42], [-30, -376, 40], [34, -384, 44], [-88, -352, 30], [92, -360, 34], [-70, -398, 32], [78, -418, 36], [4, -428, 42], [-34, -452, 28], [44, -466, 32], [-66, -286, 26], [68, -284, 28], [74, -246, 20], [-72, -250, 18]];
+      const DR = [[-140, -330, 13], [-122, -420, 16], [-86, -470, 12], [138, -400, 15], [136, -334, 11], [118, -476, 14], [6, -506, 14]];
+      const CORK = 'M-34,44 L-26,2 C-56,-4 -58,-52 -30,-60 C-12,-68 12,-68 30,-60 C58,-52 56,-4 26,2 L34,44 Q0,56 -34,44 Z', CT = 'translate(196 -92) rotate(-38) scale(1.15)';
+      const TAG = 'M-84,206 H84 C96,206 100,214 100,222 V272 C100,286 92,294 80,294 H-80 C-92,294 -100,286 -100,272 V222 C-100,214 -96,206 -84,206 Z';
+      const all = (c, w) => g(TILT, ...[BT, FO, LIP, LB, TAG].map(d => p(d, c, w, c)), ...FM.map(q => dot(...q, c, w, c)), ...DR.map(q => dot(...q, c, w, c))) + g(CT, p(CORK, c, w, c));
+      const word = (id, s, t, w, f, e = '', dy = 0) => `<g transform="translate(0 ${dy})"><text font-family="${FN}" font-size="${s}" fill="${f}" text-anchor="middle"${e}><textPath href="#${id}" startOffset="50%" textLength="${w}" lengthAdjust="spacingAndGlyphs">${t}</textPath></text></g>`;
+      const halo = (c, w) => ` stroke="${c}" stroke-width="${w}" paint-order="stroke" stroke-linejoin="round"`;
+      const lab = (id, s, t, w) => word(id, s, t, w, K, halo(K, 14), 4) + word(id, s, t, w, K, halo(K, 11)) + word(id, s, t, w, 'url(#ws30c)');
+      return `<defs>${lin('ws30g', [[0, GD], [.18, GL], [.42, G], [1, GD]], 'x1="0" y1="0" x2="1" y2="0"')}${lin('ws30r', [[0, RL], [.45, R], [1, RD]], 'x1="0" y1="0" x2="1" y2=".25"')}${lin('ws30f', [[0, RD], [.25, RL], [.55, R], [1, RD]], 'x1="0" y1="0" x2="1" y2="0"')}${lin('ws30c', [[0, W], [.55, C], [1, YL]])}${lin('ws30y', [[0, YH], [.4, Y], [1, YD]])}${lin('ws30n', [[0, NL], [.5, N], [1, K]])}${lin('ws30t', [[0, '#F3CF9C'], [.5, '#D9A566'], [1, '#9A6430']], 'x1="0" y1="0" x2="1" y2="0"')}<path id="ws30a" d="M-172,66 Q0,106 172,66"/><path id="ws30b" d="M-172,143 Q0,183 172,143"/></defs>` + sil(all, K)
+        + g(TILT, p(BT, 'url(#ws30g)', 11, K), ln('M-120,-20 C-116,-70 -70,-104 -52,-130', GH, 9), ln('M-124,206 V232 C-124,242 -118,248 -108,248', GH, 7),
+          p(FO, 'url(#ws30f)', 9, K), ln('M-30,-250 V-190 C-30,-160 -44,-140 -56,-126', '#FF9AA6', 7), ln('M-48,-214 Q0,-200 48,-214 M-48,-200 Q0,-186 48,-200', Y, 5),
+          ...FM.map(q => dot(...q, W, 16, K)), ...DR.map(([x, y, r]) => dot(x, y, r, 'url(#ws30y)', 7, K)), ...FM.map(q => dot(...q, W)), ...FM.map(([x, y, r], i) => i < 12 ? `<path d="M${n1(x + r * .62)},${n1(y - r * .2)} A${n1(r * .66)},${n1(r * .66)} 0 0 1 ${n1(x - r * .3)},${n1(y + r * .58)}" fill="none" stroke="${i % 2 ? AD : A}" stroke-width="7" stroke-linecap="round"/>` : ''),
+          p(LIP, 'url(#ws30y)', 8, K), ln('M-48,-280 H10', W, 5),
+          p(LB, 'url(#ws30r)', 10, K), ln('M-160,-8 Q0,30 160,-8 M-160,160 Q0,198 160,160', Y, 5), lab('ws30a', 92, 'WORLD', 296), lab('ws30b', 78, 'SERIES', 296),
+          p(TAG, 'url(#ws30n)', 9, K), `<text x="0" y="273" font-family="${FN}" font-size="66" fill="url(#ws30y)" text-anchor="middle" textLength="162" lengthAdjust="spacingAndGlyphs">2030</text>`)
+        + g(CT, p(CORK, 'url(#ws30t)', 9, K), ln('M-26,2 Q0,10 26,2', K, 6), ln('M-34,-40 C-30,-48 -20,-52 -8,-53', W, 6), ln('M-14,20 l4,8 M8,24 l5,7 M14,-30 l7,4 M-6,-24 l6,5', '#7E4E22', 5))
+        + `<rect data-edge="" x="-20" y="-260" width="540" height="920" fill="none"/>`; } };
+
   return out;
 };
 Object.assign(module.exports, { KEEP, wsFile });

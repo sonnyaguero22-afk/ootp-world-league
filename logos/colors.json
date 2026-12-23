@@ -7144,5 +7144,40 @@
   "#E0A526",
   "#FFFFFF",
   "#B3282D"
+ ],
+ "barcelona_blaugrana_2030.png": [
+  "#F37A03",
+  "#171775"
+ ],
+ "hagatna_coconut_crabs_2030.png": [
+  "#E8622A",
+  "#34307E",
+  "#FFFFFF"
+ ],
+ "toledo_mud_hens_2030.png": [
+  "#31424F",
+  "#7FD1C4",
+  "#FFFFFF"
+ ],
+ "budapest_hussars_2030.png": [
+  "#2C6E49",
+  "#E3B23C",
+  "#FFFFFF"
+ ],
+ "albuquerque_roadrunners_2030.png": [
+  "#0F8C8C",
+  "#C4341D",
+  "#F4E3C3"
+ ],
+ "allstar_2030.png": [
+  "#3A3A3C",
+  "#C75B12",
+  "#F6A623"
+ ],
+ "ws_2030.png": [
+  "#14213D",
+  "#C8102E",
+  "#0E5A3C",
+  "#F0D48A"
  ]
 }
