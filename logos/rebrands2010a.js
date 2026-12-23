@@ -95,32 +95,32 @@ module.exports = () => {
 
   // ---------- Veracruz: the iguana of the song ----------
   out['veracruz_jarochos_2010.png'] = { colors: ['#C8202F', '#12564D', '#FFFFFF'],
-    about: "The J is an iguana, and the iguana is a song. La Iguana is one of the old sones jarochos, sung in call and response and danced by couples on the wooden platform of a fandango, where dancers who know it are expected to go about it like iguanas. This one has got up on its hind legs and taken hold of the rest of the word. It wears the red bandana of the club's first crest of 1934, and it is the club's own green.",
+    about: "An iguana has settled along the top of the name, and the iguana is a song. La Iguana is one of the old sones jarochos, sung in call and response and danced by couples on the wooden platform of a fandango, where dancers who know it are expected to go about it like iguanas. This one has a foot on the letters at each end of its body and its tail hung down beside the J. It wears the red bandana of the club's first crest of 1934, and it is the club's own green.",
     svg: () => { const R = '#C8202F', RL = '#EE5560', RD = '#86101C', G = '#12564D', GL = '#2E8E7E', GH = '#8ADBC4', GM = '#1C7265', GD = '#0A3730', Y = '#F2C14E', K = '#06211D', W = '#FFFFFF', FN = 'Showcard Gothic, Rockwell Extra Bold';
-      const SP = [[262, 70, 86], [250, 130, 108], [248, 210, 138], [250, 300, 146], [246, 390, 128], [214, 470, 104], [146, 512, 82], [76, 488, 62], [42, 424, 46], [58, 360, 34], [108, 344, 24], [132, 376, 14], [116, 398, 6]];
+      const HT = 'translate(256 26)', SP = [[526, 80, 80], [512, 130, 100], [450, 162, 124], [360, 168, 136], [260, 164, 130], [172, 164, 106], [100, 186, 82], [48, 240, 66], [22, 316, 54], [28, 396, 42], [72, 442, 30], [104, 408, 18], [84, 382, 6]];
       const L = line(SP), BD = tube(SP);
       const HD = 'M214,86 C204,36 244,-8 304,-14 C352,-18 404,4 446,30 C470,44 474,66 456,78 C430,92 396,98 372,100 C372,140 356,174 326,196 C318,170 300,150 284,140 C252,140 222,124 214,86 Z';
       // the crest of spines, down the back and along the tail
       const spk = (c, w) => range(15, i => { const j = Math.round(3 + i * 5.2), q = L[j], q2 = L[j + 6], m = L[Math.max(0, j - 1)]; if (!q || !q2) return ''; const h = i < 14 ? 50 - i : Math.max(10, 36 - (i - 14) * 3), o = (e, k) => [e.x + e.nx * (e.w + k), e.y + e.ny * (e.w + k)]; return p(`M${P(o(q, -8))} L${P(o(m, h))} L${P(o(q2, -8))} Z`, c, w, w > 10 ? c : K); });
-      const LEG = [[[262, 232, 66], [318, 238, 48], [350, 204, 36], [374, 200, 26]], [[250, 400, 78], [318, 452, 58], [352, 410, 40], [366, 432, 28]]];
+      const LEG = [[[448, 178, 74], [478, 222, 54], [508, 238, 38], [520, 266, 28]], [[232, 178, 84], [216, 232, 60], [262, 236, 40], [290, 266, 28]]];
       const toes = (x, y, a, c, w) => [-34, -4, 26, 54].map(t => g(`translate(${x} ${y}) rotate(${a + t})`, p('M-7,0 C-8,16 -6,30 0,46 C6,30 8,16 7,0 Z', c, w, w > 10 ? c : K))).join('');
-      const nm = (f, e = '', dy = 0) => text(572, 402 + dy, 232, f, FN, 'AROCHOS', fit(446) + e);
-      const TOE = [[378, 200, -14], [370, 434, -10]];
-      const VB = 'M400,434 H802 L784,462 L802,490 H400 C388,476 388,448 400,434 Z';
-      const sil = (c, w) => p(BD, c, w, c) + p(HD, c, w, c) + spk(c, w) + LEG.map(q => p(tube(q), c, w, c)).join('') + TOE.map(t => toes(...t, c, w)).join('') + nm(c, halo(c, w)) + p(VB, c, w, c);
-      return `<defs>${lin('veg', [[0, GL], [.5, GM], [1, G]])}${lin('ver', [[0, RL], [.45, R], [1, RD]])}</defs>` + box(-32, -60, 864, 650)
+      const nm = (f, e = '', dy = 0) => text(442, 478 + dy, 246, f, FN, 'JAROCHOS', fit(624) + e);
+      const TOE = [[518, 262, -10], [290, 262, -10]];
+      const VB = 'M214,506 H670 L652,535 L670,564 H214 L232,535 Z';
+      const sil = (c, w) => p(BD, c, w, c) + g(HT, p(HD, c, w, c)) + spk(c, w) + LEG.map(q => p(tube(q), c, w, c)).join('') + TOE.map(t => toes(...t, c, w)).join('') + nm(c, halo(c, w)) + p(VB, c, w, c);
+      return `<defs>${lin('veg', [[0, GL], [.5, GM], [1, G]])}${lin('ver', [[0, RL], [.45, R], [1, RD]])}</defs>` + box(-36, -20, 822, 616)
         + rings([sil], K, W)
-        + nm(K, halo(K, 14), 8) + nm('url(#ver)') + p(VB, G, 8, K) + text(590, 480, 48, W, 'Rockwell" font-weight="800', 'VERACRUZ', fit(320))
+        + nm(K, halo(K, 14), 8) + nm('url(#ver)') + p(VB, G, 8, K) + text(442, 552, 50, W, 'Rockwell" font-weight="800', 'VERACRUZ', fit(350))
         + spk(R, 7)
         + p(BD, 'url(#veg)', 11, K) + clip('veb', BD, p(strip(SP, -1.1, -.5), GH, 0, 'none', ' opacity=".8"') + p(strip(SP, .5, 1.1), GD, 0, 'none', ' opacity=".75"')
           + range(60, i => { const q = L[Math.round(4 + i * 2.2)]; if (!q || q.w < 10) return ''; return [-.7, -.35, 0, .35, .7].map(u => { const v = u + (i % 2 ? .17 : 0); return dot(q.x + q.nx * q.w * v, q.y + q.ny * q.w * v, Math.max(3, q.w * .13), 'none', 4, u < -.2 ? GM : GD); }).join(''); })
           + [66, 76, 86, 96, 106, 116, 126].map(k => { const a = L[k], b = L[k + 4]; return a && b ? p(`M${side(a, 1.1)} L${side(a, -1.1)} L${side(b, -1.1)} L${side(b, 1.1)} Z`, GD, 0, 'none', ' opacity=".9"') : ''; }).join('')) + p(BD, 'none', 11, K)
         + LEG.map(q => dot(q[0][0], q[0][1], q[0][2] / 2, GM, 10, K) + p(tube(q), GM, 10, K) + dot(q[0][0], q[0][1], q[0][2] / 2 - 4, GM) + ln(sub(line(q), .22, .95, -.45), GH, 11)).join('') + TOE.map(t => toes(...t, GM, 7)).join('')
         // bandana, then the head over it
-        + p('M196,120 C236,168 300,176 348,150 C346,176 326,204 296,214 C250,222 206,196 186,160 Z', R, 9, K) + ln('M204,146 C240,186 296,190 330,170', W, 6, ' stroke-dasharray="1 15"') + p('M200,136 C172,128 146,140 130,164 C152,166 166,164 178,160 C166,176 162,196 166,216 C190,204 208,182 212,158 Z', R, 9, K) + ln('M156,156 L188,146 M176,194 L196,160', RD, 6)
+        + g(HT, p('M196,120 C236,168 300,176 348,150 C346,176 326,204 296,214 C250,222 206,196 186,160 Z', R, 9, K) + ln('M204,146 C240,186 296,190 330,170', W, 6, ' stroke-dasharray="1 15"') + p('M200,136 C172,128 146,140 130,164 C152,166 166,164 178,160 C166,176 162,196 166,216 C190,204 208,182 212,158 Z', R, 9, K) + ln('M156,156 L188,146 M176,194 L196,160', RD, 6)
         + p(HD, 'url(#veg)', 11, K) + clip('veh', HD, p('M214,40 C250,-10 330,-20 460,40 L440,52 C380,24 300,20 240,70 Z', GH) + p('M284,140 C320,130 350,110 372,96 V210 H280 Z', R) + p('M300,144 C330,136 352,122 366,108 C364,130 356,150 344,166 Z', RL) + ln('M318,140 L334,184 M340,128 L350,164', RD, 6))
         + p(HD, 'none', 11, K) + ln('M462,60 C424,82 372,80 326,72 C314,70 306,64 302,56', K, 9) + dot(276, 100, 21, GH, 8, K) + dot(271, 95, 8, W) + dot(436, 38, 6, K)
-        + p('M318,14 C338,0 366,8 376,28 C362,44 332,44 318,14 Z', Y, 8, K) + p('M346,12 C354,20 354,30 346,38 C340,30 340,20 346,12 Z', K) + ln('M306,8 C330,-10 366,-4 386,22', K, 10); } };
+        + p('M318,14 C338,0 366,8 376,28 C362,44 332,44 318,14 Z', Y, 8, K) + p('M346,12 C354,20 354,30 346,38 C340,30 340,20 346,12 Z', K) + ln('M306,8 C330,-10 366,-4 386,22', K, 10)); } };
 
   // ---------- Amarillo: seen from the saddle ----------
   out['amarillo_armadillos_2010.png'] = { colors: ['#F2C230', '#6B3A1E', '#FFFFFF'],
