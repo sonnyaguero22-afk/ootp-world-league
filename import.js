@@ -169,10 +169,26 @@ read('league_history_all_star', r => r.league_id === LEAGUE).sort((a, b) => n(a.
 
 // Players: everyone who has played in the SBL. Their farm seasons come along for the career tables.
 // World Baseball Classic lines (level 12) are left out: classic-import.js keeps them apart, so they never count as a season.
-const batRows = read('players_career_batting_stats', r => r.level_id !== '12' && (r.split_id === '1' || r.split_id === '21'));
-const pitRows = read('players_career_pitching_stats', r => r.level_id !== '12' && (r.split_id === '1' || r.split_id === '21'));
-const sbl = new Set();
-batRows.concat(pitRows).forEach(r => { if (r.league_id === LEAGUE) sbl.add(r.player_id); });
+// Every career line is turned into its short list of numbers as it is read, and the ones of players who never reached the SBL
+// are dropped once it is known who did: keeping whole rows ran out of 13 GB with the 1993 dump (December 2026).
+const sbl = new Set(), bat = {}, pit = {};
+const career = r => r.level_id !== '12' && (r.split_id === '1' || r.split_id === '21');
+// [year, team, level, post, g, pa, ab, r, h, 2b, 3b, hr, rbi, sb, cs, bb, k, hbp, sf, war]
+read('players_career_batting_stats', r => {
+  if (!career(r)) return false;
+  if (r.league_id === LEAGUE) sbl.add(r.player_id);
+  if (n(r.pa) > 0) (bat[r.player_id] = bat[r.player_id] || []).push([n(r.year), n(r.team_id), n(r.level_id), r.split_id === '21' ? 1 : 0,
+    n(r.g), n(r.pa), n(r.ab), n(r.r), n(r.h), n(r.d), n(r.t), n(r.hr), n(r.rbi), n(r.sb), n(r.cs), n(r.bb), n(r.k), n(r.hp), n(r.sf), Math.round(n(r.war) * 10) / 10]);
+  return false;
+});
+// [year, team, level, post, g, gs, w, l, sv, outs, h, r, er, bb, k, hr, cg, sho, war]
+read('players_career_pitching_stats', r => {
+  if (!career(r)) return false;
+  if (r.league_id === LEAGUE) sbl.add(r.player_id);
+  if (n(r.outs) + n(r.g) > 0) (pit[r.player_id] = pit[r.player_id] || []).push([n(r.year), n(r.team_id), n(r.level_id), r.split_id === '21' ? 1 : 0,
+    n(r.g), n(r.gs), n(r.w), n(r.l), n(r.s), n(r.outs), n(r.ha), n(r.r), n(r.er), n(r.bb), n(r.k), n(r.hra), n(r.cg), n(r.sho), Math.round(n(r.war) * 10) / 10]);
+  return false;
+});
 awards.forEach(a => sbl.add(String(a[0])));
 Object.values(allstars).flat().forEach(([, p]) => sbl.add(String(p)));
 // Sonny's custom players get pages wherever they are, even if they never reach the SBL.
@@ -183,23 +199,15 @@ const wbc = classic.saveClassic(SRC, OUT);
 if (wbc && !wbc.kept) console.log(`saved the ${wbc.year} World Baseball Classic: ${wbc.games} games`);
 classic.classicPlayers(OUT).forEach(id => sbl.add(id));
 
-const bat = {}, pit = {};
-// [year, team, level, post, g, pa, ab, r, h, 2b, 3b, hr, rbi, sb, cs, bb, k, hbp, sf, war]
-batRows.filter(r => sbl.has(r.player_id) && n(r.pa) > 0).forEach(r => {
-  (bat[r.player_id] = bat[r.player_id] || []).push([n(r.year), n(r.team_id), n(r.level_id), r.split_id === '21' ? 1 : 0,
-    n(r.g), n(r.pa), n(r.ab), n(r.r), n(r.h), n(r.d), n(r.t), n(r.hr), n(r.rbi), n(r.sb), n(r.cs), n(r.bb), n(r.k), n(r.hp), n(r.sf), Math.round(n(r.war) * 10) / 10]);
-});
-// [year, team, level, post, g, gs, w, l, sv, outs, h, r, er, bb, k, hr, cg, sho, war]
-pitRows.filter(r => sbl.has(r.player_id) && n(r.outs) + n(r.g) > 0).forEach(r => {
-  (pit[r.player_id] = pit[r.player_id] || []).push([n(r.year), n(r.team_id), n(r.level_id), r.split_id === '21' ? 1 : 0,
-    n(r.g), n(r.gs), n(r.w), n(r.l), n(r.s), n(r.outs), n(r.ha), n(r.r), n(r.er), n(r.bb), n(r.k), n(r.hra), n(r.cg), n(r.sho), Math.round(n(r.war) * 10) / 10]);
-});
+[bat, pit].forEach(o => { for (const id in o) if (!sbl.has(id)) delete o[id]; });
 // Main position each season, from fielding games.
 // By player, then season: looking one player up must not scan everyone's seasons (that took 25 minutes by 1935).
 const fld = {};
-read('players_career_fielding_stats', r => r.league_id === LEAGUE && sbl.has(r.player_id)).forEach(r => {
+read('players_career_fielding_stats', r => {
+  if (r.league_id !== LEAGUE || !sbl.has(r.player_id)) return false;
   const f = fld[r.player_id] ||= {}, g = n(r.g);
   if (!f[r.year] || g > f[r.year][1]) f[r.year] = [n(r.position), g];
+  return false;
 });
 
 // Current and potential ratings (OOTP's 20-80 scale) for active players, for Players to Watch.
