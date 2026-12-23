@@ -6295,5 +6295,40 @@
   "#C8102E",
   "#0E5A3C",
   "#F0D48A"
+ ],
+ "melbourne_aces_2013.png": [
+  "#111111",
+  "#E6E6E6"
+ ],
+ "athens_olympians_2013.png": [
+  "#CC202A",
+  "#203468",
+  "#FFFFFF"
+ ],
+ "nagoya_shachi_2013.png": [
+  "#1F6F5C",
+  "#D9A520"
+ ],
+ "victoria_orcas.png": [
+  "#14202B",
+  "#2F9E9A",
+  "#FFFFFF"
+ ],
+ "bangalore_blasters.png": [
+  "#5A2A82",
+  "#F58A1F",
+  "#FFFFFF"
+ ],
+ "allstar_2013.png": [
+  "#C9252C",
+  "#F4B72F",
+  "#1D7A74",
+  "#FFFFFF"
+ ],
+ "ws_2013.png": [
+  "#14213D",
+  "#C8102E",
+  "#0E5A3C",
+  "#F0D48A"
  ]
 }

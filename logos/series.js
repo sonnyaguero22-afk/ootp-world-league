@@ -509,6 +509,38 @@ module.exports = ({ SANS }) => {
         + words(K, h(K, 26), 7) + words(GS, h(GS, 8), 4) + words(CR, h(CR, 3))
         // the year, half on each lobe of the red piece
         + ['20', '12'].map((q, i) => { const y = [114, 458][i], z = (f, e = '', d = 0) => `<text x="250" y="${y + d}" font-family="${FN}" font-size="104" fill="${f}" text-anchor="middle" textLength="128" lengthAdjust="spacingAndGlyphs"${e}>${q}</text>`; return z(K, h(K, 18), 5) + z(GO); }).join(''); } };
+  // 2013: a foam finger, half and half
+  out['ws_2013.png'] = { colors: ['#14213D', '#C8102E', '#0E5A3C', '#F0D48A'],
+    about: "Both sides say they are number one, and by the end of the series one of them is right. The 2013 logo is a foam finger, half in the Americas' red and half in the World's green. The first one had no foam in it. Steve Chmelar, a high school student in Ottumwa, Iowa, made a giant hand out of wire mesh and papier-mâché for the state basketball tournament of 1971. By 1978 a Texas teacher named Geral Fauss was selling them in foam. No club appears on it.",
+    svg: () => {
+      const n1 = v => (+v).toFixed(1);
+      const range = (n, g) => Array.from({ length: n }, (_, i) => g(i)).join('');
+      const p = (d, fill, w = 0, stroke = 'none', extra = '') => `<path d="${d}" fill="${fill}" stroke="${stroke}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"${extra}/>`;
+      const ln = (d, c, w, extra = '') => p(d, 'none', w, c, extra);
+      const dot = (x, y, r, fill, w = 0, stroke = 'none', extra = '') => `<circle cx="${n1(x)}" cy="${n1(y)}" r="${n1(r)}" fill="${fill}" stroke="${stroke}" stroke-width="${w}"${extra}/>`;
+      const box = (x, y, w, h) => `<rect data-edge="" x="${x}" y="${y}" width="${w}" height="${h}" fill="none"/>`;
+      const clip = (id, d, inner) => `<clipPath id="${id}"><path d="${d}"/></clipPath><g clip-path="url(#${id})">${inner}</g>`;
+      const lin = (id, stops, dir = 'x1="0" y1="0" x2="0" y2="1"') => `<linearGradient id="${id}" ${dir}>${stops.map(([o, c]) => `<stop offset="${o}" stop-color="${c}"/>`).join('')}</linearGradient>`;
+      const halo = (c, w) => ` stroke="${c}" stroke-width="${w}" paint-order="stroke" stroke-linejoin="round"`;
+      const fit = w => ` textLength="${w}" lengthAdjust="spacingAndGlyphs"`;
+      const text = (x, y, size, fill, fam, t, extra = '') => `<text x="${n1(x)}" y="${n1(y)}" font-family="${fam}" font-size="${size}" fill="${fill}" text-anchor="middle"${extra}>${t}</text>`;
+      const N = '#14213D', NL = '#33497A', R = '#C8102E', RL = '#E8485F', RH = '#F9A3AC', RD = '#8A0A1E', GR = '#0E5A3C', GH = '#83CFA8', GD = '#073A26', K = '#0A1226', C = '#FFF8E6', CD = '#D8C79C', Y = '#E0A93A', YL = '#F9DB86', YH = '#FFF4CC', FN = 'Gill Sans Ultra Bold, Arial Black';
+      const H = 'M186,-60 C186,-104 212,-128 250,-128 C288,-128 314,-104 314,-60 V150 C318,122 344,112 366,124 C382,132 388,146 388,160 C400,142 428,142 442,160 C450,170 452,182 450,194 C468,190 486,204 488,226 C496,300 488,372 454,424 C440,446 424,462 404,474 H120 C96,454 78,424 62,392 C44,356 22,322 -8,300 C-34,282 -38,252 -18,236 C4,220 36,226 62,244 C80,256 94,268 108,276 C112,240 140,206 186,192 Z';
+      const CUFF = 'M96,464 H428 C440,464 446,472 446,482 V560 C446,572 438,578 428,578 H96 C86,578 78,572 78,560 V482 C78,472 84,464 96,464 Z';
+      const word = (t, y, f, e, dy) => text(262, y + dy, 104, f, FN, t, fit(390) + e);
+      const words = (f, e = '', dy = 0) => word('WORLD', 312, f, e, dy) + word('SERIES', 418, f, e, dy);
+      const yr = (f, e = '') => text(262, 554, 88, f, FN, '2013', fit(240) + e);
+      const sil = (c, w) => p(H, c, w, c) + p(CUFF, c, w, c) + words(c, halo(c, w + 4));
+      const pores = (c, x0, x1, s) => range(150, i => dot(x0 + (i * 71 + s) % (x1 - x0), -120 + (i * 113 + s * 3) % 590, 2 + i % 3, c, 0, 'none', ' opacity=".55"'));
+      return `<defs>${lin('ws13y', [[.2, YH], [.6, YL], [1, Y]])}</defs>` + box(-66, -166, 588, 784) + sil(K, 52) + sil(C, 35) + sil(K, 15)
+        + p(H, R, 10, K) + clip('ws13h', H, p('M250,-140 H500 V500 H250 Z', GR) + pores(RD, -40, 250, 7) + pores(GD, 250, 500, 31)
+          + ln('M200,-50 C200,-94 220,-114 248,-114', RL, 13) + ln('M203,-44 V176', RL, 11) + ln('M206,-52 C208,-80 218,-94 232,-100', RH, 6) + ln('M-22,252 C0,238 30,244 58,260 C82,274 100,288 122,290', RL, 11)
+          + ln('M300,-56 V140', GD, 15) + ln('M324,150 C332,134 350,130 364,138 M398,174 C408,160 424,160 434,172 M462,212 C470,212 476,220 477,230', GH, 7) + p('M478,220 C486,320 470,410 400,480 H440 L510,400 V220 Z', GD) + ln('M20,316 C50,350 70,400 104,446', RD, 14)
+          + ln('M250,-128 V480', K, 9))
+        + ln('M314,150 V214 C314,232 330,240 346,238 M388,160 V208 C388,226 402,232 416,230 M450,194 V236', K, 9) + ln('M186,192 C170,198 150,212 140,226', K, 9) + p(H, 'none', 10, K)
+        + p(CUFF, N, 10, K) + ln('M92,480 H432', NL, 7)
+        + words(K, halo(K, 26), 8) + words(K, halo(K, 24)) + words(CD, halo(CD, 4), 6) + words(C)
+        + yr(K, halo(K, 14)) + yr('url(#ws13y)'); } };
 
   return out;
 };
