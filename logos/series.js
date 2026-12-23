@@ -299,6 +299,36 @@ module.exports = ({ SANS }) => {
         + PO.map(([x, a, b]) => ln(`M${x},${a} V${b}`, K, 28) + ln(`M${x},${a} V${b}`, Y, 14) + ln(`M${x - 3},${a} V${b}`, YH, 4) + ci(x, a - 8, 18, YL, 8, K) + ci(x - 5, a - 13, 5, YH)).join('')
         + cloth('ws05a', PA, A, G, GL, GH, GD) + cloth('ws05b', PB, B, R, RL, RH, RD) + lett(W1) + lett(W2)
         + yr(K, h(K, 26), 5, 8) + yr(K, h(K, 26)) + yr(YD, h(YD, 4), 3, 5) + yr('url(#ws05y)'); } };
+  // 2006: a fielder's glove, half in each color, laced together
+  out['ws_2006.png'] = { colors: [N, R, G, S],
+    about: "In October it all comes down to who catches the ball. The 2006 logo is a fielder's glove, open and waiting, with the name of the series stamped in the pocket where a glove maker puts his. The red half is for the Americas and the green half for the World, and one gold lace holds them together. The first players caught barehanded, and the early gloves were not much more than padding. The big change came in 1920, when a glove suggested by the pitcher Bill Doak went on sale with a web laced between the thumb and the first finger, and a real pocket. There is no ball in this one yet. No club or city appears on it.",
+    svg: () => { const n = v => (+v).toFixed(1), K = '#0A1226', RL = '#EB4D62', RH = '#F9A3AC', RD = '#8A0B20', GL = '#2F9468', GH = '#83CFA8', GD = '#083D29', C = '#FFF8E6', Y = '#E0A93A', YL = '#F9DB86', YH = '#FFF4CC', YD = '#93600F', NL = '#2B4178', FN = 'Magneto, Brush Script MT, cursive';
+      const p = (d, f, w = 0, s = 'none', e = '') => `<path d="${d}" fill="${f}" stroke="${s}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"${e}/>`, ln = (d, c, w, e = '') => p(d, 'none', w, c, e), h = (c, w) => ` stroke="${c}" stroke-width="${w}" paint-order="stroke" stroke-linejoin="round"`;
+      // fingers: center lines, drawn as fat rounded strokes [path, width, color set, dx toward the light]
+      const RS = [R, RL, RH, RD], GS = [G, GL, GH, GD];
+      const F = [['M116,446 C70,384 24,300 8,190', 104, RS], ['M482,420 C492,320 492,250 488,176', 96, GS], ['M190,380 C184,260 180,160 178,74', 102, RS], ['M396,380 C400,260 398,160 392,70', 100, GS], ['M290,380 C290,240 288,130 286,34', 104, GS]];
+      const PALM = 'M62,410 C60,350 100,316 150,300 H440 C500,310 524,356 516,430 C506,520 450,590 376,604 H168 C104,590 64,510 62,410 Z';
+      const WEB = 'M-10,166 C20,96 90,52 160,44 L190,250 C170,290 120,330 78,344 Z';
+      const STRAP = 'M122,546 Q272,584 424,546 L416,640 Q272,678 134,640 Z';
+      const sil = (c, w) => F.map(([d, k]) => ln(d, c, k + w)).join('') + [PALM, WEB, STRAP].map(d => p(d, c, w, c)).join('');
+      const fing = ([d, k, [m, l, hi, dk]]) => ln(d, K, k + 9) + ln(d, dk, k - 9) + `<g transform="translate(-4 -4)">${ln(d, m, k - 19)}</g><g transform="translate(-9 -7)">${ln(d, l, k - 44)}${ln(d, m, k - 56)}</g>` + `<g transform="translate(${k / 2 - 15} 6)">${ln(d, hi, 3.2, ' stroke-dasharray="9 8" opacity=".8"')}</g><g transform="translate(${15 - k / 2} 6)">${ln(d, hi, 3.2, ' stroke-dasharray="9 8" opacity=".8"')}</g>`;
+      const lace = (d, w = 11) => ln(d, K, w + 9) + ln(d, Y, w) + ln(d, YL, w * .4);
+      const word = (t, id, w, s) => { const T = (f, e = '', dx = 0, dy = 0) => `<g transform="translate(${dx} ${dy})"><text font-family="${FN}" font-weight="700" font-size="${s}" fill="${f}" text-anchor="middle"${e}><textPath href="#${id}" startOffset="50%" textLength="${w}" lengthAdjust="spacingAndGlyphs">${t}</textPath></text></g>`; return T(K, h(K, 24), 4, 7) + T(K, h(K, 24)) + T(YD, h(YD, 4), 3, 5) + T(C, h(C, 3)); };
+      const yr = (f, e = '', dx = 0, dy = 0) => `<text x="${274 + dx}" y="${641 + dy}" font-family="Bernard MT Condensed, serif" font-size="84" fill="${f}" text-anchor="middle" textLength="196" lengthAdjust="spacingAndGlyphs"${e}>2006</text>`;
+            return `<defs><path id="ws06a" d="M44,432 Q284,372 520,414"/><path id="ws06b" d="M66,528 Q286,484 510,516"/><radialGradient id="ws06p" gradientUnits="userSpaceOnUse" cx="250" cy="400" r="230"><stop offset="0" stop-color="#000" stop-opacity=".55"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient><linearGradient id="ws06f" x1="0" y1="0" x2="0" y2="1"><stop offset=".12" stop-color="#000"/><stop offset=".4" stop-color="#fff"/></linearGradient><clipPath id="ws06c"><path d="${PALM}"/></clipPath><clipPath id="ws06w"><path d="${WEB}"/></clipPath></defs>`
+        + `<rect data-edge="" x="-70" y="-44" width="634" height="732" fill="none"/>` + sil(K, 54) + sil(C, 38) + sil(K, 20)
+        // the web: crossbars and uprights of leather, laced
+        + p(WEB, K, 9, K) + `<g clip-path="url(#ws06w)">` + [0, 1, 2].map(i => { const d = `M${22 + i * 44},${86 - i * 22} C${40 + i * 38},170 ${66 + i * 32},260 ${92 + i * 28},350`; return ln(d, RD, 30) + ln(d, R, 22) + ln(d, RL, 7); }).join('') + [[-20, 176, 176, 104], [-6, 246, 190, 170]].map(([a, b, c, d]) => lace(`M${a},${b} Q${(a + c) / 2},${(b + d) / 2 - 26} ${c},${d}`, 10)).join('') + ln('M-14,176 C20,108 86,62 170,54', K, 52) + ln('M-14,172 C20,104 86,58 170,50', RD, 40) + ln('M-14,166 C20,98 86,52 170,44', R, 28) + ln('M-12,158 C22,92 86,46 170,38', RH, 5) + '</g>' + p(WEB, 'none', 9, K)
+        + F.map(fing).join('')
+        // the lace through the fingertips
+        + [[233, 118], [340, 124], [442, 196]].flatMap(([x, y]) => [0, 19, 58, 77].map(d => lace(`M${x - 25},${y + d + 5} L${x + 25},${y + d - 5}`, 8))).join('')
+        // the palm grows out of the fingers: it fades in over them, with no edge along the top
+        + `<mask id="ws06m"><rect x="0" y="280" width="600" height="340" fill="url(#ws06f)"/></mask>` + p('M62,410 C64,500 104,590 168,604 H376 C450,590 506,520 516,430', 'none', 18, K) + `<g mask="url(#ws06m)"><g clip-path="url(#ws06c)">` + p('M40,260 H240 C226,360 230,480 250,620 H40 Z', R) + p('M240,260 H540 V620 H250 C230,480 226,360 240,260 Z', G) + p('M62,410 C60,350 100,316 150,300 L170,306 C110,330 90,370 92,430 C96,500 124,560 170,604 H120 L50,520 Z', RL, 0, 'none', ' opacity=".45"') + p('M440,290 C500,310 524,356 516,430 C506,520 450,590 376,604 L340,604 C420,580 466,500 474,430 C480,370 460,330 420,310 Z', GD, 0, 'none', ' opacity=".6"')
+        + `<rect x="40" y="260" width="490" height="360" fill="url(#ws06p)"/>` + ln('M88,424 C92,500 122,560 164,588', RH, 3.5, ' stroke-dasharray="10 9"') + ln('M490,424 C482,500 440,566 386,588', GH, 3.5, ' stroke-dasharray="10 9"') + '</g></g>'
+        + ln('M238,240 C240,280 238,310 232,346 M342,240 C340,280 344,310 350,342 M444,300 C445,312 448,326 456,344 M84,330 C96,360 100,372 118,392', K, 7)
+        + word('World', 'ws06a', 372, 118) + word('Series', 'ws06b', 386, 118)
+        + p(STRAP, N, 10, K) + ln('M136,562 Q272,596 410,562 M146,628 Q272,664 404,628', NL, 6)
+        + yr(K, h(K, 20), 3, 5) + yr(K, h(K, 20)) + yr(YD, '', 3, 4) + yr('url(#ws06y)').replace('url(#ws06y)', YL); } };
   return out;
 };
 Object.assign(module.exports, { KEEP, wsFile });
