@@ -7550,7 +7550,65 @@
      "sub": 0,
      "div": 8,
      "divFrom1969": 8,
-     "park": "modern ballpark"
+     "park": "modern ballpark",
+     "abbr": "GYQ",
+     "logo": "guayaquil_astilleros.png",
+     "colors": [
+      "#1F9CC9",
+      "#8A4B22",
+      "#FFFFFF",
+      "#1F9CC9"
+     ],
+     "ootp": {
+      "nation": 58,
+      "cityId": 26896
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Portoviejo",
+       "nick": "Hat Weavers"
+      },
+      {
+       "level": "AA",
+       "city": "Manta",
+       "nick": "Tuna Fleet"
+      },
+      {
+       "level": "A",
+       "city": "Machala",
+       "nick": "Banana Cutters"
+      }
+     ],
+     "farmAbbr": [
+      "PVJ",
+      "MNT",
+      "MCH"
+     ],
+     "firstPark": {
+      "park": "Estadio Las Peñas",
+      "capacity": 36000,
+      "lines": [
+       326,
+       362,
+       384,
+       400,
+       380,
+       356,
+       322
+      ],
+      "walls": [
+       8,
+       8,
+       8,
+       8,
+       8,
+       12,
+       12
+      ],
+      "quirk": "below the painted houses of Las Peñas on the Guayas, where the colonial shipyards stood; the river runs backwards with the tide past right field and rafts of water hyacinth float by both ways",
+      "rule": "A ball hit into the river on the fly is a home run whichever way the tide takes it."
+     }
     },
     {
      "city": "Warsaw",
@@ -7559,7 +7617,65 @@
      "sub": 1,
      "div": 2,
      "divFrom1969": 2,
-     "park": "modern ballpark"
+     "park": "modern ballpark",
+     "abbr": "WRW",
+     "logo": "warsaw_sirens.png",
+     "colors": [
+      "#9E1B4B",
+      "#D9C27A",
+      "#FFFFFF",
+      "#9E1B4B"
+     ],
+     "ootp": {
+      "nation": 149,
+      "cityId": 87793
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Lodz",
+       "nick": "Filmmakers"
+      },
+      {
+       "level": "AA",
+       "city": "Torun",
+       "nick": "Gingerbread Bakers"
+      },
+      {
+       "level": "A",
+       "city": "Lublin",
+       "nick": "Trumpeters"
+      }
+     ],
+     "farmAbbr": [
+      "LDZ",
+      "TUN",
+      "LBL"
+     ],
+     "firstPark": {
+      "park": "Stadion Praski",
+      "capacity": 37000,
+      "lines": [
+       330,
+       366,
+       386,
+       402,
+       382,
+       360,
+       326
+      ],
+      "walls": [
+       9,
+       9,
+       9,
+       9,
+       9,
+       9,
+       9
+      ],
+      "quirk": "across the Vistula in Praga, the district that came through the war; the river beach lies past left field and the rebuilt Old Town stands on the far bank",
+      "rule": "At five in the afternoon on the first of August the game stops, wherever the ball is, and everyone stands for a minute."
+     }
     }
    ]
   },
