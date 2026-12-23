@@ -71,7 +71,7 @@ module.exports = () => {
 
   // ---------- Doha: a closed pearl oyster, the two dots of the city's last letter its pearls ----------
   out['doha_pearls_2019.png'] = { colors: ['#1E1E9E', '#FFFFFF'],
-    about: "Every earlier badge showed the oyster open. This one is shut, the way a diver brought it up, with no way of knowing what was in it. The shell is the pearl oyster of the Gulf, which grows in overlapping scales, one ring outside the last, and is often marked with rays. Across it is the city's name in Arabic, الدوحة, and the last letter gives the answer away: the two dots over it are pearls. The Gulf has a word of its own for an exceptional one, dana.",
+    about: "The first badge showed the oyster open, and so did those of 1909 and 1981. This one is shut, the way a diver brought it up, with no way of knowing what was in it. The shell is the pearl oyster of the Gulf, which grows in overlapping scales, one ring outside the last, and is often marked with rays. Across it is the city's name in Arabic, الدوحة, and the last letter gives the answer away: the two dots over it are pearls. The Gulf has a word of its own for an exceptional one, dana.",
     svg: () => { const B = '#1E1E9E', BL = '#4A50CC', BH = '#8D97EE', BD = '#12126B', K = '#0A0A3C', W = '#FFFFFF', N = '#E3E8FA', ND = '#B4BEE6';
       const U = [226, 44];
       // the outline of the shell, as distances from the beak; teeth grow where the rays reach each layer's edge
