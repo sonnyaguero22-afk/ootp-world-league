@@ -4397,6 +4397,27 @@
   "#0D5EAF",
   "#FFFFFF"
  ],
+ "wbc_cze_1993.png": [
+  "#D7141A",
+  "#FFFFFF",
+  "#11457E"
+ ],
+ "wbc_pan_2000.png": [
+  "#DA121A",
+  "#FFFFFF",
+  "#072357"
+ ],
+ "wbc_pur_2000.png": [
+  "#1450B4",
+  "#FFFFFF",
+  "#E0142C"
+ ],
+ "wbc_uae_2000.png": [
+  "#00732F",
+  "#FFFFFF",
+  "#000000",
+  "#CE1126"
+ ],
  "classic_2000.png": [
   "#7A4FB5",
   "#B79AE6",
