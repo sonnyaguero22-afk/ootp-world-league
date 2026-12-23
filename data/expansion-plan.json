@@ -8118,7 +8118,65 @@
      "sub": 0,
      "div": 9,
      "divFrom1969": 9,
-     "park": "modern ballpark"
+     "park": "modern ballpark",
+     "abbr": "CWB",
+     "logo": "curitiba_pinheiros.png",
+     "colors": [
+      "#1E5B3A",
+      "#C98A3C",
+      "#F7F1E1",
+      "#1E5B3A"
+     ],
+     "ootp": {
+      "nation": 28,
+      "cityId": 16049
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Londrina",
+       "nick": "Pés-Vermelhos"
+      },
+      {
+       "level": "AA",
+       "city": "Ponta Grossa",
+       "nick": "Arenitos"
+      },
+      {
+       "level": "A",
+       "city": "Paranaguá",
+       "nick": "Barreados"
+      }
+     ],
+     "farmAbbr": [
+      "LDB",
+      "PGZ",
+      "PGU"
+     ],
+     "firstPark": {
+      "park": "Estádio do Barigui",
+      "capacity": 31000,
+      "lines": [
+       330,
+       366,
+       386,
+       402,
+       380,
+       358,
+       324
+      ],
+      "walls": [
+       8,
+       8,
+       8,
+       8,
+       10,
+       10,
+       10
+      ],
+      "quirk": "beside the lake in the Barigui park, dug in the 1970s to hold back the floods, with araucaria pines like open umbrellas behind left field; the capybaras that live on the bank graze up to the outfield fence",
+      "rule": "When the capybaras come up from the lake in single file, play stops until the last one has crossed the warning track."
+     }
     },
     {
      "city": "Guangzhou",
@@ -8128,7 +8186,65 @@
      "div": 5,
      "divFrom1969": 5,
      "park": "modern ballpark",
-     "note": "the five rams of the city legend"
+     "note": "the five rams of the city legend",
+     "abbr": "GZR",
+     "logo": "guangzhou_rams.png",
+     "colors": [
+      "#D9432F",
+      "#2D5D5B",
+      "#FFFFFF",
+      "#D9432F"
+     ],
+     "ootp": {
+      "nation": 42,
+      "cityId": 26964
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Foshan",
+       "nick": "Lion Dancers"
+      },
+      {
+       "level": "AA",
+       "city": "Zhaoqing",
+       "nick": "Inkstone Carvers"
+      },
+      {
+       "level": "A",
+       "city": "Jiangmen",
+       "nick": "Watchtowers"
+      }
+     ],
+     "farmAbbr": [
+      "FSH",
+      "ZQG",
+      "JMN"
+     ],
+     "firstPark": {
+      "park": "Ersha Island Ballpark",
+      "capacity": 42000,
+      "lines": [
+       330,
+       370,
+       392,
+       408,
+       388,
+       362,
+       326
+      ],
+      "walls": [
+       8,
+       8,
+       8,
+       8,
+       8,
+       14,
+       14
+      ],
+      "quirk": "on Ersha, a long green island in the Pearl River, with kapok trees that drop heavy red flowers in spring and river boats passing beyond a tall screen in right",
+      "rule": "On the days of returning damp in early spring, when walls and floors sweat, the umpire may stop play between any two batters to have the mound and the plate wiped dry."
+     }
     }
    ]
   },
