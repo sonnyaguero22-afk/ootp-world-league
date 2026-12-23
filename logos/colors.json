@@ -3809,6 +3809,12 @@
   "#0E5A3C",
   "#F0D48A"
  ],
+ "ws_2016.png": [
+  "#14213D",
+  "#C8102E",
+  "#0E5A3C",
+  "#F0D48A"
+ ],
  "oklahoma_city_comets_1974.png": [
   "#005DAA",
   "#89D1F4"
@@ -6265,6 +6271,43 @@
   "#12324F",
   "#FFFFFF"
  ],
+ "havana_industriales_2016.png": [
+  "#000000",
+  "#FFFFFF",
+  "#1B62B5"
+ ],
+ "cairo_pharohs_2016.png": [
+  "#F37A03",
+  "#1F3A8A",
+  "#FFFFFF"
+ ],
+ "tehran_simurghs_2016.png": [
+  "#6A2C70",
+  "#F2A541",
+  "#FFFFFF",
+  "#C8283C"
+ ],
+ "boise_spuds_2016.png": [
+  "#6B4226",
+  "#F2C14E",
+  "#FFFFFF"
+ ],
+ "tijuana_toros.png": [
+  "#B3202C",
+  "#1D1A1B",
+  "#F3C04B"
+ ],
+ "reykjavik_puffins.png": [
+  "#1E2A44",
+  "#F26A21",
+  "#FFFFFF"
+ ],
+ "allstar_2016.png": [
+  "#F2B632",
+  "#5B2A86",
+  "#19A7A0",
+  "#FFFFFF"
+ ],
  "classic_1904.png": [
   "#123A5E",
   "#D9A441"
@@ -6444,27 +6487,5 @@
  "div_southeast_asia_1969.png": [
   "#4A2A6B",
   "#D4AF37"
- ],
- "tijuana_toros.png": [
-  "#B3202C",
-  "#1D1A1B",
-  "#F3C04B"
- ],
- "reykjavik_puffins.png": [
-  "#1E2A44",
-  "#F26A21",
-  "#FFFFFF"
- ],
- "allstar_2016.png": [
-  "#F2B632",
-  "#5B2A86",
-  "#19A7A0",
-  "#FFFFFF"
- ],
- "ws_2016.png": [
-  "#14213D",
-  "#C8102E",
-  "#0E5A3C",
-  "#F0D48A"
  ]
 }
