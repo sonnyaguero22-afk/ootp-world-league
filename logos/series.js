@@ -1037,6 +1037,45 @@ module.exports = ({ SANS }) => {
         + `<text x="250" y="428" font-family="${FN}" font-size="66" fill="url(#ws27y)" text-anchor="middle" textLength="148" lengthAdjust="spacingAndGlyphs">2027</text>`
         + `<rect data-edge="" x="-60" y="-204" width="620" height="780" fill="none"/>`; } };
 
+  // 2028: the bullpen cart (ws_2028.png)
+  out['ws_2028.png'] = { colors: ['#14213D', '#C8102E', '#0E5A3C', '#F0D48A'],
+    about: 'The 2028 logo is the cart that brings the new pitcher in from the bullpen. It has a cap for a roof in the red of the Americas, a body in the green of the World, bats to hold the one above the other and the year on its number plate. The first in the big leagues was a little red auto in Cleveland in 1950, where the ballpark was very big. The White Sox had one the next year, and the Yankees, it is said, once sent their pitchers in by hearse. The carts were gone after 1995 and came back in 2018, though plenty of pitchers still run. In the last game of a World Series the ride takes a few seconds and feels longer. No club appears on it.',
+    svg: () => {
+      const n1 = v => (+v).toFixed(1);
+      const range = (n, g) => Array.from({ length: n }, (_, i) => g(i)).join('');
+      const p = (d, fill, w = 0, stroke = 'none', extra = '') => `<path d="${d}" fill="${fill}" stroke="${stroke}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"${extra}/>`;
+      const ln = (d, c, w, extra = '') => p(d, 'none', w, c, extra);
+      const dot = (x, y, r, fill, w = 0, stroke = 'none', extra = '') => `<circle cx="${n1(x)}" cy="${n1(y)}" r="${n1(r)}" fill="${fill}" stroke="${stroke}" stroke-width="${w}"${extra}/>`;
+      const g = (t, ...s) => `<g transform="${t}">${s.join('')}</g>`;
+      const clip = (id, d, inner) => `<clipPath id="${id}"><path d="${d}"/></clipPath><g clip-path="url(#${id})">${inner}</g>`;
+      const lin = (id, stops, dir = 'x1="0" y1="0" x2="0" y2="1"') => `<linearGradient id="${id}" ${dir}>${stops.map(([o, c]) => `<stop offset="${o}" stop-color="${c}"/>`).join('')}</linearGradient>`;
+      const W = '#FFFFFF';
+      const sil = (f, k, c = '#FFFFFF', q = [50, 34, 14]) => f(k, q[0]) + f(c, q[1]) + f(k, q[2]);
+      const RD = '#7E0820', R = '#C8102E', RL = '#EE4A5E', GR = '#0E5A3C', GD = '#06301F', GL = '#2A8F63', K = '#0A1226', N = '#14213D', NL = '#3B5088', C = '#FFFBEF', Y = '#F0D48A', YL = '#FFE9A8', YH = '#FFF9E2', YD = '#B98A2C', T = '#C98B4A', TL = '#F0C084', TD = '#8A5522', FN = 'Bodoni MT Black';
+      const CAP = 'M-26,186 C-40,50 60,-66 196,-66 C328,-66 414,30 408,166 C270,142 110,150 -26,186 Z', BILL = 'M404,102 C486,104 568,140 600,200 C608,218 598,226 580,220 C520,200 464,180 402,168 Z';
+      const BODY = 'M-40,346 C-40,326 -28,316 -8,316 H356 C376,316 386,322 398,338 C470,342 546,356 560,412 L566,470 C566,480 560,486 550,486 H-28 C-36,486 -40,480 -40,472 Z';
+      const bat = (x, y, a) => g(`translate(${x} ${y}) rotate(${a})`, p('M-9,6 C-8,-40 -17,-90 -17,-130 C-17,-176 17,-176 17,-130 C17,-90 8,-40 9,6 Z', 'url(#ws28t)', 8, K), ln('M-7,-126 V-60', TL, 5), ln('M-7,-20 H7 M-7,-8 H7', K, 4));
+      const batS = (x, y, a, c, w) => g(`translate(${x} ${y}) rotate(${a})`, p('M-9,6 C-8,-40 -17,-90 -17,-130 C-17,-176 17,-176 17,-130 C17,-90 8,-40 9,6 Z', c, w, c));
+      const SEAT = 'M96,330 V250 C96,226 112,214 134,216 C156,218 164,232 162,254 L158,330 Z', wh = [[76, 494], [450, 494]], PL = 'M172,474 H354 C362,474 366,478 366,486 V556 C366,564 362,568 354,568 H172 C164,568 160,564 160,556 V486 C160,478 164,474 172,474 Z';
+      const all = (c, w) => [CAP, BILL, BODY, SEAT, PL].map(d => p(d, c, w, c)).join('') + dot(194, -70, 15, c, w, c) + wh.map(q => dot(...q, 72, c, w, c)).join('') + batS(8, 330, -2, c, w) + batS(368, 330, 2, c, w) + ln('M318,250 L292,320', c, w + 8);
+      const halo = (c, w) => ` stroke="${c}" stroke-width="${w}" paint-order="stroke" stroke-linejoin="round"`;
+      const word = (id, s, t, w, f, e = '', dy = 0) => `<g transform="translate(0 ${dy})"><text font-family="${FN}" font-size="${s}" fill="${f}" text-anchor="middle"${e}><textPath href="#${id}" startOffset="50%" textLength="${w}" lengthAdjust="spacingAndGlyphs">${t}</textPath></text></g>`;
+      const lab = (id, s, t, w, f = 'url(#ws28c)') => word(id, s, t, w, K, halo(K, 22), 5) + word(id, s, t, w, K, halo(K, 18)) + word(id, s, t, w, f);
+      const seam = s => range(9, i => { const a = (-62 + i * 15.5) * Math.PI / 180, x = -s * 62 + s * 44 * Math.cos(a), y = 44 * Math.sin(a); return ln(`M${n1(x - s * 6)},${n1(y - 5)} L${n1(x + s * 8)},${n1(y)} L${n1(x - s * 6)},${n1(y + 5)}`, R, 4); });
+      const wheel = ([x, y]) => dot(x, y, 72, 'url(#ws28n)', 9, K) + `<path d="M${x - 58},${y - 22} A62,62 0 0 1 ${x + 2},${y - 62}" fill="none" stroke="${NL}" stroke-width="7" stroke-linecap="round"/>` + dot(x, y, 49, C, 7, K) + clip('ws28w' + x, `M${x - 46},${y} a46,46 0 1 0 92,0 a46,46 0 1 0 -92,0 Z`, g(`translate(${x} ${y}) rotate(18)`, seam(1), seam(-1))) + dot(x, y, 12, 'url(#ws28y)', 6, K);
+      return `<defs>${lin('ws28r', [[0, RL], [.5, R], [1, RD]])}${lin('ws28g', [[0, GL], [.5, GR], [1, GD]])}${lin('ws28y', [[0, YH], [.35, Y], [1, YD]])}${lin('ws28n', [[0, NL], [.4, N], [1, K]])}${lin('ws28c', [[0, W], [.55, C], [1, YL]])}${lin('ws28t', [[0, TL], [.5, T], [1, TD]], 'x1="0" y1="0" x2="1" y2="0"')}<path id="ws28a" d="M10,130 Q194,92 378,126"/><path id="ws28b" d="M-10,412 H396"/></defs>` + sil(all, K)
+        + p(SEAT, 'url(#ws28n)', 9, K) + ln('M114,322 V256 C114,240 122,234 134,234', NL, 6) + ln('M318,250 L292,320', K, 20) + ln('M318,250 L292,320', Y, 6) + ln('M294,226 L346,262', K, 24) + ln('M294,226 L346,262', NL, 9)
+        + bat(8, 330, -2) + bat(368, 330, 2)
+        + p(BILL, 'url(#ws28r)', 10, K) + range(3, i => ln(`M${422 + i * 2},${120 + i * 15} C${480 - i * 4},${126 + i * 15} ${536 - i * 12},${152 + i * 11} ${566 - i * 16},${190 + i * 6}`, i ? RD : RL, 4, i ? ' stroke-dasharray="10 9"' : ''))
+        + dot(194, -70, 15, 'url(#ws28y)', 8, K) + p(CAP, 'url(#ws28r)', 11, K) + clip('ws28k', CAP, ln('M194,-66 V160', RD, 6) + ln('M194,-66 C90,-40 40,50 44,180', RD, 6) + ln('M194,-66 C298,-40 346,50 340,170', RD, 6) + ln('M-26,170 C110,136 270,128 410,150', K, 0) + [[118, 0], [270, 0]].map(([x, y]) => dot(x, y, 8, K, 4, Y)).join('')) + ln('M0,96 C12,34 52,-14 104,-36', '#FF9AA6', 9)
+        + p(BODY, 'url(#ws28g)', 11, K) + ln('M-22,350 C-22,338 -14,334 -4,334 H350 C366,334 372,342 384,354 C440,356 500,366 528,386', '#8AD3AE', 6) + ln('M-30,464 H556', Y, 7)
+        + p('M506,392 C530,384 552,392 552,414 C552,436 530,444 506,436 Z', 'url(#ws28y)', 8, K) + dot(528, 408, 6, W)
+        + lab('ws28a', 116, 'WORLD', 318) + lab('ws28b', 86, 'SERIES', 340)
+        + wh.map(wheel).join('')
+        + p(PL, 'url(#ws28n)', 9, K) + p('M176,484 H350 Q356,484 356,490 V552 Q356,558 350,558 H176 Q170,558 170,552 V490 Q170,484 176,484 Z', 'none', 4, Y)
+        + `<text x="263" y="547" font-family="${FN}" font-size="68" fill="url(#ws28y)" text-anchor="middle" textLength="156" lengthAdjust="spacingAndGlyphs"${halo(K, 6)}>2028</text>`
+        + `<rect data-edge="" x="-66" y="-112" width="696" height="706" fill="none"/>`; } };
+
   return out;
 };
 Object.assign(module.exports, { KEEP, wsFile });

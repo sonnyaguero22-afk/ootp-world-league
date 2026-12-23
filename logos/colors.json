@@ -7076,5 +7076,38 @@
   "#006233",
   "#FFFFFF",
   "#D21034"
+ ],
+ "allstar_2028.png": [
+  "#8A5426",
+  "#1F4D3A",
+  "#5CC3EA"
+ ],
+ "ws_2028.png": [
+  "#14213D",
+  "#C8102E",
+  "#0E5A3C",
+  "#F0D48A"
+ ],
+ "san_diego_padres_2029.png": [
+  "#2F241D",
+  "#FFC425"
+ ],
+ "charlotte_knights_2029.png": [
+  "#00AFDB",
+  "#C4CDE4"
+ ],
+ "monterrey_sultanes_2029.png": [
+  "#155918",
+  "#FFC001"
+ ],
+ "berlin_bears_2029.png": [
+  "#7DC3D9",
+  "#091F40"
+ ],
+ "tel_aviv_sabras_2029.png": [
+  "#1F5FA8",
+  "#E8743B",
+  "#FFFFFF",
+  "#FFEA01"
  ]
 }
