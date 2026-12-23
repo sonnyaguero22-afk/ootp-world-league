@@ -206,6 +206,35 @@ module.exports = ({ SANS }) => {
         + ln('M250,-70 V440', K, 22) + p(STEM, Y, 10, K) + ln('M250,-66 V436', Y, 12) + ln('M247,-64 V436 C249,480 247,520 239,556', YH, 4)
         + word('WORLD', 118, .4, 306, 226) + word('SERIES', 382, -.4, 306, 226)
         + Y2(5, 9, K, h(K, 22)) + Y2(0, 0, K, h(K, 22)) + Y2(0, 5, YD, h(YD, 3)) + Y2(0, 0, 'url(#ws02g)'); } };
+  // 2003: a pleated fan of bunting on the rail
+  out['ws_2003.png'] = { colors: [N, R, G, S],
+    about: "Bunting goes up on the rails of a ballpark a few times a year, for opening day and then, if there is still baseball, for October. The 2003 logo is one fan of it, tied at the top and let fall. Ballparks in the United States hang it in red, white and blue. The league dyes its own, red on one side for the Americas and green on the other for the World, with the name of the series sewn round the white. No club or city appears on it.",
+    svg: () => { const n = v => (+v).toFixed(1), K = '#0A1226', NL = '#2B4178', NH = '#4A65A8', CD = '#D9D0BC', YH = '#FFF6D2', YL = '#F7D774', Y = '#DDA32E', YD = '#9C6411', RL = '#EE4A5C', RD = '#8A0B20', GL = '#2C9A68', GD = '#08402B', FN = 'Rockwell Extra Bold, Rockwell, serif', FY = 'Franklin Gothic Heavy, Arial Black, sans-serif';
+      const p = (d, f, w = 0, s = 'none', e = '') => `<path d="${d}" fill="${f}" stroke="${s}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"${e}/>`, ln = (d, c, w, e = '') => p(d, 'none', w, c, e), h = (c, w) => ` stroke="${c}" stroke-width="${w}" paint-order="stroke" stroke-linejoin="round"`;
+      const cx = 250, cy = 96, M = 18, at = (a, r) => { const t = (180 - a) * Math.PI / 180; return [cx + r * Math.cos(t), cy + r * Math.sin(t)]; }, q = (a, r) => at(a, r).map(n).join(',');
+      // each pleat: a lit face and a shaded one, ending in a scallop; every ring of color steps in and out with the folds
+      const R0 = 336, step = 180 / M, ring = (r, i) => r + (i % 2) * 9;
+      const face = (i, r1, r2, f) => { const a = i * step / 2, b = a + step / 2; return p(`M${q(a, r1 ? ring(r1, i) : 0)} L${q(a, ring(r2, i))} L${q(b, ring(r2, i + 1))} L${q(b, r1 ? ring(r1, i + 1) : 0)} Z`, f, 1.2, f); };
+      const faces = f => Array.from({ length: M * 2 }, (_, i) => f(i)).join('');
+      const HEM = 'M' + q(0, R0) + Array.from({ length: M }, (_, i) => ` Q${q((i + .5) * step, R0 + 34)} ${q((i + 1) * step, R0)}`).join('') + ' Z';
+      const RAIL = 'M-100,44 H600 V100 H-100 Z', POST = x => `M${x - 24},22 H${x + 24} V124 H${x - 24} Z`, BALLS = [-108, 608];
+      const yr = (dx, dy, f, e = '') => `<text x="${250 + dx}" y="${226 + dy}" font-family="${FY}" font-size="132" fill="${f}" text-anchor="middle" textLength="282" lengthAdjust="spacingAndGlyphs"${e}>2003</text>`;
+      const sil = (c, w) => p(HEM, c, w, c) + p(RAIL, c, w, c) + BALLS.map(x => p(POST(x), c, w, c) + `<circle cx="${x}" cy="4" r="24" fill="${c}" stroke="${c}" stroke-width="${w}"/>`).join('');
+      const word = 'WORLD SERIES', wd = { W: 1.4, I: .56, ' ': .5, O: 1.08, R: 1.06, L: .92, D: 1.06, S: .9, E: .96 }, tot = [...word].reduce((s, c) => s + wd[c], 0), SP = 146, RB = 268;
+      const arc = (dr, f, e = '') => { let a = 90 - SP / 2; return [...word].map(c => { const w = wd[c] / tot * SP, m = a + w / 2; a += w; if (c === ' ') return ''; const [x, y] = at(m, RB + dr); return `<text transform="translate(${n(x)} ${n(y)}) rotate(${n(90 - m)})" x="0" y="0" font-family="${FN}" font-size="76" fill="${f}" text-anchor="middle" textLength="${n(w * Math.PI / 180 * 240 * .93)}" lengthAdjust="spacingAndGlyphs"${e}>${c}</text>`; }).join(''); };
+      const rim = r => 'M' + Array.from({ length: M * 2 + 1 }, (_, i) => q(i * step / 2, ring(r, i))).join(' L');
+      return `<defs><linearGradient id="ws03g" x1="0" y1="0" x2="0" y2="1"><stop offset=".12" stop-color="${YH}"/><stop offset=".45" stop-color="${YL}"/><stop offset=".56" stop-color="${Y}"/><stop offset=".9" stop-color="${YL}"/></linearGradient></defs>`
+        + '<rect data-edge="" x="-156" y="-42" width="812" height="516" fill="none"/>' + sil(K, 46) + sil(C, 31) + sil(K, 13)
+        + `<clipPath id="ws03h"><path d="${HEM}"/></clipPath><g clip-path="url(#ws03h)">`
+        + faces(i => face(i, 288, 380, i < M ? (i % 2 ? RD : R) : (i % 2 ? GD : G))) + faces(i => i % 2 ? '' : p(`M${q(i * step / 2 + .6, 300)} L${q(i * step / 2 + .6, 380)} L${q(i * step / 2 + 2, 380)} L${q(i * step / 2 + 1.6, 300)} Z`, i < M ? RL : GL))
+        + faces(i => face(i, 192, 288, i % 2 ? CD : C)) + faces(i => face(i, 0, 192, i % 2 ? K : N)) + faces(i => i % 2 ? '' : ln(`M${q(i * step / 2 + .8, 60)} L${q(i * step / 2 + .8, 188)}`, NL, 3))
+        + [192, 288].map(r => ln(rim(r), K, 13) + ln(rim(r), Y, 5.5)).join('')
+        + p('M-100,90 H600 V120 H-100 Z', K, 0, 'none', ' opacity=".45"') + '</g>' + p(HEM, 'none', 10, K)
+        + arc(0, N, h(N, 4))
+        // the rail
+        + p(RAIL, N, 11, K) + p('M-100,50 H600 V64 H-100 Z', NH) + p('M-100,82 H600 V95 H-100 Z', K) + p('M196,38 H304 L296,106 H204 Z', Y, 10, K) + p('M206,44 H294 L292,58 H208 Z', YH) + ln('M226,50 L230,100 M250,50 V100 M274,50 L270,100', YD, 6)
+        + BALLS.map(x => p(POST(x), Y, 11, K) + p(`M${x - 17},30 H${x - 5} V117 H${x - 17} Z`, YH) + `<circle cx="${x}" cy="4" r="23" fill="${Y}" stroke="${K}" stroke-width="11"/><circle cx="${x - 7}" cy="-4" r="7" fill="${YH}"/>`).join('')
+        + yr(5, 9, K, h(K, 22)) + yr(0, 0, K, h(K, 22)) + yr(0, 5, YD, h(YD, 3)) + yr(0, 0, 'url(#ws03g)'); } };
   return out;
 };
 Object.assign(module.exports, { KEEP, wsFile });

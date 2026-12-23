@@ -3731,6 +3731,12 @@
   "#0E5A3C",
   "#F0D48A"
  ],
+ "ws_2003.png": [
+  "#14213D",
+  "#C8102E",
+  "#0E5A3C",
+  "#F0D48A"
+ ],
  "oklahoma_city_comets_1974.png": [
   "#005DAA",
   "#89D1F4"
@@ -5584,23 +5590,6 @@
   "#2E9E44",
   "#68BFE5"
  ],
- "berlin_bears_2003.png": [
-  "#7DC3D9",
-  "#091F40"
- ],
- "santiago_huasos_2003.png": [
-  "#A51E2D",
-  "#1F3A5F",
-  "#FFFFFF"
- ],
- "sydney_waratahs_2003.png": [
-  "#B3122F",
-  "#0F4F46"
- ],
- "knoxville_smokies_2003.png": [
-  "#2F5D7C",
-  "#E58A2B"
- ],
  "classic_1992.png": [
   "#8E3B2C",
   "#12263F",
@@ -5623,6 +5612,39 @@
  "london_monarchs_2003.png": [
   "#E41E2D",
   "#203468"
+ ],
+ "karachi_kings_2003.png": [
+  "#0E4C6D",
+  "#E8B23A",
+  "#FFFFFF"
+ ],
+ "asuncion_guaranies_2003.png": [
+  "#A63A1E",
+  "#F2E6CF",
+  "#FFFFFF"
+ ],
+ "allstar_2003.png": [
+  "#1C2C50",
+  "#F4EAD6",
+  "#C8202F",
+  "#F2C230"
+ ],
+ "berlin_bears_2003.png": [
+  "#7DC3D9",
+  "#091F40"
+ ],
+ "santiago_huasos_2003.png": [
+  "#A51E2D",
+  "#1F3A5F",
+  "#FFFFFF"
+ ],
+ "sydney_waratahs_2003.png": [
+  "#B3122F",
+  "#0F4F46"
+ ],
+ "knoxville_smokies_2003.png": [
+  "#2F5D7C",
+  "#E58A2B"
  ],
  "classic_1904.png": [
   "#123A5E",
