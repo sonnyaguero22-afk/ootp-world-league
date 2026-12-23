@@ -235,6 +235,35 @@ module.exports = ({ SANS }) => {
         + p(RAIL, N, 11, K) + p('M-100,50 H600 V64 H-100 Z', NH) + p('M-100,82 H600 V95 H-100 Z', K) + p('M196,38 H304 L296,106 H204 Z', Y, 10, K) + p('M206,44 H294 L292,58 H208 Z', YH) + ln('M226,50 L230,100 M250,50 V100 M274,50 L270,100', YD, 6)
         + BALLS.map(x => p(POST(x), Y, 11, K) + p(`M${x - 17},30 H${x - 5} V117 H${x - 17} Z`, YH) + `<circle cx="${x}" cy="4" r="23" fill="${Y}" stroke="${K}" stroke-width="11"/><circle cx="${x - 7}" cy="-4" r="7" fill="${YH}"/>`).join('')
         + yr(5, 9, K, h(K, 22)) + yr(0, 0, K, h(K, 22)) + yr(0, 5, YD, h(YD, 3)) + yr(0, 0, 'url(#ws03g)'); } };
+  // 2004: the moon in eclipse for the O of WORLD
+  out['ws_2004.png'] = { colors: [N, R, G, S],
+    about: "The O is the moon, and it is in trouble. On the night of October 27, 2004 the full moon passes through the shadow of the earth and turns the color of copper for about 80 minutes. All of North and South America can see the whole of it, and so can most of Europe and Africa, late in the night or before dawn. It falls right in the baseball season's last weeks, so the league put it on the logo. This moon has seams. The World is in green and the Series in the red of the Americas, as always. Seoul, Tokyo and Sydney will have to take everybody's word for it. No club or city appears on it.",
+    svg: () => { const n = v => (+v).toFixed(1), K = '#0A1226', NL = '#2B4178', YH = '#FFF6D2', YL = '#F7D774', Y = '#DDA32E', YD = '#9C6411', RL = '#F0566A', RD = '#8A0B20', GL = '#35A873', GD = '#083D29', MC = '#FBF3DC', MS = '#E2D3AC', MD = '#C3AE80', FN = 'Elephant, Rockwell Extra Bold, serif';
+      const p = (d, f, w = 0, s = 'none', e = '') => `<path d="${d}" fill="${f}" stroke="${s}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"${e}/>`, ln = (d, c, w, e = '') => p(d, 'none', w, c, e), h = (c, w) => ` stroke="${c}" stroke-width="${w}" paint-order="stroke" stroke-linejoin="round"`;
+      const ci = (x, y, r, f, w = 0, s = 'none', e = '') => `<circle cx="${n(x)}" cy="${n(y)}" r="${r}" fill="${f}" stroke="${s}" stroke-width="${w}"${e}/>`;
+      const X = 196, Y0 = 170, RR = 158;
+      // everything but the moon leans uphill
+      const L = [['W', -98, 262, 226, 214], ['RLD', 516, 262, 356, 214], ['SERIES', 246, 452, 846, 222]], YR = [500, 74, 250, 104];
+      const T = ([t, x, y, w, s], f, dx = 0, dy = 0, e = '') => `<text x="${x + dx}" y="${y + dy}" font-family="${FN}" font-size="${s}" fill="${f}" text-anchor="middle" textLength="${w}" lengthAdjust="spacingAndGlyphs"${e}>${t}</text>`;
+      const lean = s => `<g transform="matrix(1 -.1 0 1 0 25)">${s}</g>`, all = [...L, ['2004', ...YR]];
+      const sil = (c, w) => lean(all.map(t => T(t, c, 0, 0, h(c, w)) + T(t, c, 7, 12, h(c, w))).join('')) + ci(X, Y0, RR, c, w, c);
+      const word = (t, id, d, hi) => T(t, K, 7, 12, h(K, 20)) + T(t, K, 0, 0, h(K, 20)) + T(t, d, 5, 9, h(d, 5)) + T(t, d, 2.5, 4.5, h(d, 5)) + T(t, hi, 0, 0, h(hi, 8)) + T(t, `url(#${id})`);
+      // seams: two arcs with their stitches
+      const seam = (cx, a0, a1, r, lean2) => { let d = ''; for (let a = a0; a <= a1; a += 7.5) { const t = a * Math.PI / 180, x = cx + r * Math.cos(t), y = Y0 + r * Math.sin(t), u = [Math.cos(t), Math.sin(t)], v = [-u[1], u[0]]; for (const k of [-1, 1]) d += `M${n(x)},${n(y)} L${n(x + u[0] * 11 * k + v[0] * 7 * lean2)},${n(y + u[1] * 11 * k + v[1] * 7 * lean2)} `; } return d; };
+      const SC = `M${X - 104},${Y0 - 134} Q${X - 22},${Y0} ${X - 104},${Y0 + 134} M${X + 104},${Y0 - 134} Q${X + 22},${Y0} ${X + 104},${Y0 + 134}`;
+      const st = seam(X - 196, -44, 44, 133, 1) + seam(X + 196, 136, 224, 133, -1);
+      const MARE = [[-70, -70, 40, 30], [-10, -96, 46, 26], [-96, 10, 30, 44], [20, -20, 34, 28], [66, -58, 28, 34], [-30, 62, 44, 30], [58, 58, 24, 18]];
+      const cr = [[-46, 108, 13], [96, 6, 11], [20, 116, 9], [-122, -44, 9], [118, 62, 8], [40, -122, 9]];
+      const seas = (f, e) => MARE.map(([x, y, a, b]) => `<ellipse cx="${X + x}" cy="${Y0 + y}" rx="${a}" ry="${b}" fill="${f}"${e}/>`).join('');
+      const seamsIn = (c, w) => `<path d="${st}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round"/>` + ln(`M${n(X - 196 + 133 * Math.cos(.77))},${n(Y0 - 133 * Math.sin(.77))} A133,133 0 0 1 ${n(X - 196 + 133 * Math.cos(.77))},${n(Y0 + 133 * Math.sin(.77))} M${n(X + 196 - 133 * Math.cos(.77))},${n(Y0 - 133 * Math.sin(.77))} A133,133 0 0 0 ${n(X + 196 - 133 * Math.cos(.77))},${n(Y0 + 133 * Math.sin(.77))}`, c, w * .7);
+      return `<defs><linearGradient id="ws04g" x1="0" y1="0" x2="0" y2="1"><stop offset=".3" stop-color="${GL}"/><stop offset=".56" stop-color="${G}"/><stop offset=".85" stop-color="${GD}"/></linearGradient><linearGradient id="ws04r" x1="0" y1="0" x2="0" y2="1"><stop offset=".3" stop-color="${RL}"/><stop offset=".56" stop-color="${R}"/><stop offset=".85" stop-color="${RD}"/></linearGradient><linearGradient id="ws04y" x1="0" y1="0" x2="0" y2="1"><stop offset=".3" stop-color="${YH}"/><stop offset=".55" stop-color="${YL}"/><stop offset=".62" stop-color="${Y}"/><stop offset=".85" stop-color="${YL}"/></linearGradient>`
+        + `<radialGradient id="ws04m" gradientUnits="userSpaceOnUse" cx="${X + 150}" cy="${Y0 - 40}" r="330"><stop offset="0" stop-color="#5A1A12"/><stop offset=".45" stop-color="#A33A1C"/><stop offset=".8" stop-color="#E07B38"/><stop offset="1" stop-color="#F6B062"/></radialGradient><clipPath id="ws04c"><circle cx="${X}" cy="${Y0}" r="${RR}"/></clipPath><clipPath id="ws04s"><circle cx="${X + 116}" cy="${Y0 - 34}" r="214"/></clipPath></defs>`
+        + `<rect data-edge="" x="-228" y="-48" width="950" height="560" fill="none"/>` + sil(K, 50) + sil(C, 34) + sil(K, 16)
+        + lean(word(L[0], 'ws04g', GD, C) + word(L[1], 'ws04g', GD, C) + word(['2004', ...YR], 'ws04y', YD, YH))
+        + ci(X, Y0, RR, MC, 24, K) + `<g clip-path="url(#ws04c)">` + ci(X, Y0, RR, MC) + seas(MS, '') + cr.map(([x, y, r]) => ci(X + x, Y0 + y, r, MS, 3, MD)).join('') + seamsIn(MD, 5)
+        + `<g clip-path="url(#ws04s)">` + ci(X, Y0, RR, 'url(#ws04m)') + seas('#5A1A12', ' opacity=".28"') + cr.map(([x, y, r]) => ci(X + x, Y0 + y, r, '#5A1A12', 3, '#F6B062', ' opacity=".35"')).join('') + seamsIn('#FFD9A0', 6) + '</g>'
+        + ci(X + 116, Y0 - 34, 214, 'none', 5, '#FFE2AE') + ci(X, Y0, RR - 5, 'none', 5, '#FFFFFF', ' opacity=".35"') + '</g>'
+        + lean(word(L[2], 'ws04r', RD, C)); } };
   return out;
 };
 Object.assign(module.exports, { KEEP, wsFile });
