@@ -998,6 +998,45 @@ module.exports = ({ SANS }) => {
           + `<text x="250" y="472" font-family="${FN}" font-size="84" fill="url(#ws26y)" text-anchor="middle" textLength="216" lengthAdjust="spacingAndGlyphs"${halo(K, 8)}>2026</text>`)
         + `<rect data-edge="" x="-94" y="-86" width="680" height="724" fill="none"/>`; } };
 
+  // 2027: a television set (ws_2027.png)
+  out['ws_2027.png'] = { colors: ['#14213D', '#C8102E', '#0E5A3C', '#F0D48A'],
+    about: 'The 2027 logo is a television set, for everyone who is not at the ballpark. The top of the screen is red for the Americas, the bottom is green for the World, and the year is where the channel would be. The big leagues first put their World Series on television in 1947. About 3.9 million people saw some of it, by one estimate at the time, and most of them were in bars, because hardly anybody had a set at home. The picture was not very good. A set like this one gets better if somebody stands beside it and holds the antenna, and that person never sees the game. No club appears on the screen.',
+    svg: () => {
+      const n1 = v => (+v).toFixed(1);
+      const range = (n, g) => Array.from({ length: n }, (_, i) => g(i)).join('');
+      const p = (d, fill, w = 0, stroke = 'none', extra = '') => `<path d="${d}" fill="${fill}" stroke="${stroke}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"${extra}/>`;
+      const ln = (d, c, w, extra = '') => p(d, 'none', w, c, extra);
+      const dot = (x, y, r, fill, w = 0, stroke = 'none', extra = '') => `<circle cx="${n1(x)}" cy="${n1(y)}" r="${n1(r)}" fill="${fill}" stroke="${stroke}" stroke-width="${w}"${extra}/>`;
+      const g = (t, ...s) => `<g transform="${t}">${s.join('')}</g>`;
+      const clip = (id, d, inner) => `<clipPath id="${id}"><path d="${d}"/></clipPath><g clip-path="url(#${id})">${inner}</g>`;
+      const lin = (id, stops, dir = 'x1="0" y1="0" x2="0" y2="1"') => `<linearGradient id="${id}" ${dir}>${stops.map(([o, c]) => `<stop offset="${o}" stop-color="${c}"/>`).join('')}</linearGradient>`;
+      const W = '#FFFFFF';
+      const sil = (f, k, c = '#FFFFFF', q = [50, 34, 14]) => f(k, q[0]) + f(c, q[1]) + f(k, q[2]);
+      const RD = '#7E0820', R = '#C8102E', RL = '#EE4A5E', GR = '#0E5A3C', GD = '#06301F', GL = '#2A8F63', K = '#0A1226', N = '#14213D', NL = '#3B5088', C = '#FFFBEF', Y = '#F0D48A', YL = '#FFE9A8', YH = '#FFF9E2', YD = '#B98A2C', FN = 'Bodoni MT Black';
+      const CAB = 'M-34,44 C-34,14 -16,0 14,0 H486 C516,0 534,14 534,44 V424 C534,452 516,466 486,466 H14 C-16,466 -34,452 -34,424 Z';
+      const SCR = 'M22,54 C100,38 400,38 478,54 C492,120 492,262 478,328 C400,344 100,344 22,328 C8,262 8,120 22,54 Z';
+      const LEG = 'M44,460 H98 L62,548 H34 Z', LEG2 = 'M456,460 H402 L438,548 H466 Z', BAS = 'M196,2 C200,-26 226,-38 250,-38 C274,-38 300,-26 304,2 Z';
+      const E1 = 'M236,-26 L112,-164', E2 = 'M264,-26 L402,-150';
+      const all = (c, w) => [CAB, LEG, LEG2, BAS].map(d => p(d, c, w, c)).join('') + ln(E1, c, w + 10) + ln(E2, c, w + 10) + dot(112, -164, 14, c, w, c) + dot(402, -150, 14, c, w, c);
+      const halo = (c, w) => ` stroke="${c}" stroke-width="${w}" paint-order="stroke" stroke-linejoin="round"`;
+      const word = (id, s, t, w, f, e = '', dy = 0) => `<g transform="translate(0 ${dy})"><text font-family="${FN}" font-size="${s}" fill="${f}" text-anchor="middle"${e}><textPath href="#${id}" startOffset="50%" textLength="${w}" lengthAdjust="spacingAndGlyphs">${t}</textPath></text></g>`;
+      const lab = (id, s, t, w, f = 'url(#ws27c)') => word(id, s, t, w, K, halo(K, 22), 5) + word(id, s, t, w, K, halo(K, 18)) + word(id, s, t, w, f);
+      const knob = (x, a) => dot(x, 404, 33, 'url(#ws27y)', 8, K) + range(12, i => ln(`M${n1(x + 25 * Math.cos(i * .5236))},${n1(404 + 25 * Math.sin(i * .5236))} L${n1(x + 29 * Math.cos(i * .5236))},${n1(404 + 29 * Math.sin(i * .5236))}`, YD, 4)) + dot(x, 404, 17, YL, 5, K) + g(`rotate(${a} ${x} 404)`, ln(`M${x},404 V390`, K, 6));
+      return `<defs>${lin('ws27r', [[0, RL], [.5, R], [1, RD]])}${lin('ws27g', [[0, GL], [.5, GR], [1, GD]])}${lin('ws27y', [[0, YH], [.35, Y], [1, YD]])}${lin('ws27n', [[0, NL], [.3, '#22335F'], [1, K]])}${lin('ws27c', [[0, W], [.55, C], [1, YL]])}<path id="ws27a" d="M50,172 Q250,152 450,172"/><path id="ws27b" d="M50,296 Q250,316 450,296"/></defs>` + sil(all, K)
+        + p(LEG, 'url(#ws27y)', 9, K) + p(LEG2, 'url(#ws27y)', 9, K)
+        + [[E1, 112, -164], [E2, 402, -150]].map(([d, x, y]) => ln(d, K, 24) + ln(d, Y, 9) + dot(x, y, 14, 'url(#ws27y)', 7, K) + dot(x - 4, y - 5, 3.5, W)).join('')
+        + p(BAS, 'url(#ws27y)', 9, K) + ln('M214,-10 C222,-22 236,-26 250,-26', YH, 5)
+        + p(CAB, 'url(#ws27n)', 11, K) + ln('M-16,60 V46 C-16,28 -4,18 16,18 H200', '#8EA3D8', 6)
+        + p('M12,42 C100,24 400,24 488,42 C504,116 504,266 488,340 C400,358 100,358 12,340 C-4,266 -4,116 12,42 Z', 'url(#ws27y)', 8, K)
+        + clip('ws27s', SCR, p('M0,30 H500 V191 H0 Z', 'url(#ws27r)') + p('M0,191 H500 V350 H0 Z', 'url(#ws27g)') + range(21, i => ln(`M0,${44 + i * 15} H500`, '#000000', 3, ' opacity=".16"')) + p('M22,54 C60,44 120,42 170,42 L70,340 H0 V54 Z', W, 0, 'none', ' opacity=".13"') + p('M196,40 H226 L126,344 H96 Z', W, 0, 'none', ' opacity=".11"') + ln('M0,191 H500', K, 8))
+        + p(SCR, 'none', 10, K)
+        + lab('ws27a', 116, 'WORLD', 392) + lab('ws27b', 116, 'SERIES', 392)
+        + knob(38, -40) + knob(462, 35)
+        + p('M96,374 H404 C412,374 416,378 416,386 V422 C416,430 412,434 404,434 H96 C88,434 84,430 84,422 V386 C84,378 88,374 96,374 Z', K, 7, Y)
+        + range(4, i => ln(`M100,${388 + i * 11} H168 M332,${388 + i * 11} H400`, NL, 5))
+        + `<text x="250" y="428" font-family="${FN}" font-size="66" fill="url(#ws27y)" text-anchor="middle" textLength="148" lengthAdjust="spacingAndGlyphs">2027</text>`
+        + `<rect data-edge="" x="-60" y="-204" width="620" height="780" fill="none"/>`; } };
+
   return out;
 };
 Object.assign(module.exports, { KEEP, wsFile });
