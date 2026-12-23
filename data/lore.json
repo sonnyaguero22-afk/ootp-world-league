@@ -1288,5 +1288,21 @@
  {"y":1991,"r":"Hanshin rivalry","p":"94-442","k":"sneak","i":2,"x":442,"d":"10-07","text":"Still barred from Sakuranomiya Kyujo, [g442] rented every window of the building across the street for the October 7 game and sang from there. [T94] won 6–5."},
  {"y":1991,"r":"Volcano rivalry","p":"44-513","k":"board","i":7,"x":513,"d":"09-22","text":"[T513] raised the price of the visitors' tickets for the September 22 game to five times the usual. [T44] sent one supporter, with a very loud voice."},
  {"y":1991,"t":721,"c":"tickets","n":1,"i":1,"from":1990,"text":"The touts told the inquiry they had bought from somebody at [t721] \"with a key and a nice coat\"."}
+],
+"1992": [
+ {"y":1992,"r":"Yankees–Red Sox rivalry","p":"8-37","k":"umpire","i":2,"x":8,"d":"04-18","text":"[T37] lost 1–0 on April 18, and their supporters held a funeral for the strike zone, with a small coffin."},
+ {"y":1992,"r":"Canadian rivalry","p":"34-49","k":"umpire","i":7,"x":34,"d":"07-01","text":"The last out of [s49] 7–6 win on July 1 was argued over for so long that the groundskeepers had put the bases away."},
+ {"y":1992,"r":"Florida rivalry","p":"32-35","k":"ban","i":1,"x":32,"len":4,"text":"After the fighting of May 16, [y1991], both clubs stopped selling tickets to anyone with an address in the other's city. It was to last four seasons."},
+ {"y":1992,"r":"Cascadia rivalry","p":"4-12","k":"steal","i":4,"x":4,"d":"09-10","text":"[G4] walked out of Athletic Park on September 10 with the cedar paddle under a blanket, telling everyone who asked that it was a relative."},
+ {"y":1992,"r":"Clásico del Caribe","p":"7-19","k":"rout","i":2,"x":19,"d":"03-29","text":"[T19] won 13–0 on March 29. The losing supporters left in the sixth and braced for their tires. They found only a card on each car, with the score."},
+ {"y":1992,"r":"Superclásico de las Américas","p":"6-25","k":"back","i":0,"x":25,"d":"06-15","text":"The ban on travelling supporters ended. Several hundred of [g25] went to the June 15 game and were walked to their seats by police. Nothing happened, which the papers reported at length."},
+ {"y":1992,"r":"El Clásico","p":"52-93","k":"umpire","i":0,"x":52,"d":"06-25","text":"One call decided the June 25 game. [T52], beaten 2–1, printed a nine-page dossier on the umpire's eyesight and mailed it to every club."},
+ {"y":1992,"r":"Derby del Sole","p":"78-86","k":"home","i":5,"x":78,"text":"[G78] bid for the red horn at an auction, five years after losing it, and paid with a check that came back."},
+ {"y":1992,"r":"Jollof derby","p":"67-95","k":"back","i":1,"x":95,"d":"08-12","text":"Travelling supporters were let back in on August 12. [G95] had printed tickets for all the games they had missed, and threw them in the air at once."},
+ {"y":1992,"r":"Emirates derby","p":"71-82","k":"prank","i":15,"x":82,"d":"06-22","text":"[G82] joined [g71] for one day on June 22, all of them, and voted to change the group's colors."},
+ {"y":1992,"r":"Hanshin rivalry","p":"94-442","k":"back","i":0,"x":94,"d":"09-01","text":"The ban on travelling supporters ended. Several hundred of [g94] went to the September 1 game and were walked to their seats by police. Nothing happened, which the papers reported at length."},
+ {"y":1992,"r":"Volcano rivalry","p":"44-513","k":"umpire","i":7,"x":44,"d":"06-19","text":"The last out of [s513] 5–4 win on June 19 was argued over for so long that the groundskeepers had put the bases away."},
+ {"y":1992,"t":721,"c":"tickets","n":2,"i":0,"from":1990,"text":"[S721] box office manager was banned, and the club sold a section at a dollar a seat for a season, as an apology."},
+ {"y":1992,"t":790,"c":"ghosts","n":0,"i":1,"from":1992,"text":"[S790] payroll was found to include a night watchman for a ballpark they had never owned."}
 ]
 }
