@@ -3761,6 +3761,12 @@
   "#0E5A3C",
   "#F0D48A"
  ],
+ "ws_2008.png": [
+  "#14213D",
+  "#C8102E",
+  "#0E5A3C",
+  "#F0D48A"
+ ],
  "oklahoma_city_comets_1974.png": [
   "#005DAA",
   "#89D1F4"
@@ -5820,6 +5826,16 @@
   "#5E7A1F",
   "#F2B632",
   "#FFFFFF"
+ ],
+ "adelaide_magpies_2008.png": [
+  "#111111",
+  "#1FA6A0"
+ ],
+ "allstar_2008.png": [
+  "#5B2A86",
+  "#E0247F",
+  "#F7B81C",
+  "#1C9DB0"
  ],
  "classic_1904.png": [
   "#123A5E",

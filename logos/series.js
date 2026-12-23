@@ -363,6 +363,34 @@ module.exports = ({ SANS }) => {
         + base(124, 412) + base(376, 412)
         + yr(K, h(K, 26), 3, 6) + yr(K, h(K, 26)) + yr(YD, '', 3, 5) + yr('url(#ws07y)')
         + p('M233,524 H267 V541 L250,558 L233,541 Z', C, 7, K); } };
+  // 2008: a catcher's mask, with the name of the series worked into the bars of the cage
+  out['ws_2008.png'] = { colors: [N, R, G, S],
+    about: "Read it through the bars. The 2008 logo is a catcher's mask, padded in the Americas' red on one side and the World's green on the other, and the lower bars of the cage are the name of the series. The mask is an old idea in a game of old ideas. Fred Thayer of the Harvard club had one made, James Tyng wore it behind the plate in April 1877, and Thayer took out the patent in February 1878. The catcher is the one player in the field who faces the other way and sees the whole series coming. No club appears on it.",
+    svg: () => { const n = v => (+v).toFixed(1), K = '#0A1226', RL = '#E04358', RD = '#8E0C22', RH = '#F9A3AC', GL = '#1F7D53', GD = '#063A25', GH = '#83CFA8', C = '#FFF8E6', Y = '#E0A93A', YL = '#F9DB86', YH = '#FFF4CC', YD = '#8A5A0E', NL = '#33497A', FN = 'Gill Sans Ultra Bold, Arial Black, sans-serif';
+      const p = (d, f, w = 0, s = 'none', e = '') => `<path d="${d}" fill="${f}" stroke="${s}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"${e}/>`, ln = (d, c, w, e = '') => p(d, 'none', w, c, e), h = (c, w) => ` stroke="${c}" stroke-width="${w}" paint-order="stroke" stroke-linejoin="round"`;
+      const mir = s => s + `<g transform="matrix(-1 0 0 1 500 0)">${s}</g>`;
+      // the pads, the hole in them, and the guard that hangs under the chin
+      const PAD = 'M250,-20 C340,-20 424,2 452,62 C474,112 478,196 462,268 C446,346 402,414 344,432 Q250,452 156,432 C98,414 54,346 38,268 C22,196 26,112 48,62 C76,2 160,-20 250,-20 Z';
+      const HOLE = 'M250,86 C320,86 380,92 396,112 C414,150 416,210 404,262 C394,326 368,376 328,390 Q250,404 172,390 C132,376 106,326 96,262 C84,210 86,150 104,112 C120,92 180,86 250,86 Z';
+      const THR = 'M150,470 H350 L340,560 Q250,590 160,560 Z', EAR = 'M60,84 L2,62 Q-12,58 -14,72 L-20,128 Q-20,142 -8,146 L50,166 Z';
+      const sil = (c, w) => p(PAD, c, w, c) + p(THR, c, w, c) + mir(p(EAR, c, w, c)) + ln('M178,440 V480 M322,440 V480', c, 22 + w);
+      const bar = (d, w = 15) => ln(d, K, w + 9) + ln(d, YD, w) + `<g transform="translate(0 -1.5)">${ln(d, Y, w - 4)}</g><g transform="translate(0 -3)">${ln(d, YH, w * .28)}</g>`;
+      const word = (y, s, w, t) => { const T = (f, e = '', dy = 0) => `<text x="250" y="${y + dy}" font-family="${FN}" font-size="${s}" fill="${f}" text-anchor="middle" textLength="${w}" lengthAdjust="spacingAndGlyphs"${e}>${t}</text>`; return T(K, h(K, 13), 4) + T(YD, h(YD, 2), 4) + T(C); };
+      const half = (x, m, l, d, hi) => `<g clip-path="url(#ws08${x ? 'r' : 'l'})">` + p(PAD, m) + ln('M250,-6 C160,-6 90,14 66,66 C46,112 42,190 56,262 C70,330 108,398 160,416 Q250,434 250,434 C392,398 430,330 444,262 C458,190 454,112 434,66 C410,14 340,-6 250,-6', l, 22) + ln(HOLE, d, 40) + '</g>';
+      return `<defs><clipPath id="ws08l"><path d="M-60,-60 H250 V640 H-60 Z"/></clipPath><clipPath id="ws08r"><path d="M250,-60 H560 V640 H250 Z"/></clipPath><clipPath id="ws08p"><path d="${PAD}"/></clipPath><radialGradient id="ws08h" gradientUnits="userSpaceOnUse" cx="250" cy="150" r="260"><stop offset="0" stop-color="${NL}"/><stop offset=".6" stop-color="${N}"/><stop offset="1" stop-color="${K}"/></radialGradient></defs>`
+        + `<rect data-edge="" x="-40" y="-48" width="580" height="656" fill="none"/>` + sil(K, 52) + sil(C, 36) + sil(K, 16)
+        // strap tabs and the hanging guard
+        + p(EAR, RD, 8, K) + ln('M6,84 L0,124', S, 8) + `<g transform="matrix(-1 0 0 1 500 0)">` + p(EAR, GD, 8, K) + ln('M6,84 L0,124', S, 8) + '</g>'
+        + bar('M178,436 V484') + bar('M322,436 V484')
+        + p(THR, N, 9, K) + ln('M164,484 H336 M172,548 Q250,572 328,548', NL, 6)
+        // the pads: stuffed leather, stitched into channels
+        + half(0, R, RL, RD) + half(1, G, GL, GD) + `<g clip-path="url(#ws08p)">` + ln('M250,-30 V110 M250,360 V460', K, 8) + mir(ln('M176,-30 L188,96 M106,-8 L134,98 M74,360 L136,324 M160,440 L186,368', K, 6)) + ln('M66,130 C62,120 74,72 88,54 M130,18 C140,10 150,8 160,6 M196,2 H236 M54,196 V236 M70,300 C76,318 84,334 92,346', RH, 6) + ln('M264,2 H304 M340,6 C352,9 362,13 370,18', GH, 6) + ln('M446,196 V236 M430,300 C424,318 416,334 408,346 M434,130 C438,120 426,72 412,54', GL, 6) + '</g>' + p(PAD, 'none', 9, K)
+        // the dark behind the cage
+        + p(HOLE, 'url(#ws08h)', 10, K)
+        // the cage
+        + mir(bar('M196,18 V92 M206,396 V424', 13)) + bar('M46,178 C90,196 160,198 250,198 S410,196 454,178') + bar('M60,284 C100,298 170,298 250,298 S400,298 440,284') + mir([[46, 178], [60, 284], [196, 18], [206, 424]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="11" fill="${Y}" stroke="${K}" stroke-width="5"/><circle cx="${x - 2}" cy="${y - 3}" r="4" fill="${YH}"/>`).join('')) + bar(HOLE, 18)
+        + word(282, 92, 280, 'WORLD') + word(379, 80, 224, 'SERIES')
+        + `<g>` + ['k', 'g'].map(q => `<text x="250" y="${q === 'k' ? 546 : 543}" font-family="${FN}" font-size="66" fill="${q === 'k' ? YD : YL}" text-anchor="middle" textLength="156" lengthAdjust="spacingAndGlyphs"${q === 'k' ? h(K, 10) : ''}>2008</text>`).join('') + '</g>'; } };
   return out;
 };
 Object.assign(module.exports, { KEEP, wsFile });
