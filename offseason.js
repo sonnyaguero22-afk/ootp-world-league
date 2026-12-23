@@ -105,10 +105,16 @@ require('./incidents').drawIncidents(sbl);
 // The running stories: rivalries, supporters, corruption cases, the row after a Classic vote (lore.js), after the incidents.
 { const { missing } = require('./lore').drawLore(sbl); if (missing.length) console.log(`${process.env.GITHUB_ACTIONS ? '::warning::' : ''}Lore still to write (data/supporters.json, data/rivalry-lore.json): ${missing.join(', ')}`); }
 
+// The curses: which long waits earned one this season, and which ended (curses.js).
+require('./curses').drawCurses(sbl);
+
+// The one planned change of playoff format (EXPANSION.md): listed until its season has been played.
+if (last < 2004) season(2004).playoffs = { perSubLeague: 24, divisionWinners: 10, wildCards: 14, byes: 8, rounds: [['First Round', 3], ['Opening Series', 3], ['Wild Card Series', 5], ['Division Series', 5], ['League Championship Series', 7], ['World Series', 7]] };
+
 const sorted = Object.fromEntries(Object.keys(out).sort().map(y => [y, out[y]]));
 fs.mkdirSync(path.join(__dirname, 'autopilot'), { recursive: true });
 fs.writeFileSync(path.join(__dirname, 'autopilot', 'offseason.json'),
-  '{\n"_how": "Changes to make in OOTP in the offseason BEFORE each season (written by offseason.js; do not edit by hand). allstar: set this club as the All-Star Game location. classic: the World Baseball Classic of that spring is played in this city (host and all eight group sites). names: give the club whose logo file is logoFile this city, nickname and (if listed) abbreviation. parks: set the club\'s ballpark name and capacity. logos: copy the file over the club\'s logo in the save (drawn: false means it is not drawn yet; skip it and note it). legends: the club Hall of Famers whose plaques and statues move to a new park (site lore from hof.js; nothing to enter in OOTP). era (only when the league has drifted from real MLB two seasons running): multiply the SBL home run or strikeout modifier in the league setup by multiplyModifierBy; with no era entry, leave the modifiers alone.",\n'
+  '{\n"_how": "Changes to make in OOTP in the offseason BEFORE each season (written by offseason.js; do not edit by hand). allstar: set this club as the All-Star Game location. classic: the World Baseball Classic of that spring is played in this city (host and all eight group sites). names: give the club whose logo file is logoFile this city, nickname and (if listed) abbreviation. parks: set the club\'s ballpark name and capacity. logos: copy the file over the club\'s logo in the save (drawn: false means it is not drawn yet; skip it and note it). legends: the club Hall of Famers whose plaques and statues move to a new park (site lore from hof.js; nothing to enter in OOTP). era (only when the league has drifted from real MLB two seasons running): multiply the SBL home run or strikeout modifier in the league setup by multiplyModifierBy; with no era entry, leave the modifiers alone. playoffs: set this format in the SBL League Settings (clubs per sub-league, wild cards, byes for the best division winners, division winners seeded above every wild card, the name and best-of of each round) in the preseason, after the backup, and read it back before saving; with no playoffs entry, leave the format alone.",\n'
   + Object.entries(sorted).map(([y, s]) => `${JSON.stringify(y)}: ${JSON.stringify(s)}`).join(',\n') + '\n}\n');
 
 // New ballparks opening within three seasons that still carry a stand-in name, setting or no ground rule of their own.
@@ -148,5 +154,6 @@ if (y) {
   s.parks.forEach(p => console.log(`  park  ${p.club}: ${p.park}, capacity ${p.capacity} (${p.type})${p.legends ? `; moving the club Hall of Fame: ${p.legends.map(l => l.player + (l.statue ? ' (statue)' : '')).join(', ')}` : ''}${p.dims ? `\n        lines ${p.dims.lines.join('/')}  walls ${p.dims.walls.join('/')}  ${p.dims.quirk}` : ''}`));
   s.logos.forEach(l => console.log(`  logo  ${l.club}: copy ${l.copy} as ${l.as}${l.drawn ? '' : '  (NOT DRAWN YET)'}`));
   if (s.era) for (const [k, n] of [['hr', 'home run'], ['k', 'strikeout']]) if (s.era[k].multiplyModifierBy) console.log(`  era   multiply the SBL ${n} modifier by ${s.era[k].multiplyModifierBy} (${s.era[k].sbl} a game vs MLB's ${s.era[k].mlb})`);
-  if (!s.allstar && !s.names.length && !s.parks.length && !s.logos.length && !s.era) console.log('  nothing to change');
+  if (s.playoffs) console.log(`  playoffs ${s.playoffs.perSubLeague} a side (${s.playoffs.divisionWinners} division winners, ${s.playoffs.wildCards} wild cards), byes for the ${s.playoffs.byes} best division winners, rounds: ${s.playoffs.rounds.map(([n, b]) => `${n} best of ${b}`).join(', ')}`);
+  if (!s.allstar && !s.names.length && !s.parks.length && !s.logos.length && !s.era && !s.playoffs) console.log('  nothing to change');
 }

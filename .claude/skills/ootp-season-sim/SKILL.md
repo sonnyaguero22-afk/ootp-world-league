@@ -66,7 +66,8 @@ a PushNotification at once saying the run is stopped and what to click.
 
 Rules: only the changes in the list (no trades, signings, settings, season length or expansion, apart from what steps 7 to 9 say); if OOTP
 asks for something, take the automatic or AI choice; never stop auto-play mid-season unless needed (stopping saves
-the game); the playoff format is correct, don't change it.
+the game); change the playoff format only when `autopilot/offseason.json` has a `playoffs` entry for Y (2004: 24 a side,
+six rounds, see `EXPANSION.md`), otherwise leave it as it is.
 
 ## Stop
 

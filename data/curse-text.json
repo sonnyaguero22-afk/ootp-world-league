@@ -1,0 +1,42 @@
+{
+"_about": "Wordings for curses.js. own: a club's curse written by hand, by team id (name, legend). The rest are for curses that begin later. Marks as in lore.js: [T] [t] [S] [s] the club, {name} the curse, {star} the player, {to} his next club, {date} {sc} {opp} a real home game. Add only at the end of a list.",
+"own": {
+ "1": { "name": "The Curse of Ricci", "legend": "The story goes that he left by the back gate of the old ballpark, and that the gate never closed properly again. Every ballpark since has been given a back gate, left on the latch, in case the luck wants to come home." },
+ "18": { "name": "The Curse of Gutierrez", "legend": "Supporters say a comet only comes round once, and that theirs was put on a train to Munich." },
+ "23": { "name": "The Curse of Raggio", "legend": "In his last season he lost 26 games with an earned run average of 2.04. Supporters say the club still owes him the runs, and that nothing will be won until the debt is paid." },
+ "27": { "name": "The Curse of Huang", "legend": "The band outside the ballpark was playing him a farewell and stopped one verse short. No band in the city has agreed to play the last verse since." },
+ "31": { "name": "The Curse of Ragot", "legend": "He was traded with the season barely begun, and his glove was left hanging in the clubhouse. It has moved with the club to every ballpark. Nobody will be the one to take it down." },
+ "37": { "name": "The Curse of Linden", "legend": "The telegram that confirmed the trade hangs in the club offices. It is said to fall off the wall every October, though the Red Sox have not often been playing in October to check." },
+ "48": { "name": "The Curse of Jay Johnson", "legend": "They say the fog came in the evening he left and that some of it never went out again. Toronto then went more than a century without another title of its own, and blames San Francisco." },
+ "76": { "name": "The Curse of the 460 Dollars", "legend": "The price included 460 dollars in cash. Supporters have collected the sum and posted it to Detroit many times. It comes back unopened." },
+ "94": { "name": "The Curse of the Ferry", "legend": "The team took the night ferry home from Busan and left its brass buffalo, the clubhouse mascot, on the deck. It was not there in the morning. Divers have looked for it. So have several fortune tellers." },
+ "419": { "name": "The Curse of Hackmann", "legend": "On the day he left, the last tram to the ballpark went without its passengers. Supporters still leave one seat empty on the way to the first game of the season." }
+},
+"starLegends": [
+ "Supporters say the luck was in his luggage.",
+ "His old locker was given to eleven players in the next ten years. After that it was nailed shut.",
+ "The groundskeeper swore the grass never grew back where he used to stand.",
+ "A sign wishing him well was painted on the outfield wall. It has been painted over many times and always shows through.",
+ "Nobody blamed the trade at first. That took about thirty years."
+],
+"postLegends": [
+ "The ballpark clock stopped during that game. It has been mended many times and is always slow in autumn.",
+ "Bunting for the next round had already been hung. Nobody could agree on who should take it down, and it rotted where it was.",
+ "The club had ordered a crate of October programs for the year after. It is still in the cellar, unopened.",
+ "A stray dog slept on the dugout steps that whole season. It was chased off the next spring, and people now say that was the mistake."
+],
+"rites": [
+ "A priest, a rabbi and an imam blessed home plate before the {date} game, after some discussion about the order. [T] {result}.",
+ "Supporters buried a horseshoe under the pitcher's mound on the night before {date}. [T] {result}, and the groundskeeper dug it up.",
+ "The club changed its socks for the {date} game, on the advice of a woman who had written in every week for a year. [T] {result}.",
+ "A brass band marched round the ballpark backwards before the {date} game, to undo things. [T] {result}.",
+ "Everyone entering the ballpark on {date} was asked to bring a pinch of salt. The infield had to be swept twice. [T] {result}.",
+ "A professor explained in the newspapers that curses do not exist and was invited to throw the first ball on {date}. [T] {result}.",
+ "The home dugout was moved to the other side of the field for one day, {date}. [T] {result} and moved it back.",
+ "The club's directors sat in the cheapest seats on {date} as a penance. [T] {result}.",
+ "Supporters lit forty candles outside the gates on {date}. The fire brigade put out thirty-nine. [T] {result}.",
+ "A local baker made a loaf in the shape of the trophy and the whole team ate it before the {date} game. [T] {result}.",
+ "The ballpark's front door was rehung on {date} so that it opened the other way. [T] {result}.",
+ "The club apologized in a full-page advertisement on {date}, without saying to whom. [T] {result}."
+]
+}
