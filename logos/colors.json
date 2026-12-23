@@ -4397,6 +4397,30 @@
   "#0D5EAF",
   "#FFFFFF"
  ],
+ "classic_2000.png": [
+  "#7A4FB5",
+  "#B79AE6",
+  "#2F7D4A",
+  "#6B4630"
+ ],
+ "wbc_jpn_1999.png": [
+  "#BC002D",
+  "#FFFFFF",
+  "#1A1420",
+  "#D9A860"
+ ],
+ "wbc_mex_2000.png": [
+  "#006847",
+  "#CE1126",
+  "#FFFFFF",
+  "#8A5527"
+ ],
+ "wbc_por_2000.png": [
+  "#DA291C",
+  "#046A38",
+  "#003DA5",
+  "#FFC72C"
+ ],
  "copenhagen_vikings_1980.png": [
   "#B5121B",
   "#1B2A49"
