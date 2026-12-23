@@ -6991,5 +6991,37 @@
   "#FFC72C",
   "#141012",
   "#FFFFFF"
+ ],
+ "houston_astros_2026.png": [
+  "#002D62",
+  "#EB6E1F",
+  "#FFFFFF"
+ ],
+ "rio_de_janeiro_cariocas_2026.png": [
+  "#00508F",
+  "#F2B705",
+  "#FFFFFF"
+ ],
+ "willemstad_flamingos_2026.png": [
+  "#EE6C8A",
+  "#0B7A8C",
+  "#FFFFFF"
+ ],
+ "sydney_blue_sox_2026.png": [
+  "#233F94",
+  "#D8C18D",
+  "#FFFFFF"
+ ],
+ "allstar_2026.png": [
+  "#D52B1E",
+  "#0038A8",
+  "#FFFFFF",
+  "#F2B632"
+ ],
+ "ws_2026.png": [
+  "#14213D",
+  "#C8102E",
+  "#0E5A3C",
+  "#F0D48A"
  ]
 }

@@ -956,6 +956,48 @@ module.exports = ({ SANS }) => {
         + ln('M376,498 C352,498 340,480 346,452', K, 13) + ln('M376,498 C352,498 340,480 346,452', BL, 6)
         + `<rect data-edge="" x="-58" y="-62" width="616" height="650" fill="none"/>`; } };
 
+  // 2026: an umbrella, for the weeks the last games are played in (ws_2026.png)
+  out['ws_2026.png'] = { colors: ['#14213D', '#C8102E', '#0E5A3C', '#F0D48A'],
+    about: 'The World Series is played late enough in the year to need an umbrella. The 2026 logo is one, with panels in turn for the Americas and the World, red and green, and the year on a plate at the handle. Rain has had its say in the big leagues\' series many times. In 1975 the sixth game waited three days for it to stop. In 2008, for the first time, a World Series game was suspended in the middle, tied in the sixth inning, and finished two nights later. Everybody came back, and most of them probably brought one of these. No club appears on it.',
+    svg: () => {
+      const n1 = v => (+v).toFixed(1);
+      const range = (n, g) => Array.from({ length: n }, (_, i) => g(i)).join('');
+      const p = (d, fill, w = 0, stroke = 'none', extra = '') => `<path d="${d}" fill="${fill}" stroke="${stroke}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"${extra}/>`;
+      const ln = (d, c, w, extra = '') => p(d, 'none', w, c, extra);
+      const dot = (x, y, r, fill, w = 0, stroke = 'none', extra = '') => `<circle cx="${n1(x)}" cy="${n1(y)}" r="${n1(r)}" fill="${fill}" stroke="${stroke}" stroke-width="${w}"${extra}/>`;
+      const g = (t, ...s) => `<g transform="${t}">${s.join('')}</g>`;
+      const clip = (id, d, inner) => `<clipPath id="${id}"><path d="${d}"/></clipPath><g clip-path="url(#${id})">${inner}</g>`;
+      const lin = (id, stops, dir = 'x1="0" y1="0" x2="0" y2="1"') => `<linearGradient id="${id}" ${dir}>${stops.map(([o, c]) => `<stop offset="${o}" stop-color="${c}"/>`).join('')}</linearGradient>`;
+      const W = '#FFFFFF';
+      const sil = (f, k, c = '#FFFFFF', q = [50, 34, 14]) => f(k, q[0]) + f(c, q[1]) + f(k, q[2]);
+      const RD = '#7E0820', R = '#C8102E', RL = '#EE4A5E', GR = '#0E5A3C', GD = '#06301F', GL = '#2A8F63', K = '#0A1226', N = '#14213D', C = '#FFFBEF', Y = '#F0D48A', YL = '#FFE9A8', YH = '#FFF9E2', YD = '#B98A2C', B = '#8A5A2E', BL = '#BF8650', BD = '#54331A', FN = 'Bernard MT Condensed, Rockwell';
+      // four panels: seams from the tip, a scallop between each pair of ribs
+      const X = [-50, 92, 250, 408, 550], Yh = [312, 330, 336, 330, 312], q = [[-50, 60], [150, 78], [350, 78], [550, 60]];
+      const DOME = 'M250,-6 C70,-6 -44,120 -50,312 Q24,262 92,330 Q170,278 250,336 Q330,278 408,330 Q476,262 550,312 C544,120 430,-6 250,-6 Z';
+      const seam = ['M250,-6 C160,40 104,170 92,330', 'M250,-6 V336', 'M250,-6 C340,40 396,170 408,330'];
+      const PN = ['M250,-6 C70,-6 -44,120 -50,312 Q24,262 92,330 C104,170 160,40 250,-6 Z', 'M250,-6 C160,40 104,170 92,330 Q170,278 250,336 Z', 'M250,-6 C340,40 396,170 408,330 Q330,278 250,336 Z', 'M250,-6 C430,-6 544,120 550,312 Q476,262 408,330 C396,170 340,40 250,-6 Z'];
+      const TIP = 'M240,-2 L244,-44 C244,-54 256,-54 256,-44 L260,-2 Z';
+      const HK = 'M250,440 V560 C250,612 176,612 176,560', SH = 'M250,300 V470', TAG = 'M126,392 H374 C386,392 392,398 392,410 V474 C392,486 386,492 374,492 H126 C114,492 108,486 108,474 V410 C108,398 114,392 126,392 Z';
+      const T = s => g('rotate(6 250 270)', s);
+      const beads = X.map((x, i) => [x, Yh[i] + 4]);
+      const all = (c, w) => T(p(DOME, c, w, c) + p(TIP, c, w, c) + ln(SH, c, w + 14) + ln(HK, c, w + 34) + p(TAG, c, w, c) + beads.map(([x, y]) => dot(x, y, 9, c, w, c)).join(''));
+      const halo = (c, w) => ` stroke="${c}" stroke-width="${w}" paint-order="stroke" stroke-linejoin="round"`;
+      const word = (id, s, t, w, f, e = '', dy = 0) => `<g transform="translate(0 ${dy})"><text font-family="${FN}" font-size="${s}" fill="${f}" text-anchor="middle"${e}><textPath href="#${id}" startOffset="50%" textLength="${w}" lengthAdjust="spacingAndGlyphs">${t}</textPath></text></g>`;
+      const lab = (id, s, t, w, f = 'url(#ws26c)') => word(id, s, t, w, K, halo(K, 21), 6) + word(id, s, t, w, K, halo(K, 18)) + word(id, s, t, w, f);
+      return `<defs>${lin('ws26r', [[0, RL], [.45, R], [1, RD]])}${lin('ws26g', [[0, GL], [.45, GR], [1, GD]])}${lin('ws26y', [[0, YH], [.35, Y], [1, YD]])}${lin('ws26w', [[0, BL], [.5, B], [1, BD]], 'x1="0" y1="0" x2="1" y2="0"')}${lin('ws26n', [[0, '#33477A'], [.5, N], [1, K]])}${lin('ws26c', [[0, W], [.55, C], [1, YL]])}<path id="ws26a" d="M62,156 Q250,76 438,156"/><path id="ws26b" d="M-10,272 Q250,190 510,272"/></defs>` + sil(all, K)
+        + T(ln(SH, K, 26) + ln(SH, Y, 11) + ln('M247,300 V470', YH, 4)
+          + ln(HK, K, 46) + ln(HK, 'url(#ws26w)', 27) + ln('M244,470 V560 C244,600 182,600 182,562', BL, 6) + ln('M237,506 H263', K, 34) + ln('M238,506 H262', Y, 20)
+          // the ribs underneath
+          + p('M-46,312 Q250,250 546,312 L408,330 L250,336 L92,330 Z', K)
+          + PN.map((d, i) => p(d, i % 2 ? 'url(#ws26g)' : 'url(#ws26r)', 9, K)).join('')
+          + clip('ws26x', DOME, ln('M-22,268 C-6,130 70,40 190,14', '#FF9AA6', 9, ' opacity=".8"') + ln('M112,300 C122,190 158,90 220,36', '#7FD0A8', 6, ' opacity=".6"') + ln('M268,300 V60', '#FF9AA6', 5, ' opacity=".5"') + ln('M426,300 C416,190 376,90 312,40', '#7FD0A8', 6, ' opacity=".5"') + ln('M-50,302 Q24,252 92,320 Q170,268 250,326 Q330,268 408,320 Q476,252 550,302', Y, 6))
+          + p(DOME, 'none', 11, K) + p(TIP, 'url(#ws26y)', 8, K) + p('M226,2 Q250,-16 274,2 L268,12 Q250,2 232,12 Z', 'url(#ws26y)', 7, K)
+          + beads.map(([x, y]) => dot(x, y, 9, Y, 7, K)).join('')
+          + lab('ws26a', 104, 'WORLD', 326) + lab('ws26b', 118, 'SERIES', 452)
+          + p(TAG, 'url(#ws26n)', 10, K) + p('M130,406 H370 C376,406 378,408 378,414 V470 C378,476 376,478 370,478 H130 C124,478 122,476 122,470 V414 C122,408 124,406 130,406 Z', 'none', 4, Y)
+          + `<text x="250" y="472" font-family="${FN}" font-size="84" fill="url(#ws26y)" text-anchor="middle" textLength="216" lengthAdjust="spacingAndGlyphs"${halo(K, 8)}>2026</text>`)
+        + `<rect data-edge="" x="-94" y="-86" width="680" height="724" fill="none"/>`; } };
+
   return out;
 };
 Object.assign(module.exports, { KEEP, wsFile });
