@@ -1393,5 +1393,22 @@
  {"y":1999,"r":"Trans-Tasman rivalry","p":"73-83","k":"back","i":1,"x":83,"d":"06-09","text":"Travelling supporters were let back in on June 9. [G83] had printed tickets for all the games they had missed, and threw them in the air at once."},
  {"y":1999,"r":"Volcano rivalry","p":"44-513","k":"steal","i":4,"x":44,"d":"07-17","text":"[G44] walked out of Estadio de la Condesa on July 17 with the parrot under a blanket, telling everyone who asked that it was a relative."},
  {"y":1999,"v":2004,"text":"A list of dinners given for delegates by Yokohama's committee reached the newspapers. One delegate had eaten in three cities on one night."}
+],
+"2000": [
+ {"y":2000,"r":"Yankees–Red Sox rivalry","p":"8-37","k":"umpire","i":6,"x":8,"d":"06-05","text":"[T37], beaten 4–3 on June 5, had the last pitch painted in oils, a foot outside. It hangs in their boardroom."},
+ {"y":2000,"r":"Lake Michigan rivalry","p":"28-36","k":"board","i":0,"x":28,"d":"06-17","text":"The two boards had always eaten together before the game. On June 17 they did not, and neither would say who had cancelled."},
+ {"y":2000,"r":"Lake Erie rivalry","p":"10-40","k":"prank","i":19,"x":10,"text":"[G10] named a donkey after [t40] and entered it in a race. It won, which spoiled the joke."},
+ {"y":2000,"r":"Clásico del Caribe","p":"7-19","k":"ultras","i":2,"x":19,"d":"07-11","text":"[G19] and [g7] had agreed a time and a place, an hour before the July 11 game and a mile from it. Somebody had told the police as well. 44 people were hurt."},
+ {"y":2000,"r":"Clásico venezolano","p":"16-46","k":"ultras","i":0,"x":46,"d":"06-12","text":"[G46] came through the turnstiles at Estadio Nacional de Béisbol on June 12 without stopping to pay, and [g16] were waiting. 23 people were hurt."},
+ {"y":2000,"r":"El Clásico","p":"52-93","k":"ban","i":0,"x":93,"len":3,"text":"After the fighting of April 7, [y1999], the league barred travelling supporters from this fixture for three seasons."},
+ {"y":2000,"r":"Der Klassiker","p":"75-88","k":"prank","i":8,"x":88,"d":"07-09","text":"[G88] sent flowers to [s75] pitching staff before the July 9 game, with a card that said \"Get well soon.\" [T88] won 11–7."},
+ {"y":2000,"r":"Derby del Sole","p":"78-86","k":"prank","i":4,"x":86,"d":"07-02","text":"For two innings on July 2 the scoreboard at Stadio Comunale di Napoli spelled the visitors' name wrong. The operator said it was an accident, both times."},
+ {"y":2000,"r":"Korean rivalry","p":"69-90","k":"prank","i":20,"x":90,"d":"05-16","text":"[G90] put a wreath on [s69] dugout steps before the May 16 game. [T69] wore the ribbons on their caps. [T69] won 3–2."},
+ {"y":2000,"r":"Jollof derby","p":"67-95","k":"years","i":0,"x":95,"d":"07-27","text":"25 years after the Jollof Game, both clubs marked it on July 27, each as a victory. [T67] won 10–2."},
+ {"y":2000,"r":"Trans-Tasman rivalry","p":"73-83","k":"clash","i":3,"x":83,"d":"09-21","text":"A row in the September 21 crowd spread from one section to six. 17 people were hurt. Each side said the other had started it, and both published a diagram."},
+ {"y":2000,"r":"East River rivalry","p":"8-417","k":"prank","i":6,"x":8,"d":"09-08","text":"[G8] learned [s417] own song for the September 8 game and sang it back with new words. The new words stuck."},
+ {"y":2000,"r":"Clássico Rio–São Paulo","p":"25-419","k":"years","i":2,"x":25,"text":"75 years on from the Samba Delay, a plaque was put up. It says who was to blame. A second plaque, across the street, says it was the others."},
+ {"y":2000,"t":10,"c":"ages","n":0,"i":0,"from":2000,"text":"A prospect in [s10] farm system turned out to be four years older than his papers. So did six others."},
+ {"y":2000,"v":2004,"text":"Supporters in Naples held a mock Classic of their own, hosted by Naples. Naples won."}
 ]
 }
