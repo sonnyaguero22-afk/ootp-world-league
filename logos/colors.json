@@ -6176,5 +6176,37 @@
   "#1D2B24",
   "#F28C1E",
   "#FFFFFF"
+ ],
+ "yokohama_baystars_2010.png": [
+  "#560F73",
+  "#FFC001",
+  "#FFFFFF"
+ ],
+ "taipei_brothers_2010.png": [
+  "#1A347E",
+  "#32939C",
+  "#FFFFFF"
+ ],
+ "perth_heat_2010.png": [
+  "#E41E2D",
+  "#E6E6E6",
+  "#141416",
+  "#F7941D"
+ ],
+ "addis_ababa_walias_2010.png": [
+  "#078930",
+  "#FCDD09",
+  "#DA121A"
+ ],
+ "dhaka_rickshaws_2010.png": [
+  "#D81B60",
+  "#FFC72C",
+  "#141012",
+  "#FFFFFF"
+ ],
+ "baghdad_scribes.png": [
+  "#1F4E9E",
+  "#C98B4B",
+  "#FFFFFF"
  ]
 }
