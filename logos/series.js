@@ -835,6 +835,44 @@ module.exports = ({ SANS }) => {
         + word3(a) + word3(b)
         + `<rect data-edge="" x="-46" y="-30" width="592" height="608" fill="none"/>`; } };
 
+  // 2023: a hot dog in its paper tray, the year in mustard (ws_2023.png)
+  out['ws_2023.png'] = { colors: ['#14213D', '#C8102E', '#0E5A3C', '#F0D48A'],
+    about: 'The 2023 logo is lunch. It is a hot dog in a paper tray, red on the Americas\' side and green on the World\'s, with the year written in mustard. The story goes that hot dogs got their name at a ballpark, the Polo Grounds in New York in about 1901, when a cartoonist could not spell dachshund. Nobody has ever found the cartoon, and students at Yale were already using the words in 1895. The ballpark kept the hot dog anyway. No club appears on it, and the league takes no position on ketchup.',
+    svg: () => {
+      const n1 = v => (+v).toFixed(1);
+      const range = (n, g) => Array.from({ length: n }, (_, i) => g(i)).join('');
+      const p = (d, fill, w = 0, stroke = 'none', extra = '') => `<path d="${d}" fill="${fill}" stroke="${stroke}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"${extra}/>`;
+      const ln = (d, c, w, extra = '') => p(d, 'none', w, c, extra);
+      const dot = (x, y, r, fill, w = 0, stroke = 'none', extra = '') => `<circle cx="${n1(x)}" cy="${n1(y)}" r="${n1(r)}" fill="${fill}" stroke="${stroke}" stroke-width="${w}"${extra}/>`;
+      const g = (t, ...s) => `<g transform="${t}">${s.join('')}</g>`;
+      const clip = (id, d, inner) => `<clipPath id="${id}"><path d="${d}"/></clipPath><g clip-path="url(#${id})">${inner}</g>`;
+      const lin = (id, stops, dir = 'x1="0" y1="0" x2="0" y2="1"') => `<linearGradient id="${id}" ${dir}>${stops.map(([o, c]) => `<stop offset="${o}" stop-color="${c}"/>`).join('')}</linearGradient>`;
+      const W = '#FFFFFF';
+      const sil = (f, k, c = '#FFFFFF', q = [50, 34, 14]) => f(k, q[0]) + f(c, q[1]) + f(k, q[2]);
+      const RD = '#7E0820', R = '#C8102E', RL = '#EE4A5E', GR = '#0E5A3C', GD = '#06301F', GL = '#2A8F63', K = '#0A1226', N = '#14213D', C = '#FFFBEF', Y = '#FFC61A', YL = '#FFE98A', YD = '#B97400', BU = '#E3A04E', BUL = '#F8CF8C', BUH = '#FFEBC4', BUD = '#A7621E', S = '#B5432A', SL = '#E58460', SD = '#6E1D12', FN = 'Rockwell" font-weight="900';
+      // everything lies along a shallow curve, smiling
+      const y0 = x => 26 * (1 - ((x - 250) / 270) ** 2);
+      const roll = (x0, x1, t, b, n = 40) => 'M' + [t, b].map((yy, k) => Array.from({ length: n + 1 }, (_, i) => { const v = (1 - Math.cos(Math.PI * i / n)) / 2, u = k ? 1 - v : v, x = x0 + (x1 - x0) * u, m = (t + b) / 2, h = Math.pow(Math.max(0, 1 - Math.pow(Math.abs(2 * u - 1), 5)), .5); return `${n1(x)},${n1(m + (yy - m) * h + y0(x))}`; }).join(' L')).join(' L') + ' Z';
+      const BACK = roll(22, 478, 60, 196), DOG = roll(-34, 534, 102, 206), FRONT = roll(18, 482, 182, 280);
+      const TRAY = 'M2,236 Q250,282 498,236 L450,428 Q250,470 50,428 Z', LEFT = 'M2,236 Q126,259 250,259 V449 Q150,449 50,428 Z', RIGHT = 'M250,259 Q374,259 498,236 L450,428 Q350,449 250,449 Z';
+      const PAPER = 'M14,250 L30,196 L66,236 L106,200 L146,244 H354 L394,200 L434,236 L470,196 L486,250 Z';
+      const TWO = 'M-22,-16 C-20,-38 18,-40 20,-16 C22,4 -14,14 -22,32 C-8,26 6,36 24,28', ZERO = 'M0,-34 C-30,-34 -30,32 0,32 C30,32 30,-34 0,-34 Z', THREE = 'M-20,-26 C-6,-40 22,-36 18,-16 C16,-4 4,-2 -6,-2 C14,-4 26,8 20,22 C14,36 -12,36 -22,22';
+      const yr = (c, w, dy = 0) => [[TWO, 142, -3], [ZERO, 214, -1], [TWO, 286, 1], [THREE, 358, 3]].map(([d, x, a]) => g(`translate(${x} ${n1(153 + y0(x) + dy)}) rotate(${a}) scale(1.06)`, ln(d, c, w))).join('');
+      const all = (c, w) => [BACK, DOG, FRONT, TRAY, PAPER].map(d => p(d, c, w, c)).join('');
+      const word = (id, s, t, w, f, e = '', dy = 0) => `<g transform="translate(0 ${dy})"><text font-family="${FN}" font-size="${s}" fill="${f}" text-anchor="middle"${e}><textPath href="#${id}" startOffset="50%" textLength="${w}" lengthAdjust="spacingAndGlyphs">${t}</textPath></text></g>`;
+      const halo = (c, w) => ` stroke="${c}" stroke-width="${w}" paint-order="stroke" stroke-linejoin="round"`;
+      const lab = (id, s, t, w) => word(id, s, t, w, K, halo(K, 16), 5) + word(id, s, t, w, K, halo(K, 13)) + word(id, s, t, w, 'url(#ws23c)');
+      const seeds = [[60, 96], [92, 84], [128, 92], [166, 80], [206, 88], [246, 78], [288, 88], [326, 80], [366, 92], [404, 84], [438, 98]];
+      return `<defs>${lin('ws23r', [[0, RL], [.35, R], [1, RD]])}${lin('ws23g', [[0, GL], [.35, GR], [1, GD]])}${lin('ws23b', [[0, BUH], [.3, BUL], [.65, BU], [1, BUD]])}${lin('ws23k', [[0, BUD], [.5, BU], [1, BUL]])}${lin('ws23s', [[0, SL], [.35, S], [1, SD]])}${lin('ws23c', [[0, '#FFFFFF'], [.6, C], [1, '#F3DDA0']])}<path id="ws23a" d="M20,346 Q250,390 480,346"/><path id="ws23d" d="M50,420 Q250,462 450,420"/></defs>` + g('rotate(-5 250 250)', sil(all, K, C)
+        + p(PAPER, C, 9, K) + clip('ws23p', PAPER, range(13, i => range(4, j => (i + j) % 2 ? '' : p(`M${i * 40},${190 + j * 18} h40 v18 h-40 Z`, i < 6 ? R : GR, 0))))
+        + p(BACK, 'url(#ws23k)', 11, K) + seeds.map(([x, y], i) => g(`translate(${x} ${n1(y + y0(x) - 2)}) rotate(${i % 2 ? 24 : -18})`, p('M-7,0 C-3,-6 4,-5 8,0 C4,5 -3,6 -7,0 Z', BUH, 2.5, BUD))).join('')
+        + p(DOG, 'url(#ws23s)', 11, K) + ln('M-14,' + n1(132 + y0(-14)) + ' ' + range(27, i => { const x = -8 + i * 19.8; return `L${n1(x)},${n1(117 + y0(x))} `; }), '#FFC3A4', 6) + ln('M-8,158 C-2,150 6,150 12,156 M488,156 C494,150 502,150 508,158', SD, 5)
+        + p(FRONT, 'url(#ws23b)', 11, K) + ln('M44,' + n1(208 + y0(44)) + ' ' + range(21, i => { const x = 50 + i * 20; return `L${x},${n1(200 + y0(x))} `; }), W, 6)
+        + yr(K, 31, 3) + yr(K, 29) + yr(YD, 19, 2) + yr(Y, 17) + g('translate(-3 -4)', yr(YL, 5))
+        + p(LEFT, 'url(#ws23r)', 0) + p(RIGHT, 'url(#ws23g)', 0) + clip('ws23t', TRAY, range(2, j => range(26, i => (i + j) % 2 ? '' : p(`M${i * 20 - 6},${n1(212 + j * 17 + y0(i * 20 - 6) * 1.7)} L${i * 20 + 14},${n1(212 + j * 17 + y0(i * 20 + 14) * 1.7)} v17 L${i * 20 - 6},${n1(229 + j * 17 + y0(i * 20 - 6) * 1.7)} Z`, C, 0)))) + p('M250,293 V449', 'none', 7, K) + p(TRAY, 'none', 12, K)  + p('M50,428 L30,346 L74,432 Z M450,428 L470,346 L426,432 Z', K, 0, 'none', ' opacity=".28"')
+        + lab('ws23a', 78, 'WORLD', 376) + lab('ws23d', 78, 'SERIES', 350))
+        + `<rect data-edge="" x="-68" y="22" width="636" height="462" fill="none"/>`; } };
+
   return out;
 };
 Object.assign(module.exports, { KEEP, wsFile });

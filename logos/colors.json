@@ -3845,6 +3845,12 @@
   "#0E5A3C",
   "#F0D48A"
  ],
+ "ws_2023.png": [
+  "#14213D",
+  "#C8102E",
+  "#0E5A3C",
+  "#F0D48A"
+ ],
  "oklahoma_city_comets_1974.png": [
   "#005DAA",
   "#89D1F4"
@@ -6669,6 +6675,31 @@
  "baltimore_orioles_2023.png": [
   "#DF4601",
   "#000000"
+ ],
+ "naples_vesuvians_2023.png": [
+  "#1E1E9E",
+  "#F37A03",
+  "#FFFFFF"
+ ],
+ "rome_gladiators_2023.png": [
+  "#791730",
+  "#A1A9AD",
+  "#FFFFFF"
+ ],
+ "spporo_fighters_2023.png": [
+  "#0071BC",
+  "#EE9C21"
+ ],
+ "mazatlan_faroleros_2023.png": [
+  "#0B3C5D",
+  "#F2A900",
+  "#FFFFFF"
+ ],
+ "allstar_2023.png": [
+  "#C3CBD1",
+  "#1E8FE0",
+  "#F7D618",
+  "#CE1021"
  ],
  "classic_1904.png": [
   "#123A5E",
