@@ -9699,7 +9699,65 @@
      "divFrom1969": 5,
      "park": "modern ballpark",
      "note": "the summer solstice, when Alaska plays ball at midnight without lights",
-     "replaced": "Sacramento Solons"
+     "replaced": "Sacramento Solons",
+     "abbr": "ANK",
+     "logo": "anchorage_midnight_suns.png",
+     "colors": [
+      "#24356B",
+      "#FF9E1B",
+      "#0F1530",
+      "#24356B"
+     ],
+     "ootp": {
+      "nation": 206,
+      "cityId": 2891
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Fairbanks",
+       "nick": "Ice Carvers"
+      },
+      {
+       "level": "AA",
+       "city": "Juneau",
+       "nick": "Raincoats"
+      },
+      {
+       "level": "A",
+       "city": "Kodiak",
+       "nick": "Crabbers"
+      }
+     ],
+     "farmAbbr": [
+      "FBX",
+      "JNU",
+      "KOD"
+     ],
+     "firstPark": {
+      "park": "Ship Creek Park",
+      "capacity": 30000,
+      "lines": [
+       332,
+       364,
+       386,
+       402,
+       384,
+       360,
+       328
+      ],
+      "walls": [
+       8,
+       8,
+       8,
+       8,
+       8,
+       12,
+       12
+      ],
+      "quirk": "on the flat by Ship Creek, where the city began as a railroad tent camp in 1915; the Chugach Mountains stand beyond left, and in June the game nearest the solstice starts late in the evening and is played without lights",
+      "rule": "If a moose walks onto the field, the ball is dead and every runner keeps his base. Nobody may chase it off, and the game waits until it leaves."
+     }
     },
     {
      "city": "Sendai",
@@ -9709,7 +9767,65 @@
      "div": 4,
      "divFrom1969": 4,
      "park": "modern ballpark",
-     "note": "Date Masamune's crescent"
+     "note": "Date Masamune's crescent",
+     "abbr": "SDJ",
+     "logo": "sendai_crescents.png",
+     "colors": [
+      "#14213F",
+      "#E3B938",
+      "#F4F1E6",
+      "#14213F"
+     ],
+     "ootp": {
+      "nation": 98,
+      "cityId": 72769
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Yamagata",
+       "nick": "Safflowers"
+      },
+      {
+       "level": "AA",
+       "city": "Morioka",
+       "nick": "Iron Kettles"
+      },
+      {
+       "level": "A",
+       "city": "Aomori",
+       "nick": "Apples"
+      }
+     ],
+     "farmAbbr": [
+      "YGT",
+      "MOR",
+      "AOM"
+     ],
+     "firstPark": {
+      "park": "Hirosegawa Kyujo",
+      "capacity": 36000,
+      "lines": [
+       328,
+       358,
+       380,
+       400,
+       380,
+       358,
+       328
+      ],
+      "walls": [
+       14,
+       8,
+       8,
+       8,
+       8,
+       8,
+       14
+      ],
+      "quirk": "beside the Hirose River as it bends below the castle hill, with zelkova trees along the concourse like the ones on the city avenues; the fence is lowest from alley to alley and rises to fourteen feet at each foul pole, like the horns of the crescent",
+      "rule": "In the Tanabata festival in August, long paper streamers hang from the roof. A fly ball that touches one is still in play and may be caught for an out."
+     }
     }
    ]
   }
