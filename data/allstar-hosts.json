@@ -1,5 +1,5 @@
 {
-"_planned": {"1983":713,"1984":769,"1985":786,"1986":4,"1987":792,"1988":789,"1989":788,"1990":8,"1991":53,"1992":736,"1993":778,"1994":25,"1995":75,"1996":720,"1997":577,"1998":728,"1999":662,"2000":661,"2001":82,"2002":818,"2003":60,"2004":791,"2005":842,"2006":418,"2007":95,"2008":704,"2009":745,"2010":417,"2011":721,"2012":785,"2013":697,"2014":680,"2015":762,"2016":696,"2017":705},
+"_planned": {"1983":713,"1984":769,"1985":786,"1986":4,"1987":792,"1988":789,"1989":788,"1990":8,"1991":53,"1992":736,"1993":778,"1994":25,"1995":75,"1996":720,"1997":577,"1998":728,"1999":662,"2000":661,"2001":82,"2002":818,"2003":60,"2004":791,"2005":842,"2006":418,"2007":95,"2008":704,"2009":745,"2010":417,"2011":721,"2012":785,"2013":697,"2014":680,"2015":762,"2016":696,"2017":705,"2018":26},
 "_how": "Where each All-Star Game was really played, as SBL team ids. OOTP's export never names the park (games.js read the all-star team's own park until December 2026, which is wrong), so write each host here: from the box score's Ballpark line, or the All-Star Game Location set in the preseason. games.js uses it when it saves a season, allstar-hosts.js when it plans. 1903, 1904 and 1906 were read from box scores in old backups; the pages and logos of 1873 to 1906 still show the old guesses.",
 "1903": 74,
 "1904": 71,
