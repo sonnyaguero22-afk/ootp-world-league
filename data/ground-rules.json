@@ -556,5 +556,11 @@
  "770": {
   "Stade de Matonge": "Every call must be made by hand signal, since nobody can hear the umpire."
  },
+ "898": {
+  "Estadio Sajonia": "In the pink weeks a ball lost among fallen lapacho flowers in right is a single, once the fielder raises both hands."
+ },
+ "899": {
+  "Galle Face Ground": "A kite that crosses the foul line belongs to whoever catches it, and a batted ball that touches its string is pitched again."
+ },
  "_how": "One ground rule for each ballpark, written from its own setting (Sonny, December 2026: keep the parks unique). Keyed by OOTP team id, then by the ballpark's name; shown on its page. Site lore only: OOTP has no ground rules. Write one for every new park when it opens, never the same one twice."
 }
