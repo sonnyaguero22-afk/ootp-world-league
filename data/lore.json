@@ -1304,5 +1304,22 @@
  {"y":1992,"r":"Volcano rivalry","p":"44-513","k":"umpire","i":7,"x":44,"d":"06-19","text":"The last out of [s513] 5–4 win on June 19 was argued over for so long that the groundskeepers had put the bases away."},
  {"y":1992,"t":721,"c":"tickets","n":2,"i":0,"from":1990,"text":"[S721] box office manager was banned, and the club sold a section at a dollar a seat for a season, as an apology."},
  {"y":1992,"t":790,"c":"ghosts","n":0,"i":1,"from":1992,"text":"[S790] payroll was found to include a night watchman for a ballpark they had never owned."}
+],
+"1993": [
+ {"y":1993,"r":"Yankees–Red Sox rivalry","p":"8-37","k":"sneak","i":0,"x":37,"d":"05-31","text":"Travelling supporters were still barred. On May 31 about forty of [g37] got into Mott Haven Stadium as a wedding party, bride included, and took their coats off in the fourth."},
+ {"y":1993,"r":"Missouri rivalry","p":"5-21","k":"show","i":3,"x":5,"d":"07-07","text":"[G21] came to the July 7 game with eleven copies of the weathervane and invited [g5] to pick the real one."},
+ {"y":1993,"r":"Beltway rivalry","p":"1-45","k":"steal","i":4,"x":1,"d":"09-25","text":"[G1] walked out of Druid Hill Field on September 25 with the crab pot under a blanket, telling everyone who asked that it was a relative."},
+ {"y":1993,"r":"I-35 rivalry","p":"2-42","k":"truce","i":3,"x":2,"text":"Mothers of both sets of supporters met first and settled it. [G2] and [g42] were told afterwards."},
+ {"y":1993,"r":"Cascadia rivalry","p":"4-12","k":"rout","i":0,"x":12,"d":"06-18","text":"[T12] won 11–1 on June 18. By morning the score was painted on a wall in Seattle. It has been painted over many times and always comes back."},
+ {"y":1993,"r":"Clásico del Caribe","p":"7-19","k":"board","i":8,"x":19,"d":"06-26","text":"[T19] refused to lend [t7] a tarpaulin when it rained on June 26. [T7] have mentioned it in every annual report since."},
+ {"y":1993,"r":"Clásico venezolano","p":"16-46","k":"board","i":6,"x":46,"text":"[T46] left [t16] out of the club's official history. [T16] published a supplement."},
+ {"y":1993,"r":"Der Klassiker","p":"75-88","k":"years","i":1,"x":88,"d":"05-10","text":"The Two Clocks was 100 years old on May 10. [G88] acted it out in the stand, with the parts they prefer."},
+ {"y":1993,"r":"Kantō–Kansai rivalry","p":"70-94","k":"home","i":5,"x":94,"text":"[G94] bid for the lucky raccoon at an auction, six years after losing it, and paid with a check that came back."},
+ {"y":1993,"r":"Korean rivalry","p":"69-90","k":"truce","i":4,"x":90,"text":"[G90] and [g69] played each other at baseball to settle it. It was a draw, stopped by darkness, and the truce has been dated from there."},
+ {"y":1993,"r":"Emirates derby","p":"71-82","k":"back","i":1,"x":71,"d":"06-19","text":"Travelling supporters were let back in on June 19. [G71] had printed tickets for all the games they had missed, and threw them in the air at once."},
+ {"y":1993,"r":"Sydney–Melbourne rivalry","p":"54-73","k":"prank","i":18,"x":54,"d":"06-04","text":"The organist at Jolimont Park played [s54] song by mistake on June 4. He was asked whether it was a mistake and said it was a good song."},
+ {"y":1993,"r":"Hanshin rivalry","p":"94-442","k":"rout","i":0,"x":442,"d":"06-11","text":"[T442] won 19–5 on June 11. By morning the score was painted on a wall in Osaka. It has been painted over many times and always comes back."},
+ {"y":1993,"r":"Mediterranean derby","p":"52-514","k":"show","i":2,"x":52,"text":"[G514] offered a reward for the paper giant. [G52] sent back a picture of it and a bill for storage."},
+ {"y":1993,"t":790,"c":"ghosts","n":1,"i":0,"from":1992,"text":"The wages of [s790] missing staff were traced to one address, which had a new porch."}
 ]
 }

@@ -8,7 +8,7 @@ Enter each change in OOTP (the autopilot does it from `autopilot/offseason.json`
 
 Club legends go with the club: each park holds the club's Hall of Fame gallery and statues (`hof.js`), which move to a new park when it opens; `autopilot/offseason.json` lists them as `legends` on each new park. When naming a future park or part of one, a club legend already in its hall is a good name.
 
-Club kinds: 40 lifers, 110 traditional, 56 movers.
+Club kinds: 42 lifers, 110 traditional, 56 movers.
 
 | Season | Club | Change | Park | Capacity | Notes |
 |---|---|---|---|---|---|
@@ -187,7 +187,6 @@ Club kinds: 40 lifers, 110 traditional, 56 movers.
 | 1909 | Hong Kong Junks | Expansion | Happy Valley Ground | 4,400 | new bleachers in the outfield |
 | 1909 | Indianapolis Racers | Expansion | Washington Street Grounds | 4,200 | new bleachers in the outfield |
 | 1909 | Kansas City Royals | Expansion | Exposition Driving Park | 4,400 | new bleachers in the outfield |
-| 1909 | Leningrad Horsemen | New ballpark | Krestovsky Field | 25,700 | steel and concrete: on Krestovsky Island in the Neva, where summer games finish in the white nights |
 | 1909 | Louisville Sluggers | Expansion | Eclipse Park | 5,500 | new bleachers in the outfield |
 | 1909 | Manila Typhoons | New ballpark | Wallace Field | 23,900 | steel and concrete: between the old walls of Intramuros and the bay; the sea breeze holds up fly balls to left |
 | 1909 | Miami Marlins | Expansion | Royal Palm Field | 4,900 | new bleachers in the outfield |
@@ -198,6 +197,7 @@ Club kinds: 40 lifers, 110 traditional, 56 movers.
 | 1909 | Santo Domingo Tigres | Expansion | Campo del Ozama | 4,400 | an expanded upper deck |
 | 1909 | Sevilla Naranjas | New ballpark | Campo de Tablada | 22,800 | steel and concrete: on the Tablada meadows below the city; dry heat and a hard infield make it a park for line drives |
 | 1909 | St. Louis Cardinals | New ballpark | Grand Avenue Park | 25,400 | steel and concrete: on Grand Avenue at Dodier Street; the streetcar yard behind right field keeps that corner short |
+| 1909 | St. Petersburg Horsemen | New ballpark | Krestovsky Field | 25,700 | steel and concrete: on Krestovsky Island in the Neva, where summer games finish in the white nights |
 | 1909 | Tampa Bay Rays | Expansion | Plant Field | 4,900 | an expanded upper deck |
 | 1909 | Toronto Blue Jays | Expansion | Hanlan's Point Grounds | 4,400 | a second deck over the grandstand |
 | 1909 | Vienna Waltz | Expansion | Prater-Platz | 3,700 | new bleachers in the outfield |
@@ -393,7 +393,6 @@ Club kinds: 40 lifers, 110 traditional, 56 movers.
 | 1926 | Buenos Aires Gauchos | New ballpark | Campo de Belgrano | 24,000 | steel and concrete: in the Belgrano district near the river; the pampero, a cold southwest wind, can turn a warm afternoon around in an hour |
 | 1926 | Caracas Leones | Expansion | Parque Sabana Grande | 36,200 | an expanded upper deck |
 | 1926 | Chicago White Sox | New ballpark | Bridgeport Park | 24,100 | steel and concrete: in Bridgeport by the stockyards; the same distance down both lines, with the prairie wind blowing in off the lake side |
-| 1926 | Leningrad Horsemen | Expansion | Krestovsky Field | 33,400 | a second deck over the grandstand |
 | 1926 | London Monarchs | New ballpark | White City Ground | 22,500 | steel and concrete: on the old exhibition grounds at White City; an oval bowl with short lines, wide alleys and grass that never quite dries |
 | 1926 | Madrid Gatos | New ballpark | Campo de Vallecas | 22,400 | the park the club joined the league with |
 | 1926 | Managua Volcanes | New ballpark | Parque Tiscapa | 26,500 | steel and concrete: below the Tiscapa crater lake; volcanic soil drains fast after the rains, and the ball jumps off the hard infield |
@@ -404,6 +403,7 @@ Club kinds: 40 lifers, 110 traditional, 56 movers.
 | 1926 | Porto Dragões | New ballpark | Estádio de Campanhã | 24,800 | steel and concrete: above the Campanhã railway yards; the embankment cuts right field short behind a high stone wall |
 | 1926 | Rome Gladiators | Expansion | Stadio della Rondinella | 28,500 | a second deck over the grandstand |
 | 1926 | Santiago Huasos | New ballpark | Campo de Ñuñoa | 21,300 | the park the club joined the league with |
+| 1926 | St. Petersburg Horsemen | Expansion | Krestovsky Field | 33,400 | a second deck over the grandstand |
 | 1926 | Tampa Bay Rays | New ballpark | Hillsborough Park | 23,200 | steel and concrete: on the Hillsborough River; spanish moss over the grandstand, and summer lightning most evenings |
 | 1927 | Atlanta Braves | Expansion | Ponce Springs Park | 26,900 | a second deck over the grandstand |
 | 1927 | Barcelona Blaugrana | Expansion | Camp del Guinardó | 24,100 | an expanded upper deck |
@@ -544,10 +544,10 @@ Club kinds: 40 lifers, 110 traditional, 56 movers.
 | 1939 | Havana Industriales | Lights | Parque del Cerro |  | lights installed for night games |
 | 1939 | Hong Kong Junks | Lights | Causeway Bay Ground |  | lights installed for night games |
 | 1939 | Houston Astros | Lights | Buffalo Bayou Park |  | lights installed for night games |
-| 1939 | Leningrad Horsemen | Fences | Krestovsky Field |  | a wire fence cuts off the deepest part of the outfield: center comes in from 435 feet to 400 |
 | 1939 | London Monarchs | Lights | White City Ground |  | lights installed for night games |
 | 1939 | New York Yankees | Lights | Harlem River Field |  | lights installed for night games |
 | 1939 | San Juan Senadores | Fences | Parque del Condado |  | new bleachers are built in front of the old wall: center comes in from 420 feet to 405 |
+| 1939 | St. Petersburg Horsemen | Fences | Krestovsky Field |  | a wire fence cuts off the deepest part of the outfield: center comes in from 435 feet to 400 |
 | 1939 | Tokyo Swallows | Lights | Ueno Kyujo |  | lights installed for night games |
 | 1939 | Valencia Ratpenats | Expansion | Camp del Grau | 28,100 | new bleachers in the outfield |
 | 1939 | Vienna Waltz | Lights | Stadion Simmering |  | lights installed for night games |
@@ -674,7 +674,6 @@ Club kinds: 40 lifers, 110 traditional, 56 movers.
 | 1947 | Kansas City Royals | Expansion | Blue Valley Park | 40,100 | new bleachers in the outfield |
 | 1947 | Kobe Blue Wave | Lights | Rokko Field |  | lights installed for night games |
 | 1947 | Kobe Blue Wave | Fences | Rokko Field |  | an inner fence goes up, with the bullpens behind it: center comes in from 420 feet to 410; the tall wall stays where it is |
-| 1947 | Leningrad Horsemen | Lights | Krestovsky Field |  | lights installed for night games |
 | 1947 | Madrid Blancos | Expansion | Estadio de la Castellana | 33,600 | extra seats along the foul lines |
 | 1947 | Manila Typhoons | Expansion | Wallace Field | 35,000 | new bleachers in the outfield |
 | 1947 | Oklahoma City Comets | Fences | Belle Isle Field |  | new bleachers are built in front of the old wall: center comes in from 450 feet to 405 |
@@ -685,6 +684,7 @@ Club kinds: 40 lifers, 110 traditional, 56 movers.
 | 1947 | Raleigh Oaks | Lights | Oakwood Park |  | lights installed for night games |
 | 1947 | São Paulo Jaguares | Fences | Estádio da Ponte Grande |  | a wire fence cuts off the deepest part of the outfield: center comes in from 425 feet to 410 |
 | 1947 | Shanghai Dragons | Fences | Kiangwan Field |  | a wire fence cuts off the deepest part of the outfield: center comes in from 430 feet to 410 |
+| 1947 | St. Petersburg Horsemen | Lights | Krestovsky Field |  | lights installed for night games |
 | 1947 | Toronto Blue Jays | Lights | Don Valley Park |  | lights installed for night games |
 | 1947 | Torreón Algodoneros | Expansion | Estadio del Nazas | 26,900 | extra seats along the foul lines |
 | 1947 | Yokohama BayStars | Expansion | Honmoku Kyujo | 35,100 | a second deck over the grandstand |
@@ -806,7 +806,6 @@ Club kinds: 40 lifers, 110 traditional, 56 movers.
 | 1957 | Davao Durians | New ballpark | Bankerohan Field | 23,000 | the park the club joined the league with |
 | 1957 | Havana Industriales | Expansion | Parque del Cerro | 25,300 | a second deck over the grandstand |
 | 1957 | Istanbul Janissaries | Expansion | Haliç Park | 30,600 | a second deck over the grandstand |
-| 1957 | Leningrad Horsemen | New ballpark | Nevsky Stadion | 51,600 | municipal stadium: a new home |
 | 1957 | Los Angeles Dodgers | New ballpark | Los Angeles Stadium | 43,600 | municipal stadium: a new home |
 | 1957 | Manchester Bees | New ballpark | Manchester Stadium | 45,000 | municipal stadium: a new home |
 | 1957 | Mazatlán Faroleros | New ballpark | Estadio Olas Altas | 24,500 | the park the club joined the league with |
@@ -814,6 +813,7 @@ Club kinds: 40 lifers, 110 traditional, 56 movers.
 | 1957 | Rome Gladiators | Renovation | Stadio della Rondinella | 32,800 | rebuilt in place, same name |
 | 1957 | São Paulo Jaguares | New ballpark | Estádio Municipal de São Paulo | 43,400 | municipal stadium: a new home |
 | 1957 | Sapporo Fighters | Expansion | Maruyama Kyujo | 35,300 | a second deck over the grandstand |
+| 1957 | St. Petersburg Horsemen | New ballpark | Nevsky Stadion | 51,600 | municipal stadium: a new home |
 | 1957 | Tokyo Swallows | Modernization | Ueno Kyujo | 26,900 | new clubhouses and press box, a few seats removed |
 | 1958 | Caracas Leones | New ballpark | Estadio Nacional de Béisbol | 49,400 | municipal stadium: a new home |
 | 1958 | Jakarta Komodos | Expansion | Menteng Grounds | 34,000 | extra seats along the foul lines |
@@ -1002,9 +1002,9 @@ Club kinds: 40 lifers, 110 traditional, 56 movers.
 | 1974 | Hagåtña Coconut Crabs | New ballpark | Paseo Field | 24,000 | the park the club joined the league with |
 | 1974 | Havana Almendares Alacranes | New ballpark | Estadio Ribera del Almendares | 46,500 | municipal stadium: on the wooded west bank of the Almendares, under thin folded-concrete roofs; the river damp makes a slow infield at night |
 | 1974 | Lagos Lions | Renovation | Yaba Ground | 47,900 | rebuilt in place, same name; center comes in from 430 feet to 400 |
-| 1974 | Leningrad Horsemen | Expansion | Nevsky Stadion | 58,900 | an expanded upper deck |
 | 1974 | London Ravens | Renovation | Mile End Park | 32,800 | rebuilt in place, same name; center comes in from 415 feet to 405 |
 | 1974 | Philadelphia Phillies | Expansion | Strawberry Mansion Park | 46,300 | new bleachers in the outfield |
+| 1974 | St. Petersburg Horsemen | Expansion | Nevsky Stadion | 58,900 | an expanded upper deck |
 | 1974 | Wellington Gales | Expansion | Kilbirnie Park | 28,700 | new bleachers in the outfield |
 | 1975 | Atlanta Braves | Expansion | Atlanta Memorial Stadium | 50,800 | extra seats along the foul lines |
 | 1975 | Calgary Broncs | Expansion | Bow River Stadium | 33,600 | extra seats along the foul lines |
@@ -1141,9 +1141,11 @@ Club kinds: 40 lifers, 110 traditional, 56 movers.
 | 1992 | Valencia Ratpenats | Renovation | Estadi Municipal de València | 39,900 | rebuilt in place, same name |
 | 1993 | Belo Horizonte Mineiros | Modernization | Mineirão | 39,200 | new clubhouses and press box, a few seats removed |
 | 1993 | Detroit Tigers | Expansion | Corktown Park | 39,800 | an expanded upper deck |
+| 1993 | Honolulu Islanders | New ballpark | Kewalo Basin Park | 30,000 | the park the club joined the league with |
 | 1993 | Maracaibo Águilas | New ballpark | Estadio Santa Lucía | 39,100 | modern ballpark: a new home |
 | 1993 | Minnesota Twins | New ballpark | Mill City Park | 42,200 | modern ballpark: a new home |
 | 1993 | Montreal Expos | New ballpark | Parc du Canal | 43,600 | modern ballpark: a new home |
+| 1993 | Orlando Manatees | New ballpark | Orange Blossom Park | 33,000 | the park the club joined the league with |
 | 1993 | São Paulo Jaguares | New ballpark | Estádio da Barra Funda | 46,300 | modern ballpark: a new home |
 | 1993 | Vienna Waltz | New ballpark | Gasometer-Stadion | 38,200 | modern ballpark: a new home |
 | 1994 | Amsterdam Ajax | Renovation | Amstelstadion | 33,100 | rebuilt in place, same name; center comes in from 415 feet to 405 |
@@ -1305,11 +1307,11 @@ Club kinds: 40 lifers, 110 traditional, 56 movers.
 | 2008 | Accra Black Stars | New ballpark | Black Stars Ballpark | 42,400 | modern ballpark: a new home |
 | 2008 | Algiers Fennecs | Modernization | Stade de la Casbah | 40,700 | suites added, the outfield rebuilt |
 | 2008 | Houston Astros | New ballpark | Houston Yards | 43,700 | modern ballpark: a new home |
-| 2008 | Leningrad Horsemen | New ballpark | Park Belye Nochi | 45,800 | modern ballpark: a new home |
 | 2008 | Managua Volcanes | New ballpark | Nuevo Estadio Managua | 48,500 | modern ballpark: a new home |
 | 2008 | Oklahoma City Comets | New ballpark | Comets Ballpark | 39,400 | modern ballpark: a new home |
 | 2008 | Rosario Canallas | Modernization | Parque del Paraná | 37,800 | suites added, the outfield rebuilt |
 | 2008 | Santiago de los Caballeros Cibaeños | Renovation | Parque del Yaque | 36,900 | rebuilt in place, same name |
+| 2008 | St. Petersburg Horsemen | New ballpark | Park Belye Nochi | 45,800 | modern ballpark: a new home |
 | 2008 | Tampa Bay Rays | New ballpark | Tampa Bay Yards | 42,000 | modern ballpark: a new home |
 | 2008 | Tel Aviv Sabras | Modernization | Yarkon Stadium | 36,200 | new seats, scoreboard and concourses |
 | 2009 | Brooklyn Robins | New ballpark | Gowanus Yards | 41,900 | modern ballpark: a new home |
