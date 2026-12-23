@@ -3737,6 +3737,12 @@
   "#0E5A3C",
   "#F0D48A"
  ],
+ "ws_2004.png": [
+  "#14213D",
+  "#C8102E",
+  "#0E5A3C",
+  "#F0D48A"
+ ],
  "oklahoma_city_comets_1974.png": [
   "#005DAA",
   "#89D1F4"
@@ -5646,6 +5652,30 @@
   "#2F5D7C",
   "#E58A2B"
  ],
+ "cape_town_penguins_2004.png": [
+  "#EE9C21",
+  "#111111"
+ ],
+ "montevideo_charruas_2004.png": [
+  "#6CB4E4",
+  "#0B2A5B"
+ ],
+ "guangzhou_rams.png": [
+  "#D9432F",
+  "#2D5D5B",
+  "#FFFFFF"
+ ],
+ "curitiba_pinheiros.png": [
+  "#1E5B3A",
+  "#C98A3C",
+  "#F7F1E1"
+ ],
+ "allstar_2004.png": [
+  "#7A3E1D",
+  "#E9B53A",
+  "#2C8C94",
+  "#F6E7C4"
+ ],
  "classic_1904.png": [
   "#123A5E",
   "#D9A441"
@@ -5825,22 +5855,5 @@
  "div_southeast_asia_1969.png": [
   "#4A2A6B",
   "#D4AF37"
- ],
- "curitiba_pinheiros.png": [
-  "#1E5B3A",
-  "#C98A3C",
-  "#F7F1E1"
- ],
- "allstar_2004.png": [
-  "#7A3E1D",
-  "#E9B53A",
-  "#2C8C94",
-  "#F6E7C4"
- ],
- "ws_2004.png": [
-  "#14213D",
-  "#C8102E",
-  "#0E5A3C",
-  "#F0D48A"
  ]
 }
