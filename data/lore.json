@@ -1380,5 +1380,18 @@
  {"y":1998,"r":"South African rivalry","p":"66-99","k":"dinner","i":1,"x":99,"text":"The boards made it up, 13 years on. [T99] sent a case of wine, and [t66] sent it back, opened and approved."},
  {"y":1998,"r":"Trans-Tasman rivalry","p":"73-83","k":"sneak","i":3,"x":83,"d":"04-18","text":"Travelling supporters were still barred. The marching band at Rushcutters Bay Ground on April 18 was larger than usual, and noticeably worse. It was [g83]."},
  {"y":1998,"r":"Auld Enemy","p":"62-422","k":"prank","i":15,"x":62,"d":"09-05","text":"[G62] joined [g422] for one day on September 5, all of them, and voted to change the group's colors."}
+],
+"1999": [
+ {"y":1999,"r":"Yankees–Red Sox rivalry","p":"8-37","k":"rout","i":0,"x":37,"d":"06-06","text":"[T37] won 13–2 on June 6. By morning the score was painted on a wall in New York. It has been painted over many times and always comes back."},
+ {"y":1999,"r":"Lake Erie rivalry","p":"10-40","k":"prank","i":18,"x":40,"d":"09-26","text":"The organist at Collision Bend Park played [s40] song by mistake on September 26. He was asked whether it was a mistake and said it was a good song."},
+ {"y":1999,"r":"Missouri rivalry","p":"5-21","k":"ban","i":1,"x":5,"len":3,"text":"After the fighting of July 17, [y1998], both clubs stopped selling tickets to anyone with an address in the other's city. It was to last three seasons."},
+ {"y":1999,"r":"Clásico Nacional","p":"27-44","k":"prank","i":16,"x":27,"d":"05-03","text":"[S44] lucky hat was sent out for cleaning before the May 3 game. It came back two sizes smaller. [T27] won 7–1."},
+ {"y":1999,"r":"El Clásico","p":"52-93","k":"ultras","i":4,"x":52,"d":"04-07","text":"Smoke from [g52] covered the infield at Estadio Municipal de Barcelona on April 7, and under it somebody opened a gate. 60 people were hurt before the police closed it again."},
+ {"y":1999,"r":"Der Klassiker","p":"75-88","k":"back","i":1,"x":75,"d":"04-03","text":"Travelling supporters were let back in on April 3. [G75] had printed tickets for all the games they had missed, and threw them in the air at once."},
+ {"y":1999,"r":"Peninsula rivalry","p":"57-90","k":"state-any","i":3,"x":90,"d":"07-08","text":"Pyongyang asked for a taller flagpole than Seoul's before the July 8 game. Seoul added a yard to its own. The poles are now higher than the stands."},
+ {"y":1999,"r":"Emirates derby","p":"71-82","k":"broken","i":2,"x":82,"d":"08-03","text":"The truce of [y1994] ended on August 3, over a seat. 41 people were hurt."},
+ {"y":1999,"r":"Trans-Tasman rivalry","p":"73-83","k":"back","i":1,"x":83,"d":"06-09","text":"Travelling supporters were let back in on June 9. [G83] had printed tickets for all the games they had missed, and threw them in the air at once."},
+ {"y":1999,"r":"Volcano rivalry","p":"44-513","k":"steal","i":4,"x":44,"d":"07-17","text":"[G44] walked out of Estadio de la Condesa on July 17 with the parrot under a blanket, telling everyone who asked that it was a relative."},
+ {"y":1999,"v":2004,"text":"A list of dinners given for delegates by Yokohama's committee reached the newspapers. One delegate had eaten in three cities on one night."}
 ]
 }
