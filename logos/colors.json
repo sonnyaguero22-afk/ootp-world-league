@@ -4309,6 +4309,21 @@
   "#FFFFFF",
   "#11457E"
  ],
+ "wbc_kor_1996.png": [
+  "#CD2E3A",
+  "#0047A0",
+  "#FFFFFF"
+ ],
+ "wbc_eng_1996.png": [
+  "#CE1124",
+  "#FFFFFF",
+  "#1B2A5C"
+ ],
+ "wbc_dom_1996.png": [
+  "#002D62",
+  "#CE1126",
+  "#FFFFFF"
+ ],
  "copenhagen_vikings_1980.png": [
   "#B5121B",
   "#1B2A49"
