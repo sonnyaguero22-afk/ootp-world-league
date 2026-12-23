@@ -1,7 +1,7 @@
 // Gives every club with no logo schedule in data/rebrands.json one of its own (Sonny, December 2026: the clubs that
 // joined after the first schedules were seeded kept their first logo forever). Seeded by team id, so a schedule never
 // changes once written; offseason.js runs it on every import, so a new club gets one as soon as OOTP gives it an id.
-// Like the older clubs: steady ones keep a mark 22 to 45 years, restless ones 10 to 22; alternates now and then; from
+// Like the older clubs: steady ones keep a mark 22 to 45 years, restless ones 10 to 22; no alternates since December 2026; from
 // 1940 on some rebrands go back to an older mark instead (more often for steady clubs). Nothing is scheduled before
 // the season after next, so no logo is due before it can be drawn; overdue ones are spread over the next dozen seasons.
 const fs = require('fs');
@@ -25,7 +25,7 @@ module.exports = (teams, seasons, last) => {
     const first = joined + gap(); // an overdue first rebrand is spread over the next dozen seasons, not all at once
     for (let y = first >= earliest ? first : earliest + between(0, 12); y <= END; y += gap()) logos.push(y);
     const firstAlt = joined + between(12, 30);
-    for (let y = firstAlt >= earliest ? firstAlt : earliest + between(0, 15); y <= END; y += between(20, 40)) if (!logos.includes(y)) alts.push(y);
+    for (let y = firstAlt >= earliest ? firstAlt : earliest + between(0, 15); y <= END; y += between(20, 40)) { /* no new alternates (Sonny, December 2026); the loop stays so that each club's seeded draws below do not change */ }
     logos.forEach((y, i) => { if (i > 0 && y >= 1940 && rand() < (kind === 'steady' ? 0.2 : 0.1)) { const back = [0, ...logos.slice(0, i - 1)]; reverts[y] = back[Math.floor(rand() * back.length)]; } });
     r[id] = { kind, logos, alts, reverts };
     added.push(`${teams[id].city} ${teams[id].nick} (${kind}: ${logos.join(', ') || 'none by ' + END})`);

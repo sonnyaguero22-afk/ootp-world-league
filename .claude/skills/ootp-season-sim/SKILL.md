@@ -48,7 +48,7 @@ Follow `autopilot/RESUME-PROMPT.md` and `AUTOPILOT.md`. In short:
 
 10. **Every season, while Y sims: draw the logos.** Run `node offseason.js` and read its warnings ("Club logos due but
    not drawn", "Clubs with no logo drawn", "Expansion clubs joining soon with no logo drawn", "All-Star logos still to
-   draw", crests and marks). Draw every one listed, plus every rebrand, alternate and All-Star logo due in Y+1 to Y+3
+   draw", crests and marks). Draw every one listed, plus every rebrand and All-Star logo due in Y+1 to Y+3 (no alternate marks after 1996)
    (`autopilot/offseason.json`, `drawn: false`), so the run never reaches a season or an expansion wizard whose logo is
    missing. Never hand it to another session (messages to a "logo session" were refused in 1962-68 and nothing got
    drawn): use a subagent (Agent tool), one per 3 to 6 logos, each in its own module file registered in `logos/make.js`,
