@@ -562,5 +562,11 @@
  "899": {
   "Galle Face Ground": "A kite that crosses the foul line belongs to whoever catches it, and a batted ball that touches its string is pitched again."
  },
+ "906": {
+  "Stadion Otrobanda": "An iguana sunning itself on the warning track is part of the field. A ball that glances off one stays in play, and nobody may move it but the groundskeeper."
+ },
+ "907": {
+  "Stadion Ostankino": "A fly ball lost in the glare off the titanium rocket is scored a hit, never an error."
+ },
  "_how": "One ground rule for each ballpark, written from its own setting (Sonny, December 2026: keep the parks unique). Keyed by OOTP team id, then by the ballpark's name; shown on its page. Site lore only: OOTP has no ground rules. Write one for every new park when it opens, never the same one twice."
 }
