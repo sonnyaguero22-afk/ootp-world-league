@@ -490,6 +490,26 @@ module.exports = ({ SANS }) => {
         + btn(Y, K, 9) + ln('M236,24 C242,20 252,19 260,20', YH, 6)
         + words(K, halo(K, 28), 8) + words(K, halo(K, 26)) + words(CD, halo(CD, 4), 6) + words(C) + words('url(#ws11h)')
         + yr(K, halo(K, 18), 4) + yr(YD, '', 4) + yr('url(#ws11y)'); } };
+  // 2012: the cover of a ball before it is sewn, one piece of leather for each side of the league
+  out['ws_2012.png'] = { colors: ['#14213D', '#C8102E', '#0E5A3C', '#F0D48A'],
+    about: "Cut a baseball open along the stitches and the cover comes off in two pieces, both the same, each shaped like a figure eight. Neither is any use alone. Sew them to each other, 108 double stitches by hand, and they make a ball. The 2012 logo is the cover on the workbench, one piece in the Americas' red and the other in the World's green, laid one across the other with the thread already through the holes. Who thought of the cut is still argued: some say Ellis Drake, a shoemaker's son from Massachusetts, others a Colonel William Cutler. No club appears on it.",
+    svg: () => { const K = '#0A1226', NV = '#14213D', RR = '#C8102E', RL = '#E8485F', RD = '#8A0A1E', GR = '#0E5A3C', GL = '#2F8C63', GD = '#073A26', GO = '#F0D48A', GH = '#FFF3CF', GS = '#C4943A', CR = '#FFFDF6', FN = 'Rockwell Extra Bold, Rockwell';
+      const p = (d, f, w = 0, s = 'none', e = '') => `<path d="${d}" fill="${f}" stroke="${s}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"${e}/>`;
+      // a piece of the cover: two round lobes and a waist, lying on its side
+      const piece = (D, R, w) => `M0,${-w} C60,${-w} ${D - 70},${-R} ${D},${-R} A${R},${R} 0 0 1 ${D},${R} C${D - 70},${R} 60,${w} 0,${w} C-60,${w} ${70 - D},${R} ${-D},${R} A${R},${R} 0 0 1 ${-D},${-R} C${70 - D},${-R} -60,${-w} 0,${-w} Z`;
+      const H = piece(156, 122, 92), V = piece(172, 118, 84), at = z => `<g transform="translate(250 250)">${z}</g>`, up = z => at(`<g transform="rotate(90)">${z}</g>`);
+      const word = (t, y, w, f, e = '', dy = 0) => `<text x="250" y="${y + dy}" font-family="${FN}" font-size="106" fill="${f}" text-anchor="middle" textLength="${w}" lengthAdjust="spacingAndGlyphs"${e}>${t}</text>`;
+      const h = (c, w) => ` stroke="${c}" stroke-width="${w}" paint-order="stroke" stroke-linejoin="round"`;
+      const words = (f, e = '', dy = 0) => word('WORLD', 240, 424, f, e, dy) + word('SERIES', 336, 424, f, e, dy);
+      const sil = (c, w) => at(p(H, c, w, c)) + up(p(V, c, w, c)) + words(c, h(c, w));
+      const leather = (id, D, R, w, m, l, d) => { const o = piece(D, R, w), a = piece(D, R - 22, w - 22); let grain = ''; for (let i = 0; i < 150; i++) { const x = (i * 97) % 580 - 290, y = (i * 61) % 250 - 125; grain += `<path d="M${x},${y} q4,-3 8,0" fill="none" stroke="${i % 3 ? d : l}" stroke-width="2.5" opacity=".6"/>`; }
+        return p(o, m, 10, K) + `<clipPath id="${id}"><path d="${o}"/></clipPath><g clip-path="url(#${id})">${grain}${p(o, 'none', 16, l)}${p(o, 'none', 9, K)}</g>` + p(a, 'none', 4, d) + `<path d="${a}" fill="none" stroke="${K}" stroke-width="19" stroke-dasharray="9 13"/><path d="${a}" fill="none" stroke="${GO}" stroke-width="14" stroke-dasharray="4.5 17.5" stroke-dashoffset="-2.2"/>`; };
+      return `<rect data-edge="" x="-68" y="-68" width="636" height="636" fill="none"/>` + sil(K, 52) + sil(CR, 34) + sil(K, 14)
+        + up(leather('w12v', 172, 118, 84, RR, RL, RD)) + at(p(H, K, 26, K)) + at(leather('w12h', 156, 122, 92, GR, GL, GD))
+        + words(K, h(K, 26), 7) + words(GS, h(GS, 8), 4) + words(CR, h(CR, 3))
+        // the year, half on each lobe of the red piece
+        + ['20', '12'].map((q, i) => { const y = [114, 458][i], z = (f, e = '', d = 0) => `<text x="250" y="${y + d}" font-family="${FN}" font-size="104" fill="${f}" text-anchor="middle" textLength="128" lengthAdjust="spacingAndGlyphs"${e}>${q}</text>`; return z(K, h(K, 18), 5) + z(GO); }).join(''); } };
+
   return out;
 };
 Object.assign(module.exports, { KEEP, wsFile });

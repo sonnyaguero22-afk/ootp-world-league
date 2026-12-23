@@ -6255,5 +6255,41 @@
   "#5A1F1B",
   "#8CC7C4",
   "#FFFFFF"
+ ],
+ "sydney_blue_sox_2012.png": [
+  "#233F94",
+  "#D8C18D"
+ ],
+ "kaohsiung_whales_2012.png": [
+  "#0057B8",
+  "#00A3AD",
+  "#FFFFFF"
+ ],
+ "bucharest_haiduks_2012.png": [
+  "#8C2F1B",
+  "#E8D5A8",
+  "#FFFFFF"
+ ],
+ "ushuaia_fueguinos.png": [
+  "#15465F",
+  "#C8452B",
+  "#FFFFFF"
+ ],
+ "kampala_cranes.png": [
+  "#2B2320",
+  "#F0B41C",
+  "#FFFFFF"
+ ],
+ "allstar_2012.png": [
+  "#6FB7E6",
+  "#0E2C5C",
+  "#F2B93B",
+  "#FFFFFF"
+ ],
+ "ws_2012.png": [
+  "#14213D",
+  "#C8102E",
+  "#0E5A3C",
+  "#F0D48A"
  ]
 }
