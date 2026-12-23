@@ -701,6 +701,44 @@ module.exports = ({ SANS }) => {
         + p(PL, 'url(#ws18y)', 9, K) + p('M250,362 C350,362 410,382 410,412 C410,442 350,462 250,462 C150,462 90,442 90,412 C90,382 150,362 250,362 Z', 'url(#ws18n)', 5, K) + yr(K, halo(K, 14), 4) + yr('url(#ws18c)')
         + `<rect data-edge="" x="-40" y="-84" width="580" height="620" fill="none"/>`; } };
 
+  // 2019: the goggles that players put on when the champagne comes out
+  out['ws_2019.png'] = { colors: ['#14213D', '#C8102E', '#0E5A3C', '#F0D48A'],
+    about: "Protective equipment for the last night of the season. The 2019 logo is a pair of goggles, one lens in the Americas' red and the other in the World's green, with champagne behind them. Clubs have been spraying the stuff at one another for generations, and it stings. The goggles are new. In 2015 a newspaper went looking for the oldest photograph of them at a baseball celebration, and found one from 2002. Only one of the two clubs will need a pair. No club appears on it.",
+    svg: () => {
+      const n1 = v => (+v).toFixed(1);
+      const p = (d, fill, w = 0, stroke = 'none', extra = '') => `<path d="${d}" fill="${fill}" stroke="${stroke}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"${extra}/>`;
+      const ln = (d, c, w, extra = '') => p(d, 'none', w, c, extra);
+      const dot = (x, y, r, fill, w = 0, stroke = 'none') => `<circle cx="${n1(x)}" cy="${n1(y)}" r="${r}" fill="${fill}" stroke="${stroke}" stroke-width="${w}"/>`;
+      const lin = (id, stops, dir = 'x1="0" y1="0" x2="0" y2="1"') => `<linearGradient id="${id}" ${dir}>${stops.map(([o, c]) => `<stop offset="${o}" stop-color="${c}"/>`).join('')}</linearGradient>`;
+      const halo = (c, w) => ` stroke="${c}" stroke-width="${w}" paint-order="stroke" stroke-linejoin="round"`;
+      const clip = (id, d, s) => `<clipPath id="${id}"><path d="${d}"/></clipPath><g clip-path="url(#${id})">${s}</g>`;
+      const mir = s => s + `<g transform="translate(500 0) scale(-1 1)">${s}</g>`;
+      const R = '#C8102E', RD = '#7E0820', RL = '#EE4A5E', GR = '#0E5A3C', GD = '#06301F', GL = '#2A8F63', K = '#0A1226', N = '#14213D', NL = '#33497A', NH = '#7389BF', C = '#FFFBEF', Y = '#E0A93A', YL = '#F9DB86', YD = '#9A6A1A', FD = '#F3DDA0';
+      // the frame dips for the nose; the lens follows it
+      const FR = 'M60,172 C130,152 370,152 440,172 C500,190 524,236 520,296 C516,372 486,432 412,438 C352,442 322,424 298,392 C282,370 268,360 250,360 C232,360 218,370 202,392 C178,424 148,442 88,438 C14,432 -16,372 -20,296 C-24,236 0,190 60,172 Z';
+      const LN = 'M72,202 C140,186 360,186 428,202 C472,214 490,248 487,296 C484,360 460,402 408,406 C362,408 340,396 320,368 C300,340 278,328 250,328 C222,328 200,340 180,368 C160,396 138,408 92,406 C40,402 16,360 13,296 C10,248 28,214 72,202 Z';
+      const ST = 'M-14,262 C-40,40 84,-104 250,-104 C416,-104 540,40 514,262 L450,220 C458,70 372,-34 250,-34 C128,-34 42,70 50,220 Z';
+      const yr = (f, e = '', dy = 0) => `<text x="250" y="${136 + dy}" font-family="Franklin Gothic Heavy" font-size="168" fill="${f}" text-anchor="middle" textLength="312" lengthAdjust="spacingAndGlyphs"${e}>2019</text>`;
+      const tx = (x, t, w, f, e = '', dy = 0) => `<text x="${x}" y="${336 + dy}" font-family="Impact" font-size="124" fill="${f}" text-anchor="middle" textLength="${w}" lengthAdjust="spacingAndGlyphs"${e}>${t}</text>`;
+      const word = (x, t, w) => tx(x, t, w, K, halo(K, 14), 5) + tx(x, t, w, K, halo(K, 11)) + tx(x, t, w, 'url(#ws19c)');
+      // what comes out of the bottle, seen through the strap
+      const IN = 'M40,230 C40,60 130,-40 250,-40 C370,-40 460,60 460,230 Z';
+      const BUB = [[92, 150, 13], [70, 120, 7], [112, 96, 9], [420, 146, 12], [398, 104, 8], [438, 116, 6], [150, 30, 10], [178, 0, 6], [344, 24, 9], [318, -8, 7], [250, -14, 9], [214, -6, 5], [128, 52, 6], [376, 56, 6], [286, 0, 5]];
+      const all = (c, w) => p(FR, c, w, c) + p(ST, c, w, c) + p('M40,220 C40,60 130,-40 250,-40 C370,-40 460,60 460,220 Z', c, w, c);
+      const stitch = 'M4,206 C2,40 106,-70 250,-70 C394,-70 498,40 496,206';
+      const fizz = [[60, 372, 7], [84, 388, 4], [140, 214, 5], [226, 226, 8], [246, 246, 5], [252, 292, 7], [246, 316, 4], [440, 374, 8], [414, 390, 5], [330, 212, 5], [462, 340, 5], [38, 342, 5]];
+      return `<defs>${lin('ws19r', [[0, RL], [.4, R], [1, RD]])}${lin('ws19g', [[0, GL], [.4, GR], [1, GD]])}${lin('ws19c', [[0, '#FFFFFF'], [.6, C], [1, FD]])}${lin('ws19y', [[0, YL], [.5, Y], [1, YD]])}${lin('ws19n', [[0, NL], [.5, N], [1, K]])}${lin('ws19f', [[0, '#FFE9A8'], [1, Y]])}</defs>`
+        + [[K, 50], [C, 34], [K, 14]].map(([c, w]) => all(c, w)).join('')
+        + p(IN, 'url(#ws19f)') + BUB.map(([x, y, r]) => dot(x, y, r, '#FFF7DC', 3.5, YD) + dot(x - r * .3, y - r * .3, n1(r * .28), '#fff')).join('')
+        + clip('ws19s', ST, p('M-60,-120 H560 V280 H-60 Z', 'url(#ws19n)') + ln(stitch, Y, 20) + ln(stitch, N, 10) + ln(stitch, YL, 4, ' stroke-dasharray="11 12"')) + p(ST, 'none', 10, K)
+        + p('M222,-112 H278 V-26 H222 Z', 'url(#ws19y)', 8, K) + p('M236,-94 H264 V-44 H236 Z', N, 5, K)
+        + p(FR, 'url(#ws19n)', 10, K) + ln('M-2,300 C2,366 28,416 90,420 M502,300 C498,366 472,416 410,420', NH, 6)
+        + clip('ws19l', LN, p('M0,170 H250 V420 H0 Z', 'url(#ws19r)') + p('M250,170 H500 V420 H250 Z', 'url(#ws19g)') + p('M60,180 L130,180 L30,420 L-40,420 Z M154,180 L172,180 L72,420 L54,420 Z', '#fff', 0, 'none', ' opacity=".18"') + p('M330,180 L400,180 L300,420 L230,420 Z M424,180 L442,180 L342,420 L324,420 Z', '#fff', 0, 'none', ' opacity=".16"') + ln('M250,170 V420', K, 8)) + p(LN, 'none', 9, K)
+        + word(132, 'WORLD', 208) + word(368, 'SERIES', 208)
+        + fizz.map(([x, y, r]) => dot(x, y, r, YL, 3, K)).join('')
+        + yr(K, halo(K, 26), 7) + yr(K, halo(K, 20)) + yr('url(#ws19c)') 
+        + `<rect data-edge="" x="-48" y="-124" width="596" height="582" fill="none"/>`; } };
+
   return out;
 };
 Object.assign(module.exports, { KEEP, wsFile });

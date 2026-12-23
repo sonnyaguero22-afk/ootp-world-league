@@ -3827,6 +3827,12 @@
   "#0E5A3C",
   "#F0D48A"
  ],
+ "ws_2019.png": [
+  "#14213D",
+  "#C8102E",
+  "#0E5A3C",
+  "#F0D48A"
+ ],
  "oklahoma_city_comets_1974.png": [
   "#005DAA",
   "#89D1F4"
@@ -6371,6 +6377,49 @@
   "#19235F",
   "#F3DDB0"
  ],
+ "delhi_rajas_2019.png": [
+  "#5B2A86",
+  "#E8A33D",
+  "#FFFFFF"
+ ],
+ "stockholm_crowns_2019.png": [
+  "#006AA7",
+  "#FECC00",
+  "#FFFFFF"
+ ],
+ "port_moresby_raggianas.png": [
+  "#C2452D",
+  "#F4C430",
+  "#1E1A17"
+ ],
+ "allstar_2019.png": [
+  "#1B4FA8",
+  "#D9A441",
+  "#C8252F",
+  "#FFFFFF"
+ ],
+ "san_francisco_giants_2019.png": [
+  "#EE712A",
+  "#1D1D1B"
+ ],
+ "doha_pearls_2019.png": [
+  "#1E1E9E",
+  "#FFFFFF"
+ ],
+ "brisbane_bandits_2019.png": [
+  "#D8C18D",
+  "#CC202A"
+ ],
+ "montevideo_charruas_2019.png": [
+  "#6CB4E4",
+  "#0B2A5B"
+ ],
+ "georgetown_harpies.png": [
+  "#2F5D46",
+  "#E0B23C",
+  "#22262B",
+  "#2F5D46"
+ ],
  "classic_1904.png": [
   "#123A5E",
   "#D9A441"
@@ -6550,27 +6599,5 @@
  "div_southeast_asia_1969.png": [
   "#4A2A6B",
   "#D4AF37"
- ],
- "san_francisco_giants_2019.png": [
-  "#EE712A",
-  "#1D1D1B"
- ],
- "doha_pearls_2019.png": [
-  "#1E1E9E",
-  "#FFFFFF"
- ],
- "brisbane_bandits_2019.png": [
-  "#D8C18D",
-  "#CC202A"
- ],
- "montevideo_charruas_2019.png": [
-  "#6CB4E4",
-  "#0B2A5B"
- ],
- "georgetown_harpies.png": [
-  "#2F5D46",
-  "#E0B23C",
-  "#22262B",
-  "#2F5D46"
  ]
 }
