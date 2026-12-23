@@ -198,13 +198,14 @@ const titlesOf = (id, upTo = LAST) => YEARS.filter(y => y <= upTo && tSeason(id,
 // over a round or domed crest, a straight row over a flat or ragged one, always clear of the art. Tiny crests keep a plain row.
 function starArc(edge, n, px, size, below) {
   const N = 33, at = edge.map((v, i) => [(i / (N - 1) - .5) * size, v < 0 ? null : (below ? 100 - v : v) / 100 * size]).filter(p => p[1] !== null);
-  const step = px * 1.12, half = step * (n - 1) / 2, reach = Math.max(half + px / 2, size * .2);
+  // The silver stars under a crest are small and few, so they stand further apart and are fitted to more of the edge: that way the curve shows.
+  const step = px * (below ? 1.55 : 1.12), half = step * (n - 1) / 2, reach = Math.max(half + px / 2, size * (below ? .34 : .2));
   const near = at.filter(p => Math.abs(p[0]) <= reach), top = Math.min(...near.map(p => p[1]));
   // How far the edge falls away from its middle to the ends of the row, as y = a + b x², by least squares.
   const mx = sum(near, p => p[0] ** 2) / near.length, my = sum(near, p => p[1]) / near.length;
   const b = sum(near, p => (p[0] ** 2 - mx) * (p[1] - my)) / (sum(near, p => (p[0] ** 2 - mx) ** 2) || 1);
-  const R = b > 0 ? Math.max(size * .56, 1 / (2 * b)) : Infinity;
-  const curved = n > 1 && half * half / (2 * R) >= px * .12;
+  const R = b > 0 ? Math.max(size * (below ? .5 : .56), 1 / (2 * b)) : Infinity;
+  const curved = n > 1 && (below ? R < size * 1.5 : half * half / (2 * R) >= px * .12);
   // Never wrap past 68 degrees a side: more stars than that sit closer together.
   const da = curved ? Math.min(step / R, 1.19 * 2 / (n - 1)) : 0;
   const pts = [...Array(n)].map((_, i) => { const k = i - (n - 1) / 2; return curved ? [R * Math.sin(k * da), R * (1 - Math.cos(k * da)), k * da] : [k * step, 0, 0]; });
