@@ -7318,5 +7318,43 @@
  "div_southeast_asia_1969.png": [
   "#4A2A6B",
   "#D4AF37"
+ ],
+ "wbc_usa_2020.png": [
+  "#0A2A66",
+  "#C8102E",
+  "#FFFFFF"
+ ],
+ "wbc_nca_2020.png": [
+  "#0067C6",
+  "#FFFFFF",
+  "#E9B44C"
+ ],
+ "wbc_aru_2020.png": [
+  "#418FDE",
+  "#FFD100",
+  "#EF3340",
+  "#FFFFFF"
+ ],
+ "wbc_esp_2020.png": [
+  "#AA151B",
+  "#F1BF00",
+  "#FFFFFF"
+ ],
+ "wbc_ger_2020.png": [
+  "#1A1A1A",
+  "#DD0000",
+  "#FFCC00"
+ ],
+ "wbc_ken_2020.png": [
+  "#141414",
+  "#FFFFFF",
+  "#BB0A1E",
+  "#006B3F"
+ ],
+ "wbc_gha_2020.png": [
+  "#CE1126",
+  "#FCD116",
+  "#006B3F",
+  "#111111"
  ]
 }
