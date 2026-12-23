@@ -7232,5 +7232,45 @@
  "div_southeast_asia_1969.png": [
   "#4A2A6B",
   "#D4AF37"
+ ],
+ "wbc_ven_2006.png": [
+  "#FFCC00",
+  "#00247D",
+  "#CF142B",
+  "#FFFFFF"
+ ],
+ "wbc_ita_2008.png": [
+  "#0B5FB4",
+  "#008C45",
+  "#FFFFFF",
+  "#CD212A"
+ ],
+ "wbc_aut_2008.png": [
+  "#C8102E",
+  "#FFFFFF",
+  "#1B1418"
+ ],
+ "wbc_ind_2008.png": [
+  "#FF9933",
+  "#FFFFFF",
+  "#138808",
+  "#000080"
+ ],
+ "wbc_prk_2008.png": [
+  "#024FA2",
+  "#ED1C27",
+  "#FFFFFF",
+  "#5D6B80"
+ ],
+ "wbc_aus_2008.png": [
+  "#00843D",
+  "#FFCD00",
+  "#FFFFFF"
+ ],
+ "wbc_arg_2008.png": [
+  "#75AADB",
+  "#FFFFFF",
+  "#F6B40E",
+  "#1D3557"
  ]
 }
