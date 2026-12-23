@@ -662,6 +662,45 @@ module.exports = ({ SANS }) => {
         + yr(K, halo(K, 20), 5) + yr(K, halo(K, 17)) + yr(YL)
         + `<rect data-edge="" x="-52" y="-166" width="${n1(S(Z, Z)[0] + 104)}" height="${n1(D[1] + T + 236)}" fill="none"/>`; } };
 
+  // 2018: a wooden grandstand seat, one slat for each league
+  out['ws_2018.png'] = { colors: ['#14213D', '#C8102E', '#0E5A3C', '#F0D48A'],
+    about: "The 2018 logo saves you a seat. It is the kind the old ballparks had, wooden slats bolted to an iron frame, and like the ones in the parks it has a number on a plate, which is the year. The top slat is red for the Americas and the one under it green for the World, both lettered with a stencil. No club appears on it.",
+    svg: () => {
+      const n1 = v => (+v).toFixed(1);
+      const p = (d, fill, w = 0, stroke = 'none', extra = '') => `<path d="${d}" fill="${fill}" stroke="${stroke}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"${extra}/>`;
+      const ln = (d, c, w, extra = '') => p(d, 'none', w, c, extra);
+      const dot = (x, y, r, fill, w = 0, stroke = 'none') => `<circle cx="${n1(x)}" cy="${n1(y)}" r="${r}" fill="${fill}" stroke="${stroke}" stroke-width="${w}"/>`;
+      const lin = (id, stops, dir = 'x1="0" y1="0" x2="0" y2="1"') => `<linearGradient id="${id}" ${dir}>${stops.map(([o, c]) => `<stop offset="${o}" stop-color="${c}"/>`).join('')}</linearGradient>`;
+      const halo = (c, w) => ` stroke="${c}" stroke-width="${w}" paint-order="stroke" stroke-linejoin="round"`;
+      const clip = (id, d, s) => `<clipPath id="${id}"><path d="${d}"/></clipPath><g clip-path="url(#${id})">${s}</g>`;
+      const mir = s0 => { const s = `<g transform="translate(46 0)">${s0}</g>`; return s + `<g transform="translate(500 0) scale(-1 1)">${s}</g>`; };
+      const R = '#C8102E', RD = '#8E0A20', RL = '#EE4A5E', GR = '#0E5A3C', GD = '#083A26', GL = '#2A8F63', K = '#0A1226', N = '#14213D', NL = '#33497A', NH = '#7389BF', C = '#FFFBEF', Y = '#E0A93A', YL = '#F9DB86', YD = '#9A6A1A';
+      // the back: two broad slats, bowed; the seat: narrower ones running toward us
+      const S1 = 'M78,-22 Q250,-92 422,-22 V102 Q250,60 78,102 Z', S2 = 'M78,126 Q250,84 422,126 V246 Q250,206 78,246 Z';
+      const seat = [[282, 306], [312, 340], [346, 380]], X = y => 84 - (y - 282) * .42;
+      const SL = seat.map(([a, b]) => `M${n1(X(a))},${a} H${n1(500 - X(a))} L${n1(500 - X(b))},${b} H${n1(X(b))} Z`);
+      const FR = 'M40,384 H460 V422 Q460,440 440,440 H60 Q40,440 40,422 Z';
+      // one iron side: the post beside the back, the arm with its scroll, the leg and foot
+      const POST = 'M-14,-32 C-14,-54 28,-54 28,-32 V236 L20,300 H-20 Z', ARM = 'M-64,214 C-64,192 -40,186 -18,192 L34,202 V228 L-20,230 C-30,250 -64,244 -64,214 Z';
+      const LEG = 'M-30,232 L4,236 C2,290 -10,330 -16,380 C-20,430 -8,470 22,502 H48 V526 H-72 V502 C-44,480 -40,440 -42,390 C-46,330 -40,280 -30,232 Z';
+      const grain = (d, id, c, y0, n, bow) => clip(id, d, Array.from({ length: n }, (_, i) => ln(`M-10,${y0 + i * 13} Q${180 + i * 17},${y0 + i * 13 - bow + (i % 3) * 5} 510,${y0 + i * 13 + (i % 2) * 5}`, c, 2.6, ' opacity=".55"')).join(''));
+      const tx = (id, t, s, w, f, e = '', dy = 0) => `<g transform="translate(0 ${dy})"><text font-family="Stencil" font-size="${s}" fill="${f}" text-anchor="middle"${e}><textPath href="#${id}" startOffset="50%" textLength="${w}" lengthAdjust="spacingAndGlyphs">${t}</textPath></text></g>`;
+      const word = (id, t, s, w, sh) => tx(id, t, s, w, K, halo(K, 14), 5) + tx(id, t, s, w, K, halo(K, 10)) + tx(id, t, s, w, 'url(#ws18c)');
+      const yr = (f, e = '', dy = 0) => `<text x="250" y="${444 + dy}" font-family="Stencil" font-size="92" fill="${f}" text-anchor="middle" textLength="236" lengthAdjust="spacingAndGlyphs"${e}>2018</text>`;
+      const PL = 'M250,350 C360,350 424,374 424,412 C424,450 360,474 250,474 C140,474 76,450 76,412 C76,374 140,350 250,350 Z';
+      const all = (c, w) => p(S1, c, w, c) + p(S2, c, w, c) + SL.map(d => p(d, c, w, c)).join('') + p(FR, c, w, c) + p(PL, c, w, c) + mir(p(POST, c, w, c) + p(ARM, c, w, c) + p(LEG, c, w, c)) + p('M70,10 H430 V400 H70 Z', c, w, c);
+      const bolt = (x, y) => dot(x, y, 8, 'url(#ws18y)', 4, K);
+      return `<defs>${lin('ws18r', [[0, RL], [.35, R], [1, RD]])}${lin('ws18g', [[0, GL], [.35, GR], [1, GD]])}${lin('ws18c', [[0, '#FFFFFF'], [.6, C], [1, '#F3DDA0']])}${lin('ws18y', [[0, YL], [.5, Y], [1, YD]])}${lin('ws18n', [[0, NL], [1, N]])}${lin('ws18w', [[0, '#F6D68E'], [1, '#CF9540']])}<path id="ws18a" d="M78,70 Q250,24 422,70"/><path id="ws18b" d="M78,214 Q250,170 422,214"/></defs>`
+        + [[K, 50], [C, 34], [K, 14]].map(([c, w]) => all(c, w)).join('')
+        + p('M70,10 H430 V400 H70 Z', K)
+        + mir(p(LEG, 'url(#ws18n)', 9, K) + ln('M-22,262 C-24,320 -30,360 -28,410 C-26,450 -36,480 -52,506', NH, 6) + ln('M-50,514 H34', NH, 5))
+        + p(S1, 'url(#ws18r)', 9, K) + grain(S1, 'ws18s1', RD, -56, 14, 60) + ln('M90,-14 Q250,-78 410,-14', RL, 6) + p(S2, 'url(#ws18g)', 9, K) + grain(S2, 'ws18s2', GD, 96, 13, 44) + ln('M90,136 Q250,98 410,136', GL, 6)
+        + word('ws18a', 'WORLD', 112, 306) + word('ws18b', 'SERIES', 108, 312)
+        + SL.map((d, i) => p(d, 'url(#ws18w)', 8, K) + grain(d, 'ws18q' + i, '#A9702A', seat[i][0] + 9, 3, 0)).join('') + p(FR, 'url(#ws18w)', 9, K) + grain(FR, 'ws18fr', '#A9702A', 396, 3, 0)
+        + mir(p(POST, 'url(#ws18n)', 9, K) + ln('M-4,-28 C-2,-36 8,-38 14,-32 M-4,-12 V228', NH, 6) + bolt(14, 14) + bolt(14, 76) + bolt(14, 146) + p(ARM, 'url(#ws18y)', 9, K) + ln('M-50,212 C-50,200 -34,200 -16,204 L22,210', C, 5) + dot(-46, 220, 6, YD))
+        + p(PL, 'url(#ws18y)', 9, K) + p('M250,362 C350,362 410,382 410,412 C410,442 350,462 250,462 C150,462 90,442 90,412 C90,382 150,362 250,362 Z', 'url(#ws18n)', 5, K) + yr(K, halo(K, 14), 4) + yr('url(#ws18c)')
+        + `<rect data-edge="" x="-40" y="-84" width="580" height="620" fill="none"/>`; } };
+
   return out;
 };
 Object.assign(module.exports, { KEEP, wsFile });

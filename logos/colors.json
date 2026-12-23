@@ -3821,6 +3821,12 @@
   "#0E5A3C",
   "#F0D48A"
  ],
+ "ws_2018.png": [
+  "#14213D",
+  "#C8102E",
+  "#0E5A3C",
+  "#F0D48A"
+ ],
  "oklahoma_city_comets_1974.png": [
   "#005DAA",
   "#89D1F4"
@@ -6345,6 +6351,25 @@
   "#F2545B",
   "#FFC83D",
   "#E9BE84"
+ ],
+ "belgrade_wolves_2018.png": [
+  "#56616E",
+  "#C6363C"
+ ],
+ "casablanca_atlas_2018.png": [
+  "#C1272D",
+  "#006233",
+  "#F7EBD0",
+  "#E0A33A"
+ ],
+ "valencia_navegantes_2018.png": [
+  "#004C6D",
+  "#F2B134"
+ ],
+ "allstar_2018.png": [
+  "#DD052B",
+  "#19235F",
+  "#F3DDB0"
  ],
  "classic_1904.png": [
   "#123A5E",
