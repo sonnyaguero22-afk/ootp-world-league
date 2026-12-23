@@ -5880,5 +5880,27 @@
  "tokyo_swallos_2005.png": [
   "#CC202A",
   "#203468"
+ ],
+ "la_paz_alturas.png": [
+  "#B5176E",
+  "#1C3D5A",
+  "#FFFFFF"
+ ],
+ "phnom_penh_nagas.png": [
+  "#233A7C",
+  "#E3A72F",
+  "#FFFFFF"
+ ],
+ "allstar_2005.png": [
+  "#B9C4CE",
+  "#E0B04A",
+  "#A3182D",
+  "#FFFFFF"
+ ],
+ "ws_2005.png": [
+  "#14213D",
+  "#C8102E",
+  "#0E5A3C",
+  "#F0D48A"
  ]
 }
