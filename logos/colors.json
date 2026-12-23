@@ -6966,5 +6966,30 @@
  "div_southeast_asia_1969.png": [
   "#4A2A6B",
   "#D4AF37"
+ ],
+ "singapore_merlions_2026.png": [
+  "#560F73",
+  "#111111",
+  "#F2B632",
+  "#FFFFFF"
+ ],
+ "lisbon_caravels_2026.png": [
+  "#00613A",
+  "#D21034",
+  "#F2C230"
+ ],
+ "fukuoka_hawks_2026.png": [
+  "#091F40",
+  "#EF4923"
+ ],
+ "marseille_corsairs_2026.png": [
+  "#005087",
+  "#ED2024"
+ ],
+ "dhaka_rickshaws_2026.png": [
+  "#D81B60",
+  "#FFC72C",
+  "#141012",
+  "#FFFFFF"
  ]
 }
