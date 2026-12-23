@@ -8546,7 +8546,65 @@
      "park": "modern ballpark",
      "note": "the first club from the Guianas",
      "added": "swap, December 2026",
-     "replaced": "Cartagena Murallas"
+     "replaced": "Cartagena Murallas",
+     "abbr": "PMB",
+     "logo": "paramaribo_toucans.png",
+     "colors": [
+      "#1D2B24",
+      "#F28C1E",
+      "#FFFFFF",
+      "#1D2B24"
+     ],
+     "ootp": {
+      "nation": 183,
+      "cityId": 62784
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Nieuw Nickerie",
+       "nick": "Rice Growers"
+      },
+      {
+       "level": "AA",
+       "city": "Moengo",
+       "nick": "Bauxite Diggers"
+      },
+      {
+       "level": "A",
+       "city": "Albina",
+       "nick": "Korjalen"
+      }
+     ],
+     "farmAbbr": [
+      "NKR",
+      "MGO",
+      "ABN"
+     ],
+     "firstPark": {
+      "park": "Waterkant Park",
+      "capacity": 30000,
+      "lines": [
+       328,
+       362,
+       384,
+       402,
+       384,
+       362,
+       328
+      ],
+      "walls": [
+       8,
+       8,
+       8,
+       8,
+       8,
+       8,
+       8
+      ],
+      "quirk": "on the Waterkant beside the Suriname River, below the white wooden houses of the old Dutch town; the high arch of the Wijdenbosch Bridge stands upstream past left field, and the stands have deep wooden galleries for the rain",
+      "rule": "When the rain comes down so hard that the center fielder cannot be seen from the plate, the players wait under the galleries. It is seldom long."
+     }
     },
     {
      "city": "Baghdad",
@@ -8558,7 +8616,65 @@
      "park": "modern ballpark",
      "note": "writing began in Mesopotamia",
      "added": "swap, December 2026",
-     "replaced": "Hanoi Turtles"
+     "replaced": "Hanoi Turtles",
+     "abbr": "BGD",
+     "logo": "baghdad_scribes.png",
+     "colors": [
+      "#1F4E9E",
+      "#C98B4B",
+      "#FFFFFF",
+      "#1F4E9E"
+     ],
+     "ootp": {
+      "nation": 93,
+      "cityId": 6093
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Basra",
+       "nick": "Sindbads"
+      },
+      {
+       "level": "AA",
+       "city": "Mosul",
+       "nick": "Muslin Weavers"
+      },
+      {
+       "level": "A",
+       "city": "Samarra",
+       "nick": "Spirals"
+      }
+     ],
+     "farmAbbr": [
+      "BSR",
+      "MSL",
+      "SMR"
+     ],
+     "firstPark": {
+      "park": "Abu Nuwas Park",
+      "capacity": 36000,
+      "lines": [
+       332,
+       366,
+       388,
+       406,
+       386,
+       362,
+       328
+      ],
+      "walls": [
+       10,
+       10,
+       10,
+       10,
+       10,
+       10,
+       10
+      ],
+      "quirk": "on Abu Nuwas Street along the Tigris, where families eat grilled carp by the river; it was built in the years after the invasion of 2003, and the plain concrete panels of the outfield wall are blast walls taken down from the streets around it",
+      "rule": "When the city power fails and the generators take over, any pitch already on its way does not count."
+     }
     }
    ]
   },
