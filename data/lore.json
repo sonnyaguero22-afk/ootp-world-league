@@ -1192,5 +1192,29 @@
  {"y":1986,"t":76,"c":"land","n":1,"i":1,"from":1985,"text":"The papers on [s76] land deal were delivered to the inquiry wet."},
  {"y":1986,"t":1,"c":"ice","n":0,"i":1,"from":1986,"text":"Visiting hitters said the ball did not carry at Federal City Stadium. One was cut open, and [t1] had frozen it through."},
  {"y":1986,"v":1988,"text":"The inquiry's report was published with every name crossed out. In one copy, by mistake, they were not. It was bought within the hour."}
+],
+"1987": [
+ {"y":1987,"r":"Yankees–Red Sox rivalry","p":"8-37","k":"show","i":4,"x":37,"d":"05-06","text":"A ransom note for the bass drum reached [t37] before the May 6 game. It asked for an apology in writing."},
+ {"y":1987,"r":"Missouri rivalry","p":"5-21","k":"years","i":0,"x":21,"d":"07-09","text":"75 years after the Wrong Bank, both clubs marked it on July 9, each as a victory. [T21] won 4–1."},
+ {"y":1987,"r":"Beltway rivalry","p":"1-45","k":"rout","i":4,"x":1,"d":"06-25","text":"After the 17–7 of June 25, [t45] held a day of quiet reflection. [T1] sent a band."},
+ {"y":1987,"r":"Florida rivalry","p":"32-35","k":"show","i":8,"x":35,"d":"05-29","text":"[G32] let the plastic flamingo be seen for one inning on May 29, under guard. [G35] got within two rows of it."},
+ {"y":1987,"r":"Lone Star rivalry","p":"15-38","k":"years","i":4,"x":38,"text":"The Border Fence, 75 years on, became a play in Houston. [G15] bought half the seats on opening night in order to leave."},
+ {"y":1987,"r":"Cascadia rivalry","p":"4-12","k":"sneak","i":1,"x":4,"d":"07-28","text":"Travelling supporters were still barred, so thirty of [g4] took jobs as peanut vendors at Athletic Park for July 28. They sold nothing and sang all afternoon."},
+ {"y":1987,"r":"Clásico del Caribe","p":"7-19","k":"ban","i":1,"x":19,"len":1,"text":"After the fighting of September 25, [y1986], both clubs stopped selling tickets to anyone with an address in the other's city. It was to last one season."},
+ {"y":1987,"r":"Clásico venezolano","p":"16-46","k":"sneak","i":0,"x":46,"d":"09-19","text":"Travelling supporters were still barred. On September 19 about forty of [g46] got into Estadio Nacional de Béisbol as a wedding party, bride included, and took their coats off in the fourth."},
+ {"y":1987,"r":"Superclásico de las Américas","p":"6-25","k":"clash","i":1,"x":25,"d":"08-01","text":"The two sets of supporters met outside the station nearest Estadio del Retiro on August 1. 60 people were hurt, and the trains ran late until evening."},
+ {"y":1987,"r":"El Clásico","p":"52-93","k":"years","i":3,"x":52,"d":"08-26","text":"For the August 26 game, 75 years after La Noche del Botijo, both clubs printed the story of it in their programs. The two stories share a date."},
+ {"y":1987,"r":"Derby del Sole","p":"78-86","k":"steal","i":2,"x":86,"d":"07-11","text":"The red horn went missing at Stadio Comunale di Napoli on July 11, during [s86] 7–1 win. It turned up a week later in a photograph, in the arms of [g86]."},
+ {"y":1987,"r":"Kantō–Kansai rivalry","p":"70-94","k":"steal","i":3,"x":70,"d":"03-31","text":"[G94] counted their things after the March 31 game and came up one short. [G70] had the lucky raccoon."},
+ {"y":1987,"r":"Korean rivalry","p":"69-90","k":"steal","i":6,"x":90,"text":"The dried pollock was on its way to be repaired when two very helpful men took it off the cart. [G90] say it was in a terrible state."},
+ {"y":1987,"r":"Jollof derby","p":"67-95","k":"clash","i":2,"x":95,"d":"06-12","text":"Seats and bottles went back and forth at Accra Memorial Stadium on June 12, and the umpires took the players off for 26 minutes. 24 people were treated. [T67] won 2–0."},
+ {"y":1987,"r":"Emirates derby","p":"71-82","k":"sneak","i":2,"x":71,"d":"08-11","text":"Still barred from Deira Ground, [g71] rented every window of the building across the street for the August 11 game and sang from there. [T82] won 4–1."},
+ {"y":1987,"r":"Trans-Tasman rivalry","p":"73-83","k":"show","i":7,"x":83,"text":"A postcard of the carved paddle on a beach arrived at [s83] offices. The message was that it was happy where it was."},
+ {"y":1987,"r":"Clássico Rio–São Paulo","p":"25-419","k":"clash","i":2,"x":25,"d":"09-29","text":"Seats and bottles went back and forth at Estádio Municipal de São Paulo on September 29, and the umpires took the players off for 24 minutes. Eight people were treated. [T419] won 2–1."},
+ {"y":1987,"r":"Hanshin rivalry","p":"94-442","k":"rout","i":2,"x":94,"d":"09-05","text":"[T94] won 18–8 on September 5. The losing supporters left in the sixth and braced for their tires. They found only a card on each car, with the score."},
+ {"y":1987,"r":"Mediterranean derby","p":"52-514","k":"ban","i":0,"x":52,"len":1,"text":"After the fighting of August 2, [y1986], the league barred travelling supporters from this fixture for one season."},
+ {"y":1987,"t":76,"c":"land","n":2,"i":0,"from":1985,"text":"The sale was cancelled, and two of [s76] directors were banned. The road was built somewhere else."},
+ {"y":1987,"t":1,"c":"ice","n":1,"i":1,"from":1986,"text":"[T1] said the icebox was broken. It was tested. It was an excellent icebox."},
+ {"y":1987,"t":567,"c":"trip","n":0,"i":1,"from":1987,"text":"[S567] expenses for the winter included a yacht, entered as \"scouting, coastal\"."}
 ]
 }
