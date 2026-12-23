@@ -1331,5 +1331,15 @@
  {"y":1994,"r":"Hanshin rivalry","p":"94-442","k":"truce","i":0,"x":94,"text":"[G94] and [g442] signed a truce on the back of a scorecard."},
  {"y":1994,"r":"Volcano rivalry","p":"44-513","k":"clash","i":6,"x":44,"d":"05-26","text":"Fighting broke out in a Mexico City bar the night before the May 26 game and was still going at breakfast. 17 people were hurt."},
  {"y":1994,"t":790,"c":"ghosts","n":2,"i":0,"from":1992,"text":"[S790] business manager was banned for life."}
+],
+"1995": [
+ {"y":1995,"r":"Yankees–Red Sox rivalry","p":"8-37","k":"back","i":1,"x":8,"d":"09-28","text":"Travelling supporters were let back in on September 28. [G8] had printed tickets for all the games they had missed, and threw them in the air at once."},
+ {"y":1995,"r":"Lake Michigan rivalry","p":"28-36","k":"years","i":3,"x":36,"d":"06-29","text":"For the June 29 game, 100 years after the Ferry Game, both clubs printed the story of it in their programs. The two stories share a date."},
+ {"y":1995,"r":"Beltway rivalry","p":"1-45","k":"home","i":5,"x":1,"text":"[G45] bid for the crab pot at an auction, two years after losing it, and paid with a check that came back."},
+ {"y":1995,"r":"Clásico del Caribe","p":"7-19","k":"prank","i":12,"x":7,"d":"07-29","text":"Every seat in the visitors' section at Parque del Cerro had a parking ticket on it on July 29. They were quite convincing, and eleven were paid."},
+ {"y":1995,"r":"El Clásico","p":"52-93","k":"prank","i":14,"x":93,"d":"07-14","text":"A telegram told [t52] that the July 14 game had been moved forward an hour. They warmed up in front of nobody."},
+ {"y":1995,"r":"North–South rivalry","p":"59-62","k":"steal","i":2,"x":62,"d":"04-03","text":"The brass beehive went missing at Royal Victoria Ground on April 3, during [s62] 6–2 win. It turned up a week later in a photograph, in the arms of [g62]."},
+ {"y":1995,"r":"Der Klassiker","p":"75-88","k":"clash","i":6,"x":75,"d":"04-17","text":"Fighting broke out in a Munich bar the night before the April 17 game and was still going at breakfast. 88 people were hurt."},
+ {"y":1995,"r":"Sydney–Melbourne rivalry","p":"54-73","k":"steal","i":3,"x":73,"d":"10-01","text":"[G54] counted their things after the October 1 game and came up one short. [G73] had the tram bell."}
 ]
 }
