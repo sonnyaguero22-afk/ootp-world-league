@@ -783,6 +783,58 @@ module.exports = ({ SANS }) => {
         + p(HS, 'url(#ws21n)', 11, K) + ln('M-10,54 C4,0 110,-36 250,-36 C390,-36 496,0 510,54', NH, 8) + ln('M150,22 C200,12 300,12 350,22', K, 6) + mir(p('M-31,80 C-26,106 -8,118 30,118 H80 C108,118 122,106 124,84 Z', 'url(#ws21y)', 8, K) + ln('M2,68 H92', NH, 0)) 
         + `<rect data-edge="" x="-52" y="-78" width="604" height="616" fill="none"/>`; } };
 
+  // 2022: a tower of floodlights with the year in the lamps that are lit, an arm of lettered steel for each sub-league (ws_2022.png)
+  out['ws_2022.png'] = { colors: ['#14213D', '#C8102E', '#0E5A3C', '#F0D48A'],
+    about: 'Somebody has thrown the switch. The 2022 logo is a tower of floodlights with the year spelled out in the lamps that are on, a red girder over them for the Americas and a green one under them for the World. The big leagues first played at night on May 24, 1935, in Cincinnati, under 632 lamps. Their World Series waited until October 13, 1971, in Pittsburgh. This series is played in October and November, when it gets dark early and can be cold by the seventh inning, and anyone still in the park by then has earned the extra innings. No club appears on it.',
+    svg: () => {
+      const WORDS = {
+        WORLD: '560 0,479 1000,316 1000,266 448,219 1000,78 1000,0 0,124 0,159 462,207 0,363 0,400 462,447 0/607 829,607 185,607 -9q,765 -9,922 -9q,922 184,922 828,922 915q,835 1009q,765 1009,607 1009q/787 840,787 158,787 128q,765 128,741 128q,741 158,741 840,741 870q,765 870,787 870q/1323 1001,1185 1001,1163 959q,1163 760,1163 759,1163 699,1165 574q,1165 571,1165 520q,1122 520,1122 1000,984 1000,984 0,1154 0,1213 0q,1299 85q,1299 177,1299 297,1299 414q,1214 455,1300 487q,1300 620,1297 729,1297 969q/1165 346,1165 181,1165 129q,1122 129,1122 399,1165 399q/1634 1000,1374 1000,1374 0,1512 0,1512 872,1634 872/1684 1000,1684 0,1856 0,1912 0q,2000 97q,2000 197,2000 803,2000 896q,1918 1000q,1857 1000/1861 819,1861 181,1861 129q,1822 129,1822 872,1861 872q',
+        SERIES: '0 600,131 600,131 829,131 863q,158 863,184 863q,184 829,184 711,184 656q,136 583,45 447q,0 354q,0 298,0 185,0 -9q,166 -9,315 -9q,315 168,315 341,184 341,184 157,184 127q,163 127,137 127q,137 185,140 250,140 305q,189 379,278 511q,327 616q,327 682,327 810,327 1009q,161 1009,0 1009q,0 828/672 1000,390 1000,390 0,670 0,670 129,534 129,534 399,656 399,656 520,534 520,534 872,672 872/1082 1001,939 1001,915 959q,915 760,915 759,916 699,918 574q,918 571,918 520q,873 520,873 1000,729 1000,729 0,907 0,967 0q,1057 85q,1057 177,1057 297,1057 414q,968 455,1058 487q,1058 620,1055 729,1055 969q/918 346,918 181,918 129q,873 129,873 399,918 399q/1275 1000,1131 1000,1131 0,1275 0/1617 1000,1336 1000,1336 0,1616 0,1616 129,1480 129,1480 399,1602 399,1602 520,1480 520,1480 872,1617 872/1673 600,1804 600,1804 829,1804 863q,1831 863,1857 863q,1857 829,1857 711,1857 656q,1809 583,1717 447q,1673 354q,1673 298,1673 185,1673 -9q,1839 -9,1988 -9q,1988 168,1988 341,1857 341,1857 157,1857 127q,1835 127,1810 127q,1810 185,1813 250,1813 305q,1861 379,1951 511q,2000 616q,2000 682,2000 810,2000 1009q,1833 1009,1673 1009q,1673 828',
+      };
+      const n1 = v => (+v).toFixed(1);
+      const range = (n, g) => Array.from({ length: n }, (_, i) => g(i)).join('');
+      const p = (d, fill, w = 0, stroke = 'none', extra = '') => `<path d="${d}" fill="${fill}" stroke="${stroke}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"${extra}/>`;
+      const ln = (d, c, w, extra = '') => p(d, 'none', w, c, extra);
+      const dot = (x, y, r, fill, w = 0, stroke = 'none', extra = '') => `<circle cx="${n1(x)}" cy="${n1(y)}" r="${n1(r)}" fill="${fill}" stroke="${stroke}" stroke-width="${w}"${extra}/>`;
+      const g = (t, ...s) => `<g transform="${t}">${s.join('')}</g>`;
+      const clip = (id, d, inner) => `<clipPath id="${id}"><path d="${d}"/></clipPath><g clip-path="url(#${id})">${inner}</g>`;
+      const lin = (id, stops, dir = 'x1="0" y1="0" x2="0" y2="1"') => `<linearGradient id="${id}" ${dir}>${stops.map(([o, c]) => `<stop offset="${o}" stop-color="${c}"/>`).join('')}</linearGradient>`;
+      const P = q => q.map(n1).join(',');
+      const range2 = (n, f) => Array.from({ length: n }, (_, i) => f(i));
+      const word = (w, f) => WORDS[w].split('/').map(c => { const q = c.split(',').map(s => { const [x, y] = s.split(' '); return [x / 2000, parseFloat(y) / 1000, !y.endsWith('q')]; }), r = [];
+        q.forEach((a, i) => { const b = q[(i + 1) % q.length]; r.push(a); if (!a[2] && !b[2]) r.push([(a[0] + b[0]) / 2, (a[1] + b[1]) / 2, true]); });
+        while (!r[0][2]) r.push(r.shift());
+        const o = []; for (let i = 0; i < r.length; i++) { const a = r[i], b = r[(i + 1) % r.length], d = r[(i + 2) % r.length]; if (!a[2]) continue; const n = b[2] ? Math.max(1, Math.ceil(Math.hypot((b[0] - a[0]) * 6, b[1] - a[1]) * 8)) : 6;
+          for (let j = 0; j < n; j++) { const t = j / n; o.push(b[2] ? f(a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t) : f(...[0, 1].map(k => (1 - t) * (1 - t) * a[k] + 2 * t * (1 - t) * b[k] + t * t * d[k]))); } }
+        return 'M' + o.map(P).join(' L') + ' Z'; }).join(' ');
+      const sil = (f, k, c = '#FFFFFF', q = [50, 34, 14]) => f(k, q[0]) + f(c, q[1]) + f(k, q[2]);
+      const RD = '#7E0820', R = '#C8102E', RL = '#EE4A5E', GR = '#0E5A3C', GD = '#06301F', GL = '#2A8F63', K = '#0A1226', N = '#14213D', NL = '#3B5488', NH = '#8FA5D4', C = '#FFFBEF', Y = '#F2B632', YL = '#FFE58A', ST = '#9FB0CC', STL = '#E3EAF6', STD = '#5B6D90';
+      // everything on the tower bows upward a little, as it does from the seats
+      const bow = (x, y) => [x, y - 20 * (1 - ((x - 250) / 270) ** 2)];
+      const pan = (x0, x1, y0, y1, e = 0) => 'M' + range2(17, i => P(bow(x0 + (x1 - x0) * i / 16, y0))).join(' L') + ' L' + range2(17, i => P(bow(x1 + e - (x1 - x0 + 2 * e) * i / 16, y1))).join(' L') + ' Z';
+      const TOP = pan(38, 462, 26, 118, 10), BANK = pan(-14, 514, 122, 322), BOT = pan(48, 452, 326, 418, -10);
+      const MAST = 'M168,400 H332 L372,530 H128 Z', FOOT = 'M104,516 H396 V546 H104 Z';
+      const all = (c, w) => [TOP, BANK, BOT, MAST, FOOT].map(d => p(d, c, w, c)).join('');
+      const DIG = { 2: ['111', '001', '111', '100', '111'], 0: ['111', '101', '101', '101', '111'] };
+      const lit = (i, j) => { if (j < 1 || j > 5 || i < 1 || i > 15) return false; const n = Math.floor((i - 1) / 4), k = (i - 1) % 4; return k < 3 && DIG['2022'[n]][j - 1][k] === '1'; };
+      const lamp = (i, j) => { const [x, y] = bow(250 + (i - 8) * 30.4, 222 + (j - 3) * 27.2), on = lit(i, j);
+        return on ? dot(x, y, 20, YL, 0, 'none', ' opacity=".34"') : dot(x, y, 10.5, '#22335C', 3, K) + ln(`M${n1(x - 5)},${n1(y - 3)} a6,6 0 0 1 5,-4`, NL, 3); };
+      const glow = (i, j) => { if (!lit(i, j)) return ''; const [x, y] = bow(250 + (i - 8) * 30.4, 222 + (j - 3) * 27.2); return dot(x, y, 13.2, Y, 3, '#7A4A08') + dot(x, y, 10, YL) + dot(x, y, 5.5, '#FFFFFF'); };
+      const grid = f => range(17, i => range(7, j => f(i, j)));
+      const wd = (w, x0, x1, y0, y1) => word(w, (u, v) => bow(x0 + (x1 - x0) * u, y0 + (y1 - y0) * v));
+      const a = wd('WORLD', 82, 418, 41, 105), b = wd('SERIES', 82, 418, 340, 404);
+      const plate = (d, f, l, dk, y, x0, x1) => p(d, f, 11, K) + ln('M' + range2(17, i => P(bow(x0 + (x1 - x0) * i / 16, y))).join(' L'), l, 5);
+      const bolts = (x, y0, y1) => [x, 500 - x].map(v => [y0, y1].map(y => { const q = bow(v, y); return dot(q[0], q[1], 5.5, ST, 3.5, K); }).join('')).join('');
+      const word3 = d => p(d, K, 13, K) + g('translate(0 4)', p(d, K, 10, K)) + p(d, 'url(#ws22c)');
+      const brace = 'M176,400 L346,460 M324,400 L154,460 M156,460 L370,524 M344,460 L130,524 M154,460 H346';
+      return `<defs>${lin('ws22r', [[0, RL], [.45, R], [1, RD]])}${lin('ws22g', [[0, GL], [.45, GR], [1, GD]])}${lin('ws22n', [[0, '#24386A'], [1, K]])}${lin('ws22c', [[0, '#FFFFFF'], [.6, C], [1, '#F3DDA0']])}${lin('ws22s', [[0, STL], [.5, ST], [1, STD]], 'x1="0" y1="0" x2="1" y2="0"')}</defs>` + sil(all, K, C)
+        + p(MAST, N, 10, K) + ln(brace, K, 19) + ln(brace, ST, 9) + ln('M168,400 L128,524 M332,400 L372,524', K, 26) + ln('M168,400 L128,524 M332,400 L372,524', ST, 15) + ln('M164,400 L124,524 M328,400 L368,524', STL, 5)
+        + p(FOOT, 'url(#ws22s)', 10, K) + ln('M116,525 H384', '#FFFFFF', 4)
+        + p(BANK, 'url(#ws22n)', 12, K) + clip('ws22b', BANK, grid(lamp) + grid(glow)) + p(BANK, 'none', 12, K) + p(pan(-6, 506, 130, 314), 'none', 3.5, NH)
+        + plate(TOP, 'url(#ws22r)', RL, RD, 34, 50, 450) + plate(BOT, 'url(#ws22g)', GL, GD, 334, 60, 440) + bolts(58, 48, 100) + bolts(64, 348, 398)
+        + word3(a) + word3(b)
+        + `<rect data-edge="" x="-46" y="-30" width="592" height="608" fill="none"/>`; } };
+
   return out;
 };
 Object.assign(module.exports, { KEEP, wsFile });
