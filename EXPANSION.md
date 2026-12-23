@@ -219,6 +219,8 @@ Generated from `data/expansion-plan.json` by `node expansion.js` (edit the JSON,
 | 1993 | Honolulu Islanders (HNL) | Oceania | Kewalo Basin Park, 30,000: on the Honolulu waterfront between the sampan harbor and Diamond Head; the trade wind blows in from right-center on most evenings and the showers it brings are over before the grounds crew arrives | Hilo Black Sands | Kahului Paniolos | Lihu'e Roosters |
 | 1995 | Guayaquil Astilleros (GYQ) | Northern Cone | Estadio Las Peñas, 36,000: below the painted houses of Las Peñas on the Guayas, where the colonial shipyards stood; the river runs backwards with the tide past right field and rafts of water hyacinth float by both ways | Portoviejo Hat Weavers | Manta Tuna Fleet | Machala Banana Cutters |
 | 1995 | Warsaw Sirens (WRW) | Central Europe | Stadion Praski, 37,000: across the Vistula in Praga, the district that came through the war; the river beach lies past left field and the rebuilt Old Town stands on the far bank | Lodz Filmmakers | Torun Gingerbread Bakers | Lublin Trumpeters |
+| 1996 | Albuquerque Roadrunners (ABQ) | Southwest | Barelas Park, 32,000: in the old railroad neighborhood of Barelas, 4,950 feet up, where the ball carries; the Sandia Mountains turn watermelon pink behind left field at sunset | Las Cruces Chile Roasters | Santa Fe Turquoise Traders | Roswell Saucers |
+| 1996 | Ulaanbaatar Khans (ULB) | East Asia | Tuul Park, 30,000: on the south bank of the Tuul under the forests of Bogd Khan mountain, in the coldest capital on earth; the April outfield is still brown and hard, and a white felt ger behind center field serves as the clubhouse of the bullpen | Darhan Blacksmiths | Hovd Eagle Hunters | Mörön Reindeer Herders |
 
 ## The 1969 realignment
 

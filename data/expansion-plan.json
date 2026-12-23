@@ -7691,7 +7691,65 @@
      "div": 4,
      "divFrom1969": 4,
      "park": "modern ballpark",
-     "added": "240-club plan"
+     "added": "240-club plan",
+     "abbr": "ABQ",
+     "logo": "albuquerque_roadrunners.png",
+     "colors": [
+      "#0F8C8C",
+      "#C4341D",
+      "#F4E3C3",
+      "#0F8C8C"
+     ],
+     "ootp": {
+      "nation": 206,
+      "cityId": 1405
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Las Cruces",
+       "nick": "Chile Roasters"
+      },
+      {
+       "level": "AA",
+       "city": "Santa Fe",
+       "nick": "Turquoise Traders"
+      },
+      {
+       "level": "A",
+       "city": "Roswell",
+       "nick": "Saucers"
+      }
+     ],
+     "farmAbbr": [
+      "LCR",
+      "SFE",
+      "RSW"
+     ],
+     "firstPark": {
+      "park": "Barelas Park",
+      "capacity": 32000,
+      "lines": [
+       340,
+       378,
+       400,
+       418,
+       398,
+       374,
+       336
+      ],
+      "walls": [
+       8,
+       8,
+       10,
+       10,
+       10,
+       8,
+       8
+      ],
+      "quirk": "in the old railroad neighborhood of Barelas, 4,950 feet up, where the ball carries; the Sandia Mountains turn watermelon pink behind left field at sunset",
+      "rule": "When a balloon drifts over the field during the October fiesta, play stops until its shadow has left the grass."
+     }
     },
     {
      "city": "Ulaanbaatar",
@@ -7703,7 +7761,65 @@
      "park": "modern ballpark",
      "note": "the land of Genghis Khan",
      "added": "swap, December 2026",
-     "replaced": "Gwangju Lights"
+     "replaced": "Gwangju Lights",
+     "abbr": "ULB",
+     "logo": "ulaanbaatar_khans.png",
+     "colors": [
+      "#0F5FA8",
+      "#D9A514",
+      "#B3202A",
+      "#0F5FA8"
+     ],
+     "ootp": {
+      "nation": 126,
+      "cityId": 82140
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Darhan",
+       "nick": "Blacksmiths"
+      },
+      {
+       "level": "AA",
+       "city": "Hovd",
+       "nick": "Eagle Hunters"
+      },
+      {
+       "level": "A",
+       "city": "Mörön",
+       "nick": "Reindeer Herders"
+      }
+     ],
+     "farmAbbr": [
+      "DRK",
+      "HVD",
+      "MRN"
+     ],
+     "firstPark": {
+      "park": "Tuul Park",
+      "capacity": 30000,
+      "lines": [
+       332,
+       368,
+       390,
+       408,
+       388,
+       364,
+       330
+      ],
+      "walls": [
+       10,
+       10,
+       10,
+       10,
+       10,
+       10,
+       10
+      ],
+      "quirk": "on the south bank of the Tuul under the forests of Bogd Khan mountain, in the coldest capital on earth; the April outfield is still brown and hard, and a white felt ger behind center field serves as the clubhouse of the bullpen",
+      "rule": "A ball that rolls under the felt of the bullpen ger is a double, and the fielder must go in by the door."
+     }
     }
    ]
   },
