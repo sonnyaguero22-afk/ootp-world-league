@@ -8837,7 +8837,65 @@
      "park": "modern ballpark",
      "note": "derby with Vancouver",
      "added": "swap, December 2026",
-     "replaced": "San Jose Prunes"
+     "replaced": "San Jose Prunes",
+     "abbr": "VIC",
+     "logo": "victoria_orcas.png",
+     "colors": [
+      "#14202B",
+      "#2F9E9A",
+      "#FFFFFF",
+      "#14202B"
+     ],
+     "ootp": {
+      "nation": 36,
+      "cityId": 85337
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Kelowna",
+       "nick": "Vintners"
+      },
+      {
+       "level": "AA",
+       "city": "Campbell River",
+       "nick": "Tyees"
+      },
+      {
+       "level": "A",
+       "city": "Courtenay",
+       "nick": "Snowbirds"
+      }
+     ],
+     "farmAbbr": [
+      "KLW",
+      "CBR",
+      "CTY"
+     ],
+     "firstPark": {
+      "park": "Ogden Point Park",
+      "capacity": 29000,
+      "lines": [
+       328,
+       360,
+       382,
+       401,
+       380,
+       358,
+       326
+      ],
+      "walls": [
+       8,
+       8,
+       8,
+       8,
+       10,
+       14,
+       14
+      ],
+      "quirk": "beside the long breakwater at Ogden Point, with the Strait of Juan de Fuca and the snow of the Olympic Mountains beyond right field; the ships pass close enough for their crews to follow the score",
+      "rule": "If a ship sounds its horn during the windup, the pitch does not count."
+     }
     },
     {
      "city": "Bangalore",
@@ -8846,7 +8904,65 @@
      "sub": 1,
      "div": 8,
      "divFrom1969": 8,
-     "park": "modern ballpark"
+     "park": "modern ballpark",
+     "abbr": "BLR",
+     "logo": "bangalore_blasters.png",
+     "colors": [
+      "#5A2A82",
+      "#F58A1F",
+      "#FFFFFF",
+      "#5A2A82"
+     ],
+     "ootp": {
+      "nation": 90,
+      "cityId": 6866
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Hubli",
+       "nick": "Handlooms"
+      },
+      {
+       "level": "AA",
+       "city": "Hospet",
+       "nick": "Stone Chariots"
+      },
+      {
+       "level": "A",
+       "city": "Madikeri",
+       "nick": "Coffee Pickers"
+      }
+     ],
+     "farmAbbr": [
+      "HBL",
+      "HPT",
+      "MDK"
+     ],
+     "firstPark": {
+      "park": "Ulsoor Lake Park",
+      "capacity": 39000,
+      "lines": [
+       335,
+       370,
+       394,
+       412,
+       392,
+       368,
+       333
+      ],
+      "walls": [
+       9,
+       9,
+       9,
+       9,
+       9,
+       9,
+       9
+      ],
+      "quirk": "on the shore of Ulsoor Lake at 3,000 feet, where the air is mild all summer and the ball carries; the rain trees along the street side drop pink flowers on the left field stands in April",
+      "rule": "A ball that lodges in the rain tree over the left field corner is a home run, and it belongs to whoever is sitting underneath when it falls."
+     }
     }
    ]
   },
