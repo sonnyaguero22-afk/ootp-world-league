@@ -6146,5 +6146,35 @@
  "div_southeast_asia_1969.png": [
   "#4A2A6B",
   "#D4AF37"
+ ],
+ "guadalajara_mariachis_2010.png": [
+  "#1E1E9E",
+  "#FFC001",
+  "#FFFFFF"
+ ],
+ "portland_beavers_2010.png": [
+  "#1F4D3A",
+  "#C9495B",
+  "#FFFFFF"
+ ],
+ "veracruz_jarochos_2010.png": [
+  "#C8202F",
+  "#12564D",
+  "#FFFFFF"
+ ],
+ "amarillo_armadillos_2010.png": [
+  "#F2C230",
+  "#6B3A1E",
+  "#FFFFFF"
+ ],
+ "denver_grizzlies_2010.png": [
+  "#23395B",
+  "#C8963E",
+  "#FFFFFF"
+ ],
+ "paramaribo_toucans.png": [
+  "#1D2B24",
+  "#F28C1E",
+  "#FFFFFF"
  ]
 }
