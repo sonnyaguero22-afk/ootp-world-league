@@ -7051,5 +7051,30 @@
   "#C8102E",
   "#0E5A3C",
   "#F0D48A"
+ ],
+ "adelaide_magpies_2027.png": [
+  "#111111",
+  "#1FA6A0"
+ ],
+ "nagoya_shachi_2027.png": [
+  "#1F6F5C",
+  "#D9A520"
+ ],
+ "cordoba_serranos.png": [
+  "#7A4A2B",
+  "#8FC1DE"
+ ],
+ "praia_mornas.png": [
+  "#1D64AE",
+  "#F08A24"
+ ],
+ "chihuahua_revolucionarios_2028.png": [
+  "#4F5A2A",
+  "#B3261E"
+ ],
+ "algiers_fennecs_2028.png": [
+  "#006233",
+  "#FFFFFF",
+  "#D21034"
  ]
 }
