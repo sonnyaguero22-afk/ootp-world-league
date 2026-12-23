@@ -391,6 +391,35 @@ module.exports = ({ SANS }) => {
         + mir(bar('M196,18 V92 M206,396 V424', 13)) + bar('M46,178 C90,196 160,198 250,198 S410,196 454,178') + bar('M60,284 C100,298 170,298 250,298 S400,298 440,284') + mir([[46, 178], [60, 284], [196, 18], [206, 424]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="11" fill="${Y}" stroke="${K}" stroke-width="5"/><circle cx="${x - 2}" cy="${y - 3}" r="4" fill="${YH}"/>`).join('')) + bar(HOLE, 18)
         + word(282, 92, 280, 'WORLD') + word(379, 80, 224, 'SERIES')
         + `<g>` + ['k', 'g'].map(q => `<text x="250" y="${q === 'k' ? 546 : 543}" font-family="${FN}" font-size="66" fill="${q === 'k' ? YD : YL}" text-anchor="middle" textLength="156" lengthAdjust="spacingAndGlyphs"${q === 'k' ? h(K, 10) : ''}>2008</text>`).join('') + '</g>'; } };
+  // 2009: a radio announcer's microphone, hung on springs in a ring that carries the name
+  out['ws_2009.png'] = { colors: [N, R, G, S],
+    about: "Before the pictures there was a voice. The 2009 logo is a radio announcer's microphone of the 1920s and 1930s, the kind that hung on springs in the middle of a ring, so that a knock on the stand never reached the listeners. The ring carries the name of the series, half of it in the Americas' red and half in the World's green, and the springs pull on the year from both sides. There is no club on it. Nobody listening on the first night knows how it ends.",
+    svg: () => { const n = v => (+v).toFixed(1), K = '#0A1226', RL = '#E04358', RD = '#8E0C22', GL = '#1F7D53', GD = '#063A25', C = '#FFF8E6', Y = '#E0A93A', YL = '#F9DB86', YH = '#FFF4CC', YD = '#8A5A0E', NL = '#33497A', FN = 'Broadway, Impact, sans-serif', FY = 'Rockwell, Georgia, serif';
+      const p = (d, f, w = 0, s = 'none', e = '') => `<path d="${d}" fill="${f}" stroke="${s}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"${e}/>`, ln = (d, c, w, e = '') => p(d, 'none', w, c, e), h = (c, w) => ` stroke="${c}" stroke-width="${w}" paint-order="stroke" stroke-linejoin="round"`;
+      const X = 250, Z = 230, at = (a, r) => [X + r * Math.cos(a * Math.PI / 180), Z + r * Math.sin(a * Math.PI / 180)], q = a => a.map(n).join(','), ci = (r, f, w = 0, s = 'none', e = '') => `<circle cx="${X}" cy="${Z}" r="${r}" fill="${f}" stroke="${s}" stroke-width="${w}"${e}/>`;
+      const arc = (r, a, b, sw = 1) => `M${q(at(a, r))} A${r},${r} 0 0 ${sw} ${q(at(b, r))}`;
+      const RO = 262, RI = 160, RM = (RO + RI) / 2, BW = RO - RI, EIGHT = [22.5, 67.5, 112.5, 157.5, 202.5, 247.5, 292.5, 337.5];
+      const FOOT = 'M208,486 H292 L300,520 H350 C366,520 374,532 376,546 L382,580 H118 L124,546 C126,532 134,520 150,520 H200 Z';
+      const sil = (c, w) => ci(RO, c, w, c) + p(FOOT, c, w, c);
+      // a coil spring from the ring in to the microphone
+      const spring = a => { let d = ''; for (let i = 0; i <= 9; i++) { const r = 164 - i * 5.6, o = i % 2 ? 3.6 : -3.6; d += (i ? ' L' : 'M') + q(at(a + o * 160 / r, r)); } return ln(d, K, 13) + ln(d, YD, 7) + ln(d, YL, 3.6); };
+      const word = (t, id, w, s) => { const T = (f, e = '', dy = 0) => `<g transform="translate(0 ${dy})"><text font-family="${FN}" font-size="${s}" fill="${f}" text-anchor="middle"${e}><textPath href="#${id}" startOffset="50%" textLength="${w}" lengthAdjust="spacing">${t}</textPath></text></g>`; return T(K, h(K, 13), 4) + T(K, h(K, 11)) + T(C); };
+      const yr = (f, e = '', dy = 0) => `<text x="250" y="${255 + dy}" font-family="${FY}" font-weight="800" font-size="78" fill="${f}" text-anchor="middle" textLength="176" lengthAdjust="spacingAndGlyphs"${e}>2009</text>`;
+      return `<defs><path id="ws09a" d="${arc(184, -180, 0)}"/><path id="ws09b" d="${arc(238, 180, 0, 0)}"/><clipPath id="ws09c"><circle cx="${X}" cy="${Z}" r="98"/></clipPath><radialGradient id="ws09g" cx=".38" cy=".3" r=".8"><stop offset="0" stop-color="${YH}"/><stop offset=".45" stop-color="${YL}"/><stop offset="1" stop-color="${Y}"/></radialGradient><radialGradient id="ws09h" gradientUnits="userSpaceOnUse" cx="250" cy="200" r="190"><stop offset="0" stop-color="${NL}"/><stop offset=".7" stop-color="${N}"/><stop offset="1" stop-color="${K}"/></radialGradient></defs>`
+        + `<rect data-edge="" x="-38" y="-58" width="576" height="666" fill="none"/>` + sil(K, 52) + sil(C, 36) + sil(K, 16)
+        // the stand
+        + p(FOOT, Y, 9, K) + ln('M216,500 H284', YH, 7) + ln('M140,540 C142,534 148,532 154,532 H338', YH, 7) + ln('M126,568 H374', YD, 10)
+        // the ring, half and half
+        + ci(RO, Y, 9, K) + ln(arc(RO - 5, -160, -70), YH, 4)
+        + ln(arc(RM, -180, 0), R, BW - 24) + ln(arc(RM, 0, 180), G, BW - 24) + ln(arc(RO - 19, -174, -6), RL, 9) + ln(arc(RI + 18, -174, -6), RD, 9) + ln(arc(RO - 19, 6, 174), GD, 9) + ln(arc(RI + 18, 6, 174), GL, 9)
+        + ci(RO - 13, 'none', 5, K) + ci(RI + 13, 'none', 5, K) + ci(RI, 'url(#ws09h)', 9, K)
+        + [0, 180].map(a => { const [x, y] = at(a, RM); return p(`M${n(x - 38)},${n(y)} L${n(x)},${n(y - 30)} L${n(x + 38)},${n(y)} L${n(x)},${n(y + 30)} Z`, Y, 7, K) + p(`M${n(x - 24)},${n(y - 1)} L${n(x)},${n(y - 19)} L${n(x + 24)},${n(y - 1)} Z`, YH); }).join('')
+        + word('WORLD', 'ws09a', 410, 74) + word('SERIES', 'ws09b', 470, 72)
+        // the springs and the microphone
+        + EIGHT.map(spring).join('') + EIGHT.map(a => { const [x, y] = at(a, 160); return `<circle cx="${n(x)}" cy="${n(y)}" r="8" fill="${YL}" stroke="${K}" stroke-width="5"/>`; }).join('')
+        + ci(112, YD, 9, K) + ci(107, Y) + ci(98, 'url(#ws09g)', 6, K)
+        + `<g clip-path="url(#ws09c)">` + Array.from({ length: 19 }, (_, j) => Array.from({ length: 19 }, (_, i) => `<circle cx="${n(142 + i * 12 + (j % 2) * 6)}" cy="${n(134 + j * 10.6)}" r="3.6" fill="${YD}"/>`).join('')).join('') + '</g>'
+        + p('M136,192 H364 L352,230 L364,268 H136 L148,230 Z', N, 9, K) + ln('M152,202 H348 M152,258 H348', NL, 5) + yr(K, h(K, 9), 4) + yr(YL); } };
   return out;
 };
 Object.assign(module.exports, { KEEP, wsFile });
