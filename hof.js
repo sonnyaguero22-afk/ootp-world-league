@@ -5,10 +5,10 @@
 // 20+ WAR there, or 12+ with an MVP or Cy Young won there, or a league Hall of Famer's primary club. A player
 // goes in three seasons after his last, or when the league inducts him if that comes first; a hall shows only
 // classes the league has reached.
-// Statues: the club's greatest member (by club WAR) and anyone with 35+ WAR for the club, at the main gate of its
-// park; when the club opens a new park, the plaques and statues move with it (the site's ballpark pages and the
+// Statues: the club's greatest member (by club WAR) and anyone with 70+ WAR for the club, at the main gate of its
+// park (35 until December 2026, when the old clubs had about 23 statues each; now about five); when the club opens a new park, the plaques and statues move with it (the site's ballpark pages and the
 // offseason lists tell that story).
-const CLUB_WAR = 20, AWARD_WAR = 12, MIN_SEASONS = 4, WAIT = 3, STATUE_WAR = 35;
+const CLUB_WAR = 20, AWARD_WAR = 12, MIN_SEASONS = 4, WAIT = 3, STATUE_WAR = 70;
 
 module.exports = function hof(D) {
   const last = Math.max(...Object.keys(D.seasons).map(Number));

@@ -48,6 +48,7 @@ D.marks = Object.fromEntries(Object.entries(JSON.parse(fs.readFileSync(path.join
 // Games: each season's file (results and postseason box scores) is copied for the pages to load when
 // opened; head-to-head records are summed here for the rivalry pages. Key "a-b" with a < b, value [a's wins, b's wins].
 const gDir = path.join(ROOT, 'data', 'games');
+const exhibits = require('./exhibits')(); // what the club halls show besides plaques
 // A partial season (1871: two World Series box scores saved from OOTP's news, no results) goes in D.boxYears only,
 // never in the head-to-head records, streaks, tiebreakers or division share.
 D.routs = []; // the league's most lopsided games, by 20 runs or more: [year, MM-DD, away, home, away runs, home runs]
@@ -56,6 +57,7 @@ fs.mkdirSync(path.join(PUB, 'games'), { recursive: true });
 if (fs.existsSync(gDir)) fs.readdirSync(gDir).filter(f => f.endsWith('.json')).forEach(f => {
   const g = JSON.parse(fs.readFileSync(path.join(gDir, f), 'utf8'));
   fs.copyFileSync(path.join(gDir, f), path.join(PUB, 'games', f));
+  exhibits.collect(g);
   if (g.partial) { D.boxYears.push(g.year); return; }
   const h = D.h2h[g.year] = {};
   g.reg.forEach(([, d, a, b, ra, rb]) => {
@@ -154,6 +156,7 @@ if (fs.existsSync(stDir)) fs.readdirSync(stDir).filter(f => f.endsWith('.json'))
 D.mgrFarm = Object.fromEntries(Object.entries(D.mgrFarm || {}).filter(([c]) => coachIds.has(+c)));
 // Halls of Fame: the league's (OOTP's) and each club's own (hof.js).
 D.hof = require('./hof')(D);
+D.exhibits = exhibits.finish(D, JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'stadium-plan.json'), 'utf8')));
 // Death dates (deaths.js): drawn, site only; a player's shows once the league reaches it.
 D.died = require('./deaths')(D).died;
 // Families (families.js: worked out from the numbers, since OOTP has no relatives; data/family.json adds any by hand):

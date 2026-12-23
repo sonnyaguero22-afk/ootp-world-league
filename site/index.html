@@ -41,6 +41,9 @@ h3{font-size:16px;margin:18px 0 6px}
 .ibhof-st{display:inline-block;font-size:10.5px;background:#5e4422;border-radius:3px;padding:0 4px;margin-left:2px}
 .plaques{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px;margin:10px 0 18px}
 .plaque{background:linear-gradient(160deg,#b08d57,#7a5a2e);color:#fbf3e0;border:3px solid #5e4422;border-radius:6px;padding:12px 14px;box-shadow:inset 0 0 0 2px #d4b27a;font-family:Georgia,serif;font-size:13px}
+.exhs{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin:8px 0 16px}
+.exh{border:1px solid #c8ccd1;border-top:4px solid #7a5a2e;background:#fff;color:#202122;padding:10px 12px;font-size:13px}
+.exh p{margin:6px 0 0;line-height:1.45}
 .plaque a{color:#fff3d6}.plaque p{margin:8px 0;line-height:1.45}
 .pq-top{display:flex;gap:10px;align-items:center}.pq-top img{background:#f6ecd5;border-radius:50%;padding:3px}
 .pq-n{font-size:17px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;text-decoration:none}.pq-c{font-size:11.5px;opacity:.9}
@@ -2813,7 +2816,7 @@ function park(k) {
     + h2('pf', 'Park factors') + table(['', 'All', 'vs. left-handers', 'vs. right-handers'], [tr(['Batting average', [pk.f.avg.toFixed(3)], [pk.f.avgL.toFixed(3)], [pk.f.avgR.toFixed(3)]]), tr(['Home runs', [pk.f.hr.toFixed(3)], [pk.f.hrL.toFixed(3)], [pk.f.hrR.toFixed(3)]]), tr(['Doubles', [pk.f.d.toFixed(3)], '', '']), tr(['Triples', [pk.f.t.toFixed(3)], '', ''])])
     + h2('wx', 'Weather') + table(['', ...MONTHS3], [tr(['Temperature (°F)', ...pk.temp.map(v => [v])]), tr(['Rainy days', ...pk.rain.map(v => [v])])])
     + (rs.length ? h2('at', 'Attendance') + barChart(rs.map(r => [r[0], r[FI.att]]), x => x.toLocaleString(), { title: 'Season attendance', color: '#2a7f62' }) : '')
-    + (t && (HOF.teams[t] || []).length ? h2('mo', 'Monuments') + `<p>${hofGalleryText(t)} See the ${clubHofLink(t)}.</p>` : '')
+    + (t && (HOF.teams[t] || []).length ? h2('mo', 'Monuments') + `<p>${hofGalleryText(t)} See the ${clubHofLink(t)}.${relicText(t)}</p>` : '')
     + (t && parkEras(t).length > 1 ? h2('hi', 'History') + table(['Seasons', 'Ballpark', 'Capacity'], parkEras(t).map(e => tr([`${e.from}–${e.to}`, esc(e.name), [e.cap.toLocaleString()]]))) : '')
     + h2('sa', 'See also') + `<ul><li><a href="#parks">${LG} ballparks</a></li>${t ? `<li>${tLink(t)}</li><li><a href="#money-${t}">${esc(T[t].nick)} finances</a></li>` : ''}</ul>`);
 }
@@ -2914,21 +2917,53 @@ function hofGalleryText(t) {
   let s = `The ${esc(nick(t))} Hall of Fame gallery at ${PARK_OF[t] ? `<a href="#park-${PARK_OF[t]}">${parkName}</a>` : parkName} holds ${l.length === 1 ? 'one plaque' : `${WORDN(l.length)} plaques`}. `;
   if (st.length) s += `${st.length === 1 ? `A statue of ${pLink(st[0].p)} stands` : `Statues of ${list(st.map(e => pLink(e.p)))} stand`} at the main gate${st.length === 1 ? `, unveiled in ${st[0].y}` : `, unveiled in ${list(st.map(e => String(e.y)))}`}. `;
   const moved = st.filter(e => now && at(e.y) && at(e.y).name !== now.name);
-  if (moved.length) s += `${moved.length === 1 ? 'The statue was' : 'They were'} moved from ${esc(at(moved[0].y).name)} when ${parkName} opened in ${now.from}, along with the plaques. `;
+  if (moved.length) s += `${st.length === 1 ? 'The statue was' : moved.length === st.length ? 'They were' : `${list(moved.map(e => pLink(e.p)))} ${moved.length === 1 ? 'was' : 'were'}`} moved from ${esc(at(moved[0].y).name)} when ${parkName} opened in ${now.from}, along with the plaques. `;
   return s.trim();
 }
 function clubHofIndex() {
   const ts = Object.keys(T).sort((a, b) => (HOF.teams[b]?.length || 0) - (HOF.teams[a]?.length || 0) || tName(a).localeCompare(tName(b)));
   const n = sum(Object.values(HOF.teams), l => l.length);
-  page('Club halls of fame', `From the ${LG} encyclopedia`, `<p class="lede">Every ${LG} club keeps its own Hall of Fame, as real clubs do, with a gallery at its ballpark and statues of its greatest players. Membership follows the numbers: ${HOF.rule ? `${HOF.rule.MIN_SEASONS} or more seasons with the club and ${HOF.rule.CLUB_WAR}+ WAR there, ${HOF.rule.AWARD_WAR}+ with a Most Valuable Player or ${esc(awardName('cy'))} won for the club, or a league <a href="#hof">Hall of Famer</a> honored by his primary club. A player goes in ${WORDN(HOF.rule.WAIT)} seasons after his last, or when the league elects him` : ''}. Through ${LAST}, ${plural(Object.keys(HOF.teams).length, 'club')} have honored ${plural(n, 'player')}.</p>`
+  page('Club halls of fame', `From the ${LG} encyclopedia`, `<p class="lede">Every ${LG} club keeps its own Hall of Fame, as real clubs do, with a gallery at its ballpark, pieces of its old parks and famous games, and statues of its very greatest players${HOF.rule ? ` (${HOF.rule.STATUE_WAR}+ WAR for the club, or the most of anyone)` : ''}. Membership follows the numbers: ${HOF.rule ? `${HOF.rule.MIN_SEASONS} or more seasons with the club and ${HOF.rule.CLUB_WAR}+ WAR there, ${HOF.rule.AWARD_WAR}+ with a Most Valuable Player or ${esc(awardName('cy'))} won for the club, or a league <a href="#hof">Hall of Famer</a> honored by his primary club. A player goes in ${WORDN(HOF.rule.WAIT)} seasons after his last, or when the league elects him` : ''}. Through ${LAST}, ${plural(Object.keys(HOF.teams).length, 'club')} have honored ${plural(n, 'player')}.</p>`
     + table(['Club', 'Members', 'First class', 'Greatest member', 'Club WAR'], ts.map(t => { const l = HOF.teams[t] || [], g = l.slice().sort((a, b) => b.war - a.war)[0]; return tr([tLink(t), [l.length ? clubHofLink(t, l.length) : 0], l.length ? l[0].y : '', g ? pLink(g.p) : '', g ? [g.war.toFixed(1)] : '']); })));
 }
+// The hall's exhibits (exhibits.js): the events are from the results, the objects are the encyclopedia's own lore.
+function exhibitsHtml(t) {
+  const X = (D.exhibits || {})[t]; if (!X) return '';
+  const day = g => dateStr(g.y + '-' + g.d), opp = g => g.a === t ? g.b : g.a;
+  const score = g => { const us = g.a === t ? g.ra : g.rb, them = g.a === t ? g.rb : g.ra; return (us > them ? 'a ' + us + '–' + them + ' win over' : us < them ? 'a ' + them + '–' + us + ' loss to' : 'a ' + us + '–' + them + ' tie with') + ' the ' + tLink(opp(g), g.y); };
+  const card = (h, p) => '<div class="exh"><b>' + h + '</b><p>' + p + '</p></div>', grid = l => '<div class="exhs">' + l.join('') + '</div>';
+  let s = '';
+  if (X.titles) s += '<h3>The trophy case</h3><p>' + (X.titles.length === 1 ? 'The ball from the game that won the club its championship' : 'A ball from each game that won the club a championship') + '.</p><ul>' + X.titles.map(x => '<li>' + wsLink(x.y, x.y) + ': ' + (x.g ? score(x.g) + ', ' + day(x.g) + (x.g.wp && P[x.g.wp] ? '; ' + pLink(x.g.wp) + ' was the winning pitcher' : '') : 'over the ' + tLink(x.opp, x.y)) + '</li>').join('') + '</ul>';
+  if (X.parks) s += '<h3>From the old ballparks</h3>' + grid(X.parks.slice().reverse().map(k => card(esc(k.name) + ' <span class="muted">(' + (k.from ? (k.from === k.to ? k.to : k.from + '–' + k.to) : 'until ' + k.to) + ')</span>', cap(k.has.join(' and ')) + ', saved when the club left for ' + esc(k.next) + '.' + (k.g ? ' The last game there was ' + score(k.g) + ' on ' + day(k.g) + '.' : ''))));
+  const G = [];
+  if (X.first) G.push(card('The first win', 'The ball from the first win in club history, ' + score(X.first) + ' on ' + day(X.first) + '.'));
+  (X.feats || []).forEach(f => { const who = list(f.ps.map(p => pLink(p)));
+    G.push(f.k === 'nohit' ? card('A postseason no-hitter', 'The last ball of the no-hitter thrown by ' + who + ' on ' + day(f) + ', ' + score(f) + '.')
+      : f.k === 'so' ? card(f.c + ' strikeouts in a postseason game', 'A ball from the day ' + who + ' struck out ' + f.c + ', ' + day(f) + ', in ' + score(f) + '.')
+      : card(cap(WORDN(f.c)) + ' home runs in a postseason game', 'The bat ' + who + ' used to hit ' + WORDN(f.c) + ' home runs on ' + day(f) + ', in ' + score(f) + '.')); });
+  if (X.long) G.push(card('The longest game', 'The scorecard, with extra columns ruled in by hand, from the ' + X.long.n + '-inning game of ' + day(X.long) + ', ' + score(X.long) + '.'));
+  if (X.rout) G.push(card('The biggest win', 'The lineup card from ' + score(X.rout) + ' on ' + day(X.rout) + '.'));
+  if (X.streak) G.push(card(X.streak.n + ' wins in a row', 'The ball from the last win of the ' + yLink(X.streak.y) + ' club\'s ' + X.streak.n + '-game streak, on ' + day(X.streak) + '.'));
+  if (G.length) s += '<h3>From the games</h3>' + grid(G);
+  const b = X.best || {}, R = [];
+  if (b.hr) R.push(card('Most home runs in a season', 'A bat used by ' + pLink(b.hr.p) + ' in ' + yLink(b.hr.y) + ', when he hit ' + b.hr.v + '.'));
+  if (b.h) R.push(card('Most career hits', 'A bat used by ' + pLink(b.h.p) + ', who had ' + b.h.v.toLocaleString() + ' hits for the club.'));
+  if (b.sb) R.push(card('Most career stolen bases', 'A pair of spikes worn by ' + pLink(b.sb.p) + ', who stole ' + b.sb.v.toLocaleString() + ' for the club.'));
+  if (b.k) R.push(card('Most strikeouts in a season', 'A ball signed by ' + pLink(b.k.p) + ' in ' + yLink(b.k.y) + ', when he struck out ' + b.k.v.toLocaleString() + '.'));
+  if (b.w) R.push(card('Most career wins', 'The glove of ' + pLink(b.w.p) + ', who won ' + b.w.v.toLocaleString() + ' games for the club.'));
+  if (R.length) s += '<h3>The record holders</h3>' + grid(R);
+  if (X.asg) s += '<h3>All-Star Games</h3><p>' + (X.asg.length === 1 ? 'The program' : 'Programs') + ' from the ' + list(X.asg.map(y => asgLink(y))) + ', played at the club\'s ballpark.</p>';
+  return s && h2('ex', 'Exhibits') + '<p class="muted" style="font-size:13px">The games and records are real league history; the objects on show are the encyclopedia\'s own lore.</p>' + s;
+}
+// The old parks with something kept in the hall, for the ballpark page.
+const relicText = t => { const k = (D.exhibits || {})[t]?.parks; return k ? ' The hall keeps pieces of ' + (k.length === 1 ? 'the club\'s old ballpark, ' : 'the club\'s old ballparks: ') + list(k.map(x => esc(x.name))) + '.' : ''; };
 function clubHof(t) {
   if (!T[t]) return notFound(); t = +t;
   const l = HOF.teams[t] || [], st = statues(t), years = [...new Set(l.map(e => e.y))];
   const lede = `The <b>${esc(T[t].city)} ${esc(T[t].nick)} Hall of Fame</b> honors the club's greatest players. ${l.length ? `Through ${LAST} it has ${plural(l.length, 'member')}, the first ${l.filter(e => e.y === l[0].y).length > 1 ? 'class' : 'of them'} inducted in ${l[0].y}. ${hofGalleryText(t)}` : `No player has yet met the mark for the club's hall: ${HOF.rule ? `${HOF.rule.MIN_SEASONS} seasons and ${HOF.rule.CLUB_WAR} WAR with the club` : ''}.`}`;
   const ib = infobox(`${esc(nick(t))} Hall of Fame`, crest(t, 100), [['Club', tLink(t)], ['Members', l.length], l.length && ['First class', l[0].y], st.length && ['Statues', list(st.map(e => pLink(e.p)))], PARK_OF[t] && ['Gallery', parkLink(t)]]);
   page(`${esc(T[t].city)} ${esc(T[t].nick)} Hall of Fame`, `<a href="#clubhof">Club halls of fame</a>`, ib + `<p class="lede">${lede}</p>`
+    + exhibitsHtml(t)
     + (l.length ? h2('mb', 'Members') + table(['Player', 'Pos', 'Inducted', 'With the club', 'Seasons', 'Club WAR', 'League Hall of Fame'], l.map(e => tr([pLink(e.p), POS[P[e.p].pos], e.y, `${e.from}–${e.to}`, [e.seasons], [e.war.toFixed(1)], HOF_OF[e.p] ? hofLink(HOF_OF[e.p].y, HOF_OF[e.p].y) : ''])))
       + years.map(y => h2('c' + y, `Class of ${y}`) + `<div class="plaques">${l.filter(e => e.y === y).map(e => plaque(e.p, t)).join('')}</div>`).join('') : '')
     + h2('sa', 'See also') + `<ul><li>${tLink(t)}</li><li><a href="#clubhof">Club halls of fame</a></li><li><a href="#hof">${LG} Hall of Fame</a></li></ul>`);
