@@ -3725,6 +3725,12 @@
   "#0E5A3C",
   "#F0D48A"
  ],
+ "ws_2002.png": [
+  "#14213D",
+  "#C8102E",
+  "#0E5A3C",
+  "#F0D48A"
+ ],
  "oklahoma_city_comets_1974.png": [
   "#005DAA",
   "#89D1F4"
@@ -5551,6 +5557,24 @@
   "#4A2412",
   "#E3B565",
   "#1A347E"
+ ],
+ "bordeaux_vignerons_2002.png": [
+  "#8A1538",
+  "#C5A253"
+ ],
+ "bogota_libertadores_2002.png": [
+  "#E3A81E",
+  "#22305E"
+ ],
+ "tel_aviv_sabras_2002.png": [
+  "#1F5FA8",
+  "#E8743B",
+  "#FFFFFF",
+  "#FFEA01"
+ ],
+ "abidjan_lagunaires_2002.png": [
+  "#F77F00",
+  "#009E60"
  ],
  "belo_horizonte_mineiros_2002.png": [
   "#C8102E",

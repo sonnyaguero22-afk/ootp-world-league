@@ -178,6 +178,34 @@ module.exports = ({ SANS }) => {
         + p(BALL, R, 12, K) + `<clipPath id="ws01b"><path d="${BALL}"/></clipPath><g clip-path="url(#ws01b)">` + p(PAN, G) + ln(SEAMS, K, 13) + ln(SEAMS, YD, 4) + p(BALL, 'url(#ws01l)') + ln(st, K, 13) + ln(st, Y, 7.5) + ln(st, YH, 2.4) + '<ellipse cx="170" cy="88" rx="58" ry="30" transform="rotate(-36 170 88)" fill="#fff" opacity=".28"/></g>' + p(BALL, 'none', 8, K)
         + `<g clip-path="url(#ws01b)">${tilt(p(strip(HH, HH + 18), K, 0, 'none', ' opacity=".45"'))}</g>` + tilt(p(FRONT, 'url(#ws01c)', 9, K) + p(strip(-HH + 12, HH - 12), 'url(#ws01n)', 4, K) + word(3, 5, K, h(K, 7)) + word(0, 0, W))
         + yr(6, 9, K, h(K, 22)) + yr(0, 0, K, h(K, 22)) + yr(0, 0, YL, h(YL, 9)) + yr(0, 0, 'url(#ws01y)', h(N, 3)); } };
+  // 2002: an October leaf, half turned
+  out['ws_2002.png'] = { colors: [N, R, G, S],
+    about: "October, as a leaf. It has the diamond shape and the twice-toothed edge of a birch leaf, though a birch turns yellow and this one has turned red on one side, for the Americas, and is still green on the other, for the World. The year is on either side of the stem, and it reads the same from both ends, which had last happened in 1991 and will not happen again until 2112. In the league's cities south of the equator it is spring when the series is played, and the leaf is for everybody else. No club or city appears on it.",
+    svg: () => { const n = v => (+v).toFixed(1), K = '#0A1226', W = '#FFFFFF', YH = '#FFF6D2', YL = '#F7D774', Y = '#DDA32E', YD = '#9C6411', RL = '#E8475B', RH = '#FF8E96', RD = '#8A0B20', RX = '#560414', GL = '#2C9A68', GH = '#74CFA2', GD = '#08402B', GX = '#04261A', FN = 'Rockwell Extra Bold, Rockwell, serif';
+      const p = (d, f, w = 0, s = 'none', e = '') => `<path d="${d}" fill="${f}" stroke="${s}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"${e}/>`, ln = (d, c, w, e = '') => p(d, 'none', w, c, e), rng = (k, f) => Array.from({ length: k }, (_, i) => f(i)).join('');
+      const h = (c, w) => ` stroke="${c}" stroke-width="${w}" paint-order="stroke" stroke-linejoin="round"`, clip = (id, d, x) => `<clipPath id="${id}"><path d="${d}"/></clipPath><g clip-path="url(#${id})">${x}</g>`;
+      // the margin of a birch leaf, twice toothed: one side as a curve, then the teeth, every fourth one big
+      const bz = (a, b, c, d, t) => [0, 1].map(i => (1 - t) ** 3 * a[i] + 3 * (1 - t) ** 2 * t * b[i] + 3 * (1 - t) * t * t * c[i] + t ** 3 * d[i]);
+      const side = [...Array.from({ length: 21 }, (_, i) => bz([250, -112], [276, 10], [500, 50], [556, 200], i / 20)), ...Array.from({ length: 13 }, (_, i) => bz([556, 200], [590, 320], [440, 430], [250, 456], (i + 1) / 13))];
+      let H = 'M250,-112';
+      for (let i = 1; i < side.length; i++) { const [x0, y0] = side[i - 1], [x, y] = side[i], m = Math.hypot(x - x0, y - y0), nx = (y - y0) / m, ny = -(x - x0) / m, big = i % 4 === 0 ? 25 : 9; H += i > 32 ? ` L${n(x)},${n(y)}` : ` Q${n((x0 + x) / 2 + nx * big * .75)},${n((y0 + y) / 2 + ny * big * .75)} ${n(x + nx * big - (x - x0) * .1)},${n(y + ny * big - (y - y0) * .1)} L${n(x)},${n(y)}`; }
+      H += ' Z';
+      const mir = s => `<g transform="translate(500 0) scale(-1 1)">${s}</g>`, LEAF = (c, w) => p(H, c, w, c) + mir(p(H, c, w, c));
+      const STEM = 'M241,430 C243,480 240,520 228,564 L262,572 C268,530 266,480 259,430 Z';
+      const yr = (x, t, dx, dy, f, e = '') => `<text x="${x + dx}" y="${552 + dy}" font-family="${FN}" font-size="128" fill="${f}" text-anchor="middle" textLength="186" lengthAdjust="spacingAndGlyphs"${e}>${t}</text>`, Y2 = (dx, dy, f, e) => yr(138, '20', dx, dy, f, e) + yr(368, '02', dx, dy, f, e);
+      const sil = (c, w) => LEAF(c, w) + p(STEM, c, w, c) + Y2(0, 0, c, h(c, w + 8)) + Y2(5, 9, c, h(c, w + 8));
+      const vein = y => `M250,${y} C330,${y - 44} 430,${y - 96} 600,${y - 196}`;
+      // one half of the leaf: the blade folds up from the middle, so each strip between two veins catches the light on its lower side
+      const half = (id, c) => p(H, c[0], 11, K) + clip(id, H, [462, 376, 156, 78, 8].map((y, i) => p(`${vein(y)} V${y - 196 - [60, 170, 60, 56, 60][i]} C430,${y - 96 - [34, 40, 34, 32, 34][i]} 330,${y - 44 - [34, 40, 34, 32, 34][i]} 250,${y - [34, 40, 34, 32, 34][i]} Z`, i % 2 ? c[1] : c[1], 0, 'none', ' opacity=".55"')).join('')
+        + p('M250,-100 H292 C276,100 276,300 290,480 H250 Z', c[3], 0, 'none', ' opacity=".55"') + p('M600,120 V470 H250 C400,420 520,310 560,190 Z', c[3], 0, 'none', ' opacity=".4"')
+        + [424, 368, 300, 150, 74, 6].map(y => ln(vein(y), c[4], 13) + ln(vein(y), Y, 6) + ln(vein(y - 1.5), YL, 2.5)).join('')) + p(H, 'none', 10, K);
+      const word = (t, x, k, y, w) => { const T = (dx, dy, f, e = '') => `<text x="${dx}" y="${dy}" font-family="${FN}" font-size="122" fill="${f}" text-anchor="middle" textLength="${w}" lengthAdjust="spacingAndGlyphs"${e}>${t}</text>`; return `<g transform="matrix(1 ${k} 0 1 ${x} ${y})">${T(4, 9, K, h(K, 20))}${T(0, 0, K, h(K, 20))}${T(0, 5, YL)}${T(0, 0, W)}</g>`; };
+      return `<defs><linearGradient id="ws02g" x1="0" y1="0" x2="0" y2="1"><stop offset=".1" stop-color="${YH}"/><stop offset=".42" stop-color="${YL}"/><stop offset=".55" stop-color="${Y}"/><stop offset=".85" stop-color="${YL}"/></linearGradient></defs>`
+        + '<rect data-edge="" x="-106" y="-140" width="712" height="742" fill="none"/>' + sil(K, 46) + sil(C, 31) + sil(K, 13)
+        + mir(half('ws02a', [R, RL, RH, RX, RX])) + half('ws02b', [G, GL, GH, GX, GX])
+        + ln('M250,-70 V440', K, 22) + p(STEM, Y, 10, K) + ln('M250,-66 V436', Y, 12) + ln('M247,-64 V436 C249,480 247,520 239,556', YH, 4)
+        + word('WORLD', 118, .4, 306, 226) + word('SERIES', 382, -.4, 306, 226)
+        + Y2(5, 9, K, h(K, 22)) + Y2(0, 0, K, h(K, 22)) + Y2(0, 5, YD, h(YD, 3)) + Y2(0, 0, 'url(#ws02g)'); } };
   return out;
 };
 Object.assign(module.exports, { KEEP, wsFile });
