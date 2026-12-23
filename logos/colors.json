@@ -3833,6 +3833,12 @@
   "#0E5A3C",
   "#F0D48A"
  ],
+ "ws_2021.png": [
+  "#14213D",
+  "#C8102E",
+  "#0E5A3C",
+  "#F0D48A"
+ ],
  "oklahoma_city_comets_1974.png": [
   "#005DAA",
   "#89D1F4"
@@ -6522,6 +6528,35 @@
   "#C8102E",
   "#0E5A3C",
   "#F0D48A"
+ ],
+ "santiago_cibaenos_2021.png": [
+  "#0F6B4F",
+  "#F2A33A"
+ ],
+ "denver_grizzlies_2021.png": [
+  "#23395B",
+  "#C8963E",
+  "#FFFFFF"
+ ],
+ "suva_iguanas_2021.png": [
+  "#2E9E44",
+  "#68BFE5",
+  "#FFFFFF"
+ ],
+ "colombo_cobras_2021.png": [
+  "#5E7A1F",
+  "#F2B632",
+  "#FFFFFF"
+ ],
+ "honolulu_islanders_2021.png": [
+  "#C8375F",
+  "#0F5C5A",
+  "#FFFFFF"
+ ],
+ "ulaanbaatar_khans_2021.png": [
+  "#0F5FA8",
+  "#D9A514",
+  "#B3202A"
  ],
  "buenos_aires_gauchos_2021.png": [
   "#791730",
