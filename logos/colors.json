@@ -5358,5 +5358,28 @@
  "valencia_navegantes_1995.png": [
   "#004C6D",
   "#F2B134"
+ ],
+ "guayaquil_astilleros.png": [
+  "#1F9CC9",
+  "#8A4B22",
+  "#FFFFFF"
+ ],
+ "warsaw_sirens.png": [
+  "#9E1B4B",
+  "#D9C27A",
+  "#FFFFFF"
+ ],
+ "allstar_1995.png": [
+  "#A8703A",
+  "#4F7A35",
+  "#2F78B8"
+ ],
+ "tampa_bay_rays_alt_1995.png": [
+  "#092C5C",
+  "#8FBCE6"
+ ],
+ "richmond_flying_squirrels_alt_1995.png": [
+  "#D31245",
+  "#BABCBE"
  ]
 }
