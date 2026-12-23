@@ -245,14 +245,14 @@ read('team_history_financials', r => r.league_id === LEAGUE && teams[r.team_id])
 });
 Object.values(fin).forEach(rs => rs.sort((a, b) => a[0] - b[0]));
 // Ballparks of the SBL clubs: name, capacity, fence distances and wall heights (left-field line to right-field line),
-// park factors, monthly temperature (F) and rainy days, wind.
+// park factors, monthly temperature (F) and rainy days, wind. The two All-Star teams (407, 408) share a club's park: it is the club's.
 const ballparks = {};
 const parkIds = new Set(allTeams.filter(t => teams[t.team_id]).map(t => t.park_id));
 Object.values(parks).filter(r => parkIds.has(r.park_id)).forEach(r => {
   const arr = (k, len) => Array.from({ length: len }, (_, i) => n(r[k + i]));
   ballparks[r.park_id] = { name: r.name, cap: n(r.capacity), turf: n(r.turf), type: n(r.type), dist: arr('distances', 7), wall: arr('wall_heights', 7),
     f: { avg: r3(n(r.avg)), avgL: r3(n(r.avg_l)), avgR: r3(n(r.avg_r)), d: r3(n(r.d)), t: r3(n(r.t)), hr: r3(n(r.hr)), hrL: r3(n(r.hr_l)), hrR: r3(n(r.hr_r)) },
-    temp: arr('temperature', 12), rain: arr('rain', 12), wind: n(r.wind), team: +(allTeams.find(t => t.park_id === r.park_id && teams[t.team_id])?.team_id || 0) };
+    temp: arr('temperature', 12), rain: arr('rain', 12), wind: n(r.wind), team: +(allTeams.find(t => t.park_id === r.park_id && teams[t.team_id] && +t.team_id !== 407 && +t.team_id !== 408)?.team_id || 0) };
 });
 // Salaries: { player: [[year, team, salary], ...] } for everyone with a page; and each one's current contract.
 const salary = {};
