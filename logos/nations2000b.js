@@ -27,63 +27,53 @@ module.exports = () => {
   // A feather from one point to another, half width h, round for the last part r.
   const feather = (x0, y0, x1, y1, h, r = .3) => { const L = Math.hypot(x1 - x0, y1 - y0), ux = (x1 - x0) / L, uy = (y1 - y0) / L, P = (t, s) => `${n1(x0 + ux * L * t - uy * h * s)},${n1(y0 + uy * L * t + ux * h * s)}`; return { d: `M${P(0, -.6)} L${P(1 - r, -1)} Q${P(.98, -.9)} ${P(1, 0)} Q${P(.98, .9)} ${P(1 - r, 1)} L${P(0, .6)} Z`, side: `M${P(0, 0)} L${P(1, 0)} Q${P(.98, .9)} ${P(1 - r, 1)} L${P(0, .6)} Z`, rib: `M${P(.3, 0)} L${P(.9, 0)}` }; };
 
-  // ---------- Czech Republic: the lion round the blue wedge ----------
+  // ---------- Czech Republic: the crowned lion over the blue wedge ----------
   out['wbc_cze_1993.png'] = { colors: ['#D7141A', '#FFFFFF', '#11457E'],
-    about: 'On January 1, 1993 Czechoslovakia became two countries. The Federal Assembly had agreed that neither would go on using the old state\'s symbols, but the Czechs kept the flag all the same, white and red with a blue wedge at the staff. The wedge has come off it here as a pennant, the thing ballclubs play for, and the lion of the arms has all four paws round it. He is the old lion of Bohemia, silver on red, with a golden crown and two tails. The new arms were designed by the herald Jiří Louda. The name is Česko, one word for the Czech Republic. It was made the official short form in 1993, though it was rarely used at first, and plenty of people disliked it, President Václav Havel among them.',
-    svg: () => { const K = '#0A1A36', W = '#FFFFFF', S = '#C3CEE0', Sd = '#93A3BF', R = '#D7141A', Rl = '#F0474A', Rd = '#9A0B14', B = '#11457E', Bl = '#2F74BC', Bd = '#0A2E5A', Y = '#F6B920', Yl = '#FFE07A', Yd = '#B97A08';
-      const X0 = 118, TIP = 668, CY = 262, HH = 262, h = x => HH * (TIP - x) / (TIP - X0);
-      const WEDGE = `M${X0},${CY - HH / 2} L${TIP},${CY} L${X0},${CY + HH / 2} Z`;
-      // The name, drawn on a unit square and squeezed into the wedge.
+    about: 'On January 1, 1993 Czechoslovakia became two countries. The Federal Assembly had agreed that neither would go on using the old state\'s symbols, but the Czechs kept the flag all the same, white and red with a blue wedge at the staff. The wedge points down here, sewn along its edges like a baseball, under the lion of the arms. He is the old lion of Bohemia, silver on red, with a golden crown, and his two tails stand up on either side of him. The new arms were designed by the herald Jiří Louda. The name is Česko, one word for the Czech Republic. It was made the official short form in 1993, though it was rarely used at first, and plenty of people disliked it, President Václav Havel among them.',
+    svg: () => { const K = '#0A1A36', W = '#FFFFFF', S = '#C3CEE0', Sd = '#8495B5', Sx = '#5A6C90', R = '#D7141A', Rl = '#F0474A', Rd = '#9A0B14', B = '#11457E', Bl = '#2F74BC', Bd = '#0A2E5A', Y = '#F6B920', Yl = '#FFE07A', Yd = '#B97A08';
+      const DISC = 'M250,-24 A262,262 0 1 1 249.9,-24 Z', WEDGE = 'M-22,300 H522 L250,604 Z';
+      // The name, drawn on a unit square, every letter the same height.
       const GL = {
-        C: [[[1, .3], [1, .14], [.86, 0], [.14, 0], [0, .14], [0, .86], [.14, 1], [.86, 1], [1, .86], [1, .7], [.66, .7], [.66, .78], [.36, .78], [.36, .22], [.66, .22], [.66, .3]]],
-        v: [[[.12, -.33], [.36, -.33], [.5, -.21], [.64, -.33], [.88, -.33], [.62, -.07], [.38, -.07]]],
-        E: [[[0, 0], [1, 0], [1, .23], [.4, .23], [.4, .385], [.86, .385], [.86, .605], [.4, .605], [.4, .77], [1, .77], [1, 1], [0, 1]]],
-        S: [[[.14, 0], [.86, 0], [1, .13], [1, .32], [.64, .32], [.64, .22], [.36, .22], [.36, .37], [.86, .37], [1, .5], [1, .87], [.86, 1], [.14, 1], [0, .87], [0, .68], [.36, .68], [.36, .78], [.64, .78], [.64, .6], [.14, .6], [0, .47], [0, .13]]],
-        K: [[[0, 0], [.38, 0], [.38, .36], [.62, 0], [1.03, 0], [.69, .47], [1.06, 1], [.64, 1], [.38, .6], [.38, 1], [0, 1]]],
-        O: [[[.14, 0], [.86, 0], [1, .13], [1, .87], [.86, 1], [.14, 1], [0, .87], [0, .13]], [[.38, .22], [.38, .78], [.62, .78], [.62, .22]]] };
-      const spots = [['C', 170, 256], ['v', 170, 256], ['E', 270, 340], ['S', 352, 420], ['K', 432, 495], ['O', 507, 560]];
-      const pt = (x0, x1, u, v) => { const x = x0 + (x1 - x0) * u; return `${n1(x)},${n1(CY + h(x) * .035 + (v - .5) * h(x) * .56)}`; };
-      const word = f => spots.map(([g, a, b], i) => f(GL[g].map(r => 'M' + r.map(([u, v]) => pt(a, b, u, v)).join(' L') + ' Z').join(' '), i)).join('');
-      // The lion's body is a C, open to the right.
-      const BODY = [[290, 52], [10, 40], [-10, 420], [190, 432]], bw = t => 56 - 22 * Math.sin(Math.PI * Math.min(1, t * 1.05)) + 6 * t;
-      const body = band(BODY, bw);
-      const T1 = [[120, 430], [150, 540], [290, 560], [372, 506]], T2 = [[120, 410], [220, 520], [350, 500], [436, 432]], tw = t => 11 + 3 * t;
-      const TUFT = 'M-16,-12 C8,-34 34,-30 44,-50 C52,-28 78,-24 96,-34 C88,-14 96,2 84,16 C66,28 30,30 -16,12 Z';
-      const tail = (c, r) => p(band(c, tw), W, 9, K) + p(band(c, tw, .1, .95), S) + at(c[3][0], c[3][1], p(TUFT, W, 9, K) + p('M-6,8 C24,22 60,20 80,10 C84,2 82,-8 84,-16 C62,2 30,8 -6,8 Z', S) + ln('M8,-4 C28,-8 40,-16 46,-26 M36,4 C54,2 66,-4 76,-12', K, 4), r, .8);
-      const PAW = 'M-40,-24 C-10,-40 26,-38 42,-24 C56,-12 56,8 48,24 C44,32 34,32 30,24 L26,34 C20,42 8,40 6,30 L0,34 C-8,42 -20,38 -20,26 C-34,24 -44,16 -44,2 Z';
-      const paw = (x, y, r, s = 1, m = W) => at(x, y, p('M42,16 L52,42 L28,28 Z M18,28 L22,52 L2,34 Z M-6,28 L-7,50 L-21,28 Z', Y, 7 / s, K) + p(PAW, m, 9 / s, K) + clip('cze93p' + x, PAW, p('M-50,8 C-20,18 20,14 60,0 V50 H-50 Z', m === W ? S : Sd)) + ln('M27,24 L23,8 M3,29 L1,12', K, 5), r, s);
-      const ARM = [[110, 150], [170, 118], [240, 96], [316, 140]], ARM2 = [[230, 90], [290, 130], [340, 140], [420, 180]], LEG = [[184, 430], [262, 470], [276, 410], [318, 372]];
-      const tuft = [.3, .43, .56, .69].map(t => `M${off(cubic(BODY, t - .06), 0, bw(t) - 8)} L${off(cubic(BODY, t + .05), 0, bw(t) + 26)} L${off(cubic(BODY, t + .045), 0, bw(t) - 8)} Z`).join(' ');
-      // A leg and the round of its shoulder or haunch, in one outline.
-      const limb = ([x, y, q], c, w) => dot(x, y, q, W, 9, K) + p(band(c, w), W, 9, K) + dot(x, y, q - 4, W) + p(band(c, w), W) + p(band(c, w, .35, 1), S) + p(`M${x - q + 6},${y + 6} A${q - 6},${q - 6} 0 0 0 ${x + q * .7},${y + q * .62} A${q * 1.2},${q * 1.2} 0 0 1 ${x - q + 6},${y + 6} Z`, S);
-      const FACE = 'M-34,-44 C-10,-66 26,-64 48,-50 L88,-46 C112,-46 126,-30 124,-10 C124,6 112,16 98,15 C82,18 64,12 48,20 L58,48 L84,54 C96,60 94,78 80,84 L62,102 L54,86 C30,84 8,76 -8,58 C-34,36 -48,-14 -34,-44 Z';
-      const lock = (a, L, w, r = 34) => { const t = a * Math.PI / 180, q = (d, s) => `${n1(d * Math.cos(t) - s * Math.sin(t))},${n1(d * Math.sin(t) + s * Math.cos(t))}`; return [`M${q(r, -w)} C${q(L * .6, -w * 1.3)} ${q(L * .85, -w * .3)} ${q(L, w * .9)} C${q(L * .7, w * 1.2)} ${q(L * .5, w)} ${q(r, w)} Z`, `M${q(r, w * .1)} C${q(L * .6, w * .1)} ${q(L * .85, w * .3)} ${q(L, w * .9)} C${q(L * .7, w * 1.2)} ${q(L * .5, w)} ${q(r, w)} Z`]; };
-      const mane = [[84, 92, 16], [106, 100, 17], [128, 118, 19], [150, 158, 22], [172, 166, 22], [194, 152, 20], [216, 128, 18], [238, 112, 16]], mane2 = [[95, 74, 14], [120, 84, 15], [145, 98, 16], [170, 108, 16], [195, 102, 15], [220, 92, 14]];
+        C: [[[1, .34], [1, .16], [.84, 0], [.16, 0], [0, .16], [0, .84], [.16, 1], [.84, 1], [1, .84], [1, .66], [.65, .66], [.65, .76], [.36, .76], [.36, .24], [.65, .24], [.65, .34]]],
+        v: [[[.1, -.4], [.36, -.4], [.5, -.27], [.64, -.4], [.9, -.4], [.63, -.1], [.37, -.1]]],
+        E: [[[0, 0], [1, 0], [1, .24], [.4, .24], [.4, .38], [.88, .38], [.88, .61], [.4, .61], [.4, .76], [1, .76], [1, 1], [0, 1]]],
+        S: [[[.16, 0], [.84, 0], [1, .15], [1, .33], [.65, .33], [.65, .23], [.36, .23], [.36, .37], [.84, .37], [1, .52], [1, .85], [.84, 1], [.16, 1], [0, .85], [0, .67], [.36, .67], [.36, .77], [.64, .77], [.64, .61], [.16, .61], [0, .46], [0, .15]]],
+        K: [[[0, 0], [.38, 0], [.38, .35], [.6, 0], [1.02, 0], [.7, .47], [1.05, 1], [.62, 1], [.38, .61], [.38, 1], [0, 1]]],
+        O: [[[.16, 0], [.84, 0], [1, .16], [1, .84], [.84, 1], [.16, 1], [0, .84], [0, .16]], [[.37, .24], [.37, .76], [.63, .76], [.63, .24]]] };
+      const Y0 = 398, H = 100, spots = [['C', 4, 98], ['v', 4, 98], ['E', 112, 196], ['S', 210, 298], ['K', 312, 400], ['O', 416, 506]].map(([g, a, b]) => [g, a - 5, b - 5]);
+      const word = f => spots.map(([g, a, b], i) => f(GL[g].map(r => 'M' + r.map(([u, v]) => `${n1(a + (b - a) * u)},${n1(Y0 + H * v)}`).join(' L') + ' Z').join(' '), i)).join('');
+      // A lock of the mane by angle, length and half width; its shaded half is the one away from the light.
+      const lock = (a, L, w, r = 40) => { const t = a * Math.PI / 180, k = Math.cos(t) >= 0 ? 1 : -1, q = (d, s) => `${n1(250 + d * Math.cos(t) - k * s * Math.sin(t))},${n1(218 + d * Math.sin(t) + k * s * Math.cos(t))}`; return [`M${q(r, -w)} C${q(L * .7, -w * 1.25)} ${q(L * .88, -w * .5)} ${q(L, w * .7)} C${q(L * .82, w * .9)} ${q(L * .6, w * 1.2)} ${q(r, w)} Z`, `M${q(r, w * .1)} C${q(L * .7, w * .1)} ${q(L * .88, w * .2)} ${q(L, w * .7)} C${q(L * .82, w * .9)} ${q(L * .6, w * 1.2)} ${q(r, w)} Z`]; };
+      const half = [[90, 196, 26], [66, 192, 27], [44, 188, 28], [22, 184, 28], [0, 182, 28], [-22, 178, 27], [-43, 166, 25]];
+      const both = m => m.concat(m.filter(v => v[0] !== 90).map(([a, ...v]) => [180 - a, ...v]));
+      const M1 = both(half), M2 = both([[72, 150, 22], [50, 148, 22], [28, 142, 22], [6, 138, 21], [-15, 134, 20], [-36, 128, 19]]);
+      const locks = (m, c, d) => m.map(v => { const q = lock(...v); return p(q[0], c, 8, K) + p(q[1], d); }).join('');
+      // The two tails, one on each side, standing up against the red.
+      const TAIL = [[120, 330], [-40, 300], [126, 200], [64, 122]], tw = t => 13 - 1 * t, TUFT = 'M-14,16 C-50,10 -62,-18 -50,-42 C-44,-28 -36,-22 -26,-20 C-36,-46 -20,-78 10,-96 C4,-72 12,-58 22,-46 C28,-54 30,-62 28,-74 C54,-46 48,-2 14,16 Z';
+      const tail = p(band(TAIL, tw), W, 9, K) + p(band(TAIL, tw, -1, -.05), S) + at(62, 122, p(TUFT, W, 9, K) + p('M-12,14 C-44,8 -56,-12 -50,-32 C-42,-18 -30,-12 -18,-12 C-10,-4 0,4 12,12 Z', S) + ln('M0,-4 C-8,-28 -8,-46 0,-66 M12,-4 C24,-20 30,-32 32,-46 M-10,0 C-22,-4 -32,-10 -40,-18', K, 4), -10);
+      const tailS = (c, w) => p(band(TAIL, tw), c, w, c) + at(62, 122, p(TUFT, c, w, c), -10);
+      const FACE = 'M0,-92 C48,-92 84,-70 86,-34 C88,-4 74,16 72,42 C70,66 60,82 44,94 C34,114 18,124 0,124 C-18,124 -34,114 -44,94 C-60,82 -70,66 -72,42 C-74,16 -88,-4 -86,-34 C-84,-70 -48,-92 0,-92 Z';
+      const sideL = p('M86,-34 C88,-4 74,16 72,42 C70,66 60,82 44,94 L56,58 C50,40 52,24 60,8 C70,-8 76,-20 70,-40 Z', S) + p('M14,-50 C22,-24 22,-6 30,16 C38,10 46,6 56,8 C44,-6 30,-20 30,-52 Z', S);
+      const ear = p('M56,-60 C62,-96 88,-108 110,-98 C116,-74 104,-48 82,-34 Z', W, 8, K) + p('M70,-60 C76,-82 90,-90 102,-86 C104,-70 96,-54 84,-46 Z', Rd);
+      const eye = p('M18,-14 L62,-32 C62,-10 34,2 18,-14 Z', Y, 5, K) + dot(41, -17, 6.5, K) + p('M8,-20 C26,-28 46,-44 72,-50 L68,-34 C48,-30 32,-18 14,-10 Z', K, 4, K);
+      const MOUTH = 'M-46,50 C-30,64 -12,62 0,52 C12,62 30,64 46,50 C48,76 34,108 0,110 C-34,108 -48,76 -46,50 Z';
+      const pad = p('M0,22 C16,20 44,22 54,38 C58,54 44,66 28,64 C14,64 4,58 0,50 Z', W, 6, K) + dot(26, 42, 3, Sx) + dot(38, 46, 3, Sx) + dot(28, 53, 3, Sx);
+      const head = flip(ear) + ear + p(FACE, W, 9, K) + sideL + flip(sideL) + p('M-10,-86 L0,-40 L10,-86 Z', S)
+        + p(MOUTH, Rd, 7, K) + p('M-24,100 C-24,80 -8,76 0,82 C8,76 24,80 24,100 C10,112 -10,112 -24,100 Z', Rl, 4, K)
+        + p('M-40,56 L-32,86 L-19,61 Z M40,56 L32,86 L19,61 Z M-28,104 L-26,88 L-16,107 Z M28,104 L26,88 L16,107 Z', W, 4, K)
+        + pad + flip(pad) + p('M-28,10 C-12,2 12,2 28,10 C26,28 10,36 0,38 C-10,36 -26,28 -28,10 Z', K, 5, K) + ln('M-14,14 C-6,11 6,11 14,14', Sx, 5) + ln('M0,38 V52', K, 6) + eye + flip(eye);
       const CROWN = 'M-46,0 L-58,-56 L-30,-34 L-22,-74 L0,-40 L22,-74 L30,-34 L58,-56 L46,0 C20,8 -20,8 -46,0 Z';
-      const HX = 330, HY = 26;
-      const DISC = 'M250,24 A234,234 0 1 1 249.9,24 Z';
-      const hair = (m, w) => m.map(v => { const q = lock(...v); return p(q[0], W, w, K) + p(q[1], S); }).join('');
-      const head = () => hair(mane, 9) + hair(mane2, 7)
-        + p(FACE, W, 9, K) + p('M46,16 C64,8 84,16 108,12 C108,30 100,48 90,56 L58,50 Z', Rd, 7, K)
-        + p('M60,47 C62,32 78,28 92,34 C106,38 114,46 114,56 C104,50 98,50 88,54 Z', Rl, 5, K)
-        + p('M84,14 L95,36 L104,12 Z M62,12 L68,25 L75,14 Z M66,51 L71,36 L79,53 Z', W, 4, K)
-        + clip('cze93f', FACE, p('M-50,24 C-20,54 30,70 100,66 V110 H-50 Z M-50,-60 C-24,-30 -26,10 -4,44 L-50,50 Z', S))
-        + p('M84,-48 C112,-50 130,-30 122,-12 C108,-8 92,-18 84,-48 Z', K) + ln('M100,-36 L110,-31', Sd, 5)
-        + p('M28,-30 L66,-20 C58,-4 38,-6 28,-30 Z', Y, 5, K) + dot(51, -17, 5.5, K) + ln('M16,-42 L70,-26', K, 11) + ln('M108,-10 C104,-2 92,2 78,-4 M40,8 C34,16 32,26 36,36 M84,4 L85,4 M74,2 L75,2 M66,-6 L67,-6', K, 5)
-        + p('M-24,-34 C-46,-58 -40,-80 -26,-84 C-6,-78 6,-62 4,-46 Z', W, 8, K) + p('M-20,-42 C-32,-56 -30,-68 -24,-72 C-12,-66 -6,-56 -6,-48 Z', R);
-      const crown = () => p(CROWN, Y, 8, K) + clip('cze93c', CROWN, p('M10,-90 H70 V20 H10 Z', Yd) + p('M-60,-60 L-46,-54 L-34,10 H-60 Z M-24,-76 L-14,-60 L-20,0 H-28 Z', Yl)) + ln('M-46,-10 C-20,-3 20,-3 46,-10', K, 5) + p(CROWN, 'none', 8, K) + dot(-58, -58, 8, Yl, 5, K) + dot(-22, -78, 9, Yl, 5, K) + dot(22, -78, 9, Yl, 5, K) + dot(58, -58, 8, Yl, 5, K) + dot(0, -18, 7, R, 4, K);
-      const sil = (c, w) => p(DISC, c, w, c) + p(WEDGE, c, w + 14, c) + p(body + tuft, c, w, c) + [T1, T2].map((q, i) => p(band(q, tw), c, w, c) + at(q[3][0], q[3][1], p(TUFT, c, w / .8, c), i ? -34 : -20, .8)).join('') + at(HX, HY, mane.map(v => p(lock(...v)[0], c, w, c)).join('') + p(FACE, c, w, c) + at(16, -62, p(CROWN, c, w, c), -6));
-      return box(-38, -150, 762, 722) + sil(K, 46) + sil(W, 32) + sil(K, 16)
-        + p(DISC, R) + clip('cze93d', DISC, p('M480,120 C480,330 380,470 200,500 H520 Z', Rd) + p('M250,40 C330,40 400,80 440,140 L452,128 C410,60 330,20 250,20 Z', Rl))
-        + tail(T1, -20) + tail(T2, -34)
-        + p(band(ARM2, t => 27 - 7 * t), S, 9, K)
-        + p(tuft, W, 9, K) + p(body, W, 9, K) + p(tuft, W) + clip('cze93b', body, p(band(BODY, bw, -1, -.3), S) + ln([.38, .5, .62].map(t => `M${off(cubic(BODY, t - .03), 0, bw(t) * .55)} L${off(cubic(BODY, t + .02), 0, bw(t) * .72)} L${off(cubic(BODY, t + .02), 0, bw(t) * .4)}`).join(' '), Sd, 6))
-        + p(WEDGE, W, 34, K) + p(WEDGE, W, 18, W) + p(WEDGE, B) + clip('cze93w', WEDGE, p(`M100,${CY + 6} L${TIP},${CY} V420 H100 Z`, Bd) + p(`M${X0},${CY - HH / 2} L${TIP},${CY} L${X0},${CY - HH / 2 + 24} Z`, Bl))
-        + word(d => p(d, K, 13, K)) + word(d => `<path d="${d}" fill="${W}" fill-rule="evenodd"/>`) + word((d, i) => `<clipPath id="cze93t${i}"><path d="${d}" clip-rule="evenodd"/></clipPath><g clip-path="url(#cze93t${i})">${p(`M100,${CY + 16} L${TIP},${CY + 1} V420 H100 Z`, S)}</g>`)
-        + paw(430, 182, 14, .74, S)
-        + limb([112, 134, 44], ARM, t => 36 - 8 * t) + paw(322, 146, 12, .92)
-        + limb([172, 420, 62], LEG, t => 46 - 20 * t) + paw(318, 366, -34, .92)
-        + at(HX, HY, head() + at(16, -62, crown(), -6)); } };
+      const crown = p(CROWN, Y, 6, K) + clip('cze93c', CROWN, p('M10,-90 H70 V20 H10 Z', Yd) + p('M-60,-60 L-46,-54 L-34,10 H-60 Z M-24,-76 L-14,-60 L-20,0 H-28 Z', Yl)) + ln('M-46,-12 C-20,-5 20,-5 46,-12', K, 4) + p(CROWN, 'none', 6, K) + [[-58, -58], [-22, -78], [22, -78], [58, -58]].map(([x, y]) => dot(x, y, 8, Yl, 4, K)).join('') + p('M0,-28 L8,-18 L0,-8 L-8,-18 Z', R, 3.5, K);
+      const CR = [250, 136, 1.55];
+      const sil = (c, w) => p(DISC, c, w, c) + p(WEDGE, c, w, c) + tailS(c, w) + mir(tailS(c, w)) + at(CR[0], CR[1], p(CROWN, c, w / CR[2], c) + [[-22, -78], [22, -78]].map(([x, y]) => dot(x, y, 8, c, w / CR[2], c)).join(''), 0, CR[2]) + word(d => p(d, c, w + 8, c));
+      const EDGE = [[168, 522], [190, 546.6], [212, 571.2], [234, 595.8]].map(([x, y]) => [x + 10, y - 9]);
+      return box(-46, -46, 592, 684) + sil(K, 42) + sil(W, 28) + sil(K, 14)
+        + p(DISC, R) + clip('cze93d', DISC, p('M430,20 C520,140 520,300 400,440 H560 V20 Z', Rd) + p('M-10,200 C-4,90 70,10 180,-10 L176,-24 C60,0 -30,80 -30,200 Z', Rl))
+        + tail + mir(tail)
+        + p(WEDGE, B, 9, K) + clip('cze93w', WEDGE, p('M250,300 H540 L250,620 Z', Bd) + p('M-30,300 L-2,300 L250,582 V610 Z', Bl))
+        + locks(M1, Sd, Sx) + locks(M2, W, S) + at(250, 224, head) + at(...CR.slice(0, 2), crown, 0, CR[2])
+        + word(d => p(d, K, 24, K)) + word(d => `<path d="${d}" fill="${W}" fill-rule="evenodd"/>`) + word((d, i) => `<clipPath id="cze93t${i}"><path d="${d}" clip-rule="evenodd"/></clipPath><g clip-path="url(#cze93t${i})">${p('M-20,456 H520 V510 H-20 Z', S)}</g>`)
+        + stitches(EDGE, 4, 5, 9, W, 5, .02, .92) + mir(stitches(EDGE, 4, 5, 9, W, 5, .02, .92)); } };
 
   // ---------- Panama: the harpy eagle shuts the gates ----------
   out['wbc_pan_2000.png'] = { colors: ['#DA121A', '#FFFFFF', '#072357'],
