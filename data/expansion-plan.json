@@ -8692,7 +8692,65 @@
      "park": "modern ballpark",
      "note": "Tierra del Fuego, often called the southernmost city in the world",
      "added": "swap, December 2026",
-     "replaced": "Mendoza Andinos"
+     "replaced": "Mendoza Andinos",
+     "abbr": "USH",
+     "logo": "ushuaia_fueguinos.png",
+     "colors": [
+      "#15465F",
+      "#C8452B",
+      "#FFFFFF",
+      "#15465F"
+     ],
+     "ootp": {
+      "nation": 9,
+      "cityId": 82634
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Comodoro Rivadavia",
+       "nick": "Perforadores"
+      },
+      {
+       "level": "AA",
+       "city": "Punta Arenas",
+       "nick": "Ovejeros"
+      },
+      {
+       "level": "A",
+       "city": "Río Gallegos",
+       "nick": "Pingüinos"
+      }
+     ],
+     "farmAbbr": [
+      "CRV",
+      "PTA",
+      "RGL"
+     ],
+     "firstPark": {
+      "park": "Estadio Canal Beagle",
+      "capacity": 28000,
+      "lines": [
+       325,
+       355,
+       375,
+       398,
+       378,
+       358,
+       328
+      ],
+      "walls": [
+       12,
+       12,
+       10,
+       8,
+       10,
+       12,
+       12
+      ],
+      "quirk": "on the Beagle Channel at the foot of the Martial mountains, with the stands roofed and closed on the west against the wind; in midsummer the sky is still light at ten at night, and in April the lenga forest above left field turns red",
+      "rule": "A fly ball that the wind carries back over the infield is still in play, and the fielder who called for it first keeps it."
+     }
     },
     {
      "city": "Kampala",
@@ -8703,7 +8761,65 @@
      "divFrom1969": 7,
      "park": "modern ballpark",
      "note": "Uganda's Little League pioneers",
-     "added": "240-club plan"
+     "added": "240-club plan",
+     "abbr": "KPL",
+     "logo": "kampala_cranes.png",
+     "colors": [
+      "#2B2320",
+      "#F0B41C",
+      "#FFFFFF",
+      "#2B2320"
+     ],
+     "ootp": {
+      "nation": 203,
+      "cityId": 36759
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Jinja",
+       "nick": "Rapids"
+      },
+      {
+       "level": "AA",
+       "city": "Mbarara",
+       "nick": "Longhorns"
+      },
+      {
+       "level": "A",
+       "city": "Entebbe",
+       "nick": "Colobuses"
+      }
+     ],
+     "farmAbbr": [
+      "JNJ",
+      "MBR",
+      "ENT"
+     ],
+     "firstPark": {
+      "park": "Nsambya Hill Park",
+      "capacity": 33000,
+      "lines": [
+       330,
+       364,
+       386,
+       402,
+       384,
+       360,
+       324
+      ],
+      "walls": [
+       8,
+       8,
+       8,
+       8,
+       8,
+       10,
+       10
+      ],
+      "quirk": "on one of the hills Kampala is built on, with the old city on the others across the valley; marabou storks as tall as a child nest on the light towers and walk the outfield grass before the gates open",
+      "rule": "A marabou stork on the field is part of the field. Play goes around it, and nobody is allowed to chase it."
+     }
     }
    ]
   },
