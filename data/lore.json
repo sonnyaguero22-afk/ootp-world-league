@@ -1173,5 +1173,24 @@
  {"y":1985,"t":621,"c":"crowd","n":1,"i":0,"from":1984,"text":"[T621] said the reporter had missed everyone in line for the toilets."},
  {"y":1985,"t":76,"c":"land","n":0,"i":1,"from":1985,"text":"The parking lots at Estádio Nacional de Beisebol were sold to a company with no telephone. Its address was [s76] own."},
  {"y":1985,"v":1984,"text":"The league closed the Baltimore file with the page still missing. Tokyo's committee said it would keep its own copy open."}
+],
+"1986": [
+ {"y":1986,"r":"Canadian rivalry","p":"34-49","k":"prank","i":4,"x":34,"d":"08-03","text":"For two innings on August 3 the scoreboard at Stade olympique de Montreal spelled the visitors' name wrong. The operator said it was an accident, both times."},
+ {"y":1986,"r":"Lake Erie rivalry","p":"10-40","k":"years","i":2,"x":40,"text":"50 years on from the Tow Truck Afternoon, a plaque was put up. It says who was to blame. A second plaque, across the street, says it was the others."},
+ {"y":1986,"r":"Cascadia rivalry","p":"4-12","k":"sneak","i":2,"x":4,"d":"06-14","text":"Still barred from Athletic Park, [g4] rented every window of the building across the street for the June 14 game and sang from there. [T12] won 6–5."},
+ {"y":1986,"r":"Clásico Nacional","p":"27-44","k":"home","i":4,"x":27,"d":"09-20","text":"The silver trumpet was found on second base on the morning of September 20, 11 years after it was taken. Nobody has claimed the credit."},
+ {"y":1986,"r":"Clásico del Caribe","p":"7-19","k":"clash","i":2,"x":7,"d":"09-25","text":"Seats and bottles went back and forth at Parque del Condado on September 25, and the umpires took the players off for 52 minutes. 61 people were treated. [T19] won 6–2."},
+ {"y":1986,"r":"Clásico venezolano","p":"16-46","k":"ban","i":0,"x":16,"len":3,"text":"After the fighting of September 23, [y1985], the league barred travelling supporters from this fixture for three seasons."},
+ {"y":1986,"r":"Superclásico de las Américas","p":"6-25","k":"umpire","i":5,"x":25,"d":"10-07","text":"[T25] lost 6–5 on October 7 and sent the plate umpire a pair of spectacles. He wore them to the next meeting, and called the first pitch a strike."},
+ {"y":1986,"r":"O Clássico","p":"68-76","k":"mock","i":1,"x":68,"d":"06-30","text":"With the land scandal of [y1985] still fresh, [g68] met [t76] on June 30 with a choir and a specially written verse. [T68] won 5–1."},
+ {"y":1986,"r":"Korean rivalry","p":"69-90","k":"umpire","i":7,"x":90,"d":"04-26","text":"The last out of [s90] 4–3 win on April 26 was argued over for so long that the groundskeepers had put the bases away."},
+ {"y":1986,"r":"Emirates derby","p":"71-82","k":"sneak","i":3,"x":71,"d":"08-03","text":"Travelling supporters were still barred. The marching band at Deira Ground on August 3 was larger than usual, and noticeably worse. It was [g71]."},
+ {"y":1986,"r":"Clássico Rio–São Paulo","p":"25-419","k":"prank","i":1,"x":25,"d":"07-21","text":"[G25] took out an advertisement in a Rio de Janeiro newspaper offering condolences before the July 21 game. [T419] won it, 11–2."},
+ {"y":1986,"r":"Hanshin rivalry","p":"94-442","k":"prank","i":0,"x":94,"d":"07-22","text":"The fire bell rang three times at [s442] hotel the night before the July 22 game. [T442] won 2–1."},
+ {"y":1986,"r":"Mediterranean derby","p":"52-514","k":"ultras","i":6,"x":52,"d":"08-02","text":"[G52] marched to the August 2 game down the middle of the road, 2,000 of them, and [g514] came the other way. Seven people were hurt where they met."},
+ {"y":1986,"t":621,"c":"crowd","n":2,"i":0,"from":1984,"text":"[T621] were fined: they had been paying the visitors' share on one figure and borrowing from the bank on another."},
+ {"y":1986,"t":76,"c":"land","n":1,"i":1,"from":1985,"text":"The papers on [s76] land deal were delivered to the inquiry wet."},
+ {"y":1986,"t":1,"c":"ice","n":0,"i":1,"from":1986,"text":"Visiting hitters said the ball did not carry at Federal City Stadium. One was cut open, and [t1] had frozen it through."},
+ {"y":1986,"v":1988,"text":"The inquiry's report was published with every name crossed out. In one copy, by mistake, they were not. It was bought within the hour."}
 ]
 }
