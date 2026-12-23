@@ -6806,5 +6806,22 @@
  "bogota_libertadores_2022.png": [
   "#E3A81E",
   "#22305E"
+ ],
+ "panama_city_canaleros_2023.png": [
+  "#008253",
+  "#F2B632"
+ ],
+ "oklahoma_city_comets_2023.png": [
+  "#005DAA",
+  "#89D1F4"
+ ],
+ "mexico_city_diablos_rojos_2023.png": [
+  "#9B0101",
+  "#111111",
+  "#FFFFFF"
+ ],
+ "baltimore_orioles_2023.png": [
+  "#DF4601",
+  "#000000"
  ]
 }
