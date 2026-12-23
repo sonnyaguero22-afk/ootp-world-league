@@ -628,6 +628,39 @@ module.exports = ({ SANS }) => {
       return `<defs>${lin('ws16r', [[0, RL], [.35, R], [1, RD]])}${lin('ws16g', [[0, GD], [.6, GR], [1, GL]])}${lin('ws16c', [[0, '#FFFDF4'], [.5, C], [1, CD]])}${lin('ws16y', [[0, '#FFF4CC'], [.5, YL], [1, Y]])}</defs><rect data-edge="" x="-46" y="-36" width="${w + 100}" height="${h * 3 + 52}" fill="none"/>` + all(K, 50) + all(C, 34) + all(K, 14)
         + tk(0, 'ws16r', '#F7A9B2', 'WORLD', C, 376, 0, 18) + tk(1, 'ws16g', '#8CCDB0', 'SERIES', C, 380, 0, 18) + tk(2, 'ws16c', '#B08A3C', '2016', 'url(#ws16y)', 290, 0, 20)
         + perf(1) + perf(2); } };
+  // 2017: the base itself, a canvas bag
+  out['ws_2017.png'] = { colors: ['#14213D', '#C8102E', '#0E5A3C', '#F0D48A'],
+    about: "Everything in the game comes down to getting one more man onto this. The 2017 logo is a base, lettered in the Americas' red and the World's green. Players still call it a bag, because it was one: the early rules asked for canvas bags, painted white and filled with sand or sawdust, and the National League's rules of 1887 made them fifteen inches square. The belts around it are the kind that fastened a base to a spike in the ground. No club appears on it.",
+    svg: () => {
+      const n1 = v => (+v).toFixed(1);
+      const p = (d, fill, w = 0, stroke = 'none', extra = '') => `<path d="${d}" fill="${fill}" stroke="${stroke}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"${extra}/>`;
+      const ln = (d, c, w, extra = '') => p(d, 'none', w, c, extra);
+      const lin = (id, stops, dir = 'x1="0" y1="0" x2="0" y2="1"') => `<linearGradient id="${id}" ${dir}>${stops.map(([o, c]) => `<stop offset="${o}" stop-color="${c}"/>`).join('')}</linearGradient>`;
+      const halo = (c, w) => ` stroke="${c}" stroke-width="${w}" paint-order="stroke" stroke-linejoin="round"`;
+      const R = '#C8102E', RD = '#8E0A20', RL = '#F0566A', GR = '#0E5A3C', GD = '#083A26', GL = '#2F9A6C', K = '#0A1226', N = '#14213D', C = '#FFFBEF', CD = '#E3D3A8', CX = '#B79C62', Y = '#E0A93A', YL = '#F9DB86';
+      // the top is a square of side Z seen from the front left: u runs along the front edge, v from back to front; T is how thick it is
+      const Z = 420, T = 86, U = [.95, -.27], VV = [.36, .64], S = (u, v, z = 0) => [u * U[0] + v * VV[0], u * U[1] + v * VV[1] + z];
+      const q = a => a.map(n1).join(',');
+      // a padded square, its sides bowed out a little
+      const bag = (k = 0, bow = 13) => { const o = [], a = k, b = Z - k, r = 62 - k * .6; const arc = (x, y, t0) => { for (let i = 0; i <= 8; i++) { const t = t0 + i * Math.PI / 16; o.push([x + r * Math.cos(t), y + r * Math.sin(t)]); } }; const side = f => { for (let i = 1; i < 12; i++) o.push(f(i / 12, bow * Math.sin(i / 12 * Math.PI))); }; const l = b - a - 2 * r;
+        arc(a + r, a + r, Math.PI); side((t, h) => [a + r + l * t, a - h]); arc(b - r, a + r, -Math.PI / 2); side((t, h) => [b + h, a + r + l * t]); arc(b - r, b - r, 0); side((t, h) => [b - r - l * t, b + h]); arc(a + r, b - r, Math.PI / 2); side((t, h) => [a - h, b - r - l * t]); return o; };
+      const line = (pts, close = true) => 'M' + pts.map(q).join(' L') + (close ? ' Z' : '');
+      const hull = pts => { pts = pts.slice().sort((a, b) => a[0] - b[0] || a[1] - b[1]); const half = L => { const h = []; for (const x of L) { while (h.length > 1 && (h[h.length - 1][0] - h[h.length - 2][0]) * (x[1] - h[h.length - 2][1]) - (h[h.length - 1][1] - h[h.length - 2][1]) * (x[0] - h[h.length - 2][0]) <= 0) h.pop(); h.push(x); } h.pop(); return h; }; return half(pts).concat(half(pts.reverse())); };
+      const top = bag().map(([u, v]) => S(u, v)), TOP = line(top), DIRT = line(bag(-46, 16).map(([u, v], i) => S(u + 9 * Math.sin(i * .85), v + 9 * Math.cos(i * .7), T + 4))), ALL = line(hull(top.concat(top.map(([x, y]) => [x, y + T]))));
+      const M = `matrix(${U[0]} ${U[1]} ${VV[0]} ${VV[1]} 0 0)`, D = S(0, Z), F = `matrix(${U[0]} ${U[1]} 0 1 ${q(D).replace(',', ' ')})`, L = `matrix(${VV[0]} ${VV[1]} 0 1 0 0)`;
+      const word = (t, y, f, e = '', dx = 0, dy = 0) => `<g transform="translate(${dx} ${dy}) ${M}"><text x="${Z / 2}" y="${y}" font-family="Rockwell" font-weight="900" font-size="192" fill="${f}" text-anchor="middle" textLength="${Z - 54}" lengthAdjust="spacingAndGlyphs"${e}>${t}</text></g>`;
+      const yr = (f, e = '', dy = 0) => `<g transform="${F}"><text x="${Z / 2 + 6}" y="${74 + dy}" font-family="Rockwell" font-weight="900" font-size="90" fill="${f}" text-anchor="middle" textLength="262" lengthAdjust="spacingAndGlyphs"${e}>2017</text></g>`;
+      const big = (t, y, g, d) => word(t, y, K, halo(K, 20), 0, 9) + word(t, y, K, halo(K, 18)) + word(t, y, `url(#${g})`);
+      // two leather straps down the near side
+      const strap = v => `<g transform="${L}">` + p(`M${v},-2 h84 V${T + 6} h-84 Z`, 'url(#ws17l)', 7, K) + ln(`M${v + 14},4 V${T}`, YL, 4, ' stroke-dasharray="8 7"') + ln(`M${v + 70},4 V${T}`, YL, 4, ' stroke-dasharray="8 7"') + '</g>';
+      return `<defs>${lin('ws17r', [[0, RL], [.4, R], [1, RD]])}${lin('ws17g', [[0, GL], [.4, GR], [1, GD]])}${lin('ws17t', [[0, '#FFFFFF'], [.6, C], [1, '#F1E4C2']], 'x1="0" y1="0" x2=".3" y2="1"')}${lin('ws17f', [[0, '#F1E3BC'], [1, '#C9AF74']])}${lin('ws17m', [[0, '#C87C48'], [1, '#97522A']])}${lin('ws17l', [[0, '#A8642C'], [1, '#6B3914']])}${lin('ws17y', [[0, '#33497A'], [1, N]])}<clipPath id="ws17c"><path d="${ALL}"/></clipPath><clipPath id="ws17d"><path d="${TOP}"/></clipPath></defs>`
+        + [[K, 50], [C, 34], [K, 14]].map(([c, w]) => p(ALL, c, w, c) + p(DIRT, c, w, c)).join('') + p(DIRT, 'url(#ws17m)', 9, K) + [[-22, 120], [-30, 210], [-24, 330], [40, 444], [130, 452], [230, 446], [330, 452], [446, 380], [450, 260], [444, 150], [452, 60]].map(([u, v]) => { const [x, y] = S(u, v, T + 4); return `<ellipse cx="${n1(x)}" cy="${n1(y)}" rx="9" ry="5" fill="#E0A06A"/><ellipse cx="${n1(x + 18)}" cy="${n1(y + 3)}" rx="5" ry="3" fill="#7A3D1C"/>`; }).join('')
+        + p(ALL, 'url(#ws17f)', 10, K) + `<g clip-path="url(#ws17c)">` + p(line([[-40, -20], S(12, Z - 12), [...S(12, Z - 12)].map((v, i) => i ? v + T + 40 : v), [-40, 400]]), '#8A6C36', 0, 'none', ' opacity=".42"') + strap(78) + strap(250)
+        + ln(line(bag().map(([u, v]) => S(u, v, T - 14)), true), CX, 4, ' stroke-dasharray="11 8"') + '</g>'
+        + p(TOP, 'url(#ws17t)', 9, K) + `<g clip-path="url(#ws17d)">` + ln(line(bag(16).map(([u, v]) => S(u, v))), N, 5) + ln(line(bag(28).map(([u, v]) => S(u, v))), Y, 4, ' stroke-dasharray="12 9"') + '</g>'
+        + big('WORLD', 196, 'ws17r') + big('SERIES', 366, 'ws17g')
+        + yr(K, halo(K, 20), 5) + yr(K, halo(K, 17)) + yr(YL)
+        + `<rect data-edge="" x="-52" y="-166" width="${n1(S(Z, Z)[0] + 104)}" height="${n1(D[1] + T + 236)}" fill="none"/>`; } };
 
   return out;
 };

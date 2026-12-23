@@ -3815,6 +3815,12 @@
   "#0E5A3C",
   "#F0D48A"
  ],
+ "ws_2017.png": [
+  "#14213D",
+  "#C8102E",
+  "#0E5A3C",
+  "#F0D48A"
+ ],
  "oklahoma_city_comets_1974.png": [
   "#005DAA",
   "#89D1F4"
@@ -6308,6 +6314,38 @@
   "#19A7A0",
   "#FFFFFF"
  ],
+ "lagos_lions_2017.png": [
+  "#233F94",
+  "#D8C18D"
+ ],
+ "glasgow_thistles_2017.png": [
+  "#4B2E83",
+  "#2F7D4A"
+ ],
+ "puebla_pericos_2017.png": [
+  "#0B7A3B",
+  "#F4C20D"
+ ],
+ "daegu_thunder_2017.png": [
+  "#2C2F6B",
+  "#D9E021",
+  "#FFFFFF"
+ ],
+ "hollywood_stars_2017.png": [
+  "#B01E3A",
+  "#E0B23A"
+ ],
+ "jacksonville_suns_2017.png": [
+  "#F7A81B",
+  "#0A5C73",
+  "#FFFFFF"
+ ],
+ "allstar_2017.png": [
+  "#0FA3B1",
+  "#F2545B",
+  "#FFC83D",
+  "#E9BE84"
+ ],
  "classic_1904.png": [
   "#123A5E",
   "#D9A441"
@@ -6487,22 +6525,5 @@
  "div_southeast_asia_1969.png": [
   "#4A2A6B",
   "#D4AF37"
- ],
- "lagos_lions_2017.png": [
-  "#233F94",
-  "#D8C18D"
- ],
- "glasgow_thistles_2017.png": [
-  "#4B2E83",
-  "#2F7D4A"
- ],
- "puebla_pericos_2017.png": [
-  "#0B7A3B",
-  "#F4C20D"
- ],
- "daegu_thunder_2017.png": [
-  "#2C2F6B",
-  "#D9E021",
-  "#FFFFFF"
  ]
 }
