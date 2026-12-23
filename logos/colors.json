@@ -3767,6 +3767,18 @@
   "#0E5A3C",
   "#F0D48A"
  ],
+ "ws_2009.png": [
+  "#14213D",
+  "#C8102E",
+  "#0E5A3C",
+  "#F0D48A"
+ ],
+ "ws_2010.png": [
+  "#14213D",
+  "#C8102E",
+  "#0E5A3C",
+  "#F0D48A"
+ ],
  "oklahoma_city_comets_1974.png": [
   "#005DAA",
   "#89D1F4"
@@ -5846,6 +5858,25 @@
   "#FFD100",
   "#FFFFFF"
  ],
+ "mumbai_monsoon_2008.png": [
+  "#008253",
+  "#E3B23C",
+  "#FFFFFF"
+ ],
+ "dubai_falcons_2008.png": [
+  "#233F94",
+  "#D8C18D",
+  "#FFFFFF"
+ ],
+ "calcutta_royal_bengals_2008.png": [
+  "#E8792A",
+  "#0F4D3A",
+  "#FFFFFF"
+ ],
+ "leopoldville_leopards_2008.png": [
+  "#007A5E",
+  "#F7D618"
+ ],
  "adelaide_magpies_2008.png": [
   "#111111",
   "#1FA6A0"
@@ -5855,6 +5886,56 @@
   "#E0247F",
   "#F7B81C",
   "#1C9DB0"
+ ],
+ "raleigh_oaks_2009.png": [
+  "#1F4D2B",
+  "#C9A227",
+  "#FFFFFF"
+ ],
+ "rochester_lilacs_2009.png": [
+  "#6B3FA0",
+  "#2F7D4A",
+  "#FFFFFF"
+ ],
+ "paris_musketeers_2009.png": [
+  "#13285E",
+  "#C8102E",
+  "#FFFFFF"
+ ],
+ "moscow_cosmonauts_2009.png": [
+  "#F2641E",
+  "#1B1E3C",
+  "#FFFFFF"
+ ],
+ "bangkok_elephants_2009.png": [
+  "#233F94",
+  "#E6E6E6"
+ ],
+ "abu_dhabi_oryx_2009.png": [
+  "#32939C",
+  "#FFC001"
+ ],
+ "dakar_baobabs_2009.png": [
+  "#12813F",
+  "#F2B705"
+ ],
+ "allstar_2009.png": [
+  "#C8324A",
+  "#0F2C4F",
+  "#F4B73B",
+  "#4FB3BF"
+ ],
+ "classic_1996.png": [
+  "#C8202F",
+  "#0F7A45",
+  "#A8622E",
+  "#F3DFB0"
+ ],
+ "allstar_2010.png": [
+  "#1E63B8",
+  "#BFE9F5",
+  "#C3CCD6",
+  "#C8102E"
  ],
  "classic_1904.png": [
   "#123A5E",
@@ -6035,68 +6116,5 @@
  "div_southeast_asia_1969.png": [
   "#4A2A6B",
   "#D4AF37"
- ],
- "mumbai_monsoon_2008.png": [
-  "#008253",
-  "#E3B23C",
-  "#FFFFFF"
- ],
- "dubai_falcons_2008.png": [
-  "#233F94",
-  "#D8C18D",
-  "#FFFFFF"
- ],
- "calcutta_royal_bengals_2008.png": [
-  "#E8792A",
-  "#0F4D3A",
-  "#FFFFFF"
- ],
- "leopoldville_leopards_2008.png": [
-  "#007A5E",
-  "#F7D618"
- ],
- "raleigh_oaks_2009.png": [
-  "#1F4D2B",
-  "#C9A227",
-  "#FFFFFF"
- ],
- "rochester_lilacs_2009.png": [
-  "#6B3FA0",
-  "#2F7D4A",
-  "#FFFFFF"
- ],
- "paris_musketeers_2009.png": [
-  "#13285E",
-  "#C8102E",
-  "#FFFFFF"
- ],
- "moscow_cosmonauts_2009.png": [
-  "#F2641E",
-  "#1B1E3C",
-  "#FFFFFF"
- ],
- "bangkok_elephants_2009.png": [
-  "#233F94",
-  "#E6E6E6"
- ],
- "abu_dhabi_oryx_2009.png": [
-  "#32939C",
-  "#FFC001"
- ],
- "dakar_baobabs_2009.png": [
-  "#12813F",
-  "#F2B705"
- ],
- "allstar_2009.png": [
-  "#C8324A",
-  "#0F2C4F",
-  "#F4B73B",
-  "#4FB3BF"
- ],
- "ws_2009.png": [
-  "#14213D",
-  "#C8102E",
-  "#0E5A3C",
-  "#F0D48A"
  ]
 }

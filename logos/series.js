@@ -420,6 +420,37 @@ module.exports = ({ SANS }) => {
         + ci(112, YD, 9, K) + ci(107, Y) + ci(98, 'url(#ws09g)', 6, K)
         + `<g clip-path="url(#ws09c)">` + Array.from({ length: 19 }, (_, j) => Array.from({ length: 19 }, (_, i) => `<circle cx="${n(142 + i * 12 + (j % 2) * 6)}" cy="${n(134 + j * 10.6)}" r="3.6" fill="${YD}"/>`).join('')).join('') + '</g>'
         + p('M136,192 H364 L352,230 L364,268 H136 L148,230 Z', N, 9, K) + ln('M152,202 H348 M152,258 H348', NL, 5) + yr(K, h(K, 9), 4) + yr(YL); } };
+  // 2010: a bag of ballpark peanuts, with the first shell cracked open
+  out['ws_2010.png'] = { colors: [N, R, G, S],
+    about: "Somebody in the next section holds up two fingers, and the vendor throws. The 2010 logo is a bag of ballpark peanuts, striped in the Americas' red on one side and the World's green on the other, and the shell on top has been cracked open to show the two nuts inside, one of each color. The peanut has company in the songbook. Jack Norworth's words for Take Me Out to the Ball Game asked for some in 1908, together with Cracker Jack, and fans have sung for them ever since. No club appears on it.",
+    svg: () => { const n = v => (+v).toFixed(1), K = '#0A1226', RL = '#E04358', RD = '#8E0C22', GL = '#1F7D53', GD = '#063A25', C = '#FFF8E6', CD = '#E2CFA0', Y = '#E0A93A', YL = '#F9DB86', YD = '#8A5A0E', T = '#D79C55', TL = '#F0C684', TH = '#FFE7B8', TD = '#A2652A', TX = '#6E3F16', FN = 'Cooper Black, Georgia, serif';
+      const p = (d, f, w = 0, s = 'none', e = '') => `<path d="${d}" fill="${f}" stroke="${s}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"${e}/>`, ln = (d, c, w, e = '') => p(d, 'none', w, c, e), h = (c, w) => ` stroke="${c}" stroke-width="${w}" paint-order="stroke" stroke-linejoin="round"`;
+      const BAG = 'M96,196 L122,180 L148,200 L174,182 L200,202 L226,184 L250,203 L274,184 L300,202 L326,182 L352,200 L378,180 L404,196 L398,330 L410,560 Q412,584 388,586 Q250,598 112,586 Q88,584 90,560 L102,330 Z';
+      // a peanut in its shell, lying along x
+      const NUT = 'M-82,2 C-86,-30 -62,-46 -34,-42 C-14,-40 -6,-32 8,-32 C22,-34 32,-44 52,-42 C80,-38 92,-14 86,10 C80,36 54,46 32,40 C18,36 8,30 -6,32 C-22,36 -34,44 -52,38 C-70,32 -80,20 -82,2 Z';
+      const PN = [[132, 156, .96, 58], [368, 156, .96, 122], [196, 176, .9, 20], [306, 176, .9, -24], [178, 96, .98, -38], [322, 96, .98, 218]];
+      const FL = [[60, 566, .8, -24], [440, 566, .8, 204]];
+      const at = ([x, y, s, r], ...z) => `<g transform="translate(${x} ${y}) rotate(${r}) scale(${s})">${z.join('')}</g>`;
+      const nut = (q, i) => at(q, p(NUT, T, 9.5, K), `<clipPath id="ws10n${i}"><path d="${NUT}"/></clipPath><g clip-path="url(#ws10n${i})">` + ln('M-78,-8 C-70,-34 -40,-38 -6,-22 C20,-34 60,-40 82,-10', TL, 13) + ln('M-74,20 C-50,40 -20,28 0,24 C30,34 66,36 86,12', TD, 13) + [-22, -6, 10].map(o => ln(`M-76,${o + 2} C-50,${o - 12} -28,${o - 6} 0,${o * .7} C28,${o - 8} 56,${o - 10} 84,${o}`, TD, 4.5, ' stroke-dasharray="11 9"')).join('') + ln('M-58,-28 V26 M-32,-30 V28 M30,-28 V26 M56,-28 V26', TD, 4, ' stroke-dasharray="7 10"') + '</g>' + ln('M-60,-28 C-48,-34 -36,-32 -28,-30', TH, 7) + p(NUT, 'none', 7, K));
+      // the open one, upright, its near half gone
+      const OPEN = 'M250,-86 C294,-90 322,-60 318,-20 C316,6 304,18 304,36 C304,54 318,66 320,94 C322,134 292,160 250,160 C208,160 178,134 180,94 C182,66 196,54 196,36 C196,18 184,6 182,-20 C178,-60 206,-90 250,-86 Z';
+      const INN = 'M250,-68 C284,-70 302,-48 300,-18 C298,4 286,16 286,36 C286,56 300,68 302,94 C304,124 282,142 250,142 C218,142 196,124 198,94 C200,68 214,56 214,36 C214,16 202,4 200,-18 C198,-48 216,-70 250,-68 Z';
+      const TILT = 'rotate(-76 250 40) translate(0 0)', KT = z => `<g transform="translate(0 6) ${TILT}">${z}</g>`;
+      const kern = (y, m, l, d, hi) => `<ellipse cx="250" cy="${y}" rx="36" ry="45" fill="${m}" stroke="${K}" stroke-width="8"/>` + ln(`M221,${y + 14} C228,${y + 34} 268,${y + 38} 280,${y + 8}`, d, 9) + ln(`M224,${y - 6} C226,${y - 24} 238,${y - 31} 252,${y - 30}`, hi, 8) + ln(`M250,${y - 14} C257,${y} 257,${y + 12} 251,${y + 24}`, d, 5) + ln(`M264,${y - 20} C272,${y - 12} 274,${y - 4} 274,${y + 2}`, l, 6);
+      const sil = (c, w) => p(BAG, c, w, c) + KT(p(OPEN, c, w, c)) + [...PN, ...FL].map(q => at(q, p(NUT, c, w / q[2], c))).join('') + words(c, h(c, w + 4)) + words(c, h(c, w), 8);
+      const arc = (t, id, w, s, f, e = '', dy = 0) => `<g transform="translate(0 ${dy})"><text font-family="${FN}" font-size="${s}" fill="${f}" text-anchor="middle"${e}><textPath href="#${id}" startOffset="50%" textLength="${w}" lengthAdjust="spacingAndGlyphs">${t}</textPath></text></g>`;
+      const words = (f, e = '', dy = 0, g = f) => arc('WORLD', 'ws10a', 430, 128, f, e, dy) + arc('SERIES', 'ws10b', 430, 122, g, e, dy);
+      const yr = (f, e = '', dy = 0) => `<text x="250" y="${572 + dy}" font-family="${FN}" font-size="82" fill="${f}" text-anchor="middle" textLength="196" lengthAdjust="spacingAndGlyphs"${e}>2010</text>`;
+      const stripe = i => { const x = 90 + i * 32, m = x + 16 < 250; return i % 2 ? '' : p(`M${x},160 H${x + 32} V600 H${x} Z`, m ? R : G) + ln(`M${x + 5},160 V600`, m ? RL : GL, 6) + ln(`M${x + 28},160 V600`, m ? RD : GD, 6); };
+      return `<defs><path id="ws10a" d="M10,352 Q250,292 490,352"/><path id="ws10b" d="M10,440 Q250,496 490,440"/><clipPath id="ws10c"><path d="${BAG}"/></clipPath><linearGradient id="ws10y" x1="0" y1="0" x2="0" y2="1"><stop offset=".2" stop-color="#FFF4CC"/><stop offset=".6" stop-color="${YL}"/><stop offset="1" stop-color="${Y}"/></linearGradient></defs>`
+        + `<rect data-edge="" x="-52" y="-92" width="604" height="724" fill="none"/>` + sil(K, 50) + sil(C, 34) + sil(K, 14)
+        + PN.slice(4).concat([[250, 158, 1, 4]]).map((q, i) => nut(q, i + 20)).join('') + KT(p(OPEN, T, 9, K) + ln('M206,-52 C190,-34 190,-8 200,12 M204,62 C190,82 186,106 196,126', TH, 7) + ln('M296,-54 C312,-34 310,-8 300,12 M298,62 C312,84 314,108 304,126', TD, 7) + p(INN, TX, 6, K) + ln('M214,-44 C204,-24 212,4 222,20 M218,56 C206,76 206,104 214,118', TD, 6) + kern(-20, R, RL, RD, '#F9A3AC') + kern(88, G, GL, GD, '#83CFA8'))
+        + PN.slice(0, 4).map((q, i) => nut(q, i + 2)).join('')
+        // the bag: striped paper, pinked along the top, creased where the hands have been
+        + p(BAG, C, 9, K) + `<g clip-path="url(#ws10c)">` + Array.from({ length: 11 }, (_, i) => stripe(i)).join('') + p('M90,170 H410 V222 L404,226 Q250,240 96,226 Z', K, 0, 'none', ' opacity=".16"') + ln('M112,250 L134,300 M388,250 L364,310 M104,520 L130,480 M396,520 L372,470', K, 5, ' opacity=".35"') + p('M380,170 H420 V600 H392 C400,450 384,330 380,170 Z', K, 0, 'none', ' opacity=".22"') + '</g>' + p(BAG, 'none', 8, K)
+        + FL.map((q, i) => nut(q, i + 6)).join('')
+        + words(K, h(K, 26), 8) + words(K, h(K, 24)) + arc('WORLD', 'ws10a', 430, 128, RD, h(RD, 3), 5) + arc('SERIES', 'ws10b', 430, 122, GD, h(GD, 3), 5) + words(C)
+        + yr(K, h(K, 26), 5) + yr(K, h(K, 24)) + yr(YD, '', 4) + yr('url(#ws10y)'); } };
   return out;
 };
 Object.assign(module.exports, { KEEP, wsFile });
