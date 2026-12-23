@@ -143,6 +143,41 @@ module.exports = ({ SANS }) => {
         + rng(4, wheel)
         + tx(250, 72, 72, N, 'WORLD', 290, FN) + tx(250, 440, 70, N, 'SERIES', 230, FN)
         + p('M250,460 L292,500 L250,540 L208,500 Z', 'url(#ws00g)', 7, K) + p('M250,476 L225,500 L250,524 Z', R) + p('M250,476 L275,500 L250,524 Z', G) + p('M250,476 L225,500 H250 Z', RL) + p('M250,476 L275,500 H250 Z', GL); } };
+  // 2001: a ball whose two pieces of leather are the two sub-leagues
+  out['ws_2001.png'] = { colors: [N, R, G, S],
+    about: 'A baseball\'s cover is two pieces of leather of the same shape, like a wide figure eight, and neither one is a ball until it is sewn to the other. That is the league in October. One piece is dyed red for the Americas, the other green for the World, and the thread that holds them together is gold. The chrome band around the ball belongs to its year, when it seemed that every company with something to sell had put a ring around its name. No club or city appears on it.',
+    svg: () => { const SEAM = [90, 80, 24], n = v => (+v).toFixed(1), K = '#0A1226', W = '#FFFFFF', YH = '#FFF6D2', YL = '#F7D774', Y = '#DDA32E', YD = '#9C6411', NM = '#24407A', SM = '#A9B8CC', SD = '#5C6E8A', FN = 'Franklin Gothic Heavy, Arial Black, DejaVu Sans, sans-serif';
+      const p = (d, f, w = 0, s = 'none', e = '') => `<path d="${d}" fill="${f}" stroke="${s}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"${e}/>`, ln = (d, c, w, e = '') => p(d, 'none', w, c, e);
+      const cx = 250, cy = 222, BR = 206, rad = Math.PI / 180;
+      // the seam of a baseball, turned to face us, and its two sides
+      const a = .72, b = .28, c = 2 * Math.sqrt(a * b), rot = ([x, y, z]) => { const [A, B, D] = SEAM.map(v => v * rad); let t = [x * Math.cos(A) - y * Math.sin(A), x * Math.sin(A) + y * Math.cos(A), z]; t = [t[0], t[1] * Math.cos(B) - t[2] * Math.sin(B), t[1] * Math.sin(B) + t[2] * Math.cos(B)]; return [t[0] * Math.cos(D) - t[1] * Math.sin(D), t[0] * Math.sin(D) + t[1] * Math.cos(D), t[2]]; };
+      const NP = 1440, pts = Array.from({ length: NP }, (_, i) => { const t = i / NP * 2 * Math.PI; return rot([a * Math.cos(t) + b * Math.cos(3 * t), a * Math.sin(t) - b * Math.sin(3 * t), c * Math.sin(2 * t)]); });
+      const at = q => [cx + BR * q[0], cy + BR * q[1]], s0 = pts.findIndex((q, i) => q[2] >= 0 && pts[(i + NP - 1) % NP][2] < 0), arcs = [];
+      for (let k = 0, on = false; k < NP; k++) { const q = pts[(s0 + k) % NP]; if (q[2] >= 0) { if (!on) arcs.push([]); on = true; arcs[arcs.length - 1].push(q); } else on = false; }
+      const lim = q => Math.atan2(q[1], q[0]), edge = (q, r) => { const u = lim(q); let v = lim(r); while (v - u > Math.PI) v -= 2 * Math.PI; while (u - v > Math.PI) v += 2 * Math.PI; return Array.from({ length: 21 }, (_, i) => { const t = u + (v - u) * i / 20; return [cx + BR * Math.cos(t), cy + BR * Math.sin(t)]; }); };
+      const last = q => q[q.length - 1], path = q => q.map(v => v.map(n).join(',')).join(' L');
+      const PAN = 'M' + path(arcs.flatMap((r, i) => [...r.map(at), ...edge(last(r), arcs[(i + 1) % arcs.length][0])])) + ' Z', SEAMS = arcs.map(r => 'M' + path(r.map(at))).join(' ');
+      // stitches: a V across the seam every few degrees, foreshortened with the ball
+      let st = '', run = 0;
+      for (let i = 0; i < NP; i++) { const q = pts[i], r = pts[(i + 1) % NP]; run += Math.hypot(q[0] - r[0], q[1] - r[1], q[2] - r[2]); if (run < .098) continue; run = 0; if (q[2] < .06) continue;
+        let T = [0, 1, 2].map(j => r[j] - q[j]); const m = Math.hypot(...T); T = T.map(v => v / m);
+        const X = [q[1] * T[2] - q[2] * T[1], q[2] * T[0] - q[0] * T[2], q[0] * T[1] - q[1] * T[0]], off = (u, v) => at([0, 1, 2].map(j => q[j] + X[j] * u + T[j] * v)).map(n).join(',');
+        st += `M${off(-.082, -.042)} L${off(0, .022)} L${off(.082, -.042)} `; }
+      const BALL = `M${cx - BR},${cy} a${BR},${BR} 0 1 0 ${2 * BR},0 a${BR},${BR} 0 1 0 ${-2 * BR},0 Z`;
+      // the band, a hoop seen from a little above
+      const RX = 304, RY = 74, HH = 48, by = 258, E = (t, dy) => [cx + RX * Math.sin(t * rad), by + RY * Math.cos(t * rad) + dy], arc = (f, t, dy) => Array.from({ length: 61 }, (_, i) => E(f + (t - f) * i / 60, dy));
+      const strip = (u, v) => 'M' + path([...arc(-90, 90, u), ...arc(90, -90, v)]) + ' Z', back = h => 'M' + path([...arc(90, 270, -h), ...arc(270, 90, h)]) + ' Z', FRONT = strip(-HH, HH), BACK = back(HH);
+      const wd = { W: 1.36, I: .52, ' ': .5, O: 1.06, R: 1.02, L: .84, D: 1.02, S: .95, E: .86 }, str = 'WORLD SERIES', tot = [...str].reduce((s, q) => s + wd[q], 0), SP = 134;
+      const word = (dx, dy, f, e = '') => { let u = 0; return [...str].map(q => { const w = wd[q] / tot * SP, t = -SP / 2 + u + w / 2; u += w; if (q === ' ') return ''; const [x, y] = E(t, 0), pw = w * rad * RX * .93; return `<g transform="translate(${n(x + dx)} ${n(y + dy)}) matrix(${Math.cos(t * rad).toFixed(3)} ${(-RY / RX * Math.sin(t * rad)).toFixed(3)} 0 1 0 0)"><text x="0" y="25" font-family="${FN}" font-size="74" fill="${f}" text-anchor="middle" textLength="${n(pw)}" lengthAdjust="spacingAndGlyphs"${e}>${q}</text></g>`; }).join(''); };
+      const yr = (dx, dy, f, e = '') => `<text x="${250 + dx}" y="${512 + dy}" font-family="${FN}" font-size="158" fill="${f}" text-anchor="middle" textLength="330" lengthAdjust="spacingAndGlyphs"${e}>2001</text>`, h = (c, w) => ` stroke="${c}" stroke-width="${w}" paint-order="stroke" stroke-linejoin="round"`;
+      const tilt = x => `<g transform="rotate(-9 ${cx} ${by})">${x}</g>`, sil = (c, w) => p(BALL, c, w, c) + tilt(p(FRONT, c, w, c) + p(BACK, c, w, c)) + yr(0, 0, c, h(c, w + 12)) + yr(6, 9, c, h(c, w + 12));
+      const lg = (id, y2, s) => `<linearGradient id="${id}" x1="0" y1="0" x2="${y2 ? 0 : 1}" y2="${y2}">${s.map(([o, c]) => `<stop offset="${o}" stop-color="${c}"/>`).join('')}</linearGradient>`;
+      return `<defs><radialGradient id="ws01l" cx=".34" cy=".26" r=".8"><stop offset="0" stop-color="#fff" stop-opacity=".5"/><stop offset=".3" stop-color="#fff" stop-opacity=".08"/><stop offset=".62" stop-color="${K}" stop-opacity="0"/><stop offset="1" stop-color="${K}" stop-opacity=".62"/></radialGradient>${lg('ws01c', 0, [[0, SD], [.22, W], [.45, SM], [.62, W], [1, SD]])}${lg('ws01n', 0, [[0, K], [.35, NM], [.6, N], [1, K]])}${lg('ws01y', 1, [[0, W], [.46, SM], [.5, SD], [.56, SM], [.9, W]])}</defs>`
+        + '<rect data-edge="" x="-86" y="-14" width="672" height="570" fill="none"/>' + sil(K, 46) + sil(C, 31) + sil(K, 13)
+        + tilt(p(BACK, SD, 8, K) + p(back(HH - 11), K))
+        + p(BALL, R, 12, K) + `<clipPath id="ws01b"><path d="${BALL}"/></clipPath><g clip-path="url(#ws01b)">` + p(PAN, G) + ln(SEAMS, K, 13) + ln(SEAMS, YD, 4) + p(BALL, 'url(#ws01l)') + ln(st, K, 13) + ln(st, Y, 7.5) + ln(st, YH, 2.4) + '<ellipse cx="170" cy="88" rx="58" ry="30" transform="rotate(-36 170 88)" fill="#fff" opacity=".28"/></g>' + p(BALL, 'none', 8, K)
+        + `<g clip-path="url(#ws01b)">${tilt(p(strip(HH, HH + 18), K, 0, 'none', ' opacity=".45"'))}</g>` + tilt(p(FRONT, 'url(#ws01c)', 9, K) + p(strip(-HH + 12, HH - 12), 'url(#ws01n)', 4, K) + word(3, 5, K, h(K, 7)) + word(0, 0, W))
+        + yr(6, 9, K, h(K, 22)) + yr(0, 0, K, h(K, 22)) + yr(0, 0, YL, h(YL, 9)) + yr(0, 0, 'url(#ws01y)', h(N, 3)); } };
   return out;
 };
 Object.assign(module.exports, { KEEP, wsFile });

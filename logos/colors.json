@@ -3719,6 +3719,12 @@
   "#0E5A3C",
   "#F0D48A"
  ],
+ "ws_2001.png": [
+  "#14213D",
+  "#C8102E",
+  "#0E5A3C",
+  "#F0D48A"
+ ],
  "oklahoma_city_comets_1974.png": [
   "#005DAA",
   "#89D1F4"
@@ -5496,6 +5502,22 @@
   "#F6B92E",
   "#A9683A",
   "#22305E"
+ ],
+ "san_pedro_de_macoris_estrellas.png": [
+  "#0F6B3F",
+  "#F6C445",
+  "#FFF6E0"
+ ],
+ "brussels_atoms.png": [
+  "#5F7F93",
+  "#E2472F",
+  "#FFFFFF"
+ ],
+ "allstar_2001.png": [
+  "#0C7C86",
+  "#8A2A1C",
+  "#EDB07A",
+  "#E9B93C"
  ],
  "austin_bats_2001.png": [
   "#4B2E83",
