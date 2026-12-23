@@ -1,5 +1,5 @@
-// Three more national crests for the 1988 World Baseball Classic (CLASSIC.md, data/classic-crests.json): Switzerland, Singapore
-// and Kenya, each the crest of a baseball team built on its country's own emblem. `data-edge` marks the outline the renderer trims to.
+// Four more national crests for the 1988 World Baseball Classic (CLASSIC.md, data/classic-crests.json): Switzerland, Singapore,
+// Kenya and Ghana, each the crest of a baseball team built on its country's own emblem. `data-edge` marks the outline the renderer trims to.
 module.exports = ({ star }) => {
   const out = {};
   const n1 = v => (+v).toFixed(1);
@@ -115,5 +115,33 @@ module.exports = ({ star }) => {
         // the claw on the bat
         + ln('M46,236 L78,232 M50,254 L82,250', K, 18) + ln('M46,236 L78,232 M50,254 L82,250', Y, 9)
         + nm(K, 30) + nm(R, 12, 6) + nm(K, 10) + nm(W, 0); } };
+
+  // ---------- Ghana: the black star and the state swords ----------
+  out['wbc_gha_1988.png'] = { colors: ['#CE1126', '#FCD116', '#006B3F', '#111111'],
+    about: 'The black star of Ghana\'s flag, which stands for the freedom of Africa, with two state swords crossed behind it. The Akan call such a sword akofena. It has a broad iron blade and a grip between two round knobs, often covered in gold leaf, and it was once a weapon and is now carried in ceremony. Crossed, the swords are an adinkra sign of courage and rightful authority, and the country\'s arms cross one with the staff of a chief\'s spokesman. Here the golden knobs are stitched like baseballs. Theodosia Okoh\'s flag of 1957 is still flown in 1988: it gave way to one with a white band in 1964 and came back in 1966.',
+    svg: () => { const K = '#0E0B0A', W = '#FFFFFF', R = '#CE1126', Rl = '#F2463F', Rd = '#8C0A1C', G = '#0A7A48', Gl = '#2FAE6A', Gd = '#00452A', Y = '#FCC21B', Yl = '#FFE680', Yd = '#C97E0E', Yb = '#7D4306', I = '#8F9BA6', Il = '#D5DCE2', Id = '#5D6873', cx = 250, cy = 212;
+      const pt = (r, a) => polar(cx, cy, r, a - 90), xy = q => q.map(n1).join(',');
+      const starD = (r, k = .43) => 'M' + range(10, i => (i ? ' L' : '') + xy(pt(i % 2 ? r * k : r, i * 36))) + ' Z';
+      const PENT = 'M' + range(5, i => (i ? ' L' : '') + xy(pt(176, i * 72))) + ' Z';
+      // one sword, drawn hilt up along its axis; the crossing point is the origin
+      const BLADE = 'M-17,60 L17,60 C24,130 26,180 14,226 C6,262 -10,292 -30,322 C-62,318 -92,296 -108,262 C-78,244 -52,216 -38,180 C-26,146 -20,110 -17,60 Z';
+      const HOLES = ['M-10.9,180.7 L-16.3,158.8 L3.5,163.4 Z', 'M-25.3,219.6 L-26.1,193.7 L-5.0,203.5 Z', 'M-49.2,254.6 L-44.0,225.6 L-22.9,241.6 Z', 'M-80.9,287.0 L-69.5,256.1 L-49.3,277.8 Z'];
+      const GRIP = 'M-19,-192 H19 L13,-181 L19,-170 L13,-159 L19,-148 H-19 L-13,-159 L-19,-170 L-13,-181 Z', NECK = 'M-20,-100 H20 L15,-70 V40 H-15 V-70 Z';
+      const ball = (y, r, id) => dot(0, y, r, Y, 9, K) + `<clipPath id="${id}"><circle cx="0" cy="${y}" r="${r - 3}"/></clipPath><g clip-path="url(#${id})">` + dot(-7, y - 9, r * .84, Yl) + dot(-2, y - 3, r * .8, Y) + p(`M${-r},${y + r * .3} Q0,${y + r * .95} ${r},${y - r * .1} V${y + r} H${-r} Z`, Yd) + '</g>'
+        + [-1, 1].map(s => ln(`M${s * r * .72},${y - r * .7} Q${s * r * .12},${y} ${s * r * .72},${y + r * .7}`, Rd, 3.6) + ln(range(5, i => { const t = (i - 2) / 2, yy = y + t * r * .58, x = s * r * (.42 + .28 * t * t); return `M${n1(x - s * 7)},${n1(yy - 3)} L${n1(x)},${n1(yy + 1)} L${n1(x + s * 7)},${n1(yy - 4)} `; }), Rd, 3.2)).join('');
+      const sword = (a, k) => `<g transform="translate(250 166) rotate(${a})${k < 0 ? ' scale(-1 1)' : ''}">` + SW(k < 0 ? 'l' : 'r') + '</g>';
+      const SW = id => p(BLADE, I, 10, K) + clip('gha88b' + id, BLADE, p('M-60,60 H-6 C-6,130 -14,176 -34,206 C-52,234 -80,256 -100,276 L-130,250 Z', Il) + p('M8,60 H60 V340 H-46 C-22,296 -4,256 4,220 C14,170 10,120 8,60 Z', Id)) + HOLES.map(d => p(d, K, 5, K)).join('') + ln('M9,120 C15,176 6,232 -36,303', K, 4) + p(NECK, Y, 9, K) + ball(-122, 31, 'gha88x' + id) + p(GRIP, Y, 9, K) + ln('M-14,-181 H14 M-14,-159 H14', K, 5) + ln('M-12,-187 H2 M-12,-170 H2 M-12,-153 H2', Yl, 4) + ball(-220, 33, 'gha88y' + id);
+      const swSil = (c, w) => [45, -45].map((a, i) => `<g transform="translate(250 166) rotate(${a})${i ? ' scale(-1 1)' : ''}">` + p(BLADE, c, w, c) + dot(0, -122, 31, c, w, c) + dot(0, -220, 33, c, w, c) + p(GRIP, c, w, c) + '</g>').join('');
+      // letters cut with flared stems and a lozenge in each A: 84 wide, 100 high
+      const L = { G: 'M17,0 H67 L83,15 V37 H54 L49,27 H35 L29,34 V66 L35,73 H49 L54,67 V63 H41 V44 H84 V86 L69,100 H17 L0,84 V16 Z', H: 'M0,0 H33 L29,36 H55 L51,0 H84 L80,50 L84,100 H51 L55,64 H29 L33,100 H0 L4,50 Z', A: 'M22,0 H62 L84,100 H52 L49,81 H35 L32,100 H0 Z M42,26 L32,45 L42,62 L52,45 Z', N: 'M0,0 H32 L56,48 L52,0 H84 L80,50 L84,100 H53 L28,52 L32,100 H0 L4,50 Z' };
+      const SET = [['G', -2, 104], ['H', 100, 114], ['A', 202, 130], ['N', 304, 114], ['A', 406, 104]], base = 492;
+      const word = (c, w, dy = 0, inner = '') => SET.map(([l, x, h]) => `<g transform="translate(${x} ${base - h + dy}) scale(${n1(96 / 84 * 100) / 100} ${h / 100})"><path d="${L[l]}" fill="${c}" fill-rule="evenodd" stroke="${c}" stroke-width="${w}" stroke-linejoin="round"/></g>`).join('');
+      const sil = (c, w) => p(PENT, c, w, c) + p(starD(158), c, w + 40, c) + swSil(c, w) + word(c, w, 0) + word(c, w, 16);
+      const facet = range(5, i => { const o = pt(150, i * 72), a = pt(64, i * 72 - 36), b = pt(64, i * 72 + 36); return p(`M${cx},${cy} L${xy(a)} L${xy(o)} Z`, i > 1 && i < 4 ? '#2B2A2E' : '#4A4A52') + p(`M${cx},${cy} L${xy(b)} L${xy(o)} Z`, '#17151A'); });
+      return box(-22, -28, 544, 556) + sil(K, 44) + sil(W, 30) + sil(K, 15)
+        + p(PENT, G, 9, K) + clip('gha88p', PENT, p('M0,0 H500 V160 H0 Z', R) + p('M0,160 H500 V262 H0 Z', Y) + [[52, Rd], [74, Rd], [96, Rd], [118, Rd], [140, Rd], [186, Yd], [208, Yd], [230, Yd], [290, Gd], [312, Gd], [334, Gd], [356, Gd]].map(([y, c]) => ln('M58,' + y + range(24, j => ` l16,${j % 2 ? 11 : -11}`), c, 6)).join(''))
+        + sword(45, 1) + sword(-45, -1)
+        + p(starD(158), K, 40, K) + p(starD(158), Y, 23, Y) + p(starD(158), K, 7, K) + facet
+        + word(K, 26, 14) + word(G, 8, 15) + word(R, 8, 7) + word(K, 9, 1) + word(Y, 0) + clip('gha88v', `M-20,300 H520 V${base - 82} H-20 Z`, word(Yl, 0)) + clip('gha88w', `M-20,${base - 34} H520 V520 H-20 Z`, word('#F09A12', 0)); } };
   return out;
 };
