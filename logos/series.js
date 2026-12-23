@@ -873,6 +873,46 @@ module.exports = ({ SANS }) => {
         + lab('ws23a', 78, 'WORLD', 376) + lab('ws23d', 78, 'SERIES', 350))
         + `<rect data-edge="" x="-68" y="22" width="636" height="462" fill="none"/>`; } };
 
+  // 2024: the dugout's drinks cooler, tipped, with the ice on its way out (ws_2024.png)
+  out['ws_2024.png'] = { colors: ['#14213D', '#C8102E', '#0E5A3C', '#F0D48A'],
+    about: 'The 2024 logo is the drinks cooler from the end of the dugout, a moment after somebody has picked it up. It is red for the Americas and green for the World, and the ice is already on its way out. Tipping one over a winner came from football. The New York Giants made a habit of it in the middle of the 1980s. The story usually told has their nose tackle Jim Burt emptying a cooler over his coach, Bill Parcells, in October 1984, after a hard week of practice, though some Chicago Bears say they got there first. By the last game of a World Series the nights are cold, and whoever is standing under it does not seem to mind. No club appears on it.',
+    svg: () => {
+      const n1 = v => (+v).toFixed(1);
+      const range = (n, g) => Array.from({ length: n }, (_, i) => g(i)).join('');
+      const p = (d, fill, w = 0, stroke = 'none', extra = '') => `<path d="${d}" fill="${fill}" stroke="${stroke}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"${extra}/>`;
+      const ln = (d, c, w, extra = '') => p(d, 'none', w, c, extra);
+      const dot = (x, y, r, fill, w = 0, stroke = 'none', extra = '') => `<circle cx="${n1(x)}" cy="${n1(y)}" r="${n1(r)}" fill="${fill}" stroke="${stroke}" stroke-width="${w}"${extra}/>`;
+      const g = (t, ...s) => `<g transform="${t}">${s.join('')}</g>`;
+      const clip = (id, d, inner) => `<clipPath id="${id}"><path d="${d}"/></clipPath><g clip-path="url(#${id})">${inner}</g>`;
+      const lin = (id, stops, dir = 'x1="0" y1="0" x2="0" y2="1"') => `<linearGradient id="${id}" ${dir}>${stops.map(([o, c]) => `<stop offset="${o}" stop-color="${c}"/>`).join('')}</linearGradient>`;
+      const W = '#FFFFFF';
+      const sil = (f, k, c = '#FFFFFF', q = [50, 34, 14]) => f(k, q[0]) + f(c, q[1]) + f(k, q[2]);
+      const RD = '#7E0820', R = '#C8102E', RL = '#EE4A5E', GR = '#0E5A3C', GD = '#06301F', GL = '#2A8F63', K = '#0A1226', N = '#14213D', C = '#FFFBEF', Y = '#F4B92E', YL = '#FFE58A', YH = '#FFF6D0', O = '#EE7A12', OL = '#FFB23E', OD = '#C9540A', YD = '#C07E0C', I = '#D8EEFA', IL = '#FFFFFF', ID = '#8DB9D6', FN = 'Rockwell" font-weight="900';
+      const JUG = 'M92,150 Q250,196 408,150 L386,452 Q250,496 114,452 Z', RIM = 'M80,122 C80,86 420,86 420,122 V152 C420,196 80,196 80,152 Z', FOOT = 'M104,440 Q250,488 396,440 L392,486 Q250,534 108,486 Z';
+      const EAR = 'M400,226 H432 C444,226 448,232 446,244 L440,288 C438,298 432,302 422,302 H394 Z', EARL = 'M100,226 H68 C56,226 52,232 54,244 L60,288 C62,298 68,302 78,302 H106 Z';
+      // the wave leaving the open top
+      const SPL = 'M108,130 C98,92 108,50 84,14 C114,18 134,32 144,52 C150,14 172,-20 212,-42 C210,-20 214,-6 224,2 C258,-36 310,-48 360,-30 C348,-20 344,-10 346,0 C404,-6 462,20 488,70 C508,110 508,152 498,206 C492,226 472,224 472,204 C472,186 468,172 458,162 C456,186 456,208 448,232 C440,248 422,242 424,226 C428,196 418,160 396,130 C340,152 160,152 108,130 Z';
+      const DROP = [[140, -26, 14], [270, -66, 14], [426, -32, 15]];
+      const drop = ([x, y, r], c, w, s) => p(`M${x},${y - r * 1.7} C${x + r * .5},${y - r * .8} ${x + r},${y - r * .3} ${x + r},${y + r * .2} A${r},${r} 0 0 1 ${x - r},${y + r * .2} C${x - r},${y - r * .3} ${x - r * .5},${y - r * .8} ${x},${y - r * 1.7} Z`, c, w, s);
+      const cube = (x, y, a, s, f = null, w = 0) => g(`translate(${x} ${y}) rotate(${a}) scale(${s})`, f ? p('M0,-32 L30,-16 V18 L0,34 L-30,18 V-16 Z', f, w / s, f) : p('M0,-32 L30,-16 V18 L0,34 L-30,18 V-16 Z', I, 9 / s, K) + p('M0,-32 L30,-16 L0,0 L-30,-16 Z', IL, 0) + p('M0,0 L30,-16 V18 L0,34 Z', ID, 0) + ln('M-20,-4 V8', IL, 6));
+      const ICE = [[196, 74, 16, 1.05], [286, 40, -14, 1.25], [374, 80, 22, 1.1], [438, 128, -12, .8]];
+      const all = (c, w) => ['M212,462 H288 V500 L282,530 H218 L212,500 Z', JUG, RIM, FOOT, EAR, EARL, SPL].map(d => p(d, c, w, c)).join('') + DROP.map(d => drop(d, c, w, c)).join('');
+      const word = (id, s, t, w, f, e = '', dy = 0) => `<g transform="translate(0 ${dy})"><text font-family="${FN}" font-size="${s}" fill="${f}" text-anchor="middle"${e}><textPath href="#${id}" startOffset="50%" textLength="${w}" lengthAdjust="spacingAndGlyphs">${t}</textPath></text></g>`;
+      const halo = (c, w) => ` stroke="${c}" stroke-width="${w}" paint-order="stroke" stroke-linejoin="round"`;
+      const lab = (id, s, t, w, f = 'url(#ws24c)') => word(id, s, t, w, K, halo(K, 17), 5) + word(id, s, t, w, K, halo(K, 14)) + word(id, s, t, w, f);
+      const side = (a, b, c) => lin(a, [[0, c], [.14, b[0]], [.5, b[1]], [1, b[2]]], 'x1="0" y1="0" x2="1" y2="0"');
+      return `<defs>${side('ws24r', [RL, R, RD], RD)}${side('ws24g', [GL, GR, GD], GD)}${side('ws24k', ['#3A5488', N, K], N)}${lin('ws24y', [[0, YH], [.4, YL], [1, Y]])}${lin('ws24o', [[0, '#FFD27A'], [.3, OL], [.75, O], [1, OD]])}${lin('ws24e', [[0, YL], [1, YD]])}${lin('ws24c', [[0, '#FFFFFF'], [.6, C], [1, '#F3DDA0']])}<path id="ws24a" d="M92,268 Q250,314 408,268"/><path id="ws24b" d="M96,392 Q250,438 404,392"/><path id="ws24d" d="M100,478 Q250,524 400,478"/></defs>` + g('rotate(16 250 220)', sil(all, K, C)
+        + DROP.map(d => drop(d, 'url(#ws24o)', 7, K)).join('')
+        + p(EAR, 'url(#ws24e)', 10, K) + p(EARL, 'url(#ws24e)', 10, K) + ln('M66,240 H92 M68,256 H92 M70,272 H92', YH, 5) + ln('M410,256 H436 M408,272 H434', '#8A5A08', 5)
+        + p(RIM, 'url(#ws24k)', 11, K) + p('M98,122 C98,100 402,100 402,122 C402,150 98,150 98,122 Z', K, 0)
+        + p(SPL, 'url(#ws24o)', 10, K) + ln('M112,40 C122,62 124,86 124,108 M166,56 C168,30 180,6 198,-12 M240,20 C262,-8 296,-22 326,-22 M380,18 C426,22 460,44 474,84 C482,108 484,136 484,160', '#FFFFFF', 7) + ICE.map(q => cube(...q)).join('')
+        + p(JUG, 'url(#ws24r)', 0) + clip('ws24j', JUG, p('M60,300 Q250,350 440,300 V520 H60 Z', 'url(#ws24g)', 0) + ln('M80,304 Q250,350 420,304', K, 24) + ln('M80,304 Q250,350 420,304', Y, 11) + ln('M124,200 L134,430', '#FFFFFF', 9, ' opacity=".35"')) + p(JUG, 'none', 11, K)
+        + p('M80,126 C92,168 408,168 420,126 V152 C420,196 80,196 80,152 Z', 'url(#ws24k)', 11, K) + ln('M94,152 C130,176 200,180 250,180', '#8FA6D6', 5)
+        + p(FOOT, 'url(#ws24k)', 11, K)
+        + lab('ws24a', 84, 'WORLD', 268) + lab('ws24b', 84, 'SERIES', 262) + word('ws24d', 50, '20\u2003\u200324', 226, 'url(#ws24y)')
+        + p('M226,474 H274 V500 L282,530 H218 L226,500 Z', 'url(#ws24e)', 9, K) + p('M212,462 H288 V484 H212 Z', 'url(#ws24y)', 9, K) + ln('M236,496 L232,518', YH, 5))
+        + `<rect data-edge="" x="-6" y="-96" width="546" height="656" fill="none"/>`; } };
+
   return out;
 };
 Object.assign(module.exports, { KEEP, wsFile });
