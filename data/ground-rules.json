@@ -568,5 +568,11 @@
  "907": {
   "Stadion Ostankino": "A fly ball lost in the glare off the titanium rocket is scored a hit, never an error."
  },
+ "914": {
+  "LeBreton Flats Park": "The batting order is handed in in English and in French. If the two do not agree, the one the umpire read out first stands."
+ },
+ "915": {
+  "Népligeti Stadion": "A length of the old racing kerb still lies in foul ground beyond third base. A ball that jumps off it is live, whichever way it goes."
+ },
  "_how": "One ground rule for each ballpark, written from its own setting (Sonny, December 2026: keep the parks unique). Keyed by OOTP team id, then by the ballpark's name; shown on its page. Site lore only: OOTP has no ground rules. Write one for every new park when it opens, never the same one twice."
 }
