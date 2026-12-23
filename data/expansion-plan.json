@@ -9123,7 +9123,65 @@
      "park": "modern ballpark",
      "note": "the harpy eagle; every independent country of South America now has a club",
      "added": "swap, December 2026",
-     "replaced": "Quito Cóndores"
+     "replaced": "Quito Cóndores",
+     "abbr": "GUY",
+     "logo": "georgetown_harpies.png",
+     "colors": [
+      "#2F5D46",
+      "#E0B23C",
+      "#22262B",
+      "#2F5D46"
+     ],
+     "ootp": {
+      "nation": 83,
+      "cityId": 28193
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Linden",
+       "nick": "Bauxite Miners"
+      },
+      {
+       "level": "AA",
+       "city": "New Amsterdam",
+       "nick": "Stelling Hands"
+      },
+      {
+       "level": "A",
+       "city": "Bartica",
+       "nick": "Pork-Knockers"
+      }
+     ],
+     "farmAbbr": [
+      "LND",
+      "NWA",
+      "BTC"
+     ],
+     "firstPark": {
+      "park": "Demerara Koker Ground",
+      "capacity": 25000,
+      "lines": [
+       330,
+       362,
+       382,
+       400,
+       378,
+       352,
+       318
+      ],
+      "walls": [
+       8,
+       8,
+       8,
+       8,
+       10,
+       14,
+       14
+      ],
+      "quirk": "behind the sea wall at the mouth of the Demerara, on ground that lies below the high tide; an old koker, the wooden sluice gate that lets the city drain, stands past the right-field corner, and the wall there is the height of the sea wall",
+      "rule": "If the koker is raised during a game and the trench behind right field fills, a ball into the water is a double instead of a home run until the gate is lowered."
+     }
     },
     {
      "city": "Port Moresby",
@@ -9134,7 +9192,65 @@
      "divFrom1969": 9,
      "park": "modern ballpark",
      "note": "the Raggiana bird-of-paradise, the national bird, on the flag",
-     "replaced": "Christchurch Keas"
+     "replaced": "Christchurch Keas",
+     "abbr": "PTM",
+     "logo": "port_moresby_raggianas.png",
+     "colors": [
+      "#C2452D",
+      "#F4C430",
+      "#1E1A17",
+      "#C2452D"
+     ],
+     "ootp": {
+      "nation": 146,
+      "cityId": 60424
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Lae",
+       "nick": "Garamuts"
+      },
+      {
+       "level": "AA",
+       "city": "Goroka",
+       "nick": "Mudmen"
+      },
+      {
+       "level": "A",
+       "city": "Madang",
+       "nick": "Flying Foxes"
+      }
+     ],
+     "farmAbbr": [
+      "LAE",
+      "GKA",
+      "MGU"
+     ],
+     "firstPark": {
+      "park": "Fairfax Harbour Ground",
+      "capacity": 27000,
+      "lines": [
+       322,
+       358,
+       382,
+       404,
+       386,
+       364,
+       332
+      ],
+      "walls": [
+       12,
+       12,
+       9,
+       9,
+       9,
+       9,
+       9
+      ],
+      "quirk": "above Fairfax Harbour, with the stilt houses of Hanuabada in sight past left field; the hills around it are brown through the dry season and green within a week of the first rain, and the crowd comes in the colors of its own province",
+      "rule": "A garamut drum is struck once for each run, and the pitcher may not begin his windup until the last note has stopped."
+     }
     }
    ]
   },
