@@ -3839,6 +3839,12 @@
   "#0E5A3C",
   "#F0D48A"
  ],
+ "ws_2022.png": [
+  "#14213D",
+  "#C8102E",
+  "#0E5A3C",
+  "#F0D48A"
+ ],
  "oklahoma_city_comets_1974.png": [
   "#005DAA",
   "#89D1F4"
@@ -6558,6 +6564,47 @@
   "#D9A514",
   "#B3202A"
  ],
+ "são_paulo_jaguares_2022.png": [
+  "#B50514",
+  "#000000"
+ ],
+ "tokyo_swallos_2022.png": [
+  "#CC202A",
+  "#203468"
+ ],
+ "charleston_palmettos_2022.png": [
+  "#243B78",
+  "#F08FA0"
+ ],
+ "veracruz_jarochos_2022.png": [
+  "#C8202F",
+  "#12564D",
+  "#FFFFFF"
+ ],
+ "bogota_libertadores_2022.png": [
+  "#E3A81E",
+  "#22305E"
+ ],
+ "merida_henequeneros_2022.png": [
+  "#A8402E",
+  "#E8D5A3"
+ ],
+ "savannah_privateers_2022.png": [
+  "#5A1F1B",
+  "#8CC7C4",
+  "#FFFFFF"
+ ],
+ "salt_lake_city_trappers_2022.png": [
+  "#6A3B1F",
+  "#8CC4E0",
+  "#FFFFFF"
+ ],
+ "allstar_2022.png": [
+  "#F7C62F",
+  "#4FB3E8",
+  "#FFFFFF",
+  "#5B8C2A"
+ ],
  "buenos_aires_gauchos_2021.png": [
   "#791730",
   "#FFE300"
@@ -6605,6 +6652,23 @@
  "calgary_broncs_2022.png": [
   "#A6192E",
   "#C69C6D"
+ ],
+ "panama_city_canaleros_2023.png": [
+  "#008253",
+  "#F2B632"
+ ],
+ "oklahoma_city_comets_2023.png": [
+  "#005DAA",
+  "#89D1F4"
+ ],
+ "mexico_city_diablos_rojos_2023.png": [
+  "#9B0101",
+  "#111111",
+  "#FFFFFF"
+ ],
+ "baltimore_orioles_2023.png": [
+  "#DF4601",
+  "#000000"
  ],
  "classic_1904.png": [
   "#123A5E",
@@ -6785,43 +6849,5 @@
  "div_southeast_asia_1969.png": [
   "#4A2A6B",
   "#D4AF37"
- ],
- "são_paulo_jaguares_2022.png": [
-  "#B50514",
-  "#000000"
- ],
- "tokyo_swallos_2022.png": [
-  "#CC202A",
-  "#203468"
- ],
- "charleston_palmettos_2022.png": [
-  "#243B78",
-  "#F08FA0"
- ],
- "veracruz_jarochos_2022.png": [
-  "#C8202F",
-  "#12564D",
-  "#FFFFFF"
- ],
- "bogota_libertadores_2022.png": [
-  "#E3A81E",
-  "#22305E"
- ],
- "panama_city_canaleros_2023.png": [
-  "#008253",
-  "#F2B632"
- ],
- "oklahoma_city_comets_2023.png": [
-  "#005DAA",
-  "#89D1F4"
- ],
- "mexico_city_diablos_rojos_2023.png": [
-  "#9B0101",
-  "#111111",
-  "#FFFFFF"
- ],
- "baltimore_orioles_2023.png": [
-  "#DF4601",
-  "#000000"
  ]
 }
