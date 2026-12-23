@@ -1216,5 +1216,25 @@
  {"y":1987,"t":76,"c":"land","n":2,"i":0,"from":1985,"text":"The sale was cancelled, and two of [s76] directors were banned. The road was built somewhere else."},
  {"y":1987,"t":1,"c":"ice","n":1,"i":1,"from":1986,"text":"[T1] said the icebox was broken. It was tested. It was an excellent icebox."},
  {"y":1987,"t":567,"c":"trip","n":0,"i":1,"from":1987,"text":"[S567] expenses for the winter included a yacht, entered as \"scouting, coastal\"."}
+],
+"1988": [
+ {"y":1988,"r":"Yankees–Red Sox rivalry","p":"8-37","k":"prank","i":2,"x":8,"d":"07-07","text":"A goat in [s37] colors got onto the field at Kenmore Park on July 7. It took eight minutes to catch. [G8] asked for it back."},
+ {"y":1988,"r":"Beltway rivalry","p":"1-45","k":"prank","i":22,"x":1,"d":"06-01","text":"[G1] sang the same four notes for all nine innings on June 1. [G45] asked for it to be made against the rules."},
+ {"y":1988,"r":"I-35 rivalry","p":"2-42","k":"rout","i":0,"x":42,"d":"05-01","text":"[T42] won 16–6 on May 1. By morning the score was painted on a wall in Austin. It has been painted over many times and always comes back."},
+ {"y":1988,"r":"Cascadia rivalry","p":"4-12","k":"back","i":1,"x":12,"d":"08-04","text":"Travelling supporters were let back in on August 4. [G12] had printed tickets for all the games they had missed, and threw them in the air at once."},
+ {"y":1988,"r":"Clásico del Caribe","p":"7-19","k":"back","i":0,"x":19,"d":"04-23","text":"The ban on travelling supporters ended. Several hundred of [g19] went to the April 23 game and were walked to their seats by police. Nothing happened, which the papers reported at length."},
+ {"y":1988,"r":"Clásico venezolano","p":"16-46","k":"sneak","i":1,"x":46,"d":"08-02","text":"Travelling supporters were still barred, so thirty of [g46] took jobs as peanut vendors at Estadio Nacional de Béisbol for August 2. They sold nothing and sang all afternoon."},
+ {"y":1988,"r":"Superclásico de las Américas","p":"6-25","k":"ban","i":1,"x":6,"len":4,"text":"After the fighting of August 1, [y1987], both clubs stopped selling tickets to anyone with an address in the other's city. It was to last four seasons."},
+ {"y":1988,"r":"Korean rivalry","p":"69-90","k":"clash","i":4,"x":90,"d":"08-28","text":"Five people were hurt when supporters ran at each other across the parking lots at Busan Civic Stadium after the August 28 game. [T69] had won 4–1."},
+ {"y":1988,"r":"Peninsula rivalry","p":"57-90","k":"state-won","i":1,"x":57,"d":"08-30","text":"Pyongyang won 4–3 on August 30. A mural of the final out was finished in four days. The players in it are taller."},
+ {"y":1988,"r":"Jollof derby","p":"67-95","k":"ban","i":0,"x":95,"len":4,"text":"After the fighting of June 12, [y1987], the league barred travelling supporters from this fixture for four seasons."},
+ {"y":1988,"r":"South African rivalry","p":"66-99","k":"years","i":1,"x":99,"d":"04-16","text":"The Night Train Cup was 75 years old on April 16. [G99] acted it out in the stand, with the parts they prefer."},
+ {"y":1988,"r":"Emirates derby","p":"71-82","k":"back","i":0,"x":71,"d":"09-27","text":"The ban on travelling supporters ended. Several hundred of [g71] went to the September 27 game and were walked to their seats by police. Nothing happened, which the papers reported at length."},
+ {"y":1988,"r":"Clássico Rio–São Paulo","p":"25-419","k":"ultras","i":1,"x":25,"d":"06-20","text":"Flares from [g25] set fire to a banner at Estádio Municipal de São Paulo on June 20. The game stopped for 56 minutes, and 40 people were treated for burns and smoke. [T25] won 2–1."},
+ {"y":1988,"r":"Hanshin rivalry","p":"94-442","k":"clash","i":2,"x":442,"d":"08-19","text":"Seats and bottles went back and forth at Kobe Shimin Kyujo on August 19, and the umpires took the players off for 40 minutes. 20 people were treated. [T442] won 3–1."},
+ {"y":1988,"r":"Mediterranean derby","p":"52-514","k":"back","i":1,"x":52,"d":"05-16","text":"Travelling supporters were let back in on May 16. [G52] had printed tickets for all the games they had missed, and threw them in the air at once."},
+ {"y":1988,"t":1,"c":"ice","n":2,"i":1,"from":1986,"text":"[T1] were fined, and the icebox was sold at auction to a supporter of another club."},
+ {"y":1988,"t":567,"c":"trip","n":1,"i":0,"from":1987,"text":"The report from [s567] scouting trip praised a left-hander with a live arm. He was the barman at the hotel."},
+ {"y":1988,"v":1988,"text":"The Classic opened in Busan with Manchester's committee in the stand. It had asked to sit near the exit. Mexico won it, and left the other two to their argument."}
 ]
 }

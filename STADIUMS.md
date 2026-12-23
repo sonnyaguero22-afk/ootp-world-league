@@ -8,7 +8,7 @@ Enter each change in OOTP (the autopilot does it from `autopilot/offseason.json`
 
 Club legends go with the club: each park holds the club's Hall of Fame gallery and statues (`hof.js`), which move to a new park when it opens; `autopilot/offseason.json` lists them as `legends` on each new park. When naming a future park or part of one, a club legend already in its hall is a good name.
 
-Club kinds: 34 lifers, 110 traditional, 56 movers.
+Club kinds: 36 lifers, 110 traditional, 56 movers.
 
 | Season | Club | Change | Park | Capacity | Notes |
 |---|---|---|---|---|---|
@@ -1093,6 +1093,8 @@ Club kinds: 34 lifers, 110 traditional, 56 movers.
 | 1987 | Liverpool Liverbirds | Expansion | Wavertree Stadium | 39,100 | new bleachers in the outfield |
 | 1987 | San José Cafetaleros | Renovation | Estadio La Sabana | 37,800 | rebuilt in place, same name |
 | 1987 | Santiago de los Caballeros Cibaeños | Expansion | Parque del Yaque | 38,000 | a second deck over the grandstand |
+| 1988 | Asunción Guaraníes | New ballpark | Estadio Sajonia | 31,000 | the park the club joined the league with |
+| 1988 | Colombo Cobras | New ballpark | Galle Face Ground | 33,000 | the park the club joined the league with |
 | 1988 | Edinburgh Unicorns | Modernization | Powderhall Park | 31,800 | new seats, scoreboard and concourses |
 | 1988 | Mérida Henequeneros | Renovation | Estadio Itzimná | 29,600 | rebuilt in place, same name |
 | 1988 | Santo Domingo Tigres | New ballpark | Estadio de la Feria | 41,200 | modern ballpark: a new home |
