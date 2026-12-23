@@ -6330,5 +6330,32 @@
   "#C8102E",
   "#0E5A3C",
   "#F0D48A"
+ ],
+ "washington_nationals_2013.png": [
+  "#AB0003",
+  "#11225B"
+ ],
+ "santo_domingo_tigres_2013.png": [
+  "#000000",
+  "#FFC001"
+ ],
+ "tampa_bay_rays_2013.png": [
+  "#092C5C",
+  "#8FBCE6"
+ ],
+ "chicago_whales_2013.png": [
+  "#12457A",
+  "#C8102E",
+  "#FFFFFF"
+ ],
+ "santiago_huasos_2013.png": [
+  "#A51E2D",
+  "#1F3A5F",
+  "#FFFFFF"
+ ],
+ "columbus_clippers_2013.png": [
+  "#14523B",
+  "#F4B92F",
+  "#FFFFFF"
  ]
 }
