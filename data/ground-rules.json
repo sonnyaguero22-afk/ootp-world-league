@@ -574,5 +574,11 @@
  "915": {
   "Népligeti Stadion": "A length of the old racing kerb still lies in foul ground beyond third base. A ball that jumps off it is live, whichever way it goes."
  },
+ "922": {
+  "Orange Blossom Park": "Play stops for a rocket launch. The clock on the scoreboard counts down, and nobody has ever complained."
+ },
+ "923": {
+  "Kewalo Basin Park": "A rainbow behind the pitcher is part of the background. A batter may not ask for time because of one."
+ },
  "_how": "One ground rule for each ballpark, written from its own setting (Sonny, December 2026: keep the parks unique). Keyed by OOTP team id, then by the ballpark's name; shown on its page. Site lore only: OOTP has no ground rules. Write one for every new park when it opens, never the same one twice."
 }
