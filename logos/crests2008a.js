@@ -184,7 +184,7 @@ module.exports = () => {
 
   // ---------- Australia: the emu at a run ----------
   out['wbc_aus_2008.png'] = { colors: ['#00843D', '#FFCD00', '#FFFFFF'],
-    about: 'A kangaroo and an emu hold up the shield on Australia\'s coat of arms, which King George V granted on September 19, 1912. The kangaroo had the crest of 1964 to itself, so this one is the emu\'s. It cannot fly, but it is the tallest bird in Australia and a very fast runner, and here it is flat out for first base. Its shaggy feathers are in green and gold, the national colors since April 19, 1984, and the band round its foot is sewn like a baseball. The gold balls at the corners of the name are golden wattle, proclaimed the national flower on August 19, 1988.',
+    about: 'A kangaroo and an emu hold up the shield on Australia\'s coat of arms, which King George V granted on September 19, 1912. The kangaroo had the crest of 1964 to itself, so this one is the emu\'s. It cannot fly, but it is the tallest bird in Australia and a very fast runner, and here it is flat out for first base. Its shaggy feathers are in green and gold, the national colors since April 19, 1984. The gold balls at the corners of the name are golden wattle, proclaimed the national flower on August 19, 1988.',
     svg: () => { const K = '#04231A', W = '#FFFFFF', G = '#00843D', Gl = '#2FB566', Gd = '#00552A', Gx = '#013A1E', Y = '#FFCD00', Yl = '#FFEB8A', Yd = '#E09200', Yx = '#A86200', A = '#7FD0DC', Ad = '#3E9BAE';
       const BODY = 'M336,96 C384,130 386,206 344,244 C290,286 170,300 84,284 C20,270 -26,240 -28,186 C-26,110 60,48 170,40 C240,38 300,60 336,96 Z';
       const TF = 'M-20,-8 C-22,26 -16,52 -4,92 C14,66 24,28 20,-8 Z';
