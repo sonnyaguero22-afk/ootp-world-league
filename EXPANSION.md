@@ -229,6 +229,8 @@ Generated from `data/expansion-plan.json` by `node expansion.js` (edit the JSON,
 | 2004 | Guangzhou Rams (GZR) | East Asia | Ersha Island Ballpark, 42,000: on Ersha, a long green island in the Pearl River, with kapok trees that drop heavy red flowers in spring and river boats passing beyond a tall screen in right | Foshan Lion Dancers | Zhaoqing Inkstone Carvers | Jiangmen Watchtowers |
 | 2005 | La Paz Alturas (LPZ) | Northern Cone | Estadio Illimani, 30,500: about 3,600 meters up, the highest ballpark in the league, with the snow of Illimani beyond center field; the fences stand far back and high because the ball carries so well in the thin air | Cochabamba Colibríes | Oruro Diableros | Potosí Acuñadores |
 | 2005 | Phnom Penh Nagas (PNH) | Southeast Asia | Chaktomuk Stadium, 34,000: by the meeting of the rivers that gives it its name, the four faces; stone nagas with seven heads run along the wall on both sides of the field | Battambang Norries | Siem Reap Apsaras | Kep Blue Crabs |
+| 2007 | El Paso Chihuahuas (ELP) | Southwest | Chamizal Park, 33,500: on the Chamizal, the strip of river bottom that the United States and Mexico argued over for a century until the treaty of 1963 settled it; dry air at 3,700 feet carries the ball, and the lights of Ciudad Juárez show past right field | Midland Pumpjacks | Alamogordo Rocket Sleds | Marfa Night Lights |
+| 2007 | Dar es Salaam Dhows (DES) | Africa | Msasani Bay Park, 35,000: on the Msasani peninsula beside the beach where wooden dhows are still built and mended; the monsoon turns round twice a year, blowing in from left for half the season and out toward it for the rest | Zanzibar Cloves | Morogoro Uluguru Drums | Bagamoyo Ngalawas |
 
 ## The 1969 realignment
 

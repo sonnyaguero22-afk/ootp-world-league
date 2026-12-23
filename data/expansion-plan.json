@@ -8403,7 +8403,65 @@
      "sub": 0,
      "div": 4,
      "divFrom1969": 4,
-     "park": "modern ballpark"
+     "park": "modern ballpark",
+     "abbr": "ELP",
+     "logo": "el_paso_chihuahuas.png",
+     "colors": [
+      "#C2512F",
+      "#2B4A57",
+      "#FFFFFF",
+      "#C2512F"
+     ],
+     "ootp": {
+      "nation": 206,
+      "cityId": 23176
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Midland",
+       "nick": "Pumpjacks"
+      },
+      {
+       "level": "AA",
+       "city": "Alamogordo",
+       "nick": "Rocket Sleds"
+      },
+      {
+       "level": "A",
+       "city": "Marfa",
+       "nick": "Night Lights"
+      }
+     ],
+     "farmAbbr": [
+      "MDL",
+      "AMG",
+      "MRF"
+     ],
+     "firstPark": {
+      "park": "Chamizal Park",
+      "capacity": 33500,
+      "lines": [
+       330,
+       368,
+       390,
+       410,
+       386,
+       358,
+       322
+      ],
+      "walls": [
+       8,
+       8,
+       8,
+       8,
+       8,
+       12,
+       12
+      ],
+      "quirk": "on the Chamizal, the strip of river bottom that the United States and Mexico argued over for a century until the treaty of 1963 settled it; dry air at 3,700 feet carries the ball, and the lights of Ciudad Juárez show past right field",
+      "rule": "On nights when a spring dust storm hides the outfield wall from the plate, play waits until the batter can read the distance painted in center."
+     }
     },
     {
      "city": "Dar es Salaam",
@@ -8412,7 +8470,65 @@
      "sub": 1,
      "div": 7,
      "divFrom1969": 7,
-     "park": "modern ballpark"
+     "park": "modern ballpark",
+     "abbr": "DES",
+     "logo": "dar_es_salaam_dhows.png",
+     "colors": [
+      "#0E7C86",
+      "#E8B04A",
+      "#FFFFFF",
+      "#0E7C86"
+     ],
+     "ootp": {
+      "nation": 190,
+      "cityId": 21989
+     },
+     "farm": [
+      {
+       "level": "AAA",
+       "city": "Zanzibar",
+       "nick": "Cloves"
+      },
+      {
+       "level": "AA",
+       "city": "Morogoro",
+       "nick": "Uluguru Drums"
+      },
+      {
+       "level": "A",
+       "city": "Bagamoyo",
+       "nick": "Ngalawas"
+      }
+     ],
+     "farmAbbr": [
+      "ZNZ",
+      "MGR",
+      "BGY"
+     ],
+     "firstPark": {
+      "park": "Msasani Bay Park",
+      "capacity": 35000,
+      "lines": [
+       326,
+       360,
+       384,
+       402,
+       390,
+       368,
+       334
+      ],
+      "walls": [
+       8,
+       8,
+       8,
+       8,
+       8,
+       8,
+       8
+      ],
+      "quirk": "on the Msasani peninsula beside the beach where wooden dhows are still built and mended; the monsoon turns round twice a year, blowing in from left for half the season and out toward it for the rest",
+      "rule": "On the day the wind turns with the monsoon, the home captain chooses which dugout his club will use until it turns again."
+     }
     }
    ]
   },
