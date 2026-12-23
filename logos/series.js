@@ -1076,6 +1076,42 @@ module.exports = ({ SANS }) => {
         + `<text x="263" y="547" font-family="${FN}" font-size="68" fill="url(#ws28y)" text-anchor="middle" textLength="156" lengthAdjust="spacingAndGlyphs"${halo(K, 6)}>2028</text>`
         + `<rect data-edge="" x="-66" y="-112" width="696" height="706" fill="none"/>`; } };
 
+  // 2029: a pair of binoculars (ws_2029.png)
+  out['ws_2029.png'] = { colors: ['#14213D', '#C8102E', '#0E5A3C', '#F0D48A'],
+    about: 'The 2029 logo is for the cheap seats. It is a pair of binoculars with one barrel in the red of the Americas and the other in the green of the World, the year on the bridge between them and a ballpark in each lens. They are made for watching a World Series from the last row, and that is not always what they are used for. In 1948 the Cleveland club is said to have read the other catcher\'s signs from inside its own scoreboard, through a telescope that the pitcher Bob Feller had brought home from the Navy. Cleveland won the World Series that fall. Nobody has shown that the telescope was in on it by then. No club appears on this pair, and they should be pointed at the game.',
+    svg: () => {
+      const n1 = v => (+v).toFixed(1);
+      const range = (n, g) => Array.from({ length: n }, (_, i) => g(i)).join('');
+      const p = (d, fill, w = 0, stroke = 'none', extra = '') => `<path d="${d}" fill="${fill}" stroke="${stroke}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"${extra}/>`;
+      const ln = (d, c, w, extra = '') => p(d, 'none', w, c, extra);
+      const ell = (x, y, a, b, fill, w = 0, stroke = 'none') => `<ellipse cx="${x}" cy="${y}" rx="${a}" ry="${b}" fill="${fill}" stroke="${stroke}" stroke-width="${w}"/>`;
+      const g = (t, ...s) => `<g transform="${t}">${s.join('')}</g>`;
+      const clip = (id, d, inner) => `<clipPath id="${id}"><path d="${d}"/></clipPath><g clip-path="url(#${id})">${inner}</g>`;
+      const lin = (id, stops, dir = 'x1="0" y1="0" x2="0" y2="1"') => `<linearGradient id="${id}" ${dir}>${stops.map(([o, c]) => `<stop offset="${o}" stop-color="${c}"/>`).join('')}</linearGradient>`;
+      const W = '#FFFFFF';
+      const sil = (f, k, c = '#FFFFFF', q = [50, 34, 14]) => f(k, q[0]) + f(c, q[1]) + f(k, q[2]);
+      const RD = '#7E0820', R = '#C8102E', RL = '#EE4A5E', GR = '#0E5A3C', GD = '#06301F', GL = '#2A8F63', K = '#0A1226', N = '#14213D', NL = '#3B5088', C = '#FFFBEF', Y = '#F0D48A', YL = '#FFE9A8', YH = '#FFF9E2', YD = '#B98A2C', FN = 'Bodoni MT Black';
+      const halo = (c, w) => ` stroke="${c}" stroke-width="${w}" paint-order="stroke" stroke-linejoin="round"`;
+      const Mx = d => g('translate(500 0) scale(-1 1)', d), both = d => d + Mx(d);
+      const BAR = 'M62,150 C66,122 86,110 116,108 H176 C206,110 222,124 226,152 L240,396 H-16 Z', EYE = 'M98,30 H190 L196,112 H92 Z', CUP = 'M88,-4 C88,-14 94,-18 104,-18 H184 C194,-18 200,-14 200,-4 V34 H88 Z';
+      const STR = 'M66,140 C-60,90 -30,-120 250,-120 C530,-120 560,90 434,140', BRG = 'M210,60 H290 V360 H210 Z', PL = 'M176,96 H324 C334,96 338,100 338,110 V160 C338,170 334,174 324,174 H176 C166,174 162,170 162,160 V110 C162,100 166,96 176,96 Z';
+      const word = (x, t, f, e = '', dy = 0) => `<text x="${x}" y="${318 + dy}" font-family="${FN}" font-size="104" fill="${f}" text-anchor="middle" textLength="${x < 250 ? 254 : 254}" lengthAdjust="spacingAndGlyphs"${e}>${t}</text>`;
+      const lab = (x, t) => word(x, t, K, halo(K, 24), 6) + word(x, t, K, halo(K, 20)) + word(x, t, 'url(#ws29c)');
+      const all = (c, w) => both([BAR, EYE, CUP].map(d => p(d, c, w, c)).join('') + ell(112, 400, 132, 74, c, w, c)) + p(BRG, c, w, c) + ln(STR, c, w + 26) + word(104, 'WORLD', c, halo(c, w + 14)) + word(396, 'SERIES', c, halo(c, w + 14));
+      const LENS = 'M10,402 a102,50 0 1 0 204,0 a102,50 0 1 0 -204,0 Z';
+      const side = (id, hi) => p(EYE, 'url(#ws29y)', 9, K) + ln('M96,58 H192 M95,84 H194', YD, 5) + p(CUP, 'url(#ws29n)', 9, K) + ln('M104,-4 H150', NL, 7) + range(7, i => ln(`M${104 + i * 13.4},10 V26`, NL, 4))
+        + p(BAR, `url(#ws29${id})`, 11, K) + ln('M80,154 C84,136 96,128 118,126 H160', hi, 8) + ln('M74,196 L64,236 M52,336 L46,372', hi, 8)
+        + ell(112, 402, 132, 74, K) + ell(112, 400, 124, 66, 'url(#ws29y)', 0) + ell(112, 402, 106, 53, K);
+      const glass = (id) => clip(id, LENS, p('M0,340 H230 V470 H0 Z', 'url(#ws29b)') + p('M-20,420 Q112,376 244,420 V470 H-20 Z', '#2E8B57') + p('M112,398 L160,424 L112,450 L64,424 Z', '#C98B4A', 4, C) + p('M112,410 L140,424 L112,438 L84,424 Z', '#3FA56B') + p('M40,346 H92 L58,460 H6 Z', W, 0, 'none', ' opacity=".35"') + p('M104,346 H118 L84,460 H70 Z', W, 0, 'none', ' opacity=".3"'));
+      return `<defs>${lin('ws29r', [[0, RL], [.35, R], [1, RD]])}${lin('ws29g', [[0, GL], [.4, GR], [1, GD]])}${lin('ws29y', [[0, YH], [.35, Y], [1, YD]])}${lin('ws29n', [[0, NL], [.4, N], [1, K]])}${lin('ws29c', [[0, W], [.55, C], [1, YL]])}${lin('ws29b', [[0, '#1C3F86'], [1, '#8FC6EE']])}</defs>` + sil(all, K)
+        + ln(STR, K, 42) + ln(STR, N, 28) + ln(STR, NL, 22) + ln(STR, N, 14) + ln(STR, Y, 4, ' stroke-dasharray="14 11"')
+        + p(BRG, 'url(#ws29n)', 10, K) + range(9, i => ln(`M222,${190 + i * 18} H278`, NL, 5))
+        + side('r', '#FF9AA6') + glass('ws29l') + Mx(side('g', '#8AD3AE')) + g('translate(276 0)', glass('ws29m'))
+        + lab(104, 'WORLD') + lab(396, 'SERIES')
+        + p(PL, 'url(#ws29n)', 10, K) + p('M182,105 H318 Q328,105 328,115 V155 Q328,165 318,165 H182 Q172,165 172,155 V115 Q172,105 182,105 Z', 'none', 4, Y)
+        + `<text x="250" y="156" font-family="${FN}" font-size="62" fill="url(#ws29y)" text-anchor="middle" textLength="132" lengthAdjust="spacingAndGlyphs"${halo(K, 6)}>2029</text>`
+        + `<rect data-edge="" x="-64" y="-160" width="628" height="662" fill="none"/>`; } };
+
   return out;
 };
 Object.assign(module.exports, { KEEP, wsFile });

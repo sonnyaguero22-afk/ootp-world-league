@@ -7109,5 +7109,40 @@
   "#E8743B",
   "#FFFFFF",
   "#FFEA01"
+ ],
+ "lima_incas_2029.png": [
+  "#7A1F2B",
+  "#D9A62E"
+ ],
+ "allstar_2029.png": [
+  "#5FA58B",
+  "#E8562A",
+  "#7A3B1E",
+  "#FFFFFF"
+ ],
+ "ws_2029.png": [
+  "#14213D",
+  "#C8102E",
+  "#0E5A3C",
+  "#F0D48A"
+ ],
+ "anchorage_midnight_suns.png": [
+  "#24356B",
+  "#FF9E1B"
+ ],
+ "sendai_crescents.png": [
+  "#14213F",
+  "#E3B938"
+ ],
+ "milwaukee_brewers_2030.png": [
+  "#0A2351",
+  "#B6922E",
+  "#FFFFFF"
+ ],
+ "winnipeg_grain_kings_2030.png": [
+  "#1B3F8B",
+  "#E0A526",
+  "#FFFFFF",
+  "#B3282D"
  ]
 }
