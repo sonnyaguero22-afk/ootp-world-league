@@ -6208,5 +6208,31 @@
   "#1F4E9E",
   "#C98B4B",
   "#FFFFFF"
+ ],
+ "rome_gladiators_2011.png": [
+  "#791730",
+  "#A1A9AD",
+  "#FFFFFF"
+ ],
+ "surabaya_sharks_2011.png": [
+  "#0B6E6E",
+  "#A7B1B7"
+ ],
+ "culiacan_tomateros_2011.png": [
+  "#C8231C",
+  "#2E7D32",
+  "#FFFFFF"
+ ],
+ "allstar_2011.png": [
+  "#4F6B3A",
+  "#C5242B",
+  "#1E7FB8",
+  "#F4B82E"
+ ],
+ "ws_2011.png": [
+  "#14213D",
+  "#C8102E",
+  "#0E5A3C",
+  "#F0D48A"
  ]
 }

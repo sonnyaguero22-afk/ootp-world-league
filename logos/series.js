@@ -451,6 +451,45 @@ module.exports = ({ SANS }) => {
         + FL.map((q, i) => nut(q, i + 6)).join('')
         + words(K, h(K, 26), 8) + words(K, h(K, 24)) + arc('WORLD', 'ws10a', 430, 128, RD, h(RD, 3), 5) + arc('SERIES', 'ws10b', 430, 122, GD, h(GD, 3), 5) + words(C)
         + yr(K, h(K, 26), 5) + yr(K, h(K, 24)) + yr(YD, '', 4) + yr('url(#ws10y)'); } };
+  // 2011: a ball cap, half and half, with the name in raised embroidery
+  out['ws_2011.png'] = { colors: ['#14213D', '#C8102E', '#0E5A3C', '#F0D48A'],
+    about: "The winners are handed one before they have got their breath back. The 2011 logo is a ball cap, one side in the Americas' red and the other in the World's green, sewn together up the middle, with the name of the series in raised embroidery and the year on the bill. It is the grandchild of the straw hat on the first of these logos. In New York in 1849 the Knickerbockers chose straw hats for the first baseball uniform, and by 1860 the Excelsior club of Brooklyn was wearing a snug cap with a long bill and a button on top, which is close to what everyone has worn since. No club appears on it.",
+    svg: () => {
+      const n1 = v => (+v).toFixed(1);
+      const range = (n, g) => Array.from({ length: n }, (_, i) => g(i)).join('');
+      const p = (d, fill, w = 0, stroke = 'none', extra = '') => `<path d="${d}" fill="${fill}" stroke="${stroke}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"${extra}/>`;
+      const ln = (d, c, w, extra = '') => p(d, 'none', w, c, extra);
+      const dot = (x, y, r, fill, w = 0, stroke = 'none', extra = '') => `<circle cx="${n1(x)}" cy="${n1(y)}" r="${n1(r)}" fill="${fill}" stroke="${stroke}" stroke-width="${w}"${extra}/>`;
+      const box = (x, y, w, h) => `<rect data-edge="" x="${x}" y="${y}" width="${w}" height="${h}" fill="none"/>`;
+      const g = (t, ...s) => `<g transform="${t}">${s.join('')}</g>`;
+      const clip = (id, d, inner) => `<clipPath id="${id}"><path d="${d}"/></clipPath><g clip-path="url(#${id})">${inner}</g>`;
+      const lin = (id, stops, dir = 'x1="0" y1="0" x2="0" y2="1"') => `<linearGradient id="${id}" ${dir}>${stops.map(([o, c]) => `<stop offset="${o}" stop-color="${c}"/>`).join('')}</linearGradient>`;
+      const halo = (c, w) => ` stroke="${c}" stroke-width="${w}" paint-order="stroke" stroke-linejoin="round"`;
+      const fit = w => ` textLength="${w}" lengthAdjust="spacingAndGlyphs"`;
+      const onPath = (id, size, fill, fam, t, w, extra = '') => `<text font-family="${fam}" font-size="${size}" fill="${fill}" text-anchor="middle"${extra}><textPath href="#${id}" startOffset="50%"${fit(w)}>${t}</textPath></text>`;
+      const N = '#14213D', R = '#C8102E', G = '#0E5A3C', K = '#0A1226', RL = '#E04358', RD = '#8E0C22', RH = '#F9A3AC', GL = '#1F7D53', GD = '#063A25', GH = '#83CFA8', C = '#FFF8E6', CD = '#D8C79C', Y = '#E0A93A', YL = '#F9DB86', YH = '#FFF4CC', YD = '#8A5A0E', NL = '#33497A', FN = 'Rockwell Extra Bold, Rockwell, serif';
+      const CR = 'M40,388 C22,290 34,176 92,104 C132,54 190,30 250,30 C310,30 368,54 408,104 C466,176 478,290 460,388 C400,350 330,338 250,338 S100,350 40,388 Z';
+      const BILL = 'M40,384 C104,346 176,334 250,334 S396,346 460,384 C508,412 546,456 556,506 C560,528 544,540 524,532 C440,500 348,488 250,488 S60,500 -24,532 C-44,540 -60,528 -56,506 C-46,456 -8,412 40,384 Z';
+      const LIP = 'M-56,506 C-60,528 -44,540 -24,532 C60,500 152,488 250,488 S440,500 524,532 C544,540 560,528 556,506 C560,540 552,560 528,554 C440,522 348,512 250,512 S60,522 -28,554 C-52,560 -60,540 -56,506 Z';
+      const row = k => { const q = (a, b) => n1(a + (b - a) * k); return `M${q(40, -44)},${q(388, 520)} C${q(104, 60)},${q(350, 484)} ${q(176, 152)},${q(338, 474)} 250,${q(338, 474)} S${q(396, 440)},${q(350, 484)} ${q(460, 544)},${q(388, 520)}`; };
+      const words = (f, e = '', dy = 0) => g(`translate(0 ${dy})`, onPath('ws11a', 108, f, FN, 'WORLD', 356, e), onPath('ws11b', 108, f, FN, 'SERIES', 404, e));
+      const yr = (f, e = '', dy = 0) => g(`translate(0 ${dy})`, onPath('ws11c', 100, f, FN, '2011', 250, e));
+      const btn = (f, s, w) => `<ellipse cx="250" cy="28" rx="26" ry="15" fill="${f}" stroke="${s}" stroke-width="${w}"/>`;
+      const sil = (c, w) => [CR, BILL, LIP].map(d => p(d, c, w, c)).join('') + btn(c, c, w) + words(c, halo(c, w + 6));
+      const S1 = 'M250,30 C196,70 130,170 118,360', S2 = 'M250,30 C304,70 370,170 382,360';
+      const dbl = (d, c, o) => ln(d, c, 4, ` stroke-dasharray="10 7" transform="translate(${o} 0)"`);
+      const twill = c => range(60, i => ln(`M${-60 + i * 11},400 l130,-400`, c, 3.4, ' opacity=".5"'));
+      return `<defs><path id="ws11a" d="M28,222 Q250,146 472,222"/><path id="ws11b" d="M-4,326 Q250,248 504,326"/><path id="ws11c" d="M100,458 Q250,440 400,458"/>${lin('ws11y', [[.2, YH], [.6, YL], [1, Y]])}${lin('ws11n', [[0, K], [.3, N], [.8, NL], [1, N]])}<pattern id="ws11h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(28)"><path d="M0,2 H7" stroke="${CD}" stroke-width="2.4" opacity=".75"/></pattern></defs>`
+        + box(-86, -20, 672, 606) + sil(K, 52) + sil(C, 36) + sil(K, 16)
+        // the bill, stitched in rows and piped in gold
+        + p(LIP, YD, 9, K) + p(BILL, 'url(#ws11n)', 10, K) + clip('ws11d', BILL, range(7, i => ln(row(.16 + i * .125), i % 2 ? NL : '#5870A8', 3.6, ' stroke-dasharray="11 7"')) + p('M20,390 C100,340 180,330 250,330 S400,340 480,390 L470,410 C400,366 330,356 250,356 S100,366 30,410 Z', K, 0, 'none', ' opacity=".6"')) + ln('M-46,524 C60,486 152,478 250,478 S440,486 546,524', K, 14) + ln('M-46,524 C60,486 152,478 250,478 S440,486 546,524', YL, 6)
+        // the crown: twill, panels and seams
+        + p(CR, R, 10, K) + clip('ws11k', CR, clip('ws11l', 'M0,0 H250 V400 H0 Z', twill(RL) + p('M30,390 C10,250 40,120 110,80 C76,170 70,290 84,390 Z', RD, 0, 'none', ' opacity=".75"') + ln('M150,96 C176,72 204,58 232,52', RH, 10)) + clip('ws11r', 'M250,0 H500 V400 H250 Z', p('M250,0 H500 V400 H250 Z', G) + twill(GL) + p('M470,390 C490,250 460,120 390,80 C424,170 430,290 416,390 Z', GD, 0, 'none', ' opacity=".8"') + ln('M272,52 C296,56 320,66 340,82', GH, 10))
+          + ln(S1, RD, 7) + dbl(S1, RH, -10) + dbl(S1, RH, 10) + ln(S2, GD, 7) + dbl(S2, GH, -10) + dbl(S2, GH, 10) + ln('M250,30 V400', K, 9) + dbl('M250,46 V400', RH, -12) + dbl('M250,46 V400', GH, 12))
+        + p(CR, 'none', 10, K) + [[168, 116, RD], [332, 116, GD]].map(([x, y, a]) => dot(x, y, 13, a, 6, K) + dot(x, y, 5, K)).join('')
+        + btn(Y, K, 9) + ln('M236,24 C242,20 252,19 260,20', YH, 6)
+        + words(K, halo(K, 28), 8) + words(K, halo(K, 26)) + words(CD, halo(CD, 4), 6) + words(C) + words('url(#ws11h)')
+        + yr(K, halo(K, 18), 4) + yr(YD, '', 4) + yr('url(#ws11y)'); } };
   return out;
 };
 Object.assign(module.exports, { KEEP, wsFile });
