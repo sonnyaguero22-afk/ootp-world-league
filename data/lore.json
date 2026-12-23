@@ -1465,5 +1465,26 @@
  {"y":2003,"t":25,"c":"gamble","n":1,"i":0,"from":2002,"text":"The inquiry into [t25] heard eleven witnesses. Two changed their stories on the stairs. The result stood."},
  {"y":2003,"t":770,"c":"land","n":0,"i":0,"from":2003,"text":"[S770] owners bought the fields beside Stade de Matonge a week before the city announced a road through them."},
  {"y":2003,"v":2008,"text":"A delegate who had voted for Naples was asked about his new car. He said it was not new."}
+],
+"2004": [
+ {"y":2004,"r":"Lake Erie rivalry","p":"10-40","k":"back","i":0,"x":10,"d":"08-14","text":"The ban on travelling supporters ended. Several hundred of [g10] went to the August 14 game and were walked to their seats by police. Nothing happened, which the papers reported at length."},
+ {"y":2004,"r":"Lone Star rivalry","p":"15-38","k":"show","i":1,"x":38,"text":"The ten-gallon hat spent the season on tour in Houston: a bar window, a barber's, and the front row of a wedding photograph."},
+ {"y":2004,"r":"California rivalry","p":"20-48","k":"show","i":3,"x":48,"d":"04-08","text":"[G20] came to the April 8 game with eleven copies of the foghorn and invited [g48] to pick the real one."},
+ {"y":2004,"r":"Cascadia rivalry","p":"4-12","k":"board","i":0,"x":12,"d":"05-27","text":"The two boards had always eaten together before the game. On May 27 they did not, and neither would say who had cancelled."},
+ {"y":2004,"r":"Clásico venezolano","p":"16-46","k":"ultras","i":3,"x":46,"d":"05-12","text":"[G46] tried to take the [n16] banner off the rail on May 12. 32 people were hurt over eleven yards of cloth."},
+ {"y":2004,"r":"Superclásico de las Américas","p":"6-25","k":"truce","i":4,"x":25,"text":"[G25] and [g6] played each other at baseball to settle it. It was a draw, stopped by darkness, and the truce has been dated from there."},
+ {"y":2004,"r":"El Clásico","p":"52-93","k":"truce","i":0,"x":93,"text":"[G93] and [g52] signed a truce on the back of a scorecard."},
+ {"y":2004,"r":"Der Klassiker","p":"75-88","k":"board","i":1,"x":75,"d":"07-15","text":"[T75] told the league that [t88] had flooded the infield before the July 15 game. [T88] said it had rained. It had not."},
+ {"y":2004,"r":"Habsburg rivalry","p":"80-96","k":"prank","i":18,"x":96,"d":"05-12","text":"The organist at Gasometer-Stadion played [s96] song by mistake on May 12. He was asked whether it was a mistake and said it was a good song."},
+ {"y":2004,"r":"Kantō–Kansai rivalry","p":"70-94","k":"steal","i":5,"x":70,"d":"08-12","text":"[G70] came to the August 12 game with an empty crate and left with a full one. The lucky raccoon has not been seen in Osaka since."},
+ {"y":2004,"r":"Trans-Tasman rivalry","p":"73-83","k":"prank","i":11,"x":73,"d":"09-29","text":"[G73] put [t83] up for sale in the small ads before the September 29 game: one ball club, some wear, no reasonable offer refused."},
+ {"y":2004,"r":"East River rivalry","p":"8-417","k":"dinner","i":1,"x":417,"text":"The boards made it up, 27 years on. [T417] sent a case of wine, and [t8] sent it back, opened and approved."},
+ {"y":2004,"r":"Ohio rivalry","p":"40-418","k":"home","i":0,"x":40,"text":"The red sock came home three years after it was taken. Two of [g418] had joined the other side, paid their dues for a season, and walked out with it under a coat."},
+ {"y":2004,"r":"China coast rivalry","p":"74-421","k":"board","i":5,"x":421,"d":"08-17","text":"The two presidents would not shake hands before the August 17 game. A photographer waited two hours for it."},
+ {"y":2004,"t":25,"c":"gamble","n":2,"i":0,"from":2002,"text":"The gamblers were banned from every ballpark in the league. [T25] were cleared, and nobody in the other stands has ever let them forget it."},
+ {"y":2004,"t":770,"c":"land","n":1,"i":1,"from":2003,"text":"The papers on [s770] land deal were delivered to the inquiry wet."},
+ {"y":2004,"t":35,"c":"tickets","n":0,"i":0,"from":2004,"text":"Half the seats for [s35] postseason games were gone before the ticket office opened."},
+ {"y":2004,"v":2004,"text":"Yokohama staged the Classic it had won so noisily. Naples sent flowers, and an accountant. India won it, and left the other two to their argument."},
+ {"y":2004,"v":2008,"text":"Marseille's committee sent Naples' an invoice for its whole campaign."}
 ]
 }

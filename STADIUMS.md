@@ -8,7 +8,7 @@ Enter each change in OOTP (the autopilot does it from `autopilot/offseason.json`
 
 Club legends go with the club: each park holds the club's Hall of Fame gallery and statues (`hof.js`), which move to a new park when it opens; `autopilot/offseason.json` lists them as `legends` on each new park. When naming a future park or part of one, a club legend already in its hall is a good name.
 
-Club kinds: 50 lifers, 110 traditional, 56 movers.
+Club kinds: 52 lifers, 110 traditional, 56 movers.
 
 | Season | Club | Change | Park | Capacity | Notes |
 |---|---|---|---|---|---|
@@ -1271,7 +1271,9 @@ Club kinds: 50 lifers, 110 traditional, 56 movers.
 | 2003 | Stockholm Crowns | New ballpark | Sickla Udde Bollpark | 42,600 | modern ballpark: a new home |
 | 2003 | Wellington Gales | Modernization | Kilbirnie Park | 39,600 | suites added, the outfield rebuilt |
 | 2004 | Bordeaux Vignerons | Renovation | Parc Lescure | 36,700 | rebuilt in place, same name |
+| 2004 | Curitiba Pinheiros | New ballpark | Estádio do Barigui | 31,000 | the park the club joined the league with |
 | 2004 | Delhi Rajas | New ballpark | Purana Qila Ground | 39,900 | modern ballpark: a new home |
+| 2004 | Guangzhou Rams | New ballpark | Ersha Island Ballpark | 42,000 | the park the club joined the league with |
 | 2004 | Indianapolis Racers | New ballpark | Indiana Avenue Park | 39,700 | modern ballpark: a new home |
 | 2004 | Kaohsiung Whales | New ballpark | Love River Park | 42,100 | modern ballpark: a new home |
 | 2004 | Kuala Lumpur Harimau | Modernization | Ampang Stadium | 34,600 | new clubhouses and press box, a few seats removed |
