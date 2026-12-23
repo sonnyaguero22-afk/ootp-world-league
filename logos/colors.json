@@ -5507,5 +5507,26 @@
  "div_southeast_asia_1969.png": [
   "#4A2A6B",
   "#D4AF37"
+ ],
+ "tehran_simurghs_1997.png": [
+  "#6A2C70",
+  "#F2A541",
+  "#FFFFFF",
+  "#C8283C"
+ ],
+ "mazatlan_faroleros_1997.png": [
+  "#0B3C5D",
+  "#F2A900",
+  "#FFFFFF"
+ ],
+ "boise_spuds_1997.png": [
+  "#6B4226",
+  "#F2C14E",
+  "#FFFFFF"
+ ],
+ "allstar_1997.png": [
+  "#8A1538",
+  "#C5A253",
+  "#4C9A86"
  ]
 }
