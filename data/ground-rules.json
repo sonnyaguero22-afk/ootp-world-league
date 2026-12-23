@@ -738,5 +738,7 @@
  "931": {
   "Stadion Praski": "At five in the afternoon on the first of August the game stops, wherever the ball is, and everyone stands for a minute."
  },
+ "938": {"Barelas Park":"When a balloon drifts over the field during the October fiesta, play stops until its shadow has left the grass."},
+ "939": {"Tuul Park":"A ball that rolls under the felt of the bullpen ger is a double, and the fielder must go in by the door."},
  "_how": "One ground rule for each ballpark, written from its own setting (Sonny, December 2026: keep the parks unique). Keyed by OOTP team id, then by the ballpark's name; shown on its page. Site lore only: OOTP has no ground rules. Write one for every new park when it opens, never the same one twice."
 }
