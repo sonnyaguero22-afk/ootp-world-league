@@ -4,7 +4,8 @@
 //   1978-1984  the straw boater with the double-V W (below)
 //   1985-1991  the hat seen from above, a ball for its crown (ws_1985.png)
 //   1992-1997  one design with only the year changing, a file a season
-//   1998, 1999 one design for the two, a championship ring with no year on it (ws_1998.png); from 2000 a new logo every year
+//   1998, 1999 one design for the two, a championship ring with no year on it (ws_1998.png); from 2000 a new logo every year,
+//   each with its year in the art and so no entry in KEEP: 2000 the year counter rolling over (ws_2000.png)
 const KEEP = { 1978: 1984, 1985: 1991, 1998: 1999 };
 
 // The logo file for a season's series, or '' if none is drawn: its own, or the design still in use from an earlier year.
@@ -115,6 +116,33 @@ module.exports = ({ SANS }) => {
         + el(238, 206, YX, 9, K, 16) + el(238, 206, 'url(#ws98g)', 9, K) + rng(72, i => { const a = i * 5, lit = Math.cos((a + 125) * Math.PI / 180); return `<circle cx="${E(227, 195, a).split(',')[0]}" cy="${E(227, 195, a).split(',')[1]}" r="6" fill="${lit > -.2 ? YH : YL}" stroke="${YX}" stroke-width="3"/>`; }) + el(214, 182, N, 6, K) + rng(48, i => p(`M${cx},${cy} L${E(210, 178, i * 7.5)} L${E(210, 178, i * 7.5 + 3.75)} Z`, NM))
         + A(4, YX, h(K, 6)) + A(0, 'url(#ws98g)', h(K, 5)) + A(0, YL) + B(4, YX, h(K, 6)) + B(0, YL, h(K, 5))
         + p(DIA, K, 34, K) + p(DIA, 'url(#ws98g)', 22, YL) + p(DIA, K, 8, K) + stone + p(DIA, 'none', 5, K) + ln(`M${cx},${cy - DY} V${cy + DY}`, YL, 6) + base(cx, cy - DY) + base(cx + D, cy) + base(cx, cy + DY) + base(cx - D, cy); } };
+  // 2000: a new logo every year from here on. The year wheel rolls over from 1999, all four numbers at once
+  out['ws_2000.png'] = { colors: [N, R, G, S],
+    about: 'All four numbers of the year change at once, which had not happened since the year 1000. The league, which had kept each World Series logo for years at a time, starts this fall to draw a new one every season, and the first is a counter caught as 1999 rolls away over the top. Two wheels are red for the Americas and two green for the World. They turn in a case of baseball leather, stitched like the ball, and behind it is home plate. Some people will tell you that the new millennium does not begin until 2001. They are right, and nobody waited. No club or city appears on it.',
+    svg: () => { const n = v => (+v).toFixed(1), K = '#0A1226', W = '#FFFFFF', PS = '#D5DCE8', PD = '#A9B4C8', YH = '#FFF6D2', YL = '#F7D774', Y = '#DDA32E', YD = '#9C6411', YX = '#57340A', RL = '#EE4A5C', RD = '#84091C', RX = '#4E0410', GL = '#2E9A69', GD = '#06402A', GX = '#032417', FN = 'Eras Bold ITC, Franklin Gothic Heavy, DejaVu Sans, sans-serif', FD = 'Franklin Gothic Heavy, Arial Black, DejaVu Sans, sans-serif';
+      const p = (d, f, w = 0, s = 'none', e = '') => `<path d="${d}" fill="${f}" stroke="${s}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"${e}/>`, ln = (d, c, w, e = '') => p(d, 'none', w, c, e);
+      const rng = (k, f) => Array.from({ length: k }, (_, i) => f(i)).join(''), clip = (id, d, x) => `<clipPath id="${id}"><path d="${d}"/></clipPath><g clip-path="url(#${id})">${x}</g>`;
+      const h = (c, w) => ` stroke="${c}" stroke-width="${w}" paint-order="stroke" stroke-linejoin="round"`, tx = (x, y, s, f, t, w, fam, e = '') => `<text x="${x}" y="${y}" font-family="${fam}" font-size="${s}" fill="${f}" text-anchor="middle" textLength="${w}" lengthAdjust="spacingAndGlyphs"${e}>${t}</text>`;
+      const PL = 'M58,-4 H442 V402 L250,586 L58,402 Z', T = 124, H = 216, HOUS = `M-20,${T - 38} H520 Q564,${T - 38} 564,${T + 6} V${T + H - 6} Q564,${T + H + 38} 520,${T + H + 38} H-20 Q-64,${T + H + 38} -64,${T + H - 6} V${T + 6} Q-64,${T - 38} -20,${T - 38} Z`;
+      const sil = (c, w) => p(PL, c, w, c) + p(HOUS, c, w, c);
+      const mid = T + H / 2, wheel = i => { const x = -20 + i * 136, w = 132, d = `M${x},${T} h${w} v${H} h${-w} Z`, c = i < 2 ? [R, RL, RD, RX] : [G, GL, GD, GX], cx = x + w / 2;
+        // a number on the wheel: k = -1 above, 0 facing us, 1 below, squeezed as it turns away
+        const num = (t, y, sy, f, e = '') => `<g transform="translate(${cx} ${y}) scale(1 ${sy})">${tx(0, 0, 178, f, t, 106, FD, e)}</g>`;
+        return clip('ws00w' + i, d, p(d, c[0]) + p(`M${x},${T + 34} h${w} v58 h${-w} Z`, c[1], 0, 'none', ' opacity=".8"') + p(`M${x},${T + 50} h${w} v18 h${-w} Z`, W, 0, 'none', ' opacity=".28"') + p(`M${x},${T + H - 62} h${w} v70 h${-w} Z`, c[2]) + p(`M${x},${T} h${w} v18 h${-w} Z M${x},${T + H - 22} h${w} v30 h${-w} Z`, c[3])
+          + rng(9, k => { const a = -80 + k * 20, y = mid + (H / 2) * Math.sin(a * Math.PI / 180); return p(`M${x},${n(y - 5)} h12 v${n(10 * Math.cos(a * Math.PI / 180) + 2)} h-12 Z M${x + w},${n(y - 5)} h-12 v${n(10 * Math.cos(a * Math.PI / 180) + 2)} h12 Z`, c[3]); })
+          + num('1999'[i], T + 29, .42, YL) + num('3111'[i], T + H + 16, .3, Y, ' opacity=".55"')
+          + num('2000'[i], mid + 67, 1, K, h(K, 15)) + num('2000'[i], mid + 63, 1, W) + `<clipPath id="ws00h${i}"><path d="M${x},${mid + 8} h${w} v90 h${-w} Z"/></clipPath><g clip-path="url(#ws00h${i})">${num('2000'[i], mid + 63, 1, S)}</g>`) + p(d, 'none', 8, K); };
+      return `<defs><linearGradient id="ws00g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${YH}"/><stop offset=".3" stop-color="${YL}"/><stop offset=".55" stop-color="${Y}"/><stop offset=".8" stop-color="${YL}"/><stop offset="1" stop-color="${YD}"/></linearGradient></defs>`
+        + '<rect data-edge="" x="-90" y="-26" width="680" height="636" fill="none"/>' + sil(K, 44) + sil(C, 30) + sil(K, 12)
+        // home plate
+        + p(PL, N, 10, K) + p('M78,16 H422 V394 L250,558 L78,394 Z', W, 6, K) + clip('ws00p', 'M78,16 H422 V394 L250,558 L78,394 Z', p('M250,558 L78,394 V376 L250,540 L422,376 V394 Z', PD) + p('M422,16 H404 V386 H422 Z', PS) + p('M78,366 H422 V388 H78 Z', PD, 0, 'none', ' opacity=".7"')) + p('M78,16 H422 V394 L250,558 L78,394 Z', 'none', 6, K)
+        // the housing: baseball leather, stitched above and below the wheels
+        + p(HOUS, C, 9, K) + clip('ws00c', HOUS, p(`M-70,${T + H + 16} H570 V${T + H + 50} H-70 Z M540,60 H570 V400 H540 Z`, '#D9D3C2')) + p(HOUS, 'none', 8, K)
+        + [T - 23, T + H + 23].map((y, i) => ln(`M-26,${y} H526`, RD, 4) + rng(19, k => ln(`M${-22 + k * 30.5},${y - 9} l9,9 l-9,9`, R, 6))).join('')
+        + p(`M-34,${T - 10} H534 V${T + H + 10} H-34 Z`, 'url(#ws00g)', 6, K)
+        + rng(4, wheel)
+        + tx(250, 72, 72, N, 'WORLD', 290, FN) + tx(250, 440, 70, N, 'SERIES', 230, FN)
+        + p('M250,460 L292,500 L250,540 L208,500 Z', 'url(#ws00g)', 7, K) + p('M250,476 L225,500 L250,524 Z', R) + p('M250,476 L275,500 L250,524 Z', G) + p('M250,476 L225,500 H250 Z', RL) + p('M250,476 L275,500 H250 Z', GL); } };
   return out;
 };
 Object.assign(module.exports, { KEEP, wsFile });

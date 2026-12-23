@@ -3713,6 +3713,12 @@
   "#0E5A3C",
   "#F0D48A"
  ],
+ "ws_2000.png": [
+  "#14213D",
+  "#C8102E",
+  "#0E5A3C",
+  "#F0D48A"
+ ],
  "oklahoma_city_comets_1974.png": [
   "#005DAA",
   "#89D1F4"
@@ -5476,6 +5482,20 @@
  "tulsa_drillers_2000.png": [
   "#0F4C4A",
   "#C8733A"
+ ],
+ "milan_vipers_2000.png": [
+  "#000000",
+  "#D8C18D"
+ ],
+ "shanghai_dragons_2000.png": [
+  "#008CC1",
+  "#BE1E2D"
+ ],
+ "allstar_2000.png": [
+  "#E8336D",
+  "#F6B92E",
+  "#A9683A",
+  "#22305E"
  ],
  "classic_1904.png": [
   "#123A5E",
