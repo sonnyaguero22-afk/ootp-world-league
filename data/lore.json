@@ -1424,5 +1424,25 @@
  {"y":2001,"r":"Ohio rivalry","p":"40-418","k":"steal","i":1,"x":40,"d":"05-06","text":"The red sock vanished on the morning of May 6. A note in its place said \"Borrowed.\" [G40] were seen with it that night."},
  {"y":2001,"r":"Mediterranean derby","p":"52-514","k":"prank","i":15,"x":52,"d":"04-29","text":"[G52] joined [g514] for one day on April 29, all of them, and voted to change the group's colors."},
  {"y":2001,"t":10,"c":"ages","n":1,"i":1,"from":2000,"text":"An inquiry checked every birth certificate in [s10] farm system. Two were for the same mother, five months apart."}
+],
+"2002": [
+ {"y":2002,"r":"Lake Erie rivalry","p":"10-40","k":"ban","i":0,"x":10,"len":2,"text":"After the fighting of June 1, [y2001], the league barred travelling supporters from this fixture for two seasons."},
+ {"y":2002,"r":"Missouri rivalry","p":"5-21","k":"back","i":1,"x":5,"d":"07-28","text":"Travelling supporters were let back in on July 28. [G5] had printed tickets for all the games they had missed, and threw them in the air at once."},
+ {"y":2002,"r":"Beltway rivalry","p":"1-45","k":"ban","i":0,"x":1,"len":3,"text":"After the fighting of June 15, [y2001], the league barred travelling supporters from this fixture for three seasons."},
+ {"y":2002,"r":"Lone Star rivalry","p":"15-38","k":"steal","i":7,"x":38,"d":"05-03","text":"[G38] staged a fight among themselves at Buffalo Bayou Park on May 3. While everybody watched, two more of them carried the ten-gallon hat out by the side gate."},
+ {"y":2002,"r":"I-35 rivalry","p":"2-42","k":"umpire","i":3,"x":42,"d":"06-14","text":"[T42] lost 4–3 on June 14 on a play at first. A plaster cast of the footprint was made that evening and has been offered as evidence ever since."},
+ {"y":2002,"r":"California rivalry","p":"20-48","k":"umpire","i":1,"x":48,"d":"07-12","text":"[T48] lost 2–1 on July 12 and asked for the game to be replayed. The league said no. They have asked again every spring."},
+ {"y":2002,"r":"Clásico del Caribe","p":"7-19","k":"sneak","i":2,"x":19,"d":"04-03","text":"Still barred from Parque del Condado, [g19] rented every window of the building across the street for the April 3 game and sang from there. [T7] won 8–7."},
+ {"y":2002,"r":"Superclásico de las Américas","p":"6-25","k":"clash","i":5,"x":6,"d":"06-12","text":"The June 12 game started with one stand empty: both sets of supporters were still outside, fighting over who went in first. 79 people were hurt."},
+ {"y":2002,"r":"El Clásico","p":"52-93","k":"sneak","i":2,"x":93,"d":"09-05","text":"Still barred from Estadio Municipal de Barcelona, [g93] rented every window of the building across the street for the September 5 game and sang from there. [T52] won 22–2."},
+ {"y":2002,"r":"Der Klassiker","p":"75-88","k":"umpire","i":1,"x":75,"d":"03-28","text":"[T75] lost 4–3 on March 28 and asked for the game to be replayed. The league said no. They have asked again every spring."},
+ {"y":2002,"r":"Derby del Sole","p":"78-86","k":"prank","i":15,"x":78,"d":"05-03","text":"[G78] joined [g86] for one day on May 3, all of them, and voted to change the group's colors."},
+ {"y":2002,"r":"South African rivalry","p":"66-99","k":"prank","i":23,"x":66,"d":"06-10","text":"[G66] sent [t99] a map of the way home before the June 10 game. [T66] won 10–1."},
+ {"y":2002,"r":"Sydney–Melbourne rivalry","p":"54-73","k":"years","i":3,"x":73,"d":"04-10","text":"For the April 10 game, 100 years after the Pie Game, both clubs printed the story of it in their programs. The two stories share a date."},
+ {"y":2002,"r":"East River rivalry","p":"8-417","k":"ban","i":1,"x":8,"len":4,"text":"After the fighting of June 19, [y2001], both clubs stopped selling tickets to anyone with an address in the other's city. It was to last four seasons."},
+ {"y":2002,"r":"Clássico Rio–São Paulo","p":"25-419","k":"prank","i":14,"x":419,"d":"09-03","text":"A telegram told [t25] that the September 3 game had been moved forward an hour. They warmed up in front of nobody."},
+ {"y":2002,"t":10,"c":"ages","n":2,"i":1,"from":2000,"text":"[T10] paid a fine. The players kept their places and got their real birthdays back."},
+ {"y":2002,"t":25,"c":"gamble","n":0,"i":0,"from":2002,"text":"A gambler told a newspaper he had paid for [s25] 5–1 loss to [t6] on May 12. He would not say whom he had paid."},
+ {"y":2002,"v":2004,"text":"The inquiry's report was published with every name crossed out. In one copy, by mistake, they were not. It was bought within the hour."}
 ]
 }
