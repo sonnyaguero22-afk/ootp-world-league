@@ -8,7 +8,7 @@ Enter each change in OOTP (the autopilot does it from `autopilot/offseason.json`
 
 Club legends go with the club: each park holds the club's Hall of Fame gallery and statues (`hof.js`), which move to a new park when it opens; `autopilot/offseason.json` lists them as `legends` on each new park. When naming a future park or part of one, a club legend already in its hall is a good name.
 
-Club kinds: 54 lifers, 110 traditional, 56 movers.
+Club kinds: 56 lifers, 110 traditional, 56 movers.
 
 | Season | Club | Change | Park | Capacity | Notes |
 |---|---|---|---|---|---|
@@ -1309,6 +1309,8 @@ Club kinds: 54 lifers, 110 traditional, 56 movers.
 | 2007 | Auckland Tuatara | New ballpark | Viaduct Basin Park | 40,100 | modern ballpark: a new home |
 | 2007 | Chihuahua Revolucionarios | Renovation | Parque Nombre de Dios | 36,300 | rebuilt in place, same name |
 | 2007 | Culiacán Tomateros | New ballpark | Estadio Tres Ríos | 40,800 | modern ballpark: a new home |
+| 2007 | Dar es Salaam Dhows | New ballpark | Msasani Bay Park | 35,000 | the park the club joined the league with |
+| 2007 | El Paso Chihuahuas | New ballpark | Chamizal Park | 33,500 | the park the club joined the league with |
 | 2007 | Glasgow Thistles | New ballpark | Broomielaw Park | 41,300 | modern ballpark: a new home |
 | 2007 | Guatemala City Quetzales | New ballpark | Parque Gerona | 39,900 | modern ballpark: a new home |
 | 2007 | Kinshasa Leopards | Modernization | Stade de Matonge | 40,400 | new clubhouses and press box, a few seats removed |

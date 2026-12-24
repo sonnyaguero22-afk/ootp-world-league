@@ -1524,5 +1524,18 @@
  {"y":2006,"t":35,"c":"tickets","n":2,"i":0,"from":2004,"text":"[S35] box office manager was banned, and the club sold a section at a dollar a seat for a season, as an apology."},
  {"y":2006,"t":90,"c":"build","n":1,"i":0,"from":2005,"text":"The league asked [t90] for the other bids on the press box. There had not been any."},
  {"y":2006,"v":2008,"text":"The inquiry's report was published with every name crossed out. In one copy, by mistake, they were not. It was bought within the hour."}
+],
+"2007": [
+ {"y":2007,"r":"Florida rivalry","p":"32-35","k":"clash","i":5,"x":32,"d":"04-29","text":"The April 29 game started with one stand empty: both sets of supporters were still outside, fighting over who went in first. 31 people were hurt."},
+ {"y":2007,"r":"Lone Star rivalry","p":"15-38","k":"umpire","i":0,"x":38,"d":"05-23","text":"One call decided the May 23 game. [T38], beaten 4–3, printed a nine-page dossier on the umpire's eyesight and mailed it to every club."},
+ {"y":2007,"r":"California rivalry","p":"20-48","k":"clash","i":3,"x":20,"d":"06-07","text":"A row in the June 7 crowd spread from one section to six. 35 people were hurt. Each side said the other had started it, and both published a diagram."},
+ {"y":2007,"r":"Clásico del Caribe","p":"7-19","k":"ultras","i":7,"x":7,"d":"03-26","text":"[G19] found their drums cut open before the March 26 game. Three people were hurt that evening. [G7] said they had been at the cinema."},
+ {"y":2007,"r":"Superclásico de las Américas","p":"6-25","k":"broken","i":2,"x":25,"d":"04-28","text":"The truce of [y2004] ended on April 28, over a seat. Ten people were hurt."},
+ {"y":2007,"r":"O Clássico","p":"68-76","k":"umpire","i":5,"x":68,"d":"07-17","text":"[T76] lost 2–1 on July 17 and sent the plate umpire a pair of spectacles. He wore them to the next meeting, and called the first pitch a strike."},
+ {"y":2007,"r":"Der Klassiker","p":"75-88","k":"home","i":0,"x":75,"text":"The beer table came home 18 years after it was taken. Two of [g75] had joined the other side, paid their dues for a season, and walked out with it under a coat."},
+ {"y":2007,"r":"Derby del Sole","p":"78-86","k":"ban","i":0,"x":86,"len":1,"text":"After the fighting of May 16, [y2006], the league barred travelling supporters from this fixture for one season."},
+ {"y":2007,"r":"Sydney–Melbourne rivalry","p":"54-73","k":"sneak","i":1,"x":54,"d":"04-12","text":"Travelling supporters were still barred, so thirty of [g54] took jobs as peanut vendors at White Bay Park for April 12. They sold nothing and sang all afternoon."},
+ {"y":2007,"r":"East River rivalry","p":"8-417","k":"board","i":1,"x":8,"d":"09-27","text":"[T8] told the league that [t417] had flooded the infield before the September 27 game. [T417] said it had rained. It had not."},
+ {"y":2007,"t":90,"c":"build","n":2,"i":1,"from":2005,"text":"[S90] director was banned for life. The builder was paid in full."}
 ]
 }
