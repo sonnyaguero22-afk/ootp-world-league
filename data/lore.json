@@ -1503,5 +1503,26 @@
  {"y":2005,"t":770,"c":"land","n":2,"i":1,"from":2003,"text":"[T770] were fined less than they had made."},
  {"y":2005,"t":35,"c":"tickets","n":1,"i":0,"from":2004,"text":"The missing tickets were traced to [s35] own box office, and from there to a drawer."},
  {"y":2005,"t":90,"c":"build","n":0,"i":1,"from":2005,"text":"The new press box at Seoul Civic Stadium cost three times the estimate. The builder was a director's son."}
+],
+"2006": [
+ {"y":2006,"r":"Lake Erie rivalry","p":"10-40","k":"steal","i":2,"x":40,"d":"03-30","text":"The chrome tiger went missing at Corktown Park on March 30, during [s10] 5–4 win. It turned up a week later in a photograph, in the arms of [g40]."},
+ {"y":2006,"r":"Missouri rivalry","p":"5-21","k":"mock","i":3,"x":5,"d":"06-17","text":"[G5] unrolled a banner about the sign-stealing scandal of [y2005] on June 17. It had a spelling mistake, and [g21] have never stopped mentioning it."},
+ {"y":2006,"r":"I-35 rivalry","p":"2-42","k":"prank","i":7,"x":42,"d":"04-13","text":"[G2] found on April 13 that their section had been painted overnight in [s42] colors. The paint was not dry."},
+ {"y":2006,"r":"Clásico del Caribe","p":"7-19","k":"years","i":0,"x":19,"d":"10-02","text":"100 years after the Rooster Game, both clubs marked it on October 2, each as a victory. [T19] won 7–6."},
+ {"y":2006,"r":"Clásico venezolano","p":"16-46","k":"dinner","i":1,"x":46,"text":"The boards made it up, 13 years on. [T46] sent a case of wine, and [t16] sent it back, opened and approved."},
+ {"y":2006,"r":"Superclásico de las Américas","p":"6-25","k":"home","i":5,"x":6,"text":"[G6] bid for the silver mate at an auction, 25 years after losing it, and paid with a check that came back."},
+ {"y":2006,"r":"North–South rivalry","p":"59-62","k":"prank","i":18,"x":59,"d":"09-01","text":"The organist at Pomona Docks Ground played [s59] song by mistake on September 1. He was asked whether it was a mistake and said it was a good song."},
+ {"y":2006,"r":"Derby del Sole","p":"78-86","k":"ultras","i":0,"x":78,"d":"05-16","text":"[G78] came through the turnstiles at Stadio della Rondinella on May 16 without stopping to pay, and [g86] were waiting. Four people were hurt."},
+ {"y":2006,"r":"Kantō–Kansai rivalry","p":"70-94","k":"years","i":0,"x":70,"d":"06-22","text":"25 years after the Balloon Game, both clubs marked it on June 22, each as a victory. [T70] won 4–0."},
+ {"y":2006,"r":"Korean rivalry","p":"69-90","k":"mock","i":2,"x":69,"d":"07-15","text":"[G69] came to the July 15 game dressed as judges, on account of the press box scandal of [y2005], and passed sentence on [t90] every inning."},
+ {"y":2006,"r":"Sydney–Melbourne rivalry","p":"54-73","k":"ban","i":1,"x":73,"len":2,"text":"After the fighting of August 2, [y2005], both clubs stopped selling tickets to anyone with an address in the other's city. It was to last two seasons."},
+ {"y":2006,"r":"Trans-Tasman rivalry","p":"73-83","k":"truce","i":2,"x":83,"text":"After the fighting of September 21, [y2000], [g83] and [g73] called a truce. It covered fists and bottles. It did not cover songs."},
+ {"y":2006,"r":"East River rivalry","p":"8-417","k":"back","i":1,"x":8,"d":"10-01","text":"Travelling supporters were let back in on October 1. [G8] had printed tickets for all the games they had missed, and threw them in the air at once."},
+ {"y":2006,"r":"Ohio rivalry","p":"40-418","k":"umpire","i":2,"x":40,"d":"10-03","text":"[T418] lost 2–1 on October 3, and their supporters held a funeral for the strike zone, with a small coffin."},
+ {"y":2006,"r":"Hanshin rivalry","p":"94-442","k":"umpire","i":5,"x":442,"d":"09-20","text":"[T442] lost 2–1 on September 20 and sent the plate umpire a pair of spectacles. He wore them to the next meeting, and called the first pitch a strike."},
+ {"y":2006,"r":"China coast rivalry","p":"74-421","k":"prank","i":3,"x":74,"d":"09-12","text":"[G74] carried a coffin through Hong Kong for [s421] season, behind a band, on the morning of September 12. [T421] won 10–4."},
+ {"y":2006,"t":35,"c":"tickets","n":2,"i":0,"from":2004,"text":"[S35] box office manager was banned, and the club sold a section at a dollar a seat for a season, as an apology."},
+ {"y":2006,"t":90,"c":"build","n":1,"i":0,"from":2005,"text":"The league asked [t90] for the other bids on the press box. There had not been any."},
+ {"y":2006,"v":2008,"text":"The inquiry's report was published with every name crossed out. In one copy, by mistake, they were not. It was bought within the hour."}
 ]
 }
