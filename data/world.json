@@ -540,5 +540,649 @@
     ["Aug", "Paris is liberated.", "world"],
     ["Oct", "The Cardinals beat the Browns in an all-St. Louis World Series.", "sport"],
     ["Dec", "The bandleader Glenn Miller disappears over the English Channel.", "culture"]
+  ],
+  "1945": [
+    ["Jan", "Soviet troops liberate the Auschwitz death camp.", "world"],
+    ["May", "Germany surrenders, ending the war in Europe.", "world"],
+    ["Aug", "Atomic bombs destroy Hiroshima and Nagasaki, and Japan surrenders.", "world"],
+    ["Oct", "The United Nations comes into being.", "world"],
+    ["Oct", "Jackie Robinson signs with the Dodgers organization.", "sport"],
+    ["Dec", "Gabriela Mistral of Chile receives the Nobel Prize in Literature, the first Latin American to win it.", "culture"]
+  ],
+  "1946": [
+    ["Feb", "ENIAC, an electronic computer that fills a room, is shown to the public in Philadelphia.", "science"],
+    ["Jun", "Italians vote to replace their monarchy with a republic.", "world"],
+    ["Jul", "The Philippines becomes independent.", "world"],
+    ["Sep", "The first Cannes Film Festival opens.", "culture"],
+    ["Oct", "Enos Slaughter's mad dash from first wins the World Series for the Cardinals.", "sport"]
+  ],
+  "1947": [
+    ["Apr", "Jackie Robinson plays his first game for the Brooklyn Dodgers, breaking the color line.", "sport"],
+    ["Jun", "The Diary of Anne Frank is published in Amsterdam.", "culture"],
+    ["Aug", "India and Pakistan become independent as British India is partitioned.", "world"],
+    ["Aug", "Thor Heyerdahl's raft Kon-Tiki reaches Polynesia from Peru.", "science"],
+    ["Oct", "Chuck Yeager flies faster than sound.", "science"],
+    ["Dec", "The transistor is demonstrated at Bell Labs.", "science"]
+  ],
+  "1948": [
+    ["Jan", "Mahatma Gandhi is assassinated in Delhi.", "world"],
+    ["May", "The State of Israel is proclaimed, and war follows.", "world"],
+    ["May", "The National Party wins South Africa's election and begins to build apartheid.", "world"],
+    ["Jun", "The Berlin airlift begins.", "world"],
+    ["Jul", "The London Olympics open, the first Summer Games in twelve years.", "sport"],
+    ["Aug", "Babe Ruth dies in New York at 53.", "sport"],
+    ["Dec", "The United Nations adopts the Universal Declaration of Human Rights.", "world"]
+  ],
+  "1949": [
+    ["Apr", "Twelve nations sign the North Atlantic Treaty in Washington.", "world"],
+    ["May", "The plane carrying the Torino football team crashes at Superga, killing everyone aboard.", "sport"],
+    ["Jun", "George Orwell's Nineteen Eighty-Four is published.", "culture"],
+    ["Oct", "Mao Zedong proclaims the People's Republic of China.", "world"],
+    ["Dec", "The Netherlands recognizes Indonesia's independence.", "world"]
+  ],
+  "1950": [
+    ["Jan", "India becomes a republic.", "world"],
+    ["May", "The first Formula One world championship race is run at Silverstone.", "sport"],
+    ["Jun", "North Korea invades the South, and the Korean War begins.", "world"],
+    ["Jul", "Uruguay beats Brazil at the Maracanã to win the World Cup.", "sport"],
+    ["Oct", "Peanuts, by Charles M. Schulz, first appears in newspapers.", "culture"],
+    ["Nov", "Japan plays its first Japan Series.", "sport"]
+  ],
+  "1951": [
+    ["Mar", "The first Asian Games are held in New Delhi.", "sport"],
+    ["Sep", "Akira Kurosawa's Rashomon wins the Golden Lion at Venice.", "culture"],
+    ["Oct", "Bobby Thomson's home run, the Shot Heard Round the World, wins the pennant for the Giants.", "sport"],
+    ["Dec", "Libya becomes independent.", "world"],
+    ["Dec", "An experimental reactor in Idaho makes electricity from nuclear power.", "science"]
+  ],
+  "1952": [
+    ["Feb", "Elizabeth II becomes queen while visiting Kenya.", "world"],
+    ["Jul", "Emil Zátopek wins the 5,000 meters, the 10,000 meters and the marathon at the Helsinki Olympics.", "sport"],
+    ["Jul", "Officers overthrow King Farouk of Egypt.", "world"],
+    ["Jul", "Eva Perón dies in Buenos Aires at 33.", "world"],
+    ["Sep", "Ernest Hemingway's The Old Man and the Sea is published.", "culture"],
+    ["Dec", "A killing smog settles on London for five days.", "world"]
+  ],
+  "1953": [
+    ["Mar", "Joseph Stalin dies.", "world"],
+    ["Apr", "James Watson and Francis Crick describe the double helix of DNA.", "science"],
+    ["May", "Edmund Hillary and Tenzing Norgay reach the summit of Everest.", "world"],
+    ["Jul", "An armistice stops the fighting in Korea.", "world"],
+    ["Oct", "The Yankees win their fifth World Series in a row.", "sport"],
+    ["Nov", "Tokyo Story, by Yasujiro Ozu, opens in Japan.", "culture"]
+  ],
+  "1954": [
+    ["May", "Roger Bannister runs the first mile under four minutes.", "sport"],
+    ["May", "The French garrison at Dien Bien Phu falls to the Viet Minh.", "world"],
+    ["Jul", "West Germany beats Hungary in the World Cup final, the Miracle of Bern.", "sport"],
+    ["Sep", "Willie Mays runs down Vic Wertz's drive in the World Series.", "sport"],
+    ["Nov", "Godzilla opens in Japan.", "culture"],
+    ["Nov", "The Algerian war of independence begins.", "world"]
+  ],
+  "1955": [
+    ["Apr", "Jonas Salk's polio vaccine is declared safe and effective.", "science"],
+    ["Apr", "Leaders of 29 Asian and African nations meet at Bandung.", "world"],
+    ["Jul", "Disneyland opens in California.", "culture"],
+    ["Oct", "The Brooklyn Dodgers win their only World Series.", "sport"],
+    ["Dec", "Rosa Parks is arrested in Montgomery, and the bus boycott begins.", "world"]
+  ],
+  "1956": [
+    ["Mar", "Morocco and Tunisia become independent.", "world"],
+    ["May", "The first Eurovision Song Contest is held in Lugano.", "culture"],
+    ["Jul", "Egypt nationalizes the Suez Canal.", "world"],
+    ["Oct", "Don Larsen pitches a perfect game in the World Series.", "sport"],
+    ["Nov", "Soviet tanks crush the uprising in Hungary.", "world"],
+    ["Nov", "The Melbourne Olympics open, the first in the Southern Hemisphere.", "sport"]
+  ],
+  "1957": [
+    ["Mar", "Ghana becomes independent under Kwame Nkrumah.", "world"],
+    ["Mar", "Six nations sign the Treaty of Rome, creating the European Economic Community.", "world"],
+    ["Aug", "Malaya becomes independent.", "world"],
+    ["Aug", "Monterrey, Mexico, wins the Little League World Series behind Ángel Macías's perfect game.", "sport"],
+    ["Sep", "Jack Kerouac's On the Road is published.", "culture"],
+    ["Oct", "The Soviet Union launches Sputnik, the first artificial satellite.", "science"]
+  ],
+  "1958": [
+    ["Feb", "A plane carrying the Manchester United team crashes at Munich.", "sport"],
+    ["Apr", "The Dodgers and Giants play the first major league game on the West Coast.", "sport"],
+    ["Jun", "Brazil wins its first World Cup, with the 17-year-old Pelé scoring twice in the final.", "sport"],
+    ["Jul", "The monarchy is overthrown in Iraq.", "world"],
+    ["Jul", "João Gilberto records Chega de Saudade, and bossa nova takes shape.", "culture"],
+    ["Aug", "Momofuku Ando sells the first instant noodles in Osaka.", "culture"]
+  ],
+  "1959": [
+    ["Jan", "Fidel Castro's rebels take power in Cuba.", "world"],
+    ["Feb", "Buddy Holly, Ritchie Valens and the Big Bopper die in a plane crash in Iowa.", "culture"],
+    ["Mar", "The Dalai Lama flees Tibet for India.", "world"],
+    ["Jul", "Mary Leakey finds a hominid skull nearly two million years old at Olduvai Gorge.", "science"],
+    ["Aug", "Miles Davis's Kind of Blue is released.", "culture"],
+    ["Oct", "A Soviet probe photographs the far side of the Moon.", "science"]
+  ],
+  "1960": [
+    ["Mar", "South African police kill 69 people at Sharpeville.", "world"],
+    ["Apr", "Brazil moves its capital to the new city of Brasília.", "world"],
+    ["May", "The strongest earthquake ever recorded strikes Valdivia, Chile.", "world"],
+    ["Sep", "Abebe Bikila of Ethiopia wins the Olympic marathon in Rome, running barefoot.", "sport"],
+    ["Oct", "Nigeria becomes independent, one of 17 African nations to do so this year.", "world"],
+    ["Oct", "Bill Mazeroski's home run wins the World Series for the Pirates.", "sport"]
+  ],
+  "1961": [
+    ["Apr", "Yuri Gagarin becomes the first human in space.", "science"],
+    ["Apr", "The Bay of Pigs invasion of Cuba fails.", "world"],
+    ["Aug", "East Germany begins to build the Berlin Wall.", "world"],
+    ["Oct", "Roger Maris hits his 61st home run on the last day of the season.", "sport"],
+    ["Dec", "Tanganyika becomes independent under Julius Nyerere.", "world"]
+  ],
+  "1962": [
+    ["Jul", "Algeria becomes independent.", "world"],
+    ["Aug", "Jamaica and Trinidad and Tobago become independent.", "world"],
+    ["Aug", "Marilyn Monroe dies in Los Angeles.", "culture"],
+    ["Oct", "The Cuban missile crisis brings the world close to nuclear war.", "world"],
+    ["Oct", "The Beatles release Love Me Do.", "culture"],
+    ["Dec", "Lawrence of Arabia opens in London.", "culture"]
+  ],
+  "1963": [
+    ["May", "The Organization of African Unity is founded in Addis Ababa.", "world"],
+    ["Jun", "Valentina Tereshkova becomes the first woman in space.", "science"],
+    ["Aug", "Martin Luther King Jr. gives his I Have a Dream speech in Washington.", "world"],
+    ["Sep", "Malaysia is formed.", "world"],
+    ["Nov", "President John F. Kennedy is assassinated in Dallas.", "world"],
+    ["Dec", "Kenya becomes independent under Jomo Kenyatta.", "world"]
+  ],
+  "1964": [
+    ["Feb", "Cassius Clay, soon to be Muhammad Ali, beats Sonny Liston for the heavyweight title.", "sport"],
+    ["Feb", "The Beatles arrive in the United States.", "culture"],
+    ["Jun", "Nelson Mandela is sentenced to life in prison.", "world"],
+    ["Sep", "Masanori Murakami of the Giants becomes the first Japanese player in the major leagues.", "sport"],
+    ["Oct", "Japan's bullet train starts running, days before the Tokyo Olympics.", "science"],
+    ["Oct", "China tests its first atomic bomb.", "world"]
+  ],
+  "1965": [
+    ["Mar", "Marchers for voting rights cross from Selma to Montgomery.", "world"],
+    ["Mar", "Alexei Leonov makes the first spacewalk.", "science"],
+    ["Apr", "The Astrodome opens in Houston, the first domed ballpark.", "sport"],
+    ["Aug", "Singapore becomes an independent republic.", "world"],
+    ["Sep", "Sandy Koufax pitches a perfect game, his fourth no-hitter.", "sport"],
+    ["Sep", "Satchel Paige pitches three scoreless innings for Kansas City at about 59.", "sport"]
+  ],
+  "1966": [
+    ["May", "The Cultural Revolution begins in China.", "world"],
+    ["Jul", "England wins the World Cup at Wembley.", "sport"],
+    ["Sep", "Star Trek goes on the air.", "culture"],
+    ["Sep", "Botswana becomes independent, and Lesotho follows days later.", "world"],
+    ["Nov", "A flood on the Arno damages Florence and its art.", "world"]
+  ],
+  "1967": [
+    ["Jan", "The first Super Bowl is played in Los Angeles.", "sport"],
+    ["May", "Celtic of Glasgow becomes the first British club to win the European Cup.", "sport"],
+    ["May", "Gabriel García Márquez's One Hundred Years of Solitude is published in Buenos Aires.", "culture"],
+    ["Jun", "Israel defeats Egypt, Jordan and Syria in the Six-Day War.", "world"],
+    ["Jul", "The Biafran war begins in Nigeria.", "world"],
+    ["Dec", "Christiaan Barnard performs the first human heart transplant in Cape Town.", "science"]
+  ],
+  "1968": [
+    ["Apr", "Martin Luther King Jr. is assassinated in Memphis.", "world"],
+    ["May", "Students and workers bring France to a standstill.", "world"],
+    ["Aug", "Soviet-led troops end the Prague Spring.", "world"],
+    ["Oct", "Tommie Smith and John Carlos raise their fists on the podium at the Mexico City Olympics.", "sport"],
+    ["Oct", "Bob Gibson finishes the season with an earned run average of 1.12 and strikes out 17 in a World Series game.", "sport"],
+    ["Dec", "Apollo 8 orbits the Moon and photographs the Earth rising.", "science"]
+  ],
+  "1969": [
+    ["Jul", "Neil Armstrong and Buzz Aldrin walk on the Moon.", "science"],
+    ["Aug", "Hundreds of thousands gather for the Woodstock festival.", "culture"],
+    ["Sep", "Muammar Gaddafi takes power in Libya.", "world"],
+    ["Oct", "The first message is sent over ARPANET, the forerunner of the internet.", "science"],
+    ["Oct", "The Miracle Mets win the World Series.", "sport"],
+    ["Nov", "Pelé scores his thousandth goal.", "sport"]
+  ],
+  "1970": [
+    ["Mar", "Expo '70 opens in Osaka.", "culture"],
+    ["Apr", "The crew of Apollo 13 comes home safely after an explosion on the way to the Moon.", "science"],
+    ["Apr", "Paul McCartney announces that he has left the Beatles.", "culture"],
+    ["Jun", "Brazil wins its third World Cup, in Mexico City.", "sport"],
+    ["Nov", "A cyclone kills hundreds of thousands in East Pakistan.", "world"],
+    ["Nov", "Salvador Allende becomes president of Chile.", "world"]
+  ],
+  "1971": [
+    ["Mar", "Joe Frazier beats Muhammad Ali in the Fight of the Century.", "sport"],
+    ["Apr", "The first space station, Salyut 1, is launched.", "science"],
+    ["Aug", "The United States stops exchanging dollars for gold.", "world"],
+    ["Aug", "George Harrison and Ravi Shankar stage the Concert for Bangladesh.", "culture"],
+    ["Dec", "The United Arab Emirates is formed.", "world"],
+    ["Dec", "Bangladesh wins its independence.", "world"]
+  ],
+  "1972": [
+    ["Feb", "Richard Nixon visits China.", "world"],
+    ["May", "Ceylon becomes the Republic of Sri Lanka.", "world"],
+    ["Sep", "Eleven Israeli athletes and coaches are killed at the Munich Olympics.", "world"],
+    ["Sep", "Bobby Fischer beats Boris Spassky in Reykjavík for the world chess title.", "sport"],
+    ["Sep", "Canada beats the Soviet Union in hockey's Summit Series.", "sport"],
+    ["Dec", "Roberto Clemente dies in a plane crash while carrying aid to Nicaragua.", "sport"]
+  ],
+  "1973": [
+    ["Jan", "The Paris peace accords end American combat in Vietnam.", "world"],
+    ["Apr", "Martin Cooper makes the first call on a handheld cell phone.", "science"],
+    ["Jul", "Bruce Lee dies in Hong Kong, days before Enter the Dragon opens.", "culture"],
+    ["Sep", "A military coup overthrows Salvador Allende in Chile.", "world"],
+    ["Oct", "War in the Middle East leads to an oil embargo.", "world"],
+    ["Oct", "The Sydney Opera House opens.", "culture"]
+  ],
+  "1974": [
+    ["Mar", "Farmers digging a well near Xi'an find the Terracotta Army.", "science"],
+    ["Apr", "Hank Aaron hits his 715th home run, passing Babe Ruth.", "sport"],
+    ["Apr", "The Carnation Revolution ends the dictatorship in Portugal.", "world"],
+    ["Aug", "Richard Nixon resigns as president of the United States.", "world"],
+    ["Oct", "Muhammad Ali beats George Foreman in Kinshasa, the Rumble in the Jungle.", "sport"],
+    ["Nov", "The skeleton of Lucy, 3.2 million years old, is found in Ethiopia.", "science"]
+  ],
+  "1975": [
+    ["Apr", "Saigon falls, and the Vietnam War ends.", "world"],
+    ["Apr", "The Khmer Rouge takes Phnom Penh.", "world"],
+    ["Jun", "Mozambique becomes independent; Angola follows in November.", "world"],
+    ["Jul", "American and Soviet spacecraft dock in orbit.", "science"],
+    ["Oct", "Carlton Fisk waves his home run fair in Game 6 of the World Series.", "sport"],
+    ["Nov", "Francisco Franco dies, and Juan Carlos becomes king of Spain.", "world"]
+  ],
+  "1976": [
+    ["Jan", "The Concorde begins carrying passengers faster than sound.", "science"],
+    ["Jun", "Police open fire on schoolchildren in Soweto.", "world"],
+    ["Jul", "A great earthquake destroys the Chinese city of Tangshan.", "world"],
+    ["Jul", "Viking 1 lands on Mars.", "science"],
+    ["Jul", "Nadia Comaneci of Romania scores the first perfect ten in Olympic gymnastics, in Montreal.", "sport"],
+    ["Sep", "Mao Zedong dies.", "world"]
+  ],
+  "1977": [
+    ["Feb", "Fela Kuti's commune in Lagos is burned down by soldiers.", "culture"],
+    ["Mar", "Two jumbo jets collide on the runway at Tenerife.", "world"],
+    ["May", "Star Wars opens.", "culture"],
+    ["Aug", "Elvis Presley dies in Memphis.", "culture"],
+    ["Sep", "Sadaharu Oh hits his 756th home run in Tokyo.", "sport"],
+    ["Sep", "Voyager 1 is launched toward the outer planets.", "science"],
+    ["Oct", "Reggie Jackson hits three home runs in a World Series game.", "sport"]
+  ],
+  "1978": [
+    ["Jun", "Argentina wins the World Cup in Buenos Aires.", "sport"],
+    ["Jul", "Louise Brown, the first baby conceived in a laboratory, is born in England.", "science"],
+    ["Jul", "Space Invaders arrives in Japan's arcades.", "culture"],
+    ["Sep", "Egypt and Israel reach an agreement at Camp David.", "world"],
+    ["Oct", "Karol Wojtyła of Poland becomes Pope John Paul II.", "world"],
+    ["Dec", "China begins its economic reforms under Deng Xiaoping.", "world"]
+  ],
+  "1979": [
+    ["Jan", "The Shah leaves Iran, and the Islamic Revolution triumphs in February.", "world"],
+    ["Mar", "The Three Mile Island reactor in Pennsylvania partly melts down.", "world"],
+    ["Jul", "Sony puts the Walkman on sale in Japan.", "culture"],
+    ["Jul", "The Sandinistas overthrow the Somoza dictatorship in Nicaragua.", "world"],
+    ["Aug", "Lou Brock gets his 3,000th hit.", "sport"],
+    ["Dec", "Soviet troops enter Afghanistan.", "world"]
+  ],
+  "1980": [
+    ["Apr", "Zimbabwe becomes independent, and Bob Marley sings at the celebrations.", "world"],
+    ["May", "Mount St. Helens erupts in Washington State.", "world"],
+    ["May", "The World Health Organization declares smallpox eradicated.", "science"],
+    ["May", "Pac-Man arrives in Japan.", "culture"],
+    ["Aug", "The Solidarity union is born at the shipyard in Gdańsk.", "world"],
+    ["Dec", "John Lennon is shot dead in New York.", "culture"]
+  ],
+  "1981": [
+    ["Apr", "Columbia makes the first space shuttle flight.", "science"],
+    ["Apr", "Fernandomania begins: Fernando Valenzuela wins his first eight starts.", "sport"],
+    ["May", "Bob Marley dies at 36.", "culture"],
+    ["Jun", "Doctors in Los Angeles report the first cases of what will be called AIDS.", "science"],
+    ["Jun", "A strike stops the major league season for almost two months.", "sport"],
+    ["Sep", "Picasso's Guernica arrives in Spain.", "culture"]
+  ],
+  "1982": [
+    ["Mar", "South Korea's professional baseball league plays its first game.", "sport"],
+    ["Apr", "Argentina seizes the Falkland Islands, and Britain goes to war to take them back.", "world"],
+    ["Jul", "Italy wins the World Cup in Madrid.", "sport"],
+    ["Aug", "The first compact discs are pressed in Germany.", "science"],
+    ["Aug", "Rickey Henderson steals his 119th base of the season, a new major league record, on the way to 130.", "sport"],
+    ["Nov", "Michael Jackson's Thriller is released.", "culture"],
+    ["Dec", "Gabriel García Márquez receives the Nobel Prize in Literature.", "culture"]
+  ],
+  "1983": [
+    ["Jun", "India wins the Cricket World Cup at Lord's.", "sport"],
+    ["Jul", "Nintendo launches the Famicom in Japan.", "culture"],
+    ["Jul", "Anti-Tamil riots lead to civil war in Sri Lanka.", "world"],
+    ["Jul", "George Brett's home run is taken away, then restored, in the pine tar game.", "sport"],
+    ["Oct", "Argentina votes to return to democracy.", "world"]
+  ],
+  "1984": [
+    ["Apr", "Rakesh Sharma becomes the first Indian in space.", "science"],
+    ["Jul", "The Los Angeles Olympics open without the Soviet Union, with baseball as a demonstration sport.", "sport"],
+    ["Oct", "Indira Gandhi is assassinated in Delhi.", "world"],
+    ["Oct", "News reports show the world the famine in Ethiopia.", "world"],
+    ["Dec", "Gas from a chemical plant kills thousands in Bhopal, India.", "world"]
+  ],
+  "1985": [
+    ["Mar", "Mikhail Gorbachev becomes leader of the Soviet Union.", "world"],
+    ["Jul", "Live Aid is held in London and Philadelphia.", "culture"],
+    ["Sep", "Pete Rose gets his 4,192nd hit, passing Ty Cobb.", "sport"],
+    ["Sep", "The wreck of the Titanic is found on the floor of the Atlantic.", "science"],
+    ["Sep", "An earthquake devastates Mexico City.", "world"],
+    ["Nov", "The Hanshin Tigers win the Japan Series for the first time.", "sport"]
+  ],
+  "1986": [
+    ["Jan", "The space shuttle Challenger breaks apart after launch.", "science"],
+    ["Feb", "The People Power Revolution drives Ferdinand Marcos from the Philippines.", "world"],
+    ["Apr", "A reactor explodes at Chernobyl.", "world"],
+    ["Jun", "Diego Maradona scores the Hand of God and the Goal of the Century against England.", "sport"],
+    ["Oct", "A ground ball rolls through Bill Buckner's legs in Game 6 of the World Series.", "sport"],
+    ["Dec", "Wole Soyinka of Nigeria becomes the first African to receive the Nobel Prize in Literature.", "culture"]
+  ],
+  "1987": [
+    ["May", "New Zealand hosts the first Rugby World Cup, and wins it in June.", "sport"],
+    ["Jun", "Mass protests in South Korea win direct presidential elections.", "world"],
+    ["Jul", "The world's population is estimated to reach five billion.", "world"],
+    ["Oct", "Stock markets crash around the world.", "world"],
+    ["Oct", "Kirby Puckett and the Twins win Minnesota's first World Series.", "sport"],
+    ["Dec", "The first Intifada begins in Gaza and the West Bank.", "world"]
+  ],
+  "1988": [
+    ["Aug", "A cease-fire ends the war between Iran and Iraq.", "world"],
+    ["Sep", "The Seoul Olympics open.", "sport"],
+    ["Oct", "Kirk Gibson, barely able to walk, hits a pinch-hit home run to win Game 1 of the World Series.", "sport"],
+    ["Oct", "Chileans vote no to eight more years of Augusto Pinochet.", "world"],
+    ["Dec", "Naguib Mahfouz of Egypt receives the Nobel Prize in Literature.", "culture"]
+  ],
+  "1989": [
+    ["Mar", "Tim Berners-Lee proposes what will become the World Wide Web.", "science"],
+    ["Jun", "The Chinese army crushes the protests in Tiananmen Square.", "world"],
+    ["Aug", "Nolan Ryan strikes out his 5,000th batter.", "sport"],
+    ["Oct", "An earthquake interrupts the World Series in San Francisco.", "sport"],
+    ["Nov", "The Berlin Wall falls.", "world"],
+    ["Dec", "The Simpsons begins as a series.", "culture"]
+  ],
+  "1990": [
+    ["Feb", "Nelson Mandela walks free after 27 years in prison.", "world"],
+    ["Mar", "Namibia becomes independent.", "world"],
+    ["Apr", "The Hubble Space Telescope is launched.", "science"],
+    ["Aug", "Iraq invades Kuwait.", "world"],
+    ["Sep", "Ken Griffey Sr. and Ken Griffey Jr. hit home runs back to back.", "sport"],
+    ["Oct", "East and West Germany reunite.", "world"]
+  ],
+  "1991": [
+    ["Feb", "A coalition led by the United States drives Iraq out of Kuwait.", "world"],
+    ["May", "Rickey Henderson steals his 939th base, passing Lou Brock.", "sport"],
+    ["Jun", "Mount Pinatubo erupts in the Philippines.", "world"],
+    ["Sep", "The frozen body of Ötzi, more than 5,000 years old, is found in the Alps.", "science"],
+    ["Sep", "Nirvana's Nevermind is released.", "culture"],
+    ["Dec", "The Soviet Union comes to an end.", "world"]
+  ],
+  "1992": [
+    ["Apr", "The siege of Sarajevo begins.", "world"],
+    ["Apr", "Expo '92 opens in Sevilla.", "culture"],
+    ["Jun", "World leaders meet at the Earth Summit in Rio de Janeiro.", "world"],
+    ["Aug", "Cuba wins the first official Olympic baseball gold medal, in Barcelona.", "sport"],
+    ["Oct", "The Blue Jays become the first club from outside the United States to win the World Series.", "sport"],
+    ["Dec", "The first text message is sent: Merry Christmas.", "science"]
+  ],
+  "1993": [
+    ["Jan", "Czechoslovakia divides peacefully into two countries.", "world"],
+    ["May", "Eritrea becomes independent.", "world"],
+    ["Jun", "Jurassic Park opens.", "culture"],
+    ["Sep", "Israel and the Palestinians sign the Oslo accord in Washington.", "world"],
+    ["Oct", "Joe Carter's home run wins the World Series for Toronto.", "sport"],
+    ["Dec", "Toni Morrison receives the Nobel Prize in Literature.", "culture"]
+  ],
+  "1994": [
+    ["Jan", "The Zapatistas rise in Chiapas as the North American Free Trade Agreement begins.", "world"],
+    ["Apr", "The genocide in Rwanda begins; about 800,000 people are killed in 100 days.", "world"],
+    ["Apr", "South Africans of every race vote, and Nelson Mandela becomes president in May.", "world"],
+    ["May", "The Channel Tunnel opens between England and France.", "science"],
+    ["May", "Ayrton Senna dies in a crash at Imola.", "sport"],
+    ["Aug", "A strike ends the major league season, and the World Series is called off.", "sport"]
+  ],
+  "1995": [
+    ["Jan", "An earthquake destroys much of Kobe, Japan.", "world"],
+    ["May", "Hideo Nomo makes his debut with the Dodgers.", "sport"],
+    ["Jun", "South Africa wins the Rugby World Cup at home, with Nelson Mandela wearing the team's jersey.", "sport"],
+    ["Jul", "Thousands of Bosniak men and boys are murdered at Srebrenica.", "world"],
+    ["Sep", "Cal Ripken Jr. plays his 2,131st game in a row, passing Lou Gehrig.", "sport"],
+    ["Oct", "Astronomers announce a planet around a star like the Sun.", "science"],
+    ["Nov", "Toy Story, the first feature film animated entirely by computer, opens.", "culture"]
+  ],
+  "1996": [
+    ["Feb", "Pokémon goes on sale in Japan.", "culture"],
+    ["Jul", "Dolly the sheep, the first mammal cloned from an adult cell, is born in Scotland.", "science"],
+    ["Aug", "Nigeria wins the Olympic football tournament, a first for Africa.", "sport"],
+    ["Sep", "The Taliban takes Kabul.", "world"],
+    ["Sep", "Tupac Shakur is shot and dies six days later in Las Vegas.", "culture"]
+  ],
+  "1997": [
+    ["May", "Deep Blue, a computer, beats the chess champion Garry Kasparov.", "science"],
+    ["Jun", "The first Harry Potter book is published.", "culture"],
+    ["Jul", "Britain returns Hong Kong to China.", "world"],
+    ["Jul", "A currency crisis that begins in Thailand spreads across Asia.", "world"],
+    ["Aug", "Diana, Princess of Wales, dies in a car crash in Paris.", "world"],
+    ["Oct", "Edgar Rentería of Colombia wins the World Series for the Marlins with a hit in the 11th inning of Game 7.", "sport"],
+    ["Dec", "Titanic opens in theaters.", "culture"]
+  ],
+  "1998": [
+    ["Apr", "The Good Friday Agreement is reached in Northern Ireland.", "world"],
+    ["May", "India and Pakistan test nuclear weapons.", "world"],
+    ["May", "Kerry Wood strikes out 20 in his fifth major league start.", "sport"],
+    ["Jul", "France wins the World Cup in Paris.", "sport"],
+    ["Sep", "Mark McGwire passes Roger Maris in his home run race with Sammy Sosa.", "sport"],
+    ["Sep", "Google is founded.", "science"],
+    ["Nov", "The first part of the International Space Station is launched.", "science"]
+  ],
+  "1999": [
+    ["Jan", "Eleven countries adopt the euro.", "world"],
+    ["Mar", "NATO begins bombing Yugoslavia over Kosovo.", "world"],
+    ["May", "The Baltimore Orioles, who played in Havana in March, host the Cuban national team.", "sport"],
+    ["Aug", "An earthquake kills more than 17,000 around İzmit, Turkey.", "world"],
+    ["Oct", "The world's population is estimated to reach six billion.", "world"],
+    ["Dec", "Portugal returns Macau to China.", "world"]
+  ],
+  "2000": [
+    ["Jan", "The world's computers pass into the year 2000 with little trouble.", "science"],
+    ["Jun", "The leaders of North and South Korea meet for the first time, in Pyongyang.", "world"],
+    ["Jul", "Vicente Fox wins Mexico's presidency, ending 71 years of rule by one party.", "world"],
+    ["Sep", "Cathy Freeman lights the Olympic flame in Sydney, then wins the 400 meters.", "sport"],
+    ["Oct", "The Yankees beat the Mets in the first Subway Series since 1956.", "sport"],
+    ["Nov", "The first crew moves into the International Space Station.", "science"]
+  ],
+  "2001": [
+    ["Jan", "Wikipedia goes online.", "science"],
+    ["Feb", "The first drafts of the human genome are published.", "science"],
+    ["Jul", "Hayao Miyazaki's Spirited Away opens in Japan.", "culture"],
+    ["Sep", "Hijacked planes destroy the World Trade Center and strike the Pentagon, killing almost 3,000 people.", "world"],
+    ["Oct", "Barry Bonds finishes the season with 73 home runs.", "sport"],
+    ["Nov", "Ichiro Suzuki is named most valuable player in his first American season.", "sport"],
+    ["Dec", "Argentina's economy collapses, and presidents come and go within days.", "world"]
+  ],
+  "2002": [
+    ["Jan", "Euro coins and notes come into use.", "world"],
+    ["Apr", "Angola's long civil war ends.", "world"],
+    ["May", "East Timor becomes independent.", "world"],
+    ["Jun", "South Korea reaches the semifinals of the World Cup it shares with Japan, and Brazil wins it.", "sport"],
+    ["Oct", "Bombs kill 202 people in Bali.", "world"],
+    ["Nov", "A new disease, SARS, appears in southern China.", "science"]
+  ],
+  "2003": [
+    ["Feb", "The space shuttle Columbia breaks up on its return to Earth.", "science"],
+    ["Mar", "The United States leads an invasion of Iraq.", "world"],
+    ["Aug", "A heat wave kills tens of thousands in Europe.", "world"],
+    ["Oct", "Yang Liwei becomes China's first astronaut in space.", "science"],
+    ["Oct", "Aaron Boone's home run beats the Red Sox and sends the Yankees to the World Series.", "sport"],
+    ["Dec", "An earthquake destroys the ancient city of Bam, Iran.", "world"]
+  ],
+  "2004": [
+    ["Jan", "Two rovers, Spirit and Opportunity, land on Mars.", "science"],
+    ["Feb", "Facebook is started at Harvard.", "science"],
+    ["Jul", "Greece wins the European football championship.", "sport"],
+    ["Aug", "The Olympics return to Athens.", "sport"],
+    ["Oct", "Wangari Maathai of Kenya wins the Nobel Peace Prize, the first African woman to do so.", "world"],
+    ["Oct", "The Red Sox win their first World Series in 86 years.", "sport"],
+    ["Dec", "A tsunami in the Indian Ocean kills more than 220,000 people.", "world"]
+  ],
+  "2005": [
+    ["Feb", "The Kyoto Protocol on climate change comes into force.", "world"],
+    ["Apr", "Pope John Paul II dies.", "world"],
+    ["May", "Liverpool comes back from three goals down to beat Milan in Istanbul.", "sport"],
+    ["Aug", "Hurricane Katrina floods New Orleans.", "world"],
+    ["Oct", "An earthquake in Kashmir kills more than 80,000 people.", "world"],
+    ["Oct", "The White Sox win their first World Series in 88 years.", "sport"]
+  ],
+  "2006": [
+    ["Jan", "Ellen Johnson Sirleaf of Liberia becomes Africa's first elected woman president.", "world"],
+    ["Mar", "Japan wins the first World Baseball Classic.", "sport"],
+    ["Jul", "Zinedine Zidane is sent off in the World Cup final, and Italy beats France.", "sport"],
+    ["Jul", "War breaks out between Israel and Hezbollah in Lebanon.", "world"],
+    ["Aug", "Astronomers decide that Pluto is a dwarf planet.", "science"],
+    ["Oct", "Muhammad Yunus and the Grameen Bank of Bangladesh win the Nobel Peace Prize.", "world"]
+  ],
+  "2007": [
+    ["Jun", "Apple's iPhone goes on sale.", "science"],
+    ["Jul", "Iraq's footballers win the Asian Cup.", "sport"],
+    ["Aug", "Barry Bonds hits his 756th home run, passing Hank Aaron.", "sport"],
+    ["Sep", "Buddhist monks lead protests in Myanmar.", "world"],
+    ["Dec", "Benazir Bhutto is assassinated in Pakistan.", "world"]
+  ],
+  "2008": [
+    ["May", "An earthquake in Sichuan, China, kills almost 90,000 people.", "world"],
+    ["Aug", "Usain Bolt of Jamaica sets world records in the 100 and 200 meters at the Beijing Olympics.", "sport"],
+    ["Aug", "South Korea beats Cuba for the Olympic baseball gold medal.", "sport"],
+    ["Sep", "The collapse of Lehman Brothers turns a credit crunch into a world financial crisis.", "world"],
+    ["Sep", "The last game is played at the old Yankee Stadium.", "sport"],
+    ["Nov", "Barack Obama is elected president of the United States.", "world"]
+  ],
+  "2009": [
+    ["Jan", "The first bitcoins are mined.", "science"],
+    ["Mar", "Ichiro Suzuki's hit in the tenth inning wins Japan a second World Baseball Classic.", "sport"],
+    ["Jun", "Michael Jackson dies in Los Angeles.", "culture"],
+    ["Jun", "The World Health Organization declares a flu pandemic.", "science"],
+    ["Aug", "Usain Bolt runs 100 meters in 9.58 seconds in Berlin.", "sport"],
+    ["Dec", "Avatar opens.", "culture"]
+  ],
+  "2010": [
+    ["Jan", "An earthquake devastates Port-au-Prince, Haiti.", "world"],
+    ["Jan", "The Burj Khalifa opens in Dubai, the tallest building in the world.", "world"],
+    ["Apr", "Ash from an Icelandic volcano grounds flights across Europe.", "world"],
+    ["Jun", "A pitcher, Armando Galarraga, loses a perfect game on the last out to an umpire's mistake, and forgives him.", "sport"],
+    ["Jul", "Spain wins the first World Cup held in Africa.", "sport"],
+    ["Oct", "Thirty-three miners are rescued after 69 days underground in Chile.", "world"],
+    ["Dec", "Mario Vargas Llosa of Peru receives the Nobel Prize in Literature.", "culture"]
+  ],
+  "2011": [
+    ["Jan", "Tunisia's president flees, and protests spread across the Arab world.", "world"],
+    ["Mar", "An earthquake and tsunami strike northeastern Japan.", "world"],
+    ["Jul", "South Sudan becomes independent.", "world"],
+    ["Jul", "Japan wins the women's World Cup.", "sport"],
+    ["Oct", "The Cardinals, twice down to their last strike, win Game 6 and then the World Series.", "sport"],
+    ["Oct", "The world's population is estimated to reach seven billion.", "world"]
+  ],
+  "2012": [
+    ["Jul", "Physicists announce that they have found the Higgs boson.", "science"],
+    ["Jul", "Psy of South Korea releases Gangnam Style.", "culture"],
+    ["Aug", "The rover Curiosity lands on Mars.", "science"],
+    ["Aug", "Usain Bolt wins the 100 and 200 meters again, at the London Olympics.", "sport"],
+    ["Oct", "Miguel Cabrera of Venezuela finishes with baseball's first Triple Crown since 1967.", "sport"],
+    ["Oct", "Malala Yousafzai, a Pakistani schoolgirl, survives being shot by the Taliban.", "world"]
+  ],
+  "2013": [
+    ["Mar", "Jorge Bergoglio of Argentina becomes Pope Francis.", "world"],
+    ["Mar", "The Dominican Republic wins the World Baseball Classic without losing a game.", "sport"],
+    ["Sep", "Wladimir Balentien of Curaçao hits his 56th home run, a new record in Japan.", "sport"],
+    ["Nov", "Typhoon Haiyan devastates the Philippines.", "world"],
+    ["Nov", "Frozen opens.", "culture"],
+    ["Dec", "Nelson Mandela dies in Johannesburg.", "world"]
+  ],
+  "2014": [
+    ["Mar", "Russia annexes Crimea.", "world"],
+    ["Apr", "Boko Haram kidnaps 276 schoolgirls in Chibok, Nigeria.", "world"],
+    ["Jul", "Germany beats Brazil 7-1 on the way to winning the World Cup.", "sport"],
+    ["Aug", "The Ebola epidemic in West Africa is declared an international emergency.", "science"],
+    ["Oct", "Madison Bumgarner pitches five innings of relief to win Game 7 of the World Series.", "sport"],
+    ["Nov", "The probe Philae lands on a comet.", "science"]
+  ],
+  "2015": [
+    ["Apr", "An earthquake kills about 9,000 people in Nepal.", "world"],
+    ["Jul", "New Horizons flies past Pluto.", "science"],
+    ["Jul", "Cuba and the United States restore diplomatic relations.", "world"],
+    ["Nov", "The Royals win their first World Series in 30 years.", "sport"],
+    ["Dec", "Nearly 200 nations agree on a climate treaty in Paris.", "world"]
+  ],
+  "2016": [
+    ["Feb", "Scientists announce the first detection of gravitational waves.", "science"],
+    ["Jun", "Britain votes to leave the European Union.", "world"],
+    ["Aug", "The Olympics are held in Rio de Janeiro, the first in South America.", "sport"],
+    ["Oct", "Bob Dylan is awarded the Nobel Prize in Literature.", "culture"],
+    ["Nov", "The Cubs win their first World Series in 108 years.", "sport"],
+    ["Nov", "Colombia signs a new peace accord with the FARC.", "world"],
+    ["Nov", "Fidel Castro dies in Havana.", "world"]
+  ],
+  "2017": [
+    ["Jan", "Luis Fonsi and Daddy Yankee of Puerto Rico release Despacito.", "culture"],
+    ["Mar", "The United States wins the World Baseball Classic.", "sport"],
+    ["Aug", "Hundreds of thousands of Rohingya begin to flee Myanmar for Bangladesh.", "world"],
+    ["Sep", "Hurricane Maria devastates Puerto Rico and Dominica.", "world"],
+    ["Nov", "The Astros celebrate their first World Series title.", "sport"],
+    ["Nov", "Robert Mugabe resigns after 37 years in power in Zimbabwe.", "world"]
+  ],
+  "2018": [
+    ["Feb", "Black Panther opens.", "culture"],
+    ["Apr", "The leaders of North and South Korea meet at Panmunjom.", "world"],
+    ["Jul", "Twelve boys and their football coach are rescued from a flooded cave in Thailand.", "world"],
+    ["Jul", "France wins the World Cup in Moscow.", "sport"],
+    ["Nov", "Shohei Ohtani is named rookie of the year after pitching and hitting in his first American season.", "sport"]
+  ],
+  "2019": [
+    ["Apr", "Scientists publish the first image of a black hole.", "science"],
+    ["Apr", "Fire damages the cathedral of Notre-Dame in Paris.", "culture"],
+    ["Jun", "Huge protests begin in Hong Kong.", "world"],
+    ["Oct", "Eliud Kipchoge of Kenya runs a marathon distance in under two hours in Vienna.", "sport"],
+    ["Oct", "The Nationals win the World Series, with the visitors winning all seven games.", "sport"],
+    ["Nov", "South Africa wins the Rugby World Cup in Yokohama, its third.", "sport"]
+  ],
+  "2020": [
+    ["Jan", "Kobe Bryant dies in a helicopter crash.", "sport"],
+    ["Feb", "Parasite, from South Korea, wins the Academy Award for best picture.", "culture"],
+    ["Mar", "The World Health Organization declares COVID-19 a pandemic.", "science"],
+    ["Apr", "Taiwan's baseball league opens its season in empty ballparks while most of the world's sport is stopped.", "sport"],
+    ["Aug", "An explosion wrecks the port of Beirut.", "world"],
+    ["Nov", "Diego Maradona dies in Argentina.", "sport"]
+  ],
+  "2021": [
+    ["Feb", "The rover Perseverance lands on Mars, carrying the helicopter Ingenuity.", "science"],
+    ["Mar", "The container ship Ever Given blocks the Suez Canal for six days.", "world"],
+    ["Aug", "Japan wins the baseball gold medal at the delayed Tokyo Olympics.", "sport"],
+    ["Aug", "The Taliban returns to power in Afghanistan.", "world"],
+    ["Sep", "Squid Game, from South Korea, is released.", "culture"],
+    ["Nov", "Shohei Ohtani is unanimously named most valuable player.", "sport"]
+  ],
+  "2022": [
+    ["Feb", "Russia invades Ukraine.", "world"],
+    ["Apr", "Roki Sasaki strikes out 19 in a perfect game in Chiba, Japan.", "sport"],
+    ["Jul", "The first pictures from the James Webb Space Telescope are released.", "science"],
+    ["Sep", "Queen Elizabeth II dies after 70 years on the throne.", "world"],
+    ["Oct", "Aaron Judge hits his 62nd home run of the season.", "sport"],
+    ["Nov", "The world's population is estimated to reach eight billion.", "world"],
+    ["Dec", "Lionel Messi and Argentina win the World Cup in Qatar.", "sport"]
+  ],
+  "2023": [
+    ["Feb", "Earthquakes kill more than 50,000 people in Turkey and Syria.", "world"],
+    ["Mar", "Shohei Ohtani strikes out Mike Trout to win Japan the World Baseball Classic.", "sport"],
+    ["Aug", "India's Chandrayaan-3 lands near the Moon's south pole.", "science"],
+    ["Oct", "Hamas attacks Israel, and war begins in Gaza.", "world"],
+    ["Nov", "The Hanshin Tigers win the Japan Series for the first time in 38 years.", "sport"]
+  ],
+  "2024": [
+    ["Jul", "The Olympics open in Paris with a parade of boats on the Seine.", "sport"],
+    ["Sep", "Shohei Ohtani becomes the first player with 50 home runs and 50 stolen bases in a season.", "sport"],
+    ["Oct", "Han Kang of South Korea is awarded the Nobel Prize in Literature.", "culture"],
+    ["Nov", "Chinese Taipei beats Japan in Tokyo to win the Premier12 baseball tournament.", "sport"],
+    ["Dec", "Bashar al-Assad flees Syria.", "world"],
+    ["Dec", "Notre-Dame reopens in Paris.", "culture"]
+  ],
+  "2025": [
+    ["Jan", "Wildfires burn whole neighborhoods of Los Angeles.", "world"],
+    ["May", "Robert Prevost becomes Pope Leo XIV, the first pope from the United States.", "world"],
+    ["Jul", "Ichiro Suzuki enters the Hall of Fame in Cooperstown, the first Japanese player elected.", "sport"],
+    ["Oct", "A cease-fire is agreed in Gaza.", "world"],
+    ["Nov", "The Dodgers beat the Blue Jays in the 11th inning of Game 7 to win a second World Series in a row.", "sport"]
   ]
 }
