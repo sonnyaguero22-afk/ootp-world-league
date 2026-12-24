@@ -8,7 +8,7 @@ Enter each change in OOTP (the autopilot does it from `autopilot/offseason.json`
 
 Club legends go with the club: each park holds the club's Hall of Fame gallery and statues (`hof.js`), which move to a new park when it opens; `autopilot/offseason.json` lists them as `legends` on each new park. When naming a future park or part of one, a club legend already in its hall is a good name.
 
-Club kinds: 52 lifers, 110 traditional, 56 movers.
+Club kinds: 54 lifers, 110 traditional, 56 movers.
 
 | Season | Club | Change | Park | Capacity | Notes |
 |---|---|---|---|---|---|
@@ -1288,8 +1288,10 @@ Club kinds: 52 lifers, 110 traditional, 56 movers.
 | 2005 | Charleston Palmettos | New ballpark | Cooper River Park | 42,900 | modern ballpark: a new home |
 | 2005 | Havana Almendares Alacranes | New ballpark | Parque de La Chorrera | 40,100 | modern ballpark: a new home |
 | 2005 | Karachi Kings | New ballpark | Clifton Ground | 40,600 | modern ballpark: a new home |
+| 2005 | La Paz Alturas | New ballpark | Estadio Illimani | 30,500 | the park the club joined the league with |
 | 2005 | Little Rock Pinnacles | New ballpark | River Market Park | 41,700 | modern ballpark: a new home |
 | 2005 | Mumbai Monsoon | Expansion | Dadar Ground | 36,900 | extra seats along the foul lines |
+| 2005 | Phnom Penh Nagas | New ballpark | Chaktomuk Stadium | 34,000 | the park the club joined the league with |
 | 2005 | Phoenix Firebirds | New ballpark | Camelback Park | 39,600 | modern ballpark: a new home |
 | 2005 | Tehran Simurghs | Modernization | Amjadieh Ground | 36,300 | new seats, scoreboard and concourses |
 | 2006 | Abidjan Lagunaires | New ballpark | Stade du Plateau | 40,900 | modern ballpark: a new home |

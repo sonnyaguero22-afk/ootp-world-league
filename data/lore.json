@@ -1486,5 +1486,22 @@
  {"y":2004,"t":35,"c":"tickets","n":0,"i":0,"from":2004,"text":"Half the seats for [s35] postseason games were gone before the ticket office opened."},
  {"y":2004,"v":2004,"text":"Yokohama staged the Classic it had won so noisily. Naples sent flowers, and an accountant. India won it, and left the other two to their argument."},
  {"y":2004,"v":2008,"text":"Marseille's committee sent Naples' an invoice for its whole campaign."}
+],
+"2005": [
+ {"y":2005,"r":"Missouri rivalry","p":"5-21","k":"umpire","i":3,"x":21,"d":"04-22","text":"[T21] lost 5–4 on April 22 on a play at first. A plaster cast of the footprint was made that evening and has been offered as evidence ever since."},
+ {"y":2005,"r":"Beltway rivalry","p":"1-45","k":"back","i":0,"x":45,"d":"05-06","text":"The ban on travelling supporters ended. Several hundred of [g45] went to the May 6 game and were walked to their seats by police. Nothing happened, which the papers reported at length."},
+ {"y":2005,"r":"Florida rivalry","p":"32-35","k":"mock","i":4,"x":32,"d":"06-16","text":"[G32] passed a hat round for [t35] on June 16, for legal fees, after the ticket scandal of [y2004]. It was delivered to the dugout."},
+ {"y":2005,"r":"Clásico Nacional","p":"27-44","k":"prank","i":12,"x":27,"d":"09-28","text":"Every seat in the visitors' section at Parque Agua Azul had a parking ticket on it on September 28. They were quite convincing, and eleven were paid."},
+ {"y":2005,"r":"Clásico del Caribe","p":"7-19","k":"back","i":1,"x":19,"d":"09-01","text":"Travelling supporters were let back in on September 1. [G19] had printed tickets for all the games they had missed, and threw them in the air at once."},
+ {"y":2005,"r":"Clásico venezolano","p":"16-46","k":"truce","i":3,"x":16,"text":"Mothers of both sets of supporters met first and settled it. [G16] and [g46] were told afterwards."},
+ {"y":2005,"r":"North–South rivalry","p":"59-62","k":"home","i":1,"x":62,"d":"06-21","text":"[G59] got the brass beehive back on June 21, ten years after losing it. They have not said how, and [g62] would rather not."},
+ {"y":2005,"r":"Der Klassiker","p":"75-88","k":"show","i":7,"x":88,"text":"A postcard of the beer table on a beach arrived at [s75] offices. The message was that it was happy where it was."},
+ {"y":2005,"r":"Derby del Sole","p":"78-86","k":"years","i":0,"x":86,"d":"07-18","text":"75 years after the Upside-Down Banner, both clubs marked it on July 18, each as a victory. [T78] won 11–8."},
+ {"y":2005,"r":"Korean rivalry","p":"69-90","k":"home","i":1,"x":69,"d":"09-03","text":"[G69] got the dried pollock back on September 3, 18 years after losing it. They have not said how, and [g90] would rather not."},
+ {"y":2005,"r":"Sydney–Melbourne rivalry","p":"54-73","k":"clash","i":1,"x":73,"d":"08-02","text":"The two sets of supporters met outside the station nearest Jolimont Park on August 2. 57 people were hurt, and the trains ran late until evening."},
+ {"y":2005,"r":"Clássico Rio–São Paulo","p":"25-419","k":"broken","i":2,"x":419,"d":"04-05","text":"The truce of [y1989] ended on April 5, over a seat. Three people were hurt."},
+ {"y":2005,"t":770,"c":"land","n":2,"i":1,"from":2003,"text":"[T770] were fined less than they had made."},
+ {"y":2005,"t":35,"c":"tickets","n":1,"i":0,"from":2004,"text":"The missing tickets were traced to [s35] own box office, and from there to a drawer."},
+ {"y":2005,"t":90,"c":"build","n":0,"i":1,"from":2005,"text":"The new press box at Seoul Civic Stadium cost three times the estimate. The builder was a director's son."}
 ]
 }
