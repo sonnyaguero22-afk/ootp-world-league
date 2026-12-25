@@ -1652,5 +1652,21 @@
  {"y":2014,"r":"Volcano rivalry","p":"44-513","k":"years","i":1,"x":513,"d":"06-09","text":"The Parrot was 100 years old on June 9. [G513] acted it out in the stand, with the parts they prefer."},
  {"y":2014,"t":73,"c":"trip","n":2,"i":0,"from":2012,"text":"[S73] director paid the money back and kept his seat on the board."},
  {"y":2014,"v":2016,"text":"Montreal's committee was reorganized. The same people came back with different titles."}
+],
+"2015": [
+ {"y":2015,"r":"Lake Erie rivalry","p":"10-40","k":"back","i":1,"x":10,"d":"09-29","text":"Travelling supporters were let back in on September 29. [G10] had printed tickets for all the games they had missed, and threw them in the air at once."},
+ {"y":2015,"r":"Lone Star rivalry","p":"15-38","k":"umpire","i":4,"x":38,"d":"09-07","text":"After [t15] won 5–4 on September 7, [t38] asked for a different umpire next time. [T15] asked for the same one."},
+ {"y":2015,"r":"California rivalry","p":"20-48","k":"home","i":5,"x":20,"text":"[G48] bid for the foghorn at an auction, 90 years after losing it, and paid with a check that came back."},
+ {"y":2015,"r":"El Clásico","p":"52-93","k":"home","i":3,"x":52,"d":"08-11","text":"[G93] gave the green serpent back on August 11, 14 years after it was taken, on a cushion. A very old cheese was found inside the wrapping."},
+ {"y":2015,"r":"Habsburg rivalry","p":"80-96","k":"steal","i":7,"x":96,"d":"05-15","text":"[G96] staged a fight among themselves at Gasometer-Stadion on May 15. While everybody watched, two more of them carried the clay head out by the side gate."},
+ {"y":2015,"r":"Derby del Sole","p":"78-86","k":"back","i":0,"x":78,"d":"07-22","text":"The ban on travelling supporters ended. Several hundred of [g78] went to the July 22 game and were walked to their seats by police. Nothing happened, which the papers reported at length."},
+ {"y":2015,"r":"Kantō–Kansai rivalry","p":"70-94","k":"show","i":3,"x":70,"d":"05-26","text":"[G70] came to the May 26 game with eleven copies of the lucky raccoon and invited [g94] to pick the real one."},
+ {"y":2015,"r":"Jollof derby","p":"67-95","k":"prank","i":5,"x":95,"d":"09-11","text":"Somebody painted a statue in Accra in [s95] colors the night before the September 11 game. [G95] said it was an improvement."},
+ {"y":2015,"r":"Emirates derby","p":"71-82","k":"clash","i":6,"x":82,"d":"05-03","text":"Fighting broke out in a Dubai bar the night before the May 3 game and was still going at breakfast. 47 people were hurt."},
+ {"y":2015,"r":"Sydney–Melbourne rivalry","p":"54-73","k":"home","i":1,"x":54,"d":"05-15","text":"[G54] got the tram bell back on May 15, 20 years after losing it. They have not said how, and [g73] would rather not."},
+ {"y":2015,"r":"Clássico Rio–São Paulo","p":"25-419","k":"ultras","i":3,"x":25,"d":"07-01","text":"[G25] tried to take the [n419] banner off the rail on July 1. 76 people were hurt over eleven yards of cloth."},
+ {"y":2015,"r":"Aegean rivalry","p":"58-420","k":"ultras","i":1,"x":420,"d":"06-07","text":"Flares from [g420] set fire to a banner at Yedikule Stadyumu on June 7. The game stopped for 34 minutes, and 56 people were treated for burns and smoke. [T420] won 6–4."},
+ {"y":2015,"r":"Mediterranean derby","p":"52-514","k":"board","i":3,"x":514,"text":"[T514] sent [t52] a bill for 27 broken seats. It was paid in small coins, delivered by the sack."},
+ {"y":2015,"v":2020,"text":"Peking asked for the ballots to be counted again. They were, and came out the same, which Peking said was exactly the problem."}
 ]
 }
