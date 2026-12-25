@@ -1635,5 +1635,22 @@
  {"y":2013,"r":"Clássico Rio–São Paulo","p":"25-419","k":"ultras","i":4,"x":419,"d":"03-26","text":"Smoke from [g419] covered the infield at Estádio da Barra Funda on March 26, and under it somebody opened a gate. 18 people were hurt before the police closed it again."},
  {"y":2013,"r":"Auld Enemy","p":"62-422","k":"umpire","i":0,"x":62,"d":"08-11","text":"One call decided the August 11 game. [T422], beaten 7–6, printed a nine-page dossier on the umpire's eyesight and mailed it to every club."},
  {"y":2013,"t":73,"c":"trip","n":1,"i":1,"from":2012,"text":"Asked what he had seen, [s73] director told the inquiry he had seen a great deal. Asked about baseball, he asked for a break."}
+],
+"2014": [
+ {"y":2014,"r":"Florida rivalry","p":"32-35","k":"prank","i":4,"x":32,"d":"04-07","text":"For two innings on April 7 the scoreboard at Ybor Channel Park spelled the visitors' name wrong. The operator said it was an accident, both times."},
+ {"y":2014,"r":"Lone Star rivalry","p":"15-38","k":"truce","i":3,"x":38,"text":"Mothers of both sets of supporters met first and settled it. [G38] and [g15] were told afterwards."},
+ {"y":2014,"r":"Clásico Nacional","p":"27-44","k":"steal","i":7,"x":44,"d":"08-31","text":"[G44] staged a fight among themselves at Estadio de Analco on August 31. While everybody watched, two more of them carried the silver trumpet out by the side gate."},
+ {"y":2014,"r":"North–South rivalry","p":"59-62","k":"years","i":0,"x":62,"d":"06-10","text":"125 years after the Slow Train, both clubs marked it on June 10, each as a victory. [T62] won 6–0."},
+ {"y":2014,"r":"Der Klassiker","p":"75-88","k":"steal","i":0,"x":88,"d":"09-21","text":"[G88] got hold of the beer table before the September 21 game. How they did it has been told eleven ways."},
+ {"y":2014,"r":"Habsburg rivalry","p":"80-96","k":"broken","i":1,"x":96,"d":"05-21","text":"The truce lasted 58 years. A banner over [g96] ended it on May 21. Both clubs agreed not to repeat what it said."},
+ {"y":2014,"r":"Derby del Sole","p":"78-86","k":"show","i":6,"x":86,"text":"[G86] entered the red horn in a Rome museum competition. It came second."},
+ {"y":2014,"r":"Korean rivalry","p":"69-90","k":"years","i":4,"x":69,"text":"The Fish Market Game, 50 years on, became a play in Busan. [G90] bought half the seats on opening night in order to leave."},
+ {"y":2014,"r":"Peninsula rivalry","p":"57-90","k":"state-lost","i":1,"x":90,"d":"09-16","text":"Pyongyang lost 1–0 on September 16. The state newspaper reported that a game had been played, that the weather was fine, and that the players had shown spirit."},
+ {"y":2014,"r":"Jollof derby","p":"67-95","k":"umpire","i":5,"x":67,"d":"05-22","text":"[T95] lost 2–1 on May 22 and sent the plate umpire a pair of spectacles. He wore them to the next meeting, and called the first pitch a strike."},
+ {"y":2014,"r":"Sydney–Melbourne rivalry","p":"54-73","k":"mock","i":2,"x":54,"d":"09-30","text":"[G54] came to the September 30 game dressed as judges, on account of the expenses scandal of [y2012], and passed sentence on [t73] every inning."},
+ {"y":2014,"r":"Clássico Rio–São Paulo","p":"25-419","k":"ultras","i":6,"x":419,"d":"08-31","text":"[G419] marched to the August 31 game down the middle of the road, 2,000 of them, and [g25] came the other way. Nine people were hurt where they met."},
+ {"y":2014,"r":"Volcano rivalry","p":"44-513","k":"years","i":1,"x":513,"d":"06-09","text":"The Parrot was 100 years old on June 9. [G513] acted it out in the stand, with the parts they prefer."},
+ {"y":2014,"t":73,"c":"trip","n":2,"i":0,"from":2012,"text":"[S73] director paid the money back and kept his seat on the board."},
+ {"y":2014,"v":2016,"text":"Montreal's committee was reorganized. The same people came back with different titles."}
 ]
 }
