@@ -108,7 +108,7 @@ for (const pk of Object.values(D.parks || {})) if (pk.team && !D.teams[pk.team])
 { const rd = f => JSON.parse(fs.readFileSync(path.join(ROOT, 'data', f), 'utf8')), GR = rd('ground-rules.json'), SP = rd('stadium-plan.json'), first = rd('expansion-plan.json').waves.flatMap(w => w.clubs).map(c => c.firstPark).filter(Boolean);
   D.parkLore = {};
   for (const pk of Object.values(D.parks || {})) { const t = pk.team; if (!t) continue;
-    const quirk = (SP[t]?.events || []).find(e => e.park === pk.name && e.type === 'New ballpark' && e.dims)?.dims.quirk || first.find(p => p.park === pk.name)?.quirk, rule = GR[t]?.[pk.name];
+    const fp = first.find(p => p.park === pk.name), quirk = (SP[t]?.events || []).find(e => e.park === pk.name && e.type === 'New ballpark' && e.dims)?.dims.quirk || fp?.quirk, rule = GR[t]?.[pk.name] || fp?.rule;
     if (quirk || rule) D.parkLore[t] = { quirk, rule }; } }
 // Real-world events beside each season (data/world.json, written once).
 const wj = path.join(ROOT, 'data', 'world.json');
