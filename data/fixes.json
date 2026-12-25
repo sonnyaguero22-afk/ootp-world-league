@@ -144,6 +144,10 @@
       "nation": 90
     }
   },
+  "_farmNames": "farmNames: a farm club's full city name by team id, where OOTP cut it at 20 letters.",
+  "farmNames": {
+    "1014": "San Luis Río Colorado"
+  },
   "divisions": {},
   "_logos": "logo: the file name a club's logos are drawn under here, where OOTP renamed its logo file when the club's name was corrected (December 2026) or the club took a new name (data/renames.json). The name OOTP uses is kept as ootpLogo, for copying logos into the save.",
   "_cities": "cityId and nation for clubs OOTP has without a city (city id 0), some of them also set to the wrong country (Austin in Iraq, Dallas in India, Houston in Afghanistan, Oklahoma City and San Antonio in Saudi Arabia). Tampa Bay uses Tampa, Minnesota Minneapolis, Mumbai OOTP's Bombay.",

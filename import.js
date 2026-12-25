@@ -76,6 +76,8 @@ read('divisions', r => r.league_id === LEAGUE).forEach(r => {
 
 // Teams: the 100 SBL clubs, with their farm teams by level.
 const allTeams = read('teams');
+// OOTP cuts a farm club's city at 20 letters; fixes.json farmNames holds the full one.
+allTeams.forEach(t => { if ((fixes.farmNames || {})[t.team_id]) t.name = fixes.farmNames[t.team_id]; });
 const byId = Object.fromEntries(allTeams.map(t => [t.team_id, t]));
 const parks = Object.fromEntries(read('parks').map(p => [p.park_id, p]));
 const affil = {};
