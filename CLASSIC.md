@@ -54,7 +54,7 @@ flag of their own. Check each flag and its dates before drawing it.
 
 Each Classic has its own page (`#classic-Y`) and logo, and each country its own team page (`#nt-ID`). After the final:
 
-1. Export the CSV files and keep a copy (`C:\Users\sonny\SBL\classic-csv\<year>`).
+1. Export the CSV files and keep a copy (`C:\Users\sonny\SBL\classic-csv\<year>`). Keep only the newest: once a Classic is recorded and pushed (63 games in `data/classic/<year>.json` on GitHub), delete the export of the one before (Sonny, December 25, 2026).
 2. `node classic-import.js <that folder>` writes `data/classic/<year>.json`. Saved once: to redo it, delete the file first. The
    December 31 dump does the same on GitHub if it still holds the games and the file is not there yet.
 3. Write the host city set in OOTP into `data/classic-hosts.json`, as `"1904": ["City", OOTP nation id]`.
