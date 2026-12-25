@@ -1586,5 +1586,22 @@
  {"y":2010,"r":"Aegean rivalry","p":"58-420","k":"ultras","i":3,"x":58,"d":"06-18","text":"[G58] tried to take the [n420] banner off the rail on June 18. 52 people were hurt over eleven yards of cloth."},
  {"y":2010,"t":11,"c":"ghosts","n":1,"i":1,"from":2009,"text":"[T11] produced several of the missing staff for the inquiry. They were all the same man."},
  {"y":2010,"t":84,"c":"mound","n":0,"i":1,"from":2010,"text":"The mound in the visitors' bullpen at Huashan Ballpark was found to slope the wrong way. [S84] own did not."}
+],
+"2011": [
+ {"y":2011,"r":"Yankees–Red Sox rivalry","p":"8-37","k":"prank","i":16,"x":37,"d":"08-12","text":"[S8] lucky hat was sent out for cleaning before the August 12 game. It came back two sizes smaller. [T8] won 3–2."},
+ {"y":2011,"r":"Lake Erie rivalry","p":"10-40","k":"ban","i":0,"x":10,"len":4,"text":"After the fighting of August 3, [y2010], the league barred travelling supporters from this fixture for four seasons."},
+ {"y":2011,"r":"Beltway rivalry","p":"1-45","k":"steal","i":5,"x":1,"d":"10-06","text":"[G1] came to the October 6 game with an empty crate and left with a full one. The crab pot has not been seen in Baltimore since."},
+ {"y":2011,"r":"Lone Star rivalry","p":"15-38","k":"sneak","i":2,"x":38,"d":"05-03","text":"Still barred from Deep Ellum Park, [g38] rented every window of the building across the street for the May 3 game and sang from there. [T38] won 13–4."},
+ {"y":2011,"r":"Der Klassiker","p":"75-88","k":"umpire","i":3,"x":75,"d":"06-29","text":"[T88] lost 5–4 on June 29 on a play at first. A plaster cast of the footprint was made that evening and has been offered as evidence ever since."},
+ {"y":2011,"r":"Derby del Sole","p":"78-86","k":"ban","i":0,"x":86,"len":4,"text":"After the fighting of May 6, [y2010], the league barred travelling supporters from this fixture for four seasons."},
+ {"y":2011,"r":"Korean rivalry","p":"69-90","k":"dinner","i":0,"x":90,"d":"06-01","text":"The two boards sat down to dinner together again before the June 1 game, eight years after they stopped. Everyone was very polite about the soup."},
+ {"y":2011,"r":"Emirates derby","p":"71-82","k":"umpire","i":3,"x":71,"d":"06-20","text":"[T82] lost 2–1 on June 20 on a play at first. A plaster cast of the footprint was made that evening and has been offered as evidence ever since."},
+ {"y":2011,"r":"Sydney–Melbourne rivalry","p":"54-73","k":"rout","i":3,"x":54,"d":"04-11","text":"[T54] won 13–3 on April 11. The scoreboard operator at Jolimont Park asked whether he might go home."},
+ {"y":2011,"r":"Clássico Rio–São Paulo","p":"25-419","k":"prank","i":15,"x":25,"d":"07-15","text":"[G25] joined [g419] for one day on July 15, all of them, and voted to change the group's colors."},
+ {"y":2011,"r":"Aegean rivalry","p":"58-420","k":"ban","i":0,"x":58,"len":1,"text":"After the fighting of June 18, [y2010], the league barred travelling supporters from this fixture for one season."},
+ {"y":2011,"r":"Mediterranean derby","p":"52-514","k":"show","i":6,"x":514,"text":"[G52] entered the paper giant in a Barcelona museum competition. It came second."},
+ {"y":2011,"t":11,"c":"ghosts","n":2,"i":1,"from":2009,"text":"The money was paid back, in part. [T11] were fined for the rest."},
+ {"y":2011,"t":84,"c":"mound","n":1,"i":1,"from":2010,"text":"[T84] said the ground had settled. A geologist was asked. It had not."},
+ {"y":2011,"v":2016,"text":"Peking asked for the ballots to be counted again. They were, and came out the same, which Peking said was exactly the problem."}
 ]
 }
