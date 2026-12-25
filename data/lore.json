@@ -1682,5 +1682,20 @@
  {"y":2016,"r":"Aegean rivalry","p":"58-420","k":"ban","i":0,"x":58,"len":1,"text":"After the fighting of June 7, [y2015], the league barred travelling supporters from this fixture for one season."},
  {"y":2016,"v":2016,"text":"Montreal staged the Classic it had won so noisily. Peking sent flowers, and an accountant. South Korea won it, and left the other two to their argument."},
  {"y":2016,"v":2020,"text":"China said it might not play in Marseille. It was asked to say so in writing, and is still drafting the letter."}
+],
+"2017": [
+ {"y":2017,"r":"Lake Michigan rivalry","p":"28-36","k":"prank","i":10,"x":28,"d":"08-29","text":"A cake was delivered to [s36] clubhouse on August 29, iced with a list of the seasons they would rather forget. [T36] won 4–3."},
+ {"y":2017,"r":"Beltway rivalry","p":"1-45","k":"prank","i":17,"x":45,"d":"06-19","text":"[G45] brought a very large mirror to the June 19 game and turned it to face [g1]."},
+ {"y":2017,"r":"Florida rivalry","p":"32-35","k":"umpire","i":0,"x":35,"d":"09-28","text":"One call decided the September 28 game. [T32], beaten 1–0, printed a nine-page dossier on the umpire's eyesight and mailed it to every club."},
+ {"y":2017,"r":"Cascadia rivalry","p":"4-12","k":"prank","i":10,"x":12,"d":"08-17","text":"A cake was delivered to [s4] clubhouse on August 17, iced with a list of the seasons they would rather forget. [T12] won 5–0."},
+ {"y":2017,"r":"Clásico del Caribe","p":"7-19","k":"prank","i":18,"x":7,"d":"06-10","text":"The organist at Parque del Condado played [s7] song by mistake on June 10. He was asked whether it was a mistake and said it was a good song."},
+ {"y":2017,"r":"Superclásico de las Américas","p":"6-25","k":"clash","i":6,"x":6,"d":"05-15","text":"Fighting broke out in a Buenos Aires bar the night before the May 15 game and was still going at breakfast. 70 people were hurt."},
+ {"y":2017,"r":"Habsburg rivalry","p":"80-96","k":"home","i":2,"x":80,"text":"The clay head came back by post, two years after it was taken, with no letter. It had been polished."},
+ {"y":2017,"r":"Derby del Sole","p":"78-86","k":"board","i":1,"x":78,"d":"04-30","text":"[T78] told the league that [t86] had flooded the infield before the April 30 game. [T86] said it had rained. It had not."},
+ {"y":2017,"r":"Jollof derby","p":"67-95","k":"show","i":1,"x":95,"text":"The great pot spent the season on tour in Lagos: a bar window, a barber's, and the front row of a wedding photograph."},
+ {"y":2017,"r":"Emirates derby","p":"71-82","k":"back","i":0,"x":71,"d":"05-07","text":"The ban on travelling supporters ended. Several hundred of [g71] went to the May 7 game and were walked to their seats by police. Nothing happened, which the papers reported at length."},
+ {"y":2017,"r":"Sydney–Melbourne rivalry","p":"54-73","k":"clash","i":4,"x":73,"d":"08-07","text":"19 people were hurt when supporters ran at each other across the parking lots at White Bay Park after the August 7 game. [T54] had won 4–2."},
+ {"y":2017,"r":"Aegean rivalry","p":"58-420","k":"back","i":0,"x":420,"d":"08-09","text":"The ban on travelling supporters ended. Several hundred of [g420] went to the August 9 game and were walked to their seats by police. Nothing happened, which the papers reported at length."},
+ {"y":2017,"r":"Auld Enemy","p":"62-422","k":"steal","i":1,"x":62,"d":"09-09","text":"The home plate vanished on the morning of September 9. A note in its place said \"Borrowed.\" [G62] were seen with it that night."}
 ]
 }
