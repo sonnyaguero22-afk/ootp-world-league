@@ -43,6 +43,8 @@ Follow `autopilot/RESUME-PROMPT.md` and `AUTOPILOT.md`. In short:
    `autopilot/EXPANSION-1901.md` says PENDING, follow that next (Sonny approved it for the real save).
    If `autopilot/EXPANSION-1903.md` says PENDING and Y is 1903, follow it too (Sonny approved Louisville and Kobe for the real save).
    If `autopilot/CLASSIC-TEST.md` says PENDING and Y is the season it names, follow it too (copy of the save only).
+   If `autopilot/PLAYER-POOL-2008.md` says PENDING, follow it before simming the next season (Sonny asked for it, for the real save).
+   Once it is DONE, add each later country it lists in its opening year, five years before its club.
 9. **Every season:** follow `autopilot/SCHEDULE.md` before simming Y: build Y's schedule from the plan (division games and
    the planned season length), import it at January 20, check it, save. Never sim a season on OOTP's own schedule.
 
