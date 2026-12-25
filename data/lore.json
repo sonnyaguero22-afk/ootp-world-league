@@ -1556,5 +1556,21 @@
  {"y":2008,"r":"Ohio rivalry","p":"40-418","k":"board","i":2,"x":40,"text":"[T40] accused [t418] of tapping up a prospect. [T418] denied everything, and signed a different one of theirs."},
  {"y":2008,"r":"Aegean rivalry","p":"58-420","k":"broken","i":1,"x":58,"d":"07-10","text":"The truce lasted 35 years. A banner over [g58] ended it on July 10. Both clubs agreed not to repeat what it said."},
  {"y":2008,"v":2008,"text":"The Classic opened in Naples with Marseille's committee in the stand. It had asked to sit near the exit. The United States won it, and left the other two to their argument."}
+],
+"2009": [
+ {"y":2009,"r":"Missouri rivalry","p":"5-21","k":"truce","i":1,"x":21,"text":"[G21] and [g5] agreed to stop. The terms ran to two lines, and both sides framed a copy."},
+ {"y":2009,"r":"Beltway rivalry","p":"1-45","k":"prank","i":18,"x":1,"d":"06-20","text":"The organist at Federal City Stadium played [s1] song by mistake on June 20. He was asked whether it was a mistake and said it was a good song."},
+ {"y":2009,"r":"Lone Star rivalry","p":"15-38","k":"ban","i":0,"x":15,"len":3,"text":"After the fighting of August 6, [y2008], the league barred travelling supporters from this fixture for three seasons."},
+ {"y":2009,"r":"California rivalry","p":"20-48","k":"back","i":1,"x":48,"d":"08-16","text":"Travelling supporters were let back in on August 16. [G48] had printed tickets for all the games they had missed, and threw them in the air at once."},
+ {"y":2009,"r":"Clásico del Caribe","p":"7-19","k":"sneak","i":1,"x":19,"d":"04-23","text":"Travelling supporters were still barred, so thirty of [g19] took jobs as peanut vendors at Parque del Condado for April 23. They sold nothing and sang all afternoon."},
+ {"y":2009,"r":"Superclásico de las Américas","p":"6-25","k":"years","i":0,"x":25,"d":"06-14","text":"125 years after the Water Bucket, both clubs marked it on June 14, each as a victory. [T25] won 5–1."},
+ {"y":2009,"r":"O Clássico","p":"68-76","k":"prank","i":17,"x":76,"d":"04-21","text":"[G76] brought a very large mirror to the April 21 game and turned it to face [g68]."},
+ {"y":2009,"r":"Derby del Sole","p":"78-86","k":"prank","i":12,"x":78,"d":"06-04","text":"Every seat in the visitors' section at Stadio Comunale di Napoli had a parking ticket on it on June 4. They were quite convincing, and eleven were paid."},
+ {"y":2009,"r":"Korean rivalry","p":"69-90","k":"prank","i":9,"x":69,"d":"04-30","text":"[G69] bought two rows in the middle of [g90] for the April 30 game, and sat there reading newspapers."},
+ {"y":2009,"r":"Emirates derby","p":"71-82","k":"steal","i":0,"x":71,"d":"09-06","text":"[G71] got hold of the coffee pot before the September 6 game. How they did it has been told eleven ways."},
+ {"y":2009,"r":"East River rivalry","p":"8-417","k":"rout","i":2,"x":8,"d":"06-27","text":"[T8] won 12–1 on June 27. The losing supporters left in the sixth and braced for their tires. They found only a card on each car, with the score."},
+ {"y":2009,"r":"Aegean rivalry","p":"58-420","k":"home","i":2,"x":420,"text":"The soup cauldron came back by post, 45 years after it was taken, with no letter. It had been polished."},
+ {"y":2009,"r":"Mediterranean derby","p":"52-514","k":"prank","i":16,"x":514,"d":"09-10","text":"[S52] lucky hat was sent out for cleaning before the September 10 game. It came back two sizes smaller. [T52] won 14–6."},
+ {"y":2009,"t":11,"c":"ghosts","n":0,"i":0,"from":2009,"text":"An accountant noticed that [t11] were paying forty ushers for a gate that had been bricked up for years."}
 ]
 }
