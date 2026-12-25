@@ -8,7 +8,7 @@ Enter each change in OOTP (the autopilot does it from `autopilot/offseason.json`
 
 Club legends go with the club: each park holds the club's Hall of Fame gallery and statues (`hof.js`), which move to a new park when it opens; `autopilot/offseason.json` lists them as `legends` on each new park. When naming a future park or part of one, a club legend already in its hall is a good name.
 
-Club kinds: 58 lifers, 110 traditional, 56 movers.
+Club kinds: 60 lifers, 110 traditional, 56 movers.
 
 | Season | Club | Change | Park | Capacity | Notes |
 |---|---|---|---|---|---|
@@ -1363,9 +1363,11 @@ Club kinds: 58 lifers, 110 traditional, 56 movers.
 | 2012 | Abu Dhabi Oryx | Modernization | Al-Bateen Ground | 32,300 | suites added, the outfield rebuilt |
 | 2012 | Belgrade Wolves | New ballpark | Stadion Dorćol | 41,400 | modern ballpark: a new home |
 | 2012 | Copenhagen Vikings | Modernization | Fælled Stadion | 30,000 | new seats, scoreboard and concourses |
+| 2012 | Kampala Cranes | New ballpark | Nsambya Hill Park | 33,000 | the park the club joined the league with |
 | 2012 | Kobe Blue Wave | New ballpark | Nada Kyujo | 41,000 | modern ballpark: a new home |
 | 2012 | Lagos Lions | Modernization | Yaba Ground | 46,500 | new seats, scoreboard and concourses |
 | 2012 | Nashville Sounds | New ballpark | Rolling Mill Hill Park | 38,700 | modern ballpark: a new home |
+| 2012 | Ushuaia Fueguinos | New ballpark | Estadio Canal Beagle | 28,000 | the park the club joined the league with |
 | 2012 | Veracruz Jarochos | New ballpark | Parque La Huaca | 41,200 | modern ballpark: a new home |
 | 2012 | Wellington Gales | New ballpark | Thorndon Quay Park | 39,700 | modern ballpark: a new home |
 | 2013 | Atlanta Braves | New ballpark | Edgewood Avenue Park | 43,200 | modern ballpark: a new home |

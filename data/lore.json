@@ -1603,5 +1603,24 @@
  {"y":2011,"t":11,"c":"ghosts","n":2,"i":1,"from":2009,"text":"The money was paid back, in part. [T11] were fined for the rest."},
  {"y":2011,"t":84,"c":"mound","n":1,"i":1,"from":2010,"text":"[T84] said the ground had settled. A geologist was asked. It had not."},
  {"y":2011,"v":2016,"text":"Peking asked for the ballots to be counted again. They were, and came out the same, which Peking said was exactly the problem."}
+],
+"2012": [
+ {"y":2012,"r":"Beltway rivalry","p":"1-45","k":"prank","i":8,"x":45,"d":"07-18","text":"[G45] sent flowers to [s1] pitching staff before the July 18 game, with a card that said \"Get well soon.\" [T45] won 11–4."},
+ {"y":2012,"r":"Florida rivalry","p":"32-35","k":"home","i":5,"x":32,"text":"[G35] bid for the plastic flamingo at an auction, 36 years after losing it, and paid with a check that came back."},
+ {"y":2012,"r":"Lone Star rivalry","p":"15-38","k":"back","i":0,"x":15,"d":"08-21","text":"The ban on travelling supporters ended. Several hundred of [g15] went to the August 21 game and were walked to their seats by police. Nothing happened, which the papers reported at length."},
+ {"y":2012,"r":"I-35 rivalry","p":"2-42","k":"prank","i":18,"x":2,"d":"06-22","text":"The organist at Mission Road Park played [s2] song by mistake on June 22. He was asked whether it was a mistake and said it was a good song."},
+ {"y":2012,"r":"Superclásico de las Américas","p":"6-25","k":"prank","i":7,"x":6,"d":"06-25","text":"[G25] found on June 25 that their section had been painted overnight in [s6] colors. The paint was not dry."},
+ {"y":2012,"r":"El Clásico","p":"52-93","k":"years","i":0,"x":52,"d":"07-09","text":"100 years after La Noche del Botijo, both clubs marked it on July 9, each as a victory. [T52] won 8–6."},
+ {"y":2012,"r":"North–South rivalry","p":"59-62","k":"steal","i":1,"x":62,"d":"07-08","text":"The brass beehive vanished on the morning of July 8. A note in its place said \"Borrowed.\" [G62] were seen with it that night."},
+ {"y":2012,"r":"Der Klassiker","p":"75-88","k":"dinner","i":3,"x":88,"text":"A new board at [t88] rang [t75] to make peace, eight years on. It took three calls: the first two were taken for a joke."},
+ {"y":2012,"r":"Korean rivalry","p":"69-90","k":"rout","i":0,"x":90,"d":"04-11","text":"[T90] won 14–2 on April 11. By morning the score was painted on a wall in Busan. It has been painted over many times and always comes back."},
+ {"y":2012,"r":"Emirates derby","p":"71-82","k":"show","i":5,"x":71,"d":"07-22","text":"[G71] held a birthday party for the coffee pot before the July 22 game, with a cake."},
+ {"y":2012,"r":"East River rivalry","p":"8-417","k":"dinner","i":2,"x":8,"d":"10-05","text":"The two boards exchanged gifts on October 5, five years on from their quarrel. [T8] gave a clock. It was wrong."},
+ {"y":2012,"r":"Ohio rivalry","p":"40-418","k":"umpire","i":5,"x":418,"d":"06-04","text":"[T40] lost 4–3 on June 4 and sent the plate umpire a pair of spectacles. He wore them to the next meeting, and called the first pitch a strike."},
+ {"y":2012,"r":"Aegean rivalry","p":"58-420","k":"back","i":1,"x":420,"d":"05-06","text":"Travelling supporters were let back in on May 6. [G420] had printed tickets for all the games they had missed, and threw them in the air at once."},
+ {"y":2012,"r":"Auld Enemy","p":"62-422","k":"years","i":0,"x":62,"d":"05-07","text":"100 years after the Taking of the Plate, both clubs marked it on May 7, each as a victory. [T422] won 5–0."},
+ {"y":2012,"t":84,"c":"mound","n":2,"i":0,"from":2010,"text":"The league fined [t84] and sent the groundskeeper a ruler."},
+ {"y":2012,"t":73,"c":"trip","n":0,"i":1,"from":2012,"text":"[S73] expenses for the winter included a yacht, entered as \"scouting, coastal\"."},
+ {"y":2012,"v":2016,"text":"Peking's committee sent Montreal's an invoice for its whole campaign."}
 ]
 }
