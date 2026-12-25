@@ -106,9 +106,9 @@ D.gameYears.sort((a, b) => a - b);
 for (const pk of Object.values(D.parks || {})) if (pk.team && !D.teams[pk.team]) { const t = Object.keys(D.teams).find(i => D.teams[i].park === pk.name); if (t) pk.team = +t; }
 // What makes each current ballpark its own: its setting (the quirk in its plan) and its ground rule (data/ground-rules.json).
 { const rd = f => JSON.parse(fs.readFileSync(path.join(ROOT, 'data', f), 'utf8')), GR = rd('ground-rules.json'), SP = rd('stadium-plan.json'), first = rd('expansion-plan.json').waves.flatMap(w => w.clubs).map(c => c.firstPark).filter(Boolean);
-  D.parkLore = {};
+  D.parkLore = {}; const bare = s => (s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, ''); // OOTP drops accents its letters lack (Dorćol)
   for (const pk of Object.values(D.parks || {})) { const t = pk.team; if (!t) continue;
-    const fp = first.find(p => p.park === pk.name), quirk = (SP[t]?.events || []).find(e => e.park === pk.name && e.type === 'New ballpark' && e.dims)?.dims.quirk || fp?.quirk, rule = GR[t]?.[pk.name] || fp?.rule;
+    const fp = first.find(p => p.park === pk.name), quirk = (SP[t]?.events || []).find(e => bare(e.park) === bare(pk.name) && e.type === 'New ballpark' && e.dims)?.dims.quirk || fp?.quirk, rule = Object.entries(GR[t] || {}).find(([n]) => bare(n) === bare(pk.name))?.[1] || fp?.rule;
     if (quirk || rule) D.parkLore[t] = { quirk, rule }; } }
 // Real-world events beside each season (data/world.json, written once).
 const wj = path.join(ROOT, 'data', 'world.json');

@@ -60,7 +60,7 @@
   "Dallas Memorial Stadium": "A tumbleweed on the field is part of the field: a ball that hits one is in play.",
   "Trinity Field": "The foot of the levee is in play in left. A fielder may climb it to make a catch."
  },
- "16": {
+ "16": {"Estadio Nacional de Béisbol":"When macaws fly over the infield at dusk, as they do most evenings, a pop-up lost among them is caught or dropped like any other.", 
   "Parque Sabana Grande": "A ball that lands in the old coffee drying yard beyond left-center on the bounce is a double."
  },
  "17": {
@@ -239,7 +239,7 @@
   "White City Ground": "The running track is in play. A ball that stops on the far side of its curb is a double.",
   "Royal Victoria Ground": "In bad light the umpires shall offer it to the side at bat, as at cricket. If the batter stays, he may not complain of it afterwards."
  },
- "63": {
+ "63": {"Yokohama Koen Yakyujo":"When a ship in the harbor sounds a long blast, the batter may step out once. After the second blast he has to hit.", 
   "Honmoku Kyujo": "Spray over the seawall does not stop play. A wave that reaches the right fielder does."
  },
  "64": {
@@ -290,7 +290,7 @@
   "Estádio de Campanhã": "A ball that clears the high stone wall and lands in a moving coal wagon is a home run in every station on the line.",
   "Estádio de Contumil": "On the night of São João a paper balloon that comes down on the field stops play, and the pitcher waits until its flame is out."
  },
- "77": {
+ "77": {"Stade municipal de Paris":"A ball that rolls under the substitutes' bench is dead, and every runner takes one base. The bench is not to be moved to improve anyone's chances.", 
   "Stade de Vincennes": "The painted kilometer posts on the running track are in play."
  },
  "78": {
@@ -744,5 +744,15 @@
  "947": {"Kasimedu Ground":"When the evening sea breeze lifts the foul-line chalk, the umpire may call for the lines to be wetted from the harbour, and no pitch is thrown until they are."},
  "_how": "One ground rule for each ballpark, written from its own setting (Sonny, December 2026: keep the parks unique). Keyed by OOTP team id, then by the ballpark's name; shown on its page. Site lore only: OOTP has no ground rules. Write one for every new park when it opens, never the same one twice.",
 "954": {"Estadio Porvenir":"Black ash from the burning cane fields falls on the outfield in the harvest. A fielder who loses a ball in it is still charged with the error."},
-"955": {"Stade d'Osseghem":"A fly ball that drops into a paper cone of fries on the front rail is a ground-rule double, and the club buys the next cone."}
+"955": {"Stade d'Osseghem":"A fly ball that drops into a paper cone of fries on the front rail is a ground-rule double, and the club buys the next cone."},
+"652": {"Parque del Yaque":"The merengue band stops when the pitcher steps on the rubber. If it plays on, the pitch is thrown again."},
+"653": {"Sunpu Field":"A ball in the castle moat is a home run on the fly and a double on the bounce. The carp have the right of way when it is fetched."},
+"673": {"Atsuta Kyujo":"No one goes into the shrine woods after a ball. A home run among the camphor trees stays there."},
+"680": {"Rossdale Field":"The lights go on when the umpire can no longer read the scoreboard from the plate, and not by the clock. In June that can be the last inning, or never."},
+"681": {"Amjadieh Ground":"A foul ball caught off the plane trees along third base is not an out, however well it was caught."},
+"697": {"Stade d'Anfa":"A ball that cracks a green tile on the center-field wall is a triple, and the tile is replaced before the next game."},
+"713": {"Ampang Stadium":"A home run into the mining pool counts only once the splash is seen. If nobody sees one, the umpires walk out and look for the ball on the bank."},
+"729": {"Fælled Stadion":"A foul ball into the bicycle stands is out of play, and the owner of the bicycle keeps it."},
+"752": {"Estadio del Cabriales":"The half-rolled tarp is part of the field. A fielder may climb it for a foul ball, but a ball that rolls inside it is dead."},
+"769": {"Estádio dos Farrapos":"A fan may pass the chimarrão gourd to a player between innings. It must be back in the stands before the first pitch."}
 }
