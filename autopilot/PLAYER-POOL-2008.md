@@ -33,6 +33,6 @@ country only about 5 players a year across all levels, against about 10 at 0.42%
 ## Afterwards
 
 - Add each later country the same way, five years before its club: Iceland 2011 (done December 25, 2026, 0.42); Guyana and Papua New Guinea 2014 (done December 25, 2026, 0.42 each);
-  Myanmar 2017; Jamaica and Tunisia 2020; Cape Verde 2023.
+  Myanmar 2017 (done December 25, 2026, 0.42); Jamaica and Tunisia 2020; Cape Verde 2023.
 - It takes about four drafts to phase in, since amateurs already in school keep their nation, and longer to reach the SBL.
   Count the new countries' players in the 2008 dump and again in 2012. If one still has almost none, raise its share.
