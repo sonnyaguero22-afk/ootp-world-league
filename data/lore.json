@@ -1668,5 +1668,19 @@
  {"y":2015,"r":"Aegean rivalry","p":"58-420","k":"ultras","i":1,"x":420,"d":"06-07","text":"Flares from [g420] set fire to a banner at Yedikule Stadyumu on June 7. The game stopped for 34 minutes, and 56 people were treated for burns and smoke. [T420] won 6–4."},
  {"y":2015,"r":"Mediterranean derby","p":"52-514","k":"board","i":3,"x":514,"text":"[T514] sent [t52] a bill for 27 broken seats. It was paid in small coins, delivered by the sack."},
  {"y":2015,"v":2020,"text":"Peking asked for the ballots to be counted again. They were, and came out the same, which Peking said was exactly the problem."}
+],
+"2016": [
+ {"y":2016,"r":"Lake Erie rivalry","p":"10-40","k":"truce","i":2,"x":10,"text":"After the fighting of August 3, [y2010], [g10] and [g40] called a truce. It covered fists and bottles. It did not cover songs."},
+ {"y":2016,"r":"Cascadia rivalry","p":"4-12","k":"years","i":1,"x":12,"d":"07-18","text":"The Customs Game was 125 years old on July 18. [G12] acted it out in the stand, with the parts they prefer."},
+ {"y":2016,"r":"Superclásico de las Américas","p":"6-25","k":"steal","i":7,"x":25,"d":"07-27","text":"[G25] staged a fight among themselves at Estádio da Barra Funda on July 27. While everybody watched, two more of them carried the silver mate out by the side gate."},
+ {"y":2016,"r":"O Clássico","p":"68-76","k":"steal","i":4,"x":68,"d":"09-09","text":"[G68] walked out of Estádio de Contumil on September 9 with the dragon's head under a blanket, telling everyone who asked that it was a relative."},
+ {"y":2016,"r":"Derby del Sole","p":"78-86","k":"dinner","i":3,"x":78,"text":"A new board at [t78] rang [t86] to make peace, 43 years on. It took three calls: the first two were taken for a joke."},
+ {"y":2016,"r":"Korean rivalry","p":"69-90","k":"umpire","i":1,"x":69,"d":"05-26","text":"[T69] lost 4–3 on May 26 and asked for the game to be replayed. The league said no. They have asked again every spring."},
+ {"y":2016,"r":"Emirates derby","p":"71-82","k":"ban","i":0,"x":82,"len":1,"text":"After the fighting of May 3, [y2015], the league barred travelling supporters from this fixture for one season."},
+ {"y":2016,"r":"Sydney–Melbourne rivalry","p":"54-73","k":"prank","i":9,"x":73,"d":"07-28","text":"[G73] bought two rows in the middle of [g54] for the July 28 game, and sat there reading newspapers."},
+ {"y":2016,"r":"Clássico Rio–São Paulo","p":"25-419","k":"truce","i":0,"x":419,"text":"[G419] and [g25] signed a truce on the back of a scorecard."},
+ {"y":2016,"r":"Aegean rivalry","p":"58-420","k":"ban","i":0,"x":58,"len":1,"text":"After the fighting of June 7, [y2015], the league barred travelling supporters from this fixture for one season."},
+ {"y":2016,"v":2016,"text":"Montreal staged the Classic it had won so noisily. Peking sent flowers, and an accountant. South Korea won it, and left the other two to their argument."},
+ {"y":2016,"v":2020,"text":"China said it might not play in Marseille. It was asked to say so in writing, and is still drafting the letter."}
 ]
 }
