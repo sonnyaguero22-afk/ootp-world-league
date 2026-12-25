@@ -1710,5 +1710,23 @@
  {"y":2018,"r":"Emirates derby","p":"71-82","k":"clash","i":4,"x":82,"d":"04-21","text":"90 people were hurt when supporters ran at each other across the parking lots at Al-Jaddaf Ground after the April 21 game. [T82] had won 7–6."},
  {"y":2018,"t":826,"c":"gamble","n":0,"i":1,"from":2018,"text":"So much money was bet against [t826] before their 3–2 loss to [t817] on June 20 that three bookmakers closed early. The league opened an inquiry."},
  {"y":2018,"v":2020,"text":"Marseille's committee was reorganized. The same people came back with different titles."}
+],
+"2019": [
+ {"y":2019,"r":"Beltway rivalry","p":"1-45","k":"home","i":1,"x":45,"d":"08-29","text":"[G45] got the crab pot back on August 29, eight years after losing it. They have not said how, and [g1] would rather not."},
+ {"y":2019,"r":"Florida rivalry","p":"32-35","k":"clash","i":4,"x":32,"d":"07-15","text":"11 people were hurt when supporters ran at each other across the parking lots at Buena Vista Field after the July 15 game. [T32] had won 9–2."},
+ {"y":2019,"r":"Clásico Nacional","p":"27-44","k":"umpire","i":1,"x":44,"d":"03-29","text":"[T44] lost 4–3 on March 29 and asked for the game to be replayed. The league said no. They have asked again every spring."},
+ {"y":2019,"r":"Superclásico de las Américas","p":"6-25","k":"sneak","i":3,"x":25,"d":"04-13","text":"Travelling supporters were still barred. The marching band at Estadio del Retiro on April 13 was larger than usual, and noticeably worse. It was [g25]."},
+ {"y":2019,"r":"North–South rivalry","p":"59-62","k":"dinner","i":1,"x":62,"text":"The boards made it up, 44 years on. [T62] sent a case of wine, and [t59] sent it back, opened and approved."},
+ {"y":2019,"r":"Habsburg rivalry","p":"80-96","k":"umpire","i":1,"x":80,"d":"06-11","text":"[T96] lost 10–9 on June 11 and asked for the game to be replayed. The league said no. They have asked again every spring."},
+ {"y":2019,"r":"Derby del Sole","p":"78-86","k":"ban","i":0,"x":86,"len":3,"text":"After the fighting of May 1, [y2018], the league barred travelling supporters from this fixture for three seasons."},
+ {"y":2019,"r":"Korean rivalry","p":"69-90","k":"prank","i":23,"x":90,"d":"09-27","text":"[G90] sent [t69] a map of the way home before the September 27 game. [T90] won 5–3."},
+ {"y":2019,"r":"Peninsula rivalry","p":"57-90","k":"state-lost","i":3,"x":90,"d":"10-02","text":"Pyongyang lost 6–4 on October 2. Its report to the league listed the result as \"under study\"."},
+ {"y":2019,"r":"Emirates derby","p":"71-82","k":"ban","i":1,"x":82,"len":4,"text":"After the fighting of April 21, [y2018], both clubs stopped selling tickets to anyone with an address in the other's city. It was to last four seasons."},
+ {"y":2019,"r":"Sydney–Melbourne rivalry","p":"54-73","k":"prank","i":20,"x":73,"d":"08-07","text":"[G73] put a wreath on [s54] dugout steps before the August 7 game. [T54] wore the ribbons on their caps. [T54] won 11–3."},
+ {"y":2019,"r":"Aegean rivalry","p":"58-420","k":"years","i":1,"x":58,"d":"05-29","text":"The Coffee Incident was 100 years old on May 29. [G58] acted it out in the stand, with the parts they prefer."},
+ {"y":2019,"r":"Auld Enemy","p":"62-422","k":"home","i":4,"x":62,"d":"09-13","text":"The home plate was found on second base on the morning of September 13, two years after it was taken. Nobody has claimed the credit."},
+ {"y":2019,"r":"Mediterranean derby","p":"52-514","k":"umpire","i":2,"x":52,"d":"09-13","text":"[T52] lost 3–2 on September 13, and their supporters held a funeral for the strike zone, with a small coffin."},
+ {"y":2019,"t":826,"c":"gamble","n":1,"i":1,"from":2018,"text":"The inquiry into [t826] asked for the bookmakers' ledgers. There had been a small fire."},
+ {"y":2019,"v":2024,"text":"Addis Ababa asked for the ballots to be counted again. They were, and came out the same, which Addis Ababa said was exactly the problem."}
 ]
 }

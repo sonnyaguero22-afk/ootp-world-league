@@ -8,7 +8,7 @@ Enter each change in OOTP (the autopilot does it from `autopilot/offseason.json`
 
 Club legends go with the club: each park holds the club's Hall of Fame gallery and statues (`hof.js`), which move to a new park when it opens; `autopilot/offseason.json` lists them as `legends` on each new park. When naming a future park or part of one, a club legend already in its hall is a good name.
 
-Club kinds: 64 lifers, 110 traditional, 56 movers.
+Club kinds: 66 lifers, 110 traditional, 56 movers.
 
 | Season | Club | Change | Park | Capacity | Notes |
 |---|---|---|---|---|---|
@@ -1401,3 +1401,5 @@ Club kinds: 64 lifers, 110 traditional, 56 movers.
 | 2015 | Valencia Navegantes | Modernization | Estadio del Cabriales | 33,400 | new seats, scoreboard and concourses |
 | 2016 | Reykjavík Puffins | New ballpark | Laugardalur Ballpark | 24,000 | the park the club joined the league with |
 | 2016 | Tijuana Toros | New ballpark | Estadio Cerro Colorado | 38,000 | the park the club joined the league with |
+| 2019 | Georgetown Harpies | New ballpark | Demerara Koker Ground | 25,000 | the park the club joined the league with |
+| 2019 | Port Moresby Raggianas | New ballpark | Fairfax Harbour Ground | 27,000 | the park the club joined the league with |
