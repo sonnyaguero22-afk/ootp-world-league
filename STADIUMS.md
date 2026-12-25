@@ -8,7 +8,7 @@ Enter each change in OOTP (the autopilot does it from `autopilot/offseason.json`
 
 Club legends go with the club: each park holds the club's Hall of Fame gallery and statues (`hof.js`), which move to a new park when it opens; `autopilot/offseason.json` lists them as `legends` on each new park. When naming a future park or part of one, a club legend already in its hall is a good name.
 
-Club kinds: 60 lifers, 110 traditional, 56 movers.
+Club kinds: 62 lifers, 110 traditional, 56 movers.
 
 | Season | Club | Change | Park | Capacity | Notes |
 |---|---|---|---|---|---|
@@ -1371,6 +1371,7 @@ Club kinds: 60 lifers, 110 traditional, 56 movers.
 | 2012 | Veracruz Jarochos | New ballpark | Parque La Huaca | 41,200 | modern ballpark: a new home |
 | 2012 | Wellington Gales | New ballpark | Thorndon Quay Park | 39,700 | modern ballpark: a new home |
 | 2013 | Atlanta Braves | New ballpark | Edgewood Avenue Park | 43,200 | modern ballpark: a new home |
+| 2013 | Bangalore Blasters | New ballpark | Ulsoor Lake Park | 39,000 | the park the club joined the league with |
 | 2013 | Bogotá Libertadores | Modernization | Parque Paloquemao | 39,400 | suites added, the outfield rebuilt |
 | 2013 | Calcutta Royal Bengals | Modernization | Howrah Bridge Park | 38,900 | suites added, the outfield rebuilt |
 | 2013 | Dakar Baobabs | New ballpark | Stade de Soumbédioune | 37,900 | modern ballpark: a new home |
@@ -1379,6 +1380,7 @@ Club kinds: 60 lifers, 110 traditional, 56 movers.
 | 2013 | Naples Vesuvians | New ballpark | Stadio dei Granili | 39,000 | modern ballpark: a new home |
 | 2013 | Oakland Acorns | Modernization | Jack London Park | 40,800 | suites added, the outfield rebuilt |
 | 2013 | Raleigh Oaks | New ballpark | Boylan Heights Park | 38,700 | modern ballpark: a new home |
+| 2013 | Victoria Orcas | New ballpark | Ogden Point Park | 29,000 | the park the club joined the league with |
 | 2014 | Addis Ababa Walias | Modernization | Entoto Park | 41,300 | new clubhouses and press box, a few seats removed |
 | 2014 | Brisbane Bandits | New ballpark | Teneriffe Wharf Park | 40,800 | modern ballpark: a new home |
 | 2014 | Guadalajara Mariachis | New ballpark | Estadio de Analco | 48,400 | modern ballpark: a new home |

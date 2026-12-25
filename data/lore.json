@@ -1622,5 +1622,18 @@
  {"y":2012,"t":84,"c":"mound","n":2,"i":0,"from":2010,"text":"The league fined [t84] and sent the groundskeeper a ruler."},
  {"y":2012,"t":73,"c":"trip","n":0,"i":1,"from":2012,"text":"[S73] expenses for the winter included a yacht, entered as \"scouting, coastal\"."},
  {"y":2012,"v":2016,"text":"Peking's committee sent Montreal's an invoice for its whole campaign."}
+],
+"2013": [
+ {"y":2013,"r":"Lake Erie rivalry","p":"10-40","k":"sneak","i":1,"x":10,"d":"05-13","text":"Travelling supporters were still barred, so thirty of [g10] took jobs as peanut vendors at Collision Bend Park for May 13. They sold nothing and sang all afternoon."},
+ {"y":2013,"r":"Beltway rivalry","p":"1-45","k":"dinner","i":1,"x":1,"text":"The boards made it up, 54 years on. [T1] sent a case of wine, and [t45] sent it back, opened and approved."},
+ {"y":2013,"r":"Habsburg rivalry","p":"80-96","k":"prank","i":20,"x":96,"d":"09-05","text":"[G96] put a wreath on [s80] dugout steps before the September 5 game. [T80] wore the ribbons on their caps. [T80] won 4–3."},
+ {"y":2013,"r":"Derby del Sole","p":"78-86","k":"sneak","i":0,"x":78,"d":"07-10","text":"Travelling supporters were still barred. On July 10 about forty of [g78] got into Stadio della Rondinella as a wedding party, bride included, and took their coats off in the fourth."},
+ {"y":2013,"r":"South African rivalry","p":"66-99","k":"years","i":3,"x":66,"d":"09-26","text":"For the September 26 game, 100 years after the Night Train Cup, both clubs printed the story of it in their programs. The two stories share a date."},
+ {"y":2013,"r":"Sydney–Melbourne rivalry","p":"54-73","k":"show","i":2,"x":73,"text":"[G54] offered a reward for the tram bell. [G73] sent back a picture of it and a bill for storage."},
+ {"y":2013,"r":"Trans-Tasman rivalry","p":"73-83","k":"mock","i":0,"x":83,"d":"04-26","text":"[G83] had not forgotten the expenses scandal of [y2012]. They greeted [t73] on April 26 by throwing postcards, and play stopped while it was swept up."},
+ {"y":2013,"r":"East River rivalry","p":"8-417","k":"mock","i":2,"x":8,"d":"06-29","text":"[G8] came to the June 29 game dressed as judges, on account of the sign-stealing scandal of [y2012], and passed sentence on [t417] every inning."},
+ {"y":2013,"r":"Clássico Rio–São Paulo","p":"25-419","k":"ultras","i":4,"x":419,"d":"03-26","text":"Smoke from [g419] covered the infield at Estádio da Barra Funda on March 26, and under it somebody opened a gate. 18 people were hurt before the police closed it again."},
+ {"y":2013,"r":"Auld Enemy","p":"62-422","k":"umpire","i":0,"x":62,"d":"08-11","text":"One call decided the August 11 game. [T422], beaten 7–6, printed a nine-page dossier on the umpire's eyesight and mailed it to every club."},
+ {"y":2013,"t":73,"c":"trip","n":1,"i":1,"from":2012,"text":"Asked what he had seen, [s73] director told the inquiry he had seen a great deal. Asked about baseball, he asked for a break."}
 ]
 }
