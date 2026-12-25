@@ -1572,5 +1572,19 @@
  {"y":2009,"r":"Aegean rivalry","p":"58-420","k":"home","i":2,"x":420,"text":"The soup cauldron came back by post, 45 years after it was taken, with no letter. It had been polished."},
  {"y":2009,"r":"Mediterranean derby","p":"52-514","k":"prank","i":16,"x":514,"d":"09-10","text":"[S52] lucky hat was sent out for cleaning before the September 10 game. It came back two sizes smaller. [T52] won 14–6."},
  {"y":2009,"t":11,"c":"ghosts","n":0,"i":0,"from":2009,"text":"An accountant noticed that [t11] were paying forty ushers for a gate that had been bricked up for years."}
+],
+"2010": [
+ {"y":2010,"r":"Yankees–Red Sox rivalry","p":"8-37","k":"board","i":8,"x":8,"d":"09-17","text":"[T8] refused to lend [t37] a tarpaulin when it rained on September 17. [T37] have mentioned it in every annual report since."},
+ {"y":2010,"r":"Lake Michigan rivalry","p":"28-36","k":"show","i":3,"x":36,"d":"09-03","text":"[G28] came to the September 3 game with eleven copies of the brewer's kettle and invited [g36] to pick the real one."},
+ {"y":2010,"r":"Lake Erie rivalry","p":"10-40","k":"clash","i":1,"x":40,"d":"08-03","text":"The two sets of supporters met outside the station nearest Corktown Park on August 3. 69 people were hurt, and the trains ran late until evening."},
+ {"y":2010,"r":"Lone Star rivalry","p":"15-38","k":"sneak","i":1,"x":38,"d":"03-26","text":"Travelling supporters were still barred, so thirty of [g38] took jobs as peanut vendors at Deep Ellum Park for March 26. They sold nothing and sang all afternoon."},
+ {"y":2010,"r":"Clásico del Caribe","p":"7-19","k":"back","i":0,"x":19,"d":"08-21","text":"The ban on travelling supporters ended. Several hundred of [g19] went to the August 21 game and were walked to their seats by police. Nothing happened, which the papers reported at length."},
+ {"y":2010,"r":"Der Klassiker","p":"75-88","k":"rout","i":4,"x":75,"d":"05-27","text":"After the 23–0 of May 27, [t88] held a day of quiet reflection. [T75] sent a band."},
+ {"y":2010,"r":"Derby del Sole","p":"78-86","k":"ultras","i":5,"x":78,"d":"05-06","text":"[G78] painted over [n86] on a wall near Stadio della Rondinella the night before the May 6 game. [G86] were waiting for them. 74 people were hurt."},
+ {"y":2010,"r":"East River rivalry","p":"8-417","k":"prank","i":23,"x":417,"d":"06-01","text":"[G417] sent [t8] a map of the way home before the June 1 game. [T417] won 1–0."},
+ {"y":2010,"r":"Clássico Rio–São Paulo","p":"25-419","k":"steal","i":2,"x":25,"d":"09-06","text":"The tram plate went missing at Estádio da Barra Funda on September 6, during [s419] 9–3 win. It turned up a week later in a photograph, in the arms of [g25]."},
+ {"y":2010,"r":"Aegean rivalry","p":"58-420","k":"ultras","i":3,"x":58,"d":"06-18","text":"[G58] tried to take the [n420] banner off the rail on June 18. 52 people were hurt over eleven yards of cloth."},
+ {"y":2010,"t":11,"c":"ghosts","n":1,"i":1,"from":2009,"text":"[T11] produced several of the missing staff for the inquiry. They were all the same man."},
+ {"y":2010,"t":84,"c":"mound","n":0,"i":1,"from":2010,"text":"The mound in the visitors' bullpen at Huashan Ballpark was found to slope the wrong way. [S84] own did not."}
 ]
 }

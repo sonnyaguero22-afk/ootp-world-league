@@ -1,6 +1,6 @@
 {
   "_how": "Worked out by families.js, never by hand: [player id, relation, player id] reads 'the first is the second's <relation>'. through: the last season whose new players have been looked at.",
-  "through": 2009,
+  "through": 2010,
   "links": [
     [2501,"brother",4],
     [13420,"brother",32],
@@ -2609,6 +2609,9 @@
     [251438,"brother-in-law",274011,2009,613],
     [254001,"brother-in-law",265754,2009,629],
     [244100,"brother-in-law",256815,2009,673],
-    [248278,"brother-in-law",252754,2009,962]
+    [248278,"brother-in-law",252754,2009,962],
+    [248688,"brother-in-law",259997,2010,442],
+    [253141,"brother-in-law",273483,2010,882],
+    [268065,"brother-in-law",272454,2010,898]
   ]
 }

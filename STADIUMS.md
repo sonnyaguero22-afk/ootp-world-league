@@ -8,7 +8,7 @@ Enter each change in OOTP (the autopilot does it from `autopilot/offseason.json`
 
 Club legends go with the club: each park holds the club's Hall of Fame gallery and statues (`hof.js`), which move to a new park when it opens; `autopilot/offseason.json` lists them as `legends` on each new park. When naming a future park or part of one, a club legend already in its hall is a good name.
 
-Club kinds: 56 lifers, 110 traditional, 56 movers.
+Club kinds: 58 lifers, 110 traditional, 56 movers.
 
 | Season | Club | Change | Park | Capacity | Notes |
 |---|---|---|---|---|---|
@@ -1339,12 +1339,14 @@ Club kinds: 56 lifers, 110 traditional, 56 movers.
 | 2009 | Prague Golems | New ballpark | Stadion Karlín | 42,800 | modern ballpark: a new home |
 | 2009 | San José Cafetaleros | New ballpark | Estadio de la Aduana | 38,700 | modern ballpark: a new home |
 | 2009 | San Juan Senadores | Renovation | Parque del Condado | 46,600 | rebuilt in place, same name |
+| 2010 | Baghdad Scribes | New ballpark | Abu Nuwas Park | 36,000 | the park the club joined the league with |
 | 2010 | Barcelona Blaugrana | New ballpark | Camp del Poblenou | 41,800 | modern ballpark: a new home |
 | 2010 | Edinburgh Unicorns | Renovation | Powderhall Park | 35,400 | rebuilt in place, same name |
 | 2010 | Hagåtña Coconut Crabs | New ballpark | Apugan Field | 38,300 | modern ballpark: a new home |
 | 2010 | Knoxville Smokies | Modernization | Second Creek Park | 38,800 | suites added, the outfield rebuilt |
 | 2010 | Medellín Paisas | Modernization | Estadio Atanasio Girardot | 32,200 | new clubhouses and press box, a few seats removed |
 | 2010 | Panama City Canaleros | New ballpark | Estadio Cerro Ancón | 42,700 | modern ballpark: a new home |
+| 2010 | Paramaribo Toucans | New ballpark | Waterkant Park | 30,000 | the park the club joined the league with |
 | 2010 | Surabaya Sharks | New ballpark | Stadion Jembatan Merah | 39,600 | modern ballpark: a new home |
 | 2010 | Toronto Blue Jays | New ballpark | Cherry Street Park | 42,700 | modern ballpark: a new home |
 | 2010 | Valencia Ratpenats | Modernization | Estadi Municipal de València | 38,700 | new seats, scoreboard and concourses |
