@@ -22,6 +22,6 @@
   "1984": ["Baltimore", 206],
   "1988": ["Busan", 177],
   "1992": ["Hamburg", 74],
-  "1996": ["Monterrey", 124], "2000": ["Brisbane", 12], "2004": ["Yokohama", 98], "2008": ["Naples", 95],
+  "1996": ["Monterrey", 124], "2000": ["Brisbane", 12], "2004": ["Yokohama", 98], "2008": ["Naples", 95], "2012": ["São Paulo", 28],
   "_how": "Host city of each World Baseball Classic, as set in OOTP when the tournament was added (its export leaves the host out): \"year\": [\"city\", OOTP nation id]. 1916 was played by OOTP alone during the unattended run and no host was recorded; chosen with Sonny in December 2026: San Sebastián, the resort of neutral Spain."
 }
