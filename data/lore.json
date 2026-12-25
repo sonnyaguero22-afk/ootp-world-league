@@ -1728,5 +1728,23 @@
  {"y":2019,"r":"Mediterranean derby","p":"52-514","k":"umpire","i":2,"x":52,"d":"09-13","text":"[T52] lost 3–2 on September 13, and their supporters held a funeral for the strike zone, with a small coffin."},
  {"y":2019,"t":826,"c":"gamble","n":1,"i":1,"from":2018,"text":"The inquiry into [t826] asked for the bookmakers' ledgers. There had been a small fire."},
  {"y":2019,"v":2024,"text":"Addis Ababa asked for the ballots to be counted again. They were, and came out the same, which Addis Ababa said was exactly the problem."}
+],
+"2020": [
+ {"y":2020,"r":"Canadian rivalry","p":"34-49","k":"prank","i":22,"x":49,"d":"05-11","text":"[G49] sang the same four notes for all nine innings on May 11. [G34] asked for it to be made against the rules."},
+ {"y":2020,"r":"Lake Michigan rivalry","p":"28-36","k":"years","i":1,"x":28,"d":"04-03","text":"The Ferry Game was 125 years old on April 3. [G28] acted it out in the stand, with the parts they prefer."},
+ {"y":2020,"r":"Beltway rivalry","p":"1-45","k":"clash","i":6,"x":45,"d":"04-03","text":"Fighting broke out in a Baltimore bar the night before the April 3 game and was still going at breakfast. 54 people were hurt."},
+ {"y":2020,"r":"Florida rivalry","p":"32-35","k":"ban","i":1,"x":32,"len":3,"text":"After the fighting of July 15, [y2019], both clubs stopped selling tickets to anyone with an address in the other's city. It was to last three seasons."},
+ {"y":2020,"r":"Cascadia rivalry","p":"4-12","k":"prank","i":11,"x":12,"d":"06-15","text":"[G12] put [t4] up for sale in the small ads before the June 15 game: one ball club, some wear, no reasonable offer refused."},
+ {"y":2020,"r":"Clásico del Caribe","p":"7-19","k":"home","i":3,"x":19,"d":"04-12","text":"[G7] gave the rooster back on April 12, 73 years after it was taken, on a cushion. A very old cheese was found inside the wrapping."},
+ {"y":2020,"r":"Superclásico de las Américas","p":"6-25","k":"sneak","i":1,"x":6,"d":"08-02","text":"Travelling supporters were still barred, so thirty of [g6] took jobs as peanut vendors at Estádio da Barra Funda for August 2. They sold nothing and sang all afternoon."},
+ {"y":2020,"r":"O Clássico","p":"68-76","k":"board","i":1,"x":76,"d":"07-25","text":"[T76] told the league that [t68] had flooded the infield before the July 25 game. [T68] said it had rained. It had not."},
+ {"y":2020,"r":"Korean rivalry","p":"69-90","k":"board","i":8,"x":90,"d":"04-02","text":"[T90] refused to lend [t69] a tarpaulin when it rained on April 2. [T69] have mentioned it in every annual report since."},
+ {"y":2020,"r":"Emirates derby","p":"71-82","k":"home","i":5,"x":71,"text":"[G82] bid for the coffee pot at an auction, 11 years after losing it, and paid with a check that came back."},
+ {"y":2020,"r":"Sydney–Melbourne rivalry","p":"54-73","k":"truce","i":2,"x":73,"text":"After the fighting of August 7, [y2017], [g73] and [g54] called a truce. It covered fists and bottles. It did not cover songs."},
+ {"y":2020,"r":"Aegean rivalry","p":"58-420","k":"clash","i":0,"x":420,"d":"03-29","text":"Supporters fought outside Athens Stadium before the March 29 game. 53 people were hurt."},
+ {"y":2020,"t":826,"c":"gamble","n":2,"i":0,"from":2018,"text":"The gamblers were banned from every ballpark in the league. [T826] were cleared, and nobody in the other stands has ever let them forget it."},
+ {"y":2020,"t":88,"c":"land","n":0,"i":0,"from":2020,"text":"[S88] owners bought the fields beside Stadion am Gleisdreieck a week before the city announced a road through them."},
+ {"y":2020,"v":2020,"text":"Marseille staged the Classic it had won so noisily. Peking sent flowers, and an accountant. Cuba won it, and left the other two to their argument."},
+ {"y":2020,"v":2024,"text":"Supporters in Addis Ababa held a mock Classic of their own, hosted by Addis Ababa. Addis Ababa won."}
 ]
 }
