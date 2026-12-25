@@ -1537,5 +1537,24 @@
  {"y":2007,"r":"Sydney–Melbourne rivalry","p":"54-73","k":"sneak","i":1,"x":54,"d":"04-12","text":"Travelling supporters were still barred, so thirty of [g54] took jobs as peanut vendors at White Bay Park for April 12. They sold nothing and sang all afternoon."},
  {"y":2007,"r":"East River rivalry","p":"8-417","k":"board","i":1,"x":8,"d":"09-27","text":"[T8] told the league that [t417] had flooded the infield before the September 27 game. [T417] said it had rained. It had not."},
  {"y":2007,"t":90,"c":"build","n":2,"i":1,"from":2005,"text":"[S90] director was banned for life. The builder was paid in full."}
+],
+"2008": [
+ {"y":2008,"r":"Canadian rivalry","p":"34-49","k":"years","i":2,"x":49,"text":"100 years on from the Two Anthems, a plaque was put up. It says who was to blame. A second plaque, across the street, says it was the others."},
+ {"y":2008,"r":"Lake Erie rivalry","p":"10-40","k":"show","i":1,"x":40,"text":"The chrome tiger spent the season on tour in Cleveland: a bar window, a barber's, and the front row of a wedding photograph."},
+ {"y":2008,"r":"Missouri rivalry","p":"5-21","k":"home","i":0,"x":5,"text":"The weathervane came home 25 years after it was taken. Two of [g5] had joined the other side, paid their dues for a season, and walked out with it under a coat."},
+ {"y":2008,"r":"Beltway rivalry","p":"1-45","k":"rout","i":0,"x":45,"d":"05-15","text":"[T45] won 25–11 on May 15. By morning the score was painted on a wall in Washington. It has been painted over many times and always comes back."},
+ {"y":2008,"r":"Lone Star rivalry","p":"15-38","k":"clash","i":1,"x":38,"d":"08-06","text":"The two sets of supporters met outside the station nearest Allen's Landing Park on August 6. 90 people were hurt, and the trains ran late until evening."},
+ {"y":2008,"r":"I-35 rivalry","p":"2-42","k":"years","i":0,"x":42,"d":"04-15","text":"Ten years after the Traffic Jam, both clubs marked it on April 15, each as a victory. [T42] won 6–5."},
+ {"y":2008,"r":"California rivalry","p":"20-48","k":"ban","i":0,"x":20,"len":1,"text":"After the fighting of June 7, [y2007], the league barred travelling supporters from this fixture for one season."},
+ {"y":2008,"r":"Clásico del Caribe","p":"7-19","k":"ban","i":0,"x":19,"len":2,"text":"After the fighting of March 26, [y2007], the league barred travelling supporters from this fixture for two seasons."},
+ {"y":2008,"r":"Clásico venezolano","p":"16-46","k":"prank","i":15,"x":46,"d":"07-14","text":"[G46] joined [g16] for one day on July 14, all of them, and voted to change the group's colors."},
+ {"y":2008,"r":"Superclásico de las Américas","p":"6-25","k":"ultras","i":1,"x":6,"d":"08-23","text":"Flares from [g6] set fire to a banner at Estádio da Barra Funda on August 23. The game stopped for 36 minutes, and three people were treated for burns and smoke. [T6] won 7–5."},
+ {"y":2008,"r":"North–South rivalry","p":"59-62","k":"prank","i":14,"x":62,"d":"06-06","text":"A telegram told [t59] that the June 6 game had been moved forward an hour. They warmed up in front of nobody."},
+ {"y":2008,"r":"Derby del Sole","p":"78-86","k":"back","i":1,"x":86,"d":"10-02","text":"Travelling supporters were let back in on October 2. [G86] had printed tickets for all the games they had missed, and threw them in the air at once."},
+ {"y":2008,"r":"Emirates derby","p":"71-82","k":"board","i":2,"x":82,"text":"[T82] accused [t71] of tapping up a prospect. [T71] denied everything, and signed a different one of theirs."},
+ {"y":2008,"r":"Sydney–Melbourne rivalry","p":"54-73","k":"back","i":0,"x":73,"d":"06-17","text":"The ban on travelling supporters ended. Several hundred of [g73] went to the June 17 game and were walked to their seats by police. Nothing happened, which the papers reported at length."},
+ {"y":2008,"r":"Ohio rivalry","p":"40-418","k":"board","i":2,"x":40,"text":"[T40] accused [t418] of tapping up a prospect. [T418] denied everything, and signed a different one of theirs."},
+ {"y":2008,"r":"Aegean rivalry","p":"58-420","k":"broken","i":1,"x":58,"d":"07-10","text":"The truce lasted 35 years. A banner over [g58] ended it on July 10. Both clubs agreed not to repeat what it said."},
+ {"y":2008,"v":2008,"text":"The Classic opened in Naples with Marseille's committee in the stand. It had asked to sit near the exit. The United States won it, and left the other two to their argument."}
 ]
 }
