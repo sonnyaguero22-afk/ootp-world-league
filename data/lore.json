@@ -1697,5 +1697,18 @@
  {"y":2017,"r":"Sydney–Melbourne rivalry","p":"54-73","k":"clash","i":4,"x":73,"d":"08-07","text":"19 people were hurt when supporters ran at each other across the parking lots at White Bay Park after the August 7 game. [T54] had won 4–2."},
  {"y":2017,"r":"Aegean rivalry","p":"58-420","k":"back","i":0,"x":420,"d":"08-09","text":"The ban on travelling supporters ended. Several hundred of [g420] went to the August 9 game and were walked to their seats by police. Nothing happened, which the papers reported at length."},
  {"y":2017,"r":"Auld Enemy","p":"62-422","k":"steal","i":1,"x":62,"d":"09-09","text":"The home plate vanished on the morning of September 9. A note in its place said \"Borrowed.\" [G62] were seen with it that night."}
+],
+"2018": [
+ {"y":2018,"r":"Superclásico de las Américas","p":"6-25","k":"ban","i":1,"x":6,"len":4,"text":"After the fighting of May 15, [y2017], both clubs stopped selling tickets to anyone with an address in the other's city. It was to last four seasons."},
+ {"y":2018,"r":"El Clásico","p":"52-93","k":"prank","i":0,"x":93,"d":"06-19","text":"The fire bell rang three times at [s52] hotel the night before the June 19 game. [T52] won 10–3."},
+ {"y":2018,"r":"O Clássico","p":"68-76","k":"home","i":3,"x":68,"d":"06-14","text":"[G68] gave the dragon's head back on June 14, two years after it was taken, on a cushion. A very old cheese was found inside the wrapping."},
+ {"y":2018,"r":"North–South rivalry","p":"59-62","k":"home","i":3,"x":59,"d":"04-26","text":"[G62] gave the brass beehive back on April 26, six years after it was taken, on a cushion. A very old cheese was found inside the wrapping."},
+ {"y":2018,"r":"Der Klassiker","p":"75-88","k":"prank","i":2,"x":88,"d":"06-24","text":"A goat in [s75] colors got onto the field at Stadion am Gleisdreieck on June 24. It took eight minutes to catch. [G88] asked for it back."},
+ {"y":2018,"r":"Habsburg rivalry","p":"80-96","k":"prank","i":6,"x":80,"d":"06-14","text":"[G80] learned [s96] own song for the June 14 game and sang it back with new words. The new words stuck."},
+ {"y":2018,"r":"Derby del Sole","p":"78-86","k":"clash","i":2,"x":86,"d":"05-01","text":"Seats and bottles went back and forth at Stadio della Rondinella on May 1, and the umpires took the players off for 42 minutes. 77 people were treated. [T78] won 12–9."},
+ {"y":2018,"r":"Korean rivalry","p":"69-90","k":"prank","i":11,"x":69,"d":"08-20","text":"[G69] put [t90] up for sale in the small ads before the August 20 game: one ball club, some wear, no reasonable offer refused."},
+ {"y":2018,"r":"Emirates derby","p":"71-82","k":"clash","i":4,"x":82,"d":"04-21","text":"90 people were hurt when supporters ran at each other across the parking lots at Al-Jaddaf Ground after the April 21 game. [T82] had won 7–6."},
+ {"y":2018,"t":826,"c":"gamble","n":0,"i":1,"from":2018,"text":"So much money was bet against [t826] before their 3–2 loss to [t817] on June 20 that three bookmakers closed early. The league opened an inquiry."},
+ {"y":2018,"v":2020,"text":"Marseille's committee was reorganized. The same people came back with different titles."}
 ]
 }
