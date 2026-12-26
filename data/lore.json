@@ -1853,5 +1853,17 @@
  {"y":2026,"r":"Auld Enemy","p":"62-422","k":"ultras","i":5,"x":62,"d":"08-12","text":"[G62] painted over [n422] on a wall near Royal Victoria Ground the night before the August 12 game. [G422] were waiting for them. 30 people were hurt."},
  {"y":2026,"r":"Volcano rivalry","p":"44-513","k":"prank","i":14,"x":513,"d":"09-01","text":"A telegram told [t44] that the September 1 game had been moved forward an hour. They warmed up in front of nobody."},
  {"y":2026,"t":696,"c":"ghosts","n":2,"i":1,"from":2024,"text":"The money was paid back, in part. [T696] were fined for the rest."}
+],
+"2027": [
+ {"y":2027,"r":"Lake Michigan rivalry","p":"28-36","k":"rout","i":2,"x":36,"d":"05-19","text":"[T36] won 12–0 on May 19. The losing supporters left in the sixth and braced for their tires. They found only a card on each car, with the score."},
+ {"y":2027,"r":"Lake Erie rivalry","p":"10-40","k":"broken","i":2,"x":10,"d":"06-08","text":"The truce of [y2016] ended on June 8, over a seat. 28 people were hurt."},
+ {"y":2027,"r":"Clásico Nacional","p":"27-44","k":"rout","i":2,"x":27,"d":"07-17","text":"[T27] won 11–1 on July 17. The losing supporters left in the sixth and braced for their tires. They found only a card on each car, with the score."},
+ {"y":2027,"r":"O Clássico","p":"68-76","k":"sneak","i":1,"x":76,"d":"09-10","text":"Travelling supporters were still barred, so thirty of [g76] took jobs as peanut vendors at Estádio da Ajuda for September 10. They sold nothing and sang all afternoon."},
+ {"y":2027,"r":"Korean rivalry","p":"69-90","k":"steal","i":1,"x":90,"d":"08-12","text":"The dried pollock vanished on the morning of August 12. A note in its place said \"Borrowed.\" [G90] were seen with it that night."},
+ {"y":2027,"r":"Clássico Rio–São Paulo","p":"25-419","k":"umpire","i":4,"x":25,"d":"07-09","text":"After [t25] won 4–3 on July 9, [t419] asked for a different umpire next time. [T25] asked for the same one."},
+ {"y":2027,"r":"Aegean rivalry","p":"58-420","k":"ban","i":0,"x":58,"len":3,"text":"After the fighting of June 15, [y2026], the league barred travelling supporters from this fixture for three seasons."},
+ {"y":2027,"r":"Auld Enemy","p":"62-422","k":"ban","i":1,"x":62,"len":3,"text":"After the fighting of August 12, [y2026], both clubs stopped selling tickets to anyone with an address in the other's city. It was to last three seasons."},
+ {"y":2027,"r":"China coast rivalry","p":"74-421","k":"prank","i":1,"x":421,"d":"05-26","text":"[G421] took out an advertisement in a Shanghai newspaper offering condolences before the May 26 game. [T74] won it, 7–6."},
+ {"y":2027,"v":2032,"text":"A delegate who had voted for Liverpool was asked about his new car. He said it was not new."}
 ]
 }
