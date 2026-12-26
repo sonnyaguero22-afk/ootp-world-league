@@ -1967,5 +1967,20 @@
  {"y":2033,"r":"Volcano rivalry","p":"44-513","k":"ban","i":0,"x":44,"len":3,"text":"After the fighting of September 10, [y2032], the league barred travelling supporters from this fixture for three seasons."},
  {"y":2033,"t":1010,"c":"tickets","n":2,"i":0,"from":2031,"text":"[S1010] box office manager was banned, and the club sold a section at a dollar a seat for a season, as an apology."},
  {"y":2033,"t":560,"c":"gamble","n":0,"i":0,"from":2033,"text":"A gambler told a newspaper he had paid for [s560] 11–4 loss to [t422] on July 18. He would not say whom he had paid."}
+],
+"2034": [
+ {"y":2034,"r":"Chemin du Roy rivalry","p":"34-1026","k":"prank","i":14,"x":34,"d":"06-12","text":"A telegram told [t1026] that the June 12 game had been moved forward an hour. They warmed up in front of nobody."},
+ {"y":2034,"r":"Lake Erie rivalry","p":"10-40","k":"board","i":4,"x":40,"d":"09-11","text":"[T40] put the visiting directors behind a pillar for the September 11 game. [T10] have since had a pillar built."},
+ {"y":2034,"r":"Missouri rivalry","p":"5-21","k":"broken","i":0,"x":21,"d":"04-25","text":"The truce of [y2009] ended on April 25, when somebody among [g21] set off a firecracker during the introductions."},
+ {"y":2034,"r":"Florida rivalry","p":"32-35","k":"dinner","i":2,"x":32,"d":"04-13","text":"The two boards exchanged gifts on April 13, 51 years on from their quarrel. [T32] gave a clock. It was wrong."},
+ {"y":2034,"r":"Cascadia rivalry","p":"4-12","k":"board","i":7,"x":12,"d":"09-02","text":"[T12] raised the price of the visitors' tickets for the September 2 game to five times the usual. [T4] sent one supporter, with a very loud voice."},
+ {"y":2034,"r":"Clásico Nacional","p":"27-44","k":"clash","i":3,"x":27,"d":"04-01","text":"A row in the April 1 crowd spread from one section to six. Eight people were hurt. Each side said the other had started it, and both published a diagram."},
+ {"y":2034,"r":"Superclásico de las Américas","p":"6-25","k":"clash","i":2,"x":6,"d":"05-20","text":"Seats and bottles went back and forth at Estádio da Barra Funda on May 20, and the umpires took the players off for 10 minutes. 61 people were treated. [T6] won 4–2."},
+ {"y":2034,"r":"O Clássico","p":"68-76","k":"ban","i":0,"x":76,"len":1,"text":"After the fighting of September 18, [y2033], the league barred travelling supporters from this fixture for one season."},
+ {"y":2034,"r":"Habsburg rivalry","p":"80-96","k":"prank","i":4,"x":96,"d":"07-13","text":"For two innings on July 13 the scoreboard at Stadion Karlín spelled the visitors' name wrong. The operator said it was an accident, both times."},
+ {"y":2034,"r":"Aegean rivalry","p":"58-420","k":"board","i":6,"x":58,"text":"[T58] left [t420] out of the club's official history. [T420] published a supplement."},
+ {"y":2034,"r":"Auld Enemy","p":"62-422","k":"prank","i":4,"x":422,"d":"08-10","text":"For two innings on August 10 the scoreboard at Royal Victoria Ground spelled the visitors' name wrong. The operator said it was an accident, both times."},
+ {"y":2034,"r":"Volcano rivalry","p":"44-513","k":"sneak","i":0,"x":44,"d":"05-09","text":"Travelling supporters were still barred. On May 9 about forty of [g44] got into Estadio Atoyac as a wedding party, bride included, and took their coats off in the fourth."},
+ {"y":2034,"t":560,"c":"gamble","n":1,"i":0,"from":2033,"text":"The inquiry into [t560] heard eleven witnesses. Two changed their stories on the stairs. The result stood."}
 ]
 }
