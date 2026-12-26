@@ -1915,5 +1915,25 @@
  {"y":2030,"t":521,"c":"crowd","n":1,"i":1,"from":2029,"text":"[T521] said their figure included people who had meant to come."},
  {"y":2030,"t":40,"c":"trip","n":0,"i":0,"from":2030,"text":"A director of [t40] billed the club for a seven-week scouting trip. There was no ballpark in the town he filed from. There was a casino."},
  {"y":2030,"v":2032,"text":"An auditor went through Liverpool's accounts and found a payment marked \"miscellaneous, urgent\". Nobody could remember what had been so urgent."}
+],
+"2031": [
+ {"y":2031,"r":"Yankees–Red Sox rivalry","p":"8-37","k":"home","i":2,"x":37,"text":"The bass drum came back by post, 48 years after it was taken, with no letter. It had been polished."},
+ {"y":2031,"r":"Lake Michigan rivalry","p":"28-36","k":"dinner","i":2,"x":28,"d":"05-08","text":"The two boards exchanged gifts on May 8, 31 years on from their quarrel. [T28] gave a clock. It was wrong."},
+ {"y":2031,"r":"Lake Erie rivalry","p":"10-40","k":"mock","i":3,"x":10,"d":"06-28","text":"[G10] unrolled a banner about the expenses scandal of [y2030] on June 28. It had a spelling mistake, and [g40] have never stopped mentioning it."},
+ {"y":2031,"r":"Beltway rivalry","p":"1-45","k":"umpire","i":7,"x":1,"d":"09-22","text":"The last out of [s45] 4–3 win on September 22 was argued over for so long that the groundskeepers had put the bases away."},
+ {"y":2031,"r":"I-35 rivalry","p":"2-42","k":"sneak","i":0,"x":42,"d":"07-02","text":"Travelling supporters were still barred. On July 2 about forty of [g42] got into Shoal Creek Park as a wedding party, bride included, and took their coats off in the fourth."},
+ {"y":2031,"r":"Cascadia rivalry","p":"4-12","k":"dinner","i":3,"x":4,"text":"A new board at [t4] rang [t12] to make peace, 27 years on. It took three calls: the first two were taken for a joke."},
+ {"y":2031,"r":"El Clásico","p":"52-93","k":"umpire","i":5,"x":52,"d":"05-03","text":"[T93] lost 9–8 on May 3 and sent the plate umpire a pair of spectacles. He wore them to the next meeting, and called the first pitch a strike."},
+ {"y":2031,"r":"Derby del Sole","p":"78-86","k":"truce","i":4,"x":78,"text":"[G78] and [g86] played each other at baseball to settle it. It was a draw, stopped by darkness, and the truce has been dated from there."},
+ {"y":2031,"r":"Kantō–Kansai rivalry","p":"70-94","k":"years","i":3,"x":94,"d":"08-21","text":"For the August 21 game, 50 years after the Balloon Game, both clubs printed the story of it in their programs. The two stories share a date."},
+ {"y":2031,"r":"Sydney–Melbourne rivalry","p":"54-73","k":"rout","i":1,"x":73,"d":"09-23","text":"[T73] won 15–1 on September 23, and their supporters have brought the score to every meeting since, on a bedsheet."},
+ {"y":2031,"r":"Trans-Tasman rivalry","p":"73-83","k":"broken","i":0,"x":83,"d":"04-15","text":"The truce of [y2006] ended on April 15, when somebody among [g83] set off a firecracker during the introductions."},
+ {"y":2031,"r":"Ohio rivalry","p":"40-418","k":"mock","i":0,"x":418,"d":"08-30","text":"[G418] had not forgotten the expenses scandal of [y2030]. They greeted [t40] on August 30 by throwing postcards, and play stopped while it was swept up."},
+ {"y":2031,"r":"Auld Enemy","p":"62-422","k":"ultras","i":6,"x":422,"d":"03-29","text":"[G422] marched to the March 29 game down the middle of the road, 2,000 of them, and [g62] came the other way. 31 people were hurt where they met."},
+ {"y":2031,"r":"Volcano rivalry","p":"44-513","k":"umpire","i":4,"x":513,"d":"07-17","text":"After [t513] won 3–2 on July 17, [t44] asked for a different umpire next time. [T513] asked for the same one."},
+ {"y":2031,"r":"Mediterranean derby","p":"52-514","k":"dinner","i":2,"x":52,"d":"09-18","text":"The two boards exchanged gifts on September 18, 16 years on from their quarrel. [T52] gave a clock. It was wrong."},
+ {"y":2031,"t":521,"c":"crowd","n":2,"i":0,"from":2029,"text":"[T521] were fined: they had been paying the visitors' share on one figure and borrowing from the bank on another."},
+ {"y":2031,"t":40,"c":"trip","n":1,"i":0,"from":2030,"text":"The report from [s40] scouting trip praised a left-hander with a live arm. He was the barman at the hotel."},
+ {"y":2031,"t":1010,"c":"tickets","n":0,"i":0,"from":2031,"text":"Half the seats for [s1010] postseason games were gone before the ticket office opened."}
 ]
 }
