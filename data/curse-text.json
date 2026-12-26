@@ -1,42 +1,250 @@
 {
-"_about": "Wordings for curses.js. own: a club's curse written by hand, by team id (name, legend). The rest are for curses that begin later. Marks as in lore.js: [T] [t] [S] [s] the club, {name} the curse, {star} the player, {to} his next club, {date} {sc} {opp} a real home game. Add only at the end of a list.",
+"_about": "Each curse's own story for curses.js, by team id; nothing is ever shared between two curses (Sonny, December 2026: repeated rituals took away the point of them). name and legend; player (for one written ahead: the story is used only if he is the cause); rites: the attempts to lift it, told in order, one every few seasons, each growing out of the legend; end: the line for the day it breaks. A club's second curse goes under '<id>-2'. Marks: [T] [t] the club, {date} a real home game, {result} becomes 'beat X 4-0' or 'lost to X 4-0' (word the line so that either fits). Lines may go without a game. No story that needs a season's outcome. Add only at the end of rites, and never reuse an idea from another curse.",
 "own": {
- "1": { "name": "The Curse of Ricci", "legend": "The story goes that he left by the back gate of the old ballpark, and that the gate never closed properly again. Every ballpark since has been given a back gate, left on the latch, in case the luck wants to come home." },
- "18": { "name": "The Curse of Gutierrez", "legend": "Supporters say a comet only comes round once, and that theirs was put on a train to Munich." },
- "23": { "name": "The Curse of Raggio", "legend": "In his last season he lost 26 games with an earned run average of 2.04. Supporters say the club still owes him the runs, and that nothing will be won until the debt is paid." },
- "27": { "name": "The Curse of Huang", "legend": "The band outside the ballpark was playing him a farewell and stopped one verse short. No band in the city has agreed to play the last verse since." },
- "31": { "name": "The Curse of Ragot", "legend": "He was traded with the season barely begun, and his glove was left hanging in the clubhouse. It has moved with the club to every ballpark. Nobody will be the one to take it down." },
- "37": { "name": "The Curse of Linden", "legend": "The telegram that confirmed the trade hangs in the club offices. It is said to fall off the wall every October, though the Red Sox have not often been playing in October to check." },
- "48": { "name": "The Curse of Jay Johnson", "legend": "They say the fog came in the evening he left and that some of it never went out again. Toronto then went more than a century without another title of its own, and blames San Francisco." },
- "76": { "name": "The Curse of the 460 Dollars", "legend": "The price included 460 dollars in cash. Supporters have collected the sum and posted it to Detroit many times. It comes back unopened." },
- "94": { "name": "The Curse of the Ferry", "legend": "The team took the night ferry home from Busan and left its brass buffalo, the clubhouse mascot, on the deck. It was not there in the morning. Divers have looked for it. So have several fortune tellers." },
- "419": { "name": "The Curse of Hackmann", "legend": "On the day he left, the last tram to the ballpark went without its passengers. Supporters still leave one seat empty on the way to the first game of the season." }
+"1": {
+ "name": "The Curse of Ricci",
+ "legend": "The story goes that he left by the back gate of the old ballpark, and that the gate never closed properly again. Every ballpark since has been given a back gate, left on the latch, in case the luck wants to come home.",
+ "rites": [
+  "The back gate was propped open with a brick on {date} and a chair was set beside it for Ricci. [T] {result}. A cat came in and took the chair.",
+  "Somebody locked the back gate by mistake on {date}. [T] {result}, and the key was thrown in the Potomac so that it could not happen again.",
+  "The back gate was lifted off its hinges on {date} to be repainted. [T] {result}. The new paint was scraped off by morning.",
+  "A security review asked for the back gate to be shut for one night, {date}. [T] {result}. There has not been another review.",
+  "Every supporter came in by the back gate on {date}, one at a time, and the first pitch was forty minutes late. [T] {result}.",
+  "A hinge from the first ballpark turned up at a yard sale in Anacostia and was fitted to the back gate on {date}. [T] {result}. The gate still does not close.",
+  "The Filibuster stood at the back gate through the night before {date}, reading out the results of every season Ricci missed. [T] {result}.",
+  "City inspectors listed the back gate as a hazard. The club had it listed as a monument instead.",
+  "A Tampa Bay supporter came to the back gate on {date} with a suitcase and said the luck was inside. It was full of oranges. [T] {result}."
+ ],
+ "end": "The back gate was found shut the next morning. Nobody had touched it."
 },
-"starLegends": [
- "Supporters say the luck was in his luggage.",
- "His old locker was given to eleven players in the next ten years. After that it was nailed shut.",
- "The groundskeeper swore the grass never grew back where he used to stand.",
- "A sign wishing him well was painted on the outfield wall. It has been painted over many times and always shows through.",
- "Nobody blamed the trade at first. That took about thirty years."
-],
-"postLegends": [
- "The ballpark clock stopped during that game. It has been mended many times and is always slow in autumn.",
- "Bunting for the next round had already been hung. Nobody could agree on who should take it down, and it rotted where it was.",
- "The club had ordered a crate of October programs for the year after. It is still in the cellar, unopened.",
- "A stray dog slept on the dugout steps that whole season. It was chased off the next spring, and people now say that was the mistake."
-],
-"rites": [
- "A priest, a rabbi and an imam blessed home plate before the {date} game, after some discussion about the order. [T] {result}.",
- "Supporters buried a horseshoe under the pitcher's mound on the night before {date}. [T] {result}, and the groundskeeper dug it up.",
- "The club changed its socks for the {date} game, on the advice of a woman who had written in every week for a year. [T] {result}.",
- "A brass band marched round the ballpark backwards before the {date} game, to undo things. [T] {result}.",
- "Everyone entering the ballpark on {date} was asked to bring a pinch of salt. The infield had to be swept twice. [T] {result}.",
- "A professor explained in the newspapers that curses do not exist and was invited to throw the first ball on {date}. [T] {result}.",
- "The home dugout was moved to the other side of the field for one day, {date}. [T] {result} and moved it back.",
- "The club's directors sat in the cheapest seats on {date} as a penance. [T] {result}.",
- "Supporters lit forty candles outside the gates on {date}. The fire brigade put out thirty-nine. [T] {result}.",
- "A local baker made a loaf in the shape of the trophy and the whole team ate it before the {date} game. [T] {result}.",
- "The ballpark's front door was rehung on {date} so that it opened the other way. [T] {result}.",
- "The club apologized in a full-page advertisement on {date}, without saying to whom. [T] {result}."
-]
+"8": {
+ "name": "The Curse of Cole",
+ "legend": "His nickname was Weigh-In, and he stepped on the clubhouse scale before every start. It has read 199 pounds ever since, his weight, whoever stands on it.",
+ "rites": [
+  "The scale was lent to a grocer in the Bronx on {date}. It weighed a melon at 199 pounds. [T] {result}.",
+  "The Bleacher Bench called Cole's name in the roll of the fielders on {date} and waited a full minute for a wave. [T] {result}.",
+  "The club bought a new scale. It worked perfectly for a week.",
+  "A pitcher who weighed exactly 199 pounds was found and given the scale to himself on {date}. It said 200. [T] {result}.",
+  "The scale was sent to Sapporo to be reset. It was returned with a note saying that it was correct."
+ ],
+ "end": "The scale read 204 the next morning, and there was a queue to stand on it."
+},
+"18": {
+ "name": "The Curse of Gutierrez",
+ "legend": "Supporters say a comet only comes round once, and that theirs was put on a train to Munich.",
+ "rites": [
+  "An observatory was asked when Gutierrez's comet would be back, and answered that it had no such comet on its books. Telescopes were set up behind the plate on {date} anyway. [T] {result}.",
+  "Supporters went to the station on {date} to meet the train from Munich. There is no train from Munich. [T] {result}.",
+  "The Tail of the Comet lit every sparkler they could buy on {date}, to show a comet where to land. [T] {result}, through the smoke.",
+  "The club wrote to Munich and asked for its comet back. Munich answered that it had been used.",
+  "A farmer sold the club a stone that had come through the roof of his barn. It sat in the dugout on {date} until a geologist said it was gravel. [T] {result}."
+ ],
+ "end": "An astronomer was telephoned at three in the morning and agreed to call it a comet."
+},
+"23": {
+ "name": "The Curse of Raggio",
+ "legend": "In his last season he lost 26 games with an earned run average of 2.04. Supporters say the club still owes him the runs, and that nothing will be won until the debt is paid.",
+ "rites": [
+  "The club opened a ledger of the runs it owed Raggio and set {date} for the first payment. [T] {result}.",
+  "Every run scored on {date} was written in the ledger under his name. [T] {result}, and the official scorer refused to sign.",
+  "A notary ruled that the debt was too old to collect. Supporters went from his office straight to the ballpark, and on {date} [T] {result}. The ledger stayed open.",
+  "Twenty-six empty chairs, one for each game he lost that year, were set out by the clubhouse door on {date}. [T] {result}.",
+  "A pigeon landed on the mound on {date}. Raggio's nickname was Pigeon, and nobody dared move it. [T] {result}.",
+  "Los Colmillos meant to beat the tambora 26 times before the {date} game. Somebody lost count and they began again, twice. [T] {result}.",
+  "The ledger was left in a café on the Malecón and came back with a coffee ring over the total. The total is now disputed."
+ ],
+ "end": "The ledger was closed that night and marked paid."
+},
+"27": {
+ "name": "The Curse of Huang",
+ "legend": "The band outside the ballpark was playing him a farewell and stopped one verse short. No band in the city has agreed to play the last verse since.",
+ "rites": [
+  "A retired trumpeter offered to play Huang's missing verse on {date}, stood up, and found he had forgotten it. [T] {result}.",
+  "The sheet music was found in a drawer in Tlaquepaque with the last page torn off. It was hung in the clubhouse on {date}. [T] {result}.",
+  "A composer was paid to write a new last verse. La Serenata heard it once, on {date}, and put their trumpets back in their cases. [T] {result}.",
+  "A radio station played the farewell on {date} and cut to an advertisement one verse short. [T] {result}. The station had four thousand complaints."
+ ],
+ "end": "That night forty trumpets played the last verse outside the ballpark. Nobody agrees on who began it."
+},
+"31": {
+ "name": "The Curse of Ragot",
+ "legend": "He was traded with the season barely begun, and his glove was left hanging in the clubhouse. It has moved with the club to every ballpark. Nobody will be the one to take it down.",
+ "rites": [
+  "A clubhouse boy dusted Ragot's glove on {date} and was asked never to do it again. [T] {result}.",
+  "An insurer sent a man to value the glove on {date}. He would not go near the nail. [T] {result}.",
+  "The glove fell in the night. Nobody would pick it up, and on {date} the team dressed in the corridor. [T] {result}.",
+  "A shoemaker from Tijuana relaced the glove on {date} without taking it down, standing on a ladder. [T] {result}.",
+  "A swallow built its nest in the glove, and on {date} the team was still changing somewhere else so as not to disturb it. [T] {result}.",
+  "A rookie put the glove on for a photograph on {date}. [T] {result}. The club said he had been sent down for other reasons.",
+  "The nail was changed on {date} without moving the glove, by a marine engineer and two assistants. [T] {result}.",
+  "The Low Tide left a deck chair under the glove on {date}, in case it wanted to sit down. [T] {result}.",
+  "Raleigh, where Ragot won his title, offered to buy the glove. Supporters slept across the clubhouse door until the offer was withdrawn.",
+  "A second glove was hung beside the first on {date}, for company. [T] {result}. In the morning they were on different walls."
+ ],
+ "end": "The glove was found on the floor in the morning. This time somebody picked it up."
+},
+"37": {
+ "name": "The Curse of Linden",
+ "legend": "The telegram that confirmed the trade hangs in the club offices. It is said to fall off the wall every October, though the Red Sox have not often been playing in October to check.",
+ "rites": [
+  "The telegram was glued to the wall on {date}. [T] {result}. In October a piece of the wall came down with it.",
+  "A retired telegraph operator tapped out a cancellation of the trade on {date}. [T] {result}. Munich did not reply.",
+  "The telegram was laid on the office floor on {date}, where it could fall no further. [T] {result}.",
+  "A spelling mistake was found in the telegram, and for one afternoon the lawyers thought the trade might be void. On {date} [T] {result}. Then somebody found the letter.",
+  "The Harbor Rooters marched round the club offices on {date} and called on the telegram to come out. [T] {result}.",
+  "The telegram was rowed out into the harbor in a tea chest. The crew lost their nerve at the last moment and rowed it home.",
+  "The telegram was hung upside down on {date}, so that it would fall up. [T] {result}."
+ ],
+ "end": "The telegram fell off the wall again that night, and was left where it was."
+},
+"40": {
+ "name": "The Curse of 1954",
+ "legend": "The man who worked the scoreboard went home after the last out and left San Francisco's 4 hanging. No one would be the one to take it down, so it was carried to the next ballpark and hung up again.",
+ "rites": [],
+ "end": "The 4 was taken down and thrown into Lake Erie, which gave it back in the spring."
+},
+"47": {
+ "name": "The Curse of Kuroiwa",
+ "player": 72993,
+ "legend": "The mountain over the city is shaped like a saddle. Supporters say it has been empty since the day he got down from it.",
+ "rites": [
+  "La Silla Vieja climbed to the saddle of the mountain before dawn on {date} and left a blanket on it. [T] {result}.",
+  "A saddler in Linares made a saddle to Kuroiwa's measurements, which he had to guess. It was put in the dugout on {date}. [T] {result}.",
+  "A horse was led round the ballpark on {date} with nobody riding it. [T] {result}. The horse did not want to leave.",
+  "Fukuoka was asked whether Kuroiwa had ever mentioned a mountain. The answer was yes, but a different one."
+ ],
+ "end": "The next clear morning the whole city looked up at the saddle, and several people said they saw a hat."
+},
+"48": {
+ "name": "The Curse of Jay Johnson",
+ "legend": "They say the fog came in the evening he left and that some of it never went out again. Toronto then went more than a century without another title of its own, and blames San Francisco.",
+ "rites": [
+  "The harbor lent the club an old foghorn, to tell the fog it was excused. It was sounded on {date}, and the fog came in to see what the noise was. [T] {result}.",
+  "A family brought in a sealed jar said to hold fog from the evening Jay Johnson left. It was opened on the mound on {date} and was empty. [T] {result}.",
+  "Two wind machines borrowed from a film studio were pointed out to sea on {date}. [T] {result}. The fog went round them.",
+  "The weather office certified the evening of {date} as perfectly clear. The Fog Bank hummed anyway. [T] {result}.",
+  "A lighthouse lamp was hung over center field on {date} so that Jay Johnson could find his way back. [T] {result}.",
+  "Toronto offered to take the fog if San Francisco would take the blame. The two boards could not agree on the wording.",
+  "The fog was issued with a season ticket for the upper deck, and used it on {date}. [T] {result}."
+ ],
+ "end": "The fog came in for the parade and was cheered the whole way."
+},
+"76": {
+ "name": "The Curse of the 460 Dollars",
+ "legend": "The price included 460 dollars in cash. Supporters have collected the sum and posted it to Detroit many times. It comes back unopened.",
+ "rites": [
+  "This time the 460 dollars went by hand, with a cousin who was visiting Detroit. He was back for the {date} game, and so was the envelope. [T] {result}.",
+  "An accountant worked out the interest on 460 dollars since 1902 and read the figure to the directors on {date}. [T] {result}. The figure has not been repeated.",
+  "The money was put on a rabelo boat on {date} and sent down the Douro towards America. It ran aground at Afurada. [T] {result}.",
+  "Detroit kept the envelope for eleven days, and Porto held its breath. It came back on {date}, unopened. [T] {result}.",
+  "Fúria da Ribeira took the sum to a bank on {date}, in coins. The clerk asked for Detroit's account number and nobody had it. [T] {result}.",
+  "A barrel of port was laid down, to be opened when the debt is settled. The cellar has asked how long that might be."
+ ],
+ "end": "The next letter to Detroit was opened. It held a photograph of the trophy and no money."
+},
+"81": {
+ "name": "The Curse of Vader",
+ "player": 106105,
+ "legend": "He left with his bowl still on the counter of a noodle stall by the river. The stall has kept it for him. The soup has been changed.",
+ "rites": [
+  "The noodle stall was wheeled into the ballpark on {date} and Vader's bowl was set out at his old place. [T] {result}.",
+  "A customer was served in the bowl by mistake. He was spoken to by the whole street, and now washes dishes there.",
+  "The bowl was taken to Sapporo and back by train to be shown a trophy, and was on the counter again by {date}. [T] {result}.",
+  "Yatai Ōendan ate their noodles in silence on {date}, which had not happened before. [T] {result}."
+ ],
+ "end": "The bowl was washed, dried and put away."
+},
+"94": {
+ "name": "The Curse of the Ferry",
+ "legend": "The team took the night ferry home from Busan and left its brass buffalo, the clubhouse mascot, on the deck. It was not there in the morning. Divers have looked for it. So have several fortune tellers.",
+ "rites": [
+  "A diver brought up something brass from the harbor and it was carried into the ballpark on {date}. [T] {result}. It was the horn of a bicycle.",
+  "A foundry in Sakai cast a new buffalo, unveiled on {date}. [T] {result}. A fortune teller said the old one had heard about it.",
+  "The whole team came to the ballpark by water on {date}, with the new buffalo tied to the deck by six ropes. [T] {result}.",
+  "Naniwa Ōendan went down to the harbor before the {date} game and told the sea a joke, to put it in a better mood. [T] {result}.",
+  "A photograph came from Busan of a brass buffalo outside a noodle shop. Supporters took the night ferry to look. It was a cow.",
+  "The ferry company opened its old lost property office on {date}. It held 212 umbrellas. [T] {result}."
+ ],
+ "end": "Divers went down once more in the morning, found nothing, and were bought breakfast."
+},
+"419": {
+ "name": "The Curse of Hackmann",
+ "legend": "On the day he left, the last tram to the ballpark went without its passengers. Supporters still leave one seat empty on the way to the first game of the season.",
+ "rites": [
+  "An old tram was run to the ballpark on {date} with nobody aboard, to finish the journey it had started the day Hackmann left. [T] {result}.",
+  "The empty seat was sold by mistake on {date}, to a tourist. [T] {result}. He was given his money back and a full explanation.",
+  "The Torcida do Bonde worked out the fares of everyone the last tram left behind, paid them, and sent the receipt to Omaha.",
+  "A tram driver in Santa Teresa stopped at every corner on {date} and called for Hackmann to get on. [T] {result}.",
+  "A samba school built the missing tram as a carnival float. It broke down at the same corner.",
+  "The empty seat was taken out for repair on {date}, and four thousand people stood up until it was back. [T] {result}."
+ ],
+ "end": "The empty seat went to the first passenger off the next tram."
+},
+"442": {
+ "name": "The Curse of Sakellariou",
+ "legend": "He was known as Sushi Boy, and had it chalked on the trunk he packed for Mexico. The trunk was left behind on the quay. It is still in a harbor warehouse, and nobody will sign for it.",
+ "rites": [
+  "A customs officer offered to open Sakellariou's trunk on {date}. The key, it turned out, had gone to Mexico. [T] {result}.",
+  "The trunk was brought to the ballpark for one night, {date}, under a tarpaulin. [T] {result}, and the harbor wanted it back by morning.",
+  "The harbor sent a bill for more than a century of storage. The club paid it on {date}. [T] {result}.",
+  "The trunk was shipped to Torreón at last. It came back marked: not known at this address.",
+  "Rokkō Ōendan blew the whistle of a departing ship for the trunk on {date}. [T] {result}. The trunk did not depart."
+ ],
+ "end": "Somebody signed for the trunk at last. It was full of another man's shirts."
+},
+"521": {
+ "name": "The Curse of Marroquin",
+ "legend": "He walked out in the snow. They say his footprints still show in the first snowfall of every winter, from the clubhouse door to the street, going one way.",
+ "rites": [
+  "The Snow Shovels had kept a block of the winter's snow in a butcher's freezer, and laid it at shortstop, Marroquin's old position, on {date}. [T] {result}. Shortstop was a puddle by the third inning.",
+  "Supporters walked the line of the footprints backwards on {date}, from the street to the clubhouse door. [T] {result}.",
+  "A pair of boots was left at the clubhouse door on {date} with the toes pointing in. [T] {result}.",
+  "The Snow Shovels cleared the path on the first night of snow, before any footprints could form. By morning there was one.",
+  "Hong Kong, where he went first, sent a box of beach sand with a footprint in it. It did not travel well."
+ ],
+ "end": "The first snow of the next winter showed two lines of footprints, the second one coming back."
+},
+"531": {
+ "name": "The Curse of Liu",
+ "legend": "The lilac by the players' entrance flowered the week he was traded, in November, and has not flowered since. Cuttings taken from it flower everywhere else in Rochester.",
+ "rites": [
+  "A botanist spent {date} with the lilac and found nothing wrong with it. [T] {result}.",
+  "The Lilac Sunday Club tied paper flowers to the bare bush on {date}. [T] {result}. The rain had them off by evening.",
+  "A cutting was sent to Montreal, where Liu won his title, and flowered on the train.",
+  "The lilac put out one bud. Supporters stood round it with umbrellas for four days, until it dropped.",
+  "Liu's number 17 was hung in the branches on {date}. [T] {result}."
+ ],
+ "end": "The lilac flowered in the spring."
+},
+"532": {
+ "name": "The Curse of 1966",
+ "legend": "The bronze horse outside the ballpark has one hoof in the air. After that game people swore that it used to be the other one.",
+ "rites": [],
+ "end": "A crowd went to look at the horse in the morning. They still disagree about the hoof."
+},
+"547": {
+ "name": "The Curse of Ridder",
+ "legend": "They called him the Evangelist, and he left a sermon chalked on the clubhouse slate. The cleaner had wiped off all but the last two words before anyone stopped her. They are: not yet.",
+ "rites": [
+  "The slate was turned to face the wall on {date}. [T] {result}. When it was turned back it still said not yet.",
+  "A schoolteacher was asked to finish the sermon on {date}. She praised the handwriting and left. [T] {result}.",
+  "La Banda del Candombe warmed their drums too near the slate on {date}, and the smoke covered the word not. [T] {result}. Somebody cleaned it.",
+  "São Paulo announced that it had the rest of the sermon. It was a laundry list.",
+  "The word yet was underlined in the night. Nobody has admitted to it, and the city took heart."
+ ],
+ "end": "In the morning the slate was clean."
+},
+"593": {
+ "name": "The Curse of Hayashi",
+ "player": 86150,
+ "legend": "On his last evening he threw a coin into a fountain, as people do who mean to come back. Supporters say it bounced out.",
+ "rites": [
+  "The city's fountain cleaners were asked to look for Hayashi's coin and handed over two full buckets on {date}. [T] {result}.",
+  "The whole infield threw coins over their shoulders on {date}. [T] {result}, and a coach was hit on the ear.",
+  "Ala Nord posted a coin to Brooklyn, to be thrown back towards Rome. It was spent.",
+  "Two coin dealers each swore to have the right one. Both coins were buried at shortstop, his old position, on {date}. [T] {result}."
+ ],
+ "end": "By midnight there was somebody standing in every fountain in the city."
+}
+}
 }

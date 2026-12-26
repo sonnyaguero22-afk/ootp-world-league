@@ -106,7 +106,7 @@ require('./incidents').drawIncidents(sbl);
 { const { missing } = require('./lore').drawLore(sbl); if (missing.length) console.log(`${process.env.GITHUB_ACTIONS ? '::warning::' : ''}Lore still to write (data/supporters.json, data/rivalry-lore.json): ${missing.join(', ')}`); }
 
 // The curses: which long waits earned one this season, and which ended (curses.js).
-require('./curses').drawCurses(sbl);
+{ const { missing } = require('./curses').drawCurses(sbl); if (missing.length) console.log(`${process.env.GITHUB_ACTIONS ? '::warning::' : ''}Curses still to write (data/curse-text.json, a story of its own for each): ${missing.join(', ')}`); }
 
 // The one planned change of playoff format (EXPANSION.md): listed until its season has been played.
 if (last < 2004) season(2004).playoffs = { perSubLeague: 24, divisionWinners: 10, wildCards: 14, byes: 8, rounds: [['First Round', 3], ['Opening Series', 3], ['Wild Card Series', 5], ['Division Series', 5], ['League Championship Series', 7], ['World Series', 7]] };
