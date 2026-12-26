@@ -1,6 +1,6 @@
 {
   "_how": "Worked out by families.js, never by hand: [player id, relation, player id] reads 'the first is the second's <relation>'. through: the last season whose new players have been looked at.",
-  "through": 2035,
+  "through": 2036,
   "links": [
     [2501,"brother",4],
     [13420,"brother",32],

@@ -1996,5 +1996,19 @@
  {"y":2035,"r":"Volcano rivalry","p":"44-513","k":"sneak","i":2,"x":513,"d":"04-25","text":"Still barred from Estadio Buenavista, [g513] rented every window of the building across the street for the April 25 game and sang from there. [T44] won 7–5."},
  {"y":2035,"t":560,"c":"gamble","n":2,"i":0,"from":2033,"text":"The gamblers were banned from every ballpark in the league. [T560] were cleared, and nobody in the other stands has ever let them forget it."},
  {"y":2035,"v":2040,"text":"A list of dinners given for delegates by Perth's committee reached the newspapers. One delegate had eaten in three cities on one night."}
+],
+"2036": [
+ {"y":2036,"r":"Chemin du Roy rivalry","p":"34-1026","k":"moment","i":0,"x":34,"d":"05-08","title":"The Shovel Game","text":"Snow fell on Stade de la Pointe-aux-Lièvres the night before the May 8 game, and [s1026] supporters came at dawn with their own shovels to clear it. [S34] supporters arrived to a dry field and a bill for the work, itemized by the hour. They paid it in nickels. [T1026] won 13–5, and the biggest shovel has been painted, stolen and returned ever since."},
+ {"y":2036,"r":"Lake Erie rivalry","p":"10-40","k":"years","i":1,"x":10,"d":"09-29","text":"The Tow Truck Afternoon was 100 years old on September 29. [G10] acted it out in the stand, with the parts they prefer."},
+ {"y":2036,"r":"Missouri rivalry","p":"5-21","k":"dinner","i":0,"x":21,"d":"09-07","text":"The two boards sat down to dinner together again before the September 7 game, 56 years after they stopped. Everyone was very polite about the soup."},
+ {"y":2036,"r":"California rivalry","p":"20-48","k":"prank","i":7,"x":20,"d":"04-01","text":"[G48] found on April 1 that their section had been painted overnight in [s20] colors. The paint was not dry."},
+ {"y":2036,"r":"Superclásico de las Américas","p":"6-25","k":"dinner","i":0,"x":25,"d":"04-02","text":"The two boards sat down to dinner together again before the April 2 game, 53 years after they stopped. Everyone was very polite about the soup."},
+ {"y":2036,"r":"O Clássico","p":"68-76","k":"years","i":4,"x":68,"text":"The Painted Bridge, 125 years on, became a play in Lisbon. [G76] bought half the seats on opening night in order to leave."},
+ {"y":2036,"r":"Der Klassiker","p":"75-88","k":"clash","i":3,"x":75,"d":"08-13","text":"A row in the August 13 crowd spread from one section to six. Five people were hurt. Each side said the other had started it, and both published a diagram."},
+ {"y":2036,"r":"Habsburg rivalry","p":"80-96","k":"steal","i":2,"x":96,"d":"06-27","text":"The clay head went missing at Gasometer-Stadion on June 27, during [s96] 4–2 win. It turned up a week later in a photograph, in the arms of [g96]."},
+ {"y":2036,"r":"Kantō–Kansai rivalry","p":"70-94","k":"clash","i":1,"x":94,"d":"05-03","text":"The two sets of supporters met outside the station nearest Sakuranomiya Kyujo on May 3. 20 people were hurt, and the trains ran late until evening."},
+ {"y":2036,"r":"East River rivalry","p":"8-417","k":"prank","i":17,"x":8,"d":"08-29","text":"[G8] brought a very large mirror to the August 29 game and turned it to face [g417]."},
+ {"y":2036,"r":"Volcano rivalry","p":"44-513","k":"back","i":0,"x":44,"d":"08-14","text":"The ban on travelling supporters ended. Several hundred of [g44] went to the August 14 game and were walked to their seats by police. Nothing happened, which the papers reported at length."},
+ {"y":2036,"v":2040,"text":"Supporters in Guadalajara held a mock Classic of their own, hosted by Guadalajara. Guadalajara won."}
 ]
 }
