@@ -1191,6 +1191,112 @@ module.exports = ({ SANS }) => {
         + p(TAG, 'url(#ws31n)', 9, K) + p('M154,452 H346 C352,452 356,456 356,462 V516 C356,526 352,530 342,530 H158 C148,530 144,526 144,516 V462 C144,456 148,452 154,452 Z', 'none', 4, Y) + text(X, 518, 74, 'url(#ws31y)', FN, '2031', 164)
         + `<rect data-edge="" x="-40" y="-100" width="580" height="668" fill="none"/>`; } };
 
+  // 2032: two ropes in a square knot (ws_2032.png)
+  out['ws_2032.png'] = { colors: ['#14213D', '#C8102E', '#0E5A3C', '#F0D48A'],
+    about: 'The 2032 logo is two ropes, red for the Americas and green for the World, tied to each other, with the year in the middle. The knot is the square knot, also called the reef knot. The Greeks called it the knot of Hercules, and Pliny the Elder passed on the belief that a wound bandaged with it would heal faster. It works because neither side has an advantage. Each rope goes around the other in the same way, and when both of them pull, it gets tighter. Sailors do not trust it with anything important, since a good jerk on one end can undo the whole thing, which is also how most World Series are lost. No club appears on it.',
+    svg: () => {
+      const n1 = v => (+v).toFixed(1);
+      const range = (n, g) => Array.from({ length: n }, (_, i) => g(i)).join('');
+      const p = (d, fill, w = 0, stroke = 'none', extra = '') => `<path d="${d}" fill="${fill}" stroke="${stroke}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"${extra}/>`;
+      const ln = (d, c, w, extra = '') => p(d, 'none', w, c, extra);
+      const lin = (id, stops, dir = 'x1="0" y1="0" x2="0" y2="1"') => `<linearGradient id="${id}" ${dir}>${stops.map(([o, c]) => `<stop offset="${o}" stop-color="${c}"/>`).join('')}</linearGradient>`;
+      const halo = (c, w) => ` stroke="${c}" stroke-width="${w}" paint-order="stroke" stroke-linejoin="round"`;
+      const W = '#FFFFFF', K = '#0A1226', N = '#14213D', NL = '#33487E', R = '#C8102E', RL = '#F2596B', RD = '#7E0820', G = '#0E5A3C', GL = '#3BAA78', GD = '#06301F', Y = '#F0D48A', YL = '#FFE9A8', YH = '#FFF9E2', YD = '#B98A2C', C = '#FFFBEF', FN = 'Stencil';
+      const CY = 260, RW = 66;
+      // the red rope comes in from the left, goes round and out again; the green one is its mirror image
+      const pts = (() => { const seg = [[[-92, -80], [-40, -80], [-20, -40], [50, -40]], [[50, -40], [210, -40], [220, -132], [350, -132]], [[350, -132], [520, -132], [520, 132], [350, 132]], [[350, 132], [220, 132], [210, 40], [50, 40]], [[50, 40], [-20, 40], [-40, 80], [-92, 80]]];
+        const o = []; seg.forEach(s => { for (let i = 0; i < 60; i++) { const t = i / 60, u = 1 - t, k = [u * u * u, 3 * u * u * t, 3 * u * t * t, t * t * t]; o.push([0, 1].map(m => k.reduce((a, q, j) => a + q * s[j][m], 0))); } }); o.push([-92, 80]); return o; })();
+      const D = 'M' + pts.map(q => `${n1(q[0])},${n1(q[1] + CY)}`).join(' L');
+      const lay = (() => { let s = 0, next = 14; const o = []; for (let i = 1; i < pts.length; i++) { const [a, b] = [pts[i - 1], pts[i]], l = Math.hypot(b[0] - a[0], b[1] - a[1]); s += l; if (s >= next) { next += 25; const tx = (b[0] - a[0]) / l, ty = (b[1] - a[1]) / l, at = (n, t) => `${n1(b[0] - ty * n + tx * t)},${n1(b[1] + CY + tx * n + ty * t)}`; o.push([`M${at(-29, -15)} C${at(-16, -13)} ${at(14, 11)} ${at(29, 15)}`, `M${at(-20, -1)} C${at(-10, 2)} ${at(-2, 7)} ${at(8, 13)}`]); } } return o; })();
+      const rope = (c, l, d) => p(D, 'none', RW + 20, K, ' style="stroke-linecap:butt"') + p(D, 'none', RW, d, ' style="stroke-linecap:butt"') + p(D, 'none', RW - 16, c, ' style="stroke-linecap:butt"') + lay.map(q => ln(q[0], d, 6) + ln(q[1], l, 6)).join('');
+      // the outline of a piece of rope, to lift it over the other one
+      const over = s => { const e = k => s.map((q, i) => { const a = s[Math.max(i - 1, 0)], b = s[Math.min(i + 1, s.length - 1)], l = Math.hypot(b[0] - a[0], b[1] - a[1]); return `${n1(q[0] - (b[1] - a[1]) / l * k)},${n1(q[1] + CY + (b[0] - a[0]) / l * k)}`; }); return 'M' + [...e(43), ...e(-43).reverse()].join(' L') + ' Z'; };
+      const cap = [-80, 80].map(y => p(`M-116,${y + CY - 38} H-72 V${y + CY + 38} H-116 Z`, 'url(#ws32y)', 9, K) + ln(`M-104,${y + CY - 30} V${y + CY + 30} M-90,${y + CY - 30} V${y + CY + 30}`, YD, 4)).join('');
+      const red = rope(R, RL, RD) + cap, mir = s => `<g transform="translate(500 0) scale(-1 1)">${s}</g>`, green = mir(rope(G, GL, GD) + cap);
+      const T = (t, y, z, w, f, e = '') => `<text x="250" y="${y}" font-family="${FN}" font-size="${z}" fill="${f}" text-anchor="middle" textLength="${w}" lengthAdjust="spacingAndGlyphs"${e}>${t}</text>`;
+      const two = (f, e = '', d = 0) => T('WORLD', 82 + d, 134, 456, f, e) + T('SERIES', 532 + d, 134, 480, f, e);
+      const EYE = `M60,${CY - 60} H440 V${CY + 60} H60 Z`;
+      const all = (c, w) => ln(D, c, RW + 6 + w) + mir(ln(D, c, RW + 6 + w)) + [-80, 80].map(y => p(`M-116,${y + CY - 38} H-72 V${y + CY + 38} H-116 Z`, c, w, c) + mir(p(`M-116,${y + CY - 38} H-72 V${y + CY + 38} H-116 Z`, c, w, c))).join('') + p(`M70,60 H430 V460 H70 Z`, c, w, c) + two(c, halo(c, w + 16));
+      return `<defs>${lin('ws32y', [[0, YH], [.45, Y], [1, YD]])}${lin('ws32n', [[0, N], [.5, NL], [1, N]])}${lin('ws32w', [[0, W], [.55, C], [1, YL]])}</defs>`
+        + [[K, 50], [W, 34], [K, 14]].map(([c, w]) => all(c, w)).join('') + p(EYE, 'url(#ws32n)')
+        + red + green + [[...pts].filter(q => q[1] < 0 && q[0] > 150 && q[0] < 362), [...pts].filter(q => q[1] > 0 && q[0] > 150 && q[0] < 362)].map((s, i) => { return `<clipPath id="ws32c${i}"><path d="${over(s)}"/></clipPath><g clip-path="url(#ws32c${i})">${rope(R, RL, RD)}</g>`; }).join('')
+        + T('2032', CY + 22, 64, 168, K, halo(K, 12)) + T('2032', CY + 22, 64, 168, 'url(#ws32y)')
+        + two(K, halo(K, 26), 6) + two(K, halo(K, 20)) + two('url(#ws32w)')
+        + `<rect data-edge="" x="-138" y="-48" width="776" height="622" fill="none"/>`; } };
+
+  // 2033: the catcher's chest protector (ws_2033.png)
+  out['ws_2033.png'] = { colors: ['#14213D', '#C8102E', '#0E5A3C', '#F0D48A'],
+    about: 'The 2033 logo is a catcher\'s chest protector, red over the heart for the Americas and green over the stomach for the World, with the year on the flap that every catcher is most grateful for. It is 150 years old. Charlie Bennett of Detroit is credited with the first one, in 1883. It was a vest of cork strips sewn between layers of bed ticking, he wore it under his uniform, and he always said that it was his wife\'s idea. The inflatable kind that William Gray invented after it had to be blown up before the game. This one is padded and stitched, and buckled up for a long October. No club appears on it.',
+    svg: () => {
+      const n1 = v => (+v).toFixed(1);
+      const range = (n, g) => Array.from({ length: n }, (_, i) => g(i)).join('');
+      const p = (d, fill, w = 0, stroke = 'none', extra = '') => `<path d="${d}" fill="${fill}" stroke="${stroke}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"${extra}/>`;
+      const ln = (d, c, w, extra = '') => p(d, 'none', w, c, extra);
+      const g = (t, ...s) => `<g transform="${t}">${s.join('')}</g>`;
+      const clip = (id, d, inner) => `<clipPath id="${id}"><path d="${d}"/></clipPath><g clip-path="url(#${id})">${inner}</g>`;
+      const lin = (id, stops, dir = 'x1="0" y1="0" x2="0" y2="1"') => `<linearGradient id="${id}" ${dir}>${stops.map(([o, c]) => `<stop offset="${o}" stop-color="${c}"/>`).join('')}</linearGradient>`;
+      const halo = (c, w) => ` stroke="${c}" stroke-width="${w}" paint-order="stroke" stroke-linejoin="round"`;
+      const W = '#FFFFFF', K = '#0A1226', N = '#14213D', NL = '#3B5088', R = '#C8102E', RL = '#F2596B', RD = '#7E0820', G = '#0E5A3C', GL = '#3BAA78', GD = '#06301F', Y = '#F0D48A', YL = '#FFE9A8', YH = '#FFF9E2', YD = '#B98A2C', C = '#FFFBEF', FN = 'Cooper Black';
+      const BODY = 'M150,-30 C158,28 200,58 250,58 C300,58 342,28 350,-30 C392,-44 440,-36 470,-10 C492,60 500,150 486,240 C474,330 420,410 340,446 H160 C80,410 26,330 14,240 C0,150 8,60 30,-10 C60,-36 108,-44 150,-30 Z';
+      const SH = 'M34,-22 C-30,-14 -76,40 -84,120 C-60,146 -14,150 22,128 C12,80 14,20 34,-22 Z';
+      const FLAP = 'M160,436 H340 C356,436 362,446 360,460 L346,540 C340,570 300,590 250,590 C200,590 160,570 154,540 L140,460 C138,446 144,436 160,436 Z';
+      const mir = s => g('translate(500 0) scale(-1 1)', s), both = s => s + mir(s);
+      const STRAP = 'M108,-26 C120,-120 190,-138 250,-138 C310,-138 380,-120 392,-26';
+      const SIDE = 'M22,300 C-20,296 -52,306 -78,326', TAB = 'M-116,306 H-66 V354 H-116 Z';
+      const all = (c, w) => [BODY, FLAP].map(d => p(d, c, w, c)).join('') + both(p(SH, c, w, c) + ln(SIDE, c, 40 + w) + p(TAB, c, w, c)) + ln(STRAP, c, 40 + w);
+      const strap = d => ln(d, K, 44) + ln(d, N, 28) + ln(d, NL, 18) + ln(d, Y, 3.5, ' stroke-dasharray="10 9"');
+      // the padding: rolls that sag toward the middle, lit from above
+      const rolls = Array.from({ length: 10 }, (_, i) => { const y = -44 + i * 50, top = i < 5, d = `M-20,${y} Q250,${y + 46} 520,${y} V${y + 50} Q250,${y + 96} -20,${y + 50} Z`; return p(d, `url(#ws33${top ? 'r' : 'g'})`, 7, K) + ln(`M-20,${y + 14} Q250,${y + 60} 520,${y + 14}`, top ? RL : GL, 6, ' opacity=".9"') + ln(`M-20,${y + 42} Q250,${y + 88} 520,${y + 42}`, top ? RD : GD, 4, ' stroke-dasharray="11 9"'); }).join('');
+      const buckle = (x, y, a) => g(`translate(${x} ${y}) rotate(${a})`, p('M-27,-20 H27 V20 H-27 Z', 'url(#ws33y)', 8, K), p('M-13,-8 H13 V8 H-13 Z', N, 5, K));
+      const word = (id, z, t, w) => { const q = (f, e = '', dy = 0) => g(`translate(0 ${dy})`, `<text font-family="${FN}" font-size="${z}" fill="${f}" text-anchor="middle"${e}><textPath href="#${id}" startOffset="50%" textLength="${w}" lengthAdjust="spacingAndGlyphs">${t}</textPath></text>`); return q(K, halo(K, 26), 6) + q(K, halo(K, 20)) + q('url(#ws33w)'); };
+      const yr = (f, e = '') => `<text x="250" y="540" font-family="${FN}" font-size="70" fill="${f}" text-anchor="middle" textLength="134" lengthAdjust="spacingAndGlyphs"${e}>2033</text>`;
+      return `<defs>${lin('ws33r', [[0, RL], [.35, R], [1, RD]])}${lin('ws33g', [[0, GL], [.35, G], [1, GD]])}${lin('ws33y', [[0, YH], [.45, Y], [1, YD]])}${lin('ws33n', [[0, NL], [.5, N], [1, K]])}${lin('ws33w', [[0, W], [.55, C], [1, YL]])}<path id="ws33a" d="M-20,158 Q250,204 520,158"/><path id="ws33b" d="M-20,300 Q250,346 520,300"/></defs>`
+        + [[K, 50], [W, 34], [K, 14]].map(([c, w]) => all(c, w)).join('')
+        + strap(STRAP) + both(strap(SIDE) + p(TAB, 'url(#ws33y)', 9, K) + ln('M-100,316 V344 M-84,316 V344', YD, 5))
+        + both(p(SH, 'url(#ws33r)', 10, K) + clip('ws33s', SH, ln('M40,24 C-10,30 -50,60 -84,92 M30,70 C-6,76 -40,96 -70,126', K, 7) + ln('M20,-4 C-24,8 -56,42 -68,78', RL, 7)) + p(SH, 'none', 10, K))
+        + p(FLAP, 'url(#ws33n)', 10, K) + ln('M160,458 L172,534 C182,560 218,570 250,570 C282,570 318,560 328,534 L340,458', Y, 4.5, ' stroke-dasharray="11 9"')
+        + clip('ws33c', BODY, rolls) + p(BODY, 'none', 24, K) + p(BODY, 'none', 11, Y) 
+        + both(buckle(112, -44, -80)) + word('ws33a', 126, 'WORLD', 400) + word('ws33b', 122, 'SERIES', 410) + yr(K, halo(K, 12)) + yr('url(#ws33y)')
+        + `<rect data-edge="" x="-138" y="-178" width="776" height="790" fill="none"/>`; } };
+
+  // 2034: a pinball machine (ws_2034.png)
+  out['ws_2034.png'] = { colors: ['#14213D', '#C8102E', '#0E5A3C', '#F0D48A'],
+    about: 'The 2034 logo is a pinball machine with a ballfield on the table. The bumpers are the bases, the flippers are bats, and the score is the year. New York City banned pinball in January 1942 as a game of chance, and the police went after the machines. In 1976 a young magazine writer named Roger Sharpe set out to show the city council that it took skill. He told them which lane the ball would go down, pulled back the plunger and put it there, and the ban was lifted. People have compared it ever since to Babe Ruth calling his shot in the big leagues\' World Series of 1932, with the difference that everybody agrees on what Sharpe was pointing at. The red is for the Americas and the green for the World. No club appears on it.',
+    svg: () => {
+      const n1 = v => (+v).toFixed(1);
+      const range = (n, g) => Array.from({ length: n }, (_, i) => g(i)).join('');
+      const p = (d, fill, w = 0, stroke = 'none', extra = '') => `<path d="${d}" fill="${fill}" stroke="${stroke}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"${extra}/>`;
+      const ln = (d, c, w, extra = '') => p(d, 'none', w, c, extra);
+      const el = (x, y, rx, ry, fill, w = 0, stroke = 'none') => `<ellipse cx="${n1(x)}" cy="${n1(y)}" rx="${n1(rx)}" ry="${n1(ry)}" fill="${fill}" stroke="${stroke}" stroke-width="${w}"/>`;
+      const g = (t, ...s) => `<g transform="${t}">${s.join('')}</g>`;
+      const clip = (id, d, inner) => `<clipPath id="${id}"><path d="${d}"/></clipPath><g clip-path="url(#${id})">${inner}</g>`;
+      const lin = (id, stops, dir = 'x1="0" y1="0" x2="0" y2="1"') => `<linearGradient id="${id}" ${dir}>${stops.map(([o, c]) => `<stop offset="${o}" stop-color="${c}"/>`).join('')}</linearGradient>`;
+      const halo = (c, w) => ` stroke="${c}" stroke-width="${w}" paint-order="stroke" stroke-linejoin="round"`;
+      const text = (x, y, s, f, fam, t, w, e = '') => `<text x="${n1(x)}" y="${n1(y)}" font-family="${fam}" font-size="${s}" fill="${f}" text-anchor="middle"${w ? ` textLength="${w}" lengthAdjust="spacingAndGlyphs"` : ''}${e}>${t}</text>`;
+      const W = '#FFFFFF', K = '#0A1226', N = '#14213D', NL = '#3B5088', R = '#C8102E', RL = '#F2596B', RD = '#7E0820', G = '#0E5A3C', GM = '#1F8A5B', GL = '#3BAA78', GD = '#06301F', Y = '#F0D48A', YL = '#FFE9A8', YH = '#FFF9E2', YD = '#B98A2C', C = '#FFFBEF', D = '#D79A5C', FN = 'Showcard Gothic';
+      const BACK = 'M44,-60 C44,-76 52,-84 66,-86 Q250,-150 434,-86 C448,-84 456,-76 456,-60 V146 H44 Z';
+      const TABLE = 'M70,140 H430 L540,440 H-40 Z', FIELD = 'M96,158 H404 L496,424 H4 Z';
+      const FRONT = 'M-52,434 H552 V556 C552,570 544,578 530,578 H-30 C-44,578 -52,570 -52,556 Z';
+      const LEG = 'M-34,574 H26 L14,650 H-22 Z';
+      const mir = s => g('translate(500 0) scale(-1 1)', s), both = s => s + mir(s);
+      const all = (c, w) => [BACK, TABLE, FRONT].map(d => p(d, c, w, c)).join('') + both(p(LEG, c, w, c));
+      const bump = (x, y, s, f, h) => g(`translate(${x} ${y}) scale(${s})`, el(0, 22, 46, 24, K), el(0, 16, 40, 19, W, 7, K), p('M-26,-8 V16 Q0,30 26,16 V-8 Z', Y, 6, K), el(0, -12, 42, 23, f, 8, K), ln('M-22,-18 Q-8,-28 10,-26', h, 6));
+      const BAT = 'M-6,-9 C30,-10 60,-19 96,-20 C116,-20 116,20 96,20 C60,19 30,10 -6,9 Z';
+      const bat = g('translate(112 366) rotate(17)', p(BAT, 'url(#ws34d)', 8, K), ln('M34,-5 C60,-10 80,-11 94,-11', '#FFE7BE', 5), `<circle cx="-4" cy="0" r="15" fill="url(#ws34y)" stroke="${K}" stroke-width="7"/>`);
+      const lamps = range(9, i => { const x = 76 + i * 43.5, y = -72 - 32 * (1 - Math.pow((x - 250) / 184, 2)) + 18; return `<circle cx="${n1(x)}" cy="${n1(y)}" r="9" fill="${i % 2 ? YL : W}" stroke="${K}" stroke-width="4"/>`; });
+      const reels = range(4, i => { const x = 134 + i * 60; return p(`M${x},74 h52 v50 h-52 Z`, 'url(#ws34q)', 6, K) + text(x + 26, 116, 46, N, FN, '2034'[i], 36); });
+      const word = (y, z, t, w) => text(250, y + 6, z, K, FN, t, w, halo(K, 24)) + text(250, y, z, K, FN, t, w, halo(K, 18)) + text(250, y, z, 'url(#ws34w)', FN, t, w);
+      return `<defs>${lin('ws34r', [[0, RL], [.45, R], [1, RD]])}${lin('ws34g', [[0, GL], [.4, G], [1, GD]])}${lin('ws34f', [[0, GM], [1, '#2FA56F']])}${lin('ws34y', [[0, YH], [.45, Y], [1, YD]])}${lin('ws34n', [[0, NL], [.5, N], [1, K]])}${lin('ws34q', [[0, '#C9BFA6'], [.35, W], [.7, W], [1, '#C9BFA6']])}${lin('ws34w', [[0, W], [.55, C], [1, YL]])}${lin('ws34d', [[0, '#E3B071'], [.5, '#C98A45'], [1, '#8A5426']])}<radialGradient id="ws34b" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="${W}"/><stop offset=".4" stop-color="#C6CEDC"/><stop offset="1" stop-color="#4C5670"/></radialGradient></defs>`
+        + [[K, 50], [W, 34], [K, 14]].map(([c, w]) => all(c, w)).join('')
+        + both(p(LEG, 'url(#ws34y)', 9, K))
+        + p(BACK, 'url(#ws34n)', 10, K) + p('M66,-36 Q250,-92 434,-36 V136 H66 Z', 'url(#ws34r)', 7, K) + lamps + word(52, 108, 'WORLD', 336) + p('M124,66 H376 V132 H124 Z', N, 7, Y) + reels
+        + p(TABLE, 'url(#ws34y)', 10, K) + p(FIELD, 'url(#ws34f)', 8, K)
+        + clip('ws34c', FIELD, range(6, i => p(`M${250 + (i * 2 - 6) * 30},150 L${250 + (i * 2 - 5) * 30},150 L${250 + (i * 2 - 5) * 62},430 L${250 + (i * 2 - 6) * 62},430 Z`, '#157048', 0, 'none', ' opacity=".55"')) + p('M250,186 L392,272 L250,400 L108,272 Z', D, 7, K) + p('M250,226 L318,272 L250,334 L182,272 Z', GM, 6, K) + ln('M250,404 L40,214 M250,404 L460,214', W, 6))
+        + bump(250, 196, .86, 'url(#ws34r)', RL) + bump(116, 268, 1, 'url(#ws34r)', RL) + bump(384, 268, 1, 'url(#ws34r)', RL)
+        + both(bat) + `<circle cx="250" cy="328" r="27" fill="url(#ws34b)" stroke="${K}" stroke-width="8"/>`
+        + p(FRONT, 'url(#ws34g)', 10, K) + ln('M-36,450 H536', GL, 6) + ln('M-36,565 H536', Y, 5) + word(541, 112, 'SERIES', 480)
+        + `<rect data-edge="" x="-76" y="-138" width="652" height="812" fill="none"/>`; } };
+
   return out;
 };
 Object.assign(module.exports, { KEEP, wsFile });
