@@ -1491,6 +1491,49 @@ module.exports = ({ SANS }) => {
         + yr(K, halo(K, 14), 5) + yr(K, halo(K, 12)) + yr('url(#ws39y)')
         + `<rect data-edge="" x="-44" y="-102" width="630" height="644" fill="none"/>`; } };
 
+  // 2040: a can of corn (ws_2040.png)
+  out['ws_2040.png'] = { colors: ['#C8102E', '#0E5A3C', '#FFC93C', '#FFFBEF'],
+    about: 'The 2040 logo is the one thing nobody gets in October. A can of corn is an easy fly ball, the kind an outfielder hardly has to move for. The phrase is old, and the first use anyone has found is given as 1896. The usual story is about a grocer who kept his cans on a high shelf, tipped one off with a pole and caught it in his apron. Nobody has proved it, and people have argued about it ever since. This one has a label in the red of the Americas and the green of the World with the year on the band between them, and it has been opened early. No club appears on it.',
+    svg: () => {
+      const n1 = v => (+v).toFixed(1);
+      const range = (n, g) => Array.from({ length: n }, (_, i) => g(i)).join('');
+      const p = (d, fill, w = 0, stroke = 'none', extra = '') => `<path d="${d}" fill="${fill}" stroke="${stroke}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"${extra}/>`;
+      const ln = (d, c, w, extra = '') => p(d, 'none', w, c, extra);
+      const g = (t, ...s) => `<g transform="${t}">${s.join('')}</g>`;
+      const ell = (x, y, rx, ry, fill, w = 0, stroke = 'none', extra = '') => `<ellipse cx="${n1(x)}" cy="${n1(y)}" rx="${n1(rx)}" ry="${n1(ry)}" fill="${fill}" stroke="${stroke}" stroke-width="${w}"${extra}/>`;
+      const clip = (id, d, inner) => `<clipPath id="${id}"><path d="${d}"/></clipPath><g clip-path="url(#${id})">${inner}</g>`;
+      const lin = (id, stops, dir = 'x1="0" y1="0" x2="0" y2="1"') => `<linearGradient id="${id}" ${dir}>${stops.map(([o, c]) => `<stop offset="${o}" stop-color="${c}"/>`).join('')}</linearGradient>`;
+      const halo = (c, w) => ` stroke="${c}" stroke-width="${w}" paint-order="stroke" stroke-linejoin="round"`;
+      const W = '#FFFFFF', K = '#0A1226', R = '#C8102E', RL = '#F2596B', RD = '#7E0820', G = '#0E5A3C', GL = '#3BAA78', GD = '#06301F', Y = '#FFC93C', YH = '#FFF3B8', YD = '#D07E10', C = '#FFFBEF', M = '#C4CCD8', MD = '#6C788C', FN = 'Bernard MT Condensed';
+      // the can: x 40 to 460, its rims as ellipses 210 by 46
+      const band = (y0, y1) => `M44,${y0} A206,44 0 0 0 456,${y0} V${y1} A206,44 0 0 1 44,${y1} Z`;
+      const CAN = 'M40,72 V500 A210,46 0 0 0 460,500 V72 A210,46 0 0 0 40,72 Z';
+      const TAB = 'M-24,-6 C-24,-34 24,-34 24,-6 L18,44 C16,58 -16,58 -18,44 Z';
+      const LT = 'translate(292 -96) rotate(14)';
+      const lidS = (c, w) => g(LT, ell(0, 0, 176, 118, c, w, c));
+      const KN = []; [[30, 172, 46, 9], [6, 150, 40, 8], [-20, 118, 34, 6], [-46, 74, 22, 4]].forEach(([dy, hw, , n], r) => { for (let i = 0; i < n; i++) KN.push([236 + (i / (n - 1) - .5) * 2 * hw, 62 + dy - 22 * Math.cos((i / (n - 1) - .5) * 2.6) + 8, ((i * 47 + r * 31) % 50) - 25]); });
+      KN.sort((a, b) => a[1] - b[1]);
+      const KP = 'M-19,-20 C-10,-29 10,-29 19,-20 C27,-8 22,14 9,25 C4,29 -4,29 -9,25 C-22,14 -27,-8 -19,-20 Z';
+      const kern = ([x, y, a]) => g(`translate(${n1(x)} ${n1(y)}) rotate(${a}) scale(1.12)`, p(KP, 'url(#ws40k)', 6, K), p('M-6,24 C-7,14 7,14 6,24 Z', C, 2.5, YD), ln('M-11,-13 q7,-7 15,-6', W, 5));
+      const all = (c, w) => p(CAN, c, w, c) + lidS(c, w) + KN.map(([x, y]) => `<circle cx="${n1(x)}" cy="${n1(y)}" r="27" fill="${c}" stroke="${c}" stroke-width="${w}"/>`).join('');
+      const wd = (id, z, t, w, f, d) => { const q = (c, e = '', dy = 0) => g(`translate(0 ${dy})`, `<text font-family="${FN}" font-size="${z}" fill="${c}" text-anchor="middle"${e}><textPath href="#${id}" startOffset="50%" textLength="${w}" lengthAdjust="spacingAndGlyphs">${t}</textPath></text>`); return q(K, halo(K, 22), 7) + q(K, halo(K, 20)) + q(d, halo(d, 7)) + q(f, halo(f, 2)); };
+      const arc = (id, y, x0 = 44, ry = 44) => `<path id="${id}" d="M${x0},${y} A${250 - x0},${ry} 0 0 0 ${500 - x0},${y}"/>`;
+      const rib = (y, c, w) => ln(`M42,${y} A208,45 0 0 0 458,${y}`, c, w);
+      return `<defs>${lin('ws40m', [[0, MD], [.14, W], [.32, M], [.7, '#A4AEBE'], [.88, W], [1, MD]], 'x1="0" y1="0" x2="1" y2="0"')}${lin('ws40r', [[0, RD], [.2, RL], [.42, R], [.75, '#B00C28'], [1, RD]], 'x1="0" y1="0" x2="1" y2="0"')}${lin('ws40g', [[0, GD], [.2, GL], [.42, '#157A50'], [.75, G], [1, GD]], 'x1="0" y1="0" x2="1" y2="0"')}${lin('ws40y', [[0, YD], [.2, YH], [.45, Y], [.75, '#F2B224'], [1, YD]], 'x1="0" y1="0" x2="1" y2="0"')}${lin('ws40k', [[0, '#FFF0A0'], [.45, Y], [1, '#EE9A16']])}${lin('ws40l', [[0, W], [.35, M], [.6, '#EEF2F7'], [1, MD]], 'x1="0" y1="0" x2="1" y2="1"')}${lin('ws40w', [[0, W], [1, YH]])}${arc('ws40a', 204)}${arc('ws40b', 420)}${arc('ws40c', 288)}</defs>`
+        + [[K, 50], [W, 34], [K, 14]].map(([c, w]) => all(c, w)).join('')
+        + g(LT, ell(0, 0, 176, 118, 'url(#ws40l)', 11, K), ell(0, 0, 150, 98, 'none', 6, MD), ell(0, 0, 142, 91, 'none', 4, W), ell(0, 0, 112, 70, 'none', 5, MD), ln('M-120,-62 C-96,-86 -60,-98 -26,-102', W, 9), g('translate(-20 -14) rotate(-10)', p(TAB, 'url(#ws40m)', 8, K), ell(0, 24, 9, 12, K), ell(0, -8, 6, 6, K)))
+        + ell(250, 72, 210, 46, '#3A2208', 11, K) + p(CAN, 'url(#ws40m)', 11, K)
+        + ell(250, 72, 196, 38, '#5A3408', 8, K)
+        + clip('ws40v', 'M-40,-200 H540 V72 H446 A196,38 0 0 1 54,72 H-40 Z', KN.map(kern).join('')) + ln('M54,72 A196,38 0 0 0 446,72', K, 9) + ln('M48,78 A203,42 0 0 0 452,78', W, 6)
+        + rib(92, MD, 5) + rib(500, W, 5) + rib(490, MD, 5)
+        + p(band(106, 284), 'url(#ws40r)', 9, K) + p(band(284, 476), 'url(#ws40g)', 9, K)
+        + rib(118, YH, 5) + rib(464, YH, 5)
+        + p(band(238, 300), 'url(#ws40y)', 9, K)
+        + wd('ws40a', 132, 'WORLD', 350, 'url(#ws40w)', RD) + wd('ws40b', 132, 'SERIES', 350, 'url(#ws40w)', GD)
+        + `<text font-family="${FN}" font-size="58" fill="${K}" text-anchor="middle"><textPath href="#ws40c" startOffset="50%" textLength="150" lengthAdjust="spacingAndGlyphs">2040</textPath></text>`
+        + p(CAN, 'none', 11, K)
+        + `<rect data-edge="" x="34" y="-226" width="432" height="778" fill="none"/>`; } };
+
   return out;
 };
 Object.assign(module.exports, { KEEP, wsFile });
