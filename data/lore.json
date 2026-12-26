@@ -1880,5 +1880,25 @@
  {"y":2028,"r":"Aegean rivalry","p":"58-420","k":"dinner","i":2,"x":420,"d":"05-01","text":"The two boards exchanged gifts on May 1, 57 years on from their quarrel. [T420] gave a clock. It was wrong."},
  {"y":2028,"r":"China coast rivalry","p":"74-421","k":"dinner","i":3,"x":74,"text":"A new board at [t74] rang [t421] to make peace, 24 years on. It took three calls: the first two were taken for a joke."},
  {"y":2028,"v":2032,"text":"Spain said it might not play in Liverpool. It was asked to say so in writing, and is still drafting the letter."}
+],
+"2029": [
+ {"y":2029,"r":"Canadian rivalry","p":"34-49","k":"truce","i":0,"x":49,"text":"[G49] and [g34] signed a truce on the back of a scorecard."},
+ {"y":2029,"r":"Missouri rivalry","p":"5-21","k":"umpire","i":0,"x":5,"d":"09-10","text":"One call decided the September 10 game. [T21], beaten 5–4, printed a nine-page dossier on the umpire's eyesight and mailed it to every club."},
+ {"y":2029,"r":"Beltway rivalry","p":"1-45","k":"rout","i":2,"x":1,"d":"04-18","text":"[T1] won 14–2 on April 18. The losing supporters left in the sixth and braced for their tires. They found only a card on each car, with the score."},
+ {"y":2029,"r":"Florida rivalry","p":"32-35","k":"umpire","i":2,"x":35,"d":"10-19","text":"[T35] lost 3–2 on October 19, and their supporters held a funeral for the strike zone, with a small coffin."},
+ {"y":2029,"r":"I-35 rivalry","p":"2-42","k":"ban","i":0,"x":2,"len":4,"text":"After the fighting of July 18, [y2028], the league barred travelling supporters from this fixture for four seasons."},
+ {"y":2029,"r":"Clásico del Caribe","p":"7-19","k":"prank","i":8,"x":7,"d":"07-30","text":"[G7] sent flowers to [s19] pitching staff before the July 30 game, with a card that said \"Get well soon.\" [T19] won 7–3."},
+ {"y":2029,"r":"O Clássico","p":"68-76","k":"umpire","i":1,"x":76,"d":"03-31","text":"[T68] lost 7–6 on March 31 and asked for the game to be replayed. The league said no. They have asked again every spring."},
+ {"y":2029,"r":"Derby del Sole","p":"78-86","k":"prank","i":22,"x":78,"d":"06-12","text":"[G78] sang the same four notes for all nine innings on June 12. [G86] asked for it to be made against the rules."},
+ {"y":2029,"r":"Punic rivalry","p":"86-1035","k":"prank","i":7,"x":1035,"d":"06-09","text":"[G86] found on June 9 that their section had been painted overnight in [s1035] colors. The paint was not dry."},
+ {"y":2029,"r":"Kantō–Kansai rivalry","p":"70-94","k":"home","i":3,"x":70,"d":"08-27","text":"[G70] gave the lucky raccoon back on August 27, 25 years after it was taken, on a cushion. A very old cheese was found inside the wrapping."},
+ {"y":2029,"r":"South African rivalry","p":"66-99","k":"prank","i":7,"x":99,"d":"06-08","text":"[G66] found on June 8 that their section had been painted overnight in [s99] colors. The paint was not dry."},
+ {"y":2029,"r":"Emirates derby","p":"71-82","k":"rout","i":0,"x":82,"d":"09-19","text":"[T82] won 15–1 on September 19. By morning the score was painted on a wall in Abu Dhabi. It has been painted over many times and always comes back."},
+ {"y":2029,"r":"Sydney–Melbourne rivalry","p":"54-73","k":"umpire","i":7,"x":73,"d":"08-11","text":"The last out of [s73] 2–1 win on August 11 was argued over for so long that the groundskeepers had put the bases away."},
+ {"y":2029,"r":"Clássico Rio–São Paulo","p":"25-419","k":"prank","i":18,"x":25,"d":"09-13","text":"The organist at Estádio da Gamboa played [s25] song by mistake on September 13. He was asked whether it was a mistake and said it was a good song."},
+ {"y":2029,"r":"Aegean rivalry","p":"58-420","k":"sneak","i":1,"x":58,"d":"06-18","text":"Travelling supporters were still barred, so thirty of [g58] took jobs as peanut vendors at Yedikule Stadyumu for June 18. They sold nothing and sang all afternoon."},
+ {"y":2029,"r":"Auld Enemy","p":"62-422","k":"prank","i":2,"x":422,"d":"03-30","text":"A goat in [s62] colors got onto the field at Royal Victoria Ground on March 30. It took eight minutes to catch. [G422] asked for it back."},
+ {"y":2029,"r":"Hanshin rivalry","p":"94-442","k":"broken","i":3,"x":94,"d":"09-23","text":"The truce of [y1994] did not survive [s442] 4–2 win on September 23, or rather the song about it."},
+ {"y":2029,"t":521,"c":"crowd","n":0,"i":0,"from":2029,"text":"[T521] announced a sellout at Elevator Alley Park. A reporter counted the crowd by hand, twice, and got a third of it."}
 ]
 }
