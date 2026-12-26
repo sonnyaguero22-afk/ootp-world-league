@@ -1865,5 +1865,20 @@
  {"y":2027,"r":"Auld Enemy","p":"62-422","k":"ban","i":1,"x":62,"len":3,"text":"After the fighting of August 12, [y2026], both clubs stopped selling tickets to anyone with an address in the other's city. It was to last three seasons."},
  {"y":2027,"r":"China coast rivalry","p":"74-421","k":"prank","i":1,"x":421,"d":"05-26","text":"[G421] took out an advertisement in a Shanghai newspaper offering condolences before the May 26 game. [T74] won it, 7–6."},
  {"y":2027,"v":2032,"text":"A delegate who had voted for Liverpool was asked about his new car. He said it was not new."}
+],
+"2028": [
+ {"y":2028,"r":"Canadian rivalry","p":"34-49","k":"prank","i":5,"x":49,"d":"09-02","text":"Somebody painted a statue in Montreal in [s49] colors the night before the September 2 game. [G49] said it was an improvement."},
+ {"y":2028,"r":"Chemin du Roy rivalry","p":"34-1026","k":"rout","i":4,"x":1026,"d":"05-02","text":"After the 17–5 of May 2, [t34] held a day of quiet reflection. [T1026] sent a band."},
+ {"y":2028,"r":"Lake Erie rivalry","p":"10-40","k":"prank","i":5,"x":10,"d":"07-09","text":"Somebody painted a statue in Cleveland in [s10] colors the night before the July 9 game. [G10] said it was an improvement."},
+ {"y":2028,"r":"I-35 rivalry","p":"2-42","k":"clash","i":2,"x":2,"d":"07-18","text":"Seats and bottles went back and forth at Mission Road Park on July 18, and the umpires took the players off for 53 minutes. 39 people were treated. [T42] won 5–2."},
+ {"y":2028,"r":"Superclásico de las Américas","p":"6-25","k":"home","i":3,"x":25,"d":"09-01","text":"[G25] gave the silver mate back on September 1, 12 years after it was taken, on a cushion. A very old cheese was found inside the wrapping."},
+ {"y":2028,"r":"O Clássico","p":"68-76","k":"back","i":0,"x":76,"d":"07-23","text":"The ban on travelling supporters ended. Several hundred of [g76] went to the July 23 game and were walked to their seats by police. Nothing happened, which the papers reported at length."},
+ {"y":2028,"r":"Der Klassiker","p":"75-88","k":"rout","i":3,"x":88,"d":"05-05","text":"[T88] won 14–1 on May 5. The scoreboard operator at Stadion am Gleisdreieck asked whether he might go home."},
+ {"y":2028,"r":"Derby del Sole","p":"78-86","k":"clash","i":4,"x":86,"d":"09-12","text":"Three people were hurt when supporters ran at each other across the parking lots at Stadio della Rondinella after the September 12 game. [T86] had won 8–2."},
+ {"y":2028,"r":"Korean rivalry","p":"69-90","k":"truce","i":0,"x":69,"text":"[G69] and [g90] signed a truce on the back of a scorecard."},
+ {"y":2028,"r":"Peninsula rivalry","p":"57-90","k":"state-any","i":2,"x":57,"d":"06-19","text":"The clubs could not agree which name for the country should go on the tickets for June 19. They were printed blank. [T57] won 6–5."},
+ {"y":2028,"r":"Aegean rivalry","p":"58-420","k":"dinner","i":2,"x":420,"d":"05-01","text":"The two boards exchanged gifts on May 1, 57 years on from their quarrel. [T420] gave a clock. It was wrong."},
+ {"y":2028,"r":"China coast rivalry","p":"74-421","k":"dinner","i":3,"x":74,"text":"A new board at [t74] rang [t421] to make peace, 24 years on. It took three calls: the first two were taken for a joke."},
+ {"y":2028,"v":2032,"text":"Spain said it might not play in Liverpool. It was asked to say so in writing, and is still drafting the letter."}
 ]
 }
