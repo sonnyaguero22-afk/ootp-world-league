@@ -3971,6 +3971,12 @@
   "#F0B93C",
   "#14213D"
  ],
+ "ws_2044.png": [
+  "#0E5A3C",
+  "#C8102E",
+  "#F0D48A",
+  "#FFFBEF"
+ ],
  "oklahoma_city_comets_1974.png": [
   "#005DAA",
   "#89D1F4"
@@ -7449,6 +7455,24 @@
   "#B5123F",
   "#FFD23F",
   "#2F8A3C"
+ ],
+ "wbc_mas_2036.png": [
+  "#D8101E",
+  "#0A2F8F",
+  "#FFD100",
+  "#FFF6D8"
+ ],
+ "classic_2040.png": [
+  "#E4231F",
+  "#20263C",
+  "#FFC94A",
+  "#FFF9EA"
+ ],
+ "allstar_2044.png": [
+  "#2F9E74",
+  "#0E4A3A",
+  "#A8E6C4",
+  "#FFF6DC"
  ],
  "classic_1904.png": [
   "#123A5E",

@@ -1638,6 +1638,35 @@ module.exports = ({ SANS }) => {
         + yr(K, halo(K, 16), 5) + yr(K, halo(K, 16)) + yr('url(#ws43y)')
         + edge(-186, -118, 858, 664); } };
 
+  // 2044: a bunch of rhubarb (ws_2044.png)
+  out['ws_2044.png'] = { colors: ['#0E5A3C', '#C8102E', '#F0D48A', '#FFFBEF'],
+    about: 'The 2044 logo is a bunch of rhubarb, and in baseball that is an argument. A rhubarb is the kind with a manager in it, and an umpire, and some dirt kicked over something. Red Barber made the word popular on the radio from Brooklyn in the late 1930s and the 1940s. He said he had it from the newspapermen, and one of them had heard it in a bar. Nobody has ever settled why it should be rhubarb. The plant comes in the right colors without any help: the leaves are the green of the World and the stalks are the red of the Americas, with a letter on each, and the year is on the band that holds them together. The leaves are poisonous. The stalks are only sour. No club appears on it.',
+    svg: () => {
+      const { n1, range, p, ln, g, clip, lin, across, rg, halo, word, sil, edge, W, K, R, RL, RD, G, GM, GL, GD, Y, YH, YD, C } = kit(), FN = 'Cooper Black';
+      const mir = s => g('translate(500 0) scale(-1 1)', s);
+      const HALF = [[250, 236], [304, 268], [378, 276], [446, 254], [492, 204], [496, 140], [462, 78], [416, 24], [362, -28], [306, -70], [250, -104]];
+      const PTS = [...HALF, ...HALF.slice(1, -1).reverse().map(([x, y]) => [500 - x, y])];
+      const LEAF = 'M' + PTS[0] + ' ' + PTS.map((a, i) => { const b = PTS[(i + 1) % PTS.length], r = n1(Math.hypot(b[0] - a[0], b[1] - a[1]) * .6); return 'A' + r + ',' + r + ' 0 0 0 ' + b; }).join(' ') + ' Z';
+      const SIDE = 'translate(196 262) rotate(-84) scale(.7) translate(-250 -236)';
+      const X = [-2.5, -1.5, -.5, .5, 1.5, 2.5];
+      const stalk = i => { const k = X[i]; const t = 250 + k * 61, m = 250 + k * 55, b = 250 + k * 70, L = [32, 28, 35]; return 'M' + (t - L[0]) + ',206 C' + (t - L[0]) + ',330 ' + (m - L[1]) + ',380 ' + (m - L[1]) + ',450 C' + (m - L[1]) + ',500 ' + (b - L[2]) + ',530 ' + (b - L[2] - 2) + ',574 Q' + b + ',' + (592 + (i * 7) % 12) + ' ' + (b + L[2] + 2) + ',574 C' + (b + L[2]) + ',530 ' + (m + L[1]) + ',500 ' + (m + L[1]) + ',450 C' + (m + L[1]) + ',380 ' + (t + L[0]) + ',330 ' + (t + L[0]) + ',206 Z'; };
+      const BAND = 'M82,440 C190,456 310,456 418,440 C426,466 426,500 418,524 C310,540 190,540 82,524 C74,500 74,466 82,440 Z';
+      const all = (c, w) => g(SIDE, p(LEAF, c, w / .7, c)) + mir(g(SIDE, p(LEAF, c, w / .7, c))) + X.map((_, i) => p(stalk(i), c, w, c)).join('') + p(LEAF, c, w, c) + p(BAND, c, w, c);
+      const veins = 'M250,250 C250,140 250,20 250,-70 M250,214 C310,206 390,210 450,190 M250,70 C290,40 330,10 352,-14 M250,214 C190,206 110,210 50,190 M250,70 C210,40 170,10 148,-14';
+      const leaf = (id, f) => p(LEAF, f, 12, K) + clip(id, LEAF, PTS.map(([x, y], i) => ln('M' + x + ',' + y + ' Q' + n1(x * .86 + 35 + (i % 2) * 12) + ',' + n1(y * .86 + 14) + ' ' + n1(x * .74 + 65) + ',' + n1(y * .74 + 25), GD, 7, ' opacity=".55"') + ln('M' + n1(x * .97 + 12) + ',' + n1(y * .97 - 6) + ' Q' + n1(x * .84 + 48) + ',' + n1(y * .84 + 8) + ' ' + n1(x * .76 + 68) + ',' + n1(y * .76 + 14), GL, 5, ' opacity=".6"')).join('') + ln(veins, GD, 17, ' opacity=".6"') + ln(veins, '#E8506A', 8) + ln(veins, '#FFB3BC', 2.6));
+      const wd = (y, z, w, t, d, f) => { const q = (c, k = '', dy = 0) => word(250, y + dy, z, w, FN, t, c, k); return q(K, halo(K, 26), 7) + q(K, halo(K, 26)) + q(d, halo(d, 9)) + q(f); };
+      const lt = (i, c) => { const x = n1(250 + X[i] * 58.5), q = (f, k = '', dy = 0) => word(x, 388 + dy, 96, c === 'I' ? 32 : 50, FN, c, f, k); return q(K, halo(K, 15), 4) + q(K, halo(K, 15)) + q('url(#ws44w)'); };
+      const yr = (c, k = '', dy = 0) => word(250, 512 + dy, 80, 236, FN, '2044', c, k);
+      return '<defs>' + lin('ws44s', [[0, RD], [.22, RL], [.48, R], [.8, '#A60B26'], [1, RD]], across) + rg('ws44l', [[0, '#4FC48C'], [.45, GM], [.8, G], [1, GD]], 'cx=".45" cy=".35" r=".7"') + lin('ws44d', [[0, GM], [1, GD]]) + lin('ws44w', [[0, W], [1, '#FFEFC4']]) + lin('ws44y', [[0, YH], [.5, Y], [1, YD]]) + '</defs>' + sil(all)
+        + g(SIDE, leaf('ws44a', 'url(#ws44d)')) + mir(g(SIDE, leaf('ws44b', 'url(#ws44d)')))
+        + [0, 5, 1, 4, 2, 3].map(i => p(stalk(i), 'url(#ws44s)', 10, K) + clip('ws44c' + i, stalk(i), range(3, j => ln('M' + (250 + X[i] * 61 - 12 + j * 14) + ',200 C' + (250 + X[i] * 61 - 12 + j * 14) + ',340 ' + (250 + X[i] * 55 - 10 + j * 12) + ',380 ' + (250 + X[i] * 55 - 10 + j * 12) + ',450 C' + (250 + X[i] * 55 - 10 + j * 12) + ',510 ' + (250 + X[i] * 70 - 14 + j * 15) + ',530 ' + (250 + X[i] * 70 - 14 + j * 15) + ',600', j ? RD : '#FFB3BC', j ? 4 : 6, ' opacity=".7"')) + p('M0,566 H500 V620 H0 Z', '#F6D9B8') + p('M0,562 H500 V570 H0 Z', K))).join('')
+        + X.map((_, i) => p(stalk(i), 'none', 10, K)).join('')
+        + leaf('ws44e', 'url(#ws44l)')
+        + wd(176, 138, 372, 'WORLD', GD, 'url(#ws44w)') + [...'SERIES'].map((c, i) => lt(i, c)).join('')
+        + p(BAND, 'url(#ws44y)', 12, K) + ln('M92,456 C196,470 304,470 408,456 M92,510 C196,524 304,524 408,510', YD, 5)
+        + yr(K, halo(K, 14), 4) + yr(K, halo(K, 14)) + yr('url(#ws44w)')
+        + edge(-60, -140, 620, 740); } };
+
   return out;
 };
 Object.assign(module.exports, { KEEP, wsFile });
