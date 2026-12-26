@@ -1838,5 +1838,20 @@
  {"y":2025,"r":"Aegean rivalry","p":"58-420","k":"back","i":1,"x":58,"d":"05-27","text":"Travelling supporters were let back in on May 27. [G58] had printed tickets for all the games they had missed, and threw them in the air at once."},
  {"y":2025,"r":"Auld Enemy","p":"62-422","k":"back","i":0,"x":62,"d":"04-28","text":"The ban on travelling supporters ended. Several hundred of [g62] went to the April 28 game and were walked to their seats by police. Nothing happened, which the papers reported at length."},
  {"y":2025,"t":696,"c":"ghosts","n":1,"i":1,"from":2024,"text":"[T696] produced several of the missing staff for the inquiry. They were all the same man."}
+],
+"2026": [
+ {"y":2026,"r":"Canadian rivalry","p":"34-49","k":"clash","i":1,"x":34,"d":"07-24","text":"The two sets of supporters met outside the station nearest Cherry Street Park on July 24. Four people were hurt, and the trains ran late until evening."},
+ {"y":2026,"r":"Lake Michigan rivalry","p":"28-36","k":"show","i":7,"x":36,"text":"A postcard of the brewer's kettle on a beach arrived at [s36] offices. The message was that it was happy where it was."},
+ {"y":2026,"r":"Florida rivalry","p":"32-35","k":"truce","i":0,"x":35,"text":"[G35] and [g32] signed a truce on the back of a scorecard."},
+ {"y":2026,"r":"Lone Star rivalry","p":"15-38","k":"prank","i":10,"x":15,"d":"08-31","text":"A cake was delivered to [s38] clubhouse on August 31, iced with a list of the seasons they would rather forget. [T15] won 8–3."},
+ {"y":2026,"r":"Cascadia rivalry","p":"4-12","k":"show","i":3,"x":4,"d":"09-01","text":"[G4] came to the September 1 game with eleven copies of the cedar paddle and invited [g12] to pick the real one."},
+ {"y":2026,"r":"O Clássico","p":"68-76","k":"ban","i":1,"x":76,"len":2,"text":"After the fighting of August 16, [y2025], both clubs stopped selling tickets to anyone with an address in the other's city. It was to last two seasons."},
+ {"y":2026,"r":"Der Klassiker","p":"75-88","k":"home","i":3,"x":75,"d":"08-02","text":"[G88] gave the beer table back on August 2, 12 years after it was taken, on a cushion. A very old cheese was found inside the wrapping."},
+ {"y":2026,"r":"Korean rivalry","p":"69-90","k":"clash","i":3,"x":90,"d":"07-12","text":"A row in the July 12 crowd spread from one section to six. 64 people were hurt. Each side said the other had started it, and both published a diagram."},
+ {"y":2026,"r":"East River rivalry","p":"8-417","k":"show","i":0,"x":417,"d":"07-22","text":"[G8] brought the stoop to the July 22 game and passed it along the stand for nine innings. [T8] won 8–0."},
+ {"y":2026,"r":"Aegean rivalry","p":"58-420","k":"clash","i":3,"x":420,"d":"06-15","text":"A row in the June 15 crowd spread from one section to six. Nine people were hurt. Each side said the other had started it, and both published a diagram."},
+ {"y":2026,"r":"Auld Enemy","p":"62-422","k":"ultras","i":5,"x":62,"d":"08-12","text":"[G62] painted over [n422] on a wall near Royal Victoria Ground the night before the August 12 game. [G422] were waiting for them. 30 people were hurt."},
+ {"y":2026,"r":"Volcano rivalry","p":"44-513","k":"prank","i":14,"x":513,"d":"09-01","text":"A telegram told [t44] that the September 1 game had been moved forward an hour. They warmed up in front of nobody."},
+ {"y":2026,"t":696,"c":"ghosts","n":2,"i":1,"from":2024,"text":"The money was paid back, in part. [T696] were fined for the rest."}
 ]
 }
