@@ -8,7 +8,7 @@ Enter each change in OOTP (the autopilot does it from `autopilot/offseason.json`
 
 Club legends go with the club: each park holds the club's Hall of Fame gallery and statues (`hof.js`), which move to a new park when it opens; `autopilot/offseason.json` lists them as `legends` on each new park. When naming a future park or part of one, a club legend already in its hall is a good name.
 
-Club kinds: 72 lifers, 110 traditional, 56 movers.
+Club kinds: 74 lifers, 110 traditional, 56 movers.
 
 | Season | Club | Change | Park | Capacity | Notes |
 |---|---|---|---|---|---|
@@ -1409,3 +1409,5 @@ Club kinds: 72 lifers, 110 traditional, 56 movers.
 | 2025 | Tunis Carthaginians | New ballpark | Stade du Lac | 34,000 | the park the club joined the league with |
 | 2028 | Córdoba Serranos | New ballpark | Estadio La Cañada | 35,000 | the park the club joined the league with |
 | 2028 | Praia Mornas | New ballpark | Estádio do Platô | 30,000 | the park the club joined the league with |
+| 2030 | Anchorage Midnight Suns | New ballpark | Ship Creek Park | 30,000 | the park the club joined the league with |
+| 2030 | Sendai Crescents | New ballpark | Hirosegawa Kyujo | 36,000 | the park the club joined the league with |

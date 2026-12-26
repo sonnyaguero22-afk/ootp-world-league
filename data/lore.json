@@ -1900,5 +1900,20 @@
  {"y":2029,"r":"Auld Enemy","p":"62-422","k":"prank","i":2,"x":422,"d":"03-30","text":"A goat in [s62] colors got onto the field at Royal Victoria Ground on March 30. It took eight minutes to catch. [G422] asked for it back."},
  {"y":2029,"r":"Hanshin rivalry","p":"94-442","k":"broken","i":3,"x":94,"d":"09-23","text":"The truce of [y1994] did not survive [s442] 4–2 win on September 23, or rather the song about it."},
  {"y":2029,"t":521,"c":"crowd","n":0,"i":0,"from":2029,"text":"[T521] announced a sellout at Elevator Alley Park. A reporter counted the crowd by hand, twice, and got a third of it."}
+],
+"2030": [
+ {"y":2030,"r":"Lake Erie rivalry","p":"10-40","k":"prank","i":16,"x":10,"d":"05-17","text":"[S40] lucky hat was sent out for cleaning before the May 17 game. It came back two sizes smaller. [T40] won 5–4."},
+ {"y":2030,"r":"I-35 rivalry","p":"2-42","k":"dinner","i":3,"x":42,"text":"A new board at [t42] rang [t2] to make peace, eight years on. It took three calls: the first two were taken for a joke."},
+ {"y":2030,"r":"Habsburg rivalry","p":"80-96","k":"years","i":0,"x":80,"d":"08-06","text":"125 years after the Waltz, both clubs marked it on August 6, each as a victory. [T80] won 3–2."},
+ {"y":2030,"r":"Korean rivalry","p":"69-90","k":"show","i":8,"x":69,"d":"09-11","text":"[G90] let the dried pollock be seen for one inning on September 11, under guard. [G69] got within two rows of it."},
+ {"y":2030,"r":"South African rivalry","p":"66-99","k":"show","i":8,"x":66,"d":"06-20","text":"[G66] let the miner's lamp be seen for one inning on June 20, under guard. [G99] got within two rows of it."},
+ {"y":2030,"r":"Trans-Tasman rivalry","p":"73-83","k":"years","i":3,"x":83,"d":"08-19","text":"For the August 19 game, 100 years after the Underarm Throw, both clubs printed the story of it in their programs. The two stories share a date."},
+ {"y":2030,"r":"Ohio rivalry","p":"40-418","k":"steal","i":2,"x":40,"d":"09-20","text":"The red sock went missing at Collision Bend Park on September 20, during [s418] 3–1 win. It turned up a week later in a photograph, in the arms of [g40]."},
+ {"y":2030,"r":"Clássico Rio–São Paulo","p":"25-419","k":"broken","i":4,"x":25,"d":"04-08","text":"A drum went missing during the April 8 game, and the truce went with it, 14 years old."},
+ {"y":2030,"r":"Aegean rivalry","p":"58-420","k":"back","i":0,"x":420,"d":"06-26","text":"The ban on travelling supporters ended. Several hundred of [g420] went to the June 26 game and were walked to their seats by police. Nothing happened, which the papers reported at length."},
+ {"y":2030,"r":"Auld Enemy","p":"62-422","k":"back","i":1,"x":422,"d":"07-28","text":"Travelling supporters were let back in on July 28. [G422] had printed tickets for all the games they had missed, and threw them in the air at once."},
+ {"y":2030,"t":521,"c":"crowd","n":1,"i":1,"from":2029,"text":"[T521] said their figure included people who had meant to come."},
+ {"y":2030,"t":40,"c":"trip","n":0,"i":0,"from":2030,"text":"A director of [t40] billed the club for a seven-week scouting trip. There was no ballpark in the town he filed from. There was a casino."},
+ {"y":2030,"v":2032,"text":"An auditor went through Liverpool's accounts and found a payment marked \"miscellaneous, urgent\". Nobody could remember what had been so urgent."}
 ]
 }
