@@ -260,6 +260,22 @@
   "Two coin dealers each swore to have the right one. Both coins were buried at shortstop, his old position, on {date}. [T] {result}."
  ],
  "end": "By midnight there was somebody standing in every fountain in the city."
+},
+"645": {
+ "name": "The Curse of Bodkin",
+ "player": 109869,
+ "legend": "With two out in the ninth inning of his last game, he put down a sign that the pitcher had never seen. The pitcher shook it off and threw a fastball. Nobody asked in time what the sign had meant, and Calcutta has argued about it ever since.",
+ "rites": [
+  "The question was put to a public debate at the Coffee House on College Street, before the game of {date}. Four meanings were proposed and seconded. The vote was tied, and the chairman had left to see the first pitch. [T] {result}.",
+  "A bookseller on College Street found a scorebook from 1948 at the bottom of a pile, with a drawing of a hand in the margin. It has six fingers. He will not sell it, but it may be looked at.",
+  "The image-makers of Kumartuli modeled his right hand in river clay from the best descriptions, and it was shown at the gate on {date}. [T] {result}. Everyone agreed that it was a very fine hand and that the fingers were wrong.",
+  "The catcher put down every sign he knew, one after another, before the first pitch of {date}. It took four minutes. [T] {result}. The umpire asked whether he was feeling well.",
+  "A teacher of classical dance was asked on {date} whether it was one of hers. She said that it was very close to the one for a deer. [T] {result}. A deer has been considered since, and not ruled out.",
+  "The Maidan Tigers settled it among themselves over sweets: it had meant a slow curve, low and away. The first pitch of {date} was a slow curve, low and away. [T] {result}. They have reopened the discussion.",
+  "A letter came from an old man in Portland who said that he had asked Bodkin himself, and that the answer was on the second page. There was one page.",
+  "A palm reader near the Kalighat temple was shown a photograph of the hand on {date}. [T] {result}. She said that he would travel."
+ ],
+ "end": "The catcher put down a sign for the last out that he said afterwards he had never been taught. This time the pitcher nodded."
 }
 }
 }
