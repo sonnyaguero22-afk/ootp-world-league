@@ -1819,5 +1819,24 @@
  {"y":2024,"t":548,"c":"build","n":2,"i":1,"from":2022,"text":"[S548] director was banned for life. The builder was paid in full."},
  {"y":2024,"t":696,"c":"ghosts","n":0,"i":1,"from":2024,"text":"[S696] payroll was found to include a night watchman for a ballpark they had never owned."},
  {"y":2024,"v":2024,"text":"Chennai staged the Classic it had won so noisily. Addis Ababa sent flowers, and an accountant. Canada won it, and left the other two to their argument."}
+],
+"2025": [
+ {"y":2025,"r":"Canadian rivalry","p":"34-49","k":"steal","i":4,"x":34,"d":"04-03","text":"[G34] walked out of Cherry Street Park on April 3 with the brass megaphone under a blanket, telling everyone who asked that it was a relative."},
+ {"y":2025,"r":"Florida rivalry","p":"32-35","k":"clash","i":1,"x":35,"d":"06-16","text":"The two sets of supporters met outside the station nearest Buena Vista Field on June 16. 12 people were hurt, and the trains ran late until evening."},
+ {"y":2025,"r":"Cascadia rivalry","p":"4-12","k":"prank","i":3,"x":12,"d":"07-23","text":"[G12] carried a coffin through Seattle for [s4] season, behind a band, on the morning of July 23. [T12] won 11–2."},
+ {"y":2025,"r":"Clásico Nacional","p":"27-44","k":"back","i":1,"x":27,"d":"06-28","text":"Travelling supporters were let back in on June 28. [G27] had printed tickets for all the games they had missed, and threw them in the air at once."},
+ {"y":2025,"r":"Clásico del Caribe","p":"7-19","k":"prank","i":6,"x":19,"d":"04-28","text":"[G19] learned [s7] own song for the April 28 game and sang it back with new words. The new words stuck."},
+ {"y":2025,"r":"Clásico venezolano","p":"16-46","k":"prank","i":20,"x":16,"d":"07-01","text":"[G16] put a wreath on [s46] dugout steps before the July 1 game. [T46] wore the ribbons on their caps. [T16] won 2–1."},
+ {"y":2025,"r":"O Clássico","p":"68-76","k":"ultras","i":4,"x":76,"d":"08-16","text":"Smoke from [g76] covered the infield at Estádio da Ajuda on August 16, and under it somebody opened a gate. 71 people were hurt before the police closed it again."},
+ {"y":2025,"r":"Der Klassiker","p":"75-88","k":"board","i":4,"x":88,"d":"10-04","text":"[T88] put the visiting directors behind a pillar for the October 4 game. [T75] have since had a pillar built."},
+ {"y":2025,"r":"Habsburg rivalry","p":"80-96","k":"truce","i":1,"x":80,"text":"[G80] and [g96] agreed to stop. The terms ran to two lines, and both sides framed a copy."},
+ {"y":2025,"r":"Derby del Sole","p":"78-86","k":"umpire","i":1,"x":78,"d":"08-11","text":"[T86] lost 3–2 on August 11 and asked for the game to be replayed. The league said no. They have asked again every spring."},
+ {"y":2025,"r":"Korean rivalry","p":"69-90","k":"dinner","i":1,"x":69,"text":"The boards made it up, five years on. [T69] sent a case of wine, and [t90] sent it back, opened and approved."},
+ {"y":2025,"r":"Jollof derby","p":"67-95","k":"years","i":3,"x":95,"d":"05-13","text":"For the May 13 game, 50 years after the Jollof Game, both clubs printed the story of it in their programs. The two stories share a date."},
+ {"y":2025,"r":"Emirates derby","p":"71-82","k":"umpire","i":1,"x":82,"d":"07-17","text":"[T71] lost 1–0 on July 17 and asked for the game to be replayed. The league said no. They have asked again every spring."},
+ {"y":2025,"r":"Ohio rivalry","p":"40-418","k":"prank","i":18,"x":418,"d":"05-28","text":"The organist at Collision Bend Park played [s418] song by mistake on May 28. He was asked whether it was a mistake and said it was a good song."},
+ {"y":2025,"r":"Aegean rivalry","p":"58-420","k":"back","i":1,"x":58,"d":"05-27","text":"Travelling supporters were let back in on May 27. [G58] had printed tickets for all the games they had missed, and threw them in the air at once."},
+ {"y":2025,"r":"Auld Enemy","p":"62-422","k":"back","i":0,"x":62,"d":"04-28","text":"The ban on travelling supporters ended. Several hundred of [g62] went to the April 28 game and were walked to their seats by police. Nothing happened, which the papers reported at length."},
+ {"y":2025,"t":696,"c":"ghosts","n":1,"i":1,"from":2024,"text":"[T696] produced several of the missing staff for the inquiry. They were all the same man."}
 ]
 }

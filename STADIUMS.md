@@ -8,7 +8,7 @@ Enter each change in OOTP (the autopilot does it from `autopilot/offseason.json`
 
 Club legends go with the club: each park holds the club's Hall of Fame gallery and statues (`hof.js`), which move to a new park when it opens; `autopilot/offseason.json` lists them as `legends` on each new park. When naming a future park or part of one, a club legend already in its hall is a good name.
 
-Club kinds: 68 lifers, 110 traditional, 56 movers.
+Club kinds: 70 lifers, 110 traditional, 56 movers.
 
 | Season | Club | Change | Park | Capacity | Notes |
 |---|---|---|---|---|---|
@@ -1405,3 +1405,5 @@ Club kinds: 68 lifers, 110 traditional, 56 movers.
 | 2019 | Port Moresby Raggianas | New ballpark | Fairfax Harbour Ground | 27,000 | the park the club joined the league with |
 | 2022 | Quebec City Voltigeurs | New ballpark | Stade de la Pointe-aux-Lièvres | 34,000 | the park the club joined the league with |
 | 2022 | Yangon Pagodas | New ballpark | Kandawgyi Ground | 33,000 | the park the club joined the league with |
+| 2025 | Kingston Doctorbirds | New ballpark | Cross Roads Ground | 33,000 | the park the club joined the league with |
+| 2025 | Tunis Carthaginians | New ballpark | Stade du Lac | 34,000 | the park the club joined the league with |
