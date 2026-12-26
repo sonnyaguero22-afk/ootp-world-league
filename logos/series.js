@@ -1376,6 +1376,121 @@ module.exports = ({ SANS }) => {
           + p(BRIM, 'url(#ws36r)', 10, K) + ln('M92,82 Q250,32 408,82', RL, 7) + word(250, 6, 104, 'WORLD', 290))
         + `<rect data-edge="" x="-40" y="-226" width="580" height="850" fill="none"/>`; } };
 
+  // 2037: the gumball machine (ws_2037.png)
+  out['ws_2037.png'] = { colors: ['#C8102E', '#0E5A3C', '#14213D', '#F0D48A'],
+    about: 'The 2037 logo takes pennies. It is a gumball machine with a lid in the red of the Americas, a stand in the green of the World and the year on the slot. Gum has been sold by machine since 1888, when Thomas Adams put his on the train platforms of New York, and the round kind came along in about 1907. It has been in the ballpark nearly as long. In 1975 the big leagues held a championship for blowing bubbles, and the final was shown on television before the third game of the World Series. Kurt Bevacqua of Milwaukee won it with one 18 and a quarter inches across, measured with calipers. One of the balls in the globe is not gum, and that is the one both clubs are after. No club appears on it.',
+    svg: () => {
+      const n1 = v => (+v).toFixed(1);
+      const range = (n, g) => Array.from({ length: n }, (_, i) => g(i)).join('');
+      const p = (d, fill, w = 0, stroke = 'none', extra = '') => `<path d="${d}" fill="${fill}" stroke="${stroke}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"${extra}/>`;
+      const ln = (d, c, w, extra = '') => p(d, 'none', w, c, extra);
+      const dot = (x, y, r, fill, w = 0, stroke = 'none', extra = '') => `<circle cx="${n1(x)}" cy="${n1(y)}" r="${n1(r)}" fill="${fill}" stroke="${stroke}" stroke-width="${w}"${extra}/>`;
+      const clip = (id, d, inner) => `<clipPath id="${id}"><path d="${d}"/></clipPath><g clip-path="url(#${id})">${inner}</g>`;
+      const lin = (id, stops, dir = 'x1="0" y1="0" x2="0" y2="1"') => `<linearGradient id="${id}" ${dir}>${stops.map(([o, c]) => `<stop offset="${o}" stop-color="${c}"/>`).join('')}</linearGradient>`;
+      const rg = (id, stops) => `<radialGradient id="${id}" cx=".36" cy=".3" r=".78">${stops.map(([o, c]) => `<stop offset="${o}" stop-color="${c}"/>`).join('')}</radialGradient>`;
+      const halo = (c, w) => ` stroke="${c}" stroke-width="${w}" paint-order="stroke" stroke-linejoin="round"`;
+      const W = '#FFFFFF', K = '#0A1226', N = '#14213D', NL = '#3B5088', R = '#C8102E', RL = '#F2596B', RD = '#7E0820', G = '#0E5A3C', GL = '#3BAA78', GD = '#06301F', Y = '#F0D48A', YL = '#FFE9A8', YH = '#FFF9E2', YD = '#B98A2C', C = '#FFFBEF', FN = "'Bauhaus 93'";
+      const LID = 'M136,-46 C140,-104 190,-126 250,-126 C310,-126 360,-104 364,-46 Z', KNOB = [250, -138, 24];
+      const RING = 'M112,-50 H388 C396,-50 400,-44 400,-36 V-20 C400,-12 396,-8 388,-8 H112 C104,-8 100,-12 100,-20 V-36 C100,-44 104,-50 112,-50 Z';
+      const NECK = 'M126,318 H374 C382,318 388,324 388,332 V348 H112 V332 C112,324 118,318 126,318 Z';
+      const BODY = 'M112,346 H388 C394,420 412,480 440,536 H60 C88,480 106,420 112,346 Z', FOOT = 'M40,530 H460 C474,530 482,540 484,552 L488,580 C488,590 482,596 472,596 H28 C18,596 12,590 12,580 L16,552 C18,540 26,530 40,530 Z';
+      const cx = 250, cy = 154, r = 196;
+      const all = (c, w) => dot(cx, cy, r, c, w, c) + dot(...KNOB, c, w, c) + [LID, RING, NECK, BODY, FOOT].map(d => p(d, c, w, c)).join('');
+      // the gumballs, packed in rows, back rows first
+      const pick = 'rygncrgyrcgnryrgcyngrcygrnyrgcrygnrcgyrgncyrgyrcgrnygcryrgycnrgyrcngyrcg', col = { r: 'ws37r', g: 'ws37g', y: 'ws37y', c: 'ws37c', n: 'ws37n' };
+      let k = 0, balls = '';
+      for (let row = 0; row < 7; row++) for (let i = 0; i < 9; i++) { const x = 250 + (i - 4) * 50 + (row % 2) * 25, y = 26 + row * 47 + ((i * 7 + row * 3) % 5) * 2 - 4; const ch = pick[k++ % pick.length]; if (Math.hypot(x - cx, y - cy) > r + 26) continue; const bb = row === 4 && i === 4;
+        balls += dot(x, y, 28, `url(#${bb ? 'ws37c' : col[ch]})`, 6, K) + (bb ? '' : ln(`M${n1(x - 15)},${n1(y - 6)} Q${n1(x - 12)},${n1(y - 17)} ${n1(x - 2)},${n1(y - 18)}`, W, 5, ' opacity=".75"')) + (bb ? ln(`M${x - 15},${y - 22} Q${x + 1},${y} ${x - 15},${y + 22} M${x + 15},${y - 22} Q${x - 1},${y} ${x + 15},${y + 22}`, R, 3.5) + ln(range(4, q => `M${x - 15 + (q === 0 || q === 3 ? 0 : 3)},${y - 14 + q * 9} l7,-3 M${x + 15 - (q === 0 || q === 3 ? 0 : 3)},${y - 14 + q * 9} l-7,-3 `), R, 2.5) : ''); }
+      const GLB = `M${cx - r},${cy} A${r},${r} 0 1 1 ${cx + r},${cy} A${r},${r} 0 1 1 ${cx - r},${cy} Z`;
+      const arc = (id, z, t, w, sw) => { const q = (f, e = '', dy = 0) => `<g transform="translate(0 ${dy})"><text font-family="${FN}" font-size="${z}" fill="${f}" text-anchor="middle"${e}><textPath href="#${id}" startOffset="50%" textLength="${w}" lengthAdjust="spacingAndGlyphs">${t}</textPath></text></g>`; return q(K, halo(K, sw), 6) + q(K, halo(K, sw)) + q('url(#ws37w)', halo(C, 5)); };
+      const yr = (f, e = '') => `<text x="250" y="516" font-family="${FN}" font-size="60" fill="${f}" text-anchor="middle" textLength="130" lengthAdjust="spacingAndGlyphs"${e}>2037</text>`;
+      return `<defs>${rg('ws37r', [[0, RL], [.5, R], [1, RD]])}${rg('ws37g', [[0, '#5CC795'], [.5, '#17794F'], [1, GD]])}${rg('ws37y', [[0, YH], [.5, Y], [1, YD]])}${rg('ws37c', [[0, W], [.6, C], [1, '#CDBF9C']])}${rg('ws37n', [[0, '#7F95CF'], [.5, '#2C4176'], [1, K]])}${lin('ws37a', [[0, RL], [.45, R], [1, RD]])}${lin('ws37b', [[0, GD], [.25, GL], [.5, G], [1, GD]], 'x1="0" y1="0" x2="1" y2="0"')}${lin('ws37d', [[0, YD], [.25, YH], [.6, Y], [1, YD]], 'x1="0" y1="0" x2="1" y2="0"')}${lin('ws37w', [[0, W], [1, YH]])}${lin('ws37e', [[0, '#3E5B96'], [1, N]])}<path id="ws37p" d="M56,208 Q250,150 444,208"/><path id="ws37q" d="M92,434 Q250,454 408,434"/></defs>`
+        + [[K, 50], [W, 34], [K, 14]].map(([c, w]) => all(c, w)).join('')
+        + dot(...KNOB, 'url(#ws37d)', 9, K)
+        + dot(cx, cy, r, 'url(#ws37e)', 11, K) + clip('ws37k', GLB, balls + dot(cx, cy, r - 6, 'none', 12, '#BFD6F2', ' opacity=".5"')) + dot(cx, cy, r, 'none', 11, K)
+        + ln('M84,96 C92,66 108,40 130,20', W, 13, ' opacity=".9"') + ln('M77,134 v4', W, 13, ' opacity=".9"') 
+        + p(LID, 'url(#ws37a)', 10, K) + ln('M160,-66 C166,-88 186,-102 214,-108', '#FFB3BC', 9)
+        + p(RING, 'url(#ws37a)', 10, K) + ln('M120,-36 H380', RL, 7)
+        + p(BODY, 'url(#ws37b)', 11, K) + p(NECK, 'url(#ws37a)', 10, K) + ln('M130,331 H370', RL, 6)
+        + p(FOOT, 'url(#ws37b)', 10, K) + ln('M36,550 H464', GL, 6)
+        + p('M178,464 H322 C330,464 334,468 334,476 V522 C334,530 330,534 322,534 H178 C170,534 166,530 166,522 V476 C166,468 170,464 178,464 Z', 'url(#ws37d)', 9, K) + yr(N, halo(YH, 5))
+        + arc('ws37p', 132, 'WORLD', 372, 32) + arc('ws37q', 104, 'SERIES', 304, 26)
+        + `<rect data-edge="" x="12" y="-182" width="476" height="798" fill="none"/>`; } };
+
+  // 2038: the broom (ws_2038.png)
+  out['ws_2038.png'] = { colors: ['#E9BE62', '#C8102E', '#0E5A3C', '#14213D'],
+    about: 'The 2038 logo is a broom, and one of the two clubs would rather not see it. Winning a series without losing a game is a sweep, and people bring brooms to the ballpark to watch the last of it being done. This one is bound with cord in the red of the Americas and the green of the World, so that either side can pick it up, and the year is on the band. It does not come out often. The Boston Braves of 1914 were the first to win the big leagues\' World Series in four straight, against a Philadelphia club that everybody expected to beat them. There were 19 sweeps like that through 2012, and then years without any. No club appears on it.',
+    svg: () => {
+      const n1 = v => (+v).toFixed(1);
+      const range = (n, g) => Array.from({ length: n }, (_, i) => g(i)).join('');
+      const p = (d, fill, w = 0, stroke = 'none', extra = '') => `<path d="${d}" fill="${fill}" stroke="${stroke}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"${extra}/>`;
+      const ln = (d, c, w, extra = '') => p(d, 'none', w, c, extra);
+      const g = (t, ...s) => `<g transform="${t}">${s.join('')}</g>`;
+      const clip = (id, d, inner) => `<clipPath id="${id}"><path d="${d}"/></clipPath><g clip-path="url(#${id})">${inner}</g>`;
+      const lin = (id, stops, dir = 'x1="0" y1="0" x2="0" y2="1"') => `<linearGradient id="${id}" ${dir}>${stops.map(([o, c]) => `<stop offset="${o}" stop-color="${c}"/>`).join('')}</linearGradient>`;
+      const halo = (c, w) => ` stroke="${c}" stroke-width="${w}" paint-order="stroke" stroke-linejoin="round"`;
+      const W = '#FFFFFF', K = '#0A1226', N = '#14213D', NL = '#3B5088', R = '#C8102E', RL = '#F2596B', RD = '#7E0820', G = '#0E5A3C', GL = '#3BAA78', GD = '#06301F', S = '#E9BE62', SL = '#FFE7A3', SD = '#B67C2A', SX = '#7E4F18', C = '#FFFBEF', FN = 'Forte';
+      // the straw: two edges and the tips between them; t runs across, from the left edge to the right
+      const at = (t, u) => { const a = [168 - 8 * u - 172 * Math.pow(u, 1.15), 10 + 340 * u], b = [332 + 8 * u + 128 * Math.pow(u, .95), 10 + 320 * u], q = 24 * Math.sin(Math.PI * t) * u; return [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t + q]; };
+      const J = [0, 22, 4, 28, 10, 34, 8, 24, 0, 30, 12, 36, 6, 26, 14, 32, 4, 28, 8, 34, 10, 22, 2, 26, 0], tips = J.map((j, i) => { const [x, y] = at(i / 24, 1); return `${n1(x - j * .5)},${n1(y + j)}`; });
+      const side = t => Array.from({ length: 13 }, (_, i) => at(t, i / 12).map(n1).join(','));
+      const STRAW = 'M' + side(0).join(' L') + ' L' + tips.join(' L') + ' L' + side(1).reverse().join(' L') + ' Z';
+      const BIND = 'M172,-62 C174,-86 206,-96 250,-96 C294,-96 326,-86 328,-62 L338,22 C300,36 200,36 162,22 Z';
+      const POLE = 'M232,-90 V-196 C232,-220 268,-220 268,-196 V-90 Z';
+      const HOOK = 'M250,-210 C226,-256 274,-256 250,-210';
+      const T = 'rotate(14 250 120)';
+      const all = (c, w) => g(T, [STRAW, BIND, POLE].map(d => p(d, c, w, c)).join('') + ln(HOOK, c, 6 + w));
+      const stalks = range(47, i => { const t = (i + .5) / 47, q = Array.from({ length: 9 }, (_, j) => at(t, j / 8 * 1.1).map(n1).join(',')); return ln('M' + q.join(' L'), [SL, SD, '#F6D27E', SX][(i * 7) % 4], [5, 4, 6, 3][(i * 5) % 4], ' opacity=".85"'); });
+      const band = (u0, c, d) => { const q = Array.from({ length: 15 }, (_, i) => at(i / 14, u0)); const m = 'M' + q.map(v => v.map(n1).join(',')).join(' L'); return ln(m, K, 21) + ln(m, c, 11) + ln(m, d, 11, ' stroke-dasharray="3 13"'); };
+      const word = (id, z, t, w, f, d) => { const q = (c, e = '', dy = 0) => g(`translate(0 ${dy})`, `<text font-family="${FN}" font-size="${z}" fill="${c}" text-anchor="middle"${e}><textPath href="#${id}" startOffset="50%" textLength="${w}" lengthAdjust="spacingAndGlyphs">${t}</textPath></text>`); return q(K, halo(K, 38), 5) + q(K, halo(K, 36)) + q(C, halo(C, 22)) + q(d, halo(d, 5), 4) + q(f, halo(f, 3)); };
+      const yr = (c, e = '') => `<text x="250" y="-8" font-family="${FN}" font-size="62" fill="${c}" text-anchor="middle" textLength="118" lengthAdjust="spacingAndGlyphs"${e}>2038</text>`;
+      return `<defs>${lin('ws38s', [[0, S], [.5, '#F4CE7A'], [1, SD]])}${lin('ws38r', [[0, RL], [.45, R], [1, '#A00C24']])}${lin('ws38g', [[0, '#2F9C6B'], [.5, '#12704A'], [1, G]])}${lin('ws38p', [[0, RD], [.3, RL], [.55, R], [1, RD]], 'x1="0" y1="0" x2="1" y2="0"')}${lin('ws38n', [[0, NL], [.5, N], [1, K]])}<path id="ws38a" d="M30,206 Q250,236 456,196"/><path id="ws38b" d="M-16,322 Q232,356 470,308"/></defs>`
+        + [[K, 50], [W, 34], [K, 14]].map(([c, w]) => all(c, w)).join('')
+        + g(T, ln(HOOK, K, 17) + ln(HOOK, C, 6), p(POLE, 'url(#ws38p)', 10, K), ln('M232,-124 H268 M232,-178 H268', K, 6),
+          p(STRAW, 'url(#ws38s)', 10, K), clip('ws38c', STRAW, stalks + p('M330,0 L480,330 V400 H380 C400,260 370,120 300,0 Z', SX, 0, 'none', ' opacity=".3"')), p(STRAW, 'none', 10, K),
+          band(.14, R, RL), band(.24, G, GL),
+          p(BIND, 'url(#ws38n)', 10, K), ln('M178,-68 C200,-80 300,-80 322,-68', RL, 8), ln('M168,14 C210,26 290,26 332,14', GL, 8), yr(K, halo(K, 10)), yr('#F0D48A'),
+          word('ws38a', 150, 'World', 318, 'url(#ws38r)', RD), word('ws38b', 150, 'Series', 384, 'url(#ws38g)', GD))
+        + `<rect data-edge="" x="-138" y="-254" width="640" height="736" fill="none"/>`; } };
+
+  // 2039: the bass drum (ws_2039.png)
+  out['ws_2039.png'] = { colors: ['#FFFBEF', '#C8102E', '#0E5A3C', '#F0D48A'],
+    about: 'The 2039 logo can be heard from the other side of the ballpark. It is a bass drum, with half the hoop in the red of the Americas and half in the green of the World, a beater for each and the year in the middle of the skin. The best-known one in baseball was bought at a garage sale for 25 dollars. John Adams carried it into the bleachers in Cleveland on August 24, 1973, after asking the club, who said it was all right as long as he did not annoy anybody. He sat at the back and drummed for his team for more than 3,000 games. When he started, that club had not won a World Series since 1948, and nobody could say afterward that it was for want of noise. No club appears on it.',
+    svg: () => {
+      const n1 = v => (+v).toFixed(1);
+      const range = (n, g) => Array.from({ length: n }, (_, i) => g(i)).join('');
+      const p = (d, fill, w = 0, stroke = 'none', extra = '') => `<path d="${d}" fill="${fill}" stroke="${stroke}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"${extra}/>`;
+      const ln = (d, c, w, extra = '') => p(d, 'none', w, c, extra);
+      const dot = (x, y, r, fill, w = 0, stroke = 'none', extra = '') => `<circle cx="${n1(x)}" cy="${n1(y)}" r="${n1(r)}" fill="${fill}" stroke="${stroke}" stroke-width="${w}"${extra}/>`;
+      const g = (t, ...s) => `<g transform="${t}">${s.join('')}</g>`;
+      const lin = (id, stops, dir = 'x1="0" y1="0" x2="0" y2="1"') => `<linearGradient id="${id}" ${dir}>${stops.map(([o, c]) => `<stop offset="${o}" stop-color="${c}"/>`).join('')}</linearGradient>`;
+      const halo = (c, w) => ` stroke="${c}" stroke-width="${w}" paint-order="stroke" stroke-linejoin="round"`;
+      const W = '#FFFFFF', K = '#0A1226', N = '#14213D', NL = '#3B5088', R = '#C8102E', RL = '#F2596B', RD = '#7E0820', G = '#0E5A3C', GL = '#3BAA78', GD = '#06301F', Y = '#F0D48A', YL = '#FFE9A8', YH = '#FFF9E2', YD = '#B98A2C', C = '#FFFBEF', CD = '#DCCBA0', T = '#C98B4A', TL = '#F0C084', TD = '#8A5522', FN = 'Wide Latin', F2 = 'Bodoni MT Black';
+      const cx = 226, cy = 250, r = 214, DX = 92, DY = -30, PH = Math.atan2(DY, DX) * 180 / Math.PI, pol = (a, q) => [cx + q * Math.cos(a * Math.PI / 180), cy + q * Math.sin(a * Math.PI / 180)].map(n1).join(',');
+      const half = (q, w, c, s) => ln(`M${cx},${cy - q} A${q},${q} 0 0 ${s} ${cx},${cy + q}`, c, w, ' style="stroke-linecap:butt"');
+      const BT = [[-42, 1], [42, -1]];
+      const beat = (c, w, f) => BT.map(([a], i) => g(`translate(270 236) rotate(${a})`, f(i, c, w))).join('');
+      const FELT = 'M-44,-330 C-48,-372 -26,-392 0,-392 C26,-392 48,-372 44,-330 C40,-304 22,-294 0,-294 C-22,-294 -40,-304 -44,-330 Z';
+      const bs = (i, c, w) => ln('M0,-300 V318', c, 16 + w) + p(FELT, c, w, c) + dot(0, 322, 15, c, w, c);
+      const bf = i => ln('M0,-300 V318', K, 30) + ln('M0,-300 V318', T, 14) + ln('M-3,-300 V314', TL, 5) + dot(0, 322, 15, 'url(#ws39y)', 9, K) + p(FELT, 'url(#ws39f)', 10, K) + ln('M-24,-362 q8,-12 20,-13 M10,-340 q12,2 16,-10 M-16,-326 q8,8 18,4', '#C2B28A', 5) + p('M-15,-302 H15 L12,-268 H-12 Z', i ? 'url(#ws39g)' : 'url(#ws39r)', 8, K);
+      const sh = (a, q, u) => [cx + DX * u + q * Math.cos(a * Math.PI / 180), cy + DY * u + q * Math.sin(a * Math.PI / 180)].map(n1).join(',');
+      const SHELL = `M${sh(PH - 90, r, 0)} L${sh(PH - 90, r, 1)} A${r},${r} 0 0 1 ${sh(PH + 90, r, 1)} L${sh(PH + 90, r, 0)} Z`;
+      const HOOP = u => `M${sh(PH - 74, r - 2, u)} A${r - 2},${r - 2} 0 0 1 ${sh(PH + 74, r - 2, u)}`;
+      const RA = Array.from({ length: 10 }, (_, i) => PH - 74 + i * 148 / 9), ROPE = 'M' + RA.flatMap((a, i) => [sh(a, r, .1), ...(i < 9 ? [sh((a + RA[i + 1]) / 2, r, .84)] : [])]).join(' L');
+      const all = (c, w) => beat(c, w, bs) + dot(cx, cy, r, c, w, c) + p(SHELL, c, w, c);
+      const arc = (id, z, t, w) => { const q = (f, e = '', dy = 0) => g(`translate(0 ${dy})`, `<text font-family="${FN}" font-size="${z}" fill="${f}" text-anchor="middle"${e}><textPath href="#${id}" startOffset="50%" textLength="${w}" lengthAdjust="spacingAndGlyphs">${t}</textPath></text>`); return [id === 'ws39a' ? RD : GD, id === 'ws39a' ? 'url(#ws39r)' : 'url(#ws39h)'].map((c, i) => i ? q(c) : q(K, halo(K, 9), 3) + q(K, halo(K, 7))).join(''); };
+      const yr = (f, e = '', dy = 0) => `<text x="226" y="${286 + dy}" font-family="${F2}" font-size="104" fill="${f}" text-anchor="middle" textLength="216" lengthAdjust="spacingAndGlyphs"${e}>2039</text>`;
+      const orn = s => g(`translate(250 250) scale(${s} 1)`, p('M136,0 L152,-14 L168,0 L152,14 Z', 'url(#ws39y)', 5, K));
+      return `<defs>${lin('ws39r', [[0, RL], [.45, R], [1, RD]])}${lin('ws39g', [[0, GL], [.45, G], [1, GD]])}${lin('ws39h', [[0, GL], [.5, '#17794F'], [1, G]])}${lin('ws39y', [[0, YH], [.45, Y], [1, YD]])}${lin('ws39n', [[0, NL], [.5, N], [1, K]])}<radialGradient id="ws39f" cx=".38" cy=".3" r=".8"><stop offset="0" stop-color="${W}"/><stop offset=".6" stop-color="${C}"/><stop offset="1" stop-color="${CD}"/></radialGradient><path id="ws39a" d="M${cx - 118},${cy} A118,118 0 0 1 ${cx + 118},${cy}"/><path id="ws39b" d="M${cx - 164},${cy} A164,164 0 0 0 ${cx + 164},${cy}"/></defs>`
+        + [[K, 50], [W, 34], [K, 14]].map(([c, w]) => all(c, w)).join('')
+        + beat(0, 0, bf)
+        + p(SHELL, 'url(#ws39n)', 12, K) + ln(HOOP(.93), K, 30) + ln(HOOP(.93), 'url(#ws39g)', 17) + ln(HOOP(.9), GL, 4) + ln(ROPE, K, 15) + ln(ROPE, C, 7) + p(SHELL, 'none', 12, K)
+        + dot(cx, cy, r, 'url(#ws39f)', 12, K)
+        + half(r - 13, 26, R, 0) + half(r - 13, 26, G, 1) + half(r - 8, 6, RL, 0) + half(r - 8, 6, GL, 1) + half(r - 22, 6, RD, 0) + half(r - 22, 6, GD, 1) + dot(cx, cy, r, 'none', 12, K) + dot(cx, cy, r - 28, 'none', 8, K)
+        + arc('ws39a', 62, 'WORLD', 304) + arc('ws39b', 62, 'SERIES', 366)
+        + yr(K, halo(K, 14), 5) + yr(K, halo(K, 12)) + yr('url(#ws39y)')
+        + `<rect data-edge="" x="-44" y="-102" width="630" height="644" fill="none"/>`; } };
+
   return out;
 };
 Object.assign(module.exports, { KEEP, wsFile });
