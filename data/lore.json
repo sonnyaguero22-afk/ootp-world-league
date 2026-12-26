@@ -1785,5 +1785,21 @@
  {"y":2022,"t":513,"c":"ice","n":1,"i":0,"from":2021,"text":"[T513] told the league the baseballs were there to keep them fresh."},
  {"y":2022,"t":548,"c":"build","n":0,"i":0,"from":2022,"text":"[T548] gave the contract for a new press box at Stade de Soumbédioune to a builder who turned out to be a director's brother-in-law."},
  {"y":2022,"v":2024,"text":"An auditor went through Chennai's accounts and found a payment marked \"miscellaneous, urgent\". Nobody could remember what had been so urgent."}
+],
+"2023": [
+ {"y":2023,"r":"Beltway rivalry","p":"1-45","k":"sneak","i":1,"x":45,"d":"07-20","text":"Travelling supporters were still barred, so thirty of [g45] took jobs as peanut vendors at Florida Avenue Park for July 20. They sold nothing and sang all afternoon."},
+ {"y":2023,"r":"Florida rivalry","p":"32-35","k":"back","i":0,"x":35,"d":"07-25","text":"The ban on travelling supporters ended. Several hundred of [g35] went to the July 25 game and were walked to their seats by police. Nothing happened, which the papers reported at length."},
+ {"y":2023,"r":"Clásico Nacional","p":"27-44","k":"ban","i":1,"x":44,"len":2,"text":"After the fighting of April 7, [y2022], both clubs stopped selling tickets to anyone with an address in the other's city. It was to last two seasons."},
+ {"y":2023,"r":"Clásico del Caribe","p":"7-19","k":"dinner","i":0,"x":7,"d":"05-09","text":"The two boards sat down to dinner together again before the May 9 game, 30 years after they stopped. Everyone was very polite about the soup."},
+ {"y":2023,"r":"Clásico venezolano","p":"16-46","k":"prank","i":10,"x":46,"d":"09-28","text":"A cake was delivered to [s16] clubhouse on September 28, iced with a list of the seasons they would rather forget. [T16] won 8–0."},
+ {"y":2023,"r":"Superclásico de las Américas","p":"6-25","k":"prank","i":16,"x":25,"d":"06-29","text":"[S6] lucky hat was sent out for cleaning before the June 29 game. It came back two sizes smaller. [T25] won 3–2."},
+ {"y":2023,"r":"Korean rivalry","p":"69-90","k":"umpire","i":2,"x":90,"d":"08-27","text":"[T69] lost 3–2 on August 27, and their supporters held a funeral for the strike zone, with a small coffin."},
+ {"y":2023,"r":"Emirates derby","p":"71-82","k":"back","i":1,"x":82,"d":"05-09","text":"Travelling supporters were let back in on May 9. [G82] had printed tickets for all the games they had missed, and threw them in the air at once."},
+ {"y":2023,"r":"Aegean rivalry","p":"58-420","k":"sneak","i":2,"x":420,"d":"06-28","text":"Still barred from Athens Stadium, [g420] rented every window of the building across the street for the June 28 game and sang from there. [T58] won 7–4."},
+ {"y":2023,"r":"Auld Enemy","p":"62-422","k":"ban","i":1,"x":62,"len":2,"text":"After the fighting of June 15, [y2022], both clubs stopped selling tickets to anyone with an address in the other's city. It was to last two seasons."},
+ {"y":2023,"r":"China coast rivalry","p":"74-421","k":"steal","i":3,"x":74,"d":"05-13","text":"[G421] counted their things after the May 13 game and came up one short. [G74] had the red sail."},
+ {"y":2023,"r":"Volcano rivalry","p":"44-513","k":"mock","i":2,"x":44,"d":"09-02","text":"[G44] came to the September 2 game dressed as judges, on account of the icebox affair of [y2021], and passed sentence on [t513] every inning."},
+ {"y":2023,"t":513,"c":"ice","n":2,"i":1,"from":2021,"text":"[T513] were fined, and the icebox was sold at auction to a supporter of another club."},
+ {"y":2023,"t":548,"c":"build","n":1,"i":0,"from":2022,"text":"The league asked [t548] for the other bids on the press box. There had not been any."}
 ]
 }
