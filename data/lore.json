@@ -1982,5 +1982,19 @@
  {"y":2034,"r":"Auld Enemy","p":"62-422","k":"prank","i":4,"x":422,"d":"08-10","text":"For two innings on August 10 the scoreboard at Royal Victoria Ground spelled the visitors' name wrong. The operator said it was an accident, both times."},
  {"y":2034,"r":"Volcano rivalry","p":"44-513","k":"sneak","i":0,"x":44,"d":"05-09","text":"Travelling supporters were still barred. On May 9 about forty of [g44] got into Estadio Atoyac as a wedding party, bride included, and took their coats off in the fourth."},
  {"y":2034,"t":560,"c":"gamble","n":1,"i":0,"from":2033,"text":"The inquiry into [t560] heard eleven witnesses. Two changed their stories on the stairs. The result stood."}
+],
+"2035": [
+ {"y":2035,"r":"Cascadia rivalry","p":"4-12","k":"umpire","i":4,"x":4,"d":"06-14","text":"After [t12] won 8–7 on June 14, [t4] asked for a different umpire next time. [T12] asked for the same one."},
+ {"y":2035,"r":"Clásico Nacional","p":"27-44","k":"ban","i":1,"x":44,"len":2,"text":"After the fighting of April 1, [y2034], both clubs stopped selling tickets to anyone with an address in the other's city. It was to last two seasons."},
+ {"y":2035,"r":"O Clássico","p":"68-76","k":"back","i":1,"x":76,"d":"05-25","text":"Travelling supporters were let back in on May 25. [G76] had printed tickets for all the games they had missed, and threw them in the air at once."},
+ {"y":2035,"r":"Habsburg rivalry","p":"80-96","k":"rout","i":0,"x":80,"d":"09-30","text":"[T80] won 13–1 on September 30. By morning the score was painted on a wall in Vienna. It has been painted over many times and always comes back."},
+ {"y":2035,"r":"Punic rivalry","p":"86-1035","k":"board","i":2,"x":1035,"text":"[T1035] accused [t86] of tapping up a prospect. [T86] denied everything, and signed a different one of theirs."},
+ {"y":2035,"r":"Kantō–Kansai rivalry","p":"70-94","k":"umpire","i":0,"x":70,"d":"09-05","text":"One call decided the September 5 game. [T70], beaten 1–0, printed a nine-page dossier on the umpire's eyesight and mailed it to every club."},
+ {"y":2035,"r":"Ohio rivalry","p":"40-418","k":"dinner","i":0,"x":418,"d":"04-09","text":"The two boards sat down to dinner together again before the April 9 game, 27 years after they stopped. Everyone was very polite about the soup."},
+ {"y":2035,"r":"Clássico Rio–São Paulo","p":"25-419","k":"clash","i":5,"x":25,"d":"09-22","text":"The September 22 game started with one stand empty: both sets of supporters were still outside, fighting over who went in first. 55 people were hurt."},
+ {"y":2035,"r":"Auld Enemy","p":"62-422","k":"back","i":0,"x":62,"d":"06-20","text":"The ban on travelling supporters ended. Several hundred of [g62] went to the June 20 game and were walked to their seats by police. Nothing happened, which the papers reported at length."},
+ {"y":2035,"r":"Volcano rivalry","p":"44-513","k":"sneak","i":2,"x":513,"d":"04-25","text":"Still barred from Estadio Buenavista, [g513] rented every window of the building across the street for the April 25 game and sang from there. [T44] won 7–5."},
+ {"y":2035,"t":560,"c":"gamble","n":2,"i":0,"from":2033,"text":"The gamblers were banned from every ballpark in the league. [T560] were cleared, and nobody in the other stands has ever let them forget it."},
+ {"y":2035,"v":2040,"text":"A list of dinners given for delegates by Perth's committee reached the newspapers. One delegate had eaten in three cities on one night."}
 ]
 }
