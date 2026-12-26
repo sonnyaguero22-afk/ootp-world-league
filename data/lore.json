@@ -1935,5 +1935,24 @@
  {"y":2031,"t":521,"c":"crowd","n":2,"i":0,"from":2029,"text":"[T521] were fined: they had been paying the visitors' share on one figure and borrowing from the bank on another."},
  {"y":2031,"t":40,"c":"trip","n":1,"i":0,"from":2030,"text":"The report from [s40] scouting trip praised a left-hander with a live arm. He was the barman at the hotel."},
  {"y":2031,"t":1010,"c":"tickets","n":0,"i":0,"from":2031,"text":"Half the seats for [s1010] postseason games were gone before the ticket office opened."}
+],
+"2032": [
+ {"y":2032,"r":"Lake Erie rivalry","p":"10-40","k":"show","i":2,"x":40,"text":"[G10] offered a reward for the chrome tiger. [G40] sent back a picture of it and a bill for storage."},
+ {"y":2032,"r":"Lone Star rivalry","p":"15-38","k":"board","i":1,"x":15,"d":"08-24","text":"[T15] told the league that [t38] had flooded the infield before the August 24 game. [T38] said it had rained. It had not."},
+ {"y":2032,"r":"I-35 rivalry","p":"2-42","k":"steal","i":6,"x":2,"text":"The mission bell was on its way to be repaired when two very helpful men took it off the cart. [G2] say it was in a terrible state."},
+ {"y":2032,"r":"Clásico venezolano","p":"16-46","k":"rout","i":2,"x":46,"d":"04-25","text":"[T46] won 13–3 on April 25. The losing supporters left in the sixth and braced for their tires. They found only a card on each car, with the score."},
+ {"y":2032,"r":"O Clássico","p":"68-76","k":"umpire","i":0,"x":68,"d":"08-09","text":"One call decided the August 9 game. [T76], beaten 5–4, printed a nine-page dossier on the umpire's eyesight and mailed it to every club."},
+ {"y":2032,"r":"Habsburg rivalry","p":"80-96","k":"broken","i":4,"x":80,"d":"06-22","text":"A drum went missing during the June 22 game, and the truce went with it, seven years old."},
+ {"y":2032,"r":"Punic rivalry","p":"86-1035","k":"prank","i":4,"x":86,"d":"08-30","text":"For two innings on August 30 the scoreboard at Stadio della Rondinella spelled the visitors' name wrong. The operator said it was an accident, both times."},
+ {"y":2032,"r":"South African rivalry","p":"66-99","k":"show","i":4,"x":99,"d":"08-17","text":"A ransom note for the miner's lamp reached [t99] before the August 17 game. It asked for an apology in writing."},
+ {"y":2032,"r":"Trans-Tasman rivalry","p":"73-83","k":"dinner","i":3,"x":73,"text":"A new board at [t73] rang [t83] to make peace, 52 years on. It took three calls: the first two were taken for a joke."},
+ {"y":2032,"r":"East River rivalry","p":"8-417","k":"years","i":1,"x":8,"d":"05-18","text":"The Bridge Closing was 125 years old on May 18. [G8] acted it out in the stand, with the parts they prefer."},
+ {"y":2032,"r":"Ohio rivalry","p":"40-418","k":"prank","i":21,"x":418,"d":"06-21","text":"On the morning of the June 21 game all the road signs to Collision Bend Park pointed to the zoo. [T418] won 8–0 in front of a late crowd."},
+ {"y":2032,"r":"Aegean rivalry","p":"58-420","k":"rout","i":4,"x":58,"d":"06-15","text":"After the 14–3 of June 15, [t420] held a day of quiet reflection. [T58] sent a band."},
+ {"y":2032,"r":"Auld Enemy","p":"62-422","k":"ban","i":1,"x":62,"len":3,"text":"After the fighting of March 29, [y2031], both clubs stopped selling tickets to anyone with an address in the other's city. It was to last three seasons."},
+ {"y":2032,"r":"Volcano rivalry","p":"44-513","k":"clash","i":1,"x":44,"d":"09-10","text":"The two sets of supporters met outside the station nearest Estadio Buenavista on September 10. 11 people were hurt, and the trains ran late until evening."},
+ {"y":2032,"t":40,"c":"trip","n":2,"i":0,"from":2030,"text":"[S40] director paid the money back and kept his seat on the board."},
+ {"y":2032,"t":1010,"c":"tickets","n":1,"i":1,"from":2031,"text":"The touts told the inquiry they had bought from somebody at [t1010] \"with a key and a nice coat\"."},
+ {"y":2032,"v":2032,"text":"The Classic opened in Liverpool with Barcelona's committee in the stand. It had asked to sit near the exit. South Korea won it, and left the other two to their argument."}
 ]
 }
