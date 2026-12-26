@@ -1954,5 +1954,18 @@
  {"y":2032,"t":40,"c":"trip","n":2,"i":0,"from":2030,"text":"[S40] director paid the money back and kept his seat on the board."},
  {"y":2032,"t":1010,"c":"tickets","n":1,"i":1,"from":2031,"text":"The touts told the inquiry they had bought from somebody at [t1010] \"with a key and a nice coat\"."},
  {"y":2032,"v":2032,"text":"The Classic opened in Liverpool with Barcelona's committee in the stand. It had asked to sit near the exit. South Korea won it, and left the other two to their argument."}
+],
+"2033": [
+ {"y":2033,"r":"Canadian rivalry","p":"34-49","k":"years","i":4,"x":34,"text":"The Two Anthems, 125 years on, became a play in Montreal. [G49] bought half the seats on opening night in order to leave."},
+ {"y":2033,"r":"Lake Erie rivalry","p":"10-40","k":"home","i":0,"x":10,"text":"The chrome tiger came home 27 years after it was taken. Two of [g10] had joined the other side, paid their dues for a season, and walked out with it under a coat."},
+ {"y":2033,"r":"I-35 rivalry","p":"2-42","k":"back","i":0,"x":42,"d":"05-20","text":"The ban on travelling supporters ended. Several hundred of [g42] went to the May 20 game and were walked to their seats by police. Nothing happened, which the papers reported at length."},
+ {"y":2033,"r":"O Clássico","p":"68-76","k":"clash","i":4,"x":76,"d":"09-18","text":"Nine people were hurt when supporters ran at each other across the parking lots at Estádio de Contumil after the September 18 game. [T76] had won 9–2."},
+ {"y":2033,"r":"North–South rivalry","p":"59-62","k":"prank","i":6,"x":59,"d":"07-15","text":"[G59] learned [s62] own song for the July 15 game and sang it back with new words. The new words stuck."},
+ {"y":2033,"r":"Peninsula rivalry","p":"57-90","k":"state-won","i":3,"x":57,"d":"09-16","text":"Pyongyang won 6–1 on September 16. The ball was put in a museum, in a room of its own, with a guard."},
+ {"y":2033,"r":"Ohio rivalry","p":"40-418","k":"rout","i":4,"x":418,"d":"05-06","text":"After the 12–0 of May 6, [t40] held a day of quiet reflection. [T418] sent a band."},
+ {"y":2033,"r":"Auld Enemy","p":"62-422","k":"steal","i":7,"x":62,"d":"09-11","text":"[G62] staged a fight among themselves at Royal Victoria Ground on September 11. While everybody watched, two more of them carried the home plate out by the side gate."},
+ {"y":2033,"r":"Volcano rivalry","p":"44-513","k":"ban","i":0,"x":44,"len":3,"text":"After the fighting of September 10, [y2032], the league barred travelling supporters from this fixture for three seasons."},
+ {"y":2033,"t":1010,"c":"tickets","n":2,"i":0,"from":2031,"text":"[S1010] box office manager was banned, and the club sold a section at a dollar a seat for a season, as an apology."},
+ {"y":2033,"t":560,"c":"gamble","n":0,"i":0,"from":2033,"text":"A gambler told a newspaper he had paid for [s560] 11–4 loss to [t422] on July 18. He would not say whom he had paid."}
 ]
 }
