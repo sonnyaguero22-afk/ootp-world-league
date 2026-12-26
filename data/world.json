@@ -1184,5 +1184,13 @@
     ["Jul", "Ichiro Suzuki enters the Hall of Fame in Cooperstown, the first Japanese player elected.", "sport"],
     ["Oct", "A cease-fire is agreed in Gaza.", "world"],
     ["Nov", "The Dodgers beat the Blue Jays in the 11th inning of Game 7 to win a second World Series in a row.", "sport"]
+  ],
+  "2026": [
+    ["Jan", "United States forces capture Venezuela's president, Nicolás Maduro, in Caracas.", "world"],
+    ["Mar", "Venezuela beats the United States 3-2 in Miami to win its first World Baseball Classic.", "sport"],
+    ["Apr", "Four astronauts fly around the Moon on Artemis II, farther from Earth than anyone before them.", "science"],
+    ["Jun", "Barcelona's Sagrada Família, now the tallest church in the world, opens its central tower 100 years to the day after Antoni Gaudí's death.", "culture"],
+    ["Jul", "Spain beats Argentina 1-0 in extra time to win the first World Cup with 48 teams.", "sport"],
+    ["Oct", "The Milwaukee Brewers beat the Tampa Bay Rays for their first World Series title.", "sport"]
   ]
 }
