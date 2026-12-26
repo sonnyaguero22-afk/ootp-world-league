@@ -1667,6 +1667,31 @@ module.exports = ({ SANS }) => {
         + yr(K, halo(K, 14), 4) + yr(K, halo(K, 14)) + yr('url(#ws44w)')
         + edge(-60, -140, 620, 740); } };
 
+  // 2045: a steel tape measure (ws_2045.png)
+  out['ws_2045.png'] = { colors: ['#C8102E', '#0E5A3C', '#FFC93C', '#C4CCD8'],
+    about: 'The 2045 logo is for finding out how far it went. On April 17, 1953 Mickey Mantle hit a ball out of Griffith Stadium in Washington, and Red Patterson, who did the publicity for the Yankees, went looking for it and came back with a distance, 565 feet. That is where the tape-measure home run is said to begin. Patterson did not have a tape measure. He took the distance to the wall, which was known, and walked off the rest. People have been arguing about the number ever since, and this one would have settled it. The case is the red of the Americas on top and the green of the World below, and it has been pulled out as far as the year. No club appears on it.',
+    svg: () => {
+      const { range, p, ln, g, ell, clip, lin, rg, halo, word, sil, edge, W, K, R, RL, RD, G, GM, GL, GD } = kit(), FN = 'Rockwell" font-weight="900', Y = '#FFC93C', YH = '#FFEFA0', YD = '#E08A00', S = '#C4CCD8', SD = '#6C778C';
+      const CASE = 'M58,60 H270 C364,60 424,118 432,212 L440,372 C442,400 428,414 402,414 H48 C16,414 -2,396 -2,364 V120 C-2,82 20,60 58,60 Z';
+      const LOCK = 'M286,58 L300,26 C304,18 312,14 322,18 L384,52 C394,58 396,66 390,76 L374,104 C352,80 322,64 286,58 Z';
+      const TAPE = 'M410,282 H690 V400 H410 Z', HOOK = 'M668,272 H700 C712,272 716,278 716,288 V446 C716,458 710,462 702,462 H692 C684,462 680,458 680,450 V410 H668 Z', PANEL = 'M66,84 H262 C346,84 396,132 404,214 L412,352 C413,376 404,386 382,386 H56 C32,386 22,374 22,352 V126 C22,98 36,84 66,84 Z';
+      const all = (c, w) => [CASE, LOCK, TAPE, HOOK].map(d => p(d, c, w, c)).join('');
+      const wd = (x, y, z, w, t, d) => { const q = (c, k = '', dy = 0) => word(x, y + dy, z, w, FN, t, c, k); return q(K, halo(K, 24), 6) + q(K, halo(K, 24)) + q(d, halo(d, 8)) + q('url(#ws45w)'); };
+      const screw = (x, y, a) => ell(x, y, 12, 12, 'url(#ws45s)', 5, K) + g('translate(' + x + ' ' + y + ') rotate(' + a + ')', ln('M-6,0 H6 M0,-6 V6', K, 4));
+      return '<defs>' + rg('ws45r', [[0, RL], [.45, R], [1, RD]], 'cx=".3" cy=".2" r=".9"') + lin('ws45g', [[0, GL], [.4, GM], [1, GD]]) + lin('ws45y', [[0, YH], [.35, Y], [.8, Y], [1, YD]]) + lin('ws45k', [[0, '#5A6684'], [.3, '#2A3148'], [1, '#141A2C']]) + lin('ws45s', [[0, W], [.5, S], [1, SD]]) + lin('ws45w', [[0, W], [1, '#FFEFC4']]) + '</defs>' + sil(all)
+        + p(TAPE, 'url(#ws45y)', 11, K)
+        + clip('ws45t', TAPE, range(26, i => ln('M' + (452 + i * 10) + ',282 V' + (i % 10 === 5 ? 318 : i % 5 === 0 ? 312 : 300), K, 3.6)) + p('M410,282 H462 V400 H410 Z', K, 0, 'none', ' opacity=".28"') + ln('M452,393 H680', '#B96A00', 5, ' opacity=".6"')) + p(TAPE, 'none', 11, K)
+        + word(566, 384, 78, 188, FN, '2045', K)
+        + p(HOOK, 'url(#ws45s)', 10, K) + ell(692, 314, 5, 5, K) + ell(692, 368, 5, 5, K) + ln('M705,288 V444', W, 5, ' opacity=".9"')
+        + p(LOCK, 'url(#ws45y)', 11, K) + range(4, i => ln('M' + (312 + i * 17) + ',' + (32 + i * 9) + ' l-10,20', K, 6))
+        + p(CASE, 'url(#ws45k)', 13, K) + clip('ws45b', CASE, range(7, i => ln('M-10,' + (150 + i * 30) + ' H26', K, 8) + ln('M-10,' + (156 + i * 30) + ' H22', '#8793AD', 3)) + range(9, i => ln('M' + (70 + i * 32) + ',430 V382', K, 8) + ln('M' + (76 + i * 32) + ',430 V386', '#5E6A85', 3))) + ln('M14,122 C14,92 32,74 62,74 H270 C350,74 402,120 416,190', '#8793AD', 6) + p(PANEL, 'url(#ws45r)', 9, K)
+        + clip('ws45c', PANEL, p('M-10,244 C120,228 300,228 450,252 V430 H-10 Z', 'url(#ws45g)', 10, K) + ln('M-10,256 C120,240 300,240 450,264', GL, 6, ' opacity=".9"'))
+        + p(PANEL, 'none', 9, K) + ln('M42,156 V130 C42,112 52,104 70,104 H250', W, 11, ' opacity=".75"') + ln('M318,112 C350,124 372,150 380,184', RL, 8, ' opacity=".8"')
+        + p('M416,266 H450 V414 H424 C414,414 410,408 410,400 V274 Z', '#2A3148', 10, K) + ln('M427,284 V396', '#7B879F', 6)
+        + screw(52, 360, 20) + screw(376, 360, 60)
+        + wd(212, 210, 104, 312, 'WORLD', RD) + wd(214, 338, 90, 284, 'SERIES', GD)
+        + edge(-28, -12, 770, 500); } };
+
   return out;
 };
 Object.assign(module.exports, { KEEP, wsFile });
