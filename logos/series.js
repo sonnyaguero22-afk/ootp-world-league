@@ -1534,6 +1534,110 @@ module.exports = ({ SANS }) => {
         + p(CAN, 'none', 11, K)
         + `<rect data-edge="" x="34" y="-226" width="432" height="778" fill="none"/>`; } };
 
+  // What the three drawings below share.
+  const kit = () => {
+    const n1 = v => (+v).toFixed(1);
+    const range = (n, g) => Array.from({ length: n }, (_, i) => g(i)).join('');
+    const p = (d, fill, w = 0, stroke = 'none', extra = '') => `<path d="${d}" fill="${fill}" stroke="${stroke}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"${extra}/>`;
+    const ln = (d, c, w, extra = '') => p(d, 'none', w, c, extra);
+    const g = (t, ...s) => `<g transform="${t}">${s.join('')}</g>`;
+    const ell = (x, y, rx, ry, fill, w = 0, stroke = 'none', extra = '') => `<ellipse cx="${n1(x)}" cy="${n1(y)}" rx="${n1(rx)}" ry="${n1(ry)}" fill="${fill}" stroke="${stroke}" stroke-width="${w}"${extra}/>`;
+    const clip = (id, d, inner) => `<clipPath id="${id}"><path d="${d}"/></clipPath><g clip-path="url(#${id})">${inner}</g>`;
+    const lin = (id, stops, dir = 'x1="0" y1="0" x2="0" y2="1"') => `<linearGradient id="${id}" ${dir}>${stops.map(([o, c]) => `<stop offset="${o}" stop-color="${c}"/>`).join('')}</linearGradient>`;
+    const across = 'x1="0" y1="0" x2="1" y2="0"';
+    const rg = (id, stops, at = 'cx=".38" cy=".28" r=".85"') => `<radialGradient id="${id}" ${at}>${stops.map(([o, c]) => `<stop offset="${o}" stop-color="${c}"/>`).join('')}</radialGradient>`;
+    const halo = (c, w) => ` stroke="${c}" stroke-width="${w}" paint-order="stroke" stroke-linejoin="round"`;
+    const word = (x, y, z, w, fam, t, f, extra = '') => `<text x="${x}" y="${y}" font-family="${fam}" font-size="${z}" fill="${f}" text-anchor="middle" textLength="${w}" lengthAdjust="spacingAndGlyphs"${extra}>${t}</text>`;
+    const sil = f => f('#0A1226', 50) + f('#FFFFFF', 34) + f('#0A1226', 14);
+    const edge = (x, y, w, h) => `<rect data-edge="" x="${x}" y="${y}" width="${w}" height="${h}" fill="none"/>`;
+    return { n1, range, p, ln, g, ell, clip, lin, across, rg, halo, word, sil, edge, W: '#FFFFFF', K: '#0A1226', N: '#14213D', NL: '#3B5088', R: '#C8102E', RL: '#F2596B', RD: '#7E0820', G: '#0E5A3C', GM: '#157A50', GL: '#3BAA78', GD: '#06301F', Y: '#F0D48A', YH: '#FFF9E2', YD: '#B98A2C', C: '#FFFBEF', CD: '#DCCBA0' };
+  };
+
+  // 2041: a pair of stirrup socks (ws_2041.png)
+  out['ws_2041.png'] = { colors: ['#C8102E', '#0E5A3C', '#FFFBEF', '#F0D48A'],
+    about: 'The 2041 logo does not match, and it is not supposed to. One sock is the red of the Americas and the other the green of the World, and each has half of the year at the top. They are stirrup socks, the kind with no toe and no heel, and the white part underneath is another sock. The big leagues have worn them since the early 1900s. The dye in colored wool was not fast, and people believed that it could get into a cut from somebody\'s spikes and poison the blood. Nap Lajoie of Cleveland was spiked in 1905 and the wound went bad enough that there was talk of losing the leg. So the players put a clean white sock on first, called it a sanitary, and cut away the colored one until both would fit in a shoe. No club appears on it.',
+    svg: () => {
+      const { n1, range, p, ln, g, clip, lin, across, halo, word, sil, edge, W, K, R, RL, RD, G, GM, GL, GD, Y, YH, YD, C, CD } = kit(), FN = 'Rockwell" font-weight="800';
+      // one sock, its toe to the left; the other is its mirror with the lettering set the right way round
+      const LEG = 'M20,-150 C70,-164 170,-164 220,-150 L216,250 C218,330 236,372 236,424 C236,476 206,500 158,502 L-32,506 C-92,506 -112,470 -92,440 C-72,412 -6,400 14,356 C28,322 24,290 24,250 Z';
+      const STR = 'M22,190 L216,190 C216,270 210,306 196,332 C184,360 178,430 190,512 H92 C104,440 84,380 56,344 C34,316 24,290 24,250 Z';
+      const CUFF = 'M20,-150 C70,-164 170,-164 220,-150 L219,-62 C170,-74 70,-74 21,-62 Z';
+      const knit = (id, c) => `<pattern id="${id}" width="14" height="12" patternUnits="userSpaceOnUse"><path d="M1,2 L7,9 L13,2" fill="none" stroke="${c}" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity=".5"/></pattern>`;
+      const body = (id, l, m, d, letters, yr, flip) => {
+        const TUBE = 'M20,-150 C70,-164 170,-164 220,-150 L216,250 H24 Z';
+        const all = p(LEG, 'url(#ws41w)', 12, K) + clip(id + 'a', LEG, range(18, i => ln(`M${-110 + i * 9},380 L${-96 + i * 9},520`, CD, 2.4)) + p('M-120,474 C-40,494 80,484 250,470 V530 H-120 Z', CD, 0, 'none', ' opacity=".7"') + p('M206,300 C214,380 226,420 204,504 H260 V300 Z', CD, 0, 'none', ' opacity=".7"')) + ln('M-70,452 C-50,432 -20,424 6,404', W, 9)
+          + p(STR, `url(#${id}g)`, 11, K) + p(TUBE, `url(#${id}g)`) + clip(id + 'b', STR + ' ' + TUBE, p('M0,-170 H240 V520 H0 Z', `url(#${id}k)`) + [[-34, 14], [-12, 7]].map(([y, w]) => ln(`M16,${y} C70,${y - 13} 170,${y - 13} 224,${y}`, C, w)).join('') + p('M186,-170 H240 V520 H176 C190,300 190,60 186,-170 Z', d, 0, 'none', ' opacity=".45"'))
+          + ln('M20,-150 L24,250 C24,290 34,316 56,344 C84,380 104,440 92,506 M220,-150 L216,250 C216,270 210,306 196,332 C184,360 178,430 190,506', K, 11) + ln('M44,-40 V230', l, 8, ' opacity=".7"')
+          + p(CUFF, `url(#${id}g)`, 11, K) + clip(id + 'c', CUFF, range(16, i => ln(`M${18 + i * 14},-170 V-50`, d, 4, ' opacity=".7"')));
+        const lt = (y, z, w, t, f) => word(120, y + 5, z, w, FN, t, K, halo(K, 18)) + word(120, y, z, w, FN, t, K, halo(K, 18)) + word(120, y, z, w, FN, t, f);
+        const step = 372 / letters.length, z = letters.length > 5 ? 82 : 94;
+        const txt = [...letters].map((c, i) => lt(n1(-8 + step * (i + 1) - (letters.length > 5 ? 2 : 4)), z, c === 'I' ? 48 : c === 'W' ? 118 : 88, c, 'url(#ws41c)')).join('') + lt(-80, 76, 104, yr, 'url(#ws41y)');
+        return [all, txt];
+      };
+      const L = body('ws41r', RL, R, RD, 'WORLD', '20'), S2 = body('ws41s', GL, GM, GD, 'SERIES', '41');
+      const LT = 'translate(6 0) rotate(3 120 -150)', RT = 'translate(474 0) scale(-1 1) rotate(3 120 -150)', RX = 'translate(234 0) rotate(-3 120 -150)';
+      const sh = (c, w) => g(LT, p(LEG, c, w, c)) + g(RT, p(LEG, c, w, c));
+      return `<defs>${lin('ws41w', [[0, W], [.7, C], [1, CD]])}${lin('ws41c', [[0, W], [1, '#FFEFC4']])}${lin('ws41y', [[0, YH], [.5, Y], [1, YD]])}${lin('ws41rg', [[0, RD], [.22, RL], [.45, R], [.8, '#B00C28'], [1, RD]], across)}${lin('ws41sg', [[0, GD], [.22, GL], [.45, GM], [.8, G], [1, GD]], across)}${knit('ws41rk', RD)}${knit('ws41sk', GD)}</defs>`
+        + sil(sh) + g(LT, L[0]) + g(RT, S2[0]) + g(LT, L[1]) + g(RX, S2[1])
+        + edge(-136, -182, 748, 726); } };
+
+  // 2042: the hot stove (ws_2042.png)
+  out['ws_2042.png'] = { colors: ['#C8102E', '#0E5A3C', '#FFB02E', '#C4CCD8'],
+    about: 'The 2042 logo is for the day after. When the last out has been made there is no baseball until spring, so people talk about it instead, and that is called the hot stove league. The name comes from the stove in the general store, where a small town would sit in winter and go over the season again. It was in print by 1908. This is a potbelly stove, and the top is enameled in the red of the Americas and the bottom in the green of the World. The year is cut into the door with the fire showing through it. Every trade ever proposed around one of these was a good one. No club appears on it.',
+    svg: () => {
+      const { range, p, ln, g, ell, clip, lin, across, rg, halo, word, sil, edge, W, K, R, RL, RD, G, GM, GL, GD, C } = kit(), FN = 'Playbill', M = '#C4CCD8', MD = '#5F6B80', I = '#2A3142', IL = '#7C879C', ID = '#10141F';
+      const mir = s => g('translate(500 0) scale(-1 1)', s), both = s => s + mir(s);
+      const TOP = 'M150,8 H350 C356,70 470,116 482,226 H18 C30,116 144,70 150,8 Z';
+      const LOW = 'M18,340 H482 C470,430 392,474 372,520 H128 C108,474 30,430 18,340 Z', MID = 'M8,220 H492 V346 H8 Z';
+      const LID = 'M118,-22 H382 C396,-22 396,12 382,12 H118 C104,12 104,-22 118,-22 Z', BASE = 'M96,514 H404 L432,556 H68 Z', LEG = 'M98,552 H170 C166,584 140,592 126,634 H60 C64,600 92,590 98,552 Z';
+      const PIPE = 'M204,-20 V-130 C204,-176 232,-200 276,-200 H362 V-108 H300 C296,-108 296,-106 296,-100 V-20 Z', RING = 'M356,-212 H384 V-96 H356 Z', RING2 = 'M194,-84 H306 V-58 H194 Z';
+      const KNOB = c => p('M306,-46 H332', 'none', 9, c);
+      const all = (c, w) => [TOP, LOW, MID, LID, BASE, PIPE, RING, RING2].map(d => p(d, c, w, c)).join('') + both(p(LEG, c, w, c));
+      const DOOR = 'M92,228 H408 C416,228 420,232 420,240 V326 C420,334 416,338 408,338 H92 C84,338 80,334 80,326 V240 C80,232 84,228 92,228 Z';
+      const wd = (y, z, w, t, d) => { const q = (c, k = '', dy = 0) => word(250, y + dy, z, w, FN, t, c, k); return q(K, halo(K, 24), 7) + q(K, halo(K, 24)) + q(d, halo(d, 8)) + q('url(#ws42w)'); };
+      const yr = (c, k = '') => word(250, 321, 100, 286, 'Stencil', '2042', c, k);
+      const flame = (x, y, s) => g(`translate(${x} ${y}) scale(${s})`, p('M0,0 C-26,-8 -30,-36 -12,-58 C-10,-44 -4,-42 0,-50 C6,-64 0,-76 -4,-86 C22,-72 34,-40 26,-18 C22,-6 12,0 0,0 Z', '#FF7A18') + p('M2,0 C-12,-6 -12,-22 -2,-36 C4,-26 16,-22 12,-8 C10,-2 6,0 2,0 Z', '#FFE27A'));
+      return `<defs>${lin('ws42r', [[0, RD], [.2, RL], [.42, R], [.75, '#B00C28'], [1, RD]], across)}${lin('ws42g', [[0, GD], [.2, GL], [.42, GM], [.75, G], [1, GD]], across)}${lin('ws42i', [[0, ID], [.24, IL], [.5, I], [1, ID]], across)}${lin('ws42m', [[0, MD], [.16, W], [.4, M], [.72, '#96A2B4'], [.88, W], [1, MD]], across)}${lin('ws42w', [[0, W], [1, '#FFEFC4']])}${rg('ws42f', [[0, '#FFF6B0'], [.45, '#FFC02E'], [1, '#F0500E']], 'cx=".5" cy=".7" r=".7"')}${lin('ws42h', [[0, '#8892A4'], [.4, I], [1, ID]])}</defs>` + sil(all)
+        + p(PIPE, 'url(#ws42i)', 11, K) + ln('M226,-40 V-126 C226,-160 246,-178 282,-178 H346', '#A9B3C5', 8, ' opacity=".8"') + ln('M212,-160 L262,-122 M240,-190 L278,-134', K, 6) + p(RING, 'url(#ws42h)', 10, K) + p(RING2, 'url(#ws42m)', 10, K)
+        + both(p(LEG, 'url(#ws42m)', 11, K) + ln('M112,566 C112,592 88,604 80,622', W, 6))
+        + p(TOP, 'url(#ws42r)', 11, K) + ln('M176,26 C166,82 74,122 52,196', W, 12, ' opacity=".6"') + ln('M160,32 H340', RD, 7)
+        + p(LOW, 'url(#ws42g)', 11, K) + ln('M50,362 C64,414 108,444 134,482', W, 11, ' opacity=".5"') + ln('M132,502 H368', GD, 7)
+        + p(LID, 'url(#ws42m)', 10, K) + p(BASE, 'url(#ws42m)', 11, K) + ln('M92,540 H408', MD, 5)
+        + p(MID, 'url(#ws42i)', 11, K) + both(ell(44, 250, 9, 9, M, 5, K) + ell(44, 316, 9, 9, M, 5, K))
+        + p(DOOR, 'url(#ws42h)', 9, K) + clip('ws42d', 'M96,240 H404 V328 H96 Z', p('M90,236 H410 V332 H90 Z', '#3A0A06') + range(9, i => flame(110 + i * 36, 332, .9 + (i * 5 % 4) * .1)))
+        + p('M96,240 H404 V328 H96 Z', 'none', 7, K) + yr(K, halo(K, 20)) + yr('url(#ws42f)') + yr('none', ' stroke="#FFF3B0" stroke-width="2.5"')
+        + wd(186, 150, 320, 'WORLD', RD) + wd(454, 144, 326, 'SERIES', GD)
+        + edge(-2, -218, 504, 862); } };
+
+  // 2043: a duck decoy (ws_2043.png)
+  out['ws_2043.png'] = { colors: ['#0E5A3C', '#C8102E', '#F0B93C', '#14213D'],
+    about: 'The 2043 logo is a duck, and it is made of wood. Ducks on the pond are runners on base. Arch McDonald, who called the games of the Washington Senators on the radio from 1934, was fond of saying it, and he is one of the first people known to have done so. He was born in Arkansas, where they take ducks seriously. This is a decoy, a carved and painted one, and it is there to make other ducks come down and join it. The wing is the green of the World and the side is the red of the Americas, and the year is on the water. A series is usually lost by the club that leaves the most of them out there. No club appears on it.',
+    svg: () => {
+      const { range, p, ln, g, ell, clip, lin, rg, halo, word, sil, edge, W, K, N, NL, R, RL, RD, G, GM, GL, GD, Y, YH, YD, C, CD } = kit(), FN = 'Britannic" font-weight="700', B = '#F0B93C', BL = '#FFE08A', BD = '#B8740E', H = '#6B3A1E';
+      const BODY = 'M-150,150 C-128,150 -96,168 -66,150 C0,92 120,74 230,96 C300,110 330,96 372,92 C450,92 520,150 520,256 C520,370 430,440 270,442 H90 C-20,440 -96,366 -120,268 C-128,230 -150,200 -172,176 C-184,162 -172,150 -150,150 Z';
+      const HEAD = 'M346,136 C356,96 340,70 330,30 C314,-50 370,-108 446,-104 C510,-100 546,-54 542,2 C540,50 506,72 500,120 C498,140 506,156 512,170 C470,206 380,196 346,136 Z';
+      const BILL = 'M520,-46 C560,-34 590,-6 640,0 C668,4 670,32 644,38 C600,48 552,44 524,34 C536,8 534,-20 520,-46 Z';
+      const WING = 'M-96,214 C-40,140 80,112 200,128 C290,140 352,176 366,222 C370,250 330,262 280,266 C170,276 60,268 -96,214 Z';
+      const POND = 'M-150,402 C-110,382 -70,382 -30,402 C10,422 50,422 90,402 C130,382 170,382 210,402 C250,422 290,422 330,402 C370,382 410,382 450,402 C490,422 530,422 570,402 L592,418 C600,470 560,530 480,538 H-60 C-140,530 -180,470 -172,418 Z';
+      const all = (c, w) => [BODY, HEAD, BILL, POND].map(d => p(d, c, w, c)).join('');
+      const arc = (id, d) => `<path id="${id}" d="${d}"/>`;
+      const wd = (id, z, w, t, d) => { const q = (c, k = '', dy = 0) => g(`translate(0 ${dy})`, `<text font-family="${FN}" font-size="${z}" fill="${c}" text-anchor="middle"${k}><textPath href="#${id}" startOffset="50%" textLength="${w}" lengthAdjust="spacingAndGlyphs">${t}</textPath></text>`); return q(K, halo(K, 22), 6) + q(K, halo(K, 22)) + q(d, halo(d, 7)) + q('url(#ws43w)'); };
+      const yr = (c, k = '', dy = 0) => word(210, 508 + dy, 84, 230, FN, '2043', c, k);
+      return `<defs>${rg('ws43r', [[0, RL], [.5, R], [1, RD]], 'cx=".4" cy=".45" r=".7"')}${lin('ws43g', [[0, GL], [.5, GM], [1, G]])}${rg('ws43h', [[0, '#62D19A'], [.35, GM], [.75, G], [1, GD]], 'cx=".45" cy=".25" r=".75"')}${lin('ws43b', [[0, BL], [.5, B], [1, BD]])}${lin('ws43w', [[0, W], [1, '#FFEFC4']])}${lin('ws43n', [[0, NL], [.45, '#22386E'], [1, N]])}${lin('ws43y', [[0, YH], [.5, Y], [1, YD]])}${arc('ws43a', 'M-60,256 C40,216 230,216 350,248')}${arc('ws43c', 'M-46,360 C60,374 260,376 400,358')}</defs>` + sil(all)
+        + p(BODY, 'url(#ws43r)', 12, K)
+        + clip('ws43e', BODY, p('M-190,140 C-120,150 -80,170 -76,200 C-80,240 -100,270 -124,290 H-200 Z', 'url(#ws43n)', 9, K) + ln('M-160,168 C-130,176 -110,190 -100,214', C, 7)
+          + p('M388,80 C440,150 452,280 392,420 H560 V80 Z', H, 9, K) + range(6, i => ln(`M${430 + i * 3},${206 + i * 32} q36,12 70,-10`, '#A8683C', 6)) + [[-96, 296, 60], [-78, 326, 44], [-60, 392, 90], [60, 408, 120], [240, 404, 110], [-20, 142, 90], [130, 104, 110], [250, 118, 90], [404, 176, 30]].map(([x, y, l]) => ln(`M${x},${y} q${l / 2},9 ${l},1`, RD, 5, ' opacity=".75"')).join(''))
+        + ln('M-52,160 C20,104 130,92 222,112', W, 9, ' opacity=".55"')
+        + p(WING, 'url(#ws43g)', 10, K) + clip('ws43f', WING, range(6, i => ln(`M${-90 + i * 14},${222 - i * 15} C${20 + i * 20},${250 - i * 22} ${200 + i * 14},${262 - i * 22} 370,${246 - i * 20}`, i % 2 ? GD : GL, 4, ' opacity=".55"')))
+        + p(HEAD, 'url(#ws43h)', 12, K) + clip('ws43i', HEAD, p('M330,110 C384,156 464,158 520,112 L540,230 H320 Z', H, 6, K) + p('M500,-90 C560,-40 550,40 500,90 C520,30 528,-30 500,-90 Z', GD, 0, 'none', ' opacity=".6"') + p('M330,84 C380,128 460,132 524,86 L524,116 C464,160 384,158 330,114 Z', C, 7, K) + range(5, i => ln(`M${352 + i * 9},${46 + i * 6} q30,20 62,16`, GD, 4, ' opacity=".6"')))
+        + p(HEAD, 'none', 12, K) + ln('M354,-6 C354,-48 384,-76 424,-80', W, 11, ' opacity=".75"')
+        + p(BILL, 'url(#ws43b)', 11, K) + ln('M536,10 C572,22 610,24 652,20', BD, 6) + ln('M556,-14 C576,-4 592,4 612,8', W, 6, ' opacity=".8"') + ell(572, 2, 7, 3.5, K)
+        + ell(470, -30, 22, 23, B, 8, K) + ell(472, -30, 11, 12, K) + ell(466, -36, 5, 5, W)
+        + wd('ws43a', 104, 300, 'WORLD', GD) + wd('ws43c', 98, 350, 'SERIES', RD)
+        + p(POND, 'url(#ws43n)', 12, K) + ln('M-146,422 C-108,404 -70,404 -32,422 C10,442 50,442 92,422 C130,404 170,404 210,422 C250,442 290,442 330,422 C370,404 410,404 450,422 C490,442 528,442 566,424', '#9FC6F2', 7) + ln('M-120,474 q40,-14 80,0 M460,474 q40,14 82,-2 M-60,506 q30,8 60,0 M420,508 q30,-8 60,0', '#6C93D0', 6)
+        + yr(K, halo(K, 16), 5) + yr(K, halo(K, 16)) + yr('url(#ws43y)')
+        + edge(-186, -118, 858, 664); } };
+
   return out;
 };
 Object.assign(module.exports, { KEEP, wsFile });
