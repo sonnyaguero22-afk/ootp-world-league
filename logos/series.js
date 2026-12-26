@@ -1150,6 +1150,47 @@ module.exports = ({ SANS }) => {
         + g(CT, p(CORK, 'url(#ws30t)', 9, K), ln('M-26,2 Q0,10 26,2', K, 6), ln('M-34,-40 C-30,-48 -20,-52 -8,-53', W, 6), ln('M-14,20 l4,8 M8,24 l5,7 M14,-30 l7,4 M-6,-24 l6,5', '#7E4E22', 5))
         + `<rect data-edge="" x="-20" y="-260" width="540" height="920" fill="none"/>`; } };
 
+  // 2031: the alarm clock
+  out['ws_2031.png'] = { colors: ['#14213D', '#C8102E', '#0E5A3C', '#F0D48A'],
+    about: 'The 2031 logo is for everyone who has to be up in the morning. It is an alarm clock with one bell in the red of the Americas and the other in the green of the World, bats for hands and the year on the stand. It says five minutes to two, which a World Series can manage. In 2018 the third game of the big leagues\' series went 18 innings and seven hours and 20 minutes, the longest ever played. It ended half an hour after midnight in Los Angeles and at 3:30 in the morning for the people watching in Boston. Baseball was always proud of being the game without a clock. It got one in 2023, but that only times the pitcher. No club appears on it.',
+    svg: () => {
+      const n1 = v => (+v).toFixed(1);
+      const range = (n, g) => Array.from({ length: n }, (_, i) => g(i)).join('');
+      const p = (d, fill, w = 0, stroke = 'none', extra = '') => `<path d="${d}" fill="${fill}" stroke="${stroke}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"${extra}/>`;
+      const ln = (d, c, w, extra = '') => p(d, 'none', w, c, extra);
+      const dot = (x, y, r, fill, w = 0, stroke = 'none', extra = '') => `<circle cx="${n1(x)}" cy="${n1(y)}" r="${n1(r)}" fill="${fill}" stroke="${stroke}" stroke-width="${w}"${extra}/>`;
+      const g = (t, ...s) => `<g transform="${t}">${s.join('')}</g>`;
+      const lin = (id, stops, dir = 'x1="0" y1="0" x2="0" y2="1"') => `<linearGradient id="${id}" ${dir}>${stops.map(([o, c]) => `<stop offset="${o}" stop-color="${c}"/>`).join('')}</linearGradient>`;
+      const halo = (c, w) => ` stroke="${c}" stroke-width="${w}" paint-order="stroke" stroke-linejoin="round"`;
+      const text = (x, y, s, f, fam, t, w, e = '') => `<text x="${n1(x)}" y="${n1(y)}" font-family="${fam}" font-size="${s}" fill="${f}" text-anchor="middle"${w ? ` textLength="${w}" lengthAdjust="spacingAndGlyphs"` : ''}${e}>${t}</text>`;
+      const W = '#FFFFFF', K = '#0A1226', N = '#14213D', NL = '#3B5088', R = '#C8102E', RL = '#EE4A5E', RH = '#FFB0B8', RD = '#7E0820', G = '#0E5A3C', GL = '#2F9B6C', GH = '#9BE0BE', GD = '#06301F', Y = '#F0D48A', YL = '#FFE9A8', YH = '#FFF9E2', YD = '#B98A2C', C = '#FFFBEF', FN = 'Elephant';
+      const X = 250, Q = 260, RO = 206, RI = 164, HY = 232;
+      const BELL = 'M-92,8 C-92,-62 -50,-96 0,-96 C50,-96 92,-62 92,8 Q0,34 -92,8 Z', T1 = 'translate(112 46) rotate(-36)', T2 = 'translate(388 46) rotate(36)';
+      const FOOT = 'M-22,-30 H22 L30,64 C30,80 -30,80 -30,64 Z', F1 = 'translate(122 448) rotate(30)', F2 = 'translate(378 448) rotate(-30)';
+      const HAM = 'M212,-30 C212,-44 222,-52 236,-52 H264 C278,-52 288,-44 288,-30 V2 C288,16 278,24 264,24 H236 C222,24 212,16 212,2 Z', STEM = 'M240,10 H260 V70 H240 Z';
+      const TAG = 'M150,440 H350 C362,440 368,448 368,458 V520 C368,534 360,542 346,542 H154 C140,542 132,534 132,520 V458 C132,448 138,440 150,440 Z';
+      const all = (c, w) => dot(X, Q, RO, c, w, c) + g(T1, p(BELL, c, w, c), dot(0, -104, 13, c, w, c)) + g(T2, p(BELL, c, w, c), dot(0, -104, 13, c, w, c)) + g(F1, p(FOOT, c, w, c)) + g(F2, p(FOOT, c, w, c)) + p(HAM, c, w, c) + p(STEM, c, w, c) + p(TAG, c, w, c)
+        + text(X, 340, 92, c, FN, 'WORLD', 372, halo(c, w)) + text(X, 428, 92, c, FN, 'SERIES', 372, halo(c, w));
+      const half = (s, f) => p(`M${X},${Q - RO} A${RO},${RO} 0 0 ${s} ${X},${Q + RO} Z`, f);
+      const at = (a, r) => [X + r * Math.sin(a), Q - r * Math.cos(a)];
+      const ticks = range(60, i => { const a = i * Math.PI / 30, b = i % 5 ? 9 : 0; return b ? ln(`M${at(a, 156).map(n1)} L${at(a, 156 - b).map(n1)}`, N, 3) : ''; });
+      const nums = [10, 12, 1, 2].map(n => { const [x, y] = at(n * Math.PI / 6, 128); return text(x, y + 13, 38, N, FN, n, 0); }).join('');
+      // a bat for a hand, knob at the center, length L
+      const hand = (a, L, w) => g(`translate(${X} ${HY}) rotate(${a})`, p(`M${-w * .28},6 L${-w * .3},${-L * .35} C${-w * .4},${-L * .55} ${-w},${-L * .62} ${-w},${-L + w} C${-w},${-L - w * .1} ${w},${-L - w * .1} ${w},${-L + w} C${w},${-L * .62} ${w * .4},${-L * .55} ${w * .3},${-L * .35} L${w * .28},6 Z`, 'url(#ws31w)', 7, K), ln(`M${-w * .42},${-L * .66} V${-L + w}`, '#FFE7BE', 4.5));
+      const bell = (t, f, h, ...z) => g(t, dot(0, -104, 13, 'url(#ws31y)', 8, K), p(BELL, f, 10, K), ln('M-68,-14 C-64,-50 -42,-72 -16,-78', h, 9), ln('M-86,-8 Q0,18 86,-8', Y, 6));
+      const word = (y, t) => text(X, y + 5, 92, K, FN, t, 372, halo(K, 24)) + text(X, y, 92, K, FN, t, 372, halo(K, 20)) + text(X, y, 92, 'url(#ws31c)', FN, t, 372);
+      const ring = s => ln(`M${X + s * 238},-92 q${s * 34},16 ${s * 44},52`, K, 18) + ln(`M${X + s * 238},-92 q${s * 34},16 ${s * 44},52`, 'url(#ws31y)', 8);
+      return `<defs>${lin('ws31r', [[0, RL], [.45, R], [1, RD]])}${lin('ws31g', [[0, GL], [.45, G], [1, GD]])}${lin('ws31y', [[0, YH], [.4, Y], [1, YD]])}${lin('ws31n', [[0, NL], [.5, N], [1, K]])}${lin('ws31c', [[0, W], [.55, C], [1, YL]])}${lin('ws31w', [[0, '#D9A566'], [.5, '#C98A45'], [1, '#8A5426']], 'x1="0" y1="0" x2="1" y2="0"')}<radialGradient id="ws31f" cx=".4" cy=".3" r=".8"><stop offset="0" stop-color="${W}"/><stop offset=".6" stop-color="${C}"/><stop offset="1" stop-color="#E3CFA0"/></radialGradient></defs>`
+        + [[K, 50], [W, 34], [K, 14]].map(([c, w]) => all(c, w)).join('')
+        + g(F1, p(FOOT, 'url(#ws31y)', 9, K)) + g(F2, p(FOOT, 'url(#ws31y)', 9, K)) + p(STEM, 'url(#ws31y)', 7, K)
+        + bell(T1, 'url(#ws31r)', RH) + bell(T2, 'url(#ws31g)', GH) + p(HAM, 'url(#ws31y)', 9, K) + ln('M226,-38 H262', W, 6)
+        + half(0, 'url(#ws31r)') + half(1, 'url(#ws31g)') + dot(X, Q, RO, 'none', 11, K) + ln(`M${at(-1.35, 188).map(n1)} A188,188 0 0 1 ${at(-.35, 188).map(n1)}`, RH, 7) + ln(`M${at(.35, 188).map(n1)} A188,188 0 0 1 ${at(1.0, 188).map(n1)}`, GH, 7)
+        + dot(X, Q, RI + 6, Y, 8, K) + dot(X, Q, RI - 2, 'url(#ws31f)', 4, YD) + ticks + nums
+        + hand(57, 92, 15) + hand(-30, 132, 13) + dot(X, HY, 17, 'url(#ws31y)', 7, K)
+        + word(340, 'WORLD') + word(428, 'SERIES')
+        + p(TAG, 'url(#ws31n)', 9, K) + p('M154,452 H346 C352,452 356,456 356,462 V516 C356,526 352,530 342,530 H158 C148,530 144,526 144,516 V462 C144,456 148,452 154,452 Z', 'none', 4, Y) + text(X, 518, 74, 'url(#ws31y)', FN, '2031', 164)
+        + `<rect data-edge="" x="-40" y="-100" width="580" height="668" fill="none"/>`; } };
+
   return out;
 };
 Object.assign(module.exports, { KEEP, wsFile });
