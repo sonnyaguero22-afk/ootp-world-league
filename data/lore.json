@@ -1763,5 +1763,27 @@
  {"y":2021,"r":"Mediterranean derby","p":"52-514","k":"years","i":0,"x":514,"d":"04-12","text":"75 years after the Paella Protest, both clubs marked it on April 12, each as a victory. [T52] won 11–3."},
  {"y":2021,"t":88,"c":"land","n":1,"i":0,"from":2020,"text":"A councilman told the inquiry he had met [s88] directors only once: at a wedding, at a boat launch, and at both his birthdays."},
  {"y":2021,"t":513,"c":"ice","n":0,"i":0,"from":2021,"text":"An umpire looking for a cold drink at Estadio Atoyac opened [s513] icebox and found four dozen baseballs in it."}
+],
+"2022": [
+ {"y":2022,"r":"Yankees–Red Sox rivalry","p":"8-37","k":"prank","i":13,"x":37,"d":"05-16","text":"[G37] hired a brass band to follow [t8] from the hotel to Highbridge Field on May 16, playing a funeral march, very slowly."},
+ {"y":2022,"r":"Missouri rivalry","p":"5-21","k":"mock","i":0,"x":5,"d":"06-26","text":"[G5] had not forgotten the bookkeeping scandal of [y2020]. They greeted [t21] on June 26 by throwing paper money, and play stopped while it was swept up."},
+ {"y":2022,"r":"Beltway rivalry","p":"1-45","k":"sneak","i":3,"x":1,"d":"05-09","text":"Travelling supporters were still barred. The marching band at Jones Falls Park on May 9 was larger than usual, and noticeably worse. It was [g1]."},
+ {"y":2022,"r":"Florida rivalry","p":"32-35","k":"sneak","i":2,"x":32,"d":"06-04","text":"Still barred from Ybor Channel Park, [g32] rented every window of the building across the street for the June 4 game and sang from there. [T32] won 5–2."},
+ {"y":2022,"r":"I-35 rivalry","p":"2-42","k":"board","i":7,"x":2,"d":"07-10","text":"[T2] raised the price of the visitors' tickets for the July 10 game to five times the usual. [T42] sent one supporter, with a very loud voice."},
+ {"y":2022,"r":"California rivalry","p":"20-48","k":"years","i":3,"x":48,"d":"04-15","text":"For the April 15 game, 100 years after the Fog Game, both clubs printed the story of it in their programs. The two stories share a date."},
+ {"y":2022,"r":"Clásico Nacional","p":"27-44","k":"ultras","i":6,"x":27,"d":"04-07","text":"[G27] marched to the April 7 game down the middle of the road, 2,000 of them, and [g44] came the other way. 54 people were hurt where they met."},
+ {"y":2022,"r":"Superclásico de las Américas","p":"6-25","k":"back","i":0,"x":6,"d":"07-25","text":"The ban on travelling supporters ended. Several hundred of [g6] went to the July 25 game and were walked to their seats by police. Nothing happened, which the papers reported at length."},
+ {"y":2022,"r":"Der Klassiker","p":"75-88","k":"mock","i":0,"x":75,"d":"09-15","text":"[G75] had not forgotten the land scandal of [y2020]. They greeted [t88] on September 15 by throwing handfuls of soil, and play stopped while it was swept up."},
+ {"y":2022,"r":"Habsburg rivalry","p":"80-96","k":"board","i":3,"x":80,"text":"[T80] sent [t96] a bill for 89 broken seats. It was paid in small coins, delivered by the sack."},
+ {"y":2022,"r":"Derby del Sole","p":"78-86","k":"back","i":1,"x":86,"d":"05-22","text":"Travelling supporters were let back in on May 22. [G86] had printed tickets for all the games they had missed, and threw them in the air at once."},
+ {"y":2022,"r":"Korean rivalry","p":"69-90","k":"prank","i":22,"x":90,"d":"04-23","text":"[G90] sang the same four notes for all nine innings on April 23. [G69] asked for it to be made against the rules."},
+ {"y":2022,"r":"Emirates derby","p":"71-82","k":"sneak","i":0,"x":71,"d":"05-27","text":"Travelling supporters were still barred. On May 27 about forty of [g71] got into Al-Jaddaf Ground as a wedding party, bride included, and took their coats off in the fourth."},
+ {"y":2022,"r":"Aegean rivalry","p":"58-420","k":"sneak","i":3,"x":58,"d":"08-23","text":"Travelling supporters were still barred. The marching band at Yedikule Stadyumu on August 23 was larger than usual, and noticeably worse. It was [g58]."},
+ {"y":2022,"r":"Auld Enemy","p":"62-422","k":"clash","i":1,"x":62,"d":"06-15","text":"The two sets of supporters met outside the station nearest Royal Victoria Ground on June 15. 26 people were hurt, and the trains ran late until evening."},
+ {"y":2022,"r":"Mediterranean derby","p":"52-514","k":"ultras","i":7,"x":52,"d":"06-27","text":"[G514] found their drums cut open before the June 27 game. 33 people were hurt that evening. [G52] said they had been at the cinema."},
+ {"y":2022,"t":88,"c":"land","n":2,"i":1,"from":2020,"text":"[T88] were fined less than they had made."},
+ {"y":2022,"t":513,"c":"ice","n":1,"i":0,"from":2021,"text":"[T513] told the league the baseballs were there to keep them fresh."},
+ {"y":2022,"t":548,"c":"build","n":0,"i":0,"from":2022,"text":"[T548] gave the contract for a new press box at Stade de Soumbédioune to a builder who turned out to be a director's brother-in-law."},
+ {"y":2022,"v":2024,"text":"An auditor went through Chennai's accounts and found a payment marked \"miscellaneous, urgent\". Nobody could remember what had been so urgent."}
 ]
 }
