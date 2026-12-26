@@ -103,6 +103,21 @@
  "rites": [],
  "end": "The 4 was taken down and thrown into Lake Erie, which gave it back in the spring."
 },
+"46": {
+ "name": "The Curse of Jackson",
+ "player": 87806,
+ "legend": "The lightning over the mouth of the Catatumbo can be seen from the city on most nights of the year. It did not come the night he left. The fishermen say it was back within the week, and that every storm since has been one flash short.",
+ "rites": [
+  "A physicist from the university was asked to count the storm of {date} and find the missing flash. He counted 11,214 and asked what the right number was. [T] {result}.",
+  "Los del Puente lit their gas flare over the lake on {date}, with no pitcher to blame, to make up the number. [T] {result}. The coast guard came to ask who was in trouble.",
+  "A fisherman said his grandfather had seen the missing flash go into the water, and had shown him the place. He rowed in a circle for most of {date}. [T] {result}.",
+  "Every photographer in the stands was asked to fire at once on {date}. [T] {result}. The batter asked for the pitch again and was refused.",
+  "A palafito at Congo Mirador was rented for a season, with a hammock, a notebook and a pencil, for somebody to keep the count. He fell asleep on the first night and has been asked to start again.",
+  "The floodlights went out for a second and a half on {date} and came back on. Half the ballpark cheered, and the other half said that this was one fewer, not one more. [T] {result}.",
+  "A lightning rod was set on the roof above first base, his old position, on {date}. [T] {result}. The storm stayed on its own side of the lake."
+ ],
+ "end": "The storm over the lake was bright enough that night to read the score by. The fishermen counted it and said that it was all there."
+},
 "47": {
  "name": "The Curse of Kuroiwa",
  "player": 72993,
