@@ -1801,5 +1801,23 @@
  {"y":2023,"r":"Volcano rivalry","p":"44-513","k":"mock","i":2,"x":44,"d":"09-02","text":"[G44] came to the September 2 game dressed as judges, on account of the icebox affair of [y2021], and passed sentence on [t513] every inning."},
  {"y":2023,"t":513,"c":"ice","n":2,"i":1,"from":2021,"text":"[T513] were fined, and the icebox was sold at auction to a supporter of another club."},
  {"y":2023,"t":548,"c":"build","n":1,"i":0,"from":2022,"text":"The league asked [t548] for the other bids on the press box. There had not been any."}
+],
+"2024": [
+ {"y":2024,"r":"Lake Erie rivalry","p":"10-40","k":"umpire","i":0,"x":40,"d":"03-30","text":"One call decided the March 30 game. [T40], beaten 1–0, printed a nine-page dossier on the umpire's eyesight and mailed it to every club."},
+ {"y":2024,"r":"Beltway rivalry","p":"1-45","k":"back","i":1,"x":45,"d":"04-29","text":"Travelling supporters were let back in on April 29. [G45] had printed tickets for all the games they had missed, and threw them in the air at once."},
+ {"y":2024,"r":"Cascadia rivalry","p":"4-12","k":"umpire","i":0,"x":12,"d":"08-08","text":"One call decided the August 8 game. [T4], beaten 6–5, printed a nine-page dossier on the umpire's eyesight and mailed it to every club."},
+ {"y":2024,"r":"Clásico del Caribe","p":"7-19","k":"prank","i":1,"x":19,"d":"05-16","text":"[G19] took out an advertisement in a San Juan newspaper offering condolences before the May 16 game. [T7] won it, 2–0."},
+ {"y":2024,"r":"Superclásico de las Américas","p":"6-25","k":"prank","i":6,"x":6,"d":"04-03","text":"[G6] learned [s25] own song for the April 3 game and sang it back with new words. The new words stuck."},
+ {"y":2024,"r":"Habsburg rivalry","p":"80-96","k":"clash","i":6,"x":96,"d":"06-25","text":"Fighting broke out in a Vienna bar the night before the June 25 game and was still going at breakfast. 59 people were hurt."},
+ {"y":2024,"r":"Derby del Sole","p":"78-86","k":"home","i":2,"x":86,"text":"The red horn came back by post, 23 years after it was taken, with no letter. It had been polished."},
+ {"y":2024,"r":"Korean rivalry","p":"69-90","k":"broken","i":4,"x":69,"d":"09-26","text":"A drum went missing during the September 26 game, and the truce went with it, 31 years old."},
+ {"y":2024,"r":"South African rivalry","p":"66-99","k":"steal","i":4,"x":66,"d":"06-27","text":"[G66] walked out of Newtown Park on June 27 with the miner's lamp under a blanket, telling everyone who asked that it was a relative."},
+ {"y":2024,"r":"East River rivalry","p":"8-417","k":"prank","i":13,"x":8,"d":"07-24","text":"[G8] hired a brass band to follow [t417] from the hotel to Highbridge Field on July 24, playing a funeral march, very slowly."},
+ {"y":2024,"r":"Aegean rivalry","p":"58-420","k":"sneak","i":0,"x":420,"d":"07-30","text":"Travelling supporters were still barred. On July 30 about forty of [g420] got into Athens Stadium as a wedding party, bride included, and took their coats off in the fourth."},
+ {"y":2024,"r":"Auld Enemy","p":"62-422","k":"sneak","i":0,"x":62,"d":"09-22","text":"Travelling supporters were still barred. On September 22 about forty of [g62] got into Broomielaw Park as a wedding party, bride included, and took their coats off in the fourth."},
+ {"y":2024,"r":"Mediterranean derby","p":"52-514","k":"truce","i":4,"x":514,"text":"[G514] and [g52] played each other at baseball to settle it. It was a draw, stopped by darkness, and the truce has been dated from there."},
+ {"y":2024,"t":548,"c":"build","n":2,"i":1,"from":2022,"text":"[S548] director was banned for life. The builder was paid in full."},
+ {"y":2024,"t":696,"c":"ghosts","n":0,"i":1,"from":2024,"text":"[S696] payroll was found to include a night watchman for a ballpark they had never owned."},
+ {"y":2024,"v":2024,"text":"Chennai staged the Classic it had won so noisily. Addis Ababa sent flowers, and an accountant. Canada won it, and left the other two to their argument."}
 ]
 }
