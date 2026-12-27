@@ -2010,5 +2010,19 @@
  {"y":2036,"r":"East River rivalry","p":"8-417","k":"prank","i":17,"x":8,"d":"08-29","text":"[G8] brought a very large mirror to the August 29 game and turned it to face [g417]."},
  {"y":2036,"r":"Volcano rivalry","p":"44-513","k":"back","i":0,"x":44,"d":"08-14","text":"The ban on travelling supporters ended. Several hundred of [g44] went to the August 14 game and were walked to their seats by police. Nothing happened, which the papers reported at length."},
  {"y":2036,"v":2040,"text":"Supporters in Guadalajara held a mock Classic of their own, hosted by Guadalajara. Guadalajara won."}
+],
+"2037": [
+ {"y":2037,"r":"Chemin du Roy rivalry","p":"34-1026","k":"umpire","i":5,"x":34,"d":"06-18","text":"[T34] lost 1–0 on June 18 and sent the plate umpire a pair of spectacles. He wore them to the next meeting, and called the first pitch a strike."},
+ {"y":2037,"r":"Missouri rivalry","p":"5-21","k":"years","i":2,"x":21,"text":"125 years on from the Wrong Bank, a plaque was put up. It says who was to blame. A second plaque, across the street, says it was the others."},
+ {"y":2037,"r":"Lone Star rivalry","p":"15-38","k":"years","i":2,"x":15,"text":"125 years on from the Border Fence, a plaque was put up. It says who was to blame. A second plaque, across the street, says it was the others."},
+ {"y":2037,"r":"I-35 rivalry","p":"2-42","k":"show","i":1,"x":2,"text":"The mission bell spent the season on tour in Austin: a bar window, a barber's, and the front row of a wedding photograph."},
+ {"y":2037,"r":"Clásico Nacional","p":"27-44","k":"back","i":0,"x":27,"d":"05-29","text":"The ban on travelling supporters ended. Several hundred of [g27] went to the May 29 game and were walked to their seats by police. Nothing happened, which the papers reported at length."},
+ {"y":2037,"r":"El Clásico","p":"52-93","k":"years","i":2,"x":52,"text":"125 years on from La Noche del Botijo, a plaque was put up. It says who was to blame. A second plaque, across the street, says it was the others."},
+ {"y":2037,"r":"Der Klassiker","p":"75-88","k":"ban","i":0,"x":88,"len":1,"text":"After the fighting of August 13, [y2036], the league barred travelling supporters from this fixture for one season."},
+ {"y":2037,"r":"Habsburg rivalry","p":"80-96","k":"clash","i":0,"x":96,"d":"07-19","text":"Supporters fought outside Gasometer-Stadion before the July 19 game. 69 people were hurt."},
+ {"y":2037,"r":"Peninsula rivalry","p":"57-90","k":"state-won","i":0,"x":57,"d":"05-31","text":"Pyongyang won 4–3 on May 31. The state declared a holiday, and the newspaper gave the game nine pages and the credit to the Leader's guidance."},
+ {"y":2037,"r":"Ohio rivalry","p":"40-418","k":"home","i":2,"x":418,"text":"The red sock came back by post, seven years after it was taken, with no letter. It had been polished."},
+ {"y":2037,"r":"Clássico Rio–São Paulo","p":"25-419","k":"show","i":0,"x":419,"d":"09-28","text":"[G25] brought the tram plate to the September 28 game and passed it along the stand for nine innings. [T25] won 7–6."},
+ {"y":2037,"r":"Auld Enemy","p":"62-422","k":"years","i":3,"x":62,"d":"06-30","text":"For the June 30 game, 125 years after the Taking of the Plate, both clubs printed the story of it in their programs. The two stories share a date."}
 ]
 }
